@@ -1,0 +1,460 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-ir-international-summits-and-forums",
+  "title": "International summits and forums",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "1577d5f6-5f70-4394-8d24-c1c44d680124",
+    "microtopic_id": "32f78939-6d1f-462f-947d-297acdf453f6",
+    "microtopic_name": "International summits and forums"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, briefs on multilateral organisations and annual report",
+    "Official host-country summit websites",
+    "UNFCCC, conference pages",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "Summit questions ask the host, edition and theme: India hosted the G20 in New Delhi in 2023 and the 18th BRICS Summit there in September 2026.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "g20",
+      "prompt": "When and where did India host the G20 summit, and under what theme?",
+      "answer": "9–10 September 2023, New Delhi; 'Vasudhaiva Kutumbakam: One Earth, One Family, One Future'.",
+      "section_key": "g20"
+    },
+    {
+      "key": "brics",
+      "prompt": "Where was the 18th BRICS Summit held?",
+      "answer": "New Delhi (Bharat Mandapam), 12–13 September 2026.",
+      "section_key": "brics"
+    },
+    {
+      "key": "cop",
+      "prompt": "Where were COP28, COP29 and COP30 held?",
+      "answer": "Dubai (2023), Baku (2024) and Belém, Brazil (2025).",
+      "section_key": "cop"
+    },
+    {
+      "key": "troika",
+      "prompt": "What is the G20 troika?",
+      "answer": "The previous, current and next presidencies working together.",
+      "section_key": "g20"
+    },
+    {
+      "key": "raisina",
+      "prompt": "What is the Raisina Dialogue?",
+      "answer": "India's annual conference on geopolitics, hosted in New Delhi by the Ministry of External Affairs and the Observer Research Foundation.",
+      "section_key": "forums"
+    },
+    {
+      "key": "davos",
+      "prompt": "Which body meets every January at Davos?",
+      "answer": "The World Economic Forum.",
+      "section_key": "forums"
+    },
+    {
+      "key": "saarc",
+      "prompt": "When was the last SAARC summit held?",
+      "answer": "2014, in Kathmandu.",
+      "section_key": "forums"
+    }
+  ],
+  "sections": [
+    {
+      "key": "g20",
+      "title": "G20 and G7",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "G20 summit",
+            "Note"
+          ],
+          "rows": [
+            [
+              "2022",
+              "Bali, Indonesia",
+              "—"
+            ],
+            [
+              "**2023**",
+              "**New Delhi, India**",
+              "18th summit; African Union admitted; India–Middle East–Europe Economic Corridor and Global Biofuels Alliance announced"
+            ],
+            [
+              "2024",
+              "Rio de Janeiro, Brazil",
+              "Global Alliance against Hunger and Poverty"
+            ],
+            [
+              "2025",
+              "Johannesburg, South Africa",
+              "First G20 summit in Africa"
+            ],
+            [
+              "2026",
+              "United States",
+              "Presidency for the year"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "G7 summit"
+          ],
+          "rows": [
+            [
+              "2023",
+              "Hiroshima, Japan"
+            ],
+            [
+              "2024",
+              "Apulia, Italy"
+            ],
+            [
+              "2025",
+              "Kananaskis, Canada"
+            ],
+            [
+              "2026",
+              "Évian-les-Bains, France"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The G20 has no permanent secretariat; the presidency rotates and is supported by the **troika**."
+            },
+            {
+              "text": "Two tracks: the **Finance Track** (finance ministers and central bank governors) and the **Sherpa Track**."
+            },
+            {
+              "text": "India's G20 Sherpa in 2023 was Amitabh Kant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "brics",
+      "title": "BRICS, SCO and neighbourhood",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Recent summits"
+          ],
+          "rows": [
+            [
+              "**BRICS**",
+              "15th Johannesburg (2023); 16th Kazan, Russia (2024); 17th Rio de Janeiro (2025); **18th New Delhi (2026)**"
+            ],
+            [
+              "**SCO**",
+              "2023 hosted by India (virtual); 2024 Astana; 2025 Tianjin; 2026 Kyrgyzstan"
+            ],
+            [
+              "Quad leaders",
+              "2024 Wilmington, United States; India is the next host"
+            ],
+            [
+              "ASEAN and East Asia Summit",
+              "2024 Vientiane; 2025 Kuala Lumpur; 2026 Philippines"
+            ],
+            [
+              "BIMSTEC",
+              "5th Colombo (2022, virtual); 6th Bangkok (April 2025)"
+            ],
+            [
+              "SAARC",
+              "18th Kathmandu (2014); 19th, due in Islamabad in 2016, not held"
+            ],
+            [
+              "Commonwealth (CHOGM)",
+              "2022 Kigali; 2024 Apia, Samoa"
+            ],
+            [
+              "NATO",
+              "2024 Washington; 2025 The Hague"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "brics-2026",
+              "claim": "18th BRICS Summit",
+              "value": "New Delhi, 12–13 September 2026, under India's chairship; the theme spells out BRICS",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-08-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "g20-2026",
+              "claim": "G20 Leaders' Summit 2026",
+              "value": "United States presidency; leaders' summit scheduled for Miami, Florida, 14–15 December 2026",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "G20 presidency"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cop",
+      "title": "Climate and UN conferences",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "COP",
+            "Year",
+            "Place",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "COP21",
+              "2015",
+              "Paris",
+              "Paris Agreement"
+            ],
+            [
+              "COP26",
+              "2021",
+              "Glasgow",
+              "Glasgow Climate Pact; India's Panchamrit"
+            ],
+            [
+              "COP27",
+              "2022",
+              "Sharm el-Sheikh, Egypt",
+              "Loss and Damage Fund agreed"
+            ],
+            [
+              "COP28",
+              "2023",
+              "Dubai, UAE",
+              "First global stocktake; fund operationalised"
+            ],
+            [
+              "COP29",
+              "2024",
+              "Baku, Azerbaijan",
+              "New finance goal of $300 billion a year by 2035"
+            ],
+            [
+              "COP30",
+              "2025",
+              "Belém, Brazil",
+              "Held in the Amazon region"
+            ],
+            [
+              "COP31",
+              "2026",
+              "Antalya, Türkiye",
+              "With Australia leading the negotiations"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Conference",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "UN General Assembly",
+              "Opens each September in New York"
+            ],
+            [
+              "Summit of the Future",
+              "September 2024; Pact for the Future"
+            ],
+            [
+              "CBD COP16",
+              "2024, Cali, Colombia"
+            ],
+            [
+              "WTO Ministerial Conference",
+              "13th at Abu Dhabi (2024); 14th at Yaoundé, Cameroon (2026)"
+            ],
+            [
+              "IMF–World Bank meetings",
+              "Spring and annual meetings; Marrakech hosted in 2023"
+            ],
+            [
+              "UN Ocean Conference",
+              "2025, Nice"
+            ],
+            [
+              "AI summits",
+              "Bletchley Park (2023), Seoul (2024), Paris (2025), New Delhi (2026)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "forums",
+      "title": "Dialogues and Indian forums",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Place",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "World Economic Forum annual meeting",
+              "Davos, Switzerland",
+              "Global economy; every January"
+            ],
+            [
+              "**Raisina Dialogue**",
+              "New Delhi",
+              "Geopolitics and geo-economics; since 2016"
+            ],
+            [
+              "Shangri-La Dialogue",
+              "Singapore",
+              "Asian security; IISS"
+            ],
+            [
+              "Munich Security Conference",
+              "Munich",
+              "Security policy"
+            ],
+            [
+              "Boao Forum",
+              "Hainan, China",
+              "'Asian Davos'"
+            ],
+            [
+              "St Petersburg International Economic Forum; Eastern Economic Forum",
+              "Russia",
+              "Economy; Russia's Far East (Vladivostok)"
+            ],
+            [
+              "Voice of Global South Summit",
+              "Hosted virtually by India",
+              "Since January 2023"
+            ],
+            [
+              "India–Africa Forum Summit",
+              "—",
+              "Three held: 2008, 2011, 2015"
+            ],
+            [
+              "Vibrant Gujarat; Pravasi Bharatiya Divas",
+              "Gandhinagar; rotating",
+              "Investment; diaspora (9 January)"
+            ],
+            [
+              "Global Fintech Fest",
+              "Mumbai",
+              "Fintech"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match the summit with its place: (a) COP28; (b) the first G20 summit in Africa; (c) BRICS 2024; (d) G7 2025; (e) SCO 2025; (f) COP29; (g) G20 2024; (h) BRICS 2026.",
+          "steps": [
+            "(a) Dubai.",
+            "(b) Johannesburg, 2025.",
+            "(c) Kazan.",
+            "(d) Kananaskis.",
+            "(e) Tianjin.",
+            "(f) Baku.",
+            "(g) Rio de Janeiro.",
+            "(h) New Delhi."
+          ],
+          "answer": "Dubai; Johannesburg; Kazan; Kananaskis; Tianjin; Baku; Rio de Janeiro; New Delhi."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "G7",
+            "definition": "Seven advanced economies; an informal club."
+          },
+          "b": {
+            "term": "G20",
+            "definition": "Advanced and emerging economies with the EU and AU; about 85% of world GDP."
+          },
+          "difference": "Rich-country club versus the wider forum.",
+          "test": "India is in the G20, and is often invited to the G7 as a guest.",
+          "common_error": "Listing India as a G7 member."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "COP",
+            "definition": "Conference of the Parties to a convention; yearly for the UNFCCC."
+          },
+          "b": {
+            "term": "IPCC",
+            "definition": "Scientific panel that assesses climate research; it does not negotiate."
+          },
+          "difference": "Negotiation versus science.",
+          "test": "COP numbers differ by convention: UNFCCC COP30, CBD COP16.",
+          "common_error": "Saying the IPCC adopts climate agreements."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How is the BRICS chair decided?",
+              "a": "It rotates among the members in the order of the acronym, with new members joining the sequence. India chaired in 2012, 2016, 2021 and 2026."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India hosted the G20 summit in New Delhi in 2023."
+            },
+            {
+              "angle": "The 18th BRICS Summit was held in New Delhi in 2026."
+            },
+            {
+              "angle": "COP28 was held in Dubai; COP29 in Baku."
+            },
+            {
+              "angle": "The World Economic Forum meets at Davos."
+            },
+            {
+              "angle": "The Raisina Dialogue is held in New Delhi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

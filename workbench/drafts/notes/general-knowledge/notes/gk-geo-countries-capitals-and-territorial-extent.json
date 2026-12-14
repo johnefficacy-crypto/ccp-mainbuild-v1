@@ -1,0 +1,560 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-countries-capitals-and-territorial-extent",
+  "title": "Countries, capitals and territorial extent",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "b23c3c90-d592-4f13-b63d-413f390aa7a6",
+    "microtopic_name": "Countries, capitals and territorial extent"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Geography textbooks, Classes VI to XII (The Earth Our Habitat; Contemporary India; Fundamentals of Physical Geography; India: Physical Environment)",
+    "Oxford School Atlas; Survey of India maps",
+    "India Year Book (Publications Division, Government of India)",
+    "Ministry of Home Affairs, Department of Border Management"
+  ],
+  "one_line": "Russia is the largest country and Vatican City the smallest; India is seventh by area and first by population, shares land borders with seven countries and extends from 8°4' N to 37°6' N.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "seven",
+      "prompt": "List the seven largest countries by area.",
+      "answer": "Russia, Canada, China, United States, Brazil, Australia, India.",
+      "section_key": "world"
+    },
+    {
+      "key": "neigh",
+      "prompt": "Name India's land neighbours.",
+      "answer": "Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh and Myanmar.",
+      "section_key": "india"
+    },
+    {
+      "key": "longest",
+      "prompt": "With which country does India share its longest border?",
+      "answer": "Bangladesh: about 4,096 km.",
+      "section_key": "india"
+    },
+    {
+      "key": "ist",
+      "prompt": "On which meridian is Indian Standard Time based?",
+      "answer": "82°30' E, passing near Mirzapur; 5½ hours ahead of GMT.",
+      "section_key": "india"
+    },
+    {
+      "key": "cancer",
+      "prompt": "Through how many Indian States does the Tropic of Cancer pass?",
+      "answer": "Eight: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+      "section_key": "india"
+    },
+    {
+      "key": "lines",
+      "prompt": "Name the boundary lines between India–Pakistan and India–China.",
+      "answer": "Radcliffe Line; McMahon Line (eastern sector).",
+      "section_key": "lines"
+    },
+    {
+      "key": "sa",
+      "prompt": "Which country has three capitals?",
+      "answer": "South Africa: Pretoria, Cape Town and Bloemfontein.",
+      "section_key": "capitals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "world",
+      "title": "Countries by size and population",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rank by area",
+            "Country",
+            "Note"
+          ],
+          "rows": [
+            [
+              "1",
+              "Russia",
+              "About 17.1 million km²; eleven time zones"
+            ],
+            [
+              "2",
+              "Canada",
+              "Longest coastline"
+            ],
+            [
+              "3",
+              "China",
+              "Some lists place the United States third"
+            ],
+            [
+              "4",
+              "United States",
+              "—"
+            ],
+            [
+              "5",
+              "Brazil",
+              "Largest in South America"
+            ],
+            [
+              "6",
+              "Australia",
+              "A country and a continent"
+            ],
+            [
+              "7",
+              "**India**",
+              "About **3.287 million km²**; 2.4% of the world's land"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Smallest",
+              "text": "Vatican City, then Monaco, Nauru, Tuvalu, San Marino."
+            },
+            {
+              "label": "Most populous",
+              "text": "**India**, since 2023, followed by China, the United States, Indonesia and Pakistan."
+            },
+            {
+              "label": "Newest state",
+              "text": "South Sudan (2011)."
+            },
+            {
+              "label": "Largest by continent",
+              "text": "Africa: Algeria. Europe: Russia (Ukraine wholly within Europe). Asia: Russia or China."
+            },
+            {
+              "label": "Landlocked",
+              "text": "44 countries; Kazakhstan is the largest; **Liechtenstein and Uzbekistan** are doubly landlocked."
+            },
+            {
+              "label": "Most neighbours",
+              "text": "China and Russia, with 14 each."
+            },
+            {
+              "label": "UN members",
+              "text": "193."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capitals",
+      "title": "Capitals to watch",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Capital",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Australia",
+              "Canberra",
+              "Not Sydney"
+            ],
+            [
+              "Canada",
+              "Ottawa",
+              "Not Toronto"
+            ],
+            [
+              "Brazil",
+              "Brasília",
+              "Not Rio de Janeiro"
+            ],
+            [
+              "Türkiye",
+              "Ankara",
+              "Not Istanbul"
+            ],
+            [
+              "Switzerland",
+              "Bern",
+              "Not Zurich or Geneva"
+            ],
+            [
+              "New Zealand",
+              "Wellington",
+              "Not Auckland"
+            ],
+            [
+              "Myanmar",
+              "Naypyidaw",
+              "Moved from Yangon in 2005–06"
+            ],
+            [
+              "Kazakhstan",
+              "Astana",
+              "Called Nur-Sultan from 2019 to 2022"
+            ],
+            [
+              "Sri Lanka",
+              "Sri Jayawardenepura Kotte",
+              "Legislative capital; Colombo is the commercial capital"
+            ],
+            [
+              "South Africa",
+              "Pretoria, Cape Town, Bloemfontein",
+              "Executive, legislative, judicial"
+            ],
+            [
+              "Bolivia",
+              "Sucre and La Paz",
+              "Constitutional capital and seat of government"
+            ],
+            [
+              "Netherlands",
+              "Amsterdam",
+              "Government sits at The Hague"
+            ],
+            [
+              "Indonesia",
+              "Jakarta",
+              "A new capital, Nusantara, is being built on Borneo"
+            ],
+            [
+              "Nepal, Bhutan, Bangladesh, Maldives",
+              "Kathmandu, Thimphu, Dhaka, Malé",
+              "—"
+            ],
+            [
+              "Afghanistan, Pakistan",
+              "Kabul, Islamabad",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Renamed country",
+            "Earlier name"
+          ],
+          "rows": [
+            [
+              "Türkiye (2022)",
+              "Turkey"
+            ],
+            [
+              "Eswatini (2018)",
+              "Swaziland"
+            ],
+            [
+              "North Macedonia (2019)",
+              "Macedonia"
+            ],
+            [
+              "Myanmar",
+              "Burma"
+            ],
+            [
+              "Sri Lanka",
+              "Ceylon"
+            ],
+            [
+              "Thailand",
+              "Siam"
+            ],
+            [
+              "Iran",
+              "Persia"
+            ],
+            [
+              "Czechia",
+              "Czech Republic (short name)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's extent",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Latitudes",
+              "**8°4' N to 37°6' N** (mainland)"
+            ],
+            [
+              "Longitudes",
+              "**68°7' E to 97°25' E**"
+            ],
+            [
+              "North–south",
+              "3,214 km"
+            ],
+            [
+              "East–west",
+              "2,933 km"
+            ],
+            [
+              "Land frontier",
+              "About 15,200 km"
+            ],
+            [
+              "Standard meridian",
+              "**82°30' E**; IST = GMT + 5:30"
+            ],
+            [
+              "Tropic of Cancer",
+              "23°30' N; crosses eight States"
+            ],
+            [
+              "Southernmost point",
+              "**Indira Point** (Great Nicobar); mainland: Kanyakumari"
+            ],
+            [
+              "Northernmost",
+              "Indira Col (Siachen)"
+            ],
+            [
+              "Easternmost",
+              "Kibithu (Arunachal Pradesh)"
+            ],
+            [
+              "Westernmost",
+              "Guhar Moti (Kutch, Gujarat)"
+            ],
+            [
+              "States and Union Territories",
+              "28 and 8"
+            ],
+            [
+              "Largest and smallest States by area",
+              "Rajasthan; Goa"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Neighbour",
+            "Border length (approx.)",
+            "Indian States and UTs touching it"
+          ],
+          "rows": [
+            [
+              "Bangladesh",
+              "4,096 km",
+              "West Bengal, Assam, Meghalaya, Tripura, Mizoram"
+            ],
+            [
+              "China",
+              "3,488 km",
+              "Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh"
+            ],
+            [
+              "Pakistan",
+              "3,323 km",
+              "Gujarat, Rajasthan, Punjab, Jammu and Kashmir, Ladakh"
+            ],
+            [
+              "Nepal",
+              "1,751 km",
+              "Uttarakhand, Uttar Pradesh, Bihar, West Bengal, Sikkim"
+            ],
+            [
+              "Myanmar",
+              "1,643 km",
+              "Arunachal Pradesh, Nagaland, Manipur, Mizoram"
+            ],
+            [
+              "Bhutan",
+              "699 km",
+              "Sikkim, West Bengal, Assam, Arunachal Pradesh"
+            ],
+            [
+              "Afghanistan",
+              "106 km",
+              "Ladakh (through territory under Pakistan's occupation)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coastline",
+              "claim": "Length of India's coastline",
+              "value": "7,516.6 km (traditional figure); about 11,098 km under the re-measured methodology adopted in 2024–25",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2028-12-31",
+              "institution": "Ministry of Home Affairs; National Hydrographic Office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lines",
+      "title": "Boundary lines and straits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Line",
+            "Between"
+          ],
+          "rows": [
+            [
+              "Radcliffe Line",
+              "India and Pakistan; India and Bangladesh (1947)"
+            ],
+            [
+              "Line of Control (LoC)",
+              "India and Pakistan in Jammu and Kashmir"
+            ],
+            [
+              "Line of Actual Control (LAC)",
+              "India and China"
+            ],
+            [
+              "McMahon Line",
+              "India and China, eastern sector (1914)"
+            ],
+            [
+              "Durand Line",
+              "Pakistan and Afghanistan (1893)"
+            ],
+            [
+              "38th parallel",
+              "North and South Korea"
+            ],
+            [
+              "49th parallel",
+              "United States and Canada"
+            ],
+            [
+              "17th parallel",
+              "Former North and South Vietnam"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Strait or channel",
+            "Separates or joins"
+          ],
+          "rows": [
+            [
+              "Palk Strait",
+              "India and Sri Lanka"
+            ],
+            [
+              "Ten Degree Channel",
+              "Andaman and Nicobar groups"
+            ],
+            [
+              "Eight Degree Channel",
+              "Minicoy and the Maldives"
+            ],
+            [
+              "Strait of Malacca",
+              "Malaysia and Sumatra"
+            ],
+            [
+              "Strait of Hormuz",
+              "Persian Gulf and Gulf of Oman"
+            ],
+            [
+              "Bab-el-Mandeb",
+              "Red Sea and Gulf of Aden"
+            ],
+            [
+              "Strait of Gibraltar",
+              "Europe and Africa"
+            ],
+            [
+              "Bering Strait",
+              "Asia and North America"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) When it is 12 noon GMT, what is the time in India? (b) Arunachal Pradesh is about 29° of longitude east of Gujarat: roughly how much earlier does the Sun rise there? (c) Which Indian State touches three countries: Nepal, Bhutan and China? (d) Which States touch both Bangladesh and Myanmar?",
+          "steps": [
+            "(a) 5:30 p.m.",
+            "(b) 29 × 4 minutes ≈ 116 minutes: nearly two hours.",
+            "(c) Sikkim.",
+            "(d) Mizoram (Tripura touches only Bangladesh)."
+          ],
+          "answer": "5:30 p.m.; about two hours; Sikkim; Mizoram."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Area rank",
+            "definition": "India is seventh."
+          },
+          "b": {
+            "term": "Population rank",
+            "definition": "India is first."
+          },
+          "difference": "Size versus people.",
+          "test": "India has 2.4% of the land and about 17.8% of the people.",
+          "common_error": "Saying India is the second most populous country."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How many countries does India border?",
+              "a": "Seven by land. Sri Lanka and the Maldives are maritime neighbours, which gives nine in all."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Russia is the largest country; Vatican City the smallest."
+            },
+            {
+              "angle": "India is the seventh largest country by area."
+            },
+            {
+              "angle": "India's longest border is with Bangladesh."
+            },
+            {
+              "angle": "IST is based on 82°30' E."
+            },
+            {
+              "angle": "The McMahon Line separates India and China in the east."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

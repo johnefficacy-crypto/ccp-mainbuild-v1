@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-rural-road-connectivity-schemes",
+  "title": "Rural road connectivity schemes",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "56f7c35d-3af0-4342-928b-b164ebbca889",
+    "microtopic_name": "Rural road connectivity schemes"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Rural Development, annual report and scheme guidelines",
+    "National Rural Infrastructure Development Agency, PMGSY guidelines",
+    "Press Information Bureau releases of the concerned Ministries"
+  ],
+  "one_line": "The Pradhan Mantri Gram Sadak Yojana, launched on 25 December 2000, gives all-weather road connectivity to unconnected rural habitations; later phases upgraded routes, and PMGSY-IV targets 25,000 more habitations.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "when",
+      "prompt": "When was PMGSY launched?",
+      "answer": "25 December 2000, under Prime Minister Atal Bihari Vajpayee.",
+      "section_key": "pmgsy"
+    },
+    {
+      "key": "aim",
+      "prompt": "What is the aim of PMGSY?",
+      "answer": "All-weather road connectivity to eligible unconnected rural habitations.",
+      "section_key": "pmgsy"
+    },
+    {
+      "key": "norm",
+      "prompt": "What were the original population norms?",
+      "answer": "500 or more in plains; 250 or more in hill, tribal, desert and north-eastern areas.",
+      "section_key": "pmgsy"
+    },
+    {
+      "key": "ministry",
+      "prompt": "Which ministry and agency implement PMGSY?",
+      "answer": "Ministry of Rural Development; National Rural Infrastructure Development Agency.",
+      "section_key": "pmgsy"
+    },
+    {
+      "key": "fund",
+      "prompt": "What is the Centre–State funding ratio?",
+      "answer": "60:40; 90:10 for north-eastern and Himalayan States.",
+      "section_key": "pmgsy"
+    },
+    {
+      "key": "four",
+      "prompt": "What does PMGSY-IV target?",
+      "answer": "62,500 km of roads to 25,000 unconnected habitations in 2024–25 to 2028–29, at an outlay of ₹70,125 crore.",
+      "section_key": "phases"
+    },
+    {
+      "key": "ridf",
+      "prompt": "Which NABARD fund finances rural roads and bridges?",
+      "answer": "The Rural Infrastructure Development Fund (1995–96).",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "pmgsy",
+      "title": "PMGSY",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Launched **25 December 2000** as a **centrally sponsored scheme**; fully funded by the Centre until 2015–16, then **60:40** (**90:10** for north-eastern and Himalayan States)."
+            },
+            {
+              "text": "Goal: a **single all-weather road** to each eligible **unconnected habitation**; the unit is the habitation, not the revenue village."
+            },
+            {
+              "text": "Norms (Census 2001): **500+** in plains; **250+** in special category States, deserts, tribal (Schedule V) areas; later 100+ in left-wing-extremism blocks."
+            },
+            {
+              "text": "Implemented by State rural road agencies; guided by the **NRIDA** under the Ministry of Rural Development."
+            },
+            {
+              "text": "Rural roads are a **State subject**; maintenance is the State's responsibility, with a five-year defect-liability contract."
+            },
+            {
+              "text": "Monitoring: **OMMAS** (online management and accounting system); **Meri Sadak** app for citizens' complaints; three-tier quality checks."
+            },
+            {
+              "text": "Green technologies: waste plastic, cold mix, fly ash, cell-filled concrete."
+            },
+            {
+              "text": "Funding sources have included a share of the fuel cess, and loans from the **World Bank** and the **Asian Development Bank**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phases",
+      "title": "Phases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Year",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "PMGSY-I",
+              "2000",
+              "New connectivity to unconnected habitations"
+            ],
+            [
+              "PMGSY-II",
+              "2013",
+              "Upgrading 50,000 km of existing rural routes"
+            ],
+            [
+              "Road Connectivity Project for Left Wing Extremism Affected Areas",
+              "2016",
+              "Roads in affected districts"
+            ],
+            [
+              "PMGSY-III",
+              "2019",
+              "Consolidating 1,25,000 km of through routes linking habitations to **gramin agricultural markets, higher secondary schools and hospitals**"
+            ],
+            [
+              "**PMGSY-IV**",
+              "Approved September 2024",
+              "62,500 km; 25,000 habitations by Census 2011 population: 500+ plains, 250+ north-east and hill States, 100+ in left-wing-extremism districts"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmgsy-four",
+              "claim": "PMGSY-IV approved size",
+              "value": "62,500 km of roads, 25,000 habitations, total outlay ₹70,125 crore for 2024–25 to 2028–29",
+              "as_of": "2024-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2029-03-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Related programmes and the road system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Bharat Nirman",
+              "2005; rural infrastructure including roads"
+            ],
+            [
+              "**RIDF**",
+              "NABARD; funded by banks' priority-sector shortfall; loans to States for rural roads, bridges, irrigation"
+            ],
+            [
+              "Vibrant Villages Programme",
+              "2023; border villages on the northern frontier"
+            ],
+            [
+              "Bharatmala; Sagarmala",
+              "Highways; ports"
+            ],
+            [
+              "PM Gati Shakti",
+              "Integrated planning of infrastructure"
+            ],
+            [
+              "State schemes",
+              "Mukhya Mantri Gram Sadak Yojana in several States"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class of road",
+            "Responsibility"
+          ],
+          "rows": [
+            [
+              "National highways",
+              "Central Government (NHAI, NHIDCL, BRO)"
+            ],
+            [
+              "State highways",
+              "State public works departments"
+            ],
+            [
+              "Major and other district roads",
+              "States and district bodies"
+            ],
+            [
+              "Village (rural) roads",
+              "States, panchayats; PMGSY"
+            ],
+            [
+              "Border roads",
+              "Border Roads Organisation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rural roads form about 70% of India's road length. Road plans: Nagpur Plan (1943), Bombay Plan (1961), Lucknow Plan (1981)."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Under the original PMGSY norms, which habitations qualify for new connectivity? (a) 620 people, Bihar plains, no all-weather road; (b) 310 people, Uttarakhand hills, unconnected; (c) 450 people, Uttar Pradesh plains, unconnected; (d) 900 people, already on an all-weather road; (e) 270 people in a Schedule V tribal block of Odisha, unconnected. If a State road agency spends ₹200 crore in a plains State, what is the Centre's share?",
+          "steps": [
+            "(a) Yes: 500+ in plains.",
+            "(b) Yes: 250+ in hill States.",
+            "(c) No: below 500.",
+            "(d) No: already connected.",
+            "(e) Yes: 250+ in tribal areas.",
+            "Centre's share at 60:40 = ₹120 crore; State ₹80 crore."
+          ],
+          "answer": "Eligible: (a), (b), (e). Centre pays ₹120 crore."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "New connectivity",
+            "definition": "A road where none existed: PMGSY-I and IV."
+          },
+          "b": {
+            "term": "Upgradation",
+            "definition": "Improving existing routes: PMGSY-II and III."
+          },
+          "difference": "Access versus quality.",
+          "test": "The first phase measured habitations connected; later phases measured kilometres.",
+          "common_error": "Saying PMGSY-III connects new habitations."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "All-weather road",
+            "definition": "Usable in all seasons, with drainage and cross-drainage; may be unpaved."
+          },
+          "b": {
+            "term": "Fair-weather road",
+            "definition": "Usable only in the dry season."
+          },
+          "difference": "Season-proof versus seasonal.",
+          "test": "PMGSY builds all-weather roads.",
+          "common_error": "Equating 'all-weather' with 'black-topped'."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which ministry runs PMGSY?",
+              "a": "The Ministry of Rural Development, not the Ministry of Road Transport and Highways, which looks after national highways."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMGSY was launched on 25 December 2000."
+            },
+            {
+              "angle": "It provides all-weather road connectivity to unconnected habitations."
+            },
+            {
+              "angle": "It is implemented by the Ministry of Rural Development."
+            },
+            {
+              "angle": "Funding is 60:40 between Centre and States."
+            },
+            {
+              "angle": "RIDF is operated by NABARD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

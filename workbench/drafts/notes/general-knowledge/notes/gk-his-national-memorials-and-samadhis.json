@@ -1,0 +1,430 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-his-national-memorials-and-samadhis",
+  "title": "National memorials and samadhis",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "05d91fb6-221d-4e09-8477-c3d0f8a50138",
+    "microtopic_id": "6a8a23a0-eddb-4aa1-abbc-28c8b4d4ed66",
+    "microtopic_name": "National memorials and samadhis"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India Year Book (Publications Division, Government of India)",
+    "Ministry of Housing and Urban Affairs, Rajghat Samadhi Committee",
+    "Ministry of Culture; Ministry of Defence (National War Memorial)"
+  ],
+  "one_line": "The samadhis of national leaders lie mostly along the Yamuna in Delhi: Raj Ghat for Gandhi, Shanti Van for Nehru, Vijay Ghat for Shastri and Shakti Sthal for Indira Gandhi.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "raj",
+      "prompt": "Whose samadhi is Raj Ghat?",
+      "answer": "Mahatma Gandhi's, in Delhi.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "shanti",
+      "prompt": "Whose samadhi is Shanti Van?",
+      "answer": "Jawaharlal Nehru's.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "vijay",
+      "prompt": "Whose samadhi is Vijay Ghat?",
+      "answer": "Lal Bahadur Shastri's.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "shakti",
+      "prompt": "Whose samadhi is Shakti Sthal?",
+      "answer": "Indira Gandhi's.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "kisan",
+      "prompt": "Whose samadhi is Kisan Ghat?",
+      "answer": "Chaudhary Charan Singh's.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "chaitya",
+      "prompt": "Where is Chaitya Bhoomi, and whose memorial is it?",
+      "answer": "Dadar, Mumbai; B.R. Ambedkar's.",
+      "section_key": "samadhis"
+    },
+    {
+      "key": "atal",
+      "prompt": "What is Atal Bihari Vajpayee's memorial called?",
+      "answer": "Sadaiv Atal, in Delhi.",
+      "section_key": "samadhis"
+    }
+  ],
+  "sections": [
+    {
+      "key": "samadhis",
+      "title": "Samadhis of leaders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Samadhi",
+            "Leader",
+            "Place"
+          ],
+          "rows": [
+            [
+              "**Raj Ghat**",
+              "Mahatma Gandhi",
+              "Delhi; black marble platform with 'Hey Ram'"
+            ],
+            [
+              "**Shanti Van**",
+              "Jawaharlal Nehru",
+              "Delhi"
+            ],
+            [
+              "**Vijay Ghat**",
+              "Lal Bahadur Shastri",
+              "Delhi"
+            ],
+            [
+              "**Shakti Sthal**",
+              "Indira Gandhi",
+              "Delhi"
+            ],
+            [
+              "**Veer Bhumi**",
+              "Rajiv Gandhi",
+              "Delhi"
+            ],
+            [
+              "**Kisan Ghat**",
+              "Chaudhary Charan Singh",
+              "Delhi"
+            ],
+            [
+              "**Samata Sthal**",
+              "Jagjivan Ram",
+              "Delhi"
+            ],
+            [
+              "**Ekta Sthal**",
+              "Giani Zail Singh",
+              "Delhi"
+            ],
+            [
+              "**Karma Bhumi**",
+              "Shankar Dayal Sharma",
+              "Delhi"
+            ],
+            [
+              "**Uday Bhoomi**",
+              "K.R. Narayanan",
+              "Delhi"
+            ],
+            [
+              "**Smriti Sthal**",
+              "I.K. Gujral",
+              "Delhi"
+            ],
+            [
+              "**Sadaiv Atal**",
+              "Atal Bihari Vajpayee",
+              "Delhi; Rashtriya Smriti Sthal"
+            ],
+            [
+              "**Abhay Ghat**",
+              "Morarji Desai",
+              "Ahmedabad"
+            ],
+            [
+              "**Narayan Ghat**",
+              "Gulzarilal Nanda",
+              "Ahmedabad"
+            ],
+            [
+              "**Mahaprayan Ghat**",
+              "Rajendra Prasad",
+              "Patna"
+            ],
+            [
+              "**Chaitya Bhoomi**",
+              "B.R. Ambedkar",
+              "Dadar, Mumbai"
+            ],
+            [
+              "**Gyan Bhumi (P.V. Ghat)**",
+              "P.V. Narasimha Rao",
+              "Hyderabad"
+            ],
+            [
+              "**Jannayak Sthal**",
+              "Chandra Shekhar",
+              "Delhi"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Delhi samadhis lie in the Raj Ghat complex on the west bank of the **Yamuna**. In 2013 the Government decided that no new separate memorials would be built there; later leaders are commemorated at the common **Rashtriya Smriti Sthal**."
+        }
+      ]
+    },
+    {
+      "key": "memorials",
+      "title": "National memorials and museums",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Memorial",
+            "Place",
+            "Commemorates"
+          ],
+          "rows": [
+            [
+              "India Gate",
+              "New Delhi",
+              "Soldiers of the British Indian Army in the First World War; designed by Edwin Lutyens (1931)"
+            ],
+            [
+              "National War Memorial",
+              "New Delhi",
+              "Armed forces personnel since independence; 2019; the Amar Jawan Jyoti flame was merged with it in 2022"
+            ],
+            [
+              "National Police Memorial",
+              "New Delhi",
+              "Police personnel; 2018"
+            ],
+            [
+              "Jallianwala Bagh",
+              "Amritsar",
+              "Massacre of 13 April 1919"
+            ],
+            [
+              "Cellular Jail",
+              "Port Blair (Sri Vijaya Puram)",
+              "Political prisoners of 'Kala Pani'"
+            ],
+            [
+              "Sabarmati Ashram",
+              "Ahmedabad",
+              "Gandhi's home (1917–30); start of the Dandi March"
+            ],
+            [
+              "Gandhi Smriti (Birla House)",
+              "New Delhi",
+              "Where Gandhi was assassinated, 30 January 1948"
+            ],
+            [
+              "Aga Khan Palace",
+              "Pune",
+              "Gandhi's detention in 1942; samadhis of Kasturba and Mahadev Desai"
+            ],
+            [
+              "National Salt Satyagraha Memorial",
+              "Dandi, Gujarat",
+              "2019"
+            ],
+            [
+              "Statue of Unity",
+              "Kevadia, Gujarat",
+              "Sardar Patel"
+            ],
+            [
+              "Netaji statue, India Gate canopy",
+              "New Delhi",
+              "Subhas Chandra Bose; 2022"
+            ],
+            [
+              "Pradhanmantri Sangrahalaya",
+              "Teen Murti, New Delhi",
+              "All Prime Ministers; 2022"
+            ],
+            [
+              "Dr Ambedkar National Memorial",
+              "26 Alipur Road, Delhi",
+              "Where Ambedkar died (Mahaparinirvan Sthal)"
+            ],
+            [
+              "Panchteerth",
+              "Mhow, London, Nagpur (Deeksha Bhoomi), Delhi, Mumbai",
+              "Five places linked to Ambedkar"
+            ],
+            [
+              "Vivekananda Rock Memorial",
+              "Kanyakumari",
+              "1970"
+            ],
+            [
+              "Kargil War Memorial",
+              "Dras, Ladakh",
+              "1999 war; Kargil Vijay Diwas, 26 July"
+            ],
+            [
+              "Victoria Memorial",
+              "Kolkata",
+              "Queen Victoria; 1921"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "days",
+      "title": "Commemorative days",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Day",
+            "Date",
+            "Occasion"
+          ],
+          "rows": [
+            [
+              "Martyrs' Day (Shaheed Diwas)",
+              "30 January",
+              "Gandhi's assassination; also 23 March for Bhagat Singh, Rajguru and Sukhdev"
+            ],
+            [
+              "Rashtriya Ekta Diwas",
+              "31 October",
+              "Birth anniversary of Sardar Patel"
+            ],
+            [
+              "Good Governance Day",
+              "25 December",
+              "Birth anniversary of Vajpayee"
+            ],
+            [
+              "Kisan Diwas",
+              "23 December",
+              "Birth anniversary of Charan Singh"
+            ],
+            [
+              "Parakram Diwas",
+              "23 January",
+              "Birth anniversary of Netaji"
+            ],
+            [
+              "Mahaparinirvan Diwas; Ambedkar Jayanti",
+              "6 December; 14 April",
+              "Ambedkar"
+            ],
+            [
+              "Bal Diwas; Teachers' Day",
+              "14 November; 5 September",
+              "Nehru; Radhakrishnan"
+            ],
+            [
+              "Janjatiya Gaurav Diwas",
+              "15 November",
+              "Birsa Munda"
+            ],
+            [
+              "Samvidhan Diwas",
+              "26 November",
+              "Adoption of the Constitution in 1949"
+            ],
+            [
+              "Veer Bal Diwas",
+              "26 December",
+              "Sons of Guru Gobind Singh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the memorial to the leader and city: (a) Vijay Ghat; (b) Abhay Ghat; (c) Chaitya Bhoomi; (d) Kisan Ghat; (e) Mahaprayan Ghat; (f) Veer Bhumi; (g) Sadaiv Atal; (h) Uday Bhoomi.",
+          "steps": [
+            "(a) Lal Bahadur Shastri; Delhi.",
+            "(b) Morarji Desai; Ahmedabad.",
+            "(c) B.R. Ambedkar; Mumbai.",
+            "(d) Charan Singh; Delhi.",
+            "(e) Rajendra Prasad; Patna.",
+            "(f) Rajiv Gandhi; Delhi.",
+            "(g) Atal Bihari Vajpayee; Delhi.",
+            "(h) K.R. Narayanan; Delhi."
+          ],
+          "answer": "Shastri; Desai; Ambedkar; Charan Singh; Rajendra Prasad; Rajiv Gandhi; Vajpayee; Narayanan."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shanti Van",
+            "definition": "Nehru: 'forest of peace'."
+          },
+          "b": {
+            "term": "Shakti Sthal",
+            "definition": "Indira Gandhi: 'place of strength'."
+          },
+          "difference": "Father and daughter; adjoining memorials.",
+          "test": "Veer Bhumi, for Rajiv Gandhi, is nearby.",
+          "common_error": "Interchanging Shanti Van and Shakti Sthal."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "India Gate",
+            "definition": "Memorial of the First World War and Afghan War dead of British India."
+          },
+          "b": {
+            "term": "National War Memorial",
+            "definition": "Memorial of independent India's armed forces."
+          },
+          "difference": "Colonial-era versus post-1947.",
+          "test": "The two stand in the same hexagon.",
+          "common_error": "Saying India Gate honours the 1971 war dead."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is Rajendra Prasad's samadhi not in Delhi?",
+              "a": "He retired to Sadaqat Ashram in Patna and died there in 1963; his memorial, Mahaprayan Ghat, is on the Ganga in Patna."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Raj Ghat is the samadhi of Mahatma Gandhi."
+            },
+            {
+              "angle": "Vijay Ghat is the samadhi of Lal Bahadur Shastri."
+            },
+            {
+              "angle": "Kisan Ghat is the samadhi of Charan Singh."
+            },
+            {
+              "angle": "Chaitya Bhoomi is in Mumbai."
+            },
+            {
+              "angle": "Abhay Ghat is the samadhi of Morarji Desai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

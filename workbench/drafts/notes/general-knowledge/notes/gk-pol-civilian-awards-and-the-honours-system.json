@@ -1,0 +1,380 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-civilian-awards-and-the-honours-system",
+  "title": "Civilian awards and the honours system",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "0734c7f5-2098-4834-9730-47626b2d2704",
+    "microtopic_name": "Civilian awards and the honours system"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, Padma Awards and Bharat Ratna pages",
+    "India Year Book (Publications Division, Government of India)",
+    "Constitution of India (as amended), Article 18",
+    "Balaji Raghavan v. Union of India (Supreme Court, 1996)"
+  ],
+  "one_line": "The Bharat Ratna is India's highest civilian award, followed by the Padma Vibhushan, Padma Bhushan and Padma Shri; all were instituted in 1954, are announced around Republic Day, and are not titles under Article 18.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "order",
+      "prompt": "List the civilian awards in descending order.",
+      "answer": "Bharat Ratna, Padma Vibhushan, Padma Bhushan, Padma Shri.",
+      "section_key": "civil"
+    },
+    {
+      "key": "year",
+      "prompt": "When were the Bharat Ratna and Padma awards instituted?",
+      "answer": "1954.",
+      "section_key": "civil"
+    },
+    {
+      "key": "first",
+      "prompt": "Who were the first Bharat Ratna recipients?",
+      "answer": "C. Rajagopalachari, S. Radhakrishnan and C.V. Raman, in 1954.",
+      "section_key": "ratna"
+    },
+    {
+      "key": "max",
+      "prompt": "How many Bharat Ratnas may be given in a year?",
+      "answer": "A maximum of three.",
+      "section_key": "ratna"
+    },
+    {
+      "key": "title",
+      "prompt": "Can the awards be used as titles?",
+      "answer": "No. They cannot be prefixed or suffixed to a name; Article 18 abolishes titles.",
+      "section_key": "civil"
+    },
+    {
+      "key": "pvc",
+      "prompt": "Which is the highest wartime gallantry award?",
+      "answer": "The Param Vir Chakra; the Ashoka Chakra is the highest in peacetime.",
+      "section_key": "gallantry"
+    },
+    {
+      "key": "sachin",
+      "prompt": "Who is the youngest Bharat Ratna recipient?",
+      "answer": "Sachin Tendulkar (2014), also the first sportsperson.",
+      "section_key": "ratna"
+    }
+  ],
+  "sections": [
+    {
+      "key": "civil",
+      "title": "Civilian awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "For",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Bharat Ratna**",
+              "Exceptional service or performance of the highest order in any field",
+              "Recommended by the Prime Minister to the President; no money; a peepal-leaf medallion and a certificate"
+            ],
+            [
+              "**Padma Vibhushan**",
+              "Exceptional and distinguished service",
+              "Second highest"
+            ],
+            [
+              "**Padma Bhushan**",
+              "Distinguished service of a high order",
+              "Third"
+            ],
+            [
+              "**Padma Shri**",
+              "Distinguished service",
+              "Fourth"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Padma awards are announced on the **eve of Republic Day** and conferred by the President at Rashtrapati Bhavan."
+            },
+            {
+              "text": "Recommendations come from the **Padma Awards Committee**, constituted by the Prime Minister each year and headed by the **Cabinet Secretary**; nominations are open to the public, including self-nomination."
+            },
+            {
+              "text": "Not more than **120** Padma awards a year, excluding posthumous awards and those to foreigners, NRIs and OCIs."
+            },
+            {
+              "text": "Government servants, other than doctors and scientists, are not eligible while in service."
+            },
+            {
+              "text": "The awards were suspended in **1978–79** and **1993–97**."
+            },
+            {
+              "text": "In ***Balaji Raghavan*** (1996) the Supreme Court upheld them: they are **not titles** within **Article 18**, but must not be used as prefixes or suffixes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "padma-2026",
+              "claim": "Padma awards announced for 2026",
+              "value": "131 awards: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri",
+              "as_of": "2026-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-25",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratna",
+      "title": "Bharat Ratna",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fact",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "First recipients (1954)",
+              "C. Rajagopalachari, S. Radhakrishnan, C.V. Raman"
+            ],
+            [
+              "First posthumous",
+              "Lal Bahadur Shastri (1966)"
+            ],
+            [
+              "First woman",
+              "Indira Gandhi (1971)"
+            ],
+            [
+              "Naturalised citizen",
+              "Mother Teresa (1980)"
+            ],
+            [
+              "Non-Indians",
+              "Khan Abdul Ghaffar Khan (1987); Nelson Mandela (1990)"
+            ],
+            [
+              "Youngest; first sportsperson",
+              "Sachin Tendulkar (2014), with scientist C.N.R. Rao"
+            ],
+            [
+              "2015",
+              "Madan Mohan Malaviya (posthumous); Atal Bihari Vajpayee"
+            ],
+            [
+              "2019",
+              "Pranab Mukherjee; Nanaji Deshmukh and Bhupen Hazarika (posthumous)"
+            ],
+            [
+              "2024",
+              "Karpoori Thakur, L.K. Advani, P.V. Narasimha Rao, Chaudhary Charan Singh, M.S. Swaminathan: five in one year"
+            ],
+            [
+              "Fields",
+              "Opened to 'any field of human endeavour' in 2011; earlier arts, literature, science and public service"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gallantry",
+      "title": "Gallantry and other national awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Order",
+            "Wartime",
+            "Peacetime"
+          ],
+          "rows": [
+            [
+              "Highest",
+              "**Param Vir Chakra**",
+              "**Ashoka Chakra**"
+            ],
+            [
+              "Second",
+              "Maha Vir Chakra",
+              "Kirti Chakra"
+            ],
+            [
+              "Third",
+              "Vir Chakra",
+              "Shaurya Chakra"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Param Vir Chakra",
+              "text": "Instituted 26 January 1950; designed by Savitri Khanolkar; first awarded to Major Somnath Sharma (1947, posthumous); 21 recipients."
+            },
+            {
+              "label": "Announced",
+              "text": "On Republic Day and Independence Day."
+            },
+            {
+              "label": "Distinguished service",
+              "text": "Param Vishisht Seva Medal, Ati Vishisht Seva Medal, Vishisht Seva Medal."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Field"
+          ],
+          "rows": [
+            [
+              "Major Dhyan Chand Khel Ratna; Arjuna; Dronacharya",
+              "Sports: highest honour; players; coaches"
+            ],
+            [
+              "Rashtriya Vigyan Puraskar",
+              "Science: Vigyan Ratna, Vigyan Shri, Vigyan Yuva–Shanti Swarup Bhatnagar, Vigyan Team (from 2024)"
+            ],
+            [
+              "Jnanpith; Sahitya Akademi",
+              "Literature"
+            ],
+            [
+              "Dadasaheb Phalke Award; National Film Awards",
+              "Cinema"
+            ],
+            [
+              "Sangeet Natak Akademi; Lalit Kala Akademi",
+              "Performing and visual arts"
+            ],
+            [
+              "Gandhi Peace Prize",
+              "Non-violent social change; 1995"
+            ],
+            [
+              "Pradhan Mantri Rashtriya Bal Puraskar",
+              "Children"
+            ],
+            [
+              "Jeevan Raksha Padak",
+              "Saving life"
+            ],
+            [
+              "Sardar Patel National Unity Award",
+              "National unity; 2019"
+            ],
+            [
+              "Pravasi Bharatiya Samman",
+              "Overseas Indians"
+            ],
+            [
+              "National Awards to Teachers",
+              "Education; 5 September"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) Rank: Padma Shri, Bharat Ratna, Padma Bhushan, Padma Vibhushan. (b) May a recipient print 'Padma Shri Dr X' on a visiting card? (c) A soldier shows conspicuous bravery in counter-insurgency in peacetime: which is the highest award possible? (d) Why were five Bharat Ratnas in 2024 unusual? (e) Who heads the Padma Awards Committee?",
+          "steps": [
+            "(a) Bharat Ratna, Padma Vibhushan, Padma Bhushan, Padma Shri.",
+            "(b) No: the award is not a title and cannot be used as a prefix or suffix; misuse can lead to forfeiture.",
+            "(c) Ashoka Chakra.",
+            "(d) The usual ceiling is three in a year.",
+            "(e) The Cabinet Secretary."
+          ],
+          "answer": "Order as given; no; Ashoka Chakra; the ceiling of three; Cabinet Secretary."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Param Vir Chakra",
+            "definition": "Highest gallantry award in the face of the enemy."
+          },
+          "b": {
+            "term": "Ashoka Chakra",
+            "definition": "Highest gallantry award away from the battlefield."
+          },
+          "difference": "Wartime versus peacetime.",
+          "test": "The two are equal in rank.",
+          "common_error": "Calling the Ashoka Chakra a civilian award."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bharat Ratna",
+            "definition": "No formal nomination process; Prime Minister recommends."
+          },
+          "b": {
+            "term": "Padma awards",
+            "definition": "Open nominations screened by a committee."
+          },
+          "difference": "Direct recommendation versus committee.",
+          "test": "Both are conferred by the President.",
+          "common_error": "Saying the Padma committee selects the Bharat Ratna."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do the awards carry money?",
+              "a": "No. The Bharat Ratna and Padma awards carry a medallion and a sanad. Bharat Ratna recipients receive certain courtesies, such as a place in the table of precedence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Bharat Ratna is India's highest civilian award."
+            },
+            {
+              "angle": "The civilian awards were instituted in 1954."
+            },
+            {
+              "angle": "Not more than three Bharat Ratnas are given in a year."
+            },
+            {
+              "angle": "The Param Vir Chakra is the highest wartime gallantry award."
+            },
+            {
+              "angle": "Sachin Tendulkar was the first sportsperson to receive the Bharat Ratna."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

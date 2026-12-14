@@ -1,0 +1,455 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-scientific-and-research-institutions",
+  "title": "Scientific and research institutions",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "68d9d70f-74fc-40ba-b339-591269ca81b4",
+    "microtopic_name": "Scientific and research institutions"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India Year Book (Publications Division, Government of India)",
+    "Department of Science and Technology; CSIR; ICAR; ICMR annual reports",
+    "Indian Space Research Organisation, mission pages and annual report"
+  ],
+  "one_line": "India's research system is organised around councils and departments such as CSIR, ICAR, ICMR, DRDO, ISRO and the Department of Atomic Energy, each with laboratories across the country.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "csir",
+      "prompt": "When was CSIR set up, and where is its headquarters?",
+      "answer": "1942; New Delhi. Shanti Swarup Bhatnagar was its first Director-General.",
+      "section_key": "councils"
+    },
+    {
+      "key": "icar",
+      "prompt": "When was ICAR established?",
+      "answer": "16 July 1929; headquarters New Delhi.",
+      "section_key": "councils"
+    },
+    {
+      "key": "barc",
+      "prompt": "Where is the Bhabha Atomic Research Centre?",
+      "answer": "Trombay, Mumbai.",
+      "section_key": "labs"
+    },
+    {
+      "key": "iisc",
+      "prompt": "Where is the Indian Institute of Science, and who conceived it?",
+      "answer": "Bengaluru; founded in 1909 on Jamsetji Tata's initiative.",
+      "section_key": "labs"
+    },
+    {
+      "key": "antarctic",
+      "prompt": "Name India's research stations in Antarctica.",
+      "answer": "Maitri and Bharati; Dakshin Gangotri (1983) was the first.",
+      "section_key": "labs"
+    },
+    {
+      "key": "cern",
+      "prompt": "Where is CERN?",
+      "answer": "Near Geneva, on the Switzerland–France border; India is an associate member.",
+      "section_key": "world"
+    },
+    {
+      "key": "anrf",
+      "prompt": "What is the ANRF?",
+      "answer": "Anusandhan National Research Foundation, set up under a 2023 Act to fund and steer research.",
+      "section_key": "councils"
+    }
+  ],
+  "sections": [
+    {
+      "key": "councils",
+      "title": "Apex bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Set up",
+            "Headquarters",
+            "Field"
+          ],
+          "rows": [
+            [
+              "**CSIR** (Council of Scientific and Industrial Research)",
+              "1942",
+              "New Delhi",
+              "Industrial research; 37 laboratories"
+            ],
+            [
+              "**ICAR** (Indian Council of Agricultural Research)",
+              "1929",
+              "New Delhi",
+              "Agricultural research and education"
+            ],
+            [
+              "**ICMR** (Indian Council of Medical Research)",
+              "1911 (as IRFA); renamed 1949",
+              "New Delhi",
+              "Biomedical research"
+            ],
+            [
+              "**DRDO** (Defence Research and Development Organisation)",
+              "1958",
+              "New Delhi",
+              "Defence technology"
+            ],
+            [
+              "**ISRO**",
+              "1969",
+              "Bengaluru",
+              "Space"
+            ],
+            [
+              "**Department of Atomic Energy**",
+              "1954",
+              "Mumbai",
+              "Nuclear energy and research; Atomic Energy Commission (1948)"
+            ],
+            [
+              "**DST, DBT, MoES**",
+              "1971; 1986; 2006",
+              "New Delhi",
+              "Science and technology; biotechnology; earth sciences"
+            ],
+            [
+              "**ANRF**",
+              "Act of 2023",
+              "New Delhi",
+              "Replaces the Science and Engineering Research Board"
+            ],
+            [
+              "Office of the Principal Scientific Adviser",
+              "1999",
+              "New Delhi",
+              "Advises the Government"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "labs",
+      "title": "Institutions and their locations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Location"
+          ],
+          "rows": [
+            [
+              "Indian Institute of Science (IISc)",
+              "Bengaluru"
+            ],
+            [
+              "Tata Institute of Fundamental Research (TIFR)",
+              "Mumbai"
+            ],
+            [
+              "Bhabha Atomic Research Centre (BARC)",
+              "Trombay, Mumbai"
+            ],
+            [
+              "Indira Gandhi Centre for Atomic Research",
+              "Kalpakkam"
+            ],
+            [
+              "Raja Ramanna Centre for Advanced Technology",
+              "Indore"
+            ],
+            [
+              "Vikram Sarabhai Space Centre",
+              "Thiruvananthapuram"
+            ],
+            [
+              "Space Applications Centre; Physical Research Laboratory",
+              "Ahmedabad"
+            ],
+            [
+              "Satish Dhawan Space Centre",
+              "Sriharikota"
+            ],
+            [
+              "National Remote Sensing Centre",
+              "Hyderabad"
+            ],
+            [
+              "National Physical Laboratory (keeps Indian Standard Time)",
+              "New Delhi"
+            ],
+            [
+              "National Chemical Laboratory; National Institute of Virology; IITM; C-DAC; IUCAA",
+              "Pune"
+            ],
+            [
+              "Centre for Cellular and Molecular Biology; NGRI; INCOIS",
+              "Hyderabad"
+            ],
+            [
+              "Central Drug Research Institute; National Botanical Research Institute",
+              "Lucknow"
+            ],
+            [
+              "Central Food Technological Research Institute",
+              "Mysuru"
+            ],
+            [
+              "National Environmental Engineering Research Institute",
+              "Nagpur"
+            ],
+            [
+              "National Institute of Oceanography; National Centre for Polar and Ocean Research",
+              "Goa"
+            ],
+            [
+              "Forest Research Institute; Wildlife Institute of India",
+              "Dehradun"
+            ],
+            [
+              "Zoological Survey of India; Botanical Survey of India; Bose Institute",
+              "Kolkata"
+            ],
+            [
+              "India Meteorological Department (1875)",
+              "New Delhi"
+            ],
+            [
+              "Raman Research Institute; Indian Institute of Astrophysics",
+              "Bengaluru"
+            ],
+            [
+              "Giant Metrewave Radio Telescope",
+              "Khodad, near Pune"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Agricultural institute",
+            "Location"
+          ],
+          "rows": [
+            [
+              "Indian Agricultural Research Institute (Pusa)",
+              "New Delhi"
+            ],
+            [
+              "National Dairy Research Institute",
+              "Karnal"
+            ],
+            [
+              "National Rice Research Institute",
+              "Cuttack"
+            ],
+            [
+              "Indian Institute of Pulses Research",
+              "Kanpur"
+            ],
+            [
+              "Central Potato Research Institute",
+              "Shimla"
+            ],
+            [
+              "Indian Institute of Sugarcane Research",
+              "Lucknow"
+            ],
+            [
+              "Central Institute for Cotton Research",
+              "Nagpur"
+            ],
+            [
+              "Central Arid Zone Research Institute",
+              "Jodhpur"
+            ],
+            [
+              "Central Marine Fisheries Research Institute",
+              "Kochi"
+            ],
+            [
+              "Indian Veterinary Research Institute",
+              "Izatnagar, Bareilly"
+            ],
+            [
+              "ICRISAT (international)",
+              "Patancheru, Hyderabad"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Polar stations",
+              "text": "Antarctica: **Dakshin Gangotri** (1983, now a supply base), **Maitri** (1989), **Bharati** (2012). Arctic: **Himadri** (2008, Svalbard, Norway)."
+            },
+            {
+              "label": "Mega-science projects",
+              "text": "LIGO-India (Hingoli, Maharashtra); India-based Neutrino Observatory (planned in Theni, Tamil Nadu)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "International institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Headquarters",
+            "Note"
+          ],
+          "rows": [
+            [
+              "CERN",
+              "Geneva",
+              "European particle physics laboratory; Large Hadron Collider; India an associate member since 2017"
+            ],
+            [
+              "ITER",
+              "Cadarache, France",
+              "Fusion reactor project; India is a partner"
+            ],
+            [
+              "NASA",
+              "Washington, DC",
+              "US space agency (1958)"
+            ],
+            [
+              "ESA",
+              "Paris",
+              "European Space Agency"
+            ],
+            [
+              "JAXA / Roscosmos / CNSA",
+              "Tokyo / Moscow / Beijing",
+              "Space agencies of Japan, Russia, China"
+            ],
+            [
+              "IAEA",
+              "Vienna",
+              "Nuclear safeguards"
+            ],
+            [
+              "WHO / WMO / ITU / WIPO",
+              "Geneva",
+              "Health; meteorology; telecommunications; intellectual property"
+            ],
+            [
+              "IRRI",
+              "Los Baños, Philippines",
+              "Rice research"
+            ],
+            [
+              "CIMMYT",
+              "Mexico",
+              "Maize and wheat"
+            ],
+            [
+              "IPCC",
+              "Geneva",
+              "Climate science assessments"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the need to the institution: (a) certify the national time standard; (b) develop a new wheat variety; (c) issue a cyclone warning; (d) issue a tsunami warning; (e) test a virus sample during an outbreak; (f) design a missile; (g) research on drugs for tropical diseases; (h) study the Antarctic ice.",
+          "steps": [
+            "(a) National Physical Laboratory, New Delhi.",
+            "(b) ICAR institutes such as IARI.",
+            "(c) India Meteorological Department.",
+            "(d) INCOIS, Hyderabad.",
+            "(e) National Institute of Virology, Pune (ICMR).",
+            "(f) DRDO.",
+            "(g) Central Drug Research Institute, Lucknow (CSIR).",
+            "(h) NCPOR, Goa."
+          ],
+          "answer": "NPL; ICAR; IMD; INCOIS; NIV; DRDO; CDRI; NCPOR."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CSIR",
+            "definition": "Industrial and scientific research; under the Ministry of Science and Technology."
+          },
+          "b": {
+            "term": "ICAR",
+            "definition": "Agricultural research; under the Ministry of Agriculture and Farmers Welfare."
+          },
+          "difference": "Industry versus agriculture.",
+          "test": "The Prime Minister is President of the CSIR Society.",
+          "common_error": "Placing agricultural institutes under CSIR."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BARC",
+            "definition": "Research centre at Trombay."
+          },
+          "b": {
+            "term": "NPCIL",
+            "definition": "Company that builds and runs nuclear power plants."
+          },
+          "difference": "Research versus power generation.",
+          "test": "Both are under the Department of Atomic Energy.",
+          "common_error": "Saying BARC operates power stations."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who heads the Department of Space and the Department of Atomic Energy?",
+              "a": "Both report directly to the Prime Minister. The ISRO Chairman is Secretary of the Department of Space, and the Atomic Energy Commission's chairman is Secretary of the Department of Atomic Energy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CSIR was established in 1942."
+            },
+            {
+              "angle": "ICAR is headquartered in New Delhi."
+            },
+            {
+              "angle": "BARC is at Trombay, Mumbai."
+            },
+            {
+              "angle": "The National Institute of Virology is in Pune."
+            },
+            {
+              "angle": "India's Antarctic stations are Maitri and Bharati."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

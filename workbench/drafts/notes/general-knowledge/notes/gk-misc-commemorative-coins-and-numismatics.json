@@ -1,0 +1,389 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-commemorative-coins-and-numismatics",
+  "title": "Commemorative coins and numismatics",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "013dda2f-724d-4c10-bd03-9bd2b4b8314c",
+    "microtopic_name": "Commemorative coins and numismatics"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Coinage Act, 2011",
+    "Reserve Bank of India, 'Know Your Currency' and Monetary Museum pages",
+    "Security Printing and Minting Corporation of India Ltd",
+    "Press Information Bureau releases"
+  ],
+  "one_line": "Coins are issued by the Government of India under the Coinage Act, 2011 and circulated by the Reserve Bank; commemorative coins mark people and events, and numismatics is the study of coins.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who issues coins and who circulates them?",
+      "answer": "The Government of India mints and issues; the RBI puts them into circulation.",
+      "section_key": "law"
+    },
+    {
+      "key": "mints",
+      "prompt": "Where are the four India Government Mints?",
+      "answer": "Mumbai, Kolkata, Hyderabad and Noida.",
+      "section_key": "law"
+    },
+    {
+      "key": "marks",
+      "prompt": "What are the mint marks?",
+      "answer": "Mumbai: diamond; Hyderabad: star; Noida: dot; Kolkata: no mark.",
+      "section_key": "law"
+    },
+    {
+      "key": "sher",
+      "prompt": "Who introduced the silver rupiya?",
+      "answer": "Sher Shah Suri, at 178 grains.",
+      "section_key": "history"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was India's first commemorative coin?",
+      "answer": "The 1964 coin in memory of Jawaharlal Nehru.",
+      "section_key": "comm"
+    },
+    {
+      "key": "symbol",
+      "prompt": "Who designed the rupee symbol, and when was it adopted?",
+      "answer": "D. Udaya Kumar; 15 July 2010.",
+      "section_key": "law"
+    },
+    {
+      "key": "one",
+      "prompt": "Who signs the one-rupee note?",
+      "answer": "The Finance Secretary; it is issued by the Government, not the RBI.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "Coins today",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Law",
+              "**Coinage Act, 2011**; coins may be issued up to a denomination of **₹1,000**"
+            ],
+            [
+              "Issuer",
+              "**Government of India**; the **RBI** distributes them under section 38 of the RBI Act"
+            ],
+            [
+              "Mints",
+              "**Mumbai, Kolkata, Hyderabad, Noida**; under **SPMCIL** (2006), a Ministry of Finance company"
+            ],
+            [
+              "Mint marks",
+              "Mumbai **diamond**; Hyderabad **star**; Noida **dot**; Kolkata **none**"
+            ],
+            [
+              "In circulation",
+              "50 paise, ₹1, ₹2, ₹5, ₹10 and ₹20"
+            ],
+            [
+              "Legal tender limit",
+              "Coins of ₹1 and above: up to ₹1,000; 50 paise: up to ₹10"
+            ],
+            [
+              "Withdrawn",
+              "Coins of 25 paise and below ceased to be legal tender on **30 June 2011**"
+            ],
+            [
+              "Decimal system",
+              "From **1 April 1957**: 1 rupee = 100 naye paise (earlier 16 annas)"
+            ],
+            [
+              "₹20 coin",
+              "Twelve-sided (dodecagon); announced 2019"
+            ],
+            [
+              "Rupee symbol",
+              "**₹**: Devanagari 'Ra' with the Roman 'R'; D. Udaya Kumar; 2010"
+            ],
+            [
+              "Note presses",
+              "Nashik and Dewas (SPMCIL); Mysuru and Salboni (BRBNMPL, an RBI subsidiary)"
+            ],
+            [
+              "One-rupee note",
+              "Issued by the Ministry of Finance; signed by the Finance Secretary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "comm",
+      "title": "Commemorative coins",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A commemorative coin marks a person, anniversary or event. Circulating commemoratives pass as money; high-denomination ones are collectors' pieces sold by the mints at a premium."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Coin",
+            "Occasion"
+          ],
+          "rows": [
+            [
+              "1964 (₹1 and 50 paise)",
+              "Jawaharlal Nehru: the first commemorative issue"
+            ],
+            [
+              "₹10 bimetallic",
+              "Various themes since 2005"
+            ],
+            [
+              "₹60",
+              "Kolkata Mint's 60 years (2012)"
+            ],
+            [
+              "₹75",
+              "New Parliament building (2023); 75 years of Independence"
+            ],
+            [
+              "₹90",
+              "90 years of the Reserve Bank of India (2024)"
+            ],
+            [
+              "₹100",
+              "Atal Bihari Vajpayee (2018); many birth centenaries"
+            ],
+            [
+              "₹125",
+              "125th birth anniversaries, such as Netaji Subhas Chandra Bose"
+            ],
+            [
+              "₹150",
+              "150th anniversaries: Rabindranath Tagore, Mahatma Gandhi, Income Tax in India"
+            ],
+            [
+              "₹350",
+              "350th Prakash Utsav of Guru Gobind Singh"
+            ],
+            [
+              "₹400",
+              "400th Prakash Purab of Guru Tegh Bahadur"
+            ],
+            [
+              "₹550",
+              "550th Prakash Purab of Guru Nanak Dev"
+            ],
+            [
+              "₹1,000",
+              "1,000 years of the Brihadeeswarar Temple, Thanjavur"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The obverse of Indian coins carries the **Lion Capital** with 'Satyameva Jayate'; the reverse the value and theme."
+            },
+            {
+              "text": "**Sovereign Gold Bonds** and the **Indian Gold Coin** (2015, with the Ashoka Chakra) are separate from circulating coinage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Numismatic history",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Coinage"
+          ],
+          "rows": [
+            [
+              "6th century BCE onwards",
+              "**Punch-marked coins** of silver and copper: the earliest in India"
+            ],
+            [
+              "Indo-Greeks",
+              "First to issue coins with the **ruler's portrait** and name; bilingual legends"
+            ],
+            [
+              "Kushans",
+              "Large issues of **gold coins**; Kanishka's coins show many deities"
+            ],
+            [
+              "Satavahanas",
+              "Lead and potin coins; ship motif"
+            ],
+            [
+              "Guptas",
+              "Finest **gold dinaras**; Samudragupta's lyrist and Ashvamedha types"
+            ],
+            [
+              "Cholas",
+              "Tiger emblem"
+            ],
+            [
+              "Delhi Sultanate",
+              "Iltutmish: silver **tanka** and copper **jital**; Muhammad bin Tughlaq's failed **token currency**"
+            ],
+            [
+              "**Sher Shah Suri**",
+              "Silver **rupiya** (178 grains), copper **dam**, gold mohur"
+            ],
+            [
+              "Mughals",
+              "Akbar's Ilahi coins; Jahangir's zodiac and portrait coins"
+            ],
+            [
+              "Vijayanagara",
+              "Gold varaha (pagoda)"
+            ],
+            [
+              "East India Company",
+              "Uniform coinage from **1835**"
+            ],
+            [
+              "British Crown",
+              "Coins with the monarch's head from 1862"
+            ],
+            [
+              "Republic",
+              "First coins on 15 August 1950; Lion Capital replaces the King"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Numismatics",
+              "definition": "Study or collection of coins, notes and medals."
+            },
+            {
+              "term": "Obverse and reverse",
+              "definition": "'Heads' and 'tails' sides."
+            },
+            {
+              "term": "Legend",
+              "definition": "The inscription."
+            },
+            {
+              "term": "Bullion coin",
+              "definition": "Valued by its metal."
+            },
+            {
+              "term": "Seigniorage",
+              "definition": "Gap between a coin's face value and cost of making it."
+            },
+            {
+              "term": "Debasement",
+              "definition": "Lowering precious-metal content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) A coin has a star below the date: where was it minted? (b) Who issues a ₹10 coin, and who a ₹10 note? (c) Can a shop refuse 25-paise coins? (d) Which ruler's token currency failed? (e) For which occasion was a ₹1,000 coin issued? (f) A coin's face value is ₹5 and it costs ₹3 to make: what is the ₹2 called?",
+          "steps": [
+            "(a) Hyderabad.",
+            "(b) The Government of India; the Reserve Bank of India.",
+            "(c) Yes: they have not been legal tender since 30 June 2011.",
+            "(d) Muhammad bin Tughlaq.",
+            "(e) The millennium of the Brihadeeswarar Temple.",
+            "(f) Seigniorage."
+          ],
+          "answer": "Hyderabad; Government and RBI; yes; Tughlaq; Brihadeeswarar Temple; seigniorage."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coins",
+            "definition": "Issued by the Government under the Coinage Act."
+          },
+          "b": {
+            "term": "Banknotes",
+            "definition": "Issued by the RBI under section 22 of the RBI Act (₹2 and above)."
+          },
+          "difference": "Government liability versus RBI liability.",
+          "test": "The ₹1 note is treated as a coin for this purpose.",
+          "common_error": "Saying the RBI mints coins."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mint",
+            "definition": "Makes coins."
+          },
+          "b": {
+            "term": "Currency press",
+            "definition": "Prints notes."
+          },
+          "difference": "Metal versus paper.",
+          "test": "SPMCIL runs four mints and two presses.",
+          "common_error": "Listing Nashik as a mint."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are commemorative coins legal tender?",
+              "a": "Yes, if issued under the Coinage Act, though high-denomination pieces are sold to collectors and rarely circulate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Coins are issued by the Government of India."
+            },
+            {
+              "angle": "India's mints are at Mumbai, Kolkata, Hyderabad and Noida."
+            },
+            {
+              "angle": "Sher Shah Suri introduced the silver rupiya."
+            },
+            {
+              "angle": "The rupee symbol was designed by D. Udaya Kumar."
+            },
+            {
+              "angle": "The earliest Indian coins are punch-marked coins."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

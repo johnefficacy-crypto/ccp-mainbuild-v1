@@ -1,0 +1,421 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-mineral-resources-and-mining-sites",
+  "title": "Mineral resources and mining sites",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "09e4b8c2-3e2b-4633-8ec1-a58bc6867e0b",
+    "microtopic_name": "Mineral resources and mining sites"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Bureau of Mines, Indian Minerals Yearbook",
+    "NCERT Geography textbooks, Classes X to XII (Contemporary India II; India: People and Economy)",
+    "Ministry of Mines; Ministry of Coal annual reports"
+  ],
+  "one_line": "India's minerals are concentrated in the Chota Nagpur plateau and the peninsular shield: Odisha leads in iron ore and bauxite, Jharkhand in coal reserves, and Rajasthan in zinc, lead and many non-metallic minerals.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "iron",
+      "prompt": "Which State is the leading producer of iron ore?",
+      "answer": "Odisha.",
+      "section_key": "metals"
+    },
+    {
+      "key": "coal",
+      "prompt": "Which is the oldest coalfield in India?",
+      "answer": "Raniganj, in West Bengal; Jharia in Jharkhand is the main source of coking coal.",
+      "section_key": "fuels"
+    },
+    {
+      "key": "gold",
+      "prompt": "Where are India's main gold mines?",
+      "answer": "Hutti in Karnataka; Kolar Gold Fields is closed.",
+      "section_key": "metals"
+    },
+    {
+      "key": "khetri",
+      "prompt": "What is Khetri known for?",
+      "answer": "Copper, in Rajasthan.",
+      "section_key": "metals"
+    },
+    {
+      "key": "digboi",
+      "prompt": "Which is the oldest oilfield in India?",
+      "answer": "Digboi, in Assam.",
+      "section_key": "fuels"
+    },
+    {
+      "key": "mica",
+      "prompt": "Which mineral is Koderma known for?",
+      "answer": "Mica.",
+      "section_key": "metals"
+    },
+    {
+      "key": "lithium",
+      "prompt": "Where were lithium resources reported in 2023?",
+      "answer": "Reasi district, Jammu and Kashmir.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "metals",
+      "title": "Metallic and non-metallic minerals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mineral",
+            "Leading States",
+            "Mines and belts"
+          ],
+          "rows": [
+            [
+              "Iron ore (haematite, magnetite)",
+              "**Odisha**, Chhattisgarh, Karnataka, Jharkhand",
+              "Bailadila (Chhattisgarh); Keonjhar, Mayurbhanj, Barbil (Odisha); Noamundi (Jharkhand); Kudremukh, Ballari (Karnataka)"
+            ],
+            [
+              "Manganese",
+              "Madhya Pradesh, Maharashtra, Odisha",
+              "Balaghat; Nagpur–Bhandara"
+            ],
+            [
+              "Bauxite (aluminium ore)",
+              "**Odisha**",
+              "Koraput, Kalahandi (Panchpatmali); Lohardaga (Jharkhand); Amarkantak"
+            ],
+            [
+              "Copper",
+              "Madhya Pradesh, Rajasthan, Jharkhand",
+              "**Malanjkhand**; **Khetri**; Singhbhum (Ghatsila)"
+            ],
+            [
+              "Gold",
+              "**Karnataka**",
+              "**Hutti**; Kolar (closed 2001); Ramagiri (Andhra Pradesh)"
+            ],
+            [
+              "Zinc and lead",
+              "**Rajasthan**",
+              "Zawar, Rampura Agucha"
+            ],
+            [
+              "Chromite",
+              "**Odisha**",
+              "Sukinda valley"
+            ],
+            [
+              "Mica",
+              "Andhra Pradesh, Rajasthan, Jharkhand",
+              "Nellore; **Koderma**"
+            ],
+            [
+              "Limestone",
+              "Rajasthan, Madhya Pradesh, Andhra Pradesh",
+              "Cement belt"
+            ],
+            [
+              "Diamond",
+              "Madhya Pradesh",
+              "**Panna**"
+            ],
+            [
+              "Uranium",
+              "Jharkhand, Andhra Pradesh",
+              "**Jaduguda**; Tummalapalle"
+            ],
+            [
+              "Thorium (monazite sands)",
+              "Kerala, Tamil Nadu, Odisha",
+              "Beach sands"
+            ],
+            [
+              "Marble, gypsum, rock phosphate",
+              "Rajasthan",
+              "Makrana marble"
+            ],
+            [
+              "Tin",
+              "Chhattisgarh",
+              "Bastar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Chota Nagpur plateau** (Jharkhand, Odisha, West Bengal, Chhattisgarh) is called the 'Ruhr of India' for its minerals."
+        }
+      ]
+    },
+    {
+      "key": "fuels",
+      "title": "Fuel minerals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fuel",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Coal: Gondwana (about 98% of reserves)",
+              "Damodar valley: **Jharia**, Bokaro, Giridih (Jharkhand); **Raniganj** (West Bengal); Korba (Chhattisgarh); Talcher (Odisha); Singrauli (Madhya Pradesh–Uttar Pradesh); Singareni (Telangana)"
+            ],
+            [
+              "Coal: Tertiary",
+              "Assam, Meghalaya, Arunachal Pradesh, Nagaland"
+            ],
+            [
+              "Lignite (brown coal)",
+              "**Neyveli** (Tamil Nadu); Rajasthan, Gujarat"
+            ],
+            [
+              "Petroleum",
+              "**Mumbai High** (offshore, 1974); **Digboi** (1889), Naharkatiya, Moran (Assam); Ankleshwar, Kalol (Gujarat); Barmer (Rajasthan); Krishna–Godavari basin"
+            ],
+            [
+              "Natural gas",
+              "Mumbai High, Bassein, KG basin, Tripura, Jaisalmer"
+            ],
+            [
+              "Refineries",
+              "Jamnagar (largest; Reliance), Digboi (oldest), Mathura, Panipat, Barauni, Kochi, Paradip, Visakhapatnam"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rank of coal",
+            "Carbon content"
+          ],
+          "rows": [
+            [
+              "Anthracite",
+              "Highest; best quality; little in India (Jammu and Kashmir)"
+            ],
+            [
+              "Bituminous",
+              "Most common in India; coking coal for steel"
+            ],
+            [
+              "Lignite",
+              "Low-grade brown coal"
+            ],
+            [
+              "Peat",
+              "Lowest; first stage"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reserves and output",
+              "text": "Jharkhand and Odisha hold the largest coal reserves; Odisha and Chhattisgarh are the largest producers."
+            },
+            {
+              "label": "Steel plants",
+              "text": "Jamshedpur (Tata, 1907), Bhilai, Rourkela, Durgapur, Bokaro, Visakhapatnam, Salem, Bhadravati."
+            },
+            {
+              "label": "Companies",
+              "text": "Coal India (world's largest coal producer), NMDC (iron ore), NALCO (aluminium), Hindustan Copper, Hindustan Zinc, UCIL, ONGC and Oil India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Law and recent developments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Mines and Minerals (Development and Regulation) Act",
+              "1957; auctions since the 2015 amendment; District Mineral Foundation funds"
+            ],
+            [
+              "2023 amendment",
+              "Listed **critical and strategic minerals** for central auction; opened lithium and others to private exploration"
+            ],
+            [
+              "Critical minerals",
+              "Thirty identified in 2023, including lithium, cobalt, nickel, graphite and rare earths"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "Approved in January 2025"
+            ],
+            [
+              "Lithium",
+              "Inferred resources of 5.9 million tonnes reported at **Salal-Haimana, Reasi** (Jammu and Kashmir) in February 2023; also Katghora (Chhattisgarh), Mandya (Karnataka)"
+            ],
+            [
+              "KABIL",
+              "Khanij Bidesh India Ltd: joint venture to source critical minerals abroad"
+            ],
+            [
+              "Minerals Security Partnership",
+              "India joined in 2023"
+            ],
+            [
+              "Offshore Areas Mineral Act",
+              "Amended 2023 to allow auctions of offshore blocks"
+            ],
+            [
+              "Geological Survey of India",
+              "1851; Kolkata"
+            ],
+            [
+              "Indian Bureau of Mines",
+              "Nagpur"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "World",
+            "Leading producer or holder"
+          ],
+          "rows": [
+            [
+              "Coal; rare earths; steel",
+              "China"
+            ],
+            [
+              "Iron ore",
+              "Australia"
+            ],
+            [
+              "Lithium (production)",
+              "Australia; reserves in the Chile–Argentina–Bolivia 'lithium triangle'"
+            ],
+            [
+              "Cobalt",
+              "Democratic Republic of the Congo"
+            ],
+            [
+              "Crude oil",
+              "United States; largest reserves Venezuela"
+            ],
+            [
+              "Gold",
+              "China"
+            ],
+            [
+              "Uranium",
+              "Kazakhstan"
+            ],
+            [
+              "Copper",
+              "Chile"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the place with its mineral and State: (a) Bailadila; (b) Jaduguda; (c) Khetri; (d) Neyveli; (e) Panna; (f) Zawar; (g) Jharia; (h) Sukinda; (i) Hutti.",
+          "steps": [
+            "(a) Iron ore; Chhattisgarh.",
+            "(b) Uranium; Jharkhand.",
+            "(c) Copper; Rajasthan.",
+            "(d) Lignite; Tamil Nadu.",
+            "(e) Diamond; Madhya Pradesh.",
+            "(f) Zinc and lead; Rajasthan.",
+            "(g) Coking coal; Jharkhand.",
+            "(h) Chromite; Odisha.",
+            "(i) Gold; Karnataka."
+          ],
+          "answer": "Iron; uranium; copper; lignite; diamond; zinc; coal; chromite; gold."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ferrous minerals",
+            "definition": "Contain iron: iron ore, manganese, chromite."
+          },
+          "b": {
+            "term": "Non-ferrous minerals",
+            "definition": "No iron: copper, bauxite, lead, zinc, gold."
+          },
+          "difference": "Iron content.",
+          "test": "Bauxite is the ore of aluminium.",
+          "common_error": "Listing bauxite as ferrous."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Metallic minerals",
+            "definition": "Yield metals on refining."
+          },
+          "b": {
+            "term": "Non-metallic minerals",
+            "definition": "Used as they are or for chemicals: mica, limestone, gypsum."
+          },
+          "difference": "Metal versus no metal.",
+          "test": "Coal and petroleum are a third group: fuel minerals.",
+          "common_error": "Calling mica a metal."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why are most Indian minerals in the peninsula?",
+              "a": "Metallic ores occur in the old crystalline rocks of the peninsular shield, and coal in the Gondwana basins of its river valleys. The northern plains are deep alluvium with few minerals; petroleum is found in the sedimentary basins at the margins."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Odisha is the leading producer of iron ore and bauxite."
+            },
+            {
+              "angle": "Jharia is known for coking coal."
+            },
+            {
+              "angle": "Khetri is known for copper."
+            },
+            {
+              "angle": "Digboi is India's oldest oilfield."
+            },
+            {
+              "angle": "Panna is known for diamonds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

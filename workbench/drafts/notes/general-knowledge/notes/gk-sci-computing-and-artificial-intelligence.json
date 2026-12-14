@@ -1,0 +1,416 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-computing-and-artificial-intelligence",
+  "title": "Computing and artificial intelligence",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "9dd02f97-b76e-4e51-95fe-cd68265df28c",
+    "microtopic_name": "Computing and artificial intelligence"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Electronics and Information Technology, IndiaAI Mission",
+    "Reserve Bank of India, FREE-AI Committee Report (August 2025)",
+    "Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "Artificial intelligence is the ability of machines to do tasks that need human intelligence; machine learning, deep learning and large language models are its present forms, and India backs it through the IndiaAI Mission.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coin",
+      "prompt": "Who coined the term 'artificial intelligence'?",
+      "answer": "John McCarthy, at the Dartmouth Conference in 1956.",
+      "section_key": "basics"
+    },
+    {
+      "key": "turing",
+      "prompt": "What is the Turing test?",
+      "answer": "A test, proposed by Alan Turing in 1950, of whether a machine's responses can be told apart from a human's.",
+      "section_key": "basics"
+    },
+    {
+      "key": "ml",
+      "prompt": "How are AI, machine learning and deep learning related?",
+      "answer": "Machine learning is a subset of AI; deep learning is a subset of machine learning using neural networks.",
+      "section_key": "basics"
+    },
+    {
+      "key": "llm",
+      "prompt": "What is a large language model?",
+      "answer": "A neural network trained on very large text data to understand and generate language; the basis of chatbots.",
+      "section_key": "basics"
+    },
+    {
+      "key": "mission",
+      "prompt": "What is the IndiaAI Mission?",
+      "answer": "A national programme approved in March 2024 with an outlay of ₹10,371.92 crore.",
+      "section_key": "india"
+    },
+    {
+      "key": "param",
+      "prompt": "Which mission builds India's supercomputers?",
+      "answer": "The National Supercomputing Mission (2015); its machines are named PARAM.",
+      "section_key": "india"
+    },
+    {
+      "key": "deep",
+      "prompt": "What is a deepfake?",
+      "answer": "Synthetic audio, image or video made with AI to imitate a real person.",
+      "section_key": "risks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Artificial intelligence (AI)",
+              "Machines performing tasks that normally need human intelligence: learning, reasoning, perception, language"
+            ],
+            [
+              "Machine learning (ML)",
+              "Systems **learn patterns from data** without being explicitly programmed"
+            ],
+            [
+              "Deep learning",
+              "ML using **multi-layered neural networks**"
+            ],
+            [
+              "Supervised / unsupervised / reinforcement learning",
+              "Learning from labelled data / finding structure in unlabelled data / learning by reward and penalty"
+            ],
+            [
+              "Natural language processing (NLP)",
+              "Understanding and generating human language"
+            ],
+            [
+              "Computer vision",
+              "Interpreting images and video"
+            ],
+            [
+              "Generative AI",
+              "Creates new text, images, audio or code"
+            ],
+            [
+              "Large language model (LLM)",
+              "A very large neural network trained on text; built on the **transformer** architecture (2017)"
+            ],
+            [
+              "GPT",
+              "Generative Pre-trained Transformer"
+            ],
+            [
+              "Prompt",
+              "The instruction given to a generative model"
+            ],
+            [
+              "Hallucination",
+              "A confident but false output of a model"
+            ],
+            [
+              "Narrow AI / general AI (AGI)",
+              "Good at one task / human-level across tasks (not yet achieved)"
+            ],
+            [
+              "Algorithm",
+              "A step-by-step procedure"
+            ],
+            [
+              "GPU",
+              "Graphics processing unit: the chip that trains AI models"
+            ],
+            [
+              "Quantum computing",
+              "Computing with qubits, using superposition and entanglement"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Alan Turing's paper and the Turing test",
+              "1950"
+            ],
+            [
+              "Term 'artificial intelligence' coined by John McCarthy, Dartmouth",
+              "1956"
+            ],
+            [
+              "ELIZA, an early chatbot",
+              "1966"
+            ],
+            [
+              "IBM Deep Blue defeats chess champion Garry Kasparov",
+              "1997"
+            ],
+            [
+              "IBM Watson wins the quiz show Jeopardy!",
+              "2011"
+            ],
+            [
+              "Google DeepMind's AlphaGo defeats Lee Sedol at Go",
+              "2016"
+            ],
+            [
+              "ChatGPT released by OpenAI",
+              "November 2022"
+            ],
+            [
+              "Nobel Prize in Physics to John Hopfield and Geoffrey Hinton for neural networks; in Chemistry to Demis Hassabis, John Jumper (AlphaFold) and David Baker",
+              "2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "players",
+      "title": "Models and makers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model or product",
+            "Developer"
+          ],
+          "rows": [
+            [
+              "ChatGPT, GPT series, DALL·E, Sora",
+              "OpenAI"
+            ],
+            [
+              "Gemini (earlier Bard)",
+              "Google"
+            ],
+            [
+              "Claude",
+              "Anthropic"
+            ],
+            [
+              "Copilot",
+              "Microsoft"
+            ],
+            [
+              "Llama",
+              "Meta"
+            ],
+            [
+              "Grok",
+              "xAI"
+            ],
+            [
+              "DeepSeek",
+              "DeepSeek (China)"
+            ],
+            [
+              "Watson",
+              "IBM"
+            ],
+            [
+              "Siri / Alexa",
+              "Apple / Amazon"
+            ],
+            [
+              "Krutrim, Sarvam, BharatGen",
+              "Indian initiatives"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**IndiaAI Mission**",
+              "Approved by the Cabinet in **March 2024**; outlay **₹10,371.92 crore**; pillars include compute capacity, an innovation centre, a datasets platform (AIKosh), application development, FutureSkills, start-up financing, and safe and trusted AI"
+            ],
+            [
+              "National Supercomputing Mission",
+              "2015; MeitY and DST; implemented by **C-DAC** and IISc; **PARAM** series; **AIRAWAT** is the AI supercomputer at C-DAC, Pune"
+            ],
+            [
+              "Bhashini",
+              "AI-based translation across Indian languages"
+            ],
+            [
+              "National Quantum Mission",
+              "Approved 2023; ₹6,003.65 crore"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021; fabrication and assembly units"
+            ],
+            [
+              "Global Partnership on AI (GPAI)",
+              "India was lead chair in 2024; hosted the summit in New Delhi in December 2023"
+            ],
+            [
+              "AI summits",
+              "Bletchley Park (UK, 2023), Seoul (2024), Paris AI Action Summit (February 2025, co-chaired by India), and the AI Impact Summit in New Delhi (February 2026)"
+            ],
+            [
+              "RBI",
+              "**FREE-AI** committee (Framework for Responsible and Ethical Enablement of AI) reported in August 2025 with seven guiding 'sutras'; **MuleHunter.AI** of the Reserve Bank Innovation Hub detects mule accounts"
+            ],
+            [
+              "NITI Aayog",
+              "National Strategy for AI, 'AI for All' (2018)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "indiaai-outlay",
+              "claim": "Approved outlay of the IndiaAI Mission",
+              "value": "₹10,371.92 crore over five years (Cabinet approval, March 2024)",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2029-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Uses and risks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Uses",
+            "Risks"
+          ],
+          "rows": [
+            [
+              "Credit scoring, fraud detection, chatbots in banking",
+              "**Bias** from skewed training data"
+            ],
+            [
+              "Crop advisory, pest and yield prediction",
+              "**Deepfakes** and misinformation"
+            ],
+            [
+              "Medical imaging, drug discovery",
+              "Privacy and data protection"
+            ],
+            [
+              "Translation, speech recognition",
+              "Hallucinations; lack of explainability ('black box')"
+            ],
+            [
+              "Autonomous vehicles, robotics",
+              "Job displacement; concentration of computing power; energy use"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) a system that learns to flag suspicious transactions from past labelled fraud cases; (b) a program that writes a loan sanction letter from a short instruction; (c) a model that groups customers by behaviour without any labels; (d) a video showing a bank chairman promoting a scheme he never endorsed; (e) a chatbot citing a circular that does not exist.",
+          "steps": [
+            "(a) Supervised machine learning.",
+            "(b) Generative AI using a large language model.",
+            "(c) Unsupervised learning (clustering).",
+            "(d) Deepfake.",
+            "(e) Hallucination."
+          ],
+          "answer": "Supervised learning; generative AI; unsupervised learning; deepfake; hallucination."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Artificial intelligence",
+            "definition": "The broad field."
+          },
+          "b": {
+            "term": "Machine learning",
+            "definition": "The data-driven approach within it."
+          },
+          "difference": "Field versus method.",
+          "test": "All machine learning is AI; not all AI is machine learning.",
+          "common_error": "Using the terms interchangeably."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Generative AI",
+            "definition": "Produces new content."
+          },
+          "b": {
+            "term": "Predictive (discriminative) AI",
+            "definition": "Classifies or forecasts from existing data."
+          },
+          "difference": "Create versus predict.",
+          "test": "A chatbot versus a credit-scoring model.",
+          "common_error": "Calling every AI system generative."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a chatbot's answer always reliable?",
+              "a": "No. Language models predict plausible text and can state falsehoods fluently. Outputs on facts, law or figures need checking against primary sources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The term artificial intelligence was coined by John McCarthy."
+            },
+            {
+              "angle": "The Turing test was proposed by Alan Turing."
+            },
+            {
+              "angle": "ChatGPT was developed by OpenAI."
+            },
+            {
+              "angle": "PARAM is India's supercomputer series, built by C-DAC."
+            },
+            {
+              "angle": "The IndiaAI Mission was approved in 2024."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

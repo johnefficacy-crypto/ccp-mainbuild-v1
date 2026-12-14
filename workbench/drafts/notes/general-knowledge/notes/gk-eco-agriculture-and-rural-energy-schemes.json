@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-agriculture-and-rural-energy-schemes",
+  "title": "Agriculture and rural energy schemes",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "8f704fc7-27d2-45f4-aa1d-80c9e028efe3",
+    "microtopic_name": "Agriculture and rural energy schemes"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Press Information Bureau releases of the concerned Ministries",
+    "Economic Survey and Union Budget documents, Ministry of Finance",
+    "Ministry of Agriculture and Farmers Welfare, scheme guidelines",
+    "Ministry of New and Renewable Energy; Ministry of Petroleum and Natural Gas"
+  ],
+  "one_line": "Farm schemes cover income support (PM-KISAN), insurance (PMFBY), credit (Kisan Credit Card), irrigation (PMKSY) and markets (e-NAM); rural energy schemes cover LPG (Ujjwala), electrification (Saubhagya) and solar pumps (PM-KUSUM).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "kisan",
+      "prompt": "How much does PM-KISAN pay, and how?",
+      "answer": "₹6,000 a year in three instalments of ₹2,000, by direct benefit transfer to landholding farmer families.",
+      "section_key": "farm"
+    },
+    {
+      "key": "pmfby",
+      "prompt": "What premium do farmers pay under PMFBY?",
+      "answer": "2% for kharif, 1.5% for rabi and 5% for commercial and horticultural crops.",
+      "section_key": "farm"
+    },
+    {
+      "key": "kcc",
+      "prompt": "When was the Kisan Credit Card introduced?",
+      "answer": "1998, on the recommendation of the R.V. Gupta Committee; designed by NABARD.",
+      "section_key": "farm"
+    },
+    {
+      "key": "kusum",
+      "prompt": "What does PM-KUSUM provide?",
+      "answer": "Solar pumps, solarisation of grid pumps and small solar plants on farmers' land; launched 2019.",
+      "section_key": "energy"
+    },
+    {
+      "key": "ujjwala",
+      "prompt": "What is Ujjwala?",
+      "answer": "Free LPG connections to women of poor households; launched 1 May 2016 at Ballia.",
+      "section_key": "energy"
+    },
+    {
+      "key": "pmksy",
+      "prompt": "What are the slogans of PMKSY?",
+      "answer": "'Har Khet Ko Pani' and 'Per Drop More Crop'.",
+      "section_key": "farm"
+    },
+    {
+      "key": "surya",
+      "prompt": "What does PM Surya Ghar offer?",
+      "answer": "Subsidised rooftop solar for one crore households, with up to 300 units of free electricity a month.",
+      "section_key": "energy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "farm",
+      "title": "Agriculture schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "**PM-KISAN**",
+              "2019",
+              "₹6,000 a year to landholding farmer families; central sector scheme; fully funded by the Centre"
+            ],
+            [
+              "**PM Fasal Bima Yojana**",
+              "2016",
+              "Crop insurance; farmer's premium 2% (kharif), 1.5% (rabi), 5% (commercial/horticulture); balance shared by Centre and State"
+            ],
+            [
+              "**Kisan Credit Card**",
+              "1998",
+              "Short-term credit; extended to animal husbandry and fisheries in 2019"
+            ],
+            [
+              "Modified Interest Subvention Scheme",
+              "—",
+              "Crop loans at 7%; a further 3% off for prompt repayment: effective 4%"
+            ],
+            [
+              "**PM Krishi Sinchayee Yojana**",
+              "2015",
+              "Irrigation; micro-irrigation; watershed"
+            ],
+            [
+              "Soil Health Card",
+              "2015",
+              "Nutrient status and fertiliser advice for each holding"
+            ],
+            [
+              "**e-NAM**",
+              "2016",
+              "Online trading across mandis; run by SFAC"
+            ],
+            [
+              "PM-AASHA",
+              "2018",
+              "Price support, price deficiency payment and private procurement for pulses, oilseeds, copra"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "₹1 lakh crore of loans for post-harvest infrastructure, with 3% interest subvention"
+            ],
+            [
+              "10,000 FPOs scheme",
+              "2020",
+              "Formation and promotion of farmer producer organisations"
+            ],
+            [
+              "PM Kisan Maan-Dhan",
+              "2019",
+              "Pension of ₹3,000 a month after 60 for small and marginal farmers"
+            ],
+            [
+              "Paramparagat Krishi Vikas Yojana; National Mission on Natural Farming",
+              "2015; 2024",
+              "Organic clusters; chemical-free farming"
+            ],
+            [
+              "Rashtriya Gokul Mission; PM Matsya Sampada Yojana",
+              "2014; 2020",
+              "Indigenous cattle breeds; fisheries"
+            ],
+            [
+              "Namo Drone Didi",
+              "2023",
+              "Drones to women's self-help groups for farm services"
+            ],
+            [
+              "PM Dhan-Dhaanya Krishi Yojana",
+              "2025",
+              "Convergence programme for 100 low-productivity districts"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kcc-limits",
+              "claim": "Kisan Credit Card credit limits",
+              "value": "Up to ₹5 lakh under interest subvention (Budget 2025–26); collateral-free farm loans up to ₹2 lakh (RBI, 2025)",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Union Budget 2025–26; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "title": "Rural energy schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Deendayal Upadhyaya Gram Jyoti Yojana",
+              "2014–15",
+              "Village electrification; separate feeders for farms"
+            ],
+            [
+              "**Saubhagya**",
+              "2017",
+              "Electricity connection to every willing household"
+            ],
+            [
+              "**PM Ujjwala Yojana**",
+              "2016",
+              "Deposit-free LPG connections in the name of women; Ujjwala 2.0 in 2021"
+            ],
+            [
+              "UJALA",
+              "2015",
+              "LED bulbs at low cost; run by EESL"
+            ],
+            [
+              "**PM-KUSUM**",
+              "2019",
+              "Component A: small solar plants; B: standalone solar pumps; C: solarisation of grid-connected pumps"
+            ],
+            [
+              "**PM Surya Ghar: Muft Bijli Yojana**",
+              "2024",
+              "Rooftop solar for one crore homes; outlay ₹75,021 crore"
+            ],
+            [
+              "GOBARdhan",
+              "2018",
+              "Cattle dung and farm waste to biogas and bio-CNG"
+            ],
+            [
+              "SATAT",
+              "2018",
+              "Compressed biogas plants; oil companies buy the gas"
+            ],
+            [
+              "Revamped Distribution Sector Scheme",
+              "2021",
+              "Smart meters; lower distribution losses"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "CACP",
+              "Recommends minimum support prices"
+            ],
+            [
+              "Food Corporation of India",
+              "Procurement and buffer stocks"
+            ],
+            [
+              "NAFED",
+              "Procurement of pulses and oilseeds"
+            ],
+            [
+              "NABARD",
+              "Refinance; Rural Infrastructure Development Fund"
+            ],
+            [
+              "SFAC",
+              "Promotes FPOs; implements e-NAM"
+            ],
+            [
+              "Krishi Vigyan Kendras",
+              "ICAR's district farm science centres"
+            ],
+            [
+              "EESL; REC; PFC",
+              "Energy efficiency services; rural electrification and power finance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farmer insures a kharif paddy crop for a sum insured of ₹60,000 and a rabi wheat crop for ₹50,000 under PMFBY. He holds a Kisan Credit Card loan of ₹2,00,000 and repays on time. He also receives PM-KISAN. Compute his insurance premium, his effective interest for a year and his income support.",
+          "steps": [
+            "Kharif premium: 2% × 60,000 = ₹1,200.",
+            "Rabi premium: 1.5% × 50,000 = ₹750. Total ₹1,950.",
+            "Interest: 7% less 3% prompt-repayment incentive = 4% × 2,00,000 = ₹8,000.",
+            "PM-KISAN: ₹6,000 in three instalments."
+          ],
+          "answer": "Premium ₹1,950; interest ₹8,000; income support ₹6,000."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM-KISAN",
+            "definition": "Unconditional income support of ₹6,000 a year."
+          },
+          "b": {
+            "term": "PMFBY",
+            "definition": "Insurance payout only when the crop is damaged."
+          },
+          "difference": "Income support versus risk cover.",
+          "test": "One is a transfer; the other needs a premium.",
+          "common_error": "Saying PM-KISAN pays ₹6,000 a month."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Saubhagya",
+            "definition": "Connects households to electricity."
+          },
+          "b": {
+            "term": "DDUGJY",
+            "definition": "Builds village electricity infrastructure and separates feeders."
+          },
+          "difference": "Last-mile connection versus network.",
+          "test": "Both are now folded into later distribution schemes.",
+          "common_error": "Treating the two as one scheme."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is PMFBY compulsory for farmers with crop loans?",
+              "a": "Not since kharif 2020. Enrolment was made voluntary for all farmers, including borrowers, who may opt out by informing the bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PM-KISAN gives ₹6,000 a year in three instalments."
+            },
+            {
+              "angle": "PMFBY premium: 2% kharif, 1.5% rabi, 5% commercial crops."
+            },
+            {
+              "angle": "Kisan Credit Card was introduced in 1998."
+            },
+            {
+              "angle": "PM-KUSUM promotes solar pumps."
+            },
+            {
+              "angle": "Ujjwala provides LPG connections to poor women."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

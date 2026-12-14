@@ -1,0 +1,442 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-ir-international-organisations-and-groupings",
+  "title": "International organisations and groupings",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "1577d5f6-5f70-4394-8d24-c1c44d680124",
+    "microtopic_id": "75f89786-112e-4d19-ace5-a941f8fe577b",
+    "microtopic_name": "International organisations and groupings"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations, official website and Charter",
+    "Ministry of External Affairs, briefs on multilateral organisations and annual report",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "The United Nations, founded on 24 October 1945, has six principal organs and many agencies; groupings such as the G20, BRICS, SCO, ASEAN and SAARC are asked by members and headquarters.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "un",
+      "prompt": "When was the UN founded, and how many members has it?",
+      "answer": "24 October 1945; 193 member States.",
+      "section_key": "un"
+    },
+    {
+      "key": "p5",
+      "prompt": "Name the five permanent members of the Security Council.",
+      "answer": "United States, United Kingdom, France, Russia and China.",
+      "section_key": "un"
+    },
+    {
+      "key": "icj",
+      "prompt": "Where is the International Court of Justice?",
+      "answer": "The Hague, Netherlands; 15 judges with nine-year terms.",
+      "section_key": "un"
+    },
+    {
+      "key": "brics",
+      "prompt": "Who are the members of BRICS?",
+      "answer": "Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, UAE, Saudi Arabia and Indonesia.",
+      "section_key": "groups"
+    },
+    {
+      "key": "saarc",
+      "prompt": "Where is the SAARC secretariat, and how many members are there?",
+      "answer": "Kathmandu; eight.",
+      "section_key": "groups"
+    },
+    {
+      "key": "g20",
+      "prompt": "Which body joined the G20 as a permanent member in 2023?",
+      "answer": "The African Union.",
+      "section_key": "groups"
+    },
+    {
+      "key": "wto",
+      "prompt": "Where is the WTO headquartered, and when was it set up?",
+      "answer": "Geneva; 1 January 1995, succeeding GATT.",
+      "section_key": "agencies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "un",
+      "title": "The United Nations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principal organ",
+            "Seat",
+            "Note"
+          ],
+          "rows": [
+            [
+              "General Assembly",
+              "New York",
+              "All 193 members; one vote each"
+            ],
+            [
+              "Security Council",
+              "New York",
+              "15 members: **five permanent with veto**, ten elected for two years"
+            ],
+            [
+              "Economic and Social Council",
+              "New York",
+              "54 members"
+            ],
+            [
+              "Trusteeship Council",
+              "New York",
+              "Suspended since 1994"
+            ],
+            [
+              "International Court of Justice",
+              "**The Hague**",
+              "15 judges; nine-year terms"
+            ],
+            [
+              "Secretariat",
+              "New York",
+              "Headed by the Secretary-General; five-year term"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Charter signed at **San Francisco** on 26 June 1945; in force **24 October 1945** (UN Day)."
+            },
+            {
+              "text": "Six official languages: Arabic, Chinese, English, French, Russian, Spanish."
+            },
+            {
+              "text": "India is a founding member and has served eight terms as a non-permanent member of the Security Council; with Japan, Germany and Brazil it forms the **G4** seeking permanent seats."
+            },
+            {
+              "text": "Latest member: South Sudan (2011). Observers: the Holy See and Palestine."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "un-sg",
+              "claim": "UN Secretary-General",
+              "value": "António Guterres (Portugal), ninth Secretary-General; second term ends 31 December 2026",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-01",
+              "institution": "United Nations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "Agencies and other world bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Headquarters",
+            "Founded"
+          ],
+          "rows": [
+            [
+              "WHO; ILO; WMO; WIPO; ITU; UNHCR; UNCTAD",
+              "Geneva",
+              "ILO 1919; WHO 1948"
+            ],
+            [
+              "**WTO**",
+              "Geneva",
+              "1995; not a UN agency"
+            ],
+            [
+              "UNESCO; OECD; FATF; IEA",
+              "Paris",
+              "UNESCO 1945; FATF 1989"
+            ],
+            [
+              "FAO; IFAD; WFP",
+              "Rome",
+              "FAO 1945"
+            ],
+            [
+              "IMF; World Bank",
+              "Washington, DC",
+              "1944"
+            ],
+            [
+              "UNICEF; UNDP; UN Women",
+              "New York",
+              "UNICEF 1946"
+            ],
+            [
+              "UNEP; UN-Habitat",
+              "Nairobi",
+              "UNEP 1972"
+            ],
+            [
+              "IAEA; UNIDO; OPEC",
+              "Vienna",
+              "IAEA 1957; OPEC 1960"
+            ],
+            [
+              "IMO",
+              "London",
+              "—"
+            ],
+            [
+              "ICAO",
+              "Montreal",
+              "—"
+            ],
+            [
+              "UPU",
+              "Bern",
+              "1874"
+            ],
+            [
+              "Interpol",
+              "Lyon",
+              "1923"
+            ],
+            [
+              "International Criminal Court; OPCW",
+              "The Hague",
+              "India is not a party to the ICC"
+            ],
+            [
+              "Red Cross (ICRC)",
+              "Geneva",
+              "1863"
+            ],
+            [
+              "World Economic Forum",
+              "Cologny, Geneva",
+              "Meets at Davos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "groups",
+      "title": "Groupings",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Founded",
+            "Seat",
+            "Members"
+          ],
+          "rows": [
+            [
+              "**G20**",
+              "1999; leaders' summits from 2008",
+              "No secretariat",
+              "19 countries, the European Union and the African Union"
+            ],
+            [
+              "G7",
+              "1975",
+              "—",
+              "United States, United Kingdom, France, Germany, Italy, Japan, Canada"
+            ],
+            [
+              "**BRICS**",
+              "2006; first summit 2009",
+              "—",
+              "Eleven; South Africa joined in 2010; expansion in 2024–25"
+            ],
+            [
+              "**SCO**",
+              "2001",
+              "Beijing",
+              "China, Russia, India, Pakistan, Iran, Belarus and four Central Asian republics"
+            ],
+            [
+              "**SAARC**",
+              "1985, Dhaka",
+              "Kathmandu",
+              "India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan"
+            ],
+            [
+              "**BIMSTEC**",
+              "1997",
+              "Dhaka",
+              "Bangladesh, Bhutan, India, Nepal, Sri Lanka, Myanmar, Thailand"
+            ],
+            [
+              "**ASEAN**",
+              "1967, Bangkok Declaration",
+              "Jakarta",
+              "Ten founding and later members, with Timor-Leste admitted in 2025"
+            ],
+            [
+              "European Union",
+              "Maastricht Treaty, 1993",
+              "Brussels",
+              "27, after the United Kingdom left in 2020"
+            ],
+            [
+              "NATO",
+              "1949",
+              "Brussels",
+              "32; Finland (2023) and Sweden (2024) the latest"
+            ],
+            [
+              "Commonwealth",
+              "1931; 1949",
+              "London",
+              "56"
+            ],
+            [
+              "Quad",
+              "2007; revived 2017",
+              "—",
+              "India, United States, Japan, Australia"
+            ],
+            [
+              "IORA",
+              "1997",
+              "Mauritius",
+              "Indian Ocean rim States"
+            ],
+            [
+              "African Union; Arab League; OIC; GCC",
+              "—",
+              "Addis Ababa; Cairo; Jeddah; Riyadh",
+              "—"
+            ],
+            [
+              "Non-Aligned Movement",
+              "1961, Belgrade",
+              "—",
+              "120"
+            ],
+            [
+              "India-led bodies",
+              "—",
+              "ISA (Gurugram), CDRI (New Delhi), International Big Cat Alliance, Global Biofuels Alliance",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India is not a member of",
+              "text": "APEC, the Nuclear Suppliers Group, OECD, RCEP, the ICC, OPEC."
+            },
+            {
+              "label": "India joined",
+              "text": "MTCR (2016), Wassenaar Arrangement (2017), Australia Group (2018), SCO (2017)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match headquarters: (a) FAO; (b) UNEP; (c) IAEA; (d) IMO; (e) ICJ; (f) ASEAN; (g) BIMSTEC; (h) SCO. Then say which of these India belongs to: APEC, SCO, BIMSTEC, NSG, IORA.",
+          "steps": [
+            "(a) Rome.",
+            "(b) Nairobi.",
+            "(c) Vienna.",
+            "(d) London.",
+            "(e) The Hague.",
+            "(f) Jakarta.",
+            "(g) Dhaka.",
+            "(h) Beijing.",
+            "Member of SCO, BIMSTEC and IORA; not of APEC or the NSG."
+          ],
+          "answer": "Rome; Nairobi; Vienna; London; The Hague; Jakarta; Dhaka; Beijing."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SAARC",
+            "definition": "South Asia; includes Pakistan and Afghanistan; Kathmandu."
+          },
+          "b": {
+            "term": "BIMSTEC",
+            "definition": "Bay of Bengal; includes Myanmar and Thailand, not Pakistan; Dhaka."
+          },
+          "difference": "Five countries are common to both.",
+          "test": "SAARC summits have stalled since 2014.",
+          "common_error": "Placing the BIMSTEC secretariat in Kathmandu."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ICJ",
+            "definition": "Disputes between States; UN organ."
+          },
+          "b": {
+            "term": "ICC",
+            "definition": "Tries individuals for genocide and war crimes; Rome Statute, 1998; not a UN organ."
+          },
+          "difference": "States versus individuals.",
+          "test": "Both sit in The Hague.",
+          "common_error": "Saying India is a party to the ICC."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the WTO part of the United Nations?",
+              "a": "No. It is an independent body that cooperates with the UN. The same is true of Interpol and the International Criminal Court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The UN was founded on 24 October 1945."
+            },
+            {
+              "angle": "The International Court of Justice sits at The Hague."
+            },
+            {
+              "angle": "The SAARC secretariat is in Kathmandu."
+            },
+            {
+              "angle": "The WTO is headquartered in Geneva."
+            },
+            {
+              "angle": "The African Union joined the G20 in 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

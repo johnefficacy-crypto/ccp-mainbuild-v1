@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-urban-development-and-governance-missions",
+  "title": "Urban development and governance missions",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "6b0ea750-f099-45b4-a632-5876b21840a0",
+    "microtopic_name": "Urban development and governance missions"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Housing and Urban Affairs, mission guidelines",
+    "Press Information Bureau releases of the concerned Ministries",
+    "Constitution (Seventy-fourth Amendment) Act, 1992",
+    "Economic Survey and Union Budget documents, Ministry of Finance"
+  ],
+  "one_line": "Urban missions launched in 2014–15 cover sanitation (Swachh Bharat–Urban), 100 Smart Cities, water and sewerage (AMRUT) and housing (PMAY-Urban); urban local bodies draw their status from the 74th Constitutional Amendment.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "trio",
+      "prompt": "Which three urban missions were launched on 25 June 2015?",
+      "answer": "Smart Cities Mission, AMRUT and PMAY-Urban.",
+      "section_key": "missions"
+    },
+    {
+      "key": "smart",
+      "prompt": "How many cities did the Smart Cities Mission cover?",
+      "answer": "100.",
+      "section_key": "missions"
+    },
+    {
+      "key": "amrut",
+      "prompt": "What does AMRUT stand for, and what does it fund?",
+      "answer": "Atal Mission for Rejuvenation and Urban Transformation; water supply, sewerage, drainage, green spaces.",
+      "section_key": "missions"
+    },
+    {
+      "key": "svanidhi",
+      "prompt": "What is PM SVANidhi?",
+      "answer": "Collateral-free working capital loans to street vendors; launched 1 June 2020.",
+      "section_key": "missions"
+    },
+    {
+      "key": "amend",
+      "prompt": "Which amendment gave constitutional status to municipalities?",
+      "answer": "The 74th Amendment, 1992: Part IXA and the Twelfth Schedule with 18 subjects.",
+      "section_key": "governance"
+    },
+    {
+      "key": "sbm",
+      "prompt": "When was Swachh Bharat Mission launched?",
+      "answer": "2 October 2014.",
+      "section_key": "missions"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the three types of municipality in the Constitution.",
+      "answer": "Nagar Panchayat, Municipal Council and Municipal Corporation.",
+      "section_key": "governance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "missions",
+      "title": "Missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Launched",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "**Swachh Bharat Mission–Urban**",
+              "2 October 2014",
+              "Open-defecation-free cities; solid waste management. **SBM-U 2.0** (2021): garbage-free cities"
+            ],
+            [
+              "**Smart Cities Mission**",
+              "25 June 2015",
+              "100 cities; area-based and pan-city projects through special purpose vehicles; integrated command and control centres; closed in March 2025"
+            ],
+            [
+              "**AMRUT**",
+              "25 June 2015",
+              "500 cities; water, sewerage, drainage, parks. **AMRUT 2.0** (1 October 2021): water-secure cities; all statutory towns"
+            ],
+            [
+              "**PMAY-Urban**",
+              "25 June 2015",
+              "'Housing for All'; verticals: in-situ slum redevelopment, credit-linked subsidy, affordable housing in partnership, beneficiary-led construction. **PMAY-U 2.0** (2024): one crore more houses"
+            ],
+            [
+              "DAY-NULM",
+              "2013",
+              "Urban livelihoods, shelters, self-help groups"
+            ],
+            [
+              "**PM SVANidhi**",
+              "1 June 2020",
+              "Loans to street vendors in three rising tranches; interest subsidy of 7%; rewards for digital payments"
+            ],
+            [
+              "HRIDAY",
+              "2015",
+              "Twelve heritage cities"
+            ],
+            [
+              "PM-eBus Sewa",
+              "2023",
+              "10,000 electric buses on a PPP model"
+            ],
+            [
+              "Metro Rail Policy",
+              "2017",
+              "Rules for central support to metro projects"
+            ],
+            [
+              "Namo Bharat (RRTS)",
+              "2023",
+              "Regional rapid transit: Delhi–Meerut; run by NCRTC"
+            ],
+            [
+              "Urban Challenge Fund",
+              "Budget 2025–26",
+              "₹1 lakh crore for cities as growth hubs and redevelopment"
+            ],
+            [
+              "JNNURM",
+              "2005",
+              "Predecessor mission"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Swachh Survekshan",
+              "text": "Annual cleanliness survey of cities since 2016; Indore has topped it repeatedly."
+            },
+            {
+              "label": "Housing reforms",
+              "text": "Real Estate (Regulation and Development) Act, 2016; Model Tenancy Act, 2021; affordable rental housing complexes."
+            },
+            {
+              "label": "Ministry",
+              "text": "Housing and Urban Affairs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Urban governance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision of the 74th Amendment",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Part IXA",
+              "Articles 243P to 243ZG"
+            ],
+            [
+              "Twelfth Schedule",
+              "**18 functions**: urban planning, water supply, public health, slum improvement, roads, fire services and others"
+            ],
+            [
+              "Three types of municipality",
+              "**Nagar Panchayat** (area in transition), **Municipal Council** (smaller urban area), **Municipal Corporation** (larger urban area)"
+            ],
+            [
+              "Term",
+              "Five years; elections within six months of dissolution"
+            ],
+            [
+              "Reservation",
+              "Seats for Scheduled Castes and Tribes by population; not less than **one-third for women**"
+            ],
+            [
+              "State Election Commission; State Finance Commission",
+              "Conduct elections; recommend sharing of revenues every five years"
+            ],
+            [
+              "Ward Committees",
+              "In municipalities with population of three lakh or more"
+            ],
+            [
+              "District and Metropolitan Planning Committees",
+              "Articles 243ZD and 243ZE"
+            ],
+            [
+              "In force",
+              "1 June 1993"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other urban body",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "Cantonment Board",
+              "Under the Ministry of Defence; Cantonments Act, 2006"
+            ],
+            [
+              "Notified Area Committee; Town Area Committee",
+              "For fast-developing or small towns"
+            ],
+            [
+              "Development authority",
+              "Planning body such as DDA"
+            ],
+            [
+              "Mayor; Municipal Commissioner",
+              "Political head; chief executive of a corporation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Urbanisation",
+              "text": "31.16% of India's population was urban in Census 2011; a town needs 5,000 people, 75% of male main workers outside agriculture, and density of 400 per km²."
+            },
+            {
+              "label": "Finance",
+              "text": "Property tax, user charges, grants, Finance Commission devolution, municipal bonds (first by Ahmedabad, 1998)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) a vegetable vendor needs a small working-capital loan; (b) a city wants piped water for every household; (c) a slum family wants a pucca house built on its own plot; (d) a city wants a command centre for traffic and services; (e) a town of 1.5 lakh needs its governing body classified; (f) a city wants scientific processing of legacy dumpsites.",
+          "steps": [
+            "(a) PM SVANidhi.",
+            "(b) AMRUT 2.0.",
+            "(c) PMAY-U, beneficiary-led construction.",
+            "(d) Smart Cities Mission.",
+            "(e) Municipal Council.",
+            "(f) Swachh Bharat Mission–Urban 2.0."
+          ],
+          "answer": "SVANidhi; AMRUT; PMAY-U; Smart Cities; Municipal Council; SBM-U 2.0."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "73rd Amendment",
+            "definition": "Panchayats; Part IX; Eleventh Schedule with 29 subjects."
+          },
+          "b": {
+            "term": "74th Amendment",
+            "definition": "Municipalities; Part IXA; Twelfth Schedule with 18 subjects."
+          },
+          "difference": "Rural versus urban local bodies.",
+          "test": "Both date from 1992 and took effect in 1993.",
+          "common_error": "Giving 29 subjects to the Twelfth Schedule."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "AMRUT",
+            "definition": "Basic services for all households in cities."
+          },
+          "b": {
+            "term": "Smart Cities Mission",
+            "definition": "Technology-led and area-based development in 100 selected cities."
+          },
+          "difference": "Universal basics versus selected showcases.",
+          "test": "Many cities were under both.",
+          "common_error": "Saying AMRUT covered only 100 cities."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is urban development a Central or State subject?",
+              "a": "Local government is in the State List, so municipalities are created by State laws. Central missions work by funding States and cities that adopt their guidelines and reforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Smart Cities Mission covered 100 cities."
+            },
+            {
+              "angle": "AMRUT, Smart Cities and PMAY-U were launched on 25 June 2015."
+            },
+            {
+              "angle": "PM SVANidhi is for street vendors."
+            },
+            {
+              "angle": "The 74th Amendment deals with municipalities."
+            },
+            {
+              "angle": "The Twelfth Schedule lists 18 functions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

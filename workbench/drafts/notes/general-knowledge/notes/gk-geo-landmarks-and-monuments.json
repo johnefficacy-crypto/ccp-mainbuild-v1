@@ -1,0 +1,502 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-landmarks-and-monuments",
+  "title": "Landmarks and monuments",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "8ac1aa30-49ea-459c-871b-685f98a31fc9",
+    "microtopic_name": "Landmarks and monuments"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Archaeological Survey of India, monument pages",
+    "NCERT History textbooks (Our Pasts; Themes in Indian History)",
+    "UNESCO World Heritage Centre"
+  ],
+  "one_line": "Questions on landmarks ask where a monument stands, who built it and why: the Taj Mahal by Shah Jahan at Agra, the Qutb Minar begun by Aibak in Delhi.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "taj",
+      "prompt": "Who built the Taj Mahal, and where?",
+      "answer": "Shah Jahan, at Agra on the Yamuna, in memory of Mumtaz Mahal.",
+      "section_key": "india"
+    },
+    {
+      "key": "qutb",
+      "prompt": "Who began and who completed the Qutb Minar?",
+      "answer": "Qutb-ud-din Aibak began it; Iltutmish completed it.",
+      "section_key": "india"
+    },
+    {
+      "key": "unity",
+      "prompt": "Which is the tallest statue in the world?",
+      "answer": "The Statue of Unity (182 m) of Sardar Patel at Kevadia (Ekta Nagar), Gujarat.",
+      "section_key": "india"
+    },
+    {
+      "key": "gateway",
+      "prompt": "Why was the Gateway of India built?",
+      "answer": "To commemorate the visit of King George V and Queen Mary to Bombay in 1911.",
+      "section_key": "india"
+    },
+    {
+      "key": "konark",
+      "prompt": "Who built the Sun Temple at Konark?",
+      "answer": "Narasimhadeva I of the Eastern Ganga dynasty, in the 13th century.",
+      "section_key": "india"
+    },
+    {
+      "key": "liberty",
+      "prompt": "Which country gifted the Statue of Liberty to the United States?",
+      "answer": "France, in 1886.",
+      "section_key": "world"
+    },
+    {
+      "key": "seven",
+      "prompt": "Which Indian monument is among the New Seven Wonders of the World?",
+      "answer": "The Taj Mahal (2007 list).",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "india",
+      "title": "Monuments of India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Monument",
+            "Place",
+            "Built by or note"
+          ],
+          "rows": [
+            [
+              "Taj Mahal",
+              "Agra",
+              "Shah Jahan; white marble; architect Ustad Ahmad Lahori"
+            ],
+            [
+              "Red Fort; Jama Masjid",
+              "Delhi",
+              "Shah Jahan"
+            ],
+            [
+              "Agra Fort; Fatehpur Sikri; Buland Darwaza",
+              "Agra region",
+              "Akbar; Buland Darwaza marks his Gujarat victory"
+            ],
+            [
+              "Humayun's Tomb",
+              "Delhi",
+              "Haji Begum (Bega Begum), his widow"
+            ],
+            [
+              "Qutb Minar",
+              "Delhi",
+              "Begun by Qutb-ud-din Aibak, completed by Iltutmish; 72.5 m"
+            ],
+            [
+              "India Gate",
+              "New Delhi",
+              "Edwin Lutyens; memorial to soldiers of the First World War"
+            ],
+            [
+              "Gateway of India",
+              "Mumbai",
+              "1924; George Wittet"
+            ],
+            [
+              "Charminar",
+              "Hyderabad",
+              "Muhammad Quli Qutb Shah, 1591"
+            ],
+            [
+              "Gol Gumbaz",
+              "Vijayapura (Bijapur)",
+              "Tomb of Muhammad Adil Shah; whispering gallery"
+            ],
+            [
+              "Hawa Mahal",
+              "Jaipur",
+              "Sawai Pratap Singh, 1799"
+            ],
+            [
+              "Jantar Mantar",
+              "Jaipur, Delhi and others",
+              "Sawai Jai Singh II"
+            ],
+            [
+              "Victoria Memorial; Howrah Bridge",
+              "Kolkata",
+              "—"
+            ],
+            [
+              "Sun Temple",
+              "Konark, Odisha",
+              "Narasimhadeva I; 'Black Pagoda'"
+            ],
+            [
+              "Jagannath Temple",
+              "Puri",
+              "Anantavarman Chodaganga"
+            ],
+            [
+              "Brihadeeswara Temple",
+              "Thanjavur",
+              "Rajaraja Chola I"
+            ],
+            [
+              "Shore Temple; Rathas",
+              "Mahabalipuram",
+              "Pallavas (Narasimhavarman I, Rajasimha)"
+            ],
+            [
+              "Kailasa Temple",
+              "Ellora",
+              "Krishna I, Rashtrakuta; carved from a single rock"
+            ],
+            [
+              "Khajuraho temples",
+              "Madhya Pradesh",
+              "Chandelas"
+            ],
+            [
+              "Sanchi Stupa",
+              "Madhya Pradesh",
+              "Ashoka"
+            ],
+            [
+              "Hampi; Vitthala Temple",
+              "Karnataka",
+              "Vijayanagara rulers"
+            ],
+            [
+              "Meenakshi Temple",
+              "Madurai",
+              "Nayaks"
+            ],
+            [
+              "Golden Temple (Harmandir Sahib)",
+              "Amritsar",
+              "Guru Arjan Dev; gold-plated by Maharaja Ranjit Singh"
+            ],
+            [
+              "Vijay Stambha",
+              "Chittorgarh",
+              "Rana Kumbha"
+            ],
+            [
+              "Dilwara Temples",
+              "Mount Abu",
+              "Jain temples; Vimal Shah, Tejpal"
+            ],
+            [
+              "Bibi Ka Maqbara",
+              "Aurangabad",
+              "Azam Shah, for Aurangzeb's wife; 'Taj of the Deccan'"
+            ],
+            [
+              "Bada Imambara",
+              "Lucknow",
+              "Asaf-ud-Daula"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Modern landmark",
+            "Place",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Statue of Unity",
+              "Kevadia, Gujarat",
+              "182 m; unveiled 31 October 2018"
+            ],
+            [
+              "Statue of Equality",
+              "Hyderabad",
+              "Ramanujacharya; 216 feet"
+            ],
+            [
+              "Lotus Temple",
+              "New Delhi",
+              "Bahá'í House of Worship"
+            ],
+            [
+              "New Parliament building; Kartavya Path",
+              "New Delhi",
+              "Inaugurated May 2023; renamed 2022"
+            ],
+            [
+              "National War Memorial",
+              "New Delhi",
+              "2019"
+            ],
+            [
+              "Atal Setu",
+              "Mumbai",
+              "India's longest sea bridge; 2024"
+            ],
+            [
+              "Chenab Rail Bridge",
+              "Jammu and Kashmir",
+              "World's highest rail arch bridge"
+            ],
+            [
+              "Ram Mandir",
+              "Ayodhya",
+              "Consecrated January 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World landmarks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Landmark",
+            "Place"
+          ],
+          "rows": [
+            [
+              "Eiffel Tower; Louvre",
+              "Paris, France"
+            ],
+            [
+              "Statue of Liberty",
+              "New York, USA"
+            ],
+            [
+              "Big Ben; Buckingham Palace",
+              "London, UK"
+            ],
+            [
+              "Leaning Tower",
+              "Pisa, Italy"
+            ],
+            [
+              "Colosseum",
+              "Rome, Italy"
+            ],
+            [
+              "Great Wall",
+              "China"
+            ],
+            [
+              "Kremlin; Red Square",
+              "Moscow, Russia"
+            ],
+            [
+              "Pyramids of Giza; Sphinx",
+              "Egypt"
+            ],
+            [
+              "Petra",
+              "Jordan"
+            ],
+            [
+              "Machu Picchu",
+              "Peru"
+            ],
+            [
+              "Christ the Redeemer",
+              "Rio de Janeiro, Brazil"
+            ],
+            [
+              "Chichén Itzá",
+              "Mexico"
+            ],
+            [
+              "Opera House",
+              "Sydney, Australia"
+            ],
+            [
+              "Burj Khalifa",
+              "Dubai, UAE: tallest building"
+            ],
+            [
+              "Angkor Wat",
+              "Cambodia"
+            ],
+            [
+              "Borobudur",
+              "Indonesia"
+            ],
+            [
+              "Acropolis, Parthenon",
+              "Athens, Greece"
+            ],
+            [
+              "Brandenburg Gate",
+              "Berlin, Germany"
+            ],
+            [
+              "Wailing Wall; Dome of the Rock",
+              "Jerusalem"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "New Seven Wonders (2007)",
+              "text": "Great Wall, Petra, Christ the Redeemer, Machu Picchu, Chichén Itzá, Colosseum, **Taj Mahal**."
+            },
+            {
+              "label": "Only surviving ancient wonder",
+              "text": "The Great Pyramid of Giza."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "styles",
+      "title": "Architectural styles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "Features",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Nagara (north Indian temple)",
+              "Curvilinear shikhara",
+              "Khajuraho, Konark, Lingaraja"
+            ],
+            [
+              "Dravida (south Indian temple)",
+              "Pyramidal vimana; gopurams",
+              "Brihadeeswara, Meenakshi"
+            ],
+            [
+              "Vesara (Deccan)",
+              "Mix of the two",
+              "Hoysala temples at Belur and Halebidu"
+            ],
+            [
+              "Indo-Islamic",
+              "Arches, domes, minarets",
+              "Qutb complex, Gol Gumbaz"
+            ],
+            [
+              "Mughal",
+              "Charbagh gardens, double dome, pietra dura",
+              "Humayun's Tomb, Taj Mahal"
+            ],
+            [
+              "Indo-Saracenic and colonial",
+              "Gothic with Indian elements",
+              "Chhatrapati Shivaji Terminus, Victoria Memorial"
+            ],
+            [
+              "Rock-cut",
+              "Carved into living rock",
+              "Ajanta, Ellora, Elephanta"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the monument: (a) built to celebrate a victory over Gujarat; (b) a tomb in Delhi built by a widow and a model for the Taj; (c) a temple carved downward from one rock; (d) a dome with a whispering gallery; (e) a tower begun by a slave-dynasty sultan; (f) a 16th-century four-minaret monument in the Deccan.",
+          "steps": [
+            "(a) Buland Darwaza.",
+            "(b) Humayun's Tomb.",
+            "(c) Kailasa Temple, Ellora.",
+            "(d) Gol Gumbaz.",
+            "(e) Qutb Minar.",
+            "(f) Charminar."
+          ],
+          "answer": "Buland Darwaza; Humayun's Tomb; Kailasa; Gol Gumbaz; Qutb Minar; Charminar."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "India Gate",
+            "definition": "War memorial in New Delhi."
+          },
+          "b": {
+            "term": "Gateway of India",
+            "definition": "Ceremonial arch on Mumbai's waterfront."
+          },
+          "difference": "Delhi versus Mumbai.",
+          "test": "The last British troops left through the Gateway in 1948.",
+          "common_error": "Interchanging the two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nagara",
+            "definition": "Northern style; curved tower."
+          },
+          "b": {
+            "term": "Dravida",
+            "definition": "Southern style; stepped pyramid tower and gateway towers."
+          },
+          "difference": "Shikhara versus vimana.",
+          "test": "Konark is Nagara (Kalinga school); Thanjavur is Dravida.",
+          "common_error": "Calling the gopuram the main shrine tower."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who built the Red Fort and the Agra Fort?",
+              "a": "The Red Fort in Delhi was built by Shah Jahan when he moved his capital to Shahjahanabad. The Agra Fort was built mainly by Akbar, with later additions by Shah Jahan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Taj Mahal was built by Shah Jahan."
+            },
+            {
+              "angle": "The Qutb Minar was begun by Qutb-ud-din Aibak."
+            },
+            {
+              "angle": "Charminar is in Hyderabad."
+            },
+            {
+              "angle": "The Statue of Unity is in Gujarat."
+            },
+            {
+              "angle": "Gol Gumbaz is in Vijayapura (Bijapur)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

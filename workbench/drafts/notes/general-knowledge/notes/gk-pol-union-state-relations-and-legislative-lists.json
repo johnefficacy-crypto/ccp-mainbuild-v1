@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-union-state-relations-and-legislative-lists",
+  "title": "Union-State relations and the legislative lists",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "8fdb774d-5e18-4742-bbe3-c0ea16495df9",
+    "microtopic_name": "Union-State relations and the legislative lists"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Parts XI and XII; Seventh Schedule",
+    "M. Laxmikanth, Indian Polity",
+    "Reports of the Sarkaria Commission (1988) and Punchhi Commission (2010)"
+  ],
+  "one_line": "The Seventh Schedule divides law-making into Union, State and Concurrent Lists, with residuary powers in Parliament; legislative, administrative and financial relations are set out in Parts XI and XII of the Constitution.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lists",
+      "prompt": "How many entries are in the three lists today?",
+      "answer": "Union 100, State 61, Concurrent 52.",
+      "section_key": "lists"
+    },
+    {
+      "key": "resid",
+      "prompt": "Who holds residuary powers?",
+      "answer": "Parliament, under Article 248.",
+      "section_key": "lists"
+    },
+    {
+      "key": "fortytwo",
+      "prompt": "Which subjects did the 42nd Amendment move to the Concurrent List?",
+      "answer": "Education, forests, weights and measures, protection of wild animals and birds, and administration of justice.",
+      "section_key": "lists"
+    },
+    {
+      "key": "two49",
+      "prompt": "How can Parliament legislate on a State subject in the national interest?",
+      "answer": "If the Rajya Sabha passes a resolution by two-thirds of members present and voting: Article 249.",
+      "section_key": "override"
+    },
+    {
+      "key": "fc",
+      "prompt": "Which Article provides for the Finance Commission?",
+      "answer": "Article 280; constituted every five years.",
+      "section_key": "finance"
+    },
+    {
+      "key": "isc",
+      "prompt": "Which Article provides for the Inter-State Council?",
+      "answer": "Article 263; set up in 1990 on the Sarkaria Commission's recommendation.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "gst",
+      "prompt": "Which Article created the GST Council?",
+      "answer": "Article 279A, inserted by the 101st Amendment, 2016.",
+      "section_key": "finance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "lists",
+      "title": "The three lists",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "List",
+            "Entries now (1950)",
+            "Subjects"
+          ],
+          "rows": [
+            [
+              "**Union**",
+              "100 (97)",
+              "Defence, armed forces, foreign affairs, citizenship, railways, ports, airways, posts and telecom, currency, banking, insurance, stock exchanges, census, atomic energy, inter-State trade, income tax (non-agricultural), customs, corporation tax"
+            ],
+            [
+              "**State**",
+              "61 (66)",
+              "Public order, police, prisons, local government, public health and sanitation, agriculture, land, water, fisheries, markets and fairs, betting and gambling, liquor, land revenue, tax on agricultural income"
+            ],
+            [
+              "**Concurrent**",
+              "52 (47)",
+              "Criminal law and procedure, marriage and divorce, bankruptcy, forests, education, trade unions, labour welfare, electricity, drugs, population control and family planning, economic and social planning, newspapers"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Article 246** distributes the power; **Article 248** gives the residue to Parliament (as in Canada; unlike the United States and Australia)."
+            },
+            {
+              "text": "On a Concurrent subject, the **Union law prevails**; a State law reserved for and assented to by the President prevails in that State (**Article 254**)."
+            },
+            {
+              "text": "The **101st Amendment** removed several tax entries to make way for GST."
+            },
+            {
+              "text": "Article 1: India is a **'Union of States'**: an indestructible Union of destructible States; Parliament may redraw States by simple law under Article 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "override",
+      "title": "When Parliament legislates on State subjects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Situation"
+          ],
+          "rows": [
+            [
+              "249",
+              "Rajya Sabha resolution by **two-thirds of members present and voting** that it is necessary in the **national interest**; valid one year at a time"
+            ],
+            [
+              "250",
+              "During a **national emergency**"
+            ],
+            [
+              "252",
+              "Two or more **States request** it by resolution; other States may adopt"
+            ],
+            [
+              "253",
+              "To implement **treaties and international agreements**"
+            ],
+            [
+              "356",
+              "During **President's rule** in a State"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Administrative relation",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "States must comply with Union laws; Union may give directions",
+              "Articles 256, 257"
+            ],
+            [
+              "Full faith and credit to public acts and records",
+              "Article 261"
+            ],
+            [
+              "Inter-State river water disputes",
+              "Article 262; Inter-State River Water Disputes Act, 1956"
+            ],
+            [
+              "All India Services",
+              "Article 312: IAS, IPS, Indian Forest Service"
+            ],
+            [
+              "Governor",
+              "Appointed by the President (Article 155); may reserve Bills for the President (Article 200)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Financial relations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Finance Commission",
+              "Article 280; recommends the States' share of central taxes (**vertical devolution**) and its distribution among States (**horizontal**), and grants-in-aid"
+            ],
+            [
+              "15th Finance Commission",
+              "Chairman N.K. Singh; 2021–26; 41% of the divisible pool to States"
+            ],
+            [
+              "16th Finance Commission",
+              "Chairman Arvind Panagariya; award period 2026–31"
+            ],
+            [
+              "GST Council",
+              "Article 279A; chaired by the Union Finance Minister; the Centre has one-third of the votes and the States two-thirds; decisions need three-fourths"
+            ],
+            [
+              "Grants",
+              "Statutory (Article 275) and discretionary (Article 282)"
+            ],
+            [
+              "Borrowing",
+              "Article 292 (Union) and 293 (States; consent of the Centre if indebted to it)"
+            ],
+            [
+              "Cess and surcharge",
+              "Not part of the divisible pool"
+            ],
+            [
+              "Consolidated Fund; Contingency Fund; Public Account",
+              "Articles 266 and 267"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc-share",
+              "claim": "States' share in the divisible pool of central taxes",
+              "value": "41% under the 15th Finance Commission (2021–26); the 16th Commission's award covers 2026–31",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Finance Commission of India; Union Budget"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Bodies and commissions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**Inter-State Council**",
+              "Article 263; 1990; chaired by the Prime Minister"
+            ],
+            [
+              "**Zonal Councils**",
+              "States Reorganisation Act, 1956; five (Northern, Central, Eastern, Western, Southern), chaired by the Union Home Minister; statutory, not constitutional"
+            ],
+            [
+              "North Eastern Council",
+              "Separate Act of 1971"
+            ],
+            [
+              "NITI Aayog Governing Council",
+              "Prime Minister, Chief Ministers and Lieutenant Governors; cooperative federalism"
+            ],
+            [
+              "Rajamannar Committee",
+              "Tamil Nadu, 1969"
+            ],
+            [
+              "**Sarkaria Commission**",
+              "1983; report 1988"
+            ],
+            [
+              "**Punchhi Commission**",
+              "2007; report 2010"
+            ],
+            [
+              "*S.R. Bommai* (1994)",
+              "Limits on Article 356; federalism is part of the basic structure"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which list or Article? (a) A State wants to make a law on police reforms; (b) Parliament wants a law on a State subject to honour a treaty; (c) a law on artificial intelligence, a subject in no list; (d) a State law on education conflicts with a central law; (e) three States ask Parliament to legislate on organ transplants; (f) sharing of income tax between the Centre and States.",
+          "steps": [
+            "(a) State List.",
+            "(b) Article 253.",
+            "(c) Residuary power, Article 248: Parliament.",
+            "(d) Concurrent List; the central law prevails under Article 254.",
+            "(e) Article 252.",
+            "(f) Finance Commission, Article 280."
+          ],
+          "answer": "State List; Article 253; Article 248; Article 254; Article 252; Article 280."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inter-State Council",
+            "definition": "Constitutional (Article 263); Prime Minister chairs."
+          },
+          "b": {
+            "term": "Zonal Councils",
+            "definition": "Statutory (1956 Act); Home Minister chairs."
+          },
+          "difference": "Constitution versus statute.",
+          "test": "Both are advisory.",
+          "common_error": "Calling Zonal Councils constitutional bodies."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Finance Commission",
+            "definition": "Constitutional; five-yearly; tax devolution."
+          },
+          "b": {
+            "term": "GST Council",
+            "definition": "Constitutional; standing body; GST rates and rules."
+          },
+          "difference": "Sharing revenue versus designing a tax.",
+          "test": "Both date their authority to the Constitution.",
+          "common_error": "Saying the GST Council decides the States' share of income tax."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is India a federation?",
+              "a": "The Constitution calls it a Union of States. It is federal in structure, with two levels of government and divided powers, but with a strong Centre: residuary powers, emergency provisions, Governors and all-India services tilt it towards unity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Residuary powers rest with Parliament."
+            },
+            {
+              "angle": "Police and public order are State subjects."
+            },
+            {
+              "angle": "Education is in the Concurrent List."
+            },
+            {
+              "angle": "The Finance Commission is constituted under Article 280."
+            },
+            {
+              "angle": "The Inter-State Council is under Article 263."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

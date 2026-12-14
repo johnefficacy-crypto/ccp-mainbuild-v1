@@ -1,0 +1,404 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-space-missions-and-spacecraft",
+  "title": "Space missions and spacecraft",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "93940073-ade8-459c-91cf-c7384d4b5cd9",
+    "microtopic_name": "Space missions and spacecraft"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Research Organisation, mission pages and annual report",
+    "NASA, mission pages",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India's space programme runs from Aryabhata (1975) through Chandrayaan, Mangalyaan and Aditya-L1 to Gaganyaan; Chandrayaan-3 made India the first country to land near the Moon's south pole, on 23 August 2023.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "isro",
+      "prompt": "When was ISRO formed, and who is called the father of India's space programme?",
+      "answer": "15 August 1969; Vikram Sarabhai.",
+      "section_key": "india"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was India's first satellite?",
+      "answer": "Aryabhata, launched on 19 April 1975 from the Soviet Union.",
+      "section_key": "india"
+    },
+    {
+      "key": "ch3",
+      "prompt": "When did Chandrayaan-3 land on the Moon?",
+      "answer": "23 August 2023, near the south pole; the day is observed as National Space Day.",
+      "section_key": "moon"
+    },
+    {
+      "key": "mom",
+      "prompt": "What was special about Mangalyaan?",
+      "answer": "India reached Mars orbit in its first attempt, on 24 September 2014.",
+      "section_key": "moon"
+    },
+    {
+      "key": "aditya",
+      "prompt": "What is Aditya-L1?",
+      "answer": "India's first solar observatory, launched 2 September 2023 and placed at the L1 point in January 2024.",
+      "section_key": "moon"
+    },
+    {
+      "key": "shukla",
+      "prompt": "Who was the first Indian on the International Space Station?",
+      "answer": "Group Captain Shubhanshu Shukla, on the Axiom-4 mission in June–July 2025.",
+      "section_key": "human"
+    },
+    {
+      "key": "rakesh",
+      "prompt": "Who was the first Indian in space?",
+      "answer": "Rakesh Sharma, in April 1984, on Soyuz T-11.",
+      "section_key": "human"
+    }
+  ],
+  "sections": [
+    {
+      "key": "india",
+      "title": "ISRO and its launchers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**INCOSPAR** was set up in 1962 under **Vikram Sarabhai**; **ISRO** was formed on **15 August 1969**; headquarters **Bengaluru**; under the Department of Space."
+            },
+            {
+              "text": "Launch site: **Satish Dhawan Space Centre, Sriharikota** (Andhra Pradesh); a second spaceport is being built at **Kulasekarapattinam** (Tamil Nadu)."
+            },
+            {
+              "text": "**NavIC** is India's regional navigation satellite system."
+            },
+            {
+              "text": "**NSIL** is ISRO's commercial arm; **IN-SPACe** promotes and authorises private space activity."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Launch vehicle",
+            "Role"
+          ],
+          "rows": [
+            [
+              "SLV-3",
+              "India's first launcher; placed Rohini in orbit in 1980 (A.P.J. Abdul Kalam was project director)"
+            ],
+            [
+              "PSLV",
+              "The workhorse; polar and sun-synchronous orbits; launched Chandrayaan-1, Mangalyaan and a record 104 satellites in one flight (2017)"
+            ],
+            [
+              "GSLV",
+              "Geosynchronous transfer orbit; indigenous cryogenic upper stage"
+            ],
+            [
+              "LVM3 (GSLV Mk III)",
+              "Heaviest launcher; Chandrayaan-2 and 3; human-rated for Gaganyaan"
+            ],
+            [
+              "SSLV",
+              "Small satellites, on demand"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "moon",
+      "title": "Major Indian missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Date",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Aryabhata",
+              "19 April 1975",
+              "First Indian satellite"
+            ],
+            [
+              "Chandrayaan-1",
+              "22 October 2008",
+              "Found evidence of **water molecules** on the Moon"
+            ],
+            [
+              "Mangalyaan (Mars Orbiter Mission)",
+              "Launched 5 November 2013; orbit 24 September 2014",
+              "First Asian country to reach Mars orbit, and first in the world to do so in a maiden attempt"
+            ],
+            [
+              "Astrosat",
+              "2015",
+              "First dedicated astronomy observatory"
+            ],
+            [
+              "Chandrayaan-2",
+              "22 July 2019",
+              "Orbiter works; lander Vikram crashed"
+            ],
+            [
+              "**Chandrayaan-3**",
+              "Launched 14 July 2023; landed **23 August 2023**",
+              "Lander **Vikram**, rover **Pragyan**; India the **fourth** country to soft-land on the Moon and the **first near the south pole**"
+            ],
+            [
+              "**Aditya-L1**",
+              "2 September 2023",
+              "Solar observatory in a halo orbit around L1 (6 January 2024)"
+            ],
+            [
+              "XPoSat",
+              "1 January 2024",
+              "X-ray polarimetry of black holes and neutron stars"
+            ],
+            [
+              "SpaDeX",
+              "Launched 30 December 2024; docked 16 January 2025",
+              "India the **fourth** country to dock spacecraft in orbit"
+            ],
+            [
+              "NISAR",
+              "30 July 2025",
+              "NASA–ISRO radar Earth-observation satellite, on GSLV"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Announced goals: **Bharatiya Antariksh Station** by 2035 and an **Indian on the Moon by 2040**; approved projects include **Chandrayaan-4** (lunar sample return) and a **Venus Orbiter Mission**."
+        }
+      ]
+    },
+    {
+      "key": "human",
+      "title": "Human spaceflight",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Person or mission",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Yuri Gagarin (USSR)",
+              "First human in space, 12 April 1961, Vostok 1"
+            ],
+            [
+              "Valentina Tereshkova",
+              "First woman in space, 1963"
+            ],
+            [
+              "Neil Armstrong",
+              "First on the Moon, Apollo 11, 20 July 1969"
+            ],
+            [
+              "**Rakesh Sharma**",
+              "First Indian in space, April 1984"
+            ],
+            [
+              "Kalpana Chawla",
+              "First woman of Indian origin in space (1997); died in the Columbia disaster, 2003"
+            ],
+            [
+              "Sunita Williams",
+              "Indian-origin NASA astronaut with long-duration ISS missions"
+            ],
+            [
+              "**Shubhanshu Shukla**",
+              "Pilot of **Axiom-4**; reached the ISS on 26 June 2025 and returned on 15 July 2025"
+            ],
+            [
+              "**Gaganyaan**",
+              "India's human spaceflight programme: three astronauts to low Earth orbit for about three days; astronaut-designates Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla; humanoid **Vyommitra** flies on the uncrewed test"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gaganyaan-g1",
+              "claim": "Status of the first uncrewed Gaganyaan flight (G1)",
+              "value": "Not yet flown; earlier target of December 2026, reported likely not before February 2027",
+              "as_of": "2026-11-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "ISRO statements, as reported in November 2026"
+            },
+            {
+              "key": "isro-chairman",
+              "claim": "Chairman of ISRO and Secretary, Department of Space",
+              "value": "V. Narayanan (since January 2025)",
+              "as_of": "2026-11-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "Department of Space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Agency and year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Sputnik 1",
+              "USSR, 4 October 1957",
+              "First artificial satellite"
+            ],
+            [
+              "Voyager 1 and 2",
+              "NASA, 1977",
+              "Now in interstellar space; Voyager 1 is the farthest human-made object"
+            ],
+            [
+              "Hubble Space Telescope",
+              "NASA/ESA, 1990",
+              "Optical telescope in Earth orbit"
+            ],
+            [
+              "International Space Station",
+              "From 1998",
+              "US, Russia, Europe, Japan, Canada"
+            ],
+            [
+              "Tiangong",
+              "China",
+              "Its own space station"
+            ],
+            [
+              "Chang'e-4 / Chang'e-6",
+              "China, 2019 / 2024",
+              "First landing on, and first samples from, the Moon's far side"
+            ],
+            [
+              "Parker Solar Probe",
+              "NASA, 2018",
+              "Closest approach to the Sun"
+            ],
+            [
+              "Perseverance and Ingenuity",
+              "NASA, 2021",
+              "Mars rover and the first helicopter on another planet"
+            ],
+            [
+              "James Webb Space Telescope",
+              "NASA/ESA/CSA, 25 December 2021",
+              "Infrared telescope at the L2 point"
+            ],
+            [
+              "DART",
+              "NASA, 2022",
+              "First planetary-defence test: changed an asteroid's orbit"
+            ],
+            [
+              "OSIRIS-REx",
+              "NASA, 2023",
+              "Returned samples from asteroid Bennu"
+            ],
+            [
+              "SLIM",
+              "Japan, January 2024",
+              "Japan the fifth country to soft-land on the Moon"
+            ],
+            [
+              "Artemis",
+              "NASA",
+              "Programme to return humans to the Moon; Artemis I (2022) was uncrewed; Artemis II is the crewed lunar fly-by"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Arrange in order and name the 'first' each marks: Chandrayaan-3 landing; Aryabhata; Mangalyaan reaching Mars; Rakesh Sharma's flight; SpaDeX docking; Aditya-L1 launch.",
+          "steps": [
+            "1975: Aryabhata: first Indian satellite.",
+            "1984: Rakesh Sharma: first Indian in space.",
+            "2014: Mangalyaan: Mars orbit in a first attempt.",
+            "23 August 2023: Chandrayaan-3: first landing near the lunar south pole.",
+            "2 September 2023: Aditya-L1: first Indian solar observatory.",
+            "16 January 2025: SpaDeX: first Indian in-orbit docking."
+          ],
+          "answer": "1975, 1984, 2014, August 2023, September 2023, January 2025."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PSLV",
+            "definition": "Four stages, solid and liquid alternately; polar and low Earth orbits."
+          },
+          "b": {
+            "term": "GSLV / LVM3",
+            "definition": "Cryogenic upper stage; heavier payloads to geosynchronous transfer orbit."
+          },
+          "difference": "Workhorse versus heavy lift.",
+          "test": "Chandrayaan-1 flew on PSLV; Chandrayaan-3 on LVM3.",
+          "common_error": "Saying Chandrayaan-3 was launched by PSLV."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which countries soft-landed on the Moon before India?",
+              "a": "The Soviet Union, the United States and China. India was the fourth, in August 2023, and Japan the fifth, in January 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chandrayaan-3 landed near the lunar south pole on 23 August 2023."
+            },
+            {
+              "angle": "India's first satellite was Aryabhata (1975)."
+            },
+            {
+              "angle": "Aditya-L1 studies the Sun."
+            },
+            {
+              "angle": "Rakesh Sharma was the first Indian in space."
+            },
+            {
+              "angle": "Mangalyaan reached Mars orbit in 2014."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

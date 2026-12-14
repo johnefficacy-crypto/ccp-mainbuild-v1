@@ -1,0 +1,638 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-books-and-authors",
+  "title": "Books and authors",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "4db77fe0-323e-4f1f-88c3-f35a6c823427",
+    "microtopic_name": "Books and authors"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Manorama Yearbook",
+    "India Year Book (Publications Division, Government of India)",
+    "Publishers' catalogues for recent titles"
+  ],
+  "one_line": "Book questions pair a title with its author: ancient classics, freedom-movement writings, autobiographies of leaders, economics and banking titles by former RBI Governors, and recent prize-winning fiction.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "discovery",
+      "prompt": "Who wrote The Discovery of India?",
+      "answer": "Jawaharlal Nehru, in Ahmednagar Fort prison (1944).",
+      "section_key": "freedom"
+    },
+    {
+      "key": "anand",
+      "prompt": "Who wrote Anandamath, and what does it contain?",
+      "answer": "Bankim Chandra Chattopadhyay; it contains Vande Mataram.",
+      "section_key": "freedom"
+    },
+    {
+      "key": "wings",
+      "prompt": "Whose autobiography is Wings of Fire?",
+      "answer": "A.P.J. Abdul Kalam.",
+      "section_key": "auto"
+    },
+    {
+      "key": "wealth",
+      "prompt": "Who wrote The Wealth of Nations?",
+      "answer": "Adam Smith (1776).",
+      "section_key": "economy"
+    },
+    {
+      "key": "idiot",
+      "prompt": "Which RBI Governor wrote I Do What I Do?",
+      "answer": "Raghuram Rajan.",
+      "section_key": "economy"
+    },
+    {
+      "key": "midnight",
+      "prompt": "Who wrote Midnight's Children?",
+      "answer": "Salman Rushdie; it won the Booker Prize in 1981.",
+      "section_key": "fiction"
+    },
+    {
+      "key": "arth",
+      "prompt": "Who wrote the Arthashastra?",
+      "answer": "Kautilya (Chanakya).",
+      "section_key": "classics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "classics",
+      "title": "Ancient and medieval classics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Arthashastra",
+              "Kautilya"
+            ],
+            [
+              "Ashtadhyayi",
+              "Panini"
+            ],
+            [
+              "Mahabhashya",
+              "Patanjali"
+            ],
+            [
+              "Abhijnanashakuntalam, Meghaduta, Raghuvamsha",
+              "Kalidasa"
+            ],
+            [
+              "Mudrarakshasa",
+              "Vishakhadatta"
+            ],
+            [
+              "Mrichchhakatika",
+              "Shudraka"
+            ],
+            [
+              "Harshacharita, Kadambari",
+              "Banabhatta"
+            ],
+            [
+              "Ratnavali, Nagananda",
+              "Harsha"
+            ],
+            [
+              "Indica",
+              "Megasthenes"
+            ],
+            [
+              "Rajatarangini",
+              "Kalhana"
+            ],
+            [
+              "Panchatantra",
+              "Vishnu Sharma"
+            ],
+            [
+              "Buddhacharita",
+              "Ashvaghosha"
+            ],
+            [
+              "Aryabhatiya",
+              "Aryabhata"
+            ],
+            [
+              "Brihat Samhita",
+              "Varahamihira"
+            ],
+            [
+              "Charaka Samhita; Sushruta Samhita",
+              "Charaka; Sushruta"
+            ],
+            [
+              "Gita Govinda",
+              "Jayadeva"
+            ],
+            [
+              "Prithviraj Raso",
+              "Chand Bardai"
+            ],
+            [
+              "Kitab-ul-Hind",
+              "Al-Biruni"
+            ],
+            [
+              "Rihla",
+              "Ibn Battuta"
+            ],
+            [
+              "Baburnama (Tuzuk-i-Baburi)",
+              "Babur"
+            ],
+            [
+              "Humayun-nama",
+              "Gulbadan Begum"
+            ],
+            [
+              "Akbarnama, Ain-i-Akbari",
+              "Abul Fazl"
+            ],
+            [
+              "Padmavat",
+              "Malik Muhammad Jayasi"
+            ],
+            [
+              "Ramcharitmanas",
+              "Tulsidas"
+            ],
+            [
+              "Sursagar",
+              "Surdas"
+            ],
+            [
+              "Amuktamalyada",
+              "Krishnadevaraya"
+            ],
+            [
+              "Silappadikaram",
+              "Ilango Adigal"
+            ],
+            [
+              "Tirukkural",
+              "Tiruvalluvar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "freedom",
+      "title": "Freedom movement and national leaders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Hind Swaraj; My Experiments with Truth",
+              "M.K. Gandhi"
+            ],
+            [
+              "The Discovery of India; Glimpses of World History",
+              "Jawaharlal Nehru"
+            ],
+            [
+              "Anandamath",
+              "Bankim Chandra Chattopadhyay"
+            ],
+            [
+              "Gitanjali; Gora; Ghare Baire",
+              "Rabindranath Tagore"
+            ],
+            [
+              "Gita Rahasya; The Arctic Home in the Vedas",
+              "Bal Gangadhar Tilak"
+            ],
+            [
+              "Poverty and Un-British Rule in India",
+              "Dadabhai Naoroji"
+            ],
+            [
+              "India Wins Freedom",
+              "Maulana Abul Kalam Azad"
+            ],
+            [
+              "The Indian Struggle",
+              "Subhas Chandra Bose"
+            ],
+            [
+              "Unhappy India",
+              "Lala Lajpat Rai"
+            ],
+            [
+              "Annihilation of Caste; The Problem of the Rupee",
+              "B.R. Ambedkar"
+            ],
+            [
+              "The Indian War of Independence, 1857",
+              "V.D. Savarkar"
+            ],
+            [
+              "Neel Darpan",
+              "Dinabandhu Mitra"
+            ],
+            [
+              "Why I am an Atheist",
+              "Bhagat Singh"
+            ],
+            [
+              "Satyarth Prakash",
+              "Dayananda Saraswati"
+            ],
+            [
+              "Gulamgiri",
+              "Jyotiba Phule"
+            ],
+            [
+              "The Life Divine; Savitri",
+              "Sri Aurobindo"
+            ],
+            [
+              "India Divided",
+              "Rajendra Prasad"
+            ],
+            [
+              "A Nation in Making",
+              "Surendranath Banerjee"
+            ],
+            [
+              "Economic History of India",
+              "R.C. Dutt"
+            ],
+            [
+              "Golden Threshold; The Broken Wing",
+              "Sarojini Naidu"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "auto",
+      "title": "Autobiographies and memoirs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Wings of Fire; Ignited Minds; India 2020",
+              "A.P.J. Abdul Kalam"
+            ],
+            [
+              "Long Walk to Freedom",
+              "Nelson Mandela"
+            ],
+            [
+              "Dreams from My Father; A Promised Land",
+              "Barack Obama"
+            ],
+            [
+              "Mein Kampf",
+              "Adolf Hitler"
+            ],
+            [
+              "The Story of My Life",
+              "Helen Keller"
+            ],
+            [
+              "The Diary of a Young Girl",
+              "Anne Frank"
+            ],
+            [
+              "I Am Malala",
+              "Malala Yousafzai"
+            ],
+            [
+              "My Country My Life",
+              "L.K. Advani"
+            ],
+            [
+              "The Insider",
+              "P.V. Narasimha Rao"
+            ],
+            [
+              "The Coalition Years; The Presidential Years",
+              "Pranab Mukherjee"
+            ],
+            [
+              "Playing It My Way",
+              "Sachin Tendulkar"
+            ],
+            [
+              "The Race of My Life",
+              "Milkha Singh"
+            ],
+            [
+              "Unbreakable",
+              "Mary Kom"
+            ],
+            [
+              "A Shot at History",
+              "Abhinav Bindra"
+            ],
+            [
+              "Sunny Days",
+              "Sunil Gavaskar"
+            ],
+            [
+              "Exam Warriors",
+              "Narendra Modi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Economics, banking and world thought",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Author"
+          ],
+          "rows": [
+            [
+              "The Wealth of Nations",
+              "Adam Smith"
+            ],
+            [
+              "Das Kapital",
+              "Karl Marx"
+            ],
+            [
+              "General Theory of Employment, Interest and Money",
+              "J.M. Keynes"
+            ],
+            [
+              "Principles of Political Economy and Taxation",
+              "David Ricardo"
+            ],
+            [
+              "An Essay on the Principle of Population",
+              "T.R. Malthus"
+            ],
+            [
+              "Asian Drama",
+              "Gunnar Myrdal"
+            ],
+            [
+              "Capital in the Twenty-First Century",
+              "Thomas Piketty"
+            ],
+            [
+              "Development as Freedom; The Argumentative Indian; The Idea of Justice",
+              "Amartya Sen"
+            ],
+            [
+              "Poor Economics",
+              "Abhijit Banerjee and Esther Duflo"
+            ],
+            [
+              "Planned Economy for India",
+              "M. Visvesvaraya"
+            ],
+            [
+              "I Do What I Do; Fault Lines; The Third Pillar",
+              "Raghuram Rajan"
+            ],
+            [
+              "Who Moved My Interest Rate?",
+              "D. Subbarao"
+            ],
+            [
+              "Advice and Dissent",
+              "Y.V. Reddy"
+            ],
+            [
+              "Overdraft: Saving the Indian Saver",
+              "Urjit Patel"
+            ],
+            [
+              "India Unbound",
+              "Gurcharan Das"
+            ],
+            [
+              "Imagining India",
+              "Nandan Nilekani"
+            ],
+            [
+              "The Republic; Politics",
+              "Plato; Aristotle"
+            ],
+            [
+              "The Prince",
+              "Machiavelli"
+            ],
+            [
+              "The Social Contract",
+              "Rousseau"
+            ],
+            [
+              "Origin of Species",
+              "Charles Darwin"
+            ],
+            [
+              "A Brief History of Time",
+              "Stephen Hawking"
+            ],
+            [
+              "Silent Spring",
+              "Rachel Carson"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fiction",
+      "title": "Modern Indian and world writing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Author"
+          ],
+          "rows": [
+            [
+              "Godan; Gaban; Rangbhoomi",
+              "Premchand"
+            ],
+            [
+              "Malgudi Days; The Guide",
+              "R.K. Narayan"
+            ],
+            [
+              "Untouchable; Coolie",
+              "Mulk Raj Anand"
+            ],
+            [
+              "Train to Pakistan",
+              "Khushwant Singh"
+            ],
+            [
+              "Midnight's Children",
+              "Salman Rushdie"
+            ],
+            [
+              "A Suitable Boy",
+              "Vikram Seth"
+            ],
+            [
+              "The God of Small Things",
+              "Arundhati Roy"
+            ],
+            [
+              "The Inheritance of Loss",
+              "Kiran Desai"
+            ],
+            [
+              "The White Tiger",
+              "Aravind Adiga"
+            ],
+            [
+              "The Shadow Lines; Sea of Poppies",
+              "Amitav Ghosh"
+            ],
+            [
+              "Interpreter of Maladies; The Namesake",
+              "Jhumpa Lahiri"
+            ],
+            [
+              "Tomb of Sand (Ret Samadhi)",
+              "Geetanjali Shree"
+            ],
+            [
+              "Heart Lamp",
+              "Banu Mushtaq"
+            ],
+            [
+              "A Passage to India",
+              "E.M. Forster"
+            ],
+            [
+              "The Jungle Book; Kim",
+              "Rudyard Kipling"
+            ],
+            [
+              "War and Peace; Anna Karenina",
+              "Leo Tolstoy"
+            ],
+            [
+              "1984; Animal Farm",
+              "George Orwell"
+            ],
+            [
+              "Madhushala",
+              "Harivansh Rai Bachchan"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Name the author: (a) Rajatarangini; (b) Poverty and Un-British Rule in India; (c) Asian Drama; (d) India Wins Freedom; (e) Who Moved My Interest Rate?; (f) Mudrarakshasa; (g) The Problem of the Rupee; (h) Silent Spring.",
+          "steps": [
+            "(a) Kalhana.",
+            "(b) Dadabhai Naoroji.",
+            "(c) Gunnar Myrdal.",
+            "(d) Maulana Azad.",
+            "(e) D. Subbarao.",
+            "(f) Vishakhadatta.",
+            "(g) B.R. Ambedkar.",
+            "(h) Rachel Carson."
+          ],
+          "answer": "Kalhana; Naoroji; Myrdal; Azad; Subbarao; Vishakhadatta; Ambedkar; Carson."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Akbarnama",
+            "definition": "History of Akbar's reign, by Abul Fazl."
+          },
+          "b": {
+            "term": "Ain-i-Akbari",
+            "definition": "Its third part: an account of administration."
+          },
+          "difference": "Chronicle versus administrative manual.",
+          "test": "Both are by Abul Fazl.",
+          "common_error": "Giving Akbar as the author."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Baburnama",
+            "definition": "Babur's own memoir, in Chagatai Turkic."
+          },
+          "b": {
+            "term": "Humayun-nama",
+            "definition": "By Gulbadan Begum, Humayun's sister."
+          },
+          "difference": "Autobiography versus biography by a relative.",
+          "test": "Tuzuk-i-Jahangiri is Jahangir's own memoir.",
+          "common_error": "Saying Humayun wrote the Humayun-nama."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How should recent titles be prepared?",
+              "a": "Learn the year's Booker, International Booker, Jnanpith and Sahitya Akademi winners, and any book released by a serving or former public figure that made news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Discovery of India was written by Jawaharlal Nehru."
+            },
+            {
+              "angle": "Arthashastra was written by Kautilya."
+            },
+            {
+              "angle": "Wings of Fire is the autobiography of A.P.J. Abdul Kalam."
+            },
+            {
+              "angle": "The Wealth of Nations was written by Adam Smith."
+            },
+            {
+              "angle": "Anandamath was written by Bankim Chandra Chattopadhyay."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

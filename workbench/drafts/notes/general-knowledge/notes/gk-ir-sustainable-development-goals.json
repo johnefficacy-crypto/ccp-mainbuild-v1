@@ -1,0 +1,437 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-ir-sustainable-development-goals",
+  "title": "Sustainable Development Goals",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "1577d5f6-5f70-4394-8d24-c1c44d680124",
+    "microtopic_id": "e4d298ea-2f5a-4589-b8b2-60c2f45b3dec",
+    "microtopic_name": "Sustainable Development Goals"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations, Transforming our World: the 2030 Agenda for Sustainable Development (2015)",
+    "NITI Aayog, SDG India Index",
+    "Ministry of Statistics and Programme Implementation, National Indicator Framework"
+  ],
+  "one_line": "The 17 Sustainable Development Goals with 169 targets were adopted by the UN in September 2015 for 2016 to 2030, replacing the eight Millennium Development Goals; NITI Aayog tracks them through the SDG India Index.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many SDGs and targets are there?",
+      "answer": "17 goals and 169 targets.",
+      "section_key": "basics"
+    },
+    {
+      "key": "when",
+      "prompt": "When were the SDGs adopted, and what period do they cover?",
+      "answer": "September 2015; 2016 to 2030.",
+      "section_key": "basics"
+    },
+    {
+      "key": "mdg",
+      "prompt": "What did the SDGs replace?",
+      "answer": "The eight Millennium Development Goals (2000 to 2015).",
+      "section_key": "basics"
+    },
+    {
+      "key": "one",
+      "prompt": "What are SDG 1 and SDG 2?",
+      "answer": "No poverty; zero hunger.",
+      "section_key": "list"
+    },
+    {
+      "key": "thirteen",
+      "prompt": "Which goal is on climate action?",
+      "answer": "SDG 13.",
+      "section_key": "list"
+    },
+    {
+      "key": "niti",
+      "prompt": "Who publishes the SDG India Index?",
+      "answer": "NITI Aayog, since 2018.",
+      "section_key": "india"
+    },
+    {
+      "key": "motto",
+      "prompt": "What is the central pledge of the 2030 Agenda?",
+      "answer": "Leave no one behind.",
+      "section_key": "basics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Background",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Adopted at the UN Sustainable Development Summit in **New York, 25–27 September 2015**, in the resolution **'Transforming our World: the 2030 Agenda for Sustainable Development'**; in effect from **1 January 2016**."
+            },
+            {
+              "text": "**17 goals, 169 targets**, about 230 global indicators; also called the **Global Goals**."
+            },
+            {
+              "text": "They grew out of the **Rio+20** conference (2012) and succeed the **eight Millennium Development Goals** (2000–2015)."
+            },
+            {
+              "text": "They apply to **all countries**, not only developing ones."
+            },
+            {
+              "text": "Five Ps: **People, Planet, Prosperity, Peace, Partnership**."
+            },
+            {
+              "text": "Pledge: '**Leave no one behind**'."
+            },
+            {
+              "text": "Reviewed each year at the **High-Level Political Forum**; countries present **Voluntary National Reviews**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "MDGs",
+            "SDGs"
+          ],
+          "rows": [
+            [
+              "Period",
+              "2000–2015",
+              "2016–2030"
+            ],
+            [
+              "Goals and targets",
+              "8 and 21",
+              "17 and 169"
+            ],
+            [
+              "Applied to",
+              "Mainly developing countries",
+              "All countries"
+            ],
+            [
+              "Focus",
+              "Poverty, health, education",
+              "Economic, social and environmental dimensions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "The 17 goals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "1",
+              "No poverty"
+            ],
+            [
+              "2",
+              "Zero hunger"
+            ],
+            [
+              "3",
+              "Good health and well-being"
+            ],
+            [
+              "4",
+              "Quality education"
+            ],
+            [
+              "5",
+              "Gender equality"
+            ],
+            [
+              "6",
+              "Clean water and sanitation"
+            ],
+            [
+              "7",
+              "Affordable and clean energy"
+            ],
+            [
+              "8",
+              "Decent work and economic growth"
+            ],
+            [
+              "9",
+              "Industry, innovation and infrastructure"
+            ],
+            [
+              "10",
+              "Reduced inequalities"
+            ],
+            [
+              "11",
+              "Sustainable cities and communities"
+            ],
+            [
+              "12",
+              "Responsible consumption and production"
+            ],
+            [
+              "13",
+              "Climate action"
+            ],
+            [
+              "14",
+              "Life below water"
+            ],
+            [
+              "15",
+              "Life on land"
+            ],
+            [
+              "16",
+              "Peace, justice and strong institutions"
+            ],
+            [
+              "17",
+              "Partnerships for the goals"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Selected target",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "End extreme poverty",
+              "1"
+            ],
+            [
+              "Maternal mortality below 70 per lakh live births; under-five mortality at most 25 per 1,000",
+              "3"
+            ],
+            [
+              "Free primary and secondary education for all",
+              "4"
+            ],
+            [
+              "Universal access to safe drinking water",
+              "6"
+            ],
+            [
+              "At least 7% GDP growth a year in least developed countries",
+              "8"
+            ],
+            [
+              "Income growth of the bottom 40% above the national average",
+              "10"
+            ],
+            [
+              "Halve per capita food waste",
+              "12"
+            ],
+            [
+              "Conserve at least 10% of coastal and marine areas",
+              "14"
+            ],
+            [
+              "Legal identity for all, including birth registration",
+              "16"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India and the SDGs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Nodal body",
+              "**NITI Aayog** coordinates; **MoSPI** maintains the National Indicator Framework"
+            ],
+            [
+              "**SDG India Index**",
+              "First edition 2018; ranks States and Union Territories; categories: Aspirant (0–49), Performer (50–64), Front Runner (65–99), Achiever (100)"
+            ],
+            [
+              "Localisation",
+              "State and district indicator frameworks; North Eastern Region District SDG Index; Aspirational Districts and Blocks Programmes"
+            ],
+            [
+              "Voluntary National Reviews",
+              "India presented in 2017, 2020 and 2025"
+            ],
+            [
+              "Global report",
+              "The Sustainable Development Report by the SDSN ranks countries each year"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sdg-india-index",
+              "claim": "SDG India Index 2023–24 (fourth edition)",
+              "value": "India's composite score 71 (66 in 2020–21); Kerala and Uttarakhand joint first with 79; Bihar lowest",
+              "as_of": "2024-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "NITI Aayog"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Goal it serves"
+          ],
+          "rows": [
+            [
+              "PM Garib Kalyan Anna Yojana; Poshan",
+              "2"
+            ],
+            [
+              "Ayushman Bharat",
+              "3"
+            ],
+            [
+              "Samagra Shiksha; National Education Policy",
+              "4"
+            ],
+            [
+              "Beti Bachao Beti Padhao",
+              "5"
+            ],
+            [
+              "Jal Jeevan Mission; Swachh Bharat",
+              "6"
+            ],
+            [
+              "Saubhagya; Ujjwala; solar mission",
+              "7"
+            ],
+            [
+              "Skill India; rural employment guarantee",
+              "8"
+            ],
+            [
+              "Smart Cities; PMAY",
+              "11"
+            ],
+            [
+              "National Action Plan on Climate Change; Mission LiFE",
+              "13"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assign the goal number: (a) reducing road deaths; (b) universal electricity access; (c) protecting coral reefs; (d) ending child marriage; (e) reducing corruption; (f) halving food waste; (g) combating desertification; (h) the scoring of a State with 68 on the SDG India Index.",
+          "steps": [
+            "(a) 3.",
+            "(b) 7.",
+            "(c) 14.",
+            "(d) 5.",
+            "(e) 16.",
+            "(f) 12.",
+            "(g) 15.",
+            "(h) Front Runner (65 to 99)."
+          ],
+          "answer": "3; 7; 14; 5; 16; 12; 15; Front Runner."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SDG 14",
+            "definition": "Life below water: oceans and marine resources."
+          },
+          "b": {
+            "term": "SDG 15",
+            "definition": "Life on land: forests, biodiversity, desertification."
+          },
+          "difference": "Water versus land.",
+          "test": "SDG 6 is about fresh water and sanitation, a third theme.",
+          "common_error": "Putting forests under SDG 14."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SDG 1",
+            "definition": "Poverty."
+          },
+          "b": {
+            "term": "SDG 10",
+            "definition": "Inequality within and among countries."
+          },
+          "difference": "Absolute deprivation versus the gap.",
+          "test": "A country can cut poverty while inequality rises.",
+          "common_error": "Treating the two as one goal."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are the SDGs legally binding?",
+              "a": "No. They are political commitments. Each government sets its own national targets and reports progress voluntarily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "There are 17 SDGs and 169 targets."
+            },
+            {
+              "angle": "The SDGs run from 2016 to 2030."
+            },
+            {
+              "angle": "SDG 13 is climate action."
+            },
+            {
+              "angle": "SDG 5 is gender equality."
+            },
+            {
+              "angle": "NITI Aayog publishes the SDG India Index."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

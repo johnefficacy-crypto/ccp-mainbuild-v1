@@ -1,0 +1,387 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-major-dams-and-river-valley-projects",
+  "title": "Major dams and river valley projects",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "52353d37-6133-45af-89b6-767cbeded669",
+    "microtopic_name": "Major dams and river valley projects"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Water Commission, National Register of Large Dams",
+    "NCERT Geography textbooks, Classes X to XII (Contemporary India II; India: People and Economy)",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India's multipurpose river valley projects supply irrigation, power and flood control: Bhakra Nangal on the Sutlej, Hirakud on the Mahanadi, Tehri on the Bhagirathi and Sardar Sarovar on the Narmada are the most asked.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tehri",
+      "prompt": "Which is the highest dam in India?",
+      "answer": "Tehri Dam on the Bhagirathi, Uttarakhand: 260.5 m.",
+      "section_key": "dams"
+    },
+    {
+      "key": "hirakud",
+      "prompt": "Which is the longest dam in India?",
+      "answer": "Hirakud on the Mahanadi, Odisha.",
+      "section_key": "dams"
+    },
+    {
+      "key": "bhakra",
+      "prompt": "On which river is the Bhakra Dam, and what is its reservoir?",
+      "answer": "The Sutlej; Gobind Sagar.",
+      "section_key": "dams"
+    },
+    {
+      "key": "dvc",
+      "prompt": "Which was India's first multipurpose river valley project?",
+      "answer": "The Damodar Valley Corporation (1948), modelled on the Tennessee Valley Authority.",
+      "section_key": "projects"
+    },
+    {
+      "key": "oldest",
+      "prompt": "Which is the oldest dam in India still in use?",
+      "answer": "Kallanai (Grand Anicut) on the Kaveri, built by Karikala Chola.",
+      "section_key": "dams"
+    },
+    {
+      "key": "ssp",
+      "prompt": "On which river is the Sardar Sarovar Dam?",
+      "answer": "The Narmada, in Gujarat.",
+      "section_key": "dams"
+    },
+    {
+      "key": "temples",
+      "prompt": "Who called dams the 'temples of modern India'?",
+      "answer": "Jawaharlal Nehru.",
+      "section_key": "projects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "dams",
+      "title": "Major dams",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dam or project",
+            "River",
+            "State",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Bhakra Nangal**",
+              "Sutlej",
+              "Himachal Pradesh–Punjab",
+              "Gravity dam, 226 m; reservoir **Gobind Sagar**"
+            ],
+            [
+              "**Tehri**",
+              "Bhagirathi",
+              "Uttarakhand",
+              "**Highest** in India: 260.5 m; rock-fill"
+            ],
+            [
+              "**Hirakud**",
+              "Mahanadi",
+              "Odisha",
+              "**Longest** dam: about 25.8 km with dykes"
+            ],
+            [
+              "**Sardar Sarovar**",
+              "Narmada",
+              "Gujarat",
+              "Serves Gujarat, Madhya Pradesh, Maharashtra, Rajasthan"
+            ],
+            [
+              "Indira Sagar; Omkareshwar",
+              "Narmada",
+              "Madhya Pradesh",
+              "Indira Sagar has the largest reservoir capacity"
+            ],
+            [
+              "**Nagarjuna Sagar**",
+              "Krishna",
+              "Telangana–Andhra Pradesh",
+              "Largest masonry dam"
+            ],
+            [
+              "Srisailam",
+              "Krishna",
+              "Andhra Pradesh–Telangana",
+              "—"
+            ],
+            [
+              "Almatti",
+              "Krishna",
+              "Karnataka",
+              "Upper Krishna project"
+            ],
+            [
+              "Tungabhadra",
+              "Tungabhadra",
+              "Karnataka",
+              "Near Hospet"
+            ],
+            [
+              "Krishnaraja Sagar; Mettur",
+              "Kaveri",
+              "Karnataka; Tamil Nadu",
+              "Brindavan Gardens at KRS; Stanley Reservoir at Mettur"
+            ],
+            [
+              "Kallanai (Grand Anicut)",
+              "Kaveri",
+              "Tamil Nadu",
+              "2nd century CE; Karikala Chola"
+            ],
+            [
+              "Idukki",
+              "Periyar",
+              "Kerala",
+              "Arch dam"
+            ],
+            [
+              "Mullaperiyar",
+              "Periyar",
+              "Kerala (run by Tamil Nadu)",
+              "Inter-State dispute"
+            ],
+            [
+              "Koyna",
+              "Koyna",
+              "Maharashtra",
+              "Shivajisagar lake"
+            ],
+            [
+              "Rihand",
+              "Rihand (Son tributary)",
+              "Uttar Pradesh",
+              "Govind Ballabh Pant Sagar: largest artificial lake"
+            ],
+            [
+              "Gandhi Sagar; Rana Pratap Sagar; Jawahar Sagar",
+              "Chambal",
+              "Madhya Pradesh; Rajasthan",
+              "Chambal Valley project"
+            ],
+            [
+              "Farakka Barrage",
+              "Ganga",
+              "West Bengal",
+              "Diverts water to the Hooghly"
+            ],
+            [
+              "Maithon; Panchet; Tilaiya; Konar",
+              "Barakar and Damodar",
+              "Jharkhand–West Bengal",
+              "Damodar Valley Corporation"
+            ],
+            [
+              "Ranjit Sagar (Thein)",
+              "Ravi",
+              "Punjab",
+              "—"
+            ],
+            [
+              "Pong (Maharana Pratap Sagar)",
+              "Beas",
+              "Himachal Pradesh",
+              "—"
+            ],
+            [
+              "Baglihar; Salal; Dulhasti",
+              "Chenab",
+              "Jammu and Kashmir",
+              "—"
+            ],
+            [
+              "Kishanganga",
+              "Kishanganga (Jhelum tributary)",
+              "Jammu and Kashmir",
+              "—"
+            ],
+            [
+              "Polavaram",
+              "Godavari",
+              "Andhra Pradesh",
+              "National project"
+            ],
+            [
+              "Ukai; Kakrapar",
+              "Tapi",
+              "Gujarat",
+              "—"
+            ],
+            [
+              "Subansiri Lower; Dibang",
+              "Subansiri; Dibang",
+              "Arunachal Pradesh–Assam",
+              "Large hydro projects in the north-east"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "projects",
+      "title": "Projects and agreements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Damodar Valley Corporation",
+              "1948; first multipurpose project; the Damodar was the 'Sorrow of Bengal'"
+            ],
+            [
+              "Kosi project",
+              "India–Nepal; the Kosi is the 'Sorrow of Bihar'"
+            ],
+            [
+              "Indira Gandhi Canal",
+              "From Harike barrage; irrigates the Thar in Rajasthan"
+            ],
+            [
+              "Indus Waters Treaty",
+              "1960; India and Pakistan; World Bank-brokered. Eastern rivers (Ravi, Beas, Sutlej) to India; western rivers (Indus, Jhelum, Chenab) to Pakistan. India placed it in abeyance in April 2025"
+            ],
+            [
+              "Ganga Water Treaty",
+              "1996; India and Bangladesh; sharing at Farakka; 30-year term"
+            ],
+            [
+              "Mahakali Treaty",
+              "1996; India and Nepal; Pancheshwar project"
+            ],
+            [
+              "Ken–Betwa link",
+              "First project under the national river-linking plan; Madhya Pradesh and Uttar Pradesh"
+            ],
+            [
+              "Inter-State River Water Disputes Act",
+              "1956; tribunals for Kaveri, Krishna, Narmada and others"
+            ],
+            [
+              "Dam Safety Act",
+              "2021; National Dam Safety Authority"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "World",
+              "text": "Three Gorges (Yangtze, China) is the largest hydroelectric station; Jinping-I (China) the tallest dam; Hoover (Colorado); Aswan High (Nile); Itaipu (Paraná); Kariba (Zambezi)."
+            },
+            {
+              "label": "Purposes of a multipurpose project",
+              "text": "Irrigation, hydroelectricity, flood control, navigation, drinking water, fisheries, recreation."
+            },
+            {
+              "label": "Concerns",
+              "text": "Displacement, submergence of forests, sedimentation, reservoir-induced seismicity; movements such as the Narmada Bachao Andolan and the Tehri protests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Name the dam and river: (a) its reservoir is Gobind Sagar; (b) it is the highest dam in India; (c) it lies on the Krishna and is the largest masonry dam; (d) it has the longest earthen structure; (e) its reservoir is Govind Ballabh Pant Sagar; (f) it was built by a Chola king; (g) it diverts Ganga water into the Hooghly.",
+          "steps": [
+            "(a) Bhakra; Sutlej.",
+            "(b) Tehri; Bhagirathi.",
+            "(c) Nagarjuna Sagar; Krishna.",
+            "(d) Hirakud; Mahanadi.",
+            "(e) Rihand; Rihand.",
+            "(f) Kallanai; Kaveri.",
+            "(g) Farakka Barrage; Ganga."
+          ],
+          "answer": "Bhakra; Tehri; Nagarjuna Sagar; Hirakud; Rihand; Kallanai; Farakka."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Highest dam",
+            "definition": "Tehri: 260.5 m."
+          },
+          "b": {
+            "term": "Longest dam",
+            "definition": "Hirakud: about 25.8 km."
+          },
+          "difference": "Height versus length.",
+          "test": "Bhakra is the highest gravity dam.",
+          "common_error": "Naming Bhakra as the highest dam."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dam",
+            "definition": "Stores water in a reservoir behind a high wall."
+          },
+          "b": {
+            "term": "Barrage",
+            "definition": "A low structure with gates that diverts water into canals without large storage."
+          },
+          "difference": "Storage versus diversion.",
+          "test": "Farakka is a barrage; Tehri is a dam.",
+          "common_error": "Calling Farakka a storage dam."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which rivers did the Indus Waters Treaty allot to India?",
+              "a": "The three eastern rivers: Ravi, Beas and Sutlej. India may use the western rivers only for limited non-consumptive purposes such as run-of-the-river hydropower."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tehri is the highest dam in India."
+            },
+            {
+              "angle": "Hirakud is on the Mahanadi."
+            },
+            {
+              "angle": "Bhakra Nangal is on the Sutlej."
+            },
+            {
+              "angle": "Nagarjuna Sagar is on the Krishna."
+            },
+            {
+              "angle": "Sardar Sarovar is on the Narmada."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-climate-awareness-initiatives",
+  "title": "Climate awareness initiatives",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "f2efa180-0f24-4974-98a3-d33ab317b626",
+    "microtopic_name": "Climate awareness initiatives"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Environment, Forest and Climate Change, annual report and Mission LiFE documents",
+    "UNEP; WWF",
+    "Press Information Bureau releases"
+  ],
+  "one_line": "Climate awareness questions cover campaigns such as Earth Hour and Mission LiFE, people's movements like Chipko, environment days such as 5 June, and India-led alliances like the International Solar Alliance.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hour",
+      "prompt": "What is Earth Hour, and who organises it?",
+      "answer": "Lights off for an hour on a Saturday in late March; WWF, begun in Sydney in 2007.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "life",
+      "prompt": "Expand LiFE, and say where it was announced.",
+      "answer": "Lifestyle for Environment; announced at COP26, Glasgow (2021), launched at Kevadia in October 2022.",
+      "section_key": "india"
+    },
+    {
+      "key": "wed",
+      "prompt": "When is World Environment Day?",
+      "answer": "5 June, led by UNEP since 1973.",
+      "section_key": "days"
+    },
+    {
+      "key": "chipko",
+      "prompt": "Where and when did the Chipko movement begin?",
+      "answer": "Chamoli, Uttarakhand, in 1973; associated with Gaura Devi, Chandi Prasad Bhatt and Sunderlal Bahuguna.",
+      "section_key": "movements"
+    },
+    {
+      "key": "isa",
+      "prompt": "Who launched the International Solar Alliance, and where is it based?",
+      "answer": "India and France at COP21, Paris (2015); Gurugram.",
+      "section_key": "india"
+    },
+    {
+      "key": "ped",
+      "prompt": "What is 'Ek Ped Maa Ke Naam'?",
+      "answer": "A tree-planting campaign launched on World Environment Day, 2024.",
+      "section_key": "india"
+    },
+    {
+      "key": "earthday",
+      "prompt": "When is Earth Day?",
+      "answer": "22 April, first observed in 1970.",
+      "section_key": "days"
+    }
+  ],
+  "sections": [
+    {
+      "key": "campaigns",
+      "title": "Global campaigns",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Campaign",
+            "By",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**Earth Hour**",
+              "WWF",
+              "Since 2007; 8:30 to 9:30 pm local time"
+            ],
+            [
+              "Earth Day",
+              "EarthDay.org",
+              "22 April; since 1970"
+            ],
+            [
+              "World Environment Day",
+              "UNEP",
+              "5 June; a different host country and theme each year"
+            ],
+            [
+              "Fridays for Future",
+              "Greta Thunberg",
+              "School strikes for climate, from 2018"
+            ],
+            [
+              "Race to Zero; Race to Resilience",
+              "UNFCCC champions",
+              "Net-zero pledges by non-State actors"
+            ],
+            [
+              "UN Decade on Ecosystem Restoration",
+              "UNEP and FAO",
+              "2021–2030"
+            ],
+            [
+              "UN Decade of Ocean Science",
+              "UNESCO",
+              "2021–2030"
+            ],
+            [
+              "Clean Seas; Beat Plastic Pollution",
+              "UNEP",
+              "Marine litter and plastics"
+            ],
+            [
+              "Bonn Challenge",
+              "Germany and IUCN",
+              "Restore 350 million hectares by 2030"
+            ],
+            [
+              "Billion Tree and Trillion Tree campaigns",
+              "UNEP; World Economic Forum",
+              "Tree planting"
+            ],
+            [
+              "Champions of the Earth",
+              "UNEP",
+              "Highest UN environmental honour"
+            ],
+            [
+              "International years",
+              "UN",
+              "2023 Millets; 2025 Glaciers' Preservation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's initiatives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Year",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**Mission LiFE**",
+              "2021; 2022",
+              "Mass movement for mindful consumption; 'pro-planet people'; Meri LiFE portal"
+            ],
+            [
+              "**Panchamrit**",
+              "2021",
+              "Five pledges at Glasgow: 500 GW non-fossil capacity and 50% of energy needs from renewables by 2030; cut 1 billion tonnes of emissions; 45% lower emissions intensity; net zero by 2070"
+            ],
+            [
+              "**International Solar Alliance**",
+              "2015",
+              "First treaty-based international body headquartered in India"
+            ],
+            [
+              "One Sun One World One Grid",
+              "2018; 2021",
+              "Interconnected solar grids"
+            ],
+            [
+              "Coalition for Disaster Resilient Infrastructure",
+              "2019",
+              "New Delhi"
+            ],
+            [
+              "LeadIT",
+              "2019",
+              "India and Sweden; industry transition"
+            ],
+            [
+              "Global Biofuels Alliance; International Big Cat Alliance",
+              "2023",
+              "Launched during India's G20 year; in Mysuru for Project Tiger's 50 years"
+            ],
+            [
+              "Green Credit Programme",
+              "2023",
+              "Tradable credits for voluntary environmental action"
+            ],
+            [
+              "Ek Ped Maa Ke Naam",
+              "2024",
+              "Plant a tree in one's mother's name"
+            ],
+            [
+              "MISHTI; Amrit Dharohar",
+              "2023",
+              "Mangroves; wetlands"
+            ],
+            [
+              "National Action Plan on Climate Change",
+              "2008",
+              "Eight missions, including Solar, Enhanced Energy Efficiency, Green India"
+            ],
+            [
+              "National Clean Air Programme",
+              "2019",
+              "Cut particulate pollution in non-attainment cities"
+            ],
+            [
+              "Swachh Bharat Mission; Namami Gange",
+              "2014",
+              "Sanitation; river cleaning"
+            ],
+            [
+              "Single-use plastic ban",
+              "1 July 2022",
+              "Identified items"
+            ],
+            [
+              "UJALA; FAME; PM Surya Ghar",
+              "2015; 2015; 2024",
+              "LED bulbs; electric vehicles; rooftop solar"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "5 million tonnes a year by 2030"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "movements",
+      "title": "People's movements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Place and year",
+            "Associated with"
+          ],
+          "rows": [
+            [
+              "Bishnoi sacrifice",
+              "Khejarli, Rajasthan, 1730",
+              "Amrita Devi; khejri trees"
+            ],
+            [
+              "**Chipko**",
+              "Chamoli, Uttarakhand, 1973",
+              "Hugging trees to stop felling"
+            ],
+            [
+              "Silent Valley",
+              "Kerala, 1970s–80s",
+              "Against a hydel project; Kerala Sasthra Sahithya Parishad"
+            ],
+            [
+              "Appiko",
+              "Uttara Kannada, Karnataka, 1983",
+              "Pandurang Hegde"
+            ],
+            [
+              "Jungle Bachao",
+              "Bihar–Jharkhand, 1980s",
+              "Against replacing sal with teak"
+            ],
+            [
+              "Narmada Bachao Andolan",
+              "1985 onwards",
+              "Medha Patkar, Baba Amte"
+            ],
+            [
+              "Tehri Dam protest",
+              "Uttarakhand",
+              "Sunderlal Bahuguna"
+            ],
+            [
+              "Navdanya",
+              "1987",
+              "Vandana Shiva; seed sovereignty"
+            ],
+            [
+              "Tarun Bharat Sangh",
+              "Alwar, Rajasthan",
+              "Rajendra Singh, 'Waterman of India'"
+            ],
+            [
+              "Green Belt Movement",
+              "Kenya, 1977",
+              "Wangari Maathai; Nobel Peace Prize 2004"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Salim Ali",
+              "text": "'Birdman of India'."
+            },
+            {
+              "label": "Jadav Payeng",
+              "text": "'Forest Man of India'; Majuli, Assam."
+            },
+            {
+              "label": "Saalumarada Thimmakka",
+              "text": "Planted banyan trees along a Karnataka highway."
+            },
+            {
+              "label": "M.S. Swaminathan",
+              "text": "Father of India's Green Revolution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "days",
+      "title": "Environment days",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Day"
+          ],
+          "rows": [
+            [
+              "2 February",
+              "World Wetlands Day"
+            ],
+            [
+              "3 March",
+              "World Wildlife Day"
+            ],
+            [
+              "21 March",
+              "International Day of Forests; World Day for Glaciers (from 2025)"
+            ],
+            [
+              "22 March",
+              "World Water Day"
+            ],
+            [
+              "23 March",
+              "World Meteorological Day"
+            ],
+            [
+              "22 April",
+              "Earth Day"
+            ],
+            [
+              "22 May",
+              "International Day for Biological Diversity"
+            ],
+            [
+              "5 June",
+              "World Environment Day"
+            ],
+            [
+              "8 June",
+              "World Oceans Day"
+            ],
+            [
+              "17 June",
+              "Day to Combat Desertification and Drought"
+            ],
+            [
+              "29 July",
+              "International Tiger Day"
+            ],
+            [
+              "16 September",
+              "World Ozone Day"
+            ],
+            [
+              "First Monday of October",
+              "World Habitat Day"
+            ],
+            [
+              "2 December",
+              "National Pollution Control Day (Bhopal gas tragedy)"
+            ],
+            [
+              "5 December",
+              "World Soil Day"
+            ],
+            [
+              "14 December",
+              "National Energy Conservation Day"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) Which body runs Earth Hour? (b) Which Indian mission asks citizens to become 'pro-planet people'? (c) Which movement began in Uttara Kannada in 1983? (d) India's net zero year? (e) Which day falls on 16 September? (f) Which alliance has its headquarters at Gurugram?",
+          "steps": [
+            "(a) WWF.",
+            "(b) Mission LiFE.",
+            "(c) Appiko.",
+            "(d) 2070.",
+            "(e) World Ozone Day.",
+            "(f) International Solar Alliance."
+          ],
+          "answer": "WWF; Mission LiFE; Appiko; 2070; Ozone Day; ISA."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Earth Day",
+            "definition": "22 April; civil-society observance since 1970."
+          },
+          "b": {
+            "term": "World Environment Day",
+            "definition": "5 June; UN observance marking the 1972 Stockholm Conference."
+          },
+          "difference": "April versus June; non-UN versus UN.",
+          "test": "Earth Hour is a third event, in March.",
+          "common_error": "Placing World Environment Day on 22 April."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chipko",
+            "definition": "Uttarakhand, 1973."
+          },
+          "b": {
+            "term": "Appiko",
+            "definition": "Karnataka, 1983; inspired by Chipko."
+          },
+          "difference": "Himalaya versus Western Ghats.",
+          "test": "Both words mean 'to hug'.",
+          "common_error": "Placing Appiko in Kerala."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is 'net zero'?",
+              "a": "A state in which greenhouse gases emitted are balanced by those removed. India has pledged it for 2070, China for 2060, and most developed countries for 2050."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Earth Hour is organised by WWF."
+            },
+            {
+              "angle": "Mission LiFE stands for Lifestyle for Environment."
+            },
+            {
+              "angle": "World Environment Day is observed on 5 June."
+            },
+            {
+              "angle": "The Chipko movement began in Uttarakhand."
+            },
+            {
+              "angle": "India has pledged net zero emissions by 2070."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

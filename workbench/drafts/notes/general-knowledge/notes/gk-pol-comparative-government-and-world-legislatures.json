@@ -1,0 +1,440 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-comparative-government-and-world-legislatures",
+  "title": "Comparative government and world legislatures",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "b7d5ee3a-d1b6-475b-a7fc-7e8c8441792b",
+    "microtopic_name": "Comparative government and world legislatures"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "M. Laxmikanth, Indian Polity",
+    "Inter-Parliamentary Union, Parline database",
+    "Constitution of India (as amended)"
+  ],
+  "one_line": "Legislatures go by different names: Parliament in India and Britain, Congress in the United States, Diet in Japan, Knesset in Israel, Duma in Russia; the Indian Constitution borrowed features from several of these systems.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "japan",
+      "prompt": "What is Japan's legislature called?",
+      "answer": "The Diet: House of Representatives and House of Councillors.",
+      "section_key": "names"
+    },
+    {
+      "key": "israel",
+      "prompt": "What is Israel's legislature called?",
+      "answer": "The Knesset; it is unicameral.",
+      "section_key": "names"
+    },
+    {
+      "key": "us",
+      "prompt": "Name the two Houses of the US Congress.",
+      "answer": "The Senate (100 members) and the House of Representatives (435).",
+      "section_key": "names"
+    },
+    {
+      "key": "uk",
+      "prompt": "From which country did India borrow the parliamentary system?",
+      "answer": "The United Kingdom.",
+      "section_key": "borrowed"
+    },
+    {
+      "key": "ireland",
+      "prompt": "What did India borrow from Ireland?",
+      "answer": "Directive Principles, nomination of members to the Rajya Sabha, and the method of electing the President.",
+      "section_key": "borrowed"
+    },
+    {
+      "key": "oldest",
+      "prompt": "Which is the oldest written constitution in force?",
+      "answer": "That of the United States (1787; in force 1789).",
+      "section_key": "systems"
+    },
+    {
+      "key": "china",
+      "prompt": "Which is the world's largest legislature?",
+      "answer": "China's National People's Congress.",
+      "section_key": "names"
+    }
+  ],
+  "sections": [
+    {
+      "key": "names",
+      "title": "Legislatures of the world",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Legislature",
+            "Houses"
+          ],
+          "rows": [
+            [
+              "India",
+              "Parliament (Sansad)",
+              "Lok Sabha; Rajya Sabha"
+            ],
+            [
+              "United Kingdom",
+              "Parliament",
+              "House of Commons; House of Lords"
+            ],
+            [
+              "United States",
+              "Congress",
+              "House of Representatives; Senate"
+            ],
+            [
+              "Japan",
+              "Diet (Kokkai)",
+              "House of Representatives; House of Councillors"
+            ],
+            [
+              "Russia",
+              "Federal Assembly",
+              "State Duma; Federation Council"
+            ],
+            [
+              "China",
+              "National People's Congress",
+              "Unicameral"
+            ],
+            [
+              "Germany",
+              "—",
+              "Bundestag; Bundesrat"
+            ],
+            [
+              "France",
+              "Parliament",
+              "National Assembly; Senate"
+            ],
+            [
+              "Israel",
+              "Knesset",
+              "Unicameral"
+            ],
+            [
+              "Iran",
+              "Majlis",
+              "Unicameral"
+            ],
+            [
+              "Pakistan",
+              "Majlis-e-Shoora",
+              "National Assembly; Senate"
+            ],
+            [
+              "Bangladesh",
+              "Jatiya Sangsad",
+              "Unicameral"
+            ],
+            [
+              "Nepal",
+              "Federal Parliament",
+              "Pratinidhi Sabha; Rashtriya Sabha"
+            ],
+            [
+              "Bhutan",
+              "Parliament (Chi Tshog)",
+              "National Assembly (Tshogdu); National Council"
+            ],
+            [
+              "Maldives; Sri Lanka",
+              "People's Majlis; Parliament",
+              "Unicameral"
+            ],
+            [
+              "Spain",
+              "Cortes Generales",
+              "Congress of Deputies; Senate"
+            ],
+            [
+              "Sweden; Norway; Denmark",
+              "Riksdag; Storting; Folketing",
+              "Unicameral"
+            ],
+            [
+              "Poland",
+              "—",
+              "Sejm; Senate"
+            ],
+            [
+              "Ireland",
+              "Oireachtas",
+              "Dáil Éireann; Seanad Éireann"
+            ],
+            [
+              "Malaysia",
+              "Parliament",
+              "Dewan Rakyat; Dewan Negara"
+            ],
+            [
+              "Mongolia",
+              "State Great Khural",
+              "Unicameral"
+            ],
+            [
+              "Australia; Canada",
+              "Parliament",
+              "House of Representatives and Senate; House of Commons and Senate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Forms of government",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Parliamentary",
+            "Presidential"
+          ],
+          "rows": [
+            [
+              "Executive",
+              "Dual: nominal head of State and real head of government",
+              "Single: President is both"
+            ],
+            [
+              "Relation to legislature",
+              "Ministers are members of, and responsible to, the legislature",
+              "Separation of powers; fixed term"
+            ],
+            [
+              "Removal",
+              "Vote of no confidence",
+              "Impeachment only"
+            ],
+            [
+              "Examples",
+              "India, United Kingdom, Japan, Canada, Australia",
+              "United States, Brazil"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Federal",
+              "Powers divided between national and regional governments",
+              "United States, India, Australia, Germany"
+            ],
+            [
+              "Unitary",
+              "All power with the centre",
+              "United Kingdom, France, Japan, Sri Lanka"
+            ],
+            [
+              "Semi-presidential",
+              "Directly elected President and a Prime Minister",
+              "France, Russia"
+            ],
+            [
+              "Constitutional monarchy",
+              "Monarch reigns; elected government rules",
+              "United Kingdom, Japan, Bhutan, Thailand"
+            ],
+            [
+              "Republic",
+              "Elected head of State",
+              "India, United States, France"
+            ],
+            [
+              "Written and unwritten constitutions",
+              "Codified in one document, or not",
+              "India, United States; United Kingdom, Israel, New Zealand"
+            ],
+            [
+              "First-past-the-post; proportional representation",
+              "Electoral systems",
+              "India (Lok Sabha), UK; Israel, Netherlands"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mother of Parliaments",
+              "text": "The British Parliament; Magna Carta, 1215."
+            },
+            {
+              "label": "Direct democracy",
+              "text": "Switzerland: referendum, initiative."
+            },
+            {
+              "label": "Longest written constitution",
+              "text": "India's."
+            },
+            {
+              "label": "Lok Sabha and Rajya Sabha",
+              "text": "543 elected seats; 245 members (233 elected, 12 nominated)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "borrowed",
+      "title": "Sources of the Indian Constitution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Features borrowed"
+          ],
+          "rows": [
+            [
+              "Government of India Act, 1935",
+              "Federal scheme, office of Governor, judiciary, public service commissions, emergency provisions"
+            ],
+            [
+              "United Kingdom",
+              "Parliamentary government, rule of law, single citizenship, cabinet system, writs, bicameralism, legislative procedure"
+            ],
+            [
+              "United States",
+              "Fundamental Rights, judicial review, independence of the judiciary, impeachment of the President, removal of judges, office of Vice-President, Preamble's opening"
+            ],
+            [
+              "Ireland",
+              "Directive Principles of State Policy; nomination to the Rajya Sabha; method of electing the President"
+            ],
+            [
+              "Canada",
+              "Federation with a strong Centre; residuary powers with the Centre; appointment of Governors by the Centre; advisory jurisdiction of the Supreme Court"
+            ],
+            [
+              "Australia",
+              "Concurrent List; freedom of trade and commerce; joint sitting of the two Houses"
+            ],
+            [
+              "Germany (Weimar)",
+              "Suspension of Fundamental Rights during an emergency"
+            ],
+            [
+              "Soviet Union",
+              "Fundamental Duties; ideals of social, economic and political justice in the Preamble"
+            ],
+            [
+              "France",
+              "Republic; liberty, equality and fraternity"
+            ],
+            [
+              "South Africa",
+              "Procedure for amendment; election of Rajya Sabha members"
+            ],
+            [
+              "Japan",
+              "Procedure established by law"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) Knesset; (b) Diet; (c) State Duma; (d) Bundestag; (e) Jatiya Sangsad; (f) Storting; (g) Majlis. Then name the source of: the Concurrent List; Directive Principles; judicial review; the amendment procedure.",
+          "steps": [
+            "(a) Israel.",
+            "(b) Japan.",
+            "(c) Russia, lower house.",
+            "(d) Germany, lower house.",
+            "(e) Bangladesh.",
+            "(f) Norway.",
+            "(g) Iran (also the Maldives).",
+            "Australia; Ireland; United States; South Africa."
+          ],
+          "answer": "Israel; Japan; Russia; Germany; Bangladesh; Norway; Iran. Australia; Ireland; United States; South Africa."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lok Sabha",
+            "definition": "Directly elected; five-year term; can be dissolved; controls money Bills."
+          },
+          "b": {
+            "term": "Rajya Sabha",
+            "definition": "Indirectly elected by State Assemblies; permanent, one-third retiring every two years."
+          },
+          "difference": "House of the People versus Council of States.",
+          "test": "The Council of Ministers is responsible to the Lok Sabha alone.",
+          "common_error": "Saying the Rajya Sabha can be dissolved."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "US Senate",
+            "definition": "Equal representation: two per State; strong powers."
+          },
+          "b": {
+            "term": "Rajya Sabha",
+            "definition": "Seats by population of States; weaker in money matters."
+          },
+          "difference": "Equal versus proportional representation of States.",
+          "test": "Both are continuing chambers.",
+          "common_error": "Saying each Indian State has equal seats in the Rajya Sabha."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the British constitution really unwritten?",
+              "a": "It is uncodified: it lies in statutes, court decisions and conventions, not in a single document. Parts of it, such as the Magna Carta and the Bill of Rights of 1689, are written."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Japan's legislature is the Diet."
+            },
+            {
+              "angle": "Israel's legislature is the Knesset."
+            },
+            {
+              "angle": "Directive Principles were borrowed from Ireland."
+            },
+            {
+              "angle": "The Concurrent List was borrowed from Australia."
+            },
+            {
+              "angle": "Fundamental Duties were borrowed from the Soviet Union."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

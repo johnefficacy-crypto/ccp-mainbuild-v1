@@ -1,0 +1,439 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-mountain-ranges-and-peaks",
+  "title": "Mountain ranges and peaks",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "0e8e737b-8b78-48a0-b462-a09fc501039b",
+    "microtopic_name": "Mountain ranges and peaks"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Geography textbooks, Classes VI to XII (The Earth Our Habitat; Contemporary India; Fundamentals of Physical Geography; India: Physical Environment)",
+    "Oxford School Atlas; Survey of India maps",
+    "Survey of India; Nepal–China joint announcement on the height of Everest (December 2020)"
+  ],
+  "one_line": "Mount Everest (8,848.86 m) is the highest peak, the Andes the longest range on land and the Himalayas the highest; each continent's highest peak and India's ranges and passes are standard questions.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "everest",
+      "prompt": "What is the height of Mount Everest?",
+      "answer": "8,848.86 metres, as announced jointly by Nepal and China in December 2020.",
+      "section_key": "world"
+    },
+    {
+      "key": "k2",
+      "prompt": "Which is the second highest peak?",
+      "answer": "K2 (Godwin-Austen), 8,611 m, in the Karakoram.",
+      "section_key": "world"
+    },
+    {
+      "key": "andes",
+      "prompt": "Which is the longest mountain range on land?",
+      "answer": "The Andes, about 7,000 km, in South America.",
+      "section_key": "world"
+    },
+    {
+      "key": "kanchen",
+      "prompt": "Which is the highest peak on India's undisputed territory?",
+      "answer": "Kangchenjunga, 8,586 m, on the Sikkim–Nepal border; third highest in the world.",
+      "section_key": "india"
+    },
+    {
+      "key": "south",
+      "prompt": "Which is the highest peak in South India?",
+      "answer": "Anamudi, 2,695 m, in Kerala.",
+      "section_key": "india"
+    },
+    {
+      "key": "aravalli",
+      "prompt": "Which is the oldest mountain range in India?",
+      "answer": "The Aravallis; highest peak Guru Shikhar on Mount Abu.",
+      "section_key": "india"
+    },
+    {
+      "key": "first",
+      "prompt": "Who first climbed Everest?",
+      "answer": "Edmund Hillary and Tenzing Norgay, on 29 May 1953.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "world",
+      "title": "World",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Continent",
+            "Highest peak",
+            "Height",
+            "Range or country"
+          ],
+          "rows": [
+            [
+              "Asia",
+              "**Mount Everest**",
+              "8,848.86 m",
+              "Himalaya; Nepal–China (Tibet). Sagarmatha in Nepali; Chomolungma in Tibetan"
+            ],
+            [
+              "South America",
+              "**Aconcagua**",
+              "6,961 m",
+              "Andes; Argentina. Highest outside Asia"
+            ],
+            [
+              "North America",
+              "**Denali** (McKinley)",
+              "6,190 m",
+              "Alaska Range; United States"
+            ],
+            [
+              "Africa",
+              "**Kilimanjaro**",
+              "5,895 m",
+              "Tanzania; a free-standing volcano"
+            ],
+            [
+              "Europe",
+              "**Elbrus**",
+              "5,642 m",
+              "Caucasus; Russia. Mont Blanc (4,806 m) is the highest in the Alps"
+            ],
+            [
+              "Antarctica",
+              "**Vinson Massif**",
+              "4,892 m",
+              "Ellsworth Mountains"
+            ],
+            [
+              "Australia",
+              "**Kosciuszko**",
+              "2,228 m",
+              "Great Dividing Range; Puncak Jaya (4,884 m) for Oceania"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Range",
+            "Location",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Himalaya",
+              "Asia",
+              "Highest; young fold mountains; about 2,400 km"
+            ],
+            [
+              "Karakoram",
+              "Asia",
+              "K2; Siachen glacier"
+            ],
+            [
+              "Andes",
+              "South America",
+              "**Longest** on land"
+            ],
+            [
+              "Rockies",
+              "North America",
+              "Mount Elbert"
+            ],
+            [
+              "Alps",
+              "Europe",
+              "Mont Blanc; Matterhorn"
+            ],
+            [
+              "Urals",
+              "Russia",
+              "Traditional boundary of Europe and Asia"
+            ],
+            [
+              "Atlas",
+              "North-west Africa",
+              "Morocco, Algeria, Tunisia"
+            ],
+            [
+              "Appalachians",
+              "Eastern North America",
+              "Old fold mountains"
+            ],
+            [
+              "Great Dividing Range",
+              "Australia",
+              "—"
+            ],
+            [
+              "Mid-Atlantic Ridge",
+              "Atlantic Ocean floor",
+              "Longest mountain chain if undersea ranges are counted"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fourteen 'eight-thousanders'",
+              "text": "All in the Himalaya and Karakoram: after Everest and K2 come Kangchenjunga, Lhotse, Makalu, Cho Oyu, Dhaulagiri, Manaslu, Nanga Parbat and Annapurna."
+            },
+            {
+              "label": "Firsts",
+              "text": "Hillary and Tenzing, 1953; **Junko Tabei** (Japan), first woman, 1975; **Bachendri Pal**, first Indian woman, 1984; **Arunima Sinha**, first woman amputee, 2013."
+            },
+            {
+              "label": "Tallest from base",
+              "text": "Mauna Kea (Hawaii), measured from the sea floor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Range",
+            "Highest peak",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Karakoram",
+              "**K2**, 8,611 m",
+              "In territory under Pakistan's occupation; often listed as India's highest"
+            ],
+            [
+              "Great Himalaya (Himadri)",
+              "**Kangchenjunga**, 8,586 m",
+              "Sikkim; **Nanda Devi** (7,816 m, Uttarakhand) is the highest lying wholly within India"
+            ],
+            [
+              "Lesser Himalaya (Himachal)",
+              "—",
+              "Pir Panjal, Dhauladhar; hill stations"
+            ],
+            [
+              "Shiwalik",
+              "—",
+              "Outermost foothills; duns"
+            ],
+            [
+              "Aravalli",
+              "**Guru Shikhar**, 1,722 m",
+              "**Oldest** fold mountains; Mount Abu"
+            ],
+            [
+              "Vindhya and Satpura",
+              "**Dhupgarh**, 1,350 m (Satpura)",
+              "The Narmada flows between them in a rift valley"
+            ],
+            [
+              "Western Ghats (Sahyadri)",
+              "**Anamudi**, 2,695 m",
+              "Highest in peninsular India"
+            ],
+            [
+              "Nilgiri",
+              "**Doddabetta**, 2,637 m",
+              "Where Western and Eastern Ghats meet"
+            ],
+            [
+              "Eastern Ghats",
+              "**Jindhagada (Arma Konda)**, about 1,690 m",
+              "Discontinuous; Mahendragiri in Odisha"
+            ],
+            [
+              "Purvanchal",
+              "**Saramati**, 3,826 m (Nagaland)",
+              "Patkai, Naga, Mizo hills"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Pass",
+            "State or UT",
+            "Connects"
+          ],
+          "rows": [
+            [
+              "Zoji La",
+              "Ladakh",
+              "Srinagar and Leh"
+            ],
+            [
+              "Banihal",
+              "Jammu and Kashmir",
+              "Jammu and Srinagar"
+            ],
+            [
+              "Rohtang",
+              "Himachal Pradesh",
+              "Kullu and Lahaul–Spiti; Atal Tunnel beneath"
+            ],
+            [
+              "Shipki La",
+              "Himachal Pradesh",
+              "India and Tibet; the Sutlej enters India"
+            ],
+            [
+              "Lipulekh; Mana",
+              "Uttarakhand",
+              "Routes to Tibet"
+            ],
+            [
+              "Nathu La; Jelep La",
+              "Sikkim",
+              "India and Tibet"
+            ],
+            [
+              "Bomdi La",
+              "Arunachal Pradesh",
+              "Route to Tawang"
+            ],
+            [
+              "Khyber; Bolan",
+              "Pakistan–Afghanistan; Pakistan",
+              "Historic invasion routes"
+            ],
+            [
+              "Palghat (Palakkad) gap",
+              "Kerala–Tamil Nadu",
+              "Break in the Western Ghats"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of mountains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Formed by",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Fold",
+              "Compression of crustal plates",
+              "Himalaya, Alps, Andes, Rockies (young); Aravalli, Urals, Appalachians (old)"
+            ],
+            [
+              "Block (horst)",
+              "Faulting: blocks uplifted",
+              "Vosges, Black Forest; Satpura and Vindhya"
+            ],
+            [
+              "Volcanic",
+              "Accumulated lava and ash",
+              "Fuji, Kilimanjaro, Cotopaxi; Barren Island is India's only active volcano"
+            ],
+            [
+              "Residual (relict)",
+              "Erosion of older highlands",
+              "Nilgiri, Parasnath, Rajmahal hills"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Identify: (a) the highest peak outside Asia; (b) the range separating Europe from Asia; (c) the peak called Sagarmatha; (d) the highest peak of peninsular India; (e) the pass with the Atal Tunnel; (f) the hills where the Western and Eastern Ghats meet; (g) the highest peak in Africa.",
+          "steps": [
+            "(a) Aconcagua.",
+            "(b) Urals.",
+            "(c) Everest.",
+            "(d) Anamudi.",
+            "(e) Rohtang.",
+            "(f) Nilgiri.",
+            "(g) Kilimanjaro."
+          ],
+          "answer": "Aconcagua; Urals; Everest; Anamudi; Rohtang; Nilgiri; Kilimanjaro."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Highest range",
+            "definition": "Himalaya."
+          },
+          "b": {
+            "term": "Longest range",
+            "definition": "Andes."
+          },
+          "difference": "Height versus length.",
+          "test": "Both are young fold mountains.",
+          "common_error": "Calling the Himalaya the longest."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "K2",
+            "definition": "8,611 m; Karakoram; in Pakistan-occupied territory."
+          },
+          "b": {
+            "term": "Kangchenjunga",
+            "definition": "8,586 m; Sikkim; highest on territory India administers."
+          },
+          "difference": "The answer to 'highest in India' depends on the wording.",
+          "test": "Nanda Devi is highest wholly inside India.",
+          "common_error": "Giving Everest as India's highest peak."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why did Everest's height change?",
+              "a": "Nepal and China surveyed it afresh and in December 2020 announced 8,848.86 m, replacing 8,848 m from the Survey of India's 1954 measurement. The difference reflects better instruments, not growth of the mountain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Mount Everest is 8,848.86 m high."
+            },
+            {
+              "angle": "The Andes are the longest mountain range."
+            },
+            {
+              "angle": "Anamudi is the highest peak in South India."
+            },
+            {
+              "angle": "The Aravallis are the oldest range in India."
+            },
+            {
+              "angle": "Kilimanjaro is the highest peak in Africa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

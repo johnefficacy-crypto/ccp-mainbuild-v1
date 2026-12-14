@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-schedules-of-the-constitution",
+  "title": "Schedules of the Constitution",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "c542e271-f9eb-4304-a2fb-6ca4471c6cc1",
+    "microtopic_name": "Schedules of the Constitution"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Schedules I to XII",
+    "M. Laxmikanth, Indian Polity"
+  ],
+  "one_line": "The Constitution has twelve Schedules, up from eight in 1950; they hold the list of States, salaries, oaths, Rajya Sabha seats, tribal areas, the three legislative lists, languages, anti-defection rules and local body subjects.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many Schedules does the Constitution have, and how many did it start with?",
+      "answer": "Twelve now; eight originally.",
+      "section_key": "list"
+    },
+    {
+      "key": "seventh",
+      "prompt": "What does the Seventh Schedule contain?",
+      "answer": "The Union, State and Concurrent Lists.",
+      "section_key": "list"
+    },
+    {
+      "key": "eighth",
+      "prompt": "How many languages are in the Eighth Schedule?",
+      "answer": "22; originally 14.",
+      "section_key": "list"
+    },
+    {
+      "key": "ninth",
+      "prompt": "Which amendment added the Ninth Schedule, and why?",
+      "answer": "The First Amendment, 1951, to protect land reform laws from judicial review.",
+      "section_key": "added"
+    },
+    {
+      "key": "tenth",
+      "prompt": "What does the Tenth Schedule deal with?",
+      "answer": "Disqualification on the ground of defection; added by the 52nd Amendment, 1985.",
+      "section_key": "added"
+    },
+    {
+      "key": "eleven",
+      "prompt": "How many subjects are in the Eleventh and Twelfth Schedules?",
+      "answer": "29 for panchayats; 18 for municipalities.",
+      "section_key": "added"
+    },
+    {
+      "key": "sixth",
+      "prompt": "Which States are covered by the Sixth Schedule?",
+      "answer": "Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "list"
+    }
+  ],
+  "sections": [
+    {
+      "key": "list",
+      "title": "The twelve Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Subject",
+            "Articles"
+          ],
+          "rows": [
+            [
+              "**First**",
+              "Names of the States and Union Territories and their territories",
+              "1, 4"
+            ],
+            [
+              "**Second**",
+              "Salaries and allowances of the President, Governors, Speaker, judges, Comptroller and Auditor-General",
+              "59, 65, 75, 97, 125, 148 and others"
+            ],
+            [
+              "**Third**",
+              "Forms of oaths and affirmations",
+              "75, 84, 99, 124, 164 and others"
+            ],
+            [
+              "**Fourth**",
+              "Allocation of seats in the Rajya Sabha to States and Union Territories",
+              "4, 80"
+            ],
+            [
+              "**Fifth**",
+              "Administration and control of Scheduled Areas and Scheduled Tribes (other than the Sixth Schedule States); Tribes Advisory Council",
+              "244"
+            ],
+            [
+              "**Sixth**",
+              "Administration of tribal areas in **Assam, Meghalaya, Tripura and Mizoram**; autonomous district councils",
+              "244, 275"
+            ],
+            [
+              "**Seventh**",
+              "**Union List, State List, Concurrent List**",
+              "246"
+            ],
+            [
+              "**Eighth**",
+              "**22 official languages**",
+              "344, 351"
+            ],
+            [
+              "**Ninth**",
+              "Acts and regulations protected from challenge",
+              "31B"
+            ],
+            [
+              "**Tenth**",
+              "**Anti-defection** provisions",
+              "102, 191"
+            ],
+            [
+              "**Eleventh**",
+              "Powers of **panchayats**: 29 subjects",
+              "243G"
+            ],
+            [
+              "**Twelfth**",
+              "Powers of **municipalities**: 18 subjects",
+              "243W"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At commencement the Constitution had a Preamble, **395 Articles, 22 Parts and 8 Schedules**. It is the world's **longest written constitution**."
+        }
+      ]
+    },
+    {
+      "key": "added",
+      "title": "The four added Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Amendment",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Ninth",
+              "First",
+              "1951",
+              "Laws placed in it were immune from challenge; in *I.R. Coelho* (2007) the Supreme Court held that laws added after 24 April 1973 can be tested against the basic structure"
+            ],
+            [
+              "Tenth",
+              "52nd",
+              "1985",
+              "A member is disqualified for voluntarily giving up party membership or defying the whip; the presiding officer decides; the 91st Amendment (2003) removed the 'split' exception and kept merger by two-thirds"
+            ],
+            [
+              "Eleventh",
+              "73rd",
+              "1992",
+              "Panchayati Raj; Part IX"
+            ],
+            [
+              "Twelfth",
+              "74th",
+              "1992",
+              "Municipalities; Part IXA"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Eighth Schedule",
+            "Languages"
+          ],
+          "rows": [
+            [
+              "Original 14",
+              "Assamese, Bengali, Gujarati, Hindi, Kannada, Kashmiri, Malayalam, Marathi, Odia, Punjabi, Sanskrit, Tamil, Telugu, Urdu"
+            ],
+            [
+              "Added by the 21st Amendment, 1967",
+              "Sindhi"
+            ],
+            [
+              "Added by the 71st Amendment, 1992",
+              "Konkani, Manipuri, Nepali"
+            ],
+            [
+              "Added by the 92nd Amendment, 2003",
+              "Bodo, Dogri, Maithili, Santhali"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Classical languages",
+              "text": "Eleven: Tamil (2004), Sanskrit, Telugu, Kannada, Malayalam, Odia, and from October 2024 Marathi, Pali, Prakrit, Assamese and Bengali. This is a separate status from the Eighth Schedule."
+            },
+            {
+              "label": "English",
+              "text": "Not in the Eighth Schedule; it is an associate official language of the Union."
+            },
+            {
+              "label": "Official language of the Union",
+              "text": "Hindi in Devanagari script: Article 343."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seventh",
+      "title": "The Seventh Schedule in brief",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "List",
+            "Entries now (originally)",
+            "Examples",
+            "Who legislates"
+          ],
+          "rows": [
+            [
+              "Union (List I)",
+              "100 (97)",
+              "Defence, foreign affairs, banking, currency, railways, atomic energy, census, insurance",
+              "Parliament"
+            ],
+            [
+              "State (List II)",
+              "61 (66)",
+              "Police, public order, public health, agriculture, land, local government, prisons",
+              "State legislature"
+            ],
+            [
+              "Concurrent (List III)",
+              "52 (47)",
+              "Education, forests, criminal law, marriage, trade unions, electricity, economic and social planning",
+              "Both; Union law prevails on conflict (Article 254)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Residuary powers** rest with **Parliament** (Article 248). The **42nd Amendment, 1976** moved five subjects from the State to the Concurrent List: education, forests, weights and measures, protection of wild animals and birds, and administration of justice."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Name the Schedule: (a) a legislator defies the party whip and faces disqualification; (b) the number of Rajya Sabha seats for Uttar Pradesh; (c) autonomous district councils in Meghalaya; (d) the oath of a Supreme Court judge; (e) 'police' as a State subject; (f) the inclusion of Santhali as a recognised language; (g) the creation of a new State; (h) functions a State may hand to gram panchayats.",
+          "steps": [
+            "(a) Tenth.",
+            "(b) Fourth.",
+            "(c) Sixth.",
+            "(d) Third.",
+            "(e) Seventh.",
+            "(f) Eighth.",
+            "(g) First.",
+            "(h) Eleventh."
+          ],
+          "answer": "Tenth; Fourth; Sixth; Third; Seventh; Eighth; First; Eleventh."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifth Schedule",
+            "definition": "Scheduled Areas in States other than the four north-eastern ones; Governor's special role."
+          },
+          "b": {
+            "term": "Sixth Schedule",
+            "definition": "Tribal areas of Assam, Meghalaya, Tripura, Mizoram; autonomous councils with legislative powers."
+          },
+          "difference": "Different regions and degrees of autonomy.",
+          "test": "Mnemonic for the Sixth: AMTM.",
+          "common_error": "Placing Manipur or Nagaland under the Sixth Schedule."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Eleventh Schedule",
+            "definition": "Panchayats; 29 subjects; 73rd Amendment."
+          },
+          "b": {
+            "term": "Twelfth Schedule",
+            "definition": "Municipalities; 18 subjects; 74th Amendment."
+          },
+          "difference": "Rural versus urban.",
+          "test": "Both were added in 1992.",
+          "common_error": "Reversing 29 and 18."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are Schedules part of the Constitution?",
+              "a": "Yes. They can be changed only by constitutional amendment, though some, such as the First and Fourth, can be altered by a law under Article 3 or 4 that is not treated as an amendment under Article 368."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Constitution has twelve Schedules."
+            },
+            {
+              "angle": "The Seventh Schedule contains the three Lists."
+            },
+            {
+              "angle": "The Eighth Schedule lists 22 languages."
+            },
+            {
+              "angle": "The Tenth Schedule is the anti-defection law."
+            },
+            {
+              "angle": "The Ninth Schedule was added by the First Amendment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

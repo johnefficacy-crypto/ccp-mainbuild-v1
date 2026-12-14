@@ -1,0 +1,484 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-awards-and-honours",
+  "title": "Awards and honours",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "b2983344-9a73-4205-bc92-76949ad7d588",
+    "microtopic_name": "Awards and honours"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Nobel Foundation, nobelprize.org",
+    "Booker Prize Foundation; Ramon Magsaysay Award Foundation",
+    "India Year Book (Publications Division, Government of India)",
+    "Manorama Yearbook"
+  ],
+  "one_line": "Award questions ask the field, the founding year and firsts: Nobel Prizes from 1901, the Booker for English fiction, the Ramon Magsaysay as Asia's Nobel, and India's Jnanpith and Dadasaheb Phalke awards.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nobel",
+      "prompt": "In which fields are Nobel Prizes given, and since when?",
+      "answer": "Physics, Chemistry, Medicine, Literature and Peace since 1901; Economic Sciences since 1969.",
+      "section_key": "nobel"
+    },
+    {
+      "key": "tagore",
+      "prompt": "Who was the first Indian and first Asian Nobel laureate?",
+      "answer": "Rabindranath Tagore, Literature, 1913, for Gitanjali.",
+      "section_key": "nobel"
+    },
+    {
+      "key": "peace",
+      "prompt": "Where is the Nobel Peace Prize presented?",
+      "answer": "Oslo, Norway; the others in Stockholm, on 10 December.",
+      "section_key": "nobel"
+    },
+    {
+      "key": "magsaysay",
+      "prompt": "Which award is called Asia's Nobel Prize?",
+      "answer": "The Ramon Magsaysay Award, given from the Philippines since 1958.",
+      "section_key": "world"
+    },
+    {
+      "key": "jnanpith",
+      "prompt": "What is the Jnanpith Award, and who won it first?",
+      "answer": "India's highest literary honour; G. Sankara Kurup (Malayalam), 1965.",
+      "section_key": "india"
+    },
+    {
+      "key": "phalke",
+      "prompt": "Who received the first Dadasaheb Phalke Award?",
+      "answer": "Devika Rani, for 1969.",
+      "section_key": "india"
+    },
+    {
+      "key": "abel",
+      "prompt": "Which prizes are the top honours in mathematics?",
+      "answer": "The Fields Medal (every four years, under-40s) and the Abel Prize (Norway).",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "nobel",
+      "title": "Nobel Prizes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Founded by the will of **Alfred Nobel**, the Swedish inventor of dynamite; first awarded in **1901**."
+            },
+            {
+              "text": "Six prizes: **Physics, Chemistry, Physiology or Medicine, Literature, Peace**; the **Economic Sciences** prize was added by Sweden's central bank in **1968** and first given in 1969."
+            },
+            {
+              "text": "Presented on **10 December**, Nobel's death anniversary; the Peace Prize in **Oslo**, the rest in **Stockholm**."
+            },
+            {
+              "text": "A prize may be shared by at most three persons; the Peace Prize may go to organisations."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indian or India-born laureate",
+            "Year",
+            "Field"
+          ],
+          "rows": [
+            [
+              "Rabindranath Tagore",
+              "1913",
+              "Literature"
+            ],
+            [
+              "C.V. Raman",
+              "1930",
+              "Physics: Raman effect"
+            ],
+            [
+              "Har Gobind Khorana",
+              "1968",
+              "Medicine (US citizen)"
+            ],
+            [
+              "Mother Teresa",
+              "1979",
+              "Peace"
+            ],
+            [
+              "S. Chandrasekhar",
+              "1983",
+              "Physics (US citizen)"
+            ],
+            [
+              "Amartya Sen",
+              "1998",
+              "Economics: welfare economics"
+            ],
+            [
+              "Venkatraman Ramakrishnan",
+              "2009",
+              "Chemistry: ribosome"
+            ],
+            [
+              "Kailash Satyarthi",
+              "2014",
+              "Peace, with Malala Yousafzai"
+            ],
+            [
+              "Abhijit Banerjee",
+              "2019",
+              "Economics, with Esther Duflo and Michael Kremer"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Peace",
+            "Literature",
+            "Economics"
+          ],
+          "rows": [
+            [
+              "2023",
+              "Narges Mohammadi",
+              "Jon Fosse",
+              "Claudia Goldin"
+            ],
+            [
+              "2024",
+              "Nihon Hidankyo",
+              "Han Kang",
+              "Acemoglu, Johnson, Robinson"
+            ],
+            [
+              "2025",
+              "María Corina Machado",
+              "László Krasznahorkai",
+              "Mokyr, Aghion, Howitt"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nobel-2026-a",
+              "claim": "Nobel Prizes 2026: Peace, Literature, Economics",
+              "value": "Peace: Navi Pillay; Literature: Anne Carson; Economics: Robert E. Hall and Michael Woodford",
+              "as_of": "2026-10-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-10-01",
+              "institution": "Nobel Foundation"
+            },
+            {
+              "key": "nobel-2026-b",
+              "claim": "Nobel Prizes 2026: Physics, Medicine",
+              "value": "Physics: Francis Halzen; Medicine: Karl Deisseroth, Peter Hegemann and Georg Nagel (optogenetics)",
+              "as_of": "2026-10-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-10-01",
+              "institution": "Nobel Foundation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Other international awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Field",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Booker Prize**",
+              "Fiction in English published in the UK or Ireland",
+              "Since 1969; Indian winners include Arundhati Roy (1997), Kiran Desai (2006), Aravind Adiga (2008)"
+            ],
+            [
+              "**International Booker Prize**",
+              "Fiction translated into English",
+              "Geetanjali Shree, *Tomb of Sand* (2022); Banu Mushtaq, *Heart Lamp* (2025)"
+            ],
+            [
+              "Pulitzer Prize",
+              "Journalism, letters, music (United States)",
+              "Since 1917; Columbia University"
+            ],
+            [
+              "**Ramon Magsaysay Award**",
+              "Public service in Asia",
+              "First Indian: Vinoba Bhave (1958)"
+            ],
+            [
+              "Academy Awards (Oscars)",
+              "Cinema",
+              "First Indian winner: Bhanu Athaiya (1983, costume, *Gandhi*); Satyajit Ray honorary (1992)"
+            ],
+            [
+              "Grammy; BAFTA; Golden Globe",
+              "Music; British film; film and television",
+              "—"
+            ],
+            [
+              "Fields Medal; Abel Prize",
+              "Mathematics",
+              "Fields: Manjul Bhargava (2014); Abel: S.R.S. Varadhan (2007)"
+            ],
+            [
+              "Turing Award",
+              "Computer science",
+              "'Nobel of computing'"
+            ],
+            [
+              "Pritzker Prize",
+              "Architecture",
+              "B.V. Doshi (2018)"
+            ],
+            [
+              "World Food Prize",
+              "Food and agriculture",
+              "Founded by Norman Borlaug; first laureate M.S. Swaminathan (1987)"
+            ],
+            [
+              "Right Livelihood Award",
+              "'Alternative Nobel'",
+              "Sweden"
+            ],
+            [
+              "Templeton Prize",
+              "Spiritual and scientific insight",
+              "—"
+            ],
+            [
+              "Laureus Awards; Ballon d'Or",
+              "Sport; football",
+              "—"
+            ],
+            [
+              "Sakharov Prize",
+              "Freedom of thought",
+              "European Parliament"
+            ],
+            [
+              "Champions of the Earth",
+              "Environment",
+              "UNEP"
+            ],
+            [
+              "Golden Bear; Palme d'Or; Golden Lion",
+              "Film festivals",
+              "Berlin; Cannes; Venice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Field",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Jnanpith Award**",
+              "Literature in Indian languages",
+              "Bharatiya Jnanpith trust; first given 1965; first woman: Ashapurna Devi (1976)"
+            ],
+            [
+              "Sahitya Akademi Award",
+              "Literature, 24 languages",
+              "Since 1954"
+            ],
+            [
+              "Saraswati Samman; Vyas Samman",
+              "Literature; Hindi",
+              "K.K. Birla Foundation"
+            ],
+            [
+              "**Dadasaheb Phalke Award**",
+              "Lifetime contribution to cinema",
+              "Since 1969; given with the National Film Awards"
+            ],
+            [
+              "National Film Awards",
+              "Cinema",
+              "Swarna Kamal and Rajat Kamal"
+            ],
+            [
+              "Shanti Swarup Bhatnagar Prize",
+              "Science",
+              "Now within the Rashtriya Vigyan Puraskar"
+            ],
+            [
+              "Major Dhyan Chand Khel Ratna",
+              "Sport",
+              "Renamed in 2021; first recipient Viswanathan Anand (1991–92)"
+            ],
+            [
+              "Arjuna; Dronacharya",
+              "Players; coaches",
+              "1961; 1985"
+            ],
+            [
+              "Gandhi Peace Prize",
+              "Peace and non-violence",
+              "Since 1995; first to Julius Nyerere"
+            ],
+            [
+              "Indira Gandhi Prize",
+              "Peace, disarmament and development",
+              "—"
+            ],
+            [
+              "Kalinga Prize",
+              "Popularisation of science",
+              "UNESCO; funded from Odisha"
+            ],
+            [
+              "Tansen Samman; Kalidas Samman",
+              "Music; arts",
+              "Madhya Pradesh"
+            ],
+            [
+              "Vyas, Moortidevi, Bihari awards",
+              "Literature",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jnanpith",
+              "claim": "Recent Jnanpith Awards",
+              "value": "58th (2023): Gulzar and Jagadguru Rambhadracharya; 59th (2024): Vinod Kumar Shukla (Hindi)",
+              "as_of": "2025-03-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Bharatiya Jnanpith"
+            },
+            {
+              "key": "phalke",
+              "claim": "Recent Dadasaheb Phalke Awards",
+              "value": "For 2022: Mithun Chakraborty; for 2023: Mohanlal; for 2024: Anant Nag",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-09-30",
+              "institution": "Ministry of Information and Broadcasting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the award with its field: (a) Pritzker; (b) Abel; (c) Pulitzer; (d) Dronacharya; (e) Kalinga; (f) Saraswati Samman; (g) Turing; (h) Palme d'Or.",
+          "steps": [
+            "(a) Architecture.",
+            "(b) Mathematics.",
+            "(c) Journalism and letters.",
+            "(d) Sports coaching.",
+            "(e) Popularisation of science.",
+            "(f) Literature.",
+            "(g) Computer science.",
+            "(h) Film: Cannes."
+          ],
+          "answer": "Architecture; mathematics; journalism; coaching; science popularisation; literature; computing; Cannes."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Booker Prize",
+            "definition": "For a novel written in English."
+          },
+          "b": {
+            "term": "International Booker Prize",
+            "definition": "For a work translated into English; shared with the translator."
+          },
+          "difference": "Original English versus translation.",
+          "test": "Both are run by the Booker Prize Foundation.",
+          "common_error": "Calling Tomb of Sand a Booker Prize winner."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Jnanpith",
+            "definition": "For a writer's overall contribution; any Indian language or English."
+          },
+          "b": {
+            "term": "Sahitya Akademi Award",
+            "definition": "For a specific book, in each recognised language, every year."
+          },
+          "difference": "Author's body of work versus one book.",
+          "test": "Jnanpith is by a private trust; the Akademi is government-funded.",
+          "common_error": "Saying the Jnanpith is given by the Government."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is there a Nobel Prize in mathematics?",
+              "a": "No. The Fields Medal and the Abel Prize are regarded as its equivalents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nobel Prizes were first awarded in 1901."
+            },
+            {
+              "angle": "Rabindranath Tagore won the Nobel Prize in 1913."
+            },
+            {
+              "angle": "The Ramon Magsaysay Award is called Asia's Nobel."
+            },
+            {
+              "angle": "The first Jnanpith went to G. Sankara Kurup."
+            },
+            {
+              "angle": "The Pritzker Prize is for architecture."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
