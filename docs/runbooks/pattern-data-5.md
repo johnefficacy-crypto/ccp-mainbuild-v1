@@ -12,7 +12,7 @@ SSC JE and UGC NET are held out of staging (D2, D7); CDS and NDA question counts
 papers (D4); CAPF (AC) and IFoS carry the 2026 notice forward to the 2027 cycle (D5); the IBPS PO prelims
 quarter penalty is accepted as normalised (D3).
 
-## Packs (17 to stage, every one `lint ok`; the only warnings are `phase_unverified` and, for CAPF and IFoS, `pattern_carried_forward`)
+## Packs (18 to stage, every one `lint ok`; the only warnings are `phase_unverified` and, for CAPF and IFoS, `pattern_carried_forward`)
 
 | exam | file | sections | notes |
 |---|---|---|---|
@@ -27,13 +27,13 @@ quarter penalty is accepted as normalised (D3).
 | UPSC NDA & NA (I) 2027 | `national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json` | 3 | Papers: Mathematics and General Ability Test, 150 min each ("2½ Hours", notice p.20; the linter reads vulgar fractions, FIX1 F2). Sections: Mathematics 120 Q / 300; **Part A — English** 50 Q / 200 (english-language); **Part B — General Knowledge** 100 Q / 400 (general-knowledge) (FIX1 F1). Marks from the notice scheme (p.20, p.22). Counts from the NDA & NA (II) 2026 papers as `official_document`: Mathematics "contains 120 items"; Part A items 1–50 and Part B items 51–150 by `item_range` (GAT p.7 and p.9). 1/3 penalty from the notice (p.26). Mathematics names `mathematics-senior-secondary` by slug: run CAT-WAVES-1 first |
 | UPSC CAPF (AC) 2027 | `national-upsc-capf-assistant-commandant/2027-written.json` | 2 | **Pattern from the 2026 notice** (`cycle.pattern_from_year: 2026`, D5). Paper I objective 125 Q / 250 / 2 h (count and time from the 2026 Paper I question paper, `official_document`); Paper II descriptive / 200, english-language primary + upsc-cse-prelims-gs. Re-check when the 2027 notice lands |
 | UPSC IFoS 2027 | `national-upsc-indian-forest-service/2027-cse-prelims.json` | 2 | **Pattern from the 2026 notice** (D5). Prelims through CSE prelims: GS I 100 Q / 200 / 2 h and CSAT 80 Q / 200 / 2 h (counts from the CSE prelims 2026 papers, `official_document`). Mains (optionals) out of scope (L5). Re-check when the 2027 notice lands |
+| UGC NET 2026 (II) | `national-ugc-net/2026-cbt.json` | 1 | Paper I: General Paper on Teaching and Research Aptitude, 50 Q / 100. D7 hold lifted (FIX1 F5): `teaching-research-aptitude` is named by slug and defined in CAT-WAVES-1 from the official UGC Paper-I syllabus. Run CAT-WAVES-1 first |
 
 ### Held (`workbench/pattern/held/`, not staged)
 
 | exam | file | held until |
 |---|---|---|
 | SSC JE 2026 | `national-ssc-junior-engineer-je/2026-{paper-i,paper-ii}.json` | PACK-SEL-1 (D2): the Civil, Electrical and Mechanical branches are three plain sections, so a full mock would serve all three together. PACK-SEL-1 adds section `selection_kind` (elective / qualifying) to the format, and also covers the CGL Tier II Statistics / Paper-III gap. JE coverage loads after |
-| UGC NET 2026 (II) | `national-ugc-net/2026-cbt.json` | `teaching-research-aptitude` exists (D7): it needs the UGC Paper-I syllabus PDF |
 
 ### Section-to-subject convention
 

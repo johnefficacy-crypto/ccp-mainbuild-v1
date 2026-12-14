@@ -294,10 +294,13 @@ _PATTERN_DATA_5 = [
     # COV-WAVES-1 D5: the 2026 notice's pattern carried to the 2027 cycle (cycle.pattern_from_year).
     "national-upsc-capf-assistant-commandant/2027-written.json",
     "national-upsc-indian-forest-service/2027-cse-prelims.json",
+    # COV-WAVES-1-FIX1 F5: the D7 hold lifts; CAT-WAVES-1 defines teaching-research-aptitude from the UGC Paper-I
+    # syllabus (workbench/eligibility/sources/national-ugc-net/paper-i-syllabus.*).
+    "national-ugc-net/2026-cbt.json",
 ]
 
-#: Held out of staging (workbench/pattern/held, see its README): SSC JE until PACK-SEL-1 (D2), UGC NET until
-#: teaching-research-aptitude exists (D7). They must still lint clean.
+#: Held out of staging (workbench/pattern/held, see its README): SSC JE until PACK-SEL-1 (D2). UGC NET's D7 hold
+#: lifted in COV-WAVES-1-FIX1. They must still lint clean.
 _HELD = sorted(WORKBENCH.parent.glob("held/*/*.json"))
 
 
@@ -370,9 +373,8 @@ def test_nabard_phase_ii_objective_paper_is_never_averaged():
 
 #: Subjects CAT-WAVES-1 creates (not live when PATTERN-DATA-5 was written): a pack may name only these by
 #: slug, and the importer resolves them at stage time (422 subject_not_resolved until CAT-WAVES-1 has run).
-_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary"}
-_HELD_SLUG_SUBJECTS_ALLOWED = {"teaching-research-aptitude", "civil-engineering", "mechanical-engineering",
-                               "electrical-engineering"}
+_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary", "teaching-research-aptitude"}
+_HELD_SLUG_SUBJECTS_ALLOWED = {"civil-engineering", "mechanical-engineering", "electrical-engineering"}
 
 
 def test_no_authored_pack_names_a_subject_by_slug():
@@ -391,7 +393,6 @@ def test_no_authored_pack_names_a_subject_by_slug():
 def test_held_packs_are_the_expected_set_and_lint_clean():
     assert [f"{p.parent.name}/{p.name}" for p in _HELD] == [
         "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
-        "national-ugc-net/2026-cbt.json",
     ]
     for path in _HELD:
         report = lint_file(path, repo_root=REPO_ROOT)
