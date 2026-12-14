@@ -61,21 +61,21 @@ Status values:
 |---|---|---|---|---|---|
 | 1 | RRB NTPC | — | — | — | BLOCKED-SOURCE |
 | 2 | RRB Group D | — | — | — | BLOCKED-SOURCE |
-| 3 | SBI PO | — | mains ✓; prelims BLOCKED (section marks absent) | — | BLOCKED-SOURCE (syllabus) |
+| 3 | SBI PO | — | mains ✓; prelims BLOCKED (section marks absent; official handout not reachable, FIX1 F5) | — | BLOCKED-SOURCE (syllabus) |
 | 4 | IBPS Clerk | — | prelims ✓ mains ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 5 | IBPS PO | — | prelims ✓ mains ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 6 | IBPS RRB Officer Scale I + OA | — | 4 ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 7 | SBI Clerk | — | prelims ✓ mains ✓ (phases via OPS-PHASE-2) | — | BLOCKED-SOURCE (syllabus) |
 | 8 | RBI Assistant | — | prelims ✓ mains ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 9 | RBI Grade B | — | BLOCKED (penalty and Phase I per-test counts not in the notice) | 170 rows wait for the pack | BLOCKED-SOURCE (handout) |
-| 10 | CTET | ✓ 14 topics, 74 microtopics | PDF needed (current cycle is 2026 (II)) | ✓ 23 topics | UNPLACED-no-pack |
+| 10 | CTET | ✓ 14 topics, 74 microtopics | 2026 (II) bulletin staged (FIX1 F5); pack BLOCKED-PACK-SEL-1 + subjects | ✓ 23 topics | BLOCKED-PACK-SEL-1 |
 | 11 | UPPSC PCS | — | — | — | BLOCKED-SOURCE |
 | 12 | UPSC CDS | none needed | ✓ 2027 (I) (counts from UPSC papers, D4) | ✓ 17 topics | DONE (17 to place) |
 | 13 | UPSC NDA | ✓ 8 topics, 66 microtopics | ✓ 2027 (I) (counts from UPSC papers, D4; time null, "2½ Hours") | ✓ 19 topics | DONE (19 to place) |
 | 14 | UPSC CAPF (AC) | none needed | ✓ 2027, pattern from the 2026 notice (D5) | ✓ 14 topics | DONE (13 to place; Grammar UNPLACED) |
 | 15 | UPSC IFoS | none needed (CSE prelims tree) | ✓ 2027 prelims, pattern from the 2026 notice (D5) | ✓ 13 topics | DONE (13 to place) |
 | 16–19 | BPSC, MPSC, RAS, MPPSC | — | — | — | BLOCKED-SOURCE |
-| 20 | UGC NET Paper 1 | — | HELD (D7) until `teaching-research-aptitude` exists | — | BLOCKED-SOURCE (syllabus) |
+| 20 | UGC NET Paper 1 | — | HELD (D7) until `teaching-research-aptitude` exists | — | BLOCKED-SOURCE (syllabus host not allowed, FIX1 F5) |
 | 21 | SSC JE | ✓ 35 topics, 220 microtopics | paper-i, paper-ii HELD until PACK-SEL-1 (D2) | ✓ 49 topics, HELD (separate file) | BLOCKED-PACK-SEL-1 |
 | 22–23 | RRB JE, RRB ALP | — | — | — | BLOCKED-SOURCE |
 
@@ -94,11 +94,24 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 | SBI Clerk | SBI Junior Associates 2026 (CRPD/CR/2026-27/17) Information Handout | syllabus |
 | RBI Assistant | RBI Assistant 2025 Information Handout | syllabus |
 | RBI Grade B | RBI Officers Grade 'B' (DR) General 2026 Information Handouts, Phase I and Phase II | per-test counts, marks and time for Phase I; the negative-marking rule for both phases. The pack, and then the COV-RESECT-1 placement of the 170 rows |
-| CTET | CTET 2026 (II) Information Bulletin (ctet.nic.in) | pack for the current cycle |
 | UPSC CAPF (AC) 2027 | the CAPF (AC) 2027 notice | replacing the carried-forward 2026 pattern (D5) |
 | UPSC IFoS 2027 | the IFoS 2027 notice (prelims = CSE 2027 prelims) | replacing the carried-forward 2026 pattern (D5) |
 | UGC NET | UGC "General Paper on Teaching and Research Aptitude (Paper-I)" syllabus (linked from the notice, p.44 L675) | the teaching-research-aptitude catalogue and coverage |
 | UPPSC, BPSC, MPSC, RPSC, MPPSC | each commission's latest combined state services notification with syllabus (uppsc.up.nic.in, bpsc.bih.nic.in, mpsc.gov.in, rpsc.rajasthan.gov.in, mppsc.mp.gov.in) | state subjects (L3), packs, coverage |
+
+## Blocked-source pickup (FIX1 F5, 2026-12-14)
+
+Worked in the brief's order and under the F3 rule. RBI Grade B, RRB and the state PSCs stayed parked.
+
+| # | exam | what was tried | result | status change |
+|---|---|---|---|---|
+| 1 | IBPS PO, IBPS Clerk, IBPS RRB (Officer Scale I and OA) | www.ibps.in, for the CRP handouts | the connection closed mid-exchange on every try, and ibps.in is refused by the network policy | none: BLOCKED-SOURCE (syllabus) |
+| 1 | SBI Clerk | sbi.bank.in careers pages | the pages answer (200) but are rendered by script: no handout link in the HTML, and the guessed document paths return 404 | none: BLOCKED-SOURCE (syllabus) |
+| 1 | RBI Assistant | opportunities.rbi.org.in | answers with a bot challenge page only | none: BLOCKED-SOURCE (syllabus) |
+| — | all five banking exams | — | IBPS, SBI and RBI handouts give the test names, counts and marks, never a topic-level syllabus. Every topic list on the web comes from a coaching site, and none reproduces an official syllabus document, so F3 admits none of them | the banking syllabus block is structural, not a download gap: the topic lines need an owner decision on a source |
+| 2 | SBI PO prelims section marks | sbi.bank.in `/documents/77530/59067274/` | only the Mains handout (`02092026SBIPOMainsEnglish.pdf`, 200) answers; the Prelims handout is not on the official host. A copy is mirrored on a coaching site (bankersadda.com), but this is a pack field, so F3 rules it out | none: prelims stays BLOCKED (section marks absent) |
+| 3 | CTET 2026 (II) | ctet.nic.in → the "CTET SEPT 2026 INFORMATION BULLETIN" (cdnbbsr.s3waas.gov.in, sha256 `c0a09066…b89b87d4`, 34 pages). The 22nd edition moved to 12–13 Dec 2026 (public notice of 14 Sep 2026, sha256 `a6f21bff…65978b3ef`) | staged on PATTERN-DATA-5 as `workbench/eligibility/sources/national-ctet-central-teacher-eligibility-test/2026-ii.*` (manifest, layout text, server text). The 23 coverage topics and every syllabus line are unchanged from the February bulletin: the syllabus pages match (548 lines each, 0.98 similarity). Pattern (server text p.9–10): two papers of 150 one-mark MCQs each, 2½ hours, no negative marking. Paper I has five compulsory sections of 30; Paper II has Child Development and Pedagogy 30, then **Mathematics and Science 60 OR Social Studies/Social Science 60**, then Language I 30 and Language II 30, with each language picked from 27 | UNPLACED-no-pack → **BLOCKED-PACK-SEL-1**. Paper II's either/or section and the language choice are electives, the same gap as SSC JE (D2). There are also no live subjects for science, social science or any language but English. No pack is authored until PACK-SEL-1 lands and those subjects are decided |
+| 4 | UGC NET Paper 1 | the notice (p.44 L675) names `https://www.ugcnetonline.in/syllabus-new.php` as the only syllabus source; ugcnet.nta.ac.in links bulletins but no syllabus | www.ugcnetonline.in (and www.ugc.gov.in) are refused by the session's network policy | none: BLOCKED-SOURCE. Unblocked by allowing www.ugcnetonline.in, or by the operator dropping the Paper-I PDF into Resources. The catalogue then lands on CAT-WAVES-1 (D7) |
 
 ## Source rule (FIX1 F3, locked 2026-12-14)
 

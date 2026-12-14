@@ -24,7 +24,7 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
 
 | exam | topics by subject | current cycle | placed by |
 |---|---|---|---|
-| CTET | child-development-pedagogy 8, environmental-studies 6, QA 5, GK 4 | 2026 (II) | nothing yet: UNPLACED (pack needs the 2026 (II) bulletin) |
+| CTET | child-development-pedagogy 8, environmental-studies 6, QA 5, GK 4 | 2026 (II) | nothing yet: UNPLACED. The 2026 (II) bulletin is staged (FIX1 F5); the pack waits for PACK-SEL-1 (Paper II Maths+Science OR Social Studies; Language I/II choice) |
 | NDA | mathematics-senior-secondary 8, English 4, GK 7 | 2027 (I) | PATTERN-DATA-5 `national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json` |
 | CDS | English 2, GK 3, QA 10, statistics 2 | 2027 (I) | PATTERN-DATA-5 `national-upsc-combined-defence-services-cds/2027-written-exam.json` |
 | CAPF (AC) | upsc-csat 3, upsc-cse-prelims-gs 7, English 4 (3 descriptive-writing topics for Paper II, plus Grammar) | 2027 | PATTERN-DATA-5 `national-upsc-capf-assistant-commandant/2027-written.json` (pattern from the 2026 notice) |
@@ -133,7 +133,7 @@ group by 1, 2, 3 having count(*) > 1;
    - **Statement 2.** Every count after `rows` is 0.
    - **Statement 3.** Returns no rows.
 
-7. **Re-runs after more packs load** (CTET once its 2026 (II) bulletin is packed; CAPF and IFoS when their 2027
+7. **Re-runs after more packs load** (CTET once PACK-SEL-1 lands and its 2026 (II) pack is authored; CAPF and IFoS when their 2027
    notices replace the carried-forward packs). Repeat steps 2–6. Only the newly placeable topics are planned.
 
 ## SSC JE (after PACK-SEL-1)
