@@ -40,7 +40,14 @@ Usage (PowerShell, after `. D:\\GovtExamAgent\\Set-CcpToken.ps1; Set-CcpToken`):
   python scripts/cov_ssc_1.py --live --workers 8 # applies the plan last written by a dry run
 
 --live refuses unless the plan rebuilt from live data has the same sha256 as the
-latest dry run's plan file. Runbook: docs/runbooks/cov-ssc-1-ssc-coverage.md
+latest dry run's plan file.
+
+Other batches (COV-WAVES-1) pass their own data file with --data (alias of
+--topics) and their own --out-dir. The file's "ticket" (default COV-SSC-1) is
+written to metadata.ticket and decides which rows a re-run resumes; "reason" is
+the create's audit reason. A topic under cov_resect_1.DESCRIPTIVE_ROOTS is
+placed only on descriptive sections (W1); every other topic only on objective
+ones. The SSC default file lists no descriptive topic, so its plan is unchanged. Runbook: docs/runbooks/cov-ssc-1-ssc-coverage.md
 """
 from __future__ import annotations
 
@@ -63,6 +70,7 @@ DEFAULT_BASE = "https://ccp-api-demo.onrender.com"
 DEFAULT_OUT = "cov_ssc_1_out"
 DEFAULT_TOPICS = Path(__file__).resolve().parents[1] / "workbench" / "catalogs" / "cov_ssc_1_topics.json"
 SOURCE_BASIS = "official_syllabus"
+CREATE_REASON = f"{TICKET}: SSC syllabus coverage on the paper's section"
 
 Api = cr.Api
 Stop = cr.Stop
@@ -95,6 +103,8 @@ class Catalogue:
     reject_notes: dict[str, str]
     subjects: dict[str, str | None]       # subject slug -> expected id (None: not checked)
     exams: list[ExamSpec]
+    ticket: str = TICKET                  # metadata.ticket of the rows this file creates
+    reason: str = CREATE_REASON           # audit reason of every create
 
 
 def load_catalogue(path: Path = DEFAULT_TOPICS) -> Catalogue:
@@ -115,7 +125,9 @@ def load_catalogue(path: Path = DEFAULT_TOPICS) -> Catalogue:
             topics[subject] = list(names)
         exams.append(ExamSpec(e["slug"], e.get("label") or e["slug"], topics,
                               bool(e.get("reject_superseded_microtopics"))))
-    return Catalogue(raw["review_notes"], raw["reject_notes"], raw["subjects"], exams)
+    ticket = raw.get("ticket") or TICKET
+    reason = CREATE_REASON if ticket == TICKET else (raw.get("reason") or f"{ticket}: syllabus coverage")
+    return Catalogue(raw["review_notes"], raw.get("reject_notes") or {}, raw["subjects"], exams, ticket, reason)
 
 
 def resolve_topics(cat: Catalogue, topics: dict[str, dict], subjects: dict[str, dict]
@@ -207,9 +219,9 @@ class Plan:
         return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def _is_ours(row: dict) -> bool:
+def _is_ours(row: dict, ticket: str = TICKET) -> bool:
     meta = row.get("metadata") if isinstance(row.get("metadata"), dict) else {}
-    return meta.get("ticket") == TICKET
+    return meta.get("ticket") == ticket
 
 
 def current_phases(structure: dict) -> tuple[dict | None, list[dict]]:
@@ -238,6 +250,9 @@ def plan_exam(spec: ExamSpec, data: cr.ExamData, subj: dict[str, dict],
     base = dict(exam_slug=spec.slug, exam_id=exam["id"])
     cycle, phases = current_phases(data.structure)
     has_sections = any(p.get("sections") for p in phases)
+    # W1: a descriptive-writing topic (cov_resect_1.DESCRIPTIVE_ROOTS and descendants) goes only to
+    # descriptive sections, every other topic only to objective ones.
+    descriptive_ids = cr.descriptive_topic_ids(topics)
 
     by_phase_topic: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for c in data.coverage:
@@ -258,11 +273,13 @@ def plan_exam(spec: ExamSpec, data: cr.ExamData, subj: dict[str, dict],
             if not has_sections:
                 actions.append(Action("unplaced", **t_base, reason="current cycle has no sections"))
                 continue
+            descriptive = tid in descriptive_ids
             targets = [(p, s) for p in phases
-                       if (s := cr.choose_section(p.get("sections") or [], subject_id, False))]
+                       if (s := cr.choose_section(p.get("sections") or [], subject_id, descriptive))]
             if not targets:
+                kind = "descriptive" if descriptive else "objective"
                 actions.append(Action("unplaced", **t_base,
-                                      reason="subject is mapped to no objective section of the current cycle"))
+                                      reason=f"subject is mapped to no {kind} section of the current cycle"))
                 continue
             for phase, section in targets:
                 held = by_phase_topic.get((str(phase["id"]), tid), [])
@@ -273,7 +290,7 @@ def plan_exam(spec: ExamSpec, data: cr.ExamData, subj: dict[str, dict],
                 locked = [r for r in held if r.get("reviewer_status") == "locked"]
                 row = locked[0] if locked else held[0]
                 steps = _RESUME_STEPS.get(row.get("reviewer_status"))
-                if _is_ours(row) and steps is not None:
+                if _is_ours(row, cat.ticket) and steps is not None:
                     actions.append(Action("resume" if steps else "done", **t_base, phase=phase, section=section,
                                           target=row, steps=steps))
                     covered.add((str(phase["id"]), tid))
@@ -366,8 +383,8 @@ def _name(world: cr.World, topic_id: str | None) -> str:
     return (world.topics.get(topic_id or "") or {}).get("name") or (topic_id or "")
 
 
-def plan_lines(plan: Plan, world: cr.World) -> list[str]:
-    out = [f"COV-SSC-1 plan — sha256 {plan.sha256()}"]
+def plan_lines(plan: Plan, world: cr.World, ticket: str = TICKET) -> list[str]:
+    out = [f"{ticket} plan — sha256 {plan.sha256()}"]
     totals: Counter = Counter()
     for ep in plan.exams:
         cyc = ep.cycle or {}
@@ -406,10 +423,10 @@ CSV_COLUMNS = ("exam_slug", "action", "coverage_id", "topic_id", "topic_name", "
                "phase_id", "phase", "section_id", "section", "steps", "reason")
 
 
-def write_outputs(plan: Plan, world: cr.World, out_dir: Path) -> tuple[Path, Path, Path]:
+def write_outputs(plan: Plan, world: cr.World, out_dir: Path, ticket: str = TICKET) -> tuple[Path, Path, Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     plan_path, csv_path, txt_path = out_dir / "plan.json", out_dir / "plan.csv", out_dir / "plan.txt"
-    plan_path.write_text(json.dumps({"ticket": TICKET, "sha256": plan.sha256(),
+    plan_path.write_text(json.dumps({"ticket": ticket, "sha256": plan.sha256(),
                                      "actions": [a.key() for a in plan.actions]}, indent=1, sort_keys=True))
     with csv_path.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=CSV_COLUMNS)
@@ -424,14 +441,15 @@ def write_outputs(plan: Plan, world: cr.World, out_dir: Path) -> tuple[Path, Pat
                 "section": (a.section or {}).get("section_label") or "",
                 "steps": " → ".join(a.steps), "reason": a.reason,
             })
-    txt_path.write_text("\n".join(plan_lines(plan, world)) + "\n", encoding="utf-8")
+    txt_path.write_text("\n".join(plan_lines(plan, world, ticket)) + "\n", encoding="utf-8")
     return plan_path, csv_path, txt_path
 
 
 # ── Apply ─────────────────────────────────────────────────────────────────
 
 
-def apply_create(api: Api, a: Action, review_notes: str) -> str:
+def apply_create(api: Api, a: Action, review_notes: str, ticket: str = TICKET,
+                 reason: str = CREATE_REASON) -> str:
     row_id = (a.target or {}).get("id")
     for step in a.steps:
         if step == "create":
@@ -441,11 +459,9 @@ def apply_create(api: Api, a: Action, review_notes: str) -> str:
                 "section_id": a.section["section_id"],
                 "topic_id": a.topic_id,
                 "source_basis": SOURCE_BASIS,
-                "metadata": {"ticket": TICKET},
+                "metadata": {"ticket": ticket},
             }
-            res = api.post(f"{CMS}/exam-topic-coverage",
-                           {"reason": f"{TICKET}: SSC syllabus coverage on the paper's section",
-                            "payload": payload}) or {}
+            res = api.post(f"{CMS}/exam-topic-coverage", {"reason": reason, "payload": payload}) or {}
             row = res.get("row") or {}
             row_id = row.get("id")
             if not row_id or row.get("section_id") != a.section["section_id"]:
@@ -482,7 +498,7 @@ def apply_plan(api: Api, plan: Plan, cat: Catalogue, workers: int = 4, log=print
 
     def run_create(a: Action) -> None:
         try:
-            apply_create(api, a, cat.review_notes)
+            apply_create(api, a, cat.review_notes, cat.ticket, cat.reason)
             tally.done[a.kind] += 1
         except Exception as exc:  # noqa: BLE001
             tally.failed.append((a, str(exc)))
@@ -521,7 +537,8 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
     ap.add_argument("--live", action="store_true", help="apply the plan (default: dry run)")
     ap.add_argument("--base", default=os.environ.get("CCP_API_BASE") or DEFAULT_BASE)
     ap.add_argument("--out-dir", default=DEFAULT_OUT, help="where plan.json / plan.csv / plan.txt go")
-    ap.add_argument("--topics", default=str(DEFAULT_TOPICS), help="the topic-list data file")
+    ap.add_argument("--topics", "--data", dest="topics", default=str(DEFAULT_TOPICS),
+                    help="the topic-list data file (COV-WAVES-1: workbench/catalogs/cov_waves_1_topics.json)")
     ap.add_argument("--workers", type=int, default=4, help="rows applied in parallel (--live)")
     args = ap.parse_args(argv)
 
@@ -540,10 +557,10 @@ def main(argv: list[str] | None = None, api: Api | None = None) -> int:
     except Stop as exc:
         print(f"\nSTOP: {exc}", file=sys.stderr)
         return 3
-    print("\n".join(plan_lines(plan, world)))
+    print("\n".join(plan_lines(plan, world, cat.ticket)))
 
     if not args.live:
-        paths = write_outputs(plan, world, out_dir)
+        paths = write_outputs(plan, world, out_dir, cat.ticket)
         print(f"\nDry run — nothing written to the backend. Plan: {', '.join(str(p) for p in paths)}")
         print("Review plan.txt / plan.csv against the runbook's expected shape, then re-run with --live.")
         return 0
