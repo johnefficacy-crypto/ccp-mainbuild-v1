@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-supply-measures-m1-m4",
+  "title": "Money supply measures M1 to M4",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "d0fa9467-c144-44fa-b3bd-1db99d63f976",
+    "microtopic_name": "Money supply measures M1 to M4"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Second Working Group on Money Supply (1977)",
+    "RBI, Working Group on Money Supply: Analytics and Methodology of Compilation (Chairman: Y.V. Reddy, 1998)"
+  ],
+  "one_line": "RBI's measures run from narrow to broad: M1 is currency plus demand deposits, M3 adds bank time deposits, and M2 and M4 add post office deposits; liquidity falls from M1 to M4.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "m1",
+      "prompt": "Define M1.",
+      "answer": "Currency with the public + demand deposits with banks + other deposits with RBI.",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "m2",
+      "prompt": "Define M2.",
+      "answer": "M1 + savings deposits with post office savings banks.",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "m3",
+      "prompt": "Define M3.",
+      "answer": "M1 + time deposits with banks.",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "m4",
+      "prompt": "Define M4.",
+      "answer": "M3 + total deposits with the post office (excluding National Savings Certificates).",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "names",
+      "prompt": "Which are narrow money and broad money?",
+      "answer": "M1 is narrow money; M3 is broad money (aggregate monetary resources).",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "liquidity",
+      "prompt": "Which measure is the most liquid?",
+      "answer": "M1; liquidity decreases from M1 to M4.",
+      "section_key": "four-measures"
+    },
+    {
+      "key": "m0",
+      "prompt": "What is M0?",
+      "answer": "Reserve money: currency in circulation + bankers' deposits with RBI + other deposits with RBI.",
+      "section_key": "reserve-money"
+    }
+  ],
+  "sections": [
+    {
+      "key": "four-measures",
+      "title": "The four measures (1977)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Money supply is the stock of money **held by the public** at a point in time; money held by the government and by banks themselves is excluded. On the recommendation of its **Second Working Group (1977)**, RBI publishes four measures."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Components",
+            "Name"
+          ],
+          "rows": [
+            [
+              "M1",
+              "Currency with the public + demand deposits with banks + 'other' deposits with RBI",
+              "Narrow money"
+            ],
+            [
+              "M2",
+              "M1 + savings deposits with post office savings banks",
+              "—"
+            ],
+            [
+              "M3",
+              "M1 + time deposits with banks",
+              "Broad money; aggregate monetary resources"
+            ],
+            [
+              "M4",
+              "M3 + total deposits with post office savings organisations (excluding National Savings Certificates)",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Currency with the public",
+              "definition": "Notes and coins in circulation minus cash held by banks."
+            },
+            {
+              "term": "Demand deposits",
+              "definition": "Current account deposits and the demand portion of savings deposits."
+            },
+            {
+              "term": "'Other' deposits with RBI",
+              "definition": "Deposits of quasi-government bodies, foreign central banks and international institutions; excludes government and bank balances."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Liquidity falls** from M1 to M4: M1 > M2 > M3 > M4 in liquidity, while the **size rises**. M1 and M3 are the measures in regular use; **M3** is the one RBI tracks most closely. M2 and M4 matter little today because post office deposits are small relative to bank deposits."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Currency with the public = 300; demand deposits = 250; other deposits with RBI = 5; time deposits with banks = 1,500; post office savings deposits = 20; total post office deposits = 60 (₹ thousand crore). Find M1 to M4.",
+          "steps": [
+            "M1 = 300 + 250 + 5 = 555.",
+            "M2 = 555 + 20 = 575.",
+            "M3 = 555 + 1,500 = 2,055.",
+            "M4 = 2,055 + 60 = 2,115."
+          ],
+          "answer": "M1 = 555, M2 = 575, M3 = 2,055, M4 = 2,115."
+        }
+      ]
+    },
+    {
+      "key": "reserve-money",
+      "title": "Reserve money (M0)",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Reserve money",
+          "latex": "M_0 = \\text{Currency in circulation} + \\text{Bankers' deposits with RBI} + \\text{Other deposits with RBI}"
+        },
+        {
+          "type": "paragraph",
+          "text": "M0 is the base on which banks create deposits; **M3 = money multiplier × M0**. Note the difference in the currency term: M0 uses **currency in circulation** (including cash with banks); M1 uses **currency with the public** (excluding it)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Currency in circulation",
+            "definition": "All notes and coins issued, including cash held in bank vaults; part of M0."
+          },
+          "b": {
+            "term": "Currency with the public",
+            "definition": "Currency in circulation minus cash with banks; part of M1."
+          },
+          "difference": "Cash with banks is in M0 but not in M1.",
+          "test": "Is the measure about the central bank's liabilities (M0) or the public's holdings (M1)?",
+          "common_error": "Adding bankers' deposits with RBI to M1."
+        }
+      ]
+    },
+    {
+      "key": "new-aggregates",
+      "title": "New monetary and liquidity aggregates (1998)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Working Group chaired by Y.V. Reddy (1998)** proposed revised measures that RBI also compiles."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aggregate",
+            "Broadly"
+          ],
+          "rows": [
+            [
+              "NM1",
+              "Currency with the public + demand deposits + other deposits with RBI"
+            ],
+            [
+              "NM2",
+              "NM1 + short-term time deposits of residents (up to one year)"
+            ],
+            [
+              "NM3",
+              "NM2 + long-term time deposits of residents + call and term funding from financial institutions"
+            ],
+            [
+              "L1",
+              "NM3 + all post office deposits (excluding NSCs)"
+            ],
+            [
+              "L2",
+              "L1 + term deposits and term borrowing of term-lending institutions + certificates of deposit issued by them"
+            ],
+            [
+              "L3",
+              "L2 + public deposits of NBFCs"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The new aggregates drop post office deposits from 'money' and treat them as **liquidity**, and they exclude non-resident foreign currency deposits."
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Sources of change in M3",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Net bank credit to the government (RBI's and banks')."
+            },
+            {
+              "text": "Bank credit to the commercial sector."
+            },
+            {
+              "text": "Net foreign exchange assets of the banking sector."
+            },
+            {
+              "text": "Government's currency liabilities to the public."
+            },
+            {
+              "text": "Less: net non-monetary liabilities of the banking sector."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are fixed deposits money?",
+              "a": "They are part of broad money (M3) but not of narrow money (M1), because they cannot be spent directly without being converted first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Narrow money is M1; broad money is M3."
+            },
+            {
+              "angle": "M3 = M1 + time deposits with banks."
+            },
+            {
+              "angle": "The most liquid measure of money supply is M1."
+            },
+            {
+              "angle": "Post office savings deposits are added to M1 to get M2."
+            },
+            {
+              "angle": "Reserve money is M0, also called high-powered money."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

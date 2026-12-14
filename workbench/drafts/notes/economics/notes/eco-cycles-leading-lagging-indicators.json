@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-cycles-leading-lagging-indicators",
+  "title": "Leading and lagging economic indicators",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "a5b4857a-6bf4-4a05-97f4-7476a3f405a2",
+    "microtopic_name": "Leading and lagging economic indicators"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "The Conference Board, Business Cycle Indicators Handbook",
+    "OECD, Composite Leading Indicators",
+    "RBI, Monetary Policy Report (high-frequency indicators)"
+  ],
+  "one_line": "Leading indicators turn before the economy does, coincident indicators move with it, and lagging indicators turn afterwards; forecasters watch the first, policymakers confirm with the last.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "leading",
+      "prompt": "What is a leading indicator?",
+      "answer": "A series that changes direction before the overall economy does, so it helps forecast turning points.",
+      "section_key": "three-types"
+    },
+    {
+      "key": "lagging",
+      "prompt": "What is a lagging indicator?",
+      "answer": "A series that changes direction after the economy has turned, confirming the change.",
+      "section_key": "three-types"
+    },
+    {
+      "key": "coincident",
+      "prompt": "What is a coincident indicator?",
+      "answer": "A series that moves at the same time as overall activity, such as industrial production.",
+      "section_key": "three-types"
+    },
+    {
+      "key": "examples-lead",
+      "prompt": "Give three leading indicators.",
+      "answer": "Stock prices, new orders (PMI), building permits; also the yield curve and consumer expectations.",
+      "section_key": "three-types"
+    },
+    {
+      "key": "examples-lag",
+      "prompt": "Give three lagging indicators.",
+      "answer": "The unemployment rate, consumer price inflation and bank lending rates.",
+      "section_key": "three-types"
+    },
+    {
+      "key": "pmi",
+      "prompt": "What PMI reading separates expansion from contraction?",
+      "answer": "50: above it activity is expanding, below it contracting.",
+      "section_key": "india"
+    },
+    {
+      "key": "yield",
+      "prompt": "What does an inverted yield curve signal?",
+      "answer": "A possible recession: short-term rates above long-term rates.",
+      "section_key": "three-types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three-types",
+      "title": "Three kinds of indicators",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Economic indicators are classified by **when they turn relative to the business cycle**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Timing",
+            "Examples",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Leading",
+              "Turn **before** the economy",
+              "Stock prices; new orders; building permits and housing starts; PMI new orders; consumer and business expectations; yield curve slope; money supply; average weekly hours",
+              "Forecasting turning points"
+            ],
+            [
+              "Coincident",
+              "Turn **with** the economy",
+              "Real GDP; industrial production; employment; real personal income; retail and manufacturing sales",
+              "Judging the current state"
+            ],
+            [
+              "Lagging",
+              "Turn **after** the economy",
+              "Unemployment rate; CPI inflation; bank lending rates; unit labour costs; outstanding loans; corporate profits reported",
+              "Confirming that a turn has occurred"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why unemployment lags",
+              "text": "Firms cut hours before jobs in a downturn and are slow to rehire in a recovery."
+            },
+            {
+              "label": "Why inflation lags",
+              "text": "Wages and prices adjust slowly, and monetary policy acts with long lags."
+            },
+            {
+              "label": "Yield curve",
+              "text": "Normally upward-sloping. An **inverted** curve (short rates above long rates) has preceded most US recessions."
+            },
+            {
+              "label": "Composite indices",
+              "text": "Because any one series gives false signals, indicators are combined: the Conference Board's Leading Economic Index and the **OECD's Composite Leading Indicators**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "procyclical",
+      "title": "Direction: procyclical, countercyclical, acyclical",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Direction",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Procyclical",
+              "Moves in the same direction as output",
+              "Employment, investment, imports, profits, tax revenue"
+            ],
+            [
+              "Countercyclical",
+              "Moves opposite to output",
+              "Unemployment rate, bankruptcies, welfare payments"
+            ],
+            [
+              "Acyclical",
+              "No clear relation",
+              "Some agricultural output"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Leading indicator",
+            "definition": "Changes before the economy turns; used to predict."
+          },
+          "b": {
+            "term": "Lagging indicator",
+            "definition": "Changes after the economy has turned; used to confirm."
+          },
+          "difference": "Timing relative to the cycle separates them.",
+          "test": "Would you use it to forecast, or to confirm?",
+          "common_error": "Treating the unemployment rate as a leading indicator."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indicators watched in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "Source",
+            "Timing"
+          ],
+          "rows": [
+            [
+              "Purchasing Managers' Index (manufacturing, services)",
+              "HSBC / S&P Global survey",
+              "Leading; 50 divides expansion from contraction"
+            ],
+            [
+              "Index of Industrial Production (IIP)",
+              "NSO",
+              "Coincident, monthly"
+            ],
+            [
+              "Index of Eight Core Industries",
+              "Office of the Economic Adviser, DPIIT",
+              "Coincident; coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity"
+            ],
+            [
+              "GST collections, e-way bills",
+              "GST Network",
+              "Coincident, high-frequency"
+            ],
+            [
+              "Bank credit and deposit growth",
+              "RBI",
+              "Credit growth is roughly coincident; loans outstanding lag"
+            ],
+            [
+              "Consumer Confidence and Industrial Outlook surveys",
+              "RBI",
+              "Leading: expectations"
+            ],
+            [
+              "CPI and WPI inflation",
+              "NSO; Office of the Economic Adviser",
+              "Lagging"
+            ],
+            [
+              "Unemployment rate (PLFS)",
+              "NSO",
+              "Lagging"
+            ],
+            [
+              "Automobile sales, rail freight, port cargo, power demand",
+              "Industry bodies and ministries",
+              "Coincident, high-frequency"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In one month: the manufacturing PMI falls from 56 to 49, the Sensex falls 8%, IIP growth is steady at 5% and CPI inflation rises from 5% to 6%. What do the indicators suggest?",
+          "steps": [
+            "PMI below 50 and falling share prices are leading signals of weaker activity ahead.",
+            "IIP is coincident: activity has not yet slowed.",
+            "CPI is lagging: it reflects past demand and cost pressure."
+          ],
+          "answer": "A slowdown is likely in coming months, though current output is steady; inflation will respond later."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Using indicators well",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "No single indicator is reliable; look for agreement among several."
+            },
+            {
+              "text": "Leading indicators give **false signals**: 'the stock market has predicted nine of the last five recessions' (Samuelson)."
+            },
+            {
+              "text": "Data are revised, sometimes heavily; first estimates can mislead."
+            },
+            {
+              "text": "Lead times vary from cycle to cycle."
+            },
+            {
+              "text": "Structural change alters relationships, so composite indices are periodically rebuilt."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is GDP a leading indicator?",
+              "a": "No. GDP is the main coincident measure of activity, and it is published with a delay of about two months, which is why analysts rely on monthly high-frequency indicators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stock market indices are a leading indicator."
+            },
+            {
+              "angle": "The unemployment rate is a lagging indicator."
+            },
+            {
+              "angle": "Industrial production is a coincident indicator."
+            },
+            {
+              "angle": "A PMI reading above 50 indicates expansion."
+            },
+            {
+              "angle": "An inverted yield curve is regarded as a leading indicator of recession."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

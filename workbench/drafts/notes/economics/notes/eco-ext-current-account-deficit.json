@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ext-current-account-deficit",
+  "title": "Current account deficit",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "External Sector",
+    "topic_id": "44e55f60-b81a-4666-ba02-6b39a8f2a96a",
+    "microtopic_id": "f9c1e603-1539-46b1-a717-2918a51037e8",
+    "microtopic_name": "Current account deficit"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+    "IMF, Balance of Payments and International Investment Position Manual, sixth edition (BPM6)",
+    "Report of the High Level Committee on Balance of Payments (Chairman: C. Rangarajan, 1993)"
+  ],
+  "one_line": "A current account deficit means a country's payments for goods, services, income and transfers exceed its receipts; it equals the excess of investment over saving and must be financed by capital inflows or reserves.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "components",
+      "prompt": "What are the components of the current account?",
+      "answer": "Trade in goods, trade in services, primary income (investment income, compensation of employees) and secondary income (transfers such as remittances).",
+      "section_key": "components"
+    },
+    {
+      "key": "definition",
+      "prompt": "What is a current account deficit?",
+      "answer": "An excess of current payments over current receipts.",
+      "section_key": "components"
+    },
+    {
+      "key": "saving",
+      "prompt": "How is the current account related to saving and investment?",
+      "answer": "Current account balance = national saving − domestic investment.",
+      "section_key": "identity"
+    },
+    {
+      "key": "financing",
+      "prompt": "How is a current account deficit financed?",
+      "answer": "By net capital inflows (FDI, portfolio investment, loans, NRI deposits) or by drawing down foreign exchange reserves.",
+      "section_key": "financing"
+    },
+    {
+      "key": "twin",
+      "prompt": "What is the twin deficit hypothesis?",
+      "answer": "A larger fiscal deficit lowers national saving and so widens the current account deficit.",
+      "section_key": "identity"
+    },
+    {
+      "key": "sustainable",
+      "prompt": "What level of CAD is regarded as sustainable for India?",
+      "answer": "About 2.5% of GDP; the Rangarajan Committee (1993) had suggested 1.6%.",
+      "section_key": "india"
+    },
+    {
+      "key": "invisibles",
+      "prompt": "What are invisibles?",
+      "answer": "Services, income and transfers: the current account other than merchandise trade.",
+      "section_key": "components"
+    }
+  ],
+  "sections": [
+    {
+      "key": "components",
+      "title": "What the current account contains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Contents",
+            "India's usual position"
+          ],
+          "rows": [
+            [
+              "Goods (merchandise)",
+              "Exports and imports of goods",
+              "Large **deficit**: crude oil, gold, electronics"
+            ],
+            [
+              "Services",
+              "Software, business, travel, transport, financial services",
+              "Large **surplus**: IT and business services"
+            ],
+            [
+              "Primary income",
+              "Interest, dividends and profits on investment; compensation of employees",
+              "**Deficit**: payments on foreign investment and debt"
+            ],
+            [
+              "Secondary income",
+              "Current transfers: workers' remittances, gifts, grants",
+              "Large **surplus**: India is the world's largest recipient of remittances"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **current account balance** is the sum of the four. A **deficit (CAD)** means the country spends more abroad than it earns. **Invisibles** is the older name for services, income and transfers together; India's surplus on invisibles offsets much of its merchandise deficit."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a quarter (US$ billion): merchandise exports 110, imports 198; net services +54; net primary income −13; net secondary income +38. Find the trade balance and the current account balance. If GDP for the quarter is 960, what is the ratio?",
+          "steps": [
+            "Trade balance = 110 − 198 = −88.",
+            "Current account = −88 + 54 − 13 + 38 = −9.",
+            "Ratio = 9 ÷ 960 = 0.94%."
+          ],
+          "answer": "A trade deficit of $88 billion but a current account deficit of only $9 billion, about 0.9% of GDP."
+        }
+      ]
+    },
+    {
+      "key": "identity",
+      "title": "The saving–investment view",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Current account identity",
+          "latex": "CA = S - I = (S_p - I) + (T - G)"
+        },
+        {
+          "type": "paragraph",
+          "text": "From national income accounting, the current account balance equals **national saving minus domestic investment**. A deficit means the country invests more than it saves and uses **foreign saving** to fill the gap. So a CAD is not bad in itself: a developing country that borrows abroad to finance productive investment can repay from the higher output."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Twin deficits",
+              "text": "If private saving and investment are unchanged, a rise in the fiscal deficit (lower public saving) shows up as a wider CAD."
+            },
+            {
+              "label": "Good and bad deficits",
+              "text": "A CAD driven by investment is healthier than one driven by consumption or gold imports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "financing",
+      "title": "Financing and sustainability",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "Foreign direct investment",
+              "Non-debt, stable"
+            ],
+            [
+              "Foreign portfolio investment",
+              "Non-debt, volatile"
+            ],
+            [
+              "External commercial borrowings, trade credit",
+              "Debt-creating"
+            ],
+            [
+              "NRI deposits",
+              "Debt-creating, interest-sensitive"
+            ],
+            [
+              "Drawdown of reserves",
+              "Used when capital inflows fall short"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sustainability",
+              "text": "A CAD is sustainable if it can be financed by stable inflows without a rising ratio of external debt to GDP."
+            },
+            {
+              "label": "Warning signs",
+              "text": "CAD well above 3% of GDP, reliance on short-term debt and portfolio flows, low reserve cover of imports."
+            },
+            {
+              "label": "Correction",
+              "text": "Depreciation of the currency, tighter fiscal and monetary policy, export promotion, import restraint (for example, duties on gold)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current account deficit",
+            "definition": "Shortfall on goods, services, income and transfers; a flow for the period."
+          },
+          "b": {
+            "term": "Fiscal deficit",
+            "definition": "Government's borrowing requirement; an internal balance in rupees."
+          },
+          "difference": "CAD is the nation's gap with the world; the fiscal deficit is the government's budget gap.",
+          "test": "Who is the borrower: the country or the government?",
+          "common_error": "Treating the trade deficit and the CAD as the same."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's record",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Current account balance",
+            "Context"
+          ],
+          "rows": [
+            [
+              "1990-91",
+              "Deficit of about 3% of GDP",
+              "Balance of payments crisis; reserves fell to about three weeks of imports"
+            ],
+            [
+              "2001-02 to 2003-04",
+              "Small surpluses",
+              "Software exports and remittances"
+            ],
+            [
+              "2012-13",
+              "Deficit of 4.8% of GDP: the record",
+              "High oil and gold imports; the 'taper tantrum' followed in 2013"
+            ],
+            [
+              "2020-21",
+              "Surplus of 0.9% of GDP",
+              "Pandemic collapse in imports"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cad-q2",
+              "claim": "India's current account deficit, Q2 (July–September) 2026-27",
+              "value": "US$19.2 billion, 2.0% of GDP (US$18.8 billion, 2.1%, a year earlier)",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64095"
+            },
+            {
+              "key": "cad-h1",
+              "claim": "India's current account deficit, April–September 2026",
+              "value": "US$25.4 billion, 1.4% of GDP (US$22.6 billion, 1.2%, a year earlier)",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64095"
+            },
+            {
+              "key": "invisibles",
+              "claim": "Net services receipts and private transfer receipts, Q2 2026-27",
+              "value": "Net services US$53.9 billion; remittances (gross private transfers) US$39.3 billion",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India, Developments in India's Balance of Payments, Q2 2026-27",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64095"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a current account surplus always better than a deficit?",
+              "a": "No. A surplus can reflect weak domestic investment and demand, as in 2020-21. For a capital-scarce economy a moderate deficit financed by stable inflows supports growth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Remittances are recorded in the current account (secondary income)."
+            },
+            {
+              "angle": "Current account balance = saving − investment."
+            },
+            {
+              "angle": "FDI is a capital (financial) account item, not a current account item."
+            },
+            {
+              "angle": "India's highest CAD was 4.8% of GDP in 2012-13."
+            },
+            {
+              "angle": "A CAD is financed by capital account surpluses or a drawdown of reserves."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-equilibrium-demand-supply-functions",
+  "title": "Equilibrium from demand and supply functions",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "40b9a2e9-38ea-49ef-8323-a4044c43f87e",
+    "microtopic_name": "Equilibrium from demand and supply functions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)",
+    "Chiang and Wainwright, Fundamental Methods of Mathematical Economics, ch. 3 (partial market equilibrium)"
+  ],
+  "one_line": "Set quantity demanded equal to quantity supplied, solve for price, then substitute back for quantity; a tax or subsidy shifts one function before you solve.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "method",
+      "prompt": "What is the first step in finding equilibrium from two functions?",
+      "answer": "Set Qd equal to Qs and solve for the price P.",
+      "section_key": "method"
+    },
+    {
+      "key": "formula",
+      "prompt": "For Qd = a − bP and Qs = −c + dP, what is the equilibrium price?",
+      "answer": "P* = (a + c) ÷ (b + d).",
+      "section_key": "method"
+    },
+    {
+      "key": "excess",
+      "prompt": "How do you find excess demand at a given price?",
+      "answer": "Compute Qd − Qs at that price; a positive value is a shortage, a negative value a surplus.",
+      "section_key": "excess"
+    },
+    {
+      "key": "tax",
+      "prompt": "How does a specific tax t on sellers change the supply function?",
+      "answer": "Sellers receive P − t, so replace P with (P − t) in the supply function.",
+      "section_key": "tax"
+    },
+    {
+      "key": "inverse",
+      "prompt": "What is an inverse demand function?",
+      "answer": "Price written as a function of quantity, such as P = 50 − 2Q.",
+      "section_key": "method"
+    },
+    {
+      "key": "check",
+      "prompt": "What two conditions must a sensible equilibrium satisfy?",
+      "answer": "Both the equilibrium price and the equilibrium quantity must be positive.",
+      "section_key": "method"
+    }
+  ],
+  "sections": [
+    {
+      "key": "method",
+      "title": "The method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **partial equilibrium** problem gives a demand function and a supply function for one good. The market clears where **Qd = Qs**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Write Qd and Qs as functions of the same price P. If you are given inverse functions (P in terms of Q), either invert them or set the two prices equal"
+            ],
+            [
+              "2",
+              "Set Qd = Qs and solve for P. This is the equilibrium price P*"
+            ],
+            [
+              "3",
+              "Substitute P* into either function to get the equilibrium quantity Q*. Check with the other function"
+            ],
+            [
+              "4",
+              "Confirm P* > 0 and Q* > 0"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "General linear case",
+          "latex": "Q_d = a - bP,\\quad Q_s = -c + dP \\;\\Rightarrow\\; P^* = \\frac{a + c}{b + d},\\quad Q^* = \\frac{ad - bc}{b + d}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Demand is Qd = 100 − 2P and supply is Qs = −20 + 4P. Find the equilibrium price and quantity.",
+          "steps": [
+            "Set 100 − 2P = −20 + 4P.",
+            "120 = 6P, so P* = 20.",
+            "Q* = 100 − 2(20) = 60. Check: −20 + 4(20) = 60."
+          ],
+          "answer": "P* = 20, Q* = 60."
+        }
+      ]
+    },
+    {
+      "key": "excess",
+      "title": "Excess demand and excess supply",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At any price other than P*, the market does not clear. **Excess demand** is Qd − Qs."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With the same functions, what is the market position at P = 15 and at P = 25?",
+          "steps": [
+            "At P = 15: Qd = 100 − 30 = 70; Qs = −20 + 60 = 40. Excess demand = 30.",
+            "At P = 25: Qd = 100 − 50 = 50; Qs = −20 + 100 = 80. Excess supply = 30."
+          ],
+          "answer": "A shortage of 30 units at P = 15; a surplus of 30 units at P = 25."
+        },
+        {
+          "type": "paragraph",
+          "text": "The same working handles **price controls**: a ceiling of 15 produces the shortage of 30; a floor of 25 produces the surplus of 30."
+        }
+      ]
+    },
+    {
+      "key": "tax",
+      "title": "A tax or subsidy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **specific tax** of t per unit collected from sellers means sellers keep P − t. Replace P by (P − t) in the supply function, then solve as before. The new P* is the price **buyers pay**; sellers receive P* − t."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A tax of ₹6 per unit is imposed on sellers in the market above. Find the new equilibrium, the tax burden on each side and the tax revenue.",
+          "steps": [
+            "New supply: Qs = −20 + 4(P − 6) = −44 + 4P.",
+            "Set 100 − 2P = −44 + 4P: 144 = 6P, so buyers pay P = 24.",
+            "Sellers receive 24 − 6 = 18. Quantity = 100 − 48 = 52.",
+            "Buyers' burden = 24 − 20 = 4; sellers' burden = 20 − 18 = 2.",
+            "Revenue = 6 × 52 = 312."
+          ],
+          "answer": "Buyers pay 24, sellers get 18, quantity 52. Buyers bear ₹4 and sellers ₹2 of the ₹6 tax; revenue is ₹312."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Subsidy",
+              "text": "A subsidy of s per unit to sellers is a negative tax: replace P by (P + s) in the supply function. Price to buyers falls and quantity rises."
+            },
+            {
+              "label": "Tax on buyers",
+              "text": "If the tax is collected from buyers instead, replace P by (P + t) in the demand function. The outcome for both sides is identical."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Price buyers pay",
+            "definition": "The market price including the tax."
+          },
+          "b": {
+            "term": "Price sellers receive",
+            "definition": "The market price minus the per-unit tax."
+          },
+          "difference": "The two prices differ by exactly the tax per unit.",
+          "test": "After a tax, always state both prices.",
+          "common_error": "Reporting one equilibrium price after a tax and ignoring the wedge."
+        }
+      ]
+    },
+    {
+      "key": "shifts",
+      "title": "Shifts in a function",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A rise in income, a change in tastes or a new cost changes the **intercept** of a function. Re-solve with the new function."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Income growth raises demand to Qd = 130 − 2P; supply is unchanged at Qs = −20 + 4P. Find the new equilibrium.",
+          "steps": [
+            "130 − 2P = −20 + 4P, so 150 = 6P and P* = 25.",
+            "Q* = 130 − 50 = 80."
+          ],
+          "answer": "Price rises from 20 to 25 and quantity from 60 to 80."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if the functions are given as P = 50 − 2Q and P = 10 + 2Q?",
+              "a": "Set the two prices equal: 50 − 2Q = 10 + 2Q, so Q* = 10 and P* = 30. There is no need to invert them first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Given Qd and Qs, find P*: set them equal; distractors usually come from sign errors on the intercept."
+            },
+            {
+              "angle": "Excess demand at a stated price: compute Qd − Qs."
+            },
+            {
+              "angle": "After a per-unit tax, the price paid by buyers rises by less than the tax unless supply is perfectly elastic."
+            },
+            {
+              "angle": "A subsidy to producers shifts supply to the right and lowers the buyers' price."
+            },
+            {
+              "angle": "With inverse functions, equate the two prices and solve for Q first."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

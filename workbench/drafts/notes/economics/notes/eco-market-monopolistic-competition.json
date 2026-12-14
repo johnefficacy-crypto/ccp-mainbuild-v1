@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-market-monopolistic-competition",
+  "title": "Monopolistic competition and product differentiation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Market Structures",
+    "topic_id": "267f706a-560e-42c5-96ad-5aa5f24ced76",
+    "microtopic_id": "81287df5-8747-4039-99ec-68893e93f057",
+    "microtopic_name": "Monopolistic competition and product differentiation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Chamberlin, E.H. (1933), The Theory of Monopolistic Competition",
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "Many firms sell differentiated products with free entry: each has some pricing power, but entry removes supernormal profit, leaving firms with excess capacity in the long run.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "author",
+      "prompt": "Who developed the theory of monopolistic competition?",
+      "answer": "Edward Chamberlin (1933); Joan Robinson developed 'imperfect competition' the same year.",
+      "section_key": "features"
+    },
+    {
+      "key": "features",
+      "prompt": "What are the key features?",
+      "answer": "Many sellers, differentiated products, free entry and exit, and heavy selling costs.",
+      "section_key": "features"
+    },
+    {
+      "key": "demand",
+      "prompt": "What does the firm's demand curve look like?",
+      "answer": "Downward-sloping and highly elastic, because close substitutes exist.",
+      "section_key": "features"
+    },
+    {
+      "key": "long-run",
+      "prompt": "What is the long-run equilibrium condition?",
+      "answer": "MR = MC and P = AC, with the demand curve tangent to the falling part of the AC curve.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "excess",
+      "prompt": "What is excess capacity?",
+      "answer": "The gap between the output at minimum average cost and the firm's actual long-run output.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "profit",
+      "prompt": "What profit does a firm earn in the long run?",
+      "answer": "Normal profit only; entry removes supernormal profit.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "selling",
+      "prompt": "What are selling costs?",
+      "answer": "Spending on advertising and promotion to shift the firm's demand curve; a hallmark of this market.",
+      "section_key": "differentiation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Edward Chamberlin (1933)** described a market that blends monopoly and competition. Each firm has a **monopoly over its own brand**, but faces **competition from many close substitutes**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Many sellers",
+              "text": "Each has a small market share and acts independently; no firm watches a particular rival."
+            },
+            {
+              "label": "Product differentiation",
+              "text": "Products are similar but not identical: toothpaste, soaps, restaurants, clothing brands."
+            },
+            {
+              "label": "Free entry and exit",
+              "text": "As in perfect competition, so long-run profit is only normal."
+            },
+            {
+              "label": "Selling costs",
+              "text": "Advertising and promotion are central."
+            },
+            {
+              "label": "Product group",
+              "text": "Chamberlin spoke of a 'group' of firms making close substitutes, not an industry with one product."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The firm's demand curve **slopes downward** but is **highly elastic**: a price rise loses many, but not all, customers. So MR lies below AR, as in monopoly."
+        }
+      ]
+    },
+    {
+      "key": "differentiation",
+      "title": "Product differentiation and non-price competition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis of differentiation",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Physical features",
+              "Design, quality, ingredients"
+            ],
+            [
+              "Image",
+              "Brand name, packaging, advertising"
+            ],
+            [
+              "Location and convenience",
+              "A shop near the customer"
+            ],
+            [
+              "Service",
+              "After-sales support, delivery, credit"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because raising price loses customers, firms compete through **non-price competition**: product variation and **selling costs**. Advertising aims to shift the demand curve to the right and make it less elastic. Critics call much of it wasteful; defenders say it informs buyers and supports variety."
+        }
+      ]
+    },
+    {
+      "key": "short-run",
+      "title": "Short-run equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The firm produces where **MR = MC** and charges the price on its demand curve. It may earn **supernormal profit**, **normal profit** or a **loss**, exactly as a monopolist can."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A café faces demand P = 50 − Q and has total cost TC = 100 + 10Q. Find its short-run price, output and profit.",
+          "steps": [
+            "MR = 50 − 2Q; MC = 10.",
+            "MR = MC: Q = 20, P = 30.",
+            "Profit = 30 × 20 − (100 + 200) = 300."
+          ],
+          "answer": "P = 30, Q = 20, supernormal profit of 300, which will attract entry."
+        }
+      ]
+    },
+    {
+      "key": "long-run",
+      "title": "Long-run equilibrium and excess capacity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Supernormal profit attracts new firms with similar products. Each existing firm loses customers, so its demand curve **shifts left and becomes more elastic** until it is **tangent to the AC curve**."
+        },
+        {
+          "type": "formula",
+          "label": "Long-run equilibrium",
+          "latex": "MR = MC \\quad\\text{and}\\quad P = AR = AC > MC"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Normal profit",
+              "text": "Price equals average cost, so supernormal profit is zero."
+            },
+            {
+              "label": "Excess capacity",
+              "text": "Tangency with a downward-sloping demand curve must occur on the **falling part** of the AC curve. Output is below the level that minimises AC. The unused gap is **excess capacity**."
+            },
+            {
+              "label": "Inefficiency",
+              "text": "P > MC (allocative inefficiency) and AC is not at its minimum (productive inefficiency)."
+            },
+            {
+              "label": "Offsetting benefit",
+              "text": "Consumers gain product variety, which may be worth the higher cost."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Perfect competition",
+            "Monopolistic competition",
+            "Monopoly"
+          ],
+          "rows": [
+            [
+              "Number of firms",
+              "Many",
+              "Many",
+              "One"
+            ],
+            [
+              "Product",
+              "Identical",
+              "Differentiated",
+              "Unique"
+            ],
+            [
+              "Firm's demand curve",
+              "Horizontal",
+              "Downward, very elastic",
+              "Downward, less elastic"
+            ],
+            [
+              "Entry",
+              "Free",
+              "Free",
+              "Blocked"
+            ],
+            [
+              "Long-run profit",
+              "Normal",
+              "Normal",
+              "Can be supernormal"
+            ],
+            [
+              "P versus MC",
+              "P = MC",
+              "P > MC",
+              "P > MC"
+            ],
+            [
+              "Excess capacity",
+              "None",
+              "Yes",
+              "Possible"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monopolistic competition",
+            "definition": "Many firms, differentiated products, free entry; firms ignore rivals' reactions."
+          },
+          "b": {
+            "term": "Oligopoly",
+            "definition": "A few large firms whose decisions depend on how rivals will react."
+          },
+          "difference": "Number of firms and interdependence separate the two.",
+          "test": "Does one firm's price cut provoke a response from named rivals? Then it is oligopoly.",
+          "common_error": "Classifying any branded-goods market as monopolistic competition."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The theory of monopolistic competition is associated with Chamberlin."
+            },
+            {
+              "angle": "In the long run, firms under monopolistic competition earn normal profit."
+            },
+            {
+              "angle": "Excess capacity is a feature of long-run equilibrium under monopolistic competition."
+            },
+            {
+              "angle": "Product differentiation is the distinguishing feature (distractors: homogeneous product, single seller)."
+            },
+            {
+              "angle": "Long-run tangency occurs on the falling part of the AC curve."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

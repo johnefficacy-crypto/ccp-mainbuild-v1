@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-unemployment-types",
+  "title": "Unemployment types: structural, frictional, cyclical",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "7b3b2b30-eb02-40e1-a3b9-f12024dbb089",
+    "microtopic_name": "Unemployment types — structural, frictional, cyclical"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)",
+    "MoSPI, Periodic Labour Force Survey (PLFS) monthly bulletin, October 2026",
+    "Friedman, M. (1968), 'The Role of Monetary Policy', American Economic Review"
+  ],
+  "one_line": "Frictional unemployment comes from job search, structural from a mismatch of skills or location, and cyclical from weak demand; the first two make up the natural rate, which persists even at full employment.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "frictional",
+      "prompt": "What is frictional unemployment?",
+      "answer": "Short-term unemployment while workers move between jobs or search for a first job.",
+      "section_key": "types"
+    },
+    {
+      "key": "structural",
+      "prompt": "What is structural unemployment?",
+      "answer": "Longer-term unemployment from a mismatch between workers' skills or locations and the jobs available.",
+      "section_key": "types"
+    },
+    {
+      "key": "cyclical",
+      "prompt": "What is cyclical unemployment?",
+      "answer": "Unemployment caused by a fall in aggregate demand during a downturn; also called demand-deficient or Keynesian unemployment.",
+      "section_key": "types"
+    },
+    {
+      "key": "natural",
+      "prompt": "What is the natural rate of unemployment?",
+      "answer": "Frictional plus structural unemployment: the rate when the economy is at full employment.",
+      "section_key": "natural-rate"
+    },
+    {
+      "key": "disguised",
+      "prompt": "What is disguised unemployment?",
+      "answer": "More people work than are needed; the marginal product of the extra workers is zero. Common in agriculture.",
+      "section_key": "india"
+    },
+    {
+      "key": "okun",
+      "prompt": "What does Okun's law state?",
+      "answer": "Each 1 percentage point of unemployment above the natural rate goes with roughly 2% of output lost.",
+      "section_key": "natural-rate"
+    },
+    {
+      "key": "rate",
+      "prompt": "How is the unemployment rate calculated?",
+      "answer": "Unemployed persons as a percentage of the labour force (employed plus unemployed).",
+      "section_key": "measurement"
+    }
+  ],
+  "sections": [
+    {
+      "key": "measurement",
+      "title": "Measuring unemployment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person is **unemployed** if they are without work, available for work and seeking it. People who are not seeking work (students, homemakers, retired people) are **outside the labour force**."
+        },
+        {
+          "type": "formula",
+          "label": "Unemployment rate",
+          "latex": "UR = \\frac{\\text{Unemployed}}{\\text{Labour force}} \\times 100,\\qquad \\text{Labour force} = \\text{Employed} + \\text{Unemployed}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Labour force participation rate (LFPR)",
+              "definition": "Labour force as a percentage of the population."
+            },
+            {
+              "term": "Worker population ratio (WPR)",
+              "definition": "Employed persons as a percentage of the population."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a population of 1,000 adults, 520 are employed, 30 are looking for work and 450 are not seeking work. Find the LFPR, WPR and unemployment rate.",
+          "steps": [
+            "Labour force = 520 + 30 = 550.",
+            "LFPR = 550 ÷ 1,000 = 55%.",
+            "WPR = 520 ÷ 1,000 = 52%.",
+            "UR = 30 ÷ 550."
+          ],
+          "answer": "LFPR 55%, WPR 52%, unemployment rate about 5.5%."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The three main types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Cause",
+            "Duration",
+            "Remedy"
+          ],
+          "rows": [
+            [
+              "Frictional",
+              "Time taken to search and match: people changing jobs, new entrants",
+              "Short",
+              "Better job information, placement services"
+            ],
+            [
+              "Structural",
+              "Mismatch of skills or location with available jobs, caused by technology, trade or shifts in demand between industries",
+              "Long",
+              "Retraining, education, mobility support"
+            ],
+            [
+              "Cyclical",
+              "Deficient aggregate demand in a recession",
+              "As long as the downturn",
+              "Expansionary fiscal and monetary policy"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Seasonal",
+              "text": "Work available only in certain seasons: agriculture, tourism, sugar mills."
+            },
+            {
+              "label": "Technological",
+              "text": "A form of structural unemployment caused by automation."
+            },
+            {
+              "label": "Voluntary and involuntary",
+              "text": "Voluntary: unwilling to work at the going wage. Involuntary: willing but unable to find work; Keynes's concern."
+            },
+            {
+              "label": "Classical (real-wage)",
+              "text": "Wages held above the market-clearing level, for example by a minimum wage."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Structural unemployment",
+            "definition": "Jobs exist, but workers lack the required skills or live elsewhere."
+          },
+          "b": {
+            "term": "Cyclical unemployment",
+            "definition": "Not enough jobs overall, because total demand is weak."
+          },
+          "difference": "Structural is a mismatch; cyclical is a shortage of demand.",
+          "test": "Are vacancies and unemployment both high? Then it is structural.",
+          "common_error": "Prescribing demand stimulus for structural unemployment; it mainly raises inflation."
+        }
+      ]
+    },
+    {
+      "key": "natural-rate",
+      "title": "Natural rate and full employment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Full employment** does not mean zero unemployment. Some frictional and structural unemployment always exists. Their sum is the **natural rate of unemployment** (Friedman, 1968; Phelps), close in practice to the **NAIRU**, the rate at which inflation is stable."
+        },
+        {
+          "type": "formula",
+          "label": "Decomposition",
+          "latex": "\\text{Actual unemployment} = \\text{Natural rate} + \\text{Cyclical unemployment}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "At full employment",
+              "text": "Cyclical unemployment is zero and output equals **potential output**."
+            },
+            {
+              "label": "Okun's law",
+              "text": "For each **1 percentage point** by which unemployment exceeds the natural rate, output falls about **2%** below potential."
+            },
+            {
+              "label": "Hysteresis",
+              "text": "Long spells of cyclical unemployment can erode skills and raise the natural rate itself."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The natural rate is 5% and actual unemployment is 7%. By roughly how much is output below potential?",
+          "steps": [
+            "Cyclical unemployment = 7 − 5 = 2 percentage points.",
+            "Okun's law: 2 × 2%."
+          ],
+          "answer": "About 4% below potential output."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Forms seen in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disguised unemployment",
+              "text": "More workers on a family farm than needed; removing some would not reduce output (marginal product zero). Associated with Ragnar Nurkse and Arthur Lewis's surplus-labour model."
+            },
+            {
+              "label": "Underemployment",
+              "text": "People working fewer hours or below their skill level."
+            },
+            {
+              "label": "Educated unemployment",
+              "text": "Graduates unable to find suitable jobs: a structural mismatch."
+            },
+            {
+              "label": "How it is measured",
+              "text": "The **Periodic Labour Force Survey (PLFS)** of the NSO, annual since 2017-18, uses **usual status** (reference period of a year) and **current weekly status** (reference period of a week). Since **2025** it also gives **monthly** all-India estimates on the weekly basis."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "plfs-ur",
+              "claim": "All-India unemployment rate, age 15 and above, current weekly status (PLFS monthly bulletin, October 2026)",
+              "value": "4.9% (5.2% in October 2025)",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is India's measured unemployment rate low when jobs are a major concern?",
+              "a": "Because few people can afford to be fully unemployed; many are counted as employed in low-productivity self-employment or casual work. The problem shows up more as underemployment and disguised unemployment than as open unemployment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Unemployment arising from a mismatch of skills is structural."
+            },
+            {
+              "angle": "Unemployment during a recession is cyclical."
+            },
+            {
+              "angle": "Disguised unemployment means the marginal productivity of labour is zero."
+            },
+            {
+              "angle": "The natural rate of unemployment = frictional + structural unemployment."
+            },
+            {
+              "angle": "The unemployment rate is calculated as a percentage of the labour force, not of the population."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

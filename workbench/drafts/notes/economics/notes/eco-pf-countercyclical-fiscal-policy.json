@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-countercyclical-fiscal-policy",
+  "title": "Countercyclical fiscal policy",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "deb7e551-014c-4491-9f5d-c5c3d1db7968",
+    "microtopic_name": "Countercyclical fiscal policy"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard texts (Musgrave and Musgrave, Public Finance in Theory and Practice; Dornbusch, Fischer and Startz, Macroeconomics)",
+    "Keynes (1936), The General Theory",
+    "Lerner (1943), 'Functional Finance and the Federal Debt'",
+    "Fiscal Responsibility and Budget Management Act, 2003, Section 4 (escape clause)"
+  ],
+  "one_line": "Countercyclical fiscal policy leans against the business cycle: higher spending or lower taxes in a downturn, the reverse in a boom, so that deficits in bad years are offset by restraint in good ones.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is countercyclical fiscal policy?",
+      "answer": "Using taxes and spending to offset the cycle: expansionary in recessions, contractionary in booms.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "procyclical",
+      "prompt": "What is procyclical fiscal policy?",
+      "answer": "Policy that moves with the cycle: spending more in booms and cutting in slumps, which amplifies fluctuations.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "gap",
+      "prompt": "How large a rise in government spending closes a recessionary gap?",
+      "answer": "The output gap divided by the government spending multiplier.",
+      "section_key": "arithmetic"
+    },
+    {
+      "key": "bbm",
+      "prompt": "What is the balanced budget multiplier?",
+      "answer": "One: an equal rise in spending and taxes raises income by the same amount.",
+      "section_key": "arithmetic"
+    },
+    {
+      "key": "lags",
+      "prompt": "Name the three lags of discretionary policy.",
+      "answer": "Recognition lag, decision (legislative) lag and implementation (and impact) lag.",
+      "section_key": "limits"
+    },
+    {
+      "key": "ricardian",
+      "prompt": "What does Ricardian equivalence claim?",
+      "answer": "A debt-financed tax cut does not raise demand, because households save it to pay future taxes (Barro).",
+      "section_key": "limits"
+    },
+    {
+      "key": "escape",
+      "prompt": "What deviation does the FRBM escape clause allow?",
+      "answer": "Up to 0.5 percentage points of GDP from the fiscal deficit target in a year.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Countercyclical fiscal policy** changes government spending and taxes to **offset** swings in private demand. Its basis is **Keynes's** argument that an economy can settle below full employment and that the government should fill the gap in demand. **Abba Lerner's functional finance** carried this further: judge the budget by its effect on employment and prices, not by whether it balances."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Policy",
+            "Measures",
+            "Budget"
+          ],
+          "rows": [
+            [
+              "Recession",
+              "Expansionary",
+              "Raise public spending, cut taxes, raise transfers",
+              "Deficit widens"
+            ],
+            [
+              "Boom / inflation",
+              "Contractionary",
+              "Cut spending, raise taxes",
+              "Deficit narrows or turns to surplus"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Procyclical** policy does the opposite and makes cycles worse. It is common in developing and commodity-exporting countries, where revenue and access to borrowing rise in booms and vanish in slumps."
+        }
+      ]
+    },
+    {
+      "key": "arithmetic",
+      "title": "The arithmetic",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Multipliers (lump-sum taxes)",
+          "latex": "k_G = \\frac{1}{1-c},\\qquad k_T = \\frac{-c}{1-c},\\qquad k_G + k_T = 1"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Potential output is ₹10,000 crore and actual output ₹9,400 crore. MPC is 0.75. What increase in government spending, or what tax cut, closes the gap?",
+          "steps": [
+            "Gap = 10,000 − 9,400 = ₹600 crore.",
+            "Spending multiplier = 1 ÷ (1 − 0.75) = 4; ΔG = 600 ÷ 4 = ₹150 crore.",
+            "Tax multiplier = −0.75 ÷ 0.25 = −3; tax cut = 600 ÷ 3 = ₹200 crore."
+          ],
+          "answer": "A ₹150 crore rise in spending or a ₹200 crore tax cut. Spending is more powerful per rupee because part of a tax cut is saved."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balanced budget multiplier",
+              "text": "Raising spending and taxes by the same amount raises income by that amount: the multiplier is 1."
+            },
+            {
+              "label": "Composition matters",
+              "text": "Multipliers are larger for capital spending and transfers to the poor than for tax cuts to high earners."
+            },
+            {
+              "label": "State of the economy",
+              "text": "Multipliers are larger in deep recessions and when monetary policy accommodates; smaller in open economies and near full employment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Limit",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Lags",
+              "Recognition, decision and implementation lags can make the stimulus arrive after recovery has begun"
+            ],
+            [
+              "Crowding out",
+              "Government borrowing raises interest rates and reduces private investment"
+            ],
+            [
+              "Ricardian equivalence",
+              "Households may save a tax cut in anticipation of future taxes"
+            ],
+            [
+              "Asymmetry",
+              "Governments readily expand in slumps but rarely tighten in booms, so debt ratchets up: the **deficit bias**"
+            ],
+            [
+              "Fiscal space",
+              "High debt or costly borrowing limits what can be done"
+            ],
+            [
+              "Open economy",
+              "Part of the stimulus leaks into imports; under flexible exchange rates the currency may appreciate"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Countercyclical policy",
+            "definition": "Moves against the cycle; stabilises output."
+          },
+          "b": {
+            "term": "Procyclical policy",
+            "definition": "Moves with the cycle; amplifies booms and slumps."
+          },
+          "difference": "Counter offsets private demand; pro reinforces it.",
+          "test": "Does the deficit rise when growth falls? Then it is countercyclical.",
+          "common_error": "Calling austerity during a recession countercyclical."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Episode",
+            "Response"
+          ],
+          "rows": [
+            [
+              "2008-09 global crisis",
+              "Tax cuts and higher spending; fiscal deficit rose from 2.5% of GDP in 2007-08 to 6% in 2008-09; FRBM targets suspended"
+            ],
+            [
+              "2020-21 pandemic",
+              "Fiscal deficit rose to 9.2% of GDP; free foodgrains, credit guarantees, higher capital spending"
+            ],
+            [
+              "2021-22 onwards",
+              "Consolidation with a shift to capital expenditure; deficit brought below 4.5% by 2025-26"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FRBM escape clause",
+              "text": "On the N.K. Singh Committee's recommendation, the Act (amended 2018) lets the Centre exceed the fiscal deficit target by up to **0.5 percentage points of GDP** for national security, war, national calamity, collapse of agriculture, structural reforms or a sharp fall in real output growth."
+            },
+            {
+              "label": "Buoyancy clause",
+              "text": "The Committee also proposed tightening by 0.5 points when growth is well above trend."
+            },
+            {
+              "label": "Debt anchor",
+              "text": "From 2026-27 the Centre targets the debt-to-GDP ratio, which leaves more room to vary the annual deficit over the cycle."
+            },
+            {
+              "label": "Quality",
+              "text": "Capital expenditure has a larger and longer-lasting multiplier than revenue expenditure."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fiscal-deficit",
+              "claim": "Centre's fiscal deficit",
+              "value": "4.3% of GDP, ₹16.96 lakh crore (2026-27 BE); 4.4%, ₹15.58 lakh crore (2025-26 RE); 4.8% (2024-25 actual)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            },
+            {
+              "key": "debt-gdp",
+              "claim": "Central government debt-to-GDP ratio",
+              "value": "55.6% (2026-27 BE); 56.1% (2025-26 RE); target 50 ± 1% by 31 March 2031",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does countercyclical policy mean permanent deficits?",
+              "a": "No. It means deficits in bad years and smaller deficits or surpluses in good years, so that debt stays stable over the cycle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "During a recession, countercyclical fiscal policy increases government expenditure and/or reduces taxes."
+            },
+            {
+              "angle": "The balanced budget multiplier equals one."
+            },
+            {
+              "angle": "The government spending multiplier is larger than the tax multiplier."
+            },
+            {
+              "angle": "Crowding out limits the effectiveness of expansionary fiscal policy."
+            },
+            {
+              "angle": "The FRBM escape clause permits a deviation of 0.5% of GDP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

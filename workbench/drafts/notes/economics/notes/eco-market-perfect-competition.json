@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-market-perfect-competition",
+  "title": "Perfect competition",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Market Structures",
+    "topic_id": "267f706a-560e-42c5-96ad-5aa5f24ced76",
+    "microtopic_id": "f562773b-4f07-4b89-8895-373d1fe1a524",
+    "microtopic_name": "Perfect competition"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "Many price-taking firms sell an identical product with free entry and exit; each produces where price equals marginal cost, and in the long run earns only normal profit at minimum average cost.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "features",
+      "prompt": "Name four features of perfect competition.",
+      "answer": "Many buyers and sellers, a homogeneous product, free entry and exit, and perfect knowledge.",
+      "section_key": "features"
+    },
+    {
+      "key": "price-taker",
+      "prompt": "Why is a perfectly competitive firm a price taker?",
+      "answer": "It is too small to affect the market price and sells an identical product, so it faces a horizontal demand curve.",
+      "section_key": "features"
+    },
+    {
+      "key": "revenue",
+      "prompt": "What is the relation between price, AR and MR for the firm?",
+      "answer": "P = AR = MR.",
+      "section_key": "short-run"
+    },
+    {
+      "key": "rule",
+      "prompt": "What is the profit-maximising rule?",
+      "answer": "Produce where MC = MR (= P), with MC rising.",
+      "section_key": "short-run"
+    },
+    {
+      "key": "shutdown",
+      "prompt": "When does a firm shut down in the short run?",
+      "answer": "When price falls below minimum average variable cost.",
+      "section_key": "short-run"
+    },
+    {
+      "key": "long-run",
+      "prompt": "What is the long-run equilibrium condition?",
+      "answer": "P = MR = MC = minimum AC; firms earn only normal profit.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "supply",
+      "prompt": "What is the firm's short-run supply curve?",
+      "answer": "Its marginal cost curve above minimum average variable cost.",
+      "section_key": "short-run"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Large numbers",
+              "text": "Many buyers and sellers; each is too small to influence the market price."
+            },
+            {
+              "label": "Homogeneous product",
+              "text": "All firms sell an identical good, so buyers do not care who the seller is."
+            },
+            {
+              "label": "Free entry and exit",
+              "text": "No barriers to firms entering or leaving in the long run."
+            },
+            {
+              "label": "Perfect knowledge",
+              "text": "Buyers and sellers know the ruling price."
+            },
+            {
+              "label": "Perfect mobility",
+              "text": "Factors of production can move freely; no transport costs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "With only the first three conditions the market is called **pure competition**. The firm is a **price taker**: it can sell any quantity at the market price and nothing above it, so its demand curve is **horizontal** (perfectly elastic). The **industry** demand curve still slopes downward; price is set by industry demand and supply."
+        }
+      ]
+    },
+    {
+      "key": "short-run",
+      "title": "Short-run equilibrium of the firm",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because the firm sells every unit at the same price, **P = AR = MR**. Profit is greatest where **MC = MR**, with the MC curve cutting MR **from below**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "At the MC = MR output",
+            "Result"
+          ],
+          "rows": [
+            [
+              "P > AC",
+              "Supernormal (abnormal) profit"
+            ],
+            [
+              "P = AC",
+              "Normal profit: the break-even point at minimum AC"
+            ],
+            [
+              "AVC < P < AC",
+              "Loss, but the firm keeps producing because it covers variable cost and part of fixed cost"
+            ],
+            [
+              "P = minimum AVC",
+              "Shutdown point"
+            ],
+            [
+              "P < AVC",
+              "Shut down: losses would exceed fixed cost"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The firm's **short-run supply curve** is its **MC curve above minimum AVC**. The industry supply curve is the horizontal sum of these."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm's total cost is TC = 100 + 2Q + Q². The market price is ₹42. Find output and profit.",
+          "steps": [
+            "MC = 2 + 2Q. Set MC = P: 2 + 2Q = 42, so Q = 20.",
+            "Revenue = 42 × 20 = 840.",
+            "Cost = 100 + 40 + 400 = 540."
+          ],
+          "answer": "Output 20 units; profit ₹300 (supernormal, so entry will follow)."
+        }
+      ]
+    },
+    {
+      "key": "long-run",
+      "title": "Long-run equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Free entry and exit** removes supernormal profit and losses. If firms earn supernormal profit, new firms enter, industry supply rises and price falls. If firms make losses, some leave and price rises. Adjustment stops when price equals **minimum long-run average cost**."
+        },
+        {
+          "type": "formula",
+          "label": "Long-run equilibrium",
+          "latex": "P = AR = MR = MC = \\text{minimum } AC"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Normal profit",
+              "text": "Every firm earns only normal profit, which is included in cost."
+            },
+            {
+              "label": "Productive efficiency",
+              "text": "Output is produced at minimum average cost."
+            },
+            {
+              "label": "Allocative efficiency",
+              "text": "Price equals marginal cost, so resources go where consumers value them most."
+            },
+            {
+              "label": "Long-run industry supply",
+              "text": "Horizontal in a constant-cost industry, upward-sloping in an increasing-cost industry, downward-sloping in a decreasing-cost industry."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Break-even point",
+            "definition": "Price equals minimum average total cost; the firm earns normal profit."
+          },
+          "b": {
+            "term": "Shutdown point",
+            "definition": "Price equals minimum average variable cost; below it the firm stops producing."
+          },
+          "difference": "Break-even uses AC; shutdown uses AVC.",
+          "test": "Shutdown is the lower of the two prices.",
+          "common_error": "Saying a firm closes as soon as it makes a loss."
+        }
+      ]
+    },
+    {
+      "key": "relevance",
+      "title": "Why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Few real markets meet every condition; agricultural commodity markets and some financial markets come closest. Perfect competition is the **benchmark** against which monopoly and other structures are judged: it has no deadweight loss, no excess capacity and no persistent abnormal profit."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why would a firm keep producing at a loss?",
+              "a": "In the short run fixed costs must be paid whether or not it produces. If price covers average variable cost, producing loses less than shutting down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Under perfect competition, the firm's demand curve is perfectly elastic."
+            },
+            {
+              "angle": "P = AR = MR holds only under perfect competition."
+            },
+            {
+              "angle": "The short-run supply curve is the MC curve above minimum AVC."
+            },
+            {
+              "angle": "In long-run equilibrium, firms earn normal profit and P = minimum AC."
+            },
+            {
+              "angle": "The shutdown point is where price equals minimum AVC."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

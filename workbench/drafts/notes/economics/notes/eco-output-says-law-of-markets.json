@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-says-law-of-markets",
+  "title": "Say's law of markets",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "2be9da34-f0a8-4147-b758-553a6c53b153",
+    "microtopic_name": "Say's law of markets"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Say, J.B. (1803), A Treatise on Political Economy",
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)"
+  ],
+  "one_line": "Say's law holds that supply creates its own demand, so general overproduction and lasting unemployment are impossible; it underpins the classical full-employment model that Keynes rejected.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "statement",
+      "prompt": "State Say's law.",
+      "answer": "Supply creates its own demand: the act of production generates the income needed to buy the output.",
+      "section_key": "statement"
+    },
+    {
+      "key": "author",
+      "prompt": "Who formulated the law, and when?",
+      "answer": "Jean-Baptiste Say, a French economist, in 1803.",
+      "section_key": "statement"
+    },
+    {
+      "key": "implication",
+      "prompt": "What does the law imply about general overproduction?",
+      "answer": "It is impossible; only temporary gluts of particular goods can occur.",
+      "section_key": "implications"
+    },
+    {
+      "key": "saving",
+      "prompt": "How does the classical model ensure saving is spent?",
+      "answer": "The rate of interest adjusts so that saving equals investment.",
+      "section_key": "mechanisms"
+    },
+    {
+      "key": "wages",
+      "prompt": "How does the classical model remove unemployment?",
+      "answer": "Flexible money wages fall until all who want work at the going real wage are employed.",
+      "section_key": "mechanisms"
+    },
+    {
+      "key": "money",
+      "prompt": "What role does money play under Say's law?",
+      "answer": "It is only a medium of exchange (a veil); it is not held for its own sake.",
+      "section_key": "assumptions"
+    },
+    {
+      "key": "keynes",
+      "prompt": "What was Keynes's central objection?",
+      "answer": "Income need not all be spent: saving may exceed investment, so demand can fall short of supply.",
+      "section_key": "criticism"
+    }
+  ],
+  "sections": [
+    {
+      "key": "statement",
+      "title": "The law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**J.B. Say (1803)** argued that people produce goods in order to exchange them for other goods. Production therefore creates, at the same time, the **income** with which output is bought. The idea is usually summarised as **'supply creates its own demand'**, a phrase Keynes used for it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Barter version",
+              "text": "In a barter economy the law is a truism: offering one good is demanding another."
+            },
+            {
+              "label": "Money version",
+              "text": "In a money economy it requires that income earned is **promptly spent**, on consumption or, through saving, on investment goods."
+            },
+            {
+              "label": "Supporters",
+              "text": "James Mill, David Ricardo and J.S. Mill accepted it; Malthus and later Marx disputed it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "implications",
+      "title": "What follows from it",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Implication",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "No general overproduction",
+              "Total demand always equals total supply. A glut of one good is matched by a shortage of another and is corrected by price changes"
+            ],
+            [
+              "Full employment is normal",
+              "Any unemployment is temporary or voluntary; the economy returns to full employment by itself"
+            ],
+            [
+              "Saving is investment",
+              "Whatever is saved is lent and invested, so saving does not reduce demand"
+            ],
+            [
+              "Laissez-faire",
+              "No need for government to manage demand; a balanced budget is sound policy"
+            ],
+            [
+              "Money is neutral",
+              "Money affects only the price level, not output or employment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mechanisms",
+      "title": "The classical adjustment mechanisms",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Classical economists relied on three flexible prices to make the law hold in a money economy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Market",
+            "Flexible price",
+            "What it equates"
+          ],
+          "rows": [
+            [
+              "Capital (loanable funds)",
+              "Rate of interest",
+              "Saving and investment"
+            ],
+            [
+              "Labour",
+              "Money wage (and hence real wage)",
+              "Demand for and supply of labour"
+            ],
+            [
+              "Goods",
+              "Price level",
+              "Demand for and supply of output"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Households decide to save an extra ₹100 crore. Trace the classical adjustment, and the Keynesian objection.",
+          "steps": [
+            "Classical: the supply of loanable funds rises, so the interest rate falls.",
+            "Lower interest raises investment by ₹100 crore; consumption fell by 100 and investment rose by 100, so total demand is unchanged.",
+            "Keynes: saving depends mainly on income and investment on expectations; the interest rate may not fall enough, or investment may not respond.",
+            "Demand then falls by up to ₹100 crore, firms cut output, and income falls until saving again equals investment."
+          ],
+          "answer": "For the classicals the interest rate restores demand; for Keynes income falls instead."
+        }
+      ]
+    },
+    {
+      "key": "assumptions",
+      "title": "Assumptions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Perfect competition in goods and labour markets."
+            },
+            {
+              "text": "Flexible wages, prices and interest rates."
+            },
+            {
+              "text": "Money is only a **medium of exchange**; no one holds idle balances (no hoarding)."
+            },
+            {
+              "text": "Saving is automatically invested."
+            },
+            {
+              "text": "A closed, laissez-faire economy and a long-run view."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "criticism",
+      "title": "Keynes's criticism",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Demand can be deficient",
+              "text": "Part of income is saved, and saving is not automatically invested. If planned saving exceeds planned investment, demand falls short and output contracts."
+            },
+            {
+              "label": "Saving and investment are equated by income",
+              "text": "Not by the interest rate. The interest rate is a monetary phenomenon set by liquidity preference."
+            },
+            {
+              "label": "Money is a store of value",
+              "text": "People may hold money idle (speculative demand), so income earned is not always spent."
+            },
+            {
+              "label": "Wage cuts may not work",
+              "text": "Wages are sticky downward, and a general wage cut reduces demand."
+            },
+            {
+              "label": "Evidence",
+              "text": "The Great Depression of the 1930s showed mass involuntary unemployment lasting years."
+            },
+            {
+              "label": "Long run",
+              "text": "'In the long run we are all dead': waiting for self-correction is costly."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Say's law",
+            "definition": "Supply creates its own demand; production is the source of demand."
+          },
+          "b": {
+            "term": "Keynes's principle of effective demand",
+            "definition": "Demand determines the level of output and employment actually supplied."
+          },
+          "difference": "The direction of causation is reversed.",
+          "test": "Does output adjust to demand, or demand to output?",
+          "common_error": "Attributing 'demand creates its own supply' to Say."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Say's law completely discarded today?",
+              "a": "No. In the long run, when prices and wages have adjusted, most economists accept that output is determined by supply factors such as labour, capital and technology. The dispute is about the short run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Supply creates its own demand' is Say's law."
+            },
+            {
+              "angle": "Say's law is the foundation of the classical theory of employment."
+            },
+            {
+              "angle": "In the classical model, saving and investment are equated by the rate of interest."
+            },
+            {
+              "angle": "Say's law rules out general overproduction and involuntary unemployment."
+            },
+            {
+              "angle": "Keynes's General Theory (1936) rejected Say's law."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

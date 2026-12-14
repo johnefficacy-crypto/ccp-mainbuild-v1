@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-official-statistics-household-surveys",
+  "title": "Official statistics and household surveys",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "5cbfa9f6-7496-4309-801f-ed8a969f6bb2",
+    "microtopic_name": "Official statistics and household surveys"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Statistics Office: survey reports and press notes",
+    "RBI, surveys used for monetary policy (Monetary Policy Report)",
+    "Collection of Statistics Act, 2008"
+  ],
+  "one_line": "India's official statistics come from MoSPI's National Statistics Office and from RBI; household surveys such as PLFS and HCES supply the data on jobs and spending behind CPI weights, poverty estimates and GDP.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nso",
+      "prompt": "Which body produces India's main official statistics?",
+      "answer": "The National Statistics Office (NSO) under MoSPI, formed by merging the CSO and NSSO in 2019.",
+      "section_key": "system"
+    },
+    {
+      "key": "plfs",
+      "prompt": "What does the Periodic Labour Force Survey measure?",
+      "answer": "Labour force participation, worker population ratio and unemployment; annual since 2017-18 and monthly since 2025.",
+      "section_key": "household"
+    },
+    {
+      "key": "hces",
+      "prompt": "What is the Household Consumption Expenditure Survey used for?",
+      "answer": "Consumption patterns and MPCE; it gives CPI weights and is the basis of poverty estimates.",
+      "section_key": "household"
+    },
+    {
+      "key": "iesh",
+      "prompt": "Which RBI survey tracks households' inflation expectations?",
+      "answer": "The Inflation Expectations Survey of Households, conducted bi-monthly.",
+      "section_key": "rbi-surveys"
+    },
+    {
+      "key": "bases",
+      "prompt": "What are the current base years of GDP and CPI?",
+      "answer": "GDP: 2022-23; CPI: 2024 = 100 (both revised in February 2026).",
+      "section_key": "price-output"
+    },
+    {
+      "key": "wpi",
+      "prompt": "Who compiles the Wholesale Price Index?",
+      "answer": "The Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry.",
+      "section_key": "price-output"
+    },
+    {
+      "key": "nsc",
+      "prompt": "What is the National Statistical Commission?",
+      "answer": "An advisory body set up in 2005, on the Rangarajan Commission's recommendation, to guide the statistical system.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The statistical system",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "MoSPI and NSO",
+              "text": "The **Ministry of Statistics and Programme Implementation** houses the **National Statistics Office (NSO)**, formed in 2019 by merging the Central Statistics Office (national accounts, price and production indices) and the National Sample Survey Office (household and enterprise surveys)."
+            },
+            {
+              "label": "National Statistical Commission",
+              "text": "Set up in **2005** on the recommendation of the **Rangarajan Commission (2001)** to set standards and priorities."
+            },
+            {
+              "label": "Legal basis",
+              "text": "The **Collection of Statistics Act, 2008**; the population census is under the **Census Act, 1948**, conducted by the Registrar General under the Ministry of Home Affairs."
+            },
+            {
+              "label": "Other producers",
+              "text": "**RBI** (money, banking, balance of payments, surveys), the Office of the Economic Adviser (WPI, core industries), the Labour Bureau, and state Directorates of Economics and Statistics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "household",
+      "title": "Household surveys",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Survey",
+            "Agency",
+            "Frequency",
+            "What it gives"
+          ],
+          "rows": [
+            [
+              "Periodic Labour Force Survey (PLFS)",
+              "NSO",
+              "Annual since 2017-18; quarterly; monthly since 2025",
+              "LFPR, WPR, unemployment rate by usual status and current weekly status"
+            ],
+            [
+              "Household Consumption Expenditure Survey (HCES)",
+              "NSO",
+              "2022-23 and 2023-24 (earlier roughly every five years)",
+              "Monthly per capita consumption expenditure (MPCE); CPI weights; poverty and inequality estimates"
+            ],
+            [
+              "National Family Health Survey (NFHS)",
+              "Ministry of Health and Family Welfare (IIPS)",
+              "Periodic; NFHS-5 was 2019–21",
+              "Fertility, mortality, nutrition, health"
+            ],
+            [
+              "All India Debt and Investment Survey; Situation Assessment Survey of farm households",
+              "NSO",
+              "About once a decade",
+              "Household assets, debt, farm incomes"
+            ],
+            [
+              "Time Use Survey",
+              "NSO",
+              "2019 and 2024",
+              "Paid and unpaid work"
+            ],
+            [
+              "Population Census",
+              "Registrar General of India",
+              "Decennial; last completed 2011",
+              "Population, literacy, housing"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Usual status",
+              "definition": "Activity over the last 365 days (principal plus subsidiary status)."
+            },
+            {
+              "term": "Current weekly status (CWS)",
+              "definition": "Activity over the last 7 days; gives a higher unemployment rate than usual status."
+            },
+            {
+              "term": "MPCE",
+              "definition": "Monthly per capita consumption expenditure of a household."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A surveyed household of 5 people spends ₹27,500 in a month. What is its MPCE? If its spending rises 10% while prices rise 6%, what is the growth in real MPCE?",
+          "steps": [
+            "MPCE = 27,500 ÷ 5 = ₹5,500.",
+            "Real growth ≈ 10% − 6% = 4% (exactly 1.10 ÷ 1.06 − 1 = 3.8%)."
+          ],
+          "answer": "MPCE is ₹5,500; real MPCE rises about 4%."
+        }
+      ]
+    },
+    {
+      "key": "rbi-surveys",
+      "title": "RBI's surveys",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Survey",
+            "Frequency",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Inflation Expectations Survey of Households",
+              "Bi-monthly",
+              "Households' perceived and expected inflation three months and one year ahead"
+            ],
+            [
+              "Consumer Confidence Survey (urban and rural)",
+              "Bi-monthly",
+              "Current situation index and future expectations index"
+            ],
+            [
+              "Industrial Outlook Survey",
+              "Quarterly",
+              "Manufacturers' business sentiment"
+            ],
+            [
+              "Order Books, Inventories and Capacity Utilisation Survey (OBICUS)",
+              "Quarterly",
+              "Capacity utilisation: a gauge of demand pressure"
+            ],
+            [
+              "Survey of Professional Forecasters",
+              "Bi-monthly",
+              "Forecasts of growth and inflation"
+            ],
+            [
+              "Bank Lending Survey; Services and Infrastructure Outlook Survey",
+              "Quarterly",
+              "Credit conditions and services sentiment"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These surveys are released with each monetary policy and feed the MPC's assessment of **expectations and the output gap**."
+        }
+      ]
+    },
+    {
+      "key": "price-output",
+      "title": "Price and output statistics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Statistic",
+            "Compiled by",
+            "Base"
+          ],
+          "rows": [
+            [
+              "GDP and GVA",
+              "NSO",
+              "2022-23"
+            ],
+            [
+              "Consumer Price Index (rural, urban, combined)",
+              "NSO",
+              "2024 = 100"
+            ],
+            [
+              "Wholesale Price Index",
+              "Office of the Economic Adviser, DPIIT",
+              "Revised to 2022-23 in 2026"
+            ],
+            [
+              "Index of Industrial Production",
+              "NSO",
+              "Revised to 2022-23 in 2026"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "stat-bases",
+              "claim": "Base years of key official series",
+              "value": "GDP 2022-23; CPI 2024 = 100; WPI and IIP revised to 2022-23 during 2026",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sample survey",
+            "definition": "Covers a scientifically chosen sample; quicker and more detailed; subject to sampling error."
+          },
+          "b": {
+            "term": "Census",
+            "definition": "Covers every unit; complete but costly and infrequent."
+          },
+          "difference": "A survey estimates from a part; a census counts the whole.",
+          "test": "PLFS and HCES are surveys; the population count is a census.",
+          "common_error": "Quoting PLFS as a census of workers."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do PLFS and private surveys report different unemployment rates?",
+              "a": "They use different definitions, reference periods and samples. PLFS counts a person as employed if they worked at least one hour on any day of the reference week under CWS, which gives a lower rate than stricter definitions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PLFS is conducted by the National Statistics Office, MoSPI."
+            },
+            {
+              "angle": "WPI is released by the Office of the Economic Adviser, DPIIT."
+            },
+            {
+              "angle": "The Inflation Expectations Survey of Households is conducted by RBI."
+            },
+            {
+              "angle": "The National Statistical Commission was set up on the Rangarajan Commission's recommendation."
+            },
+            {
+              "angle": "HCES provides the weights for the Consumer Price Index."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

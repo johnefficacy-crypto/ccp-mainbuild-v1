@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-fiscal-deficit-definition-components",
+  "title": "Fiscal deficit: definition and components",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "5b7a61a8-c69b-45fd-adcb-d929eab4d3dc",
+    "microtopic_name": "Fiscal deficit — definition and components"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)",
+    "Fiscal Responsibility and Budget Management Act, 2003 (as amended in 2018)",
+    "FRBM Review Committee Report (Chairman: N.K. Singh, 2017)"
+  ],
+  "one_line": "Fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts; it equals the government's borrowing requirement for the year, and subtracting interest payments gives the primary deficit.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "formula",
+      "prompt": "Define fiscal deficit.",
+      "answer": "Total expenditure − (revenue receipts + non-debt capital receipts).",
+      "section_key": "definition"
+    },
+    {
+      "key": "meaning",
+      "prompt": "What does the fiscal deficit represent?",
+      "answer": "The government's total borrowing requirement for the year from all sources.",
+      "section_key": "definition"
+    },
+    {
+      "key": "primary",
+      "prompt": "Define primary deficit.",
+      "answer": "Fiscal deficit − interest payments.",
+      "section_key": "family"
+    },
+    {
+      "key": "revenue",
+      "prompt": "Define revenue deficit.",
+      "answer": "Revenue expenditure − revenue receipts.",
+      "section_key": "family"
+    },
+    {
+      "key": "erd",
+      "prompt": "Define effective revenue deficit.",
+      "answer": "Revenue deficit − grants for the creation of capital assets.",
+      "section_key": "family"
+    },
+    {
+      "key": "ndcr",
+      "prompt": "What are non-debt capital receipts?",
+      "answer": "Recoveries of loans and disinvestment proceeds (other receipts).",
+      "section_key": "definition"
+    },
+    {
+      "key": "frbm",
+      "prompt": "What is the FRBM fiscal deficit target?",
+      "answer": "3% of GDP; the Centre now uses debt-to-GDP as its anchor, aiming at 50 ± 1% by 2030-31.",
+      "section_key": "frbm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Fiscal deficit",
+          "latex": "\\text{FD} = \\text{Total expenditure} - (\\text{Revenue receipts} + \\text{Non-debt capital receipts})"
+        },
+        {
+          "type": "paragraph",
+          "text": "The fiscal deficit is the gap between everything the government spends and everything it receives **without borrowing**. It therefore equals **'borrowings and other liabilities'**: the amount the government must raise in the year. It is the most widely used measure of the fiscal stance. The concept was adopted in India on the **Sukhamoy Chakravarty Committee's (1985)** recommendation, and the older 'budget deficit' was dropped from **1997-98**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Revenue receipts",
+              "Net tax revenue (after the states' share) and non-tax revenue"
+            ],
+            [
+              "Non-debt capital receipts",
+              "Recoveries of loans and advances; disinvestment and other receipts"
+            ],
+            [
+              "Debt capital receipts",
+              "Borrowings: this is what finances the fiscal deficit"
+            ],
+            [
+              "Revenue expenditure",
+              "Interest, salaries, pensions, subsidies, grants: creates no asset"
+            ],
+            [
+              "Capital expenditure",
+              "Creation of assets, loans and advances by the government"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "title": "The family of deficits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Deficit",
+            "Formula",
+            "What it shows"
+          ],
+          "rows": [
+            [
+              "Revenue deficit",
+              "Revenue expenditure − revenue receipts",
+              "Borrowing used for current consumption; government dissaving"
+            ],
+            [
+              "Effective revenue deficit",
+              "Revenue deficit − grants for creation of capital assets",
+              "Revenue deficit adjusted for grants that build assets; introduced in 2011-12"
+            ],
+            [
+              "Fiscal deficit",
+              "Total expenditure − non-debt receipts",
+              "Total borrowing requirement"
+            ],
+            [
+              "Primary deficit",
+              "Fiscal deficit − interest payments",
+              "Borrowing excluding the burden of past debt; the current fiscal stance"
+            ],
+            [
+              "Monetised deficit",
+              "Net increase in RBI credit to the government",
+              "Part of the deficit financed by money creation"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Revenue receipts ₹30; recoveries of loans ₹0.3; disinvestment ₹0.5; revenue expenditure ₹36; capital expenditure ₹11; interest payments ₹13 (₹ lakh crore). Find the revenue, fiscal and primary deficits.",
+          "steps": [
+            "Revenue deficit = 36 − 30 = 6.",
+            "Total expenditure = 36 + 11 = 47; non-debt receipts = 30 + 0.3 + 0.5 = 30.8.",
+            "Fiscal deficit = 47 − 30.8 = 16.2.",
+            "Primary deficit = 16.2 − 13 = 3.2."
+          ],
+          "answer": "Revenue deficit ₹6 lakh crore; fiscal deficit ₹16.2 lakh crore; primary deficit ₹3.2 lakh crore."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal deficit",
+            "definition": "Total borrowing requirement of the year, including interest on old debt."
+          },
+          "b": {
+            "term": "Primary deficit",
+            "definition": "Fiscal deficit minus interest payments; borrowing caused by this year's policies."
+          },
+          "difference": "Interest payments are the whole difference.",
+          "test": "Zero primary deficit means the government borrows only to pay interest.",
+          "common_error": "Subtracting interest receipts instead of interest payments."
+        }
+      ]
+    },
+    {
+      "key": "financing",
+      "title": "How it is financed",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Market borrowing",
+              "text": "Dated government securities and treasury bills: the main source."
+            },
+            {
+              "label": "Small savings",
+              "text": "Securities issued to the National Small Savings Fund."
+            },
+            {
+              "label": "Other internal sources",
+              "text": "State provident funds, other Public Account receipts, drawdown of cash balances."
+            },
+            {
+              "label": "External assistance",
+              "text": "Loans from multilateral and bilateral lenders; a small share."
+            },
+            {
+              "label": "No direct monetisation",
+              "text": "RBI has not subscribed to primary issues of government securities since April 2006."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fiscal-deficit",
+              "claim": "Centre's fiscal deficit",
+              "value": "4.3% of GDP, ₹16.96 lakh crore (2026-27 BE); 4.4%, ₹15.58 lakh crore (2025-26 RE); 4.8% (2024-25 actual)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            },
+            {
+              "key": "market-borrowing",
+              "claim": "Centre's market borrowing through dated securities, 2026-27 (BE)",
+              "value": "Gross ₹17.2 lakh crore; net ₹11.7 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            },
+            {
+              "key": "fd-spend",
+              "claim": "Union Budget 2026-27 (BE): expenditure",
+              "value": "Total ₹53.5 lakh crore; capex ₹12.2 lakh crore; interest ₹14.04 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            },
+            {
+              "key": "fd-other-deficits",
+              "claim": "Union Budget 2026-27 (BE): other deficits",
+              "value": "Revenue deficit 1.5% of GDP; primary deficit 0.7% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frbm",
+      "title": "FRBM framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "2003",
+              "FRBM Act passed (in force July 2004): eliminate the revenue deficit and cut the fiscal deficit to 3% of GDP"
+            ],
+            [
+              "2012",
+              "Effective revenue deficit and the Medium-Term Expenditure Framework added"
+            ],
+            [
+              "2017",
+              "N.K. Singh Committee: debt as the primary target; fiscal deficit of 3% as the operating target; an escape clause"
+            ],
+            [
+              "2018",
+              "Act amended: fiscal deficit target 3% of GDP; general government debt 60% and central debt 40% of GDP; revenue deficit targets dropped"
+            ],
+            [
+              "2021",
+              "Glide path announced: fiscal deficit below 4.5% of GDP by 2025-26"
+            ],
+            [
+              "2026-27",
+              "Debt-to-GDP becomes the fiscal anchor: 50 ± 1% by 31 March 2031"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "debt-gdp",
+              "claim": "Central government debt-to-GDP ratio",
+              "value": "55.6% (2026-27 BE); 56.1% (2025-26 RE); target 50 ± 1% by 31 March 2031",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it matters",
+              "text": "A high deficit adds to debt and interest costs, can crowd out private investment, and may add to inflation and the current account deficit."
+            },
+            {
+              "label": "Quality",
+              "text": "A deficit that finances capital expenditure is less worrying than one that finances revenue expenditure."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is disinvestment a revenue receipt?",
+              "a": "No. It is a non-debt capital receipt: it reduces the fiscal deficit, but because it reduces the government's assets it is not revenue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fiscal deficit = total expenditure − total receipts excluding borrowings."
+            },
+            {
+              "angle": "Primary deficit = fiscal deficit − interest payments."
+            },
+            {
+              "angle": "Fiscal deficit equals the government's borrowings and other liabilities."
+            },
+            {
+              "angle": "Effective revenue deficit excludes grants for creation of capital assets."
+            },
+            {
+              "angle": "Disinvestment proceeds are non-debt capital receipts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-gva-basic-price-vs-gdp",
+  "title": "GVA at basic price vs GDP",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "9f8e2bbf-1911-485d-8e6d-9d7051be4f55",
+    "microtopic_name": "GVA at basic price vs GDP"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "United Nations, System of National Accounts 2008"
+  ],
+  "one_line": "GVA at basic prices measures output from the producers' side; adding product taxes and subtracting product subsidies gives GDP at market prices, the headline number since India's 2015 revision.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "gva",
+      "prompt": "Define gross value added.",
+      "answer": "Value of output minus value of intermediate consumption.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "basic",
+      "prompt": "How is GVA at basic prices related to GVA at factor cost?",
+      "answer": "GVA at basic prices = GVA at factor cost + production taxes − production subsidies.",
+      "section_key": "bridge"
+    },
+    {
+      "key": "gdp",
+      "prompt": "How do you get GDP at market prices from GVA at basic prices?",
+      "answer": "Add product taxes and subtract product subsidies.",
+      "section_key": "bridge"
+    },
+    {
+      "key": "product-tax",
+      "prompt": "Give two examples of product taxes.",
+      "answer": "GST, customs duty and excise duty: taxes paid per unit of a good or service.",
+      "section_key": "taxes"
+    },
+    {
+      "key": "production-tax",
+      "prompt": "Give two examples of production taxes.",
+      "answer": "Land revenue, stamp duty, registration fees and professional tax: taxes that do not vary with output.",
+      "section_key": "taxes"
+    },
+    {
+      "key": "switch",
+      "prompt": "When did India adopt GVA at basic prices and GDP at market prices?",
+      "answer": "January 2015, with the 2011-12 base-year series, following SNA 2008.",
+      "section_key": "india"
+    },
+    {
+      "key": "use",
+      "prompt": "Which measure shows sectoral performance?",
+      "answer": "GVA at basic prices; GDP is the measure from the demand side.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Value added and the three price concepts",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Gross value added",
+          "latex": "GVA = \\text{Value of output} - \\text{Intermediate consumption}"
+        },
+        {
+          "type": "paragraph",
+          "text": "GVA can be valued at three sets of prices, which differ only in how taxes and subsidies are treated."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Valuation",
+            "What the producer's receipts include"
+          ],
+          "rows": [
+            [
+              "Factor cost",
+              "Only payments to factors of production: no taxes, and subsidies are added back"
+            ],
+            [
+              "Basic prices",
+              "Factor cost plus **production taxes** less **production subsidies**; excludes taxes on products"
+            ],
+            [
+              "Market prices",
+              "Basic prices plus **product taxes** less **product subsidies**: what the buyer pays"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "taxes",
+      "title": "Two kinds of taxes and subsidies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Nature",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Product taxes",
+              "Paid **per unit** of a good or service",
+              "GST, customs duties, excise duties"
+            ],
+            [
+              "Product subsidies",
+              "Received per unit",
+              "Food, fertiliser and petroleum subsidies"
+            ],
+            [
+              "Production taxes",
+              "Paid for carrying on production, **independent of the volume of output**",
+              "Land revenue, stamp duty, registration fees, professional tax"
+            ],
+            [
+              "Production subsidies",
+              "Received independent of output",
+              "Subsidies to railways, input subsidies to farmers, subsidies to small industries"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Product tax",
+            "definition": "Levied per unit of output, so it varies with the quantity produced or sold."
+          },
+          "b": {
+            "term": "Production tax",
+            "definition": "Levied on the act of producing; does not vary with the quantity produced."
+          },
+          "difference": "Product taxes depend on output; production taxes do not.",
+          "test": "Would the tax bill change if one more unit were sold? Then it is a product tax.",
+          "common_error": "Classifying GST as a production tax."
+        }
+      ]
+    },
+    {
+      "key": "bridge",
+      "title": "From factor cost to market prices",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Step 1",
+          "latex": "GVA_{\\text{basic}} = GVA_{FC} + \\text{Production taxes} - \\text{Production subsidies}"
+        },
+        {
+          "type": "formula",
+          "label": "Step 2",
+          "latex": "GDP_{MP} = \\sum GVA_{\\text{basic}} + \\text{Product taxes} - \\text{Product subsidies}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "GVA at factor cost is ₹900 crore. Production taxes are ₹30 crore and production subsidies ₹10 crore. Product taxes are ₹120 crore and product subsidies ₹40 crore. Find GVA at basic prices and GDP at market prices.",
+          "steps": [
+            "GVA at basic prices = 900 + 30 − 10 = 920.",
+            "Net product taxes = 120 − 40 = 80.",
+            "GDP at market prices = 920 + 80 = 1,000."
+          ],
+          "answer": "GVA at basic prices ₹920 crore; GDP at market prices ₹1,000 crore."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because net product taxes are positive, **GDP exceeds GVA**. Their growth rates can diverge: if GST collections rise sharply or subsidy payments fall, GDP grows faster than GVA, and the reverse when subsidies surge."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "The 2015 change",
+              "text": "In **January 2015**, with the **2011-12 series**, India replaced 'GDP at factor cost' with **GVA at basic prices** for sectors and made **GDP at market prices** the headline measure, in line with **SNA 2008**. The 2022-23 series keeps this framework."
+            },
+            {
+              "label": "Supply side",
+              "text": "**GVA at basic prices** is compiled sector by sector (agriculture, industry, services) and shows which sectors are driving growth."
+            },
+            {
+              "label": "Demand side",
+              "text": "**GDP at market prices** is also built from expenditure: private consumption, government consumption, gross capital formation and net exports."
+            },
+            {
+              "label": "Which to quote",
+              "text": "Growth of the economy: GDP. Performance of a sector: GVA."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp-base-year",
+              "claim": "Base year of India's national accounts",
+              "value": "2022-23 (new series released 27 February 2026; earlier base 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)",
+              "source_url": "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why can GDP growth be higher than GVA growth in the same quarter?",
+              "a": "Because GDP adds net product taxes. A jump in tax collections or a cut in subsidy payments raises GDP without any change in value added by producers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "GDP at market prices = GVA at basic prices + product taxes − product subsidies."
+            },
+            {
+              "angle": "GVA at basic prices includes production taxes less production subsidies."
+            },
+            {
+              "angle": "GST is a product tax; stamp duty and land revenue are production taxes."
+            },
+            {
+              "angle": "India moved to GVA at basic prices in January 2015 with the 2011-12 series."
+            },
+            {
+              "angle": "Sectoral growth is reported using GVA, not GDP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-investment-function-mec",
+  "title": "Investment function and marginal efficiency of capital",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "68e9bbfe-51b8-4f5f-b8cc-50a97feba87d",
+    "microtopic_name": "Investment function and marginal efficiency of capital"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)"
+  ],
+  "one_line": "Firms invest up to the point where the marginal efficiency of capital, the expected rate of return on a new asset, equals the rate of interest; so investment falls as interest rises.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mec",
+      "prompt": "Define the marginal efficiency of capital.",
+      "answer": "The discount rate that makes the present value of an asset's expected returns equal to its supply price.",
+      "section_key": "mec"
+    },
+    {
+      "key": "rule",
+      "prompt": "When is an investment worth making?",
+      "answer": "When MEC exceeds the rate of interest; investment continues until MEC equals the interest rate.",
+      "section_key": "decision"
+    },
+    {
+      "key": "slope",
+      "prompt": "How is investment related to the rate of interest?",
+      "answer": "Inversely: a lower interest rate makes more projects profitable.",
+      "section_key": "decision"
+    },
+    {
+      "key": "supply-price",
+      "prompt": "What is the supply price of a capital asset?",
+      "answer": "Its replacement cost: the price of producing a new unit of the asset.",
+      "section_key": "mec"
+    },
+    {
+      "key": "autonomous",
+      "prompt": "What is autonomous investment?",
+      "answer": "Investment that does not depend on the level of income, such as public infrastructure.",
+      "section_key": "types"
+    },
+    {
+      "key": "accelerator",
+      "prompt": "What does the accelerator principle say?",
+      "answer": "Net investment depends on the change in output; induced investment rises when demand grows.",
+      "section_key": "types"
+    },
+    {
+      "key": "animal",
+      "prompt": "What did Keynes mean by 'animal spirits'?",
+      "answer": "Waves of business optimism and pessimism that shift the MEC and make investment volatile.",
+      "section_key": "shifts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Investment and its types",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In macroeconomics **investment** means adding to the stock of **physical capital**: plant, machinery, buildings and inventories. Buying shares or existing property is a transfer of assets, not investment."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Gross and net",
+              "Net investment = gross investment − depreciation; only net investment adds to the capital stock"
+            ],
+            [
+              "Autonomous",
+              "Independent of income; driven by technology, population or government policy. A horizontal line against income"
+            ],
+            [
+              "Induced",
+              "Rises with income or with the growth of output; explained by the accelerator"
+            ],
+            [
+              "Ex ante and ex post",
+              "Planned investment versus realised investment, which includes unplanned changes in stocks"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **accelerator principle** says net investment is proportional to the **change** in output: I = v × ΔY, where v is the capital–output ratio. A slowdown in the growth of demand can therefore cut investment absolutely."
+        }
+      ]
+    },
+    {
+      "key": "mec",
+      "title": "Marginal efficiency of capital",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Keynes defined the **marginal efficiency of capital (MEC)** as the **rate of discount** that makes the present value of the **prospective yields** from a capital asset equal to its **supply price**. It is the expected rate of return on one more unit of the asset: in modern terms, its internal rate of return."
+        },
+        {
+          "type": "formula",
+          "label": "Definition of MEC (r)",
+          "latex": "C_s = \\frac{Q_1}{1 + r} + \\frac{Q_2}{(1 + r)^2} + \\dots + \\frac{Q_n}{(1 + r)^n}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Prospective yield (Q)",
+              "definition": "Expected net annual returns from the asset over its life, after running costs."
+            },
+            {
+              "term": "Supply price (Cs)",
+              "definition": "The replacement cost of the asset: what it costs to produce a new one."
+            },
+            {
+              "term": "MEC schedule",
+              "definition": "For the economy, MEC falls as investment rises: yields fall as capital becomes plentiful and supply price rises as capital-goods makers hit capacity."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine costs ₹1,000, lasts one year and is expected to yield ₹1,100. What is its MEC? Should the firm buy it if the interest rate is 8%? If it is 12%?",
+          "steps": [
+            "1,000 = 1,100 ÷ (1 + r), so 1 + r = 1.10 and r = 10%.",
+            "At 8%: MEC 10% > 8%, so the investment pays.",
+            "At 12%: MEC 10% < 12%, so it does not."
+          ],
+          "answer": "MEC is 10%. Invest at an 8% interest rate; do not invest at 12%."
+        }
+      ]
+    },
+    {
+      "key": "decision",
+      "title": "The investment decision",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Comparison",
+            "Decision"
+          ],
+          "rows": [
+            [
+              "MEC > rate of interest",
+              "Invest: the expected return exceeds the cost of funds"
+            ],
+            [
+              "MEC = rate of interest",
+              "Equilibrium: the firm is indifferent at the margin"
+            ],
+            [
+              "MEC < rate of interest",
+              "Do not invest"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Investment function",
+          "latex": "I = I(i),\\qquad \\frac{dI}{di} < 0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the MEC schedule slopes downward, a **fall in the interest rate** makes more projects profitable and **raises investment**. This inverse relation is the basis of the IS curve and of the interest-rate channel of monetary policy."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Marginal efficiency of capital",
+            "definition": "Expected rate of return on a new capital asset; depends on expected yields and supply price."
+          },
+          "b": {
+            "term": "Rate of interest",
+            "definition": "The cost of borrowing funds, or the return forgone on own funds."
+          },
+          "difference": "MEC is the return; the interest rate is the cost.",
+          "test": "Invest when the return exceeds the cost.",
+          "common_error": "Treating MEC as the current profit rate; it is an expectation."
+        }
+      ]
+    },
+    {
+      "key": "shifts",
+      "title": "What shifts the MEC",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Expectations",
+              "text": "Keynes stressed that long-term expectations are uncertain and swayed by **'animal spirits'**; this makes investment the most **volatile** part of demand."
+            },
+            {
+              "label": "Demand and capacity",
+              "text": "Strong expected sales and high capacity use raise the MEC."
+            },
+            {
+              "label": "Costs and technology",
+              "text": "Cheaper capital goods or new technology raise it."
+            },
+            {
+              "label": "Policy",
+              "text": "Lower corporate tax, investment allowances and public investment that 'crowds in' private projects raise it."
+            },
+            {
+              "label": "Interest-inelastic investment",
+              "text": "In a deep slump the MEC can collapse so far that even very low interest rates do not revive investment; Keynes then favoured fiscal policy."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the difference between MEC and MEI?",
+              "a": "MEC is the return on the capital stock, taking the supply price of capital goods as given. The marginal efficiency of investment (MEI) allows for the rise in the price of capital goods as the pace of investment increases, so the MEI schedule is steeper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Investment is profitable when MEC is greater than the rate of interest."
+            },
+            {
+              "angle": "MEC depends on prospective yield and supply price."
+            },
+            {
+              "angle": "Investment is inversely related to the rate of interest."
+            },
+            {
+              "angle": "The accelerator links investment to the change in output."
+            },
+            {
+              "angle": "Autonomous investment does not depend on the level of income."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

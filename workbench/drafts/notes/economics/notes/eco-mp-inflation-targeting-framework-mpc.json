@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-mp-inflation-targeting-framework-mpc",
+  "title": "Inflation targeting framework and the MPC",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Monetary Policy",
+    "topic_id": "0160adef-dd03-4ccc-b435-1912a95604d3",
+    "microtopic_id": "b0342814-c623-4615-a2aa-e9f6ad1c3df0",
+    "microtopic_name": "Inflation targeting framework and the MPC"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Act, 1934, Chapter IIIF (Sections 45Z to 45ZO)",
+    "Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (Chairman: Urjit Patel, 2014)",
+    "Monetary Policy Framework Agreement, 20 February 2015"
+  ],
+  "one_line": "Under flexible inflation targeting since 2016, the Government sets a five-year CPI target of 4% ± 2%, and a six-member Monetary Policy Committee sets the repo rate to meet it, minding growth.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What is India's inflation target?",
+      "answer": "CPI (combined) inflation of 4% with a tolerance band of ±2%; renewed for 1 April 2026 to 31 March 2031.",
+      "section_key": "framework"
+    },
+    {
+      "key": "who-sets",
+      "prompt": "Who sets the inflation target?",
+      "answer": "The Central Government, in consultation with RBI, once every five years.",
+      "section_key": "framework"
+    },
+    {
+      "key": "mpc",
+      "prompt": "What is the composition of the MPC?",
+      "answer": "Six members: three from RBI (Governor as chair, the Deputy Governor for monetary policy, one officer) and three appointed by the Government.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "failure",
+      "prompt": "When is the target considered missed?",
+      "answer": "When average inflation stays outside the 2%–6% band for three consecutive quarters; RBI must then report to the Government.",
+      "section_key": "accountability"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee recommended inflation targeting for India?",
+      "answer": "The Urjit Patel Committee (2014).",
+      "section_key": "evolution"
+    },
+    {
+      "key": "vote",
+      "prompt": "How does the MPC decide?",
+      "answer": "By majority vote; each member has one vote and the Governor has a casting vote in a tie.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "first",
+      "prompt": "Which country first adopted inflation targeting?",
+      "answer": "New Zealand, in 1990.",
+      "section_key": "evolution"
+    }
+  ],
+  "sections": [
+    {
+      "key": "evolution",
+      "title": "How India reached inflation targeting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Framework"
+          ],
+          "rows": [
+            [
+              "1985–1998",
+              "**Monetary targeting** with feedback (Chakravarty Committee): target growth of M3"
+            ],
+            [
+              "1998–2014",
+              "**Multiple indicator approach**: money, credit, output, prices, exchange rate all watched"
+            ],
+            [
+              "2014",
+              "**Urjit Patel Committee** recommends CPI inflation as the nominal anchor"
+            ],
+            [
+              "February 2015",
+              "**Monetary Policy Framework Agreement** between the Government and RBI"
+            ],
+            [
+              "2016",
+              "RBI Act amended (Finance Act, 2016): **flexible inflation targeting** and the MPC become statutory; first MPC meeting in October 2016"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Inflation targeting** began in **New Zealand in 1990**. The central bank announces a numerical inflation target and is held accountable for meeting it. India's version is **flexible**: the primary objective is price stability, 'while keeping in mind the objective of growth'."
+        }
+      ]
+    },
+    {
+      "key": "framework",
+      "title": "The target",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measure",
+              "text": "Year-on-year change in the **all-India CPI (combined)**: headline inflation, not core."
+            },
+            {
+              "label": "Level",
+              "text": "**4%**, with an upper tolerance limit of **6%** and a lower limit of **2%**."
+            },
+            {
+              "label": "Who sets it",
+              "text": "The **Central Government in consultation with RBI**, every five years (Section 45ZA). Set for 2016–21, retained for 2021–26, and again for **April 2026 to March 2031**."
+            },
+            {
+              "label": "Operating target",
+              "text": "The **weighted average call rate**, which RBI keeps close to the repo rate through liquidity operations."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "inflation-target",
+              "claim": "Inflation target under the RBI Act",
+              "value": "CPI inflation of 4% with a band of ±2%, for 1 April 2026 to 31 March 2031",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2031-03-31",
+              "institution": "Government of India, in consultation with RBI"
+            },
+            {
+              "key": "policy-rates",
+              "claim": "RBI policy rates and reserve ratios after the December 2026 policy",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; CRR 3%; SLR 18%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mpc",
+      "title": "The Monetary Policy Committee",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Members",
+              "Six: RBI Governor (chairperson, ex officio), the Deputy Governor in charge of monetary policy, one RBI officer nominated by the Central Board, and three persons appointed by the Central Government"
+            ],
+            [
+              "External members' term",
+              "Four years; not eligible for reappointment"
+            ],
+            [
+              "Meetings",
+              "At least four a year; in practice six (bi-monthly)"
+            ],
+            [
+              "Quorum",
+              "Four members, including the Governor or, in his absence, the Deputy Governor"
+            ],
+            [
+              "Decision",
+              "Majority vote; the Governor has a second, casting vote in a tie"
+            ],
+            [
+              "What it decides",
+              "The **policy repo rate** only"
+            ],
+            [
+              "Transparency",
+              "Resolution published after each meeting; **minutes on the 14th day**; a **Monetary Policy Report every six months**"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a meeting, three members vote to raise the repo rate by 25 basis points and three vote to hold. The Governor is among those voting to raise. What is the decision?",
+          "steps": [
+            "The vote is tied 3–3.",
+            "The Governor has a second or casting vote in a tie.",
+            "The Governor's side prevails."
+          ],
+          "answer": "The repo rate is raised by 25 basis points."
+        }
+      ]
+    },
+    {
+      "key": "accountability",
+      "title": "Accountability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The target is treated as **missed** if average inflation is **above 6% or below 2% for three consecutive quarters**. RBI must then send the Central Government a report giving the **reasons for failure**, the **remedial actions** it proposes and the **time** within which the target will be achieved (Section 45ZN). This happened for the first time in **2022**, after inflation stayed above 6% for the first three quarters of that year."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inflation targeting",
+            "definition": "The central bank is accountable for a published numerical inflation target; the interest rate is the main tool."
+          },
+          "b": {
+            "term": "Monetary targeting",
+            "definition": "The central bank targets the growth of a money aggregate such as M3."
+          },
+          "difference": "One targets the final goal; the other an intermediate quantity.",
+          "test": "India since 2016 targets inflation; India in 1985–98 targeted M3.",
+          "common_error": "Saying RBI targets WPI inflation or core inflation."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Why headline CPI, and how it has worked",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why CPI",
+              "text": "It reflects the cost of living; households form expectations from it; food and fuel are about half the basket and their shocks persist."
+            },
+            {
+              "label": "Why 4%",
+              "text": "The Patel Committee judged it consistent with potential growth and with trading partners' inflation."
+            },
+            {
+              "label": "Record",
+              "text": "Average inflation and its volatility fell after 2016 compared with 2010–14, and expectations became better anchored; breaches came with the pandemic and the 2022 commodity shock."
+            },
+            {
+              "label": "Criticism",
+              "text": "Food prices are beyond the reach of the repo rate; some argue for targeting core inflation or a wider band. The 2026 review retained 4% ± 2%."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the Government have a vote in the MPC?",
+              "a": "No. It appoints three external members, who vote independently, and it may convey its views in writing, but no government official is a member."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The inflation target is set by the Central Government in consultation with RBI."
+            },
+            {
+              "angle": "The MPC has six members; the quorum is four."
+            },
+            {
+              "angle": "Failure: inflation outside 2%–6% for three consecutive quarters."
+            },
+            {
+              "angle": "The Urjit Patel Committee recommended CPI-based inflation targeting."
+            },
+            {
+              "angle": "The MPC fixes the repo rate, not CRR or SLR."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

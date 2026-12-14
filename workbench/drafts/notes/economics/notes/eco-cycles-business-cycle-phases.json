@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-cycles-business-cycle-phases",
+  "title": "Business cycle phases",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "fbfff264-c421-4b05-96da-071a02ee172f",
+    "microtopic_name": "Business cycle phases"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "Burns and Mitchell (1946), Measuring Business Cycles",
+    "Schumpeter (1939), Business Cycles"
+  ],
+  "one_line": "A business cycle moves through expansion, peak, contraction and trough around the economy's trend growth; output, employment, prices and profits rise and fall together.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is a business cycle?",
+      "answer": "Recurrent but not regular fluctuations in aggregate economic activity around its long-run trend.",
+      "section_key": "definition"
+    },
+    {
+      "key": "four",
+      "prompt": "Name the four phases of a business cycle.",
+      "answer": "Expansion, peak, contraction (recession) and trough.",
+      "section_key": "phases"
+    },
+    {
+      "key": "recession",
+      "prompt": "What is the common rule-of-thumb definition of a recession?",
+      "answer": "Two consecutive quarters of falling real GDP.",
+      "section_key": "phases"
+    },
+    {
+      "key": "depression",
+      "prompt": "How does a depression differ from a recession?",
+      "answer": "It is a severe and prolonged contraction, with very high unemployment and often falling prices.",
+      "section_key": "phases"
+    },
+    {
+      "key": "juglar",
+      "prompt": "How long is a Juglar cycle, and what drives it?",
+      "answer": "About 7 to 11 years; driven by fixed investment.",
+      "section_key": "types"
+    },
+    {
+      "key": "kondratieff",
+      "prompt": "How long is a Kondratieff wave?",
+      "answer": "About 45 to 60 years; linked to major technological changes.",
+      "section_key": "types"
+    },
+    {
+      "key": "samuelson",
+      "prompt": "Which theory explains cycles by the interaction of the multiplier and accelerator?",
+      "answer": "Samuelson's multiplier–accelerator model (1939); Hicks extended it.",
+      "section_key": "theories"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "What a business cycle is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **business cycle** (trade cycle) is a wave-like fluctuation in **aggregate economic activity**: output, employment, income, prices and profits move up and down together over a period of years. Cycles are **recurrent but not periodic**: they repeat, but their length and depth vary. They are measured as movements of real GDP around its **trend** (potential output); the gap between actual and potential output is the **output gap**."
+        }
+      ]
+    },
+    {
+      "key": "phases",
+      "title": "The four phases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Output and employment",
+            "Prices and interest rates",
+            "Mood"
+          ],
+          "rows": [
+            [
+              "Expansion (recovery and boom)",
+              "Rising; unemployment falls; capacity use rises",
+              "Prices and interest rates begin to rise",
+              "Optimism; investment and credit grow"
+            ],
+            [
+              "Peak",
+              "At their highest; economy at or above potential",
+              "Inflation pressure; shortages of labour and materials",
+              "Over-optimism; the upper turning point"
+            ],
+            [
+              "Contraction (recession)",
+              "Falling; unemployment rises; stocks pile up",
+              "Inflation slows; interest rates fall",
+              "Pessimism; investment is cut"
+            ],
+            [
+              "Trough",
+              "At their lowest; idle capacity",
+              "Prices low or falling",
+              "The lower turning point; recovery starts from here"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Recession",
+              "text": "A significant decline in activity spread across the economy; by rule of thumb, **two consecutive quarters of negative real GDP growth**."
+            },
+            {
+              "label": "Depression",
+              "text": "A deep and long recession, such as the Great Depression of 1929–33."
+            },
+            {
+              "label": "Growth recession",
+              "text": "Growth stays positive but falls below trend, so unemployment rises. More relevant to India, where outright falls in GDP are rare (2020-21 was one)."
+            },
+            {
+              "label": "Cycle length",
+              "text": "Measured from peak to peak or trough to trough."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Real GDP growth in six successive quarters is 3%, 1%, −0.5%, −1%, 0.5% and 2%. Identify the peak, the recession and the trough.",
+          "steps": [
+            "Growth is positive in quarters 1 and 2, so output is still rising: the level peaks at the end of quarter 2.",
+            "Output falls in quarters 3 and 4: two consecutive negative quarters, a recession.",
+            "Output is lowest at the end of quarter 4, the trough; recovery begins in quarter 5."
+          ],
+          "answer": "Peak after quarter 2; recession in quarters 3 and 4; trough at the end of quarter 4."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of cycles by length",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cycle",
+            "Length",
+            "Associated with"
+          ],
+          "rows": [
+            [
+              "Kitchin",
+              "3 to 5 years",
+              "Inventory changes"
+            ],
+            [
+              "Juglar",
+              "7 to 11 years",
+              "Fixed investment in plant and equipment; the 'major' business cycle"
+            ],
+            [
+              "Kuznets",
+              "15 to 25 years",
+              "Construction and demographic swings"
+            ],
+            [
+              "Kondratieff",
+              "45 to 60 years",
+              "Long waves from major innovations: railways, electricity, information technology"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "theories",
+      "title": "Why cycles happen",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Author",
+            "Cause"
+          ],
+          "rows": [
+            [
+              "Monetary",
+              "Hawtrey",
+              "Expansion and contraction of bank credit"
+            ],
+            [
+              "Over-investment",
+              "Hayek",
+              "Credit pushes interest rates below the natural rate, causing excess investment that must be liquidated"
+            ],
+            [
+              "Innovation",
+              "Schumpeter",
+              "Clusters of innovations by entrepreneurs; 'creative destruction'"
+            ],
+            [
+              "Under-consumption",
+              "Hobson, Malthus",
+              "Too much saving relative to consumption"
+            ],
+            [
+              "Keynesian",
+              "Keynes",
+              "Swings in the marginal efficiency of capital"
+            ],
+            [
+              "Multiplier–accelerator",
+              "Samuelson, Hicks",
+              "Investment responds to changes in output, and output to investment"
+            ],
+            [
+              "Real business cycle",
+              "Kydland, Prescott",
+              "Technology and other real supply shocks"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Recession",
+            "definition": "A fall in real output, usually lasting a few quarters."
+          },
+          "b": {
+            "term": "Slowdown (growth recession)",
+            "definition": "Output still grows, but more slowly than its trend rate."
+          },
+          "difference": "A recession needs output to fall; a slowdown does not.",
+          "test": "Is the growth rate negative? Then it is a recession.",
+          "common_error": "Calling any dip in the growth rate a recession."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy response",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Countercyclical policy",
+              "text": "Fiscal and monetary policy lean against the cycle: expansionary in a downturn, restrictive in a boom."
+            },
+            {
+              "label": "Automatic stabilisers",
+              "text": "Taxes and transfers that respond to income without new decisions."
+            },
+            {
+              "label": "Dating cycles",
+              "text": "In the United States the NBER's committee dates peaks and troughs. India has no official dating body; analysts use growth cycles in GDP and the index of industrial production."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are business cycles and seasonal fluctuations the same?",
+              "a": "No. Seasonal fluctuations repeat within a year at fixed times, such as festival demand. Business cycles last several years and have no fixed length."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The lowest point of a business cycle is the trough."
+            },
+            {
+              "angle": "Two consecutive quarters of negative GDP growth indicate a recession."
+            },
+            {
+              "angle": "Innovation theory of the business cycle: Schumpeter."
+            },
+            {
+              "angle": "Kondratieff waves last about 50 years (distractors: 3–5, 7–11, 15–25)."
+            },
+            {
+              "angle": "The interaction of the multiplier and the accelerator: Samuelson."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

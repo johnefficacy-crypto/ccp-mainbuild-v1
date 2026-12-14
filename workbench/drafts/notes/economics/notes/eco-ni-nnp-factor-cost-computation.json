@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-nnp-factor-cost-computation",
+  "title": "NNP at factor cost: computation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "c2ed046b-2177-4913-bef8-acb009ab53ef",
+    "microtopic_name": "NNP at factor cost — computation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "To reach national income from any aggregate, apply three adjustments in any order: add NFIA for national, subtract depreciation for net, subtract net indirect taxes for factor cost.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What is NNP at factor cost also called?",
+      "answer": "National income.",
+      "section_key": "route"
+    },
+    {
+      "key": "from-gdp",
+      "prompt": "Write the route from GDP at market price to NNP at factor cost.",
+      "answer": "GDP at MP + NFIA − depreciation − net indirect taxes.",
+      "section_key": "route"
+    },
+    {
+      "key": "nit",
+      "prompt": "What are net indirect taxes?",
+      "answer": "Indirect taxes minus subsidies.",
+      "section_key": "route"
+    },
+    {
+      "key": "nfia",
+      "prompt": "What is net factor income from abroad?",
+      "answer": "Factor income received from abroad minus factor income paid abroad.",
+      "section_key": "route"
+    },
+    {
+      "key": "reverse",
+      "prompt": "How do you go from NNP at FC back to GDP at MP?",
+      "answer": "Add net indirect taxes and depreciation, then subtract NFIA.",
+      "section_key": "reverse"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "Does a subsidy raise or lower factor cost relative to market price?",
+      "answer": "It raises it: subsidies are added back when moving from market price to factor cost.",
+      "section_key": "traps"
+    },
+    {
+      "key": "income-route",
+      "prompt": "How is national income built up by the income method?",
+      "answer": "Compensation of employees + operating surplus + mixed income + NFIA.",
+      "section_key": "income-route"
+    }
+  ],
+  "sections": [
+    {
+      "key": "route",
+      "title": "The route map",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every national income aggregate is described by three labels: **gross or net**, **domestic or national**, **market price or factor cost**. NNP at factor cost is **net**, **national** and at **factor cost**. From any starting point, change each label that differs."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "To change",
+            "Do this"
+          ],
+          "rows": [
+            [
+              "Domestic → National",
+              "+ Net factor income from abroad"
+            ],
+            [
+              "Gross → Net",
+              "− Depreciation (consumption of fixed capital)"
+            ],
+            [
+              "Market price → Factor cost",
+              "− Indirect taxes + Subsidies"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "From GDP at market price",
+          "latex": "NNP_{FC} = GDP_{MP} + NFIA - \\text{Depreciation} - (\\text{Indirect taxes} - \\text{Subsidies})"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "GDP at MP = ₹5,000 crore; factor income from abroad = ₹60 crore; factor income paid abroad = ₹100 crore; depreciation = ₹400 crore; indirect taxes = ₹550 crore; subsidies = ₹150 crore. Find NNP at factor cost.",
+          "steps": [
+            "NFIA = 60 − 100 = −40.",
+            "GNP at MP = 5,000 − 40 = 4,960.",
+            "NNP at MP = 4,960 − 400 = 4,560.",
+            "Net indirect taxes = 550 − 150 = 400.",
+            "NNP at FC = 4,560 − 400."
+          ],
+          "answer": "₹4,160 crore."
+        }
+      ]
+    },
+    {
+      "key": "income-route",
+      "title": "Building it from factor incomes",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Income method",
+          "latex": "NNP_{FC} = \\text{Compensation of employees} + \\text{Rent} + \\text{Interest} + \\text{Profit} + \\text{Mixed income} + NFIA"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Compensation of employees = 1,800; rent = 300; interest = 250; profit = 650; mixed income = 900; NFIA = −40 (₹ crore). Find NDP at FC and NNP at FC.",
+          "steps": [
+            "NDP at FC = 1,800 + 300 + 250 + 650 + 900 = 3,900.",
+            "NNP at FC = 3,900 − 40."
+          ],
+          "answer": "NDP at factor cost ₹3,900 crore; national income ₹3,860 crore."
+        },
+        {
+          "type": "paragraph",
+          "text": "Profit here includes **dividends, corporate tax and undistributed profit**. If a question gives the three parts separately, add all three."
+        }
+      ]
+    },
+    {
+      "key": "expenditure-route",
+      "title": "Starting from expenditure",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Private consumption = 3,000; government consumption = 600; gross capital formation = 1,500; net exports = −100; NFIA = −40; depreciation = 400; net indirect taxes = 400 (₹ crore). Find national income.",
+          "steps": [
+            "GDP at MP = 3,000 + 600 + 1,500 − 100 = 5,000.",
+            "GNP at MP = 5,000 − 40 = 4,960.",
+            "NNP at MP = 4,960 − 400 = 4,560.",
+            "NNP at FC = 4,560 − 400."
+          ],
+          "answer": "₹4,160 crore, the same as by the first route."
+        },
+        {
+          "type": "paragraph",
+          "text": "If the question gives **net** domestic capital formation instead of gross, the expenditure total is already net of depreciation: do not subtract depreciation again."
+        }
+      ]
+    },
+    {
+      "key": "reverse",
+      "title": "Working backwards",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions often give national income and ask for a gross aggregate. Reverse every sign."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "National income is ₹4,160 crore; NFIA = −40; depreciation = 400; net indirect taxes = 400. Find GDP at factor cost and GNP at market price.",
+          "steps": [
+            "NDP at FC = 4,160 − (−40) = 4,200.",
+            "GDP at FC = 4,200 + 400 = 4,600.",
+            "NNP at MP = 4,160 + 400 = 4,560.",
+            "GNP at MP = 4,560 + 400 = 4,960."
+          ],
+          "answer": "GDP at factor cost ₹4,600 crore; GNP at market price ₹4,960 crore."
+        }
+      ]
+    },
+    {
+      "key": "traps",
+      "title": "Common traps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sign of NFIA",
+              "text": "If the question gives 'net factor income **to** abroad', subtract it. India's NFIA is negative."
+            },
+            {
+              "label": "Subsidies",
+              "text": "Moving from market price to factor cost: subtract indirect taxes, **add** subsidies."
+            },
+            {
+              "label": "Depreciation aliases",
+              "text": "'Consumption of fixed capital' and 'capital consumption allowance' mean depreciation."
+            },
+            {
+              "label": "Irrelevant items",
+              "text": "Transfer payments, sale of second-hand goods and capital gains do not enter; ignore them if listed."
+            },
+            {
+              "label": "Net exports vs NFIA",
+              "text": "Net exports are part of GDP; NFIA is added only to move from domestic to national."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net factor income from abroad",
+            "definition": "Net wages, rent, interest and profit earned across borders; turns domestic product into national product."
+          },
+          "b": {
+            "term": "Net exports",
+            "definition": "Exports minus imports of goods and services; already part of GDP."
+          },
+          "difference": "NFIA is income; net exports are spending on output.",
+          "test": "Is the item a payment for a factor service? Then it is NFIA.",
+          "common_error": "Adding net exports again when moving from GDP to GNP."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the order of adjustments matter?",
+              "a": "No. The three adjustments are independent, so any order gives the same answer. Doing them one at a time reduces sign errors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NNP at FC = GNP at MP − depreciation − net indirect taxes."
+            },
+            {
+              "angle": "If NFIA is negative, national product is less than domestic product."
+            },
+            {
+              "angle": "Factor cost = market price − indirect taxes + subsidies."
+            },
+            {
+              "angle": "GDP at FC = NDP at FC + depreciation."
+            },
+            {
+              "angle": "National income excludes transfer payments."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

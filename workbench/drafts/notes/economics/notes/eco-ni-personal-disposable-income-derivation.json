@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-personal-disposable-income-derivation",
+  "title": "Personal income and disposable income: derivation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "2c353c7f-8bd9-42bc-85d2-11774785126e",
+    "microtopic_name": "Personal income and disposable income — derivation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "Personal income is what households actually receive: national income less income earned but not received, plus transfers; subtracting personal direct taxes gives personal disposable income, which is consumed or saved.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pi",
+      "prompt": "Define personal income.",
+      "answer": "Income actually received by households from all sources, including transfers, before personal taxes.",
+      "section_key": "chain"
+    },
+    {
+      "key": "deduct",
+      "prompt": "What is deducted from national income to reach personal income?",
+      "answer": "Undistributed corporate profit, corporate tax, and property and entrepreneurial income of government (also net interest paid by households).",
+      "section_key": "chain"
+    },
+    {
+      "key": "add",
+      "prompt": "What is added to reach personal income?",
+      "answer": "Transfer payments from government and from the rest of the world, and interest on national debt.",
+      "section_key": "chain"
+    },
+    {
+      "key": "pdi",
+      "prompt": "Define personal disposable income.",
+      "answer": "Personal income minus personal direct taxes and miscellaneous receipts of government such as fees and fines.",
+      "section_key": "chain"
+    },
+    {
+      "key": "use",
+      "prompt": "How is disposable income used?",
+      "answer": "It is either consumed or saved: PDI = C + S.",
+      "section_key": "use"
+    },
+    {
+      "key": "private-income",
+      "prompt": "What is private income?",
+      "answer": "Income accruing to the private sector (households and companies) from all sources, including transfers.",
+      "section_key": "chain"
+    },
+    {
+      "key": "ndi",
+      "prompt": "What is national disposable income?",
+      "answer": "National income at market prices plus net current transfers from the rest of the world.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "chain",
+      "title": "From national income to disposable income",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**National income** is income **earned** by factors. Households do not **receive** all of it, and they also receive income they did not earn. The chain below makes the adjustments."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Aggregate",
+            "Adjustment"
+          ],
+          "rows": [
+            [
+              "1",
+              "NDP at factor cost",
+              "Starting point: factor income generated within the country"
+            ],
+            [
+              "2",
+              "Income from domestic product accruing to the private sector",
+              "− Property and entrepreneurial income of government − Savings of non-departmental public enterprises"
+            ],
+            [
+              "3",
+              "Private income",
+              "+ NFIA + Interest on national debt + Current transfers from government + Net current transfers from the rest of the world"
+            ],
+            [
+              "4",
+              "Personal income",
+              "− Corporate tax − Undistributed corporate profit (corporate saving)"
+            ],
+            [
+              "5",
+              "Personal disposable income",
+              "− Personal direct taxes − Miscellaneous receipts of government (fees, fines)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Starting from **national income** (NNP at FC) instead, NFIA is already included, so step 3 adds only the transfers and interest on national debt. The short form below starts there."
+        },
+        {
+          "type": "formula",
+          "label": "Short form",
+          "latex": "PI = NI - \\text{Undistributed profits} - \\text{Corporate tax} - \\text{Govt. property income} + \\text{Transfer payments} + \\text{Interest on national debt}"
+        },
+        {
+          "type": "formula",
+          "label": "Disposable income",
+          "latex": "PDI = PI - \\text{Personal direct taxes} - \\text{Miscellaneous government receipts}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "National income = 4,000; undistributed profits = 150; corporate tax = 200; government's property and entrepreneurial income = 100; transfer payments to households = 300; interest on national debt = 50; personal income tax = 350; fees and fines = 20 (₹ crore). Find personal income and personal disposable income.",
+          "steps": [
+            "Deductions = 150 + 200 + 100 = 450.",
+            "Additions = 300 + 50 = 350.",
+            "Personal income = 4,000 − 450 + 350 = 3,900.",
+            "PDI = 3,900 − 350 − 20."
+          ],
+          "answer": "Personal income ₹3,900 crore; personal disposable income ₹3,530 crore."
+        }
+      ]
+    },
+    {
+      "key": "key-terms",
+      "title": "Terms that decide the answer",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Transfer payments",
+              "definition": "Payments with no current good or service in return: pensions, scholarships, unemployment benefit, remittances. Not in national income, but part of personal income."
+            },
+            {
+              "term": "Interest on national debt",
+              "definition": "Interest government pays on its borrowing; treated as a transfer because much public debt financed consumption, not production."
+            },
+            {
+              "term": "Undistributed profits",
+              "definition": "Corporate saving: profit earned for shareholders but retained by companies."
+            },
+            {
+              "term": "Miscellaneous receipts of government",
+              "definition": "Fees, fines and similar payments by households."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "How disposable income is used",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Use of disposable income",
+          "latex": "PDI = \\text{Consumption} + \\text{Personal saving}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Personal disposable income is the base for the **consumption function**: households decide how much to consume and save out of it. Tax cuts and transfers work on demand by raising PDI."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gross national disposable income",
+              "text": "GNI plus **net current transfers from the rest of the world**, such as remittances. It measures income available to the nation for consumption and saving. For India it exceeds GNI because remittance inflows are large."
+            },
+            {
+              "label": "Net national disposable income",
+              "text": "The same, less depreciation."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Personal income",
+            "definition": "Income households receive, before paying personal taxes."
+          },
+          "b": {
+            "term": "Personal disposable income",
+            "definition": "Income households can actually spend or save, after personal direct taxes."
+          },
+          "difference": "The gap is personal direct taxes and fees.",
+          "test": "Is income tax already deducted? Then it is disposable income.",
+          "common_error": "Subtracting corporate tax twice, once for PI and again for PDI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National income",
+            "definition": "Factor income earned by residents; excludes transfers."
+          },
+          "b": {
+            "term": "Personal income",
+            "definition": "Income received by households; includes transfers, excludes retained corporate earnings."
+          },
+          "difference": "National income is earned; personal income is received.",
+          "test": "Are pensions included? Then it is personal income.",
+          "common_error": "Assuming personal income is always less than national income."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can personal income exceed national income?",
+              "a": "Yes, if transfer payments and interest on public debt received by households are larger than corporate tax, retained profits and government property income."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Personal income includes transfer payments but excludes undistributed profits."
+            },
+            {
+              "angle": "PDI = personal income − personal direct taxes − miscellaneous receipts of government."
+            },
+            {
+              "angle": "Disposable income = consumption + saving."
+            },
+            {
+              "angle": "Corporate tax is deducted in moving from private income to personal income."
+            },
+            {
+              "angle": "Interest on national debt is added in deriving private or personal income."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

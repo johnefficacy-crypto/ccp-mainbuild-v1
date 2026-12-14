@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-bandwagon-snob-veblen-effects",
+  "title": "Bandwagon, snob and Veblen effects",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "7260f618-7771-4cbd-861b-3f7c490194ab",
+    "microtopic_name": "Bandwagon, snob and Veblen effects"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Leibenstein, H. (1950), 'Bandwagon, Snob, and Veblen Effects in the Theory of Consumers' Demand', Quarterly Journal of Economics",
+    "Veblen, T. (1899), The Theory of the Leisure Class",
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "Leibenstein's three network effects make one buyer's demand depend on others: bandwagon (buy because others buy), snob (avoid because others buy) and Veblen (buy because it is costly).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "author",
+      "prompt": "Who analysed the bandwagon, snob and Veblen effects together, and when?",
+      "answer": "Harvey Leibenstein, in a 1950 article.",
+      "section_key": "origin"
+    },
+    {
+      "key": "bandwagon",
+      "prompt": "What is the bandwagon effect?",
+      "answer": "Demand for a good rises because other people are buying it.",
+      "section_key": "three-effects"
+    },
+    {
+      "key": "snob",
+      "prompt": "What is the snob effect?",
+      "answer": "Demand for a good falls because other people are buying it; the buyer wants exclusivity.",
+      "section_key": "three-effects"
+    },
+    {
+      "key": "veblen",
+      "prompt": "What is the Veblen effect?",
+      "answer": "Demand rises because the good carries a higher price, which signals status.",
+      "section_key": "three-effects"
+    },
+    {
+      "key": "curve-bandwagon",
+      "prompt": "How does the bandwagon effect change the market demand curve?",
+      "answer": "It makes it more elastic (flatter) than the simple sum of individual curves.",
+      "section_key": "demand-curve"
+    },
+    {
+      "key": "curve-snob",
+      "prompt": "How does the snob effect change the market demand curve?",
+      "answer": "It makes it less elastic (steeper).",
+      "section_key": "demand-curve"
+    },
+    {
+      "key": "snob-vs-veblen",
+      "prompt": "What is the key difference between the snob and Veblen effects?",
+      "answer": "The snob effect depends on how many others consume the good; the Veblen effect depends on its price.",
+      "section_key": "three-effects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Why these effects matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standard demand theory assumes each consumer's demand is **independent** of what others buy, so market demand is the simple horizontal sum of individual curves. **Harvey Leibenstein (1950)** relaxed that assumption. He separated **functional demand**, which comes from a good's own qualities, from **non-functional demand**, which comes from **external effects on utility**: the influence of other buyers or of the price itself."
+        },
+        {
+          "type": "paragraph",
+          "text": "These are also called **network externalities**: positive when a good is worth more to me because others have it, negative when it is worth less."
+        }
+      ]
+    },
+    {
+      "key": "three-effects",
+      "title": "The three effects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Effect",
+            "Demand depends on",
+            "Direction",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Bandwagon",
+              "Number of other buyers",
+              "More buyers, more demand",
+              "Fashion, social media apps, a trending phone"
+            ],
+            [
+              "Snob",
+              "Number of other buyers",
+              "More buyers, less demand",
+              "Limited-edition goods, exclusive clubs"
+            ],
+            [
+              "Veblen",
+              "The price of the good",
+              "Higher price, more demand",
+              "Luxury watches, designer handbags"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bandwagon",
+              "text": "The desire to conform or be 'in the swim'. It is a **positive network externality**."
+            },
+            {
+              "label": "Snob",
+              "text": "The desire to be different and exclusive. It is a **negative network externality**."
+            },
+            {
+              "label": "Veblen",
+              "text": "**Conspicuous consumption**: buying costly goods to display wealth. What matters is the **conspicuous price**, the price others believe was paid."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Snob effect",
+            "definition": "Demand falls as more other people consume the good."
+          },
+          "b": {
+            "term": "Veblen effect",
+            "definition": "Demand rises as the price of the good rises."
+          },
+          "difference": "Snob depends on others' consumption; Veblen depends on price.",
+          "test": "Would the buyer still want it if it were cheap but rare? Then it is snob.",
+          "common_error": "Treating both as the same 'luxury goods' effect."
+        }
+      ]
+    },
+    {
+      "key": "demand-curve",
+      "title": "Effect on the market demand curve",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Effect",
+            "Market demand curve",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Bandwagon",
+              "More elastic (flatter)",
+              "A price cut attracts buyers, whose purchases attract still more buyers"
+            ],
+            [
+              "Snob",
+              "Less elastic (steeper)",
+              "A price cut attracts buyers, but that drives some snob buyers away"
+            ],
+            [
+              "Veblen",
+              "Can slope upward over a range",
+              "A higher price itself raises the good's appeal"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At ₹1,000 a gadget sells 10,000 units. A cut to ₹800 would raise sales to 12,000 if buyers acted independently. With a bandwagon effect, sales reach 15,000. Split the change.",
+          "steps": [
+            "Price effect alone: 12,000 − 10,000 = 2,000 units.",
+            "Bandwagon effect: 15,000 − 12,000 = 3,000 units.",
+            "Total change = 5,000 units, larger than the price effect."
+          ],
+          "answer": "Price effect 2,000; bandwagon effect 3,000. The total response is larger, so demand is more elastic."
+        },
+        {
+          "type": "paragraph",
+          "text": "With a **snob effect** the same price cut might end at 11,000: the price effect of 2,000 is partly offset by a negative snob effect of 1,000. The curve still slopes downward, but more steeply. Only a **strong Veblen effect** can make demand slope upward, and even then the curve turns downward again at very high prices, because no one can buy unlimited amounts."
+        }
+      ]
+    },
+    {
+      "key": "applications",
+      "title": "Uses",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pricing",
+              "text": "Luxury brands avoid discounts and destroy unsold stock to protect exclusivity (snob) and the prestige price (Veblen)."
+            },
+            {
+              "label": "Technology",
+              "text": "Platforms price low or free at launch to start a bandwagon; value grows with the number of users."
+            },
+            {
+              "label": "Financial markets",
+              "text": "Herd behaviour in asset prices is a bandwagon effect: investors buy because others are buying, which can feed bubbles."
+            },
+            {
+              "label": "Exceptions to the law of demand",
+              "text": "Veblen goods are a standard exception; bandwagon and snob effects change the slope but not the direction."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a Veblen good the same as a Giffen good?",
+              "a": "No. Both can have upward-sloping demand, but a Giffen good is a cheap inferior staple bought by the poor, while a Veblen good is an expensive status good bought by the rich."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The bandwagon, snob and Veblen effects were analysed by Leibenstein (distractors: Marshall, Hicks, Duesenberry)."
+            },
+            {
+              "angle": "The bandwagon effect makes market demand more elastic."
+            },
+            {
+              "angle": "The snob effect makes market demand less elastic."
+            },
+            {
+              "angle": "Conspicuous consumption is linked to the Veblen effect."
+            },
+            {
+              "angle": "The snob effect is a negative network externality."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-islm-shifts-in-is-and-lm-curves",
+  "title": "Shifts in the IS and LM curves",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "IS–LM",
+    "topic_id": "7506bfc7-c464-4ac4-83cb-28bb6ef20cc9",
+    "microtopic_id": "26ed398f-2437-495b-8925-9b53dc3f1303",
+    "microtopic_name": "Shifts in the IS and LM curves"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Hicks, J.R. (1937), 'Mr. Keynes and the Classics'",
+    "Standard texts (Dornbusch, Fischer and Startz, Macroeconomics; Krugman, Obstfeld and Melitz, International Economics)"
+  ],
+  "one_line": "Fiscal policy and autonomous spending shift IS; real money supply and money demand shift LM. IS moving right raises income and the interest rate; LM moving right raises income and lowers the rate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "is-right",
+      "prompt": "What shifts the IS curve to the right?",
+      "answer": "Higher government spending, lower taxes, higher autonomous investment or consumption, higher net exports.",
+      "section_key": "is"
+    },
+    {
+      "key": "lm-right",
+      "prompt": "What shifts the LM curve to the right?",
+      "answer": "A rise in the nominal money supply, a fall in the price level, or a fall in money demand.",
+      "section_key": "lm"
+    },
+    {
+      "key": "is-size",
+      "prompt": "By how much does IS shift when government spending rises?",
+      "answer": "Horizontally by the multiplier times the change in spending.",
+      "section_key": "is"
+    },
+    {
+      "key": "fiscal",
+      "prompt": "What does expansionary fiscal policy do to income and the interest rate?",
+      "answer": "Both rise.",
+      "section_key": "effects"
+    },
+    {
+      "key": "monetary",
+      "prompt": "What does expansionary monetary policy do to income and the interest rate?",
+      "answer": "Income rises and the interest rate falls.",
+      "section_key": "effects"
+    },
+    {
+      "key": "crowd",
+      "prompt": "Why is the rise in income less than the full multiplier effect?",
+      "answer": "The higher interest rate reduces private investment: crowding out.",
+      "section_key": "effects"
+    },
+    {
+      "key": "price",
+      "prompt": "How does a rise in the price level affect the curves?",
+      "answer": "It lowers the real money supply and shifts LM to the left.",
+      "section_key": "lm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "is",
+      "title": "Shifts in the IS curve",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **IS curve** shows goods-market equilibrium. Anything that changes **autonomous spending** at a given interest rate shifts it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "IS shifts"
+          ],
+          "rows": [
+            [
+              "Government spending rises",
+              "Right"
+            ],
+            [
+              "Taxes are cut; transfers rise",
+              "Right"
+            ],
+            [
+              "Autonomous investment rises (business optimism)",
+              "Right"
+            ],
+            [
+              "Autonomous consumption rises (confidence, wealth)",
+              "Right"
+            ],
+            [
+              "Net exports rise (foreign income up, depreciation)",
+              "Right"
+            ],
+            [
+              "The opposite of any of these",
+              "Left"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Size of the horizontal shift",
+          "latex": "\\Delta Y = \\frac{1}{1 - c(1-t)}\\,\\Delta G"
+        },
+        {
+          "type": "paragraph",
+          "text": "The shift equals the **multiplier times the change in autonomous spending**. A change in the **interest rate** is a movement **along** IS. A change in the MPC or the tax rate alters the **slope**."
+        }
+      ]
+    },
+    {
+      "key": "lm",
+      "title": "Shifts in the LM curve",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "LM shifts"
+          ],
+          "rows": [
+            [
+              "Nominal money supply rises (open market purchase, lower CRR)",
+              "Right (down)"
+            ],
+            [
+              "Price level falls, raising the real money supply",
+              "Right"
+            ],
+            [
+              "Money demand falls at each income and interest rate (financial innovation, less uncertainty)",
+              "Right"
+            ],
+            [
+              "Money supply falls; price level rises; money demand rises",
+              "Left (up)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A change in **income** is a movement **along** LM. The size of the horizontal shift for a change in real money supply is ΔY = Δ(M/P) ÷ k."
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Effects on equilibrium",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shift",
+            "Income",
+            "Interest rate",
+            "Example"
+          ],
+          "rows": [
+            [
+              "IS right",
+              "Rises",
+              "Rises",
+              "Fiscal expansion"
+            ],
+            [
+              "IS left",
+              "Falls",
+              "Falls",
+              "Fiscal tightening, fall in investment"
+            ],
+            [
+              "LM right",
+              "Rises",
+              "Falls",
+              "Monetary expansion"
+            ],
+            [
+              "LM left",
+              "Falls",
+              "Rises",
+              "Monetary tightening, rise in prices"
+            ],
+            [
+              "Both right",
+              "Rises strongly",
+              "Uncertain",
+              "Fiscal expansion accommodated by the central bank"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "IS: Y = 3,400 − 100i. LM: Y = 2,000 + 200i. Find equilibrium. Government spending then rises by 150 with a multiplier of 2. Find the new equilibrium and the crowding out.",
+          "steps": [
+            "Initial: 3,400 − 100i = 2,000 + 200i, so i = 4.67 and Y = 2,933.",
+            "IS shifts right by 2 × 150 = 300: Y = 3,700 − 100i.",
+            "New: 3,700 − 100i = 2,000 + 200i, so i = 5.67 and Y = 3,133.",
+            "Income rises by 200, not 300; the 100 difference is crowding out."
+          ],
+          "answer": "Income rises from 2,933 to 3,133 and the interest rate from 4.67% to 5.67%; crowding out cuts the multiplier effect by 100."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crowding out",
+              "text": "The rise in the interest rate after a fiscal expansion reduces investment. It is larger the **steeper the LM** and the **flatter the IS**."
+            },
+            {
+              "label": "Accommodation",
+              "text": "If the central bank shifts LM right at the same time, the interest rate need not rise and the full multiplier applies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effectiveness",
+      "title": "Policy effectiveness and slopes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Fiscal policy",
+            "Monetary policy"
+          ],
+          "rows": [
+            [
+              "Liquidity trap (LM horizontal)",
+              "Fully effective",
+              "Ineffective"
+            ],
+            [
+              "Classical case (LM vertical)",
+              "Ineffective: full crowding out",
+              "Fully effective"
+            ],
+            [
+              "Investment insensitive to interest (IS vertical)",
+              "Fully effective",
+              "Ineffective"
+            ],
+            [
+              "Investment very interest-sensitive (IS flat)",
+              "Weak",
+              "Strong"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shift of a curve",
+            "definition": "Caused by a change in something not on the axes: G, T, M, P, confidence."
+          },
+          "b": {
+            "term": "Movement along a curve",
+            "definition": "Caused by a change in income or the interest rate itself."
+          },
+          "difference": "Axis variables move you along; everything else shifts.",
+          "test": "Is the changing variable Y or i? Then nothing shifts.",
+          "common_error": "Shifting LM because income rose."
+        }
+      ]
+    },
+    {
+      "key": "applications",
+      "title": "Applications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Price level and AD",
+              "text": "A fall in the price level shifts LM right and raises income: this traces out the **aggregate demand curve**."
+            },
+            {
+              "label": "Supply of money versus demand shocks",
+              "text": "With unstable money demand (LM shocks), fixing the interest rate stabilises income better; with spending shocks (IS shocks), fixing money does: **Poole's** result."
+            },
+            {
+              "label": "Open economy",
+              "text": "A depreciation raises net exports and shifts IS right; capital flows add the BP curve in the Mundell–Fleming model."
+            },
+            {
+              "label": "Pigou effect",
+              "text": "Falling prices raise real wealth and consumption, shifting IS right even in a liquidity trap."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does an increase in the money supply shift the IS curve?",
+              "a": "No. It shifts LM to the right; the lower interest rate then raises investment, which is a movement along the IS curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An increase in government expenditure shifts the IS curve to the right."
+            },
+            {
+              "angle": "An increase in the money supply shifts the LM curve to the right."
+            },
+            {
+              "angle": "Expansionary fiscal policy raises both income and the interest rate."
+            },
+            {
+              "angle": "A rise in the price level shifts the LM curve to the left."
+            },
+            {
+              "angle": "Crowding out is complete when the LM curve is vertical."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

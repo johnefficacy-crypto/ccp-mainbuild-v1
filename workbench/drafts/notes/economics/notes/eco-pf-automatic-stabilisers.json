@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-automatic-stabilisers",
+  "title": "Automatic stabilisers",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "1a76204b-2bc4-416c-8897-7782a77ee0ae",
+    "microtopic_name": "Automatic stabilisers"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard texts (Musgrave and Musgrave, Public Finance in Theory and Practice; Dornbusch, Fischer and Startz, Macroeconomics)",
+    "IMF, Fiscal Monitor (April 2015), 'Now Is the Time: Fiscal Policies for Sustainable Growth', chapter on fiscal stabilisation"
+  ],
+  "one_line": "Automatic stabilisers are taxes and transfers that change with income without any new decision, so the budget moves into deficit in a slump and towards surplus in a boom, damping the cycle.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What are automatic stabilisers?",
+      "answer": "Features of the budget that reduce fluctuations in demand automatically, without discretionary action by the government.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give three examples.",
+      "answer": "Progressive income tax, corporate profits tax and unemployment benefits (also welfare payments and farm price supports).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "multiplier",
+      "prompt": "How does a proportional income tax affect the multiplier?",
+      "answer": "It lowers it, from 1 ÷ (1 − c) to 1 ÷ [1 − c(1 − t)].",
+      "section_key": "multiplier"
+    },
+    {
+      "key": "lags",
+      "prompt": "What advantage do they have over discretionary policy?",
+      "answer": "They work without recognition, decision or implementation lags.",
+      "section_key": "limits"
+    },
+    {
+      "key": "drag",
+      "prompt": "What is fiscal drag?",
+      "answer": "The tendency of rising tax revenue in a recovery to slow the growth of demand before full employment.",
+      "section_key": "limits"
+    },
+    {
+      "key": "cyclical",
+      "prompt": "What is the cyclical deficit?",
+      "answer": "The part of the budget deficit caused by the economy operating below potential; the rest is the structural deficit.",
+      "section_key": "structural"
+    },
+    {
+      "key": "india",
+      "prompt": "Why are automatic stabilisers weak in India?",
+      "answer": "A narrow direct tax base, a large informal sector and no general unemployment insurance.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What they are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Automatic (built-in) stabilisers** are provisions in the tax and spending system that make government revenue and expenditure **respond to the level of income on their own**. When income falls, tax collections fall and transfer payments rise; disposable income falls by less than national income, and so does consumption. In a boom the opposite happens. No new law or order is needed."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stabiliser",
+            "In a recession",
+            "In a boom"
+          ],
+          "rows": [
+            [
+              "Progressive personal income tax",
+              "Revenue falls more than in proportion to income",
+              "Revenue rises faster than income"
+            ],
+            [
+              "Corporate profits tax",
+              "Profits, and tax on them, fall sharply",
+              "Rise sharply"
+            ],
+            [
+              "Unemployment insurance and welfare",
+              "Payments rise as more people qualify",
+              "Payments fall"
+            ],
+            [
+              "Indirect taxes (GST, excise)",
+              "Collections fall with spending",
+              "Rise with spending"
+            ],
+            [
+              "Farm price supports",
+              "Government buys at the support price, holding up farm incomes",
+              "Purchases fall"
+            ],
+            [
+              "Stable corporate dividends and household saving",
+              "Dividends are maintained, saving is drawn down",
+              "Retained earnings and saving rise"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "multiplier",
+      "title": "Effect on the multiplier",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stabilisers work by **reducing the multiplier**. With a proportional income tax at rate t, each extra rupee of income adds only (1 − t) to disposable income."
+        },
+        {
+          "type": "formula",
+          "label": "Multiplier with a proportional income tax",
+          "latex": "k = \\frac{1}{1 - c\\,(1 - t)}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "MPC is 0.8. Autonomous investment falls by ₹100 crore. Compare the fall in income with no income tax and with a 25% income tax.",
+          "steps": [
+            "No tax: k = 1 ÷ (1 − 0.8) = 5; income falls by 5 × 100 = ₹500 crore.",
+            "With t = 0.25: k = 1 ÷ [1 − 0.8 × 0.75] = 1 ÷ 0.4 = 2.5; income falls by ₹250 crore.",
+            "Tax revenue falls by 0.25 × 250 = ₹62.5 crore, so the budget moves towards deficit automatically."
+          ],
+          "answer": "Income falls by ₹250 crore instead of ₹500 crore: the tax halves the shock, and the deficit widens by ₹62.5 crore."
+        }
+      ]
+    },
+    {
+      "key": "structural",
+      "title": "Cyclical and structural balance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cyclical deficit",
+              "text": "The part of the deficit due to automatic stabilisers when output is below potential. It disappears when the economy recovers."
+            },
+            {
+              "label": "Structural (cyclically adjusted) deficit",
+              "text": "The deficit that would exist at full employment. It measures the **discretionary** stance."
+            },
+            {
+              "label": "Full-employment budget surplus",
+              "text": "The budget balance calculated at potential output; a change in it shows whether policy has become tighter or looser."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Automatic stabilisers",
+            "definition": "Built into existing tax and transfer rules; act at once; no decision needed."
+          },
+          "b": {
+            "term": "Discretionary fiscal policy",
+            "definition": "Deliberate changes in tax rates or spending programmes; needs a decision and takes time."
+          },
+          "difference": "Automatic follows rules already in place; discretionary needs a new decision.",
+          "test": "Did Parliament or the government have to act? If not, it is automatic.",
+          "common_error": "Counting a stimulus package as an automatic stabiliser."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Strengths and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No lags",
+              "text": "They avoid the recognition, decision and implementation lags of discretionary policy."
+            },
+            {
+              "label": "Only damp, never reverse",
+              "text": "They reduce the size of a fluctuation but cannot restore full employment by themselves."
+            },
+            {
+              "label": "Fiscal drag",
+              "text": "In a recovery, rising tax revenue withdraws demand and can stall the expansion short of full employment."
+            },
+            {
+              "label": "Strength depends on design",
+              "text": "Larger with a bigger government, more progressive taxes and more generous unemployment benefits; stronger in Europe than in the United States or developing economies."
+            },
+            {
+              "label": "Fiscal rules",
+              "text": "Rigid annual deficit targets can switch stabilisers off; rules set in structural terms or with escape clauses avoid this."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Weak stabilisers",
+              "text": "Few people pay income tax, most workers are informal and there is no general unemployment insurance, so revenue and transfers respond little to the cycle."
+            },
+            {
+              "label": "What does respond",
+              "text": "Corporate tax and GST collections move with activity; subsidy and rural employment spending rise in bad years."
+            },
+            {
+              "label": "Rural employment guarantee",
+              "text": "The 2005 job guarantee was demand-driven, so spending rose in droughts and during the pandemic year 2020-21: the nearest Indian equivalent of unemployment insurance."
+            },
+            {
+              "label": "FRBM escape clause",
+              "text": "The Centre may deviate from its fiscal deficit target by up to 0.5 percentage points of GDP in specified circumstances."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are automatic stabilisers part of fiscal policy?",
+              "a": "Yes. Fiscal policy has two parts: automatic stabilisers, which work through existing rules, and discretionary measures, which are new decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Progressive income tax is an automatic stabiliser."
+            },
+            {
+              "angle": "Automatic stabilisers reduce the size of the multiplier."
+            },
+            {
+              "angle": "Unemployment benefits rise during a recession without any policy decision."
+            },
+            {
+              "angle": "Fiscal drag is associated with rising tax revenue in an expansion."
+            },
+            {
+              "angle": "A public works programme announced in a recession is discretionary, not automatic."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

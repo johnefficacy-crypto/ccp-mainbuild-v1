@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-islm-lm-curve-derivation",
+  "title": "LM curve derivation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "IS–LM",
+    "topic_id": "7506bfc7-c464-4ac4-83cb-28bb6ef20cc9",
+    "microtopic_id": "a6ad1ade-bd70-4cce-b712-9d2aaa770846",
+    "microtopic_name": "LM curve derivation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Hicks, J.R. (1937), 'Mr. Keynes and the Classics', Econometrica",
+    "Keynes (1936), The General Theory (liquidity preference)",
+    "Standard texts (Dornbusch, Fischer and Startz, Macroeconomics; Krugman, Obstfeld and Melitz, International Economics)"
+  ],
+  "one_line": "The LM curve shows income and interest rate combinations at which money demand equals a given real money supply; it slopes upward because higher income raises money demand and so the interest rate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What does the LM curve show?",
+      "answer": "Combinations of income and interest rate at which the money market is in equilibrium (L = M).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "slope",
+      "prompt": "Why does the LM curve slope upward?",
+      "answer": "Higher income raises transactions demand for money; with fixed money supply, the interest rate must rise to cut speculative demand.",
+      "section_key": "derivation"
+    },
+    {
+      "key": "equation",
+      "prompt": "Write the LM equation for L = kY − hi.",
+      "answer": "M/P = kY − hi, so i = (kY − M/P) ÷ h.",
+      "section_key": "algebra"
+    },
+    {
+      "key": "slope-value",
+      "prompt": "What is the slope of the LM curve?",
+      "answer": "k ÷ h: steeper when money demand is more income-sensitive or less interest-sensitive.",
+      "section_key": "algebra"
+    },
+    {
+      "key": "trap",
+      "prompt": "What is the shape of the LM curve in a liquidity trap?",
+      "answer": "Horizontal: money demand is infinitely interest-elastic.",
+      "section_key": "ranges"
+    },
+    {
+      "key": "classical",
+      "prompt": "When is the LM curve vertical?",
+      "answer": "When money demand does not respond to the interest rate (h = 0): the classical range.",
+      "section_key": "ranges"
+    },
+    {
+      "key": "who",
+      "prompt": "Who developed the IS–LM model?",
+      "answer": "J.R. Hicks (1937); popularised by Alvin Hansen.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What LM stands for",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**LM** stands for **L**iquidity preference = **M**oney supply. The curve is the set of all (income, interest rate) pairs at which the **money market clears**. **J.R. Hicks (1937)** devised it, with the IS curve, to summarise Keynes's General Theory; **Alvin Hansen** spread its use, so it is also called the Hicks–Hansen model."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Transactions and precautionary demand",
+              "definition": "Money held for spending; rises with income: L₁ = kY."
+            },
+            {
+              "term": "Speculative demand",
+              "definition": "Money held as an asset; falls as the interest rate rises: L₂ = −hi."
+            },
+            {
+              "term": "Real money supply",
+              "definition": "M/P; fixed by the central bank for a given price level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derivation",
+      "title": "Graphical derivation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Money market",
+            "Point on LM"
+          ],
+          "rows": [
+            [
+              "1",
+              "Income Y₁: money demand curve L(Y₁) meets the vertical money supply at interest rate i₁",
+              "(Y₁, i₁)"
+            ],
+            [
+              "2",
+              "Income rises to Y₂: transactions demand rises; the money demand curve shifts right",
+              "—"
+            ],
+            [
+              "3",
+              "Money supply is unchanged, so there is excess demand for money; people sell bonds, bond prices fall and the interest rate rises to i₂",
+              "(Y₂, i₂)"
+            ],
+            [
+              "4",
+              "Joining such points gives an upward-sloping curve",
+              "LM"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Left of / above LM",
+              "text": "Excess supply of money: the interest rate is too high for that income; it falls."
+            },
+            {
+              "label": "Right of / below LM",
+              "text": "Excess demand for money: the interest rate rises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "algebra",
+      "title": "Algebraic derivation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Money market equilibrium",
+          "latex": "\\frac{M}{P} = kY - hi"
+        },
+        {
+          "type": "formula",
+          "label": "LM curve",
+          "latex": "i = \\frac{k}{h}\\,Y - \\frac{1}{h}\\cdot\\frac{M}{P}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Parameter",
+            "Meaning",
+            "Effect on LM"
+          ],
+          "rows": [
+            [
+              "k",
+              "Income sensitivity of money demand",
+              "Larger k: steeper LM"
+            ],
+            [
+              "h",
+              "Interest sensitivity of money demand",
+              "Larger h: flatter LM"
+            ],
+            [
+              "M/P",
+              "Real money supply",
+              "Increase: LM shifts right (down)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Money demand is L = 0.25Y − 50i and the real money supply is 500. Derive the LM curve. What is the interest rate at Y = 2,400 and at Y = 2,800?",
+          "steps": [
+            "Set 500 = 0.25Y − 50i, so 50i = 0.25Y − 500 and i = 0.005Y − 10.",
+            "At Y = 2,400: i = 12 − 10 = 2%.",
+            "At Y = 2,800: i = 14 − 10 = 4%."
+          ],
+          "answer": "LM: i = 0.005Y − 10; the interest rate rises from 2% to 4% as income rises by 400, a slope of k/h = 0.005."
+        }
+      ]
+    },
+    {
+      "key": "ranges",
+      "title": "Three ranges of the LM curve",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Range",
+            "Shape",
+            "Money demand",
+            "Policy implication"
+          ],
+          "rows": [
+            [
+              "Keynesian (liquidity trap)",
+              "Horizontal",
+              "Infinitely interest-elastic at a very low rate",
+              "Monetary policy ineffective; fiscal policy fully effective, with no crowding out"
+            ],
+            [
+              "Intermediate",
+              "Upward-sloping",
+              "Normal",
+              "Both policies work"
+            ],
+            [
+              "Classical",
+              "Vertical",
+              "Interest-inelastic (h = 0); the quantity theory holds",
+              "Monetary policy fully effective; fiscal policy fully crowded out"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IS curve",
+            "definition": "Goods market equilibrium; slopes downward; shifted by fiscal policy and autonomous spending."
+          },
+          "b": {
+            "term": "LM curve",
+            "definition": "Money market equilibrium; slopes upward; shifted by the real money supply and money demand."
+          },
+          "difference": "IS is about spending; LM is about money.",
+          "test": "Does the change concern the central bank or money demand? It moves LM.",
+          "common_error": "Saying a rise in government spending shifts LM."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Use and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Equilibrium",
+              "text": "The intersection of IS and LM gives the income and interest rate at which both markets clear."
+            },
+            {
+              "label": "Fixed prices",
+              "text": "The model takes the price level as given, so it suits the short run."
+            },
+            {
+              "label": "Interest rate rules",
+              "text": "Central banks now set the interest rate, not the money supply; modern texts replace LM with a horizontal policy-rate line or a monetary policy (MP) rule."
+            },
+            {
+              "label": "Still tested",
+              "text": "The traditional LM derivation remains standard in examinations."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a rise in income shift the LM curve?",
+              "a": "No. Income is on the axis, so a change in income is a movement along the LM curve. Only a change in the real money supply or in the money demand function shifts it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The LM curve represents equilibrium in the money market."
+            },
+            {
+              "angle": "The LM curve slopes upward from left to right."
+            },
+            {
+              "angle": "In the liquidity trap the LM curve is horizontal."
+            },
+            {
+              "angle": "In the classical range the LM curve is vertical."
+            },
+            {
+              "angle": "The IS–LM framework was developed by Hicks (and Hansen)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-multiplier",
+  "title": "Multiplier",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "bf5d831d-3bc8-45f6-987e-4fc570fec7de",
+    "microtopic_name": "Multiplier"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Kahn, R.F. (1931), 'The Relation of Home Investment to Unemployment', Economic Journal",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)"
+  ],
+  "one_line": "An initial change in autonomous spending changes income by a multiple, k = 1 ÷ (1 − MPC) = 1 ÷ MPS, because each round of spending becomes someone's income and is partly re-spent.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define the investment multiplier.",
+      "answer": "The ratio of the change in income to the change in investment that caused it.",
+      "section_key": "formula"
+    },
+    {
+      "key": "formula",
+      "prompt": "Give the formula for the simple multiplier.",
+      "answer": "k = 1 ÷ (1 − MPC) = 1 ÷ MPS.",
+      "section_key": "formula"
+    },
+    {
+      "key": "range",
+      "prompt": "What are the limits of the multiplier?",
+      "answer": "From 1 (MPC = 0) to infinity (MPC = 1).",
+      "section_key": "formula"
+    },
+    {
+      "key": "kahn",
+      "prompt": "Who introduced the multiplier, and in what form?",
+      "answer": "R.F. Kahn in 1931, as an employment multiplier; Keynes developed the investment multiplier.",
+      "section_key": "process"
+    },
+    {
+      "key": "tax",
+      "prompt": "What is the tax multiplier?",
+      "answer": "−MPC ÷ (1 − MPC); smaller in size than the spending multiplier.",
+      "section_key": "variants"
+    },
+    {
+      "key": "bbm",
+      "prompt": "What is the balanced budget multiplier?",
+      "answer": "1: an equal rise in government spending and taxes raises income by the same amount.",
+      "section_key": "variants"
+    },
+    {
+      "key": "leakages",
+      "prompt": "Name three leakages that reduce the multiplier.",
+      "answer": "Saving, taxes and imports (also debt repayment and hoarding).",
+      "section_key": "leakages"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formula",
+      "title": "Meaning and formula",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **multiplier** shows how many times income changes for a given change in **autonomous spending** (investment, government spending or exports)."
+        },
+        {
+          "type": "formula",
+          "label": "Investment multiplier",
+          "latex": "k = \\frac{\\Delta Y}{\\Delta I} = \\frac{1}{1 - MPC} = \\frac{1}{MPS}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "MPC",
+            "MPS",
+            "Multiplier"
+          ],
+          "rows": [
+            [
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "0.5",
+              "0.5",
+              "2"
+            ],
+            [
+              "0.75",
+              "0.25",
+              "4"
+            ],
+            [
+              "0.8",
+              "0.2",
+              "5"
+            ],
+            [
+              "0.9",
+              "0.1",
+              "10"
+            ],
+            [
+              "1",
+              "0",
+              "Infinite"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "MPC is 0.8 and investment rises by ₹100 crore. Find the multiplier, the rise in income, and the rise in consumption and saving.",
+          "steps": [
+            "k = 1 ÷ (1 − 0.8) = 5.",
+            "Rise in income = 5 × 100 = 500.",
+            "Rise in consumption = 0.8 × 500 = 400.",
+            "Rise in saving = 0.2 × 500 = 100, equal to the new investment."
+          ],
+          "answer": "Multiplier 5; income rises ₹500 crore; consumption ₹400 crore; saving ₹100 crore."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "How the process works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**R.F. Kahn (1931)** introduced the idea as an **employment multiplier**; Keynes turned it into the **investment multiplier**. The logic is that **one person's spending is another's income**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Round",
+            "Rise in income",
+            "Rise in consumption (MPC = 0.8)"
+          ],
+          "rows": [
+            [
+              "1",
+              "100 (the new investment)",
+              "80"
+            ],
+            [
+              "2",
+              "80",
+              "64"
+            ],
+            [
+              "3",
+              "64",
+              "51.2"
+            ],
+            [
+              "…",
+              "…",
+              "…"
+            ],
+            [
+              "Total",
+              "500",
+              "400"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Sum of the rounds",
+          "latex": "\\Delta Y = \\Delta I\\,(1 + b + b^2 + \\dots) = \\frac{\\Delta I}{1 - b}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The process stops when the extra **saving** generated equals the extra **investment**. It takes time: the full effect appears only after many rounds (the **dynamic** multiplier); the formula gives the eventual total (the **static** multiplier). It also works **in reverse**: a fall in investment cuts income by a multiple."
+        }
+      ]
+    },
+    {
+      "key": "variants",
+      "title": "Other multipliers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Multiplier",
+            "Formula",
+            "With MPC = 0.8"
+          ],
+          "rows": [
+            [
+              "Government spending",
+              "1 ÷ (1 − b)",
+              "5"
+            ],
+            [
+              "Lump-sum tax",
+              "−b ÷ (1 − b)",
+              "−4"
+            ],
+            [
+              "Transfer payments",
+              "b ÷ (1 − b)",
+              "4"
+            ],
+            [
+              "Balanced budget",
+              "1",
+              "1"
+            ],
+            [
+              "With a proportional tax rate t",
+              "1 ÷ [1 − b(1 − t)]",
+              "2.78 when t = 0.2"
+            ],
+            [
+              "Open economy, with marginal propensity to import m",
+              "1 ÷ (1 − b + m)",
+              "3.33 when m = 0.1"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The government raises spending by ₹100 crore and lump-sum taxes by ₹100 crore. MPC = 0.8. What happens to income?",
+          "steps": [
+            "Spending effect = 5 × 100 = +500.",
+            "Tax effect = −4 × 100 = −400.",
+            "Net effect = +100."
+          ],
+          "answer": "Income rises by ₹100 crore: the balanced budget multiplier is 1."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Government spending multiplier",
+            "definition": "1 ÷ (1 − MPC): the whole of the first round is spent."
+          },
+          "b": {
+            "term": "Tax multiplier",
+            "definition": "−MPC ÷ (1 − MPC): part of a tax cut is saved in the first round."
+          },
+          "difference": "The tax multiplier is smaller by exactly 1 in absolute size.",
+          "test": "A tax change works through consumption, so it starts at MPC × the tax change.",
+          "common_error": "Using 1 ÷ MPS for a tax cut."
+        }
+      ]
+    },
+    {
+      "key": "leakages",
+      "title": "Leakages and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Leakages",
+              "text": "Anything that drains spending out of the income stream lowers the multiplier: **saving**, **taxes**, **imports**, repayment of debt, hoarding of cash, and purchases of existing assets."
+            },
+            {
+              "label": "Supply constraints",
+              "text": "The multiplier raises **real** output only if there is spare capacity; at full employment it raises prices."
+            },
+            {
+              "label": "Developing economies",
+              "text": "Supply bottlenecks in food and capital goods can mean extra demand spills into inflation and imports, so the real multiplier is small even when MPC is high."
+            },
+            {
+              "label": "Crowding out",
+              "text": "If government borrowing raises interest rates, private investment may fall and offset part of the effect."
+            },
+            {
+              "label": "Paradox of thrift",
+              "text": "A higher desire to save lowers the multiplier and income."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the 'super-multiplier'?",
+              "a": "Hicks's term for the combined effect of the multiplier and the accelerator: the initial rise in income induces more investment, which raises income further."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "If MPC = 0.75, the multiplier is 4."
+            },
+            {
+              "angle": "The multiplier is the reciprocal of the MPS."
+            },
+            {
+              "angle": "The balanced budget multiplier equals 1."
+            },
+            {
+              "angle": "The concept of the multiplier was first developed by R.F. Kahn."
+            },
+            {
+              "angle": "A higher marginal propensity to import reduces the multiplier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
