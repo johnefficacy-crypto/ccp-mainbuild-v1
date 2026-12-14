@@ -151,6 +151,7 @@ def test_ssc_je_is_held_out_of_the_waves_file_until_pack_sel_1():
         "national-upsc-combined-defence-services-cds",
         "national-upsc-capf-assistant-commandant",
         "national-upsc-indian-forest-service",
+        "national-ugc-net",  # COV-WAVES-1-FIX1 F5: D7 lifted, topics from the UGC Paper-I syllabus
     ]
     held = cs.load_catalogue(WAVES.parent / "cov_waves_1_held_ssc_je.json")
     assert held.ticket == "COV-WAVES-1"
@@ -173,3 +174,15 @@ def test_every_secondary_web_line_is_tagged_and_listed_in_the_audit():
         assert line["url"] in table and line["topic"] in table, line
     if not lines:
         assert "none:" in table
+
+
+def test_ugc_net_paper_i_covers_the_ten_syllabus_units_and_cat_defines_them():
+    """FIX1 F5: the ten Paper-I units (UGC NET Bureau syllabus, code 00) are the coverage topics, each one
+    resolved against the teaching-research-aptitude catalogue that CAT-WAVES-1 creates."""
+    cat = cs.load_catalogue(WAVES)
+    ugc = next(e for e in cat.exams if e.slug == "national-ugc-net")
+    units = ugc.topics["teaching-research-aptitude"]
+    assert len(units) == 10 and len(set(units)) == 10
+    text = (_ROOT / "workbench" / "eligibility" / "sources" / "national-ugc-net" / "paper-i-syllabus.txt").read_text(
+        encoding="utf-8")
+    assert all(u in text for u in units)

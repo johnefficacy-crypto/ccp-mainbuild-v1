@@ -29,6 +29,7 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
 | CDS | English 2, GK 3, QA 10, statistics 2 | 2027 (I) | PATTERN-DATA-5 `national-upsc-combined-defence-services-cds/2027-written-exam.json` |
 | CAPF (AC) | upsc-csat 3, upsc-cse-prelims-gs 7, English 4 (3 descriptive-writing topics for Paper II, plus Grammar) | 2027 | PATTERN-DATA-5 `national-upsc-capf-assistant-commandant/2027-written.json` (pattern from the 2026 notice) |
 | IFoS | upsc-cse-prelims-gs 7, upsc-csat 6 (CSE prelims) | 2027 | PATTERN-DATA-5 `national-upsc-indian-forest-service/2027-cse-prelims.json` (pattern from the 2026 notice) |
+| UGC NET Paper I | teaching-research-aptitude 10 (the ten Paper-I units) | 2026 (II) | PATTERN-DATA-5 `national-ugc-net/2026-cbt.json` (D7 hold lifted, FIX1 F5) |
 
 **SSC JE is held** (owner decision D2, 2026-12-14). Its list (GIR 7, GK 7, civil 13, electrical 11, mechanical 11)
 is in `workbench/catalogs/cov_waves_1_held_ssc_je.json`, same ticket. It loads after PACK-SEL-1 re-authors the JE
@@ -48,7 +49,7 @@ current-events lines left to the current-affairs module.
 
 ## Preconditions
 
-- **CAT-WAVES-1 has run live.** The CTET and NDA topics must resolve, otherwise the dry run STOPs.
+- **CAT-WAVES-1 has run live.** The CTET, NDA and UGC NET topics must resolve, otherwise the dry run STOPs.
 - **PATTERN-DATA-5 CDS, NDA, CAPF and IFoS packs are committed and reviewed.** An exam whose pack is not in yet is
   UNPLACED and creates nothing; re-run once it is.
 - **Admin JWT.** It needs `exam_intelligence.cms` and `exam_intelligence.review`.
@@ -82,7 +83,8 @@ current-events lines left to the current-affairs module.
    | CAPF · Written · Paper II: General Studies, Essay and Comprehension (Essay Writing, Précis Writing, Comprehension and Summary) | 3 |
    | IFoS · CSE Prelims · General Studies Paper I | 7 |
    | IFoS · CSE Prelims · General Studies Paper II / CSAT | 6 |
-   | **total to create** | **62** |
+   | UGC NET · CBT · Paper I: General Paper on Teaching and Research Aptitude | 10 |
+   | **total to create** | **72** |
 
    - **UNPLACED:** CTET 23 (`current cycle has no sections`) and CAPF Grammar 1 (english-language is mapped only to
      the descriptive Paper II, W1). Total 24.

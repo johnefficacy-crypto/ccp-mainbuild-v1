@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ugc-net",
+  "document": "UGC NET Bureau syllabus, Subject: General Paper on Teaching & Research Aptitude, Code No. 00, Paper-I (English)",
+  "official_url": "https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf",
+  "linked_from": "workbench/eligibility/sources/national-ugc-net/2026.txt p.44 L675 (UGC-NET December 2026 bulletin, 3.3 Subject and Syllabus of Test)",
+  "pdf_filename": "ugc-net-paper-i-syllabus-english.pdf",
+  "pdf_sha256": "222d54ea40dbbed7c695ef33ddd0d8b02517d7b5ff5ef5b3b415d9cd938dd919",
+  "page_count": 4,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-14",
+  "notes": "Syllabus document, not a notification: it carries no cycle year. Cited by CAT-WAVES-1 (teaching-research-aptitude catalogue) and COV-WAVES-1."
+}

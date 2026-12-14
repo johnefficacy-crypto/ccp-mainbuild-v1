@@ -19,7 +19,8 @@
   "english-language": "55555555-5555-5555-5555-555555555552",
   "statistics": "a234856d-5970-493a-b378-1eef9828b6d9",
   "upsc-csat": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859",
-  "upsc-cse-prelims-gs": "09db7afb-0864-46c9-b900-1510b60c0011"
+  "upsc-cse-prelims-gs": "09db7afb-0864-46c9-b900-1510b60c0011",
+  "teaching-research-aptitude": null
  },
  "exams": [
   {
@@ -172,6 +173,25 @@
      "Logical reasoning and analytical ability",
      "Quant and DI",
      "Reading Comprehension"
+    ]
+   }
+  },
+  {
+   "slug": "national-ugc-net",
+   "label": "UGC-NET December 2026 — Paper I (General Paper on Teaching and Research Aptitude)",
+   "source": "national-ugc-net/paper-i-syllabus.txt",
+   "topics": {
+    "teaching-research-aptitude": [
+     "Teaching Aptitude",
+     "Research Aptitude",
+     "Comprehension",
+     "Communication",
+     "Mathematical Reasoning and Aptitude",
+     "Logical Reasoning",
+     "Data Interpretation",
+     "Information and Communication Technology (ICT)",
+     "People, Development and Environment",
+     "Higher Education System"
     ]
    }
   }

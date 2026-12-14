@@ -75,7 +75,7 @@ Status values:
 | 14 | UPSC CAPF (AC) | none needed | ✓ 2027, pattern from the 2026 notice (D5) | ✓ 14 topics | DONE (13 to place; Grammar UNPLACED) |
 | 15 | UPSC IFoS | none needed (CSE prelims tree) | ✓ 2027 prelims, pattern from the 2026 notice (D5) | ✓ 13 topics | DONE (13 to place) |
 | 16–19 | BPSC, MPSC, RAS, MPPSC | — | — | — | BLOCKED-SOURCE |
-| 20 | UGC NET Paper 1 | — | HELD (D7) until `teaching-research-aptitude` exists | — | BLOCKED-SOURCE (syllabus host not allowed, FIX1 F5) |
+| 20 | UGC NET Paper 1 | ✓ 10 topics, 47 microtopics (`teaching-research-aptitude`, FIX1 F5) | `2026-cbt` staged (D7 lifted) | ✓ 10 topics | DONE (dry run; awaiting operator) |
 | 21 | SSC JE | ✓ 35 topics, 220 microtopics | paper-i, paper-ii HELD until PACK-SEL-1 (D2) | ✓ 49 topics, HELD (separate file) | BLOCKED-PACK-SEL-1 |
 | 22–23 | RRB JE, RRB ALP | — | — | — | BLOCKED-SOURCE |
 
@@ -96,7 +96,6 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 | RBI Grade B | RBI Officers Grade 'B' (DR) General 2026 Information Handouts, Phase I and Phase II | per-test counts, marks and time for Phase I; the negative-marking rule for both phases. The pack, and then the COV-RESECT-1 placement of the 170 rows |
 | UPSC CAPF (AC) 2027 | the CAPF (AC) 2027 notice | replacing the carried-forward 2026 pattern (D5) |
 | UPSC IFoS 2027 | the IFoS 2027 notice (prelims = CSE 2027 prelims) | replacing the carried-forward 2026 pattern (D5) |
-| UGC NET | UGC "General Paper on Teaching and Research Aptitude (Paper-I)" syllabus (linked from the notice, p.44 L675) | the teaching-research-aptitude catalogue and coverage |
 | UPPSC, BPSC, MPSC, RPSC, MPPSC | each commission's latest combined state services notification with syllabus (uppsc.up.nic.in, bpsc.bih.nic.in, mpsc.gov.in, rpsc.rajasthan.gov.in, mppsc.mp.gov.in) | state subjects (L3), packs, coverage |
 
 ## Blocked-source pickup (FIX1 F5, 2026-12-14)
@@ -111,7 +110,7 @@ Worked in the brief's order and under the F3 rule. RBI Grade B, RRB and the stat
 | — | all five banking exams | — | IBPS, SBI and RBI handouts give the test names, counts and marks, never a topic-level syllabus. Every topic list on the web comes from a coaching site, and none reproduces an official syllabus document, so F3 admits none of them | the banking syllabus block is structural, not a download gap: the topic lines need an owner decision on a source |
 | 2 | SBI PO prelims section marks | sbi.bank.in `/documents/77530/59067274/` | only the Mains handout (`02092026SBIPOMainsEnglish.pdf`, 200) answers; the Prelims handout is not on the official host. A copy is mirrored on a coaching site (bankersadda.com), but this is a pack field, so F3 rules it out | none: prelims stays BLOCKED (section marks absent) |
 | 3 | CTET 2026 (II) | ctet.nic.in → the "CTET SEPT 2026 INFORMATION BULLETIN" (cdnbbsr.s3waas.gov.in, sha256 `c0a09066…b89b87d4`, 34 pages). The 22nd edition moved to 12–13 Dec 2026 (public notice of 14 Sep 2026, sha256 `a6f21bff…65978b3ef`) | staged on PATTERN-DATA-5 as `workbench/eligibility/sources/national-ctet-central-teacher-eligibility-test/2026-ii.*` (manifest, layout text, server text). The 23 coverage topics and every syllabus line are unchanged from the February bulletin: the syllabus pages match (548 lines each, 0.98 similarity). Pattern (server text p.9–10): two papers of 150 one-mark MCQs each, 2½ hours, no negative marking. Paper I has five compulsory sections of 30; Paper II has Child Development and Pedagogy 30, then **Mathematics and Science 60 OR Social Studies/Social Science 60**, then Language I 30 and Language II 30, with each language picked from 27 | UNPLACED-no-pack → **BLOCKED-PACK-SEL-1**. Paper II's either/or section and the language choice are electives, the same gap as SSC JE (D2). There are also no live subjects for science, social science or any language but English. No pack is authored until PACK-SEL-1 lands and those subjects are decided |
-| 4 | UGC NET Paper 1 | the notice (p.44 L675) names `https://www.ugcnetonline.in/syllabus-new.php` as the only syllabus source; ugcnet.nta.ac.in links bulletins but no syllabus | www.ugcnetonline.in (and www.ugc.gov.in) are refused by the session's network policy | none: BLOCKED-SOURCE. Unblocked by allowing www.ugcnetonline.in, or by the operator dropping the Paper-I PDF into Resources. The catalogue then lands on CAT-WAVES-1 (D7) |
+| 4 | UGC NET Paper 1 | the notice (p.44 L675) names `https://www.ugcnetonline.in/syllabus-new.php` as the only syllabus source. The owner allowed that host (2026-12-14), and its Paper-I English PDF (`showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf`, sha256 `222d54ea…8dd919`, 4 pages, UGC NET Bureau, code 00) was fetched | staged as `workbench/eligibility/sources/national-ugc-net/paper-i-syllabus.*`. CAT-WAVES-1 adds `teaching-research-aptitude`: 10 unit topics and 47 microtopics, each citing its syllabus line. PATTERN-DATA-5 moves `national-ugc-net/2026-cbt.json` back to staging. Coverage: 10 rows on Paper I | BLOCKED-SOURCE (syllabus) → **DONE** in data (D7 lifted); live after the operator runs CAT, the pack and COV |
 
 ## Source rule (FIX1 F3, locked 2026-12-14)
 
@@ -479,19 +478,36 @@ Source: `workbench/eligibility/sources/national-upsc-indian-forest-service/2026.
 
 ## UGC-NET December 2026 — Paper I (General Paper on Teaching and Research Aptitude) (`national-ugc-net`)
 
-Source: `workbench/eligibility/sources/national-ugc-net/2026.txt`.
+Source: `workbench/eligibility/sources/national-ugc-net/paper-i-syllabus.txt`. This is the UGC NET Bureau syllabus for
+code 00, Paper-I, fetched from `https://www.ugcnetonline.in/showPdf.php?p1=NTA_All_R_Syllabus/00-Paper-I/Paper-I_English.pdf`
+(sha256 `222d54ea40dbbed7c695ef33ddd0d8b02517d7b5ff5ef5b3b415d9cd938dd919`). It is the document the UGC-NET December 2026
+bulletin names at p.44 L675 ("Syllabus for all NET Subjects can be downloaded from the UGC website"). Official, not
+secondary_web.
 
+### Mapping
 
-### Unmapped (no live equivalent, no locked new subject)
+| paper | syllabus line | citation | target | kind |
+|---|---|---|---|---|
+| Paper I | Teaching Aptitude | national-ugc-net/paper-i-syllabus.txt p.1 L22: Unit-I          Teaching Aptitude | teaching-research-aptitude › Teaching Aptitude | new |
+| Paper I | Research Aptitude | national-ugc-net/paper-i-syllabus.txt p.2 L43: Unit-II        Research Aptitude | teaching-research-aptitude › Research Aptitude | new |
+| Paper I | Comprehension | national-ugc-net/paper-i-syllabus.txt p.2 L54: Unit-III       Comprehension | teaching-research-aptitude › Comprehension | new |
+| Paper I | Communication | national-ugc-net/paper-i-syllabus.txt p.2 L59: Unit-IV        Communication | teaching-research-aptitude › Communication | new |
+| Paper I | Mathematical Reasoning and Aptitude | national-ugc-net/paper-i-syllabus.txt p.2 L67: Unit-V         Mathematical Reasoning and Aptitude | teaching-research-aptitude › Mathematical Reasoning and Aptitude | new |
+| Paper I | Logical Reasoning | national-ugc-net/paper-i-syllabus.txt p.2 L77: Unit-VI         Logical Reasoning | teaching-research-aptitude › Logical Reasoning | new |
+| Paper I | Data Interpretation | national-ugc-net/paper-i-syllabus.txt p.3 L94: Unit-VII        Data Interpretation | teaching-research-aptitude › Data Interpretation | new |
+| Paper I | Information and Communication Technology (ICT) | national-ugc-net/paper-i-syllabus.txt p.3 L103: Unit-VIII       Information and Communication Technology (ICT) | teaching-research-aptitude › Information and Communication Technology (ICT) | new |
+| Paper I | People, Development and Environment | national-ugc-net/paper-i-syllabus.txt p.3 L113: Unit-IX        People, Development and Environment | teaching-research-aptitude › People, Development and Environment | new |
+| Paper I | Higher Education System | national-ugc-net/paper-i-syllabus.txt p.4 L132: Unit-X         Higher Education System | teaching-research-aptitude › Higher Education System | new |
 
-- Syllabus for all NET Subjects can be downloaded from the UGC website: https://www.ugcnetonline.in/syllabus-new.php — national-ugc-net/2026.txt p.44 L675: 3.3 Subject and Syllabus of Test: BLOCKED-SOURCE: notice contains no Paper I unit list, only this link. Needed: UGC 'General Paper on Teaching and Research Aptitude (Paper-I)' syllabus PDF (code 00) from https://www.ugcnetonline.in/syllabus-new.php, saved as an official source text, to create the 10 teaching-research-aptitude unit topics.
-- General Paper on Teaching and Research Aptitude (Paper-I) is compulsory for all. — national-ugc-net/2026.txt p.74 L1712: Annexure II note: Names the paper only; no units listed.
+Microtopics: the unit bullets (47) are listed with their citations in `workbench/catalogs/cat_waves_1_topics.json`
+(CAT-WAVES-1). Unit III (Comprehension) is a single instruction ("A passage of text be given"), so it has no microtopic.
+Unit VII's bullet "Data Interpretation" is not repeated under the topic of the same name.
 
 ### Spot checks (verbatim)
 
-- **(none — source blocked)** — national-ugc-net/2026.txt p.44 L676: 3.3 Subject and Syllabus of Test: "https://www.ugcnetonline.in/syllabus-new.php. The National Testing Agency will not"
-- **(none — source blocked)** — national-ugc-net/2026.txt p.74 L1712: Annexure II note: "Teaching and Research Aptitude (Paper-I) is compulsory for all."
-- **(none — source blocked)** — national-ugc-net/2026.txt p.44 L660: 3.2 Pattern of Examination: "teaching/ research aptitude of the candidate."
+- **Teaching Aptitude** — national-ugc-net/paper-i-syllabus.txt p.1 L22: "Unit-I          Teaching Aptitude"
+- **Logical Reasoning** — national-ugc-net/paper-i-syllabus.txt p.2 L77: "Unit-VI         Logical Reasoning"
+- **Higher Education System** — national-ugc-net/paper-i-syllabus.txt p.4 L132: "Unit-X         Higher Education System"
 
 ## SSC Junior Engineer (JE) (`national-ssc-junior-engineer-je`)
 
