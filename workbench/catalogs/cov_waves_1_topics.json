@@ -1,0 +1,248 @@
+{
+ "ticket": "COV-WAVES-1",
+ "reason": "COV-WAVES-1: official syllabus coverage on the paper's section",
+ "source": "docs/audits/COV-WAVES-1-sources.md",
+ "notes": [
+  "Topic-level coverage on shared parents (COV-SSC-1 rules L4): one locked row per phase of the current cycle whose section maps the subject (R1), W1 section choice, W4 cover with zero questions.",
+  "No current cycle or no section -> UNPLACED, nothing created; re-run the same script after the exam's pack loads.",
+  "New-subject topics (CAT-WAVES-1) must exist live first: run scripts/cat_wave1_1.py --data workbench/catalogs/cat_waves_1_topics.json before this."
+ ],
+ "review_notes": "COV-WAVES-1 2026-12-14",
+ "reject_notes": {},
+ "subjects": {
+  "child-development-pedagogy": null,
+  "environmental-studies": null,
+  "quantitative-aptitude": "55555555-5555-5555-5555-555555555551",
+  "general-knowledge": "cf18392b-3ee8-4046-b6bf-8a0b415bf209",
+  "mathematics-senior-secondary": null,
+  "english-language": "55555555-5555-5555-5555-555555555552",
+  "statistics": "a234856d-5970-493a-b378-1eef9828b6d9",
+  "upsc-csat": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859",
+  "upsc-cse-prelims-gs": "09db7afb-0864-46c9-b900-1510b60c0011",
+  "general-intelligence-reasoning": "55555555-5555-5555-5555-555555555553",
+  "civil-engineering": null,
+  "electrical-engineering": null,
+  "mechanical-engineering": null
+ },
+ "exams": [
+  {
+   "slug": "national-ctet-central-teacher-eligibility-test",
+   "label": "CTET (Central Teacher Eligibility Test) February 2026",
+   "source": "national-ctet-central-teacher-eligibility-test/2026.txt",
+   "topics": {
+    "child-development-pedagogy": [
+     "Child Development",
+     "Concept of Inclusive education and understanding children with special needs",
+     "Learning and Pedagogy",
+     "Pedagogy of Language",
+     "Pedagogy of Mathematics",
+     "Pedagogy of Environmental Studies",
+     "Pedagogy of Science",
+     "Pedagogy of Social Studies"
+    ],
+    "environmental-studies": [
+     "Family and Friends",
+     "Food",
+     "Shelter",
+     "Water",
+     "Travel",
+     "Things We Make and Do"
+    ],
+    "quantitative-aptitude": [
+     "Geometry and Mensuration",
+     "Number System",
+     "Data Interpretation",
+     "Algebra",
+     "Ratio and Proportion"
+    ],
+    "general-knowledge": [
+     "General Science",
+     "History",
+     "Geography",
+     "Indian Polity and Constitution"
+    ]
+   }
+  },
+  {
+   "slug": "national-upsc-national-defence-academy-naval-academy-nda-na",
+   "label": "NDA & NA Examination (I), 2027",
+   "source": "national-upsc-national-defence-academy-naval-academy-nda-na/2027.txt",
+   "topics": {
+    "mathematics-senior-secondary": [
+     "Algebra",
+     "Matrices and Determinants",
+     "Trigonometry",
+     "Analytical Geometry of Two and Three Dimensions",
+     "Differential Calculus",
+     "Integral Calculus and Differential Equations",
+     "Vector Algebra",
+     "Statistics and Probability"
+    ],
+    "english-language": [
+     "Grammar",
+     "Vocabulary",
+     "Reading Comprehension",
+     "Cloze Test"
+    ],
+    "general-knowledge": [
+     "General Science",
+     "History",
+     "Indian Polity and Constitution",
+     "Indian Economy",
+     "International Relations",
+     "Geography",
+     "Miscellaneous"
+    ]
+   }
+  },
+  {
+   "slug": "national-upsc-combined-defence-services-cds",
+   "label": "Combined Defence Services Examination (I), 2027",
+   "source": "national-upsc-combined-defence-services-cds/2027.txt",
+   "topics": {
+    "english-language": [
+     "Reading Comprehension",
+     "Vocabulary"
+    ],
+    "general-knowledge": [
+     "General Science",
+     "History",
+     "Geography"
+    ],
+    "quantitative-aptitude": [
+     "Number System",
+     "Simplification",
+     "Ratio and Proportion",
+     "Speed, Time and Distance",
+     "Time and Work",
+     "Percentage",
+     "Profit and Loss",
+     "Algebra",
+     "Trigonometry",
+     "Geometry and Mensuration"
+    ],
+    "statistics": [
+     "Collection, Classification and Presentation of Data",
+     "Measures of Central Tendency"
+    ]
+   }
+  },
+  {
+   "slug": "national-upsc-capf-assistant-commandant",
+   "label": "CAPF (Assistant Commandants) Examination, 2026",
+   "source": "national-upsc-capf-assistant-commandant/2026.txt",
+   "topics": {
+    "upsc-csat": [
+     "General mental ability",
+     "Logical reasoning and analytical ability",
+     "Quant and DI"
+    ],
+    "upsc-cse-prelims-gs": [
+     "Science, Technology and Defence",
+     "Environment",
+     "International Relations and World Affairs",
+     "Polity",
+     "Economy and Social Development",
+     "History",
+     "Geography"
+    ],
+    "english-language": [
+     "Essay Writing",
+     "Comprehension and Summary",
+     "Précis Writing",
+     "Grammar"
+    ]
+   }
+  },
+  {
+   "slug": "national-upsc-indian-forest-service",
+   "label": "Indian Forest Service Examination, 2026",
+   "source": "national-upsc-indian-forest-service/2026.txt",
+   "topics": {
+    "upsc-cse-prelims-gs": [
+     "Economy and Social Development",
+     "Environment",
+     "Geography",
+     "History",
+     "International Relations and World Affairs",
+     "Polity",
+     "Science, Technology and Defence"
+    ],
+    "upsc-csat": [
+     "Decision making and problem solving",
+     "General mental ability",
+     "Interpersonal and Communication skills",
+     "Logical reasoning and analytical ability",
+     "Quant and DI",
+     "Reading Comprehension"
+    ]
+   }
+  },
+  {
+   "slug": "national-ssc-junior-engineer-je",
+   "label": "SSC Junior Engineer (JE)",
+   "source": "national-ssc-junior-engineer-je/2026.txt",
+   "topics": {
+    "general-intelligence-reasoning": [
+     "Analogy and Classification",
+     "Non-verbal Reasoning",
+     "Critical Reasoning",
+     "Blood Relation",
+     "Series",
+     "Coding-Decoding",
+     "Input-Output"
+    ],
+    "general-knowledge": [
+     "History",
+     "Geography",
+     "Indian Economy",
+     "Indian Polity and Constitution",
+     "General Science",
+     "International Relations",
+     "Miscellaneous"
+    ],
+    "civil-engineering": [
+     "Engineering Mechanics",
+     "Solid Mechanics",
+     "Structural Analysis",
+     "Construction Materials and Management",
+     "Estimating, Costing and Valuation",
+     "Concrete Structures",
+     "Steel Structures",
+     "Surveying",
+     "Soil Mechanics (Geotechnical Engineering)",
+     "Fluid Mechanics and Hydraulics",
+     "Hydrology and Irrigation Engineering",
+     "Environmental Engineering",
+     "Transportation (Traffic) Engineering"
+    ],
+    "electrical-engineering": [
+     "Fundamentals of Electrical Engineering",
+     "Magnetic Circuits",
+     "A.C. Fundamentals",
+     "Measurement and Measuring Instruments",
+     "Electrical Machines",
+     "Special Electric Machines and Synchronous Generators",
+     "Generation, Transmission and Distribution",
+     "Estimation & Costing",
+     "Utilization of Electrical Energy",
+     "Basic Electronics",
+     "Power Electronics"
+    ],
+    "mechanical-engineering": [
+     "Engineering Mechanics",
+     "Strength of Materials",
+     "Theory of Machines",
+     "Machine Design",
+     "Materials Science and Engineering",
+     "Thermal Engineering",
+     "Fluid Mechanics and Hydraulic Machinery",
+     "Industrial Engineering",
+     "Manufacturing Engineering",
+     "Metrology and Measurement",
+     "Advanced Manufacturing Processes"
+    ]
+   }
+  }
+ ]
+}
