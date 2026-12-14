@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-ancient-indian-literature-and-authors",
+  "title": "Ancient Indian literature and authors: texts, languages and patrons",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "1722f5df-cc06-4998-9c1d-f06bdfbde0ed",
+    "microtopic_name": "Ancient Indian literature and authors"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I",
+    "R.S. Sharma, India's Ancient Past",
+    "A.L. Basham, The Wonder That Was India",
+    "Ministry of Culture and PIB release of 3 October 2024 on classical languages"
+  ],
+  "one_line": "Prelims tests ancient literature as author, work, language and patron: Kalidasa under the Guptas, Banabhatta under Harsha, Pali for the Buddhist canon, Ardhamagadhi for the Jain, and Tamil Sangam anthologies.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "kalidasa",
+      "prompt": "Name Kalidasa's three plays.",
+      "answer": "Abhijnanashakuntalam, Malavikagnimitram and Vikramorvashiyam.",
+      "section_key": "sanskrit"
+    },
+    {
+      "key": "harsha",
+      "prompt": "Which three plays are attributed to Harsha?",
+      "answer": "Ratnavali, Priyadarshika and Nagananda.",
+      "section_key": "sanskrit"
+    },
+    {
+      "key": "panini",
+      "prompt": "Who wrote the Ashtadhyayi and the Mahabhashya?",
+      "answer": "Panini wrote the Ashtadhyayi; Patanjali's Mahabhashya is a commentary on it.",
+      "section_key": "sanskrit"
+    },
+    {
+      "key": "brihat",
+      "prompt": "In which language was Gunadhya's Brihatkatha composed?",
+      "answer": "Paishachi Prakrit; it is lost and survives through Somadeva's Kathasaritsagara.",
+      "section_key": "prakrit"
+    },
+    {
+      "key": "rajat",
+      "prompt": "What is the Rajatarangini?",
+      "answer": "Kalhana's twelfth-century Sanskrit chronicle of the kings of Kashmir.",
+      "section_key": "sanskrit"
+    },
+    {
+      "key": "science",
+      "prompt": "Who wrote the Brahmasphutasiddhanta and the Siddhanta Shiromani?",
+      "answer": "Brahmagupta (seventh century) and Bhaskara II (twelfth century); Lilavati is part of the latter.",
+      "section_key": "science"
+    },
+    {
+      "key": "classical",
+      "prompt": "How many classical languages does India recognise?",
+      "answer": "Eleven, after Marathi, Pali, Prakrit, Assamese and Bengali were added on 3 October 2024.",
+      "section_key": "languages"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ancient literature is religious (Vedic, Buddhist, Jain) and secular (kavya, drama, grammar, science, statecraft). Sanskrit was the court language from the Gupta age; **Pali** carried the Theravada canon, **Ardhamagadhi Prakrit** the Jain canon, and **Tamil** the Sangam corpus. The Vedic layers are covered in the Vedic age note and the Sangam works in the post-Mauryan note; this note is the author-work register."
+        }
+      ]
+    },
+    {
+      "key": "sanskrit",
+      "title": "Sanskrit kavya, drama and prose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Author",
+            "Works",
+            "Period or patron"
+          ],
+          "rows": [
+            [
+              "Panini; Patanjali",
+              "Ashtadhyayi; Mahabhashya",
+              "About fifth century BCE; Shunga age"
+            ],
+            [
+              "Ashvaghosha",
+              "Buddhacharita, Saundarananda",
+              "Kanishka"
+            ],
+            [
+              "Bhasa",
+              "Svapnavasavadatta, Urubhanga",
+              "Before Kalidasa; 13 plays found in 1912"
+            ],
+            [
+              "Kalidasa",
+              "Three plays; epics Raghuvamsha, Kumarasambhava; lyrics Meghaduta, Ritusamhara",
+              "Gupta age"
+            ],
+            [
+              "Shudraka",
+              "Mrichchhakatika (The Little Clay Cart)",
+              "Hero Charudatta, a poor merchant"
+            ],
+            [
+              "Vishakhadatta",
+              "Mudrarakshasa, Devichandraguptam",
+              "Political plays"
+            ],
+            [
+              "Bharavi; Magha",
+              "Kiratarjuniya; Shishupalavadha",
+              "Sixth to seventh century"
+            ],
+            [
+              "Dandin",
+              "Dashakumaracharita, Kavyadarsha",
+              "Pallava court"
+            ],
+            [
+              "Banabhatta",
+              "Harshacharita, Kadambari",
+              "Harsha"
+            ],
+            [
+              "Harsha",
+              "Ratnavali, Priyadarshika, Nagananda",
+              "Seventh century"
+            ],
+            [
+              "Bhavabhuti",
+              "Uttararamacharita, Malatimadhava, Mahaviracharita",
+              "Yashovarman of Kanauj"
+            ],
+            [
+              "Vishnu Sharma",
+              "Panchatantra",
+              "Fables on statecraft"
+            ],
+            [
+              "Kalhana; Bilhana",
+              "Rajatarangini; Vikramankadevacharita",
+              "Kashmir; Chalukya Vikramaditya VI"
+            ],
+            [
+              "Jayadeva",
+              "Gita Govinda",
+              "Lakshmanasena of Bengal"
+            ],
+            [
+              "Bharata; Vatsyayana",
+              "Natyashastra; Kamasutra",
+              "Dramaturgy; erotics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prakrit",
+      "title": "Pali, Prakrit and regional literature",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Work",
+            "Language",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tipitaka, Jatakas, Milindapanha",
+              "Pali",
+              "Theravada canon and related texts"
+            ],
+            [
+              "Dipavamsa, Mahavamsa",
+              "Pali",
+              "Sri Lankan chronicles; source for Ashoka"
+            ],
+            [
+              "Angas, Kalpasutra",
+              "Ardhamagadhi Prakrit",
+              "Jain canon"
+            ],
+            [
+              "Gathasaptashati",
+              "Maharashtri Prakrit",
+              "700 verses compiled by the Satavahana king Hala"
+            ],
+            [
+              "Brihatkatha",
+              "Paishachi",
+              "Gunadhya; lost"
+            ],
+            [
+              "Tolkappiyam; Tirukkural",
+              "Tamil",
+              "Grammar; Tiruvalluvar's couplets on virtue, wealth and love"
+            ],
+            [
+              "Silappadikaram; Manimekalai",
+              "Tamil",
+              "Ilango Adigal; Sattanar (Buddhist epic)"
+            ],
+            [
+              "Kavirajamarga; Vikramarjuna Vijaya",
+              "Kannada",
+              "Amoghavarsha's court; Pampa, the 'adikavi'"
+            ],
+            [
+              "Andhra Mahabharatam",
+              "Telugu",
+              "Begun by Nannaya under the Eastern Chalukyas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "title": "Science and statecraft",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Author",
+            "Work",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Kautilya",
+              "Arthashastra",
+              "Statecraft in 15 books; manuscript published by R. Shamasastry in 1909"
+            ],
+            [
+              "Charaka; Sushruta",
+              "Charaka Samhita; Sushruta Samhita",
+              "Medicine; surgery"
+            ],
+            [
+              "Vagbhata",
+              "Ashtanga Hridaya",
+              "Medicine"
+            ],
+            [
+              "Aryabhata",
+              "Aryabhatiya (499 CE)",
+              "Astronomy, mathematics"
+            ],
+            [
+              "Varahamihira",
+              "Brihatsamhita, Panchasiddhantika",
+              "Astronomy, astrology"
+            ],
+            [
+              "Brahmagupta",
+              "Brahmasphutasiddhanta",
+              "Rules for zero and negative numbers"
+            ],
+            [
+              "Bhaskara II",
+              "Siddhanta Shiromani",
+              "Includes Lilavati and Bijaganita"
+            ],
+            [
+              "Amarasimha",
+              "Amarakosha",
+              "Sanskrit lexicon"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "languages",
+      "title": "Classical languages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Classical language' is a status conferred by the Government of India on the advice of the Linguistic Experts Committee; criteria were revised in 2024. Earlier recognitions: **Tamil (2004), Sanskrit (2005), Telugu and Kannada (2008), Malayalam (2013), Odia (2014)**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "classical-languages",
+              "claim": "Languages recognised as classical languages of India",
+              "value": "11; the latest five (Marathi, Pali, Prakrit, Assamese, Bengali) were approved on 3 October 2024",
+              "as_of": "2024-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture, Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Mrichchhakatika - Shudraka. 2. Nagananda - Banabhatta. 3. Gathasaptashati - Hala. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Shudraka wrote the Mrichchhakatika. Correct.",
+            "Pair 2: Nagananda is attributed to Harsha; Banabhatta wrote the Harshacharita and Kadambari. The patron-poet swap is the trap. Wrong.",
+            "Pair 3: Hala compiled the Gathasaptashati in Prakrit. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Harshacharita",
+            "definition": "Banabhatta's Sanskrit prose biography of his patron Harsha; an early historical biography."
+          },
+          "b": {
+            "term": "Rajatarangini",
+            "definition": "Kalhana's verse chronicle of Kashmir's kings, written in 1148-49 using earlier records."
+          },
+          "difference": "A court biography of one king versus a dynastic chronicle of a region.",
+          "test": "Kashmir or 'first proper history' points to Kalhana.",
+          "common_error": "Listing Harsha's own plays under Banabhatta."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on one author (Kalidasa or Banabhatta) mixing in a work by another; Malavikagnimitram is about a Shunga king, not a Gupta."
+            },
+            {
+              "angle": "Pair-matching of work and author across languages: Silappadikaram, Gathasaptashati, Kavirajamarga, Gita Govinda."
+            },
+            {
+              "angle": "Assertion-reason: the Brihatkatha is known only indirectly because the Paishachi original is lost."
+            },
+            {
+              "angle": "Chronological ordering of Panini, Ashvaghosha, Kalidasa, Banabhatta and Kalhana."
+            },
+            {
+              "angle": "Classification: which of the listed languages has classical status; the 2024 additions are the current-affairs hook."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

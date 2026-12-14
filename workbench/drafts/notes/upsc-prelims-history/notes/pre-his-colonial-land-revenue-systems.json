@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-colonial-land-revenue-systems",
+  "title": "Colonial land revenue systems: Permanent, Ryotwari and Mahalwari settlements",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "1f90fbbf-7550-43c7-8127-5292227908c1",
+    "microtopic_name": "Colonial land revenue systems"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III (Ruling the Countryside)",
+    "NCERT Class XII, Themes in Indian History Part III (Colonialism and the Countryside)",
+    "Bipan Chandra, History of Modern India",
+    "Bengal Permanent Settlement Regulation I of 1793; Regulation VII of 1822; Regulation IX of 1833"
+  ],
+  "one_line": "The British used three settlements: the Permanent Settlement of 1793 with zamindars in Bengal, the Ryotwari settlement with cultivators in Madras and Bombay, and the Mahalwari settlement with village communities in the north.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "perm",
+      "prompt": "Who introduced the Permanent Settlement and when?",
+      "answer": "Lord Cornwallis in 1793, on a plan worked out with John Shore.",
+      "section_key": "perm"
+    },
+    {
+      "key": "share",
+      "prompt": "How was the rent divided under the Permanent Settlement?",
+      "answer": "Ten-elevenths to the state and one-eleventh to the zamindar; the state's demand was fixed for ever.",
+      "section_key": "perm"
+    },
+    {
+      "key": "sunset",
+      "prompt": "What was the sunset law?",
+      "answer": "A zamindar who failed to pay by sunset of the due date lost the estate, which was auctioned.",
+      "section_key": "perm"
+    },
+    {
+      "key": "ryot",
+      "prompt": "Who devised the Ryotwari system?",
+      "answer": "Alexander Read and Thomas Munro in Madras; introduced across Madras from 1820, and in Bombay under Elphinstone.",
+      "section_key": "ryot"
+    },
+    {
+      "key": "mahal",
+      "prompt": "Who is associated with the Mahalwari system?",
+      "answer": "Holt Mackenzie (Regulation VII of 1822), revised under Bentinck by R.M. Bird (Regulation IX of 1833).",
+      "section_key": "mahal"
+    },
+    {
+      "key": "coverage",
+      "prompt": "Roughly what share of British India did each settlement cover?",
+      "answer": "Permanent about 19 per cent, Mahalwari about 30 per cent, Ryotwari about 51 per cent.",
+      "section_key": "compare"
+    },
+    {
+      "key": "farming",
+      "prompt": "What was Warren Hastings' farming system?",
+      "answer": "From 1772, the right to collect revenue was auctioned to the highest bidder, first for five years, then annually.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land revenue was the Company's main income and paid for its trade, wars and administration. After the diwani (1765) it experimented: **Warren Hastings** auctioned collection rights (**farming or ijaradari system, 1772**), which ruined both peasants and bidders. The three settlements followed. The sibling Mains note examines their economic consequences; this note gives the design."
+        }
+      ]
+    },
+    {
+      "key": "perm",
+      "title": "Permanent Settlement (zamindari)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where",
+              "text": "Bengal, Bihar, Orissa; later Banaras and the northern districts of Madras."
+            },
+            {
+              "label": "With whom",
+              "text": "Zamindars, recognised as **hereditary owners** of land with rights to sell and mortgage."
+            },
+            {
+              "label": "Demand",
+              "text": "Fixed in perpetuity; zamindar kept **one-eleventh** of the rent and any future increase."
+            },
+            {
+              "label": "Aims",
+              "text": "A secure, punctual income; a loyal landed class; expected investment in agriculture."
+            },
+            {
+              "label": "Results",
+              "text": "Many old houses were sold up in early years; cultivators became tenants-at-will; subinfeudation and absentee landlords; the state lost the benefit of rising output."
+            },
+            {
+              "label": "Later relief",
+              "text": "Bengal Rent Act 1859; **Bengal Tenancy Act 1885** gave occupancy rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ryot",
+      "title": "Ryotwari settlement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where",
+              "text": "Madras, Bombay, parts of Assam and Coorg."
+            },
+            {
+              "label": "With whom",
+              "text": "Directly with the **ryot** (cultivator), recognised as owner so long as revenue was paid."
+            },
+            {
+              "label": "Demand",
+              "text": "Not permanent; revised every **20 to 30 years**; initially about half the produce on dry land and more on wet land, later reduced."
+            },
+            {
+              "label": "Reasoning",
+              "text": "No large zamindars in the south; influenced by Ricardo's theory of rent and by Munro's view of Indian tradition."
+            },
+            {
+              "label": "Bombay",
+              "text": "Survey system of Wingate and Goldsmid (1835)."
+            },
+            {
+              "label": "Results",
+              "text": "High demand and rigid collection drove ryots to moneylenders; the **Deccan riots of 1875** and the Deccan Agriculturists' Relief Act 1879 followed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mahal",
+      "title": "Mahalwari settlement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where",
+              "text": "North-Western Provinces (Agra and upper doab), Central Provinces, Punjab."
+            },
+            {
+              "label": "With whom",
+              "text": "The **mahal** (village or estate) as a unit; co-sharers jointly responsible; the **lambardar** (headman) signed and collected."
+            },
+            {
+              "label": "Demand",
+              "text": "Revised periodically; under the 1833 rules about 66 per cent of the rental value, reduced to 50 per cent by the Saharanpur Rules of 1855."
+            },
+            {
+              "label": "People",
+              "text": "Holt Mackenzie, R.M. Bird ('father of land settlement in northern India') and James Thomason."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Side by side",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Permanent",
+            "Ryotwari",
+            "Mahalwari"
+          ],
+          "rows": [
+            [
+              "Year",
+              "1793",
+              "1820 (Madras)",
+              "1822; revised 1833"
+            ],
+            [
+              "Author",
+              "Cornwallis, Shore",
+              "Munro, Read",
+              "Holt Mackenzie, Bird"
+            ],
+            [
+              "Settled with",
+              "Zamindar",
+              "Individual cultivator",
+              "Village community"
+            ],
+            [
+              "Revision",
+              "Never",
+              "20-30 years",
+              "Periodic"
+            ],
+            [
+              "Area",
+              "Bengal, Bihar, Orissa",
+              "Madras, Bombay, Assam",
+              "NWP, Punjab, Central Provinces"
+            ],
+            [
+              "Share of British India",
+              "19%",
+              "51%",
+              "30%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Common effects: land became a saleable commodity, revenue was demanded in cash on fixed dates, commercial crops (indigo, cotton, opium, jute) spread, and rural indebtedness grew. Awadh after 1858 had a **taluqdari** settlement."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Ryotwari settlement: 1. The settlement was made directly with the cultivator. 2. The revenue demand was fixed permanently. 3. It was first introduced in Bengal. Which of the statements is/are correct?",
+          "steps": [
+            "Statement 1: the defining feature. Correct.",
+            "Statement 2: it was revised every 20 to 30 years; permanence belongs to the 1793 settlement. Wrong.",
+            "Statement 3: it began in Madras (Baramahal) under Read and Munro. Wrong.",
+            "Choose the option with 1 alone."
+          ],
+          "answer": "1 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ryotwari",
+            "definition": "Settlement with each cultivator individually; no intermediary; Madras and Bombay."
+          },
+          "b": {
+            "term": "Mahalwari",
+            "definition": "Settlement with the village or estate as a whole through a lambardar; north and central India."
+          },
+          "difference": "Individual liability versus joint village liability.",
+          "test": "'Lambardar' or 'co-sharers' means Mahalwari.",
+          "common_error": "Assuming Ryotwari freed peasants from landlords; the state's own demand was heavy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on one settlement with a feature borrowed from another (permanence, lambardar, sunset law)."
+            },
+            {
+              "angle": "Pair-matching of system and official: Cornwallis, Munro, Holt Mackenzie, Wingate."
+            },
+            {
+              "angle": "Assertion-reason: the Permanent Settlement was not extended to all India because the state had lost the gain from rising prices and output."
+            },
+            {
+              "angle": "Chronological ordering of the farming system (1772), Permanent Settlement (1793), Ryotwari (1820) and Mahalwari (1822)."
+            },
+            {
+              "angle": "Region matching: which settlement prevailed in Punjab, Bombay Deccan, Bihar or Awadh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

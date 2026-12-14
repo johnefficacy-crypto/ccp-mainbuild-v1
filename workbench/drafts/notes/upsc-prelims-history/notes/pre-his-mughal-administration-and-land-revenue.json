@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-mughal-administration-and-land-revenue",
+  "title": "Mughal administration: mansab, jagir and the zabt revenue system",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "a1896442-ff32-49a9-92bc-60e904efce28",
+    "microtopic_name": "Mughal administration and land revenue"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II (Peasants, Zamindars and the State)",
+    "Satish Chandra, History of Medieval India",
+    "Abul Fazl, Ain-i-Akbari",
+    "Irfan Habib, The Agrarian System of Mughal India"
+  ],
+  "one_line": "Akbar's empire ran on mansabdars holding dual zat and sawar ranks, paid by jagirs, and on Todar Mal's dahsala (zabt) settlement of 1580, which fixed cash rates from ten-year averages.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "zat",
+      "prompt": "What do zat and sawar mean?",
+      "answer": "Zat fixed personal rank and salary; sawar fixed the number of cavalrymen the mansabdar had to maintain.",
+      "section_key": "mansab"
+    },
+    {
+      "key": "dahsala",
+      "prompt": "What was the dahsala system?",
+      "answer": "Todar Mal's 1580 settlement: cash revenue rates per bigha from average yields and prices of the previous ten years.",
+      "section_key": "revenue"
+    },
+    {
+      "key": "share",
+      "prompt": "What was the state's share under Akbar?",
+      "answer": "One-third of the average produce, payable mostly in cash.",
+      "section_key": "revenue"
+    },
+    {
+      "key": "land",
+      "prompt": "Name Akbar's four classes of land.",
+      "answer": "Polaj (cultivated yearly), parauti (briefly fallow), chachar (fallow three to four years), banjar (fallow five years or more).",
+      "section_key": "revenue"
+    },
+    {
+      "key": "bakshi",
+      "prompt": "What did the Mir Bakshi do?",
+      "answer": "Headed the military department: recruitment, mansab records, musters and intelligence reports.",
+      "section_key": "officers"
+    },
+    {
+      "key": "subah",
+      "prompt": "How many subahs did Akbar create?",
+      "answer": "Twelve in 1580, rising to fifteen by the end of his reign.",
+      "section_key": "officers"
+    },
+    {
+      "key": "duaspa",
+      "prompt": "Who introduced the du-aspa sih-aspa rank?",
+      "answer": "Jahangir; it let a mansabdar maintain double the troopers without raising his zat.",
+      "section_key": "mansab"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Mughal state was a centralised bureaucracy in which every officer, civil or military, held a **mansab** (rank). The **Ain-i-Akbari**, the third book of Abul Fazl's Akbarnama, is the chief source. Sher Shah's measurement and rupiya were the base on which Akbar built."
+        }
+      ]
+    },
+    {
+      "key": "officers",
+      "title": "Central and provincial officers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Officer",
+            "Charge"
+          ],
+          "rows": [
+            [
+              "Wakil",
+              "Regent in the early reign; later honorific"
+            ],
+            [
+              "Diwan (Wazir)",
+              "Revenue and finance"
+            ],
+            [
+              "Mir Bakshi",
+              "Military administration and intelligence"
+            ],
+            [
+              "Sadr-us-Sudur",
+              "Religious affairs, charities and madad-i-maash grants"
+            ],
+            [
+              "Mir Saman (Khan-i-Saman)",
+              "Imperial household and karkhanas"
+            ],
+            [
+              "Qazi-ul-Quzat",
+              "Chief judge"
+            ],
+            [
+              "Muhtasib",
+              "Censor of public morals; prominent under Aurangzeb"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Officers"
+          ],
+          "rows": [
+            [
+              "Subah",
+              "Subadar (executive), diwan (revenue, reporting to the centre), bakshi, sadr"
+            ],
+            [
+              "Sarkar",
+              "Faujdar (law and order), amalguzar (revenue)"
+            ],
+            [
+              "Pargana",
+              "Shiqdar, amil, qanungo (keeper of land records)"
+            ],
+            [
+              "Town",
+              "Kotwal"
+            ],
+            [
+              "Village",
+              "Muqaddam (headman), patwari (accountant)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Separating the subadar from the provincial diwan was a deliberate check. There were **12 subahs in 1580**, 15 at Akbar's death and about 21 under Aurangzeb."
+        }
+      ]
+    },
+    {
+      "key": "mansab",
+      "title": "Mansabdari and jagirdari",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ranks",
+              "text": "Introduced by Akbar in the 1570s; from **10 to 5,000** for nobles, higher for princes. Sawar rank added later in the reign."
+            },
+            {
+              "label": "Three classes",
+              "text": "Sawar equal to zat: first class; half or more: second; less than half: third."
+            },
+            {
+              "label": "Pay",
+              "text": "In cash (naqdi) or by **jagir**, an assignment of revenue. Jagirs were **transferable**, usually every three to four years, and not hereditary. Mansabs were not hereditary either."
+            },
+            {
+              "label": "Controls",
+              "text": "Dagh (branding) and chehra (descriptive rolls); periodic musters."
+            },
+            {
+              "label": "Later changes",
+              "text": "Jahangir: **du-aspa sih-aspa**. Shah Jahan: **month-scale** pay and reduced contingents (rule of one-third, one-fourth)."
+            },
+            {
+              "label": "Crisis",
+              "text": "Under Aurangzeb the number of mansabdars outran the jagirs available (**bejagiri**), a root of the jagirdari crisis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "revenue",
+      "title": "Land revenue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Method"
+          ],
+          "rows": [
+            [
+              "Zabt (dahsala)",
+              "Measurement of land; cash rates (dasturs) by crop and locality from ten-year averages; core provinces from Lahore to Allahabad, Malwa and Gujarat"
+            ],
+            [
+              "Batai or ghalla-bakshi",
+              "Crop division on the threshing floor or in the field"
+            ],
+            [
+              "Kankut",
+              "Estimate of the standing crop"
+            ],
+            [
+              "Nasaq",
+              "Rough assessment based on past payments"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Units",
+              "text": "Land measured with the **gaz-i-Ilahi** and bamboo jarib; area in bighas."
+            },
+            {
+              "label": "Terms",
+              "text": "**Jama**: amount assessed. **Hasil**: amount collected. **Khalisa**: crown land. **Madad-i-maash (suyurghal)**: revenue-free grants to scholars and the pious."
+            },
+            {
+              "label": "Zamindars",
+              "text": "Hereditary rural intermediaries who collected revenue for a share; Mughal records distinguish **khud-kashta** (resident) and **pahi-kashta** (non-resident) peasants."
+            },
+            {
+              "label": "Coins",
+              "text": "Silver rupiya, copper dam (40 dams to the rupee in accounts), gold mohur."
+            },
+            {
+              "label": "Deccan",
+              "text": "Murshid Quli Khan extended a zabt-type settlement there under Shah Jahan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Mughal system: 1. Jagirs were hereditary assignments. 2. Zat indicated the personal rank of a mansabdar. 3. Under zabt, revenue was normally collected in cash. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: jagirs were transferable and resumed on death. Wrong.",
+            "Statement 2: zat fixed status and salary. Correct.",
+            "Statement 3: zabt rates were cash rates per bigha. Correct.",
+            "Two are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Jagirdar",
+            "definition": "Mansabdar assigned the revenue of an area as salary; transferable, appointed by the emperor."
+          },
+          "b": {
+            "term": "Zamindar",
+            "definition": "Hereditary local landholder who collected revenue from peasants and kept a customary share."
+          },
+          "difference": "Jagirdars are imperial officers on transfer; zamindars are local and hereditary.",
+          "test": "If the right passes from father to son, it is zamindari.",
+          "common_error": "Calling the Iqta and jagir the same; the iqta holder also governed, the jagirdar usually did not."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on mansabdari: dual rank, not hereditary, civil and military alike; the trap says mansabs were inherited."
+            },
+            {
+              "angle": "Pair-matching of officers and duties: Mir Bakshi-army, Mir Saman-karkhanas, Sadr-grants, Amalguzar-sarkar revenue."
+            },
+            {
+              "angle": "Assertion-reason: the provincial diwan reported directly to the centre so that the subadar would not become too powerful."
+            },
+            {
+              "angle": "Chronological ordering of Sher Shah's measurement, the dahsala (1580), du-aspa sih-aspa and the month-scale."
+            },
+            {
+              "angle": "Term-meaning: jama and hasil, polaj and banjar, khud-kashta and pahi-kashta, kankut and batai."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-regional-kingdoms-and-the-marathas",
+  "title": "Regional kingdoms and the Marathas: Shivaji, the Peshwas and eighteenth-century states",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "bb64c318-f0cb-4a14-be0c-ef8002917484",
+    "microtopic_name": "Regional kingdoms and the Marathas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II (Eighteenth-Century Political Formations)",
+    "Satish Chandra, History of Medieval India",
+    "Bipan Chandra, History of Modern India",
+    "G.S. Sardesai, New History of the Marathas"
+  ],
+  "one_line": "Shivaji, crowned Chhatrapati at Raigad in 1674, ruled through the Ashtapradhan; the Peshwas carried Maratha power north until Panipat in 1761, while Bengal, Awadh, Hyderabad, Mysore and Punjab became autonomous.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "purandar",
+      "prompt": "What was the Treaty of Purandar, 1665?",
+      "answer": "Shivaji surrendered 23 of his 35 forts to the Mughals under Jai Singh and agreed to serve them.",
+      "section_key": "shivaji"
+    },
+    {
+      "key": "chauth",
+      "prompt": "What were chauth and sardeshmukhi?",
+      "answer": "Chauth was one-fourth of the revenue of neighbouring territory; sardeshmukhi an extra one-tenth claimed as hereditary overlord.",
+      "section_key": "shivaji"
+    },
+    {
+      "key": "ashta",
+      "prompt": "Who was the Sumant in the Ashtapradhan?",
+      "answer": "The minister for foreign affairs (Dabir); the Peshwa was chief minister and the Amatya handled finance.",
+      "section_key": "shivaji"
+    },
+    {
+      "key": "panipat",
+      "prompt": "Who fought the Third Battle of Panipat?",
+      "answer": "The Marathas under Sadashiv Rao Bhau and Ahmad Shah Abdali, on 14 January 1761; the Marathas lost.",
+      "section_key": "peshwa"
+    },
+    {
+      "key": "houses",
+      "prompt": "Name the five seats of the Maratha confederacy.",
+      "answer": "Peshwa at Poona, Gaekwad at Baroda, Holkar at Indore, Scindia at Gwalior, Bhonsle at Nagpur.",
+      "section_key": "peshwa"
+    },
+    {
+      "key": "states",
+      "prompt": "Who founded the autonomous states of Bengal, Awadh and Hyderabad?",
+      "answer": "Murshid Quli Khan, Saadat Khan Burhan-ul-Mulk (1722) and Nizam-ul-Mulk Asaf Jah (1724).",
+      "section_key": "states"
+    },
+    {
+      "key": "colachel",
+      "prompt": "Who won the battle of Colachel in 1741?",
+      "answer": "Martanda Varma of Travancore, against the Dutch East India Company.",
+      "section_key": "states"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As Mughal authority shrank after 1707, three kinds of states appeared: **successor states** founded by Mughal governors (Bengal, Awadh, Hyderabad), **rebel states** (Marathas, Sikhs, Jats) and **independent kingdoms** (Mysore, Travancore, the Rajputs). The Anglo-Mysore, Anglo-Maratha and Anglo-Sikh wars are in the note on East India Company expansion."
+        }
+      ]
+    },
+    {
+      "key": "shivaji",
+      "title": "Shivaji and his administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1630",
+              "Born at Shivneri (1627 in some accounts); son of Shahji Bhonsle and Jijabai"
+            ],
+            [
+              "1646",
+              "Captured Torna"
+            ],
+            [
+              "1659",
+              "Killed Afzal Khan of Bijapur at Pratapgad"
+            ],
+            [
+              "1663",
+              "Night attack on Shaista Khan at Poona"
+            ],
+            [
+              "1664",
+              "First sack of Surat"
+            ],
+            [
+              "1665",
+              "Treaty of Purandar with Mirza Raja Jai Singh"
+            ],
+            [
+              "1666",
+              "Visit to Agra and escape"
+            ],
+            [
+              "1674",
+              "Coronation at Raigad as Chhatrapati"
+            ],
+            [
+              "1680",
+              "Death"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ashtapradhan post",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Peshwa (Mukhya Pradhan)",
+              "Chief minister"
+            ],
+            [
+              "Amatya (Majumdar)",
+              "Finance"
+            ],
+            [
+              "Mantri (Waqia-navis)",
+              "Royal diary and intelligence"
+            ],
+            [
+              "Sachiv (Shurunavis)",
+              "Correspondence"
+            ],
+            [
+              "Sumant (Dabir)",
+              "Foreign affairs"
+            ],
+            [
+              "Senapati (Sar-i-naubat)",
+              "Army"
+            ],
+            [
+              "Panditrao",
+              "Religious grants"
+            ],
+            [
+              "Nyayadhish",
+              "Justice"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All but the Panditrao and Nyayadhish led troops. Revenue followed Malik Ambar's system; land was measured with the **kathi**. Shivaji built a navy and sea forts such as **Sindhudurg**."
+        }
+      ]
+    },
+    {
+      "key": "peshwa",
+      "title": "Peshwas and the confederacy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Peshwa",
+            "Years",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Balaji Vishwanath",
+              "1713-20",
+              "Made the office hereditary; won Mughal recognition of chauth and sardeshmukhi in the Deccan (1719)"
+            ],
+            [
+              "Baji Rao I",
+              "1720-40",
+              "Palkhed (1728) and Bhopal (1737) against the Nizam; raid on Delhi (1737); took Salsette and Bassein from the Portuguese (1739)"
+            ],
+            [
+              "Balaji Baji Rao (Nana Saheb)",
+              "1740-61",
+              "Maratha power to Attock and Odisha; Panipat 1761"
+            ],
+            [
+              "Madhav Rao I",
+              "1761-72",
+              "Recovery after Panipat"
+            ],
+            [
+              "Baji Rao II",
+              "1796-1818",
+              "Treaty of Bassein (1802); pensioned to Bithur"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After Shahu's death (1749) the Peshwa at Poona was the effective head. **Sambhaji** was executed by Aurangzeb in 1689; **Tarabai** led resistance as regent after Rajaram."
+        }
+      ]
+    },
+    {
+      "key": "states",
+      "title": "Other eighteenth-century states",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "State",
+            "Founder or key ruler",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Bengal",
+              "Murshid Quli Khan; Alivardi Khan; Siraj-ud-daula",
+              "Capital moved to Murshidabad"
+            ],
+            [
+              "Awadh",
+              "Saadat Khan; Safdarjung; Shuja-ud-daula",
+              "Faizabad, then Lucknow"
+            ],
+            [
+              "Hyderabad",
+              "Nizam-ul-Mulk Asaf Jah",
+              "Battle of Shakar Kheda, 1724"
+            ],
+            [
+              "Mysore",
+              "Hyder Ali (1761); Tipu Sultan (1782-99)",
+              "Srirangapatna; rockets; Tipu planted a 'tree of liberty' and joined the Jacobin Club"
+            ],
+            [
+              "Punjab",
+              "Ranjit Singh of the Sukerchakia misl",
+              "Lahore (1799); Treaty of Amritsar (1809)"
+            ],
+            [
+              "Jats",
+              "Churaman, Badan Singh, Suraj Mal",
+              "Bharatpur"
+            ],
+            [
+              "Jaipur",
+              "Sawai Jai Singh",
+              "Founded Jaipur (1727); observatories at Delhi, Jaipur, Ujjain, Varanasi, Mathura"
+            ],
+            [
+              "Travancore",
+              "Martanda Varma",
+              "Colachel (1741)"
+            ],
+            [
+              "Ahom kingdom",
+              "Lachit Borphukan (general)",
+              "Saraighat (1671) against the Mughals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Sumant - finance. 2. Treaty of Purandar - Jai Singh. 3. Battle of Palkhed - Baji Rao I. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the Sumant handled foreign affairs; finance was the Amatya's. Wrong.",
+            "Pair 2: Purandar, 1665, was concluded with Mirza Raja Jai Singh. Correct.",
+            "Pair 3: Baji Rao I outmanoeuvred the Nizam at Palkhed in 1728. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chauth",
+            "definition": "One-fourth of land revenue paid to the Marathas by territories outside their direct rule."
+          },
+          "b": {
+            "term": "Sardeshmukhi",
+            "definition": "An additional one-tenth claimed by the Maratha king as hereditary sardeshmukh."
+          },
+          "difference": "One-fourth versus a further one-tenth; different legal basis.",
+          "test": "Together they come to 35 per cent of the revenue.",
+          "common_error": "Treating chauth as a tax on Shivaji's own subjects (swarajya)."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of Ashtapradhan posts and duties; Sumant, Sachiv and Mantri are confused."
+            },
+            {
+              "angle": "Statement set on successor states; the trap says they formally broke with the Mughal emperor (they kept nominal allegiance)."
+            },
+            {
+              "angle": "Assertion-reason: the Marathas stood alone at Panipat because their northern policy had alienated Jats, Rajputs and Awadh."
+            },
+            {
+              "angle": "Chronological ordering of Purandar (1665), the coronation (1674), Palkhed (1728) and Panipat (1761)."
+            },
+            {
+              "angle": "Map or location: Raigad and Pratapgad (Maharashtra), Colachel (Tamil Nadu coast), Saraighat (Guwahati), Shakar Kheda (Berar)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

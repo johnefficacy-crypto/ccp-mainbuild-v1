@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-early-medieval-dynasties",
+  "title": "Early medieval dynasties: Harsha, the tripartite struggle, Pallavas, Chalukyas and Cholas",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "93929d93-b7fa-405b-b294-fd328cdffbf5",
+    "microtopic_name": "Early medieval dynasties"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II (New Kings and Kingdoms)",
+    "Satish Chandra, History of Medieval India",
+    "K.A. Nilakanta Sastri, A History of South India",
+    "Uttaramerur inscriptions of Parantaka I (Epigraphia Indica)"
+  ],
+  "one_line": "Between 600 and 1200 CE, Harsha, the Palas, Pratiharas and Rashtrakutas contested Kanauj, while Pallavas, Chalukyas and Cholas shaped the south; the Cholas built a navy and elected village committees.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "harsha",
+      "prompt": "Who defeated Harsha, and where?",
+      "answer": "Pulakeshin II of the Badami Chalukyas, on the Narmada; recorded in the Aihole inscription.",
+      "section_key": "north"
+    },
+    {
+      "key": "kanauj",
+      "prompt": "Which three powers fought the tripartite struggle?",
+      "answer": "The Palas of Bengal, the Gurjara-Pratiharas of western India and the Rashtrakutas of the Deccan, for Kanauj.",
+      "section_key": "north"
+    },
+    {
+      "key": "kailasa",
+      "prompt": "Who built the Kailasa temple at Ellora?",
+      "answer": "The Rashtrakuta king Krishna I, in the eighth century.",
+      "section_key": "deccan"
+    },
+    {
+      "key": "vatapi",
+      "prompt": "Which Pallava king captured Vatapi?",
+      "answer": "Narasimhavarman I (Mamalla), in 642, killing Pulakeshin II; he took the title Vatapikonda.",
+      "section_key": "deccan"
+    },
+    {
+      "key": "rajendra",
+      "prompt": "What were Rajendra I's two famous expeditions?",
+      "answer": "To the Ganga, after which he founded Gangaikondacholapuram, and the naval expedition against Srivijaya in 1025.",
+      "section_key": "chola"
+    },
+    {
+      "key": "kudavolai",
+      "prompt": "What was the kudavolai system?",
+      "answer": "Selection of village committee members by drawing lots from a pot, described in the Uttaramerur inscriptions.",
+      "section_key": "chola"
+    },
+    {
+      "key": "sindh",
+      "prompt": "When did the Arabs conquer Sindh?",
+      "answer": "In 712, when Muhammad bin Qasim defeated Raja Dahir.",
+      "section_key": "north"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Early medieval' covers roughly **600-1200 CE**: regional kingdoms, land grants, samantas (feudatories), temple-building and the first Turkish raids. The sibling Mains note discusses feudalism and state formation; this note gives rulers, capitals and monuments."
+        }
+      ]
+    },
+    {
+      "key": "north",
+      "title": "North India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Key rulers",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Pushyabhuti",
+              "Harshavardhana (606-647)",
+              "Thanesar, then Kanauj; Xuanzang's visit; Kanauj and Prayag assemblies; Banabhatta"
+            ],
+            [
+              "Pala",
+              "Gopala, Dharmapala, Devapala",
+              "Gopala was chosen by the chiefs; Dharmapala founded Vikramashila; Buddhist patrons"
+            ],
+            [
+              "Gurjara-Pratihara",
+              "Nagabhata I, Mihira Bhoja",
+              "Checked the Arabs of Sindh; Bhoja styled Adivaraha; Kanauj"
+            ],
+            [
+              "Karkota of Kashmir",
+              "Lalitaditya Muktapida",
+              "Martand sun temple"
+            ],
+            [
+              "Chandella",
+              "Yashovarman, Dhanga, Vidyadhara",
+              "Khajuraho temples"
+            ],
+            [
+              "Paramara",
+              "Bhoja of Dhar",
+              "Scholar-king; Samarangana Sutradhara; Bhojpur"
+            ],
+            [
+              "Solanki (Chaulukya)",
+              "Bhima I, Jayasimha Siddharaja",
+              "Modhera sun temple; Mahmud raided Somnath in 1025"
+            ],
+            [
+              "Chahamana (Chauhan)",
+              "Prithviraj III",
+              "Tarain 1191 (won) and 1192 (lost) against Muhammad Ghori"
+            ],
+            [
+              "Gahadavala",
+              "Jayachandra",
+              "Lost at Chandawar, 1194"
+            ],
+            [
+              "Sena",
+              "Lakshmanasena",
+              "Jayadeva's Gita Govinda"
+            ],
+            [
+              "Eastern Ganga",
+              "Anantavarman Chodaganga, Narasimhadeva I",
+              "Jagannath temple, Puri; Sun temple, Konark"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mahmud of Ghazni** raided India seventeen times between **1000 and 1027**; **Al-Biruni** came in his train and wrote the Kitab-ul-Hind. The Arabs took **Sindh in 712**."
+        }
+      ]
+    },
+    {
+      "key": "deccan",
+      "title": "Deccan and the Pallavas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Capital",
+            "Key rulers and facts"
+          ],
+          "rows": [
+            [
+              "Chalukyas of Badami",
+              "Vatapi (Badami)",
+              "Pulakeshin I (founder); Pulakeshin II; temples at Aihole, Badami, Pattadakal"
+            ],
+            [
+              "Pallava",
+              "Kanchipuram",
+              "Mahendravarman I (Mattavilasa Prahasana); Narasimhavarman I (Mamallapuram rathas); Narasimhavarman II Rajasimha (Shore temple, Kailasanatha at Kanchi)"
+            ],
+            [
+              "Rashtrakuta",
+              "Manyakheta (Malkhed)",
+              "Dantidurga (founder); Krishna I; Dhruva; Govinda III; Amoghavarsha I (Kavirajamarga); Krishna III"
+            ],
+            [
+              "Western Chalukyas of Kalyani",
+              "Kalyani",
+              "Tailapa II; Vikramaditya VI (Chalukya-Vikrama era; Bilhana)"
+            ],
+            [
+              "Hoysala",
+              "Dwarasamudra (Halebidu)",
+              "Vishnuvardhana; Belur, Halebidu, Somanathapura"
+            ],
+            [
+              "Kakatiya",
+              "Warangal",
+              "Ganapatideva; Rudramadevi; visited by Marco Polo"
+            ],
+            [
+              "Yadava",
+              "Devagiri",
+              "Ramachandra, defeated by Alauddin Khalji"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chola",
+      "title": "The Cholas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Reign",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Vijayalaya",
+              "about 850",
+              "Captured Thanjavur; founded the imperial line"
+            ],
+            [
+              "Parantaka I",
+              "907-955",
+              "Uttaramerur inscriptions; defeated at Takkolam by Krishna III"
+            ],
+            [
+              "Rajaraja I",
+              "985-1014",
+              "Brihadishvara temple, Thanjavur (1010); northern Sri Lanka and the Maldives; land survey"
+            ],
+            [
+              "Rajendra I",
+              "1014-1044",
+              "Gangaikondacholapuram; Srivijaya expedition; whole of Sri Lanka"
+            ],
+            [
+              "Kulottunga I",
+              "1070-1122",
+              "United the Chola and Eastern Chalukya lines; abolished tolls ('Sungam tavirtta')"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Divisions",
+              "text": "Mandalam (province), valanadu, nadu, kurram (group of villages)."
+            },
+            {
+              "label": "Village assemblies",
+              "text": "**Ur** (general assembly of a non-brahmana village), **sabha or mahasabha** (brahmadeya village), **nagaram** (merchants' assembly)."
+            },
+            {
+              "label": "Committees",
+              "text": "The sabha worked through **variyams** (garden, tank, annual committees); members were chosen by **kudavolai**, with property, age (35-70) and learning qualifications."
+            },
+            {
+              "label": "Guilds",
+              "text": "Manigramam and Ayyavole (Five Hundred) traded with South-East Asia."
+            },
+            {
+              "label": "Art",
+              "text": "Dravida temples with tall vimanas; **Nataraja bronzes** by the lost-wax method."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Vikramashila - Dharmapala. 2. Kailasa temple, Ellora - Rajaraja I. 3. Gangaikondacholapuram - Rajendra I. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Dharmapala of the Palas founded Vikramashila. Correct.",
+            "Pair 2: the Ellora Kailasa is Rashtrakuta, under Krishna I; Rajaraja built the Thanjavur Brihadishvara. Wrong.",
+            "Pair 3: Rajendra I founded it after his Ganga expedition. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ur",
+            "definition": "General assembly of an ordinary village of landholding peasants in the Chola country."
+          },
+          "b": {
+            "term": "Sabha",
+            "definition": "Assembly of adult brahmana landholders in a brahmadeya village; worked through committees."
+          },
+          "difference": "Ur is the common village; sabha is the brahmana settlement.",
+          "test": "Uttaramerur, a brahmadeya, has a sabha; its rules do not describe every Chola village.",
+          "common_error": "Calling kudavolai an election by universal vote; it was a lot among qualified candidates."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Chola local government: qualifications, lots, committees; the trap says members were nominated by the king."
+            },
+            {
+              "angle": "Pair-matching of temples and dynasties: Khajuraho-Chandella, Konark-Eastern Ganga, Modhera-Solanki, Belur-Hoysala, Martand-Karkota."
+            },
+            {
+              "angle": "Assertion-reason: Kanauj was fought over because it commanded the upper Ganga valley and its trade and resources."
+            },
+            {
+              "angle": "Chronological ordering of Harsha, Dharmapala, Rajaraja I and Prithviraj III."
+            },
+            {
+              "angle": "Map or location: Manyakheta (Karnataka), Vatapi (Karnataka), Dwarasamudra (Karnataka), Warangal (Telangana), Gangaikondacholapuram (Tamil Nadu)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-revolutionary-movements-and-armed-struggle",
+  "title": "Revolutionary movements and armed struggle: Anushilan to the INA",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "971a22b9-040e-4dea-804f-a3799312b6d7",
+    "microtopic_name": "Revolutionary movements and armed struggle"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bipan Chandra and others, India's Struggle for Independence",
+    "Sumit Sarkar, Modern India 1885-1947",
+    "Bhagat Singh, Why I Am an Atheist and other writings (jail notebook)",
+    "Government of India, Sedition Committee (Rowlatt) Report, 1918"
+  ],
+  "one_line": "Revolutionary nationalism came in two waves, before 1918 (Anushilan, Ghadar, India House) and in the 1920s (HRA, HSRA, Chittagong), and ended with Subhas Bose's Indian National Army and the naval mutiny of 1946.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ghadar",
+      "prompt": "Where and when was the Ghadar Party founded?",
+      "answer": "San Francisco, 1913; Sohan Singh Bhakna was president and Lala Har Dayal the moving spirit.",
+      "section_key": "abroad"
+    },
+    {
+      "key": "kakori",
+      "prompt": "Who were hanged in the Kakori case?",
+      "answer": "Ram Prasad Bismil, Ashfaqullah Khan, Roshan Singh and Rajendra Lahiri, in December 1927.",
+      "section_key": "second"
+    },
+    {
+      "key": "hsra",
+      "prompt": "When and where was the HRA renamed HSRA?",
+      "answer": "September 1928, at Feroz Shah Kotla, Delhi, under Chandrashekhar Azad.",
+      "section_key": "second"
+    },
+    {
+      "key": "assembly",
+      "prompt": "Who threw bombs in the Central Legislative Assembly?",
+      "answer": "Bhagat Singh and Batukeshwar Dutt, on 8 April 1929, against the Public Safety and Trade Disputes Bills.",
+      "section_key": "second"
+    },
+    {
+      "key": "ctg",
+      "prompt": "Who led the Chittagong armoury raid?",
+      "answer": "Surya Sen, 'Masterda', on 18 April 1930.",
+      "section_key": "second"
+    },
+    {
+      "key": "azad",
+      "prompt": "When was the Provisional Government of Azad Hind proclaimed?",
+      "answer": "21 October 1943 at Singapore, by Subhas Chandra Bose.",
+      "section_key": "ina"
+    },
+    {
+      "key": "rin",
+      "prompt": "Where did the naval mutiny of 1946 begin?",
+      "answer": "On HMIS Talwar at Bombay, on 18 February 1946.",
+      "section_key": "ina"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Revolutionaries believed British rule could be ended only by force. The first wave followed the Swadeshi movement's decline; the second followed the withdrawal of Non-Cooperation in 1922 and turned towards socialism. The Gandhian movements are covered in a separate note."
+        }
+      ]
+    },
+    {
+      "key": "first",
+      "title": "First wave in India, 1897-1918",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event",
+            "People"
+          ],
+          "rows": [
+            [
+              "1897",
+              "Rand and Ayerst killed at Poona",
+              "Chapekar brothers"
+            ],
+            [
+              "1902",
+              "Anushilan Samiti, Calcutta",
+              "Pramathanath Mitra, Barindra Kumar Ghosh; Jugantar group and weekly"
+            ],
+            [
+              "1904",
+              "Abhinav Bharat (from Mitra Mela, 1899)",
+              "V.D. Savarkar"
+            ],
+            [
+              "1908",
+              "Muzaffarpur attempt on Kingsford",
+              "Khudiram Bose, Prafulla Chaki; Alipore conspiracy case (Aurobindo acquitted)"
+            ],
+            [
+              "1909",
+              "Nasik: Jackson killed",
+              "Anant Kanhere"
+            ],
+            [
+              "1912",
+              "Bomb thrown at Viceroy Hardinge in Delhi",
+              "Rash Behari Bose, Sachindranath Sanyal"
+            ],
+            [
+              "1915",
+              "Fight at Balasore",
+              "Jatindranath Mukherjee ('Bagha Jatin')"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abroad",
+      "title": "Abroad",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Centre",
+            "Year",
+            "People and facts"
+          ],
+          "rows": [
+            [
+              "India House, London",
+              "1905",
+              "Shyamji Krishna Varma; journal The Indian Sociologist"
+            ],
+            [
+              "London",
+              "1909",
+              "Madan Lal Dhingra shot Curzon Wyllie"
+            ],
+            [
+              "Stuttgart",
+              "1907",
+              "Madam Bhikaji Cama unfurled an Indian flag at the Socialist Congress"
+            ],
+            [
+              "Ghadar Party, San Francisco",
+              "1913",
+              "Weekly Ghadar; planned a rising for February 1915"
+            ],
+            [
+              "Komagata Maru",
+              "1914",
+              "Ship chartered by Gurdit Singh; turned back from Vancouver; firing at Budge Budge"
+            ],
+            [
+              "Berlin Committee",
+              "1915",
+              "Virendranath Chattopadhyay, Bhupendranath Dutta"
+            ],
+            [
+              "Kabul",
+              "1915",
+              "Provisional government: Raja Mahendra Pratap president, Barkatullah prime minister"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "second",
+      "title": "Second wave, 1924-34",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1924",
+              "Hindustan Republican Association founded at Kanpur by Sachindranath Sanyal, Bismil, Jogesh Chatterjee"
+            ],
+            [
+              "9 August 1925",
+              "Kakori train robbery near Lucknow"
+            ],
+            [
+              "1926",
+              "Naujawan Bharat Sabha founded by Bhagat Singh at Lahore"
+            ],
+            [
+              "1928",
+              "HSRA; Saunders shot at Lahore (17 December) to avenge Lajpat Rai"
+            ],
+            [
+              "1929",
+              "Assembly bomb; Jatin Das dies after a 63-day fast in jail"
+            ],
+            [
+              "1930",
+              "Chittagong raid by the Indian Republican Army; Pritilata Waddedar, Kalpana Dutta"
+            ],
+            [
+              "27 February 1931",
+              "Azad dies in Alfred Park, Allahabad"
+            ],
+            [
+              "23 March 1931",
+              "Bhagat Singh, Sukhdev and Rajguru hanged at Lahore"
+            ],
+            [
+              "1940",
+              "Udham Singh shoots Michael O'Dwyer in London"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bhagat Singh's group defined revolution as ending exploitation of man by man; 'Inquilab Zindabad' became its slogan. In Bengal many women took part: Bina Das fired at the Governor in 1932."
+        }
+      ]
+    },
+    {
+      "key": "ina",
+      "title": "The INA and 1946",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bose",
+              "text": "Congress president at **Haripura (1938)** and **Tripuri (1939)**; resigned and formed the **Forward Bloc (1939)**; escaped from Calcutta in January 1941 to Germany, then Japan."
+            },
+            {
+              "label": "First INA",
+              "text": "Raised in 1942 by **Mohan Singh** from prisoners of war in Malaya; Rash Behari Bose headed the Indian Independence League."
+            },
+            {
+              "label": "Azad Hind",
+              "text": "Bose took command in 1943; the **Rani of Jhansi Regiment** under Lakshmi Sahgal; the Andaman and Nicobar Islands renamed **Shaheed and Swaraj**; slogans 'Delhi Chalo' and 'Jai Hind'; INA fought at Imphal and Kohima in 1944."
+            },
+            {
+              "label": "Red Fort trials",
+              "text": "November 1945: **Shah Nawaz Khan, P.K. Sahgal, G.S. Dhillon**; defence by Bhulabhai Desai, Tej Bahadur Sapru, Nehru, Asaf Ali."
+            },
+            {
+              "label": "Naval mutiny",
+              "text": "February 1946: ratings struck over food, pay and racial abuse; Patel and Jinnah persuaded them to surrender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Ghadar Party - Lala Har Dayal. 2. Chittagong armoury raid - Chandrashekhar Azad. 3. India House, London - Shyamji Krishna Varma. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Har Dayal was the party's organiser. Correct.",
+            "Pair 2: Chittagong was led by Surya Sen; Azad led the HSRA in north India. Wrong.",
+            "Pair 3: Varma founded India House in 1905. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HRA",
+            "definition": "Hindustan Republican Association, 1924, Kanpur; aimed at a federal republic; Kakori action."
+          },
+          "b": {
+            "term": "HSRA",
+            "definition": "Hindustan Socialist Republican Association, 1928, Delhi; added socialism; Saunders and Assembly actions."
+          },
+          "difference": "The 1928 body added 'Socialist' and a collective leadership under Azad.",
+          "test": "Kakori (1925) is HRA; anything from Saunders onward is HSRA.",
+          "common_error": "Naming Bhagat Singh among the Kakori accused."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of organisation, place and founder: Anushilan-Calcutta, Abhinav Bharat-Savarkar, Ghadar-San Francisco, HRA-Kanpur."
+            },
+            {
+              "angle": "Statement set on the Assembly bomb: aimed to 'make the deaf hear', not to kill; the bills protested are swapped in the trap."
+            },
+            {
+              "angle": "Chronological ordering of Kakori, Saunders' killing, the Assembly bomb, the Chittagong raid and the executions."
+            },
+            {
+              "angle": "Assertion-reason: the INA trials united opinion because the three accused were a Hindu, a Muslim and a Sikh tried together."
+            },
+            {
+              "angle": "Map or location: Kakori (near Lucknow), Chittagong (now Bangladesh), Budge Budge (near Kolkata), Balasore (Odisha), Imphal and Kohima."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

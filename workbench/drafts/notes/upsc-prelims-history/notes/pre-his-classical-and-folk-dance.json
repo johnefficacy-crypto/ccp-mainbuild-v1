@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-classical-and-folk-dance",
+  "title": "Classical and folk dance: the eight classical forms and major folk dances",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "31f1d931-de4f-4574-afce-10bcffc788ef",
+    "microtopic_name": "Classical and folk dance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sangeet Natak Akademi (Ministry of Culture)",
+    "Centre for Cultural Resources and Training (Ministry of Culture) resource pages",
+    "Bharata, Natyashastra; Nandikeshvara, Abhinaya Darpana",
+    "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity"
+  ],
+  "one_line": "The Sangeet Natak Akademi recognises eight classical dances, from Bharatanatyam of Tamil Nadu to Sattriya of Assam, added in 2000; all trace their grammar to Bharata's Natyashastra and Nandikeshvara's Abhinaya Darpana.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "eight",
+      "prompt": "Name the eight classical dances recognised by the Sangeet Natak Akademi.",
+      "answer": "Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi and Sattriya.",
+      "section_key": "classical"
+    },
+    {
+      "key": "sattriya",
+      "prompt": "Who created Sattriya and when was it recognised as classical?",
+      "answer": "Shankaradeva, in fifteenth-century Assam, within the sattras; recognised in 2000.",
+      "section_key": "classical"
+    },
+    {
+      "key": "abhinaya",
+      "prompt": "What are the four kinds of abhinaya?",
+      "answer": "Angika (body), vachika (speech and song), aharya (costume and make-up) and sattvika (inner emotion).",
+      "section_key": "theory"
+    },
+    {
+      "key": "kathak",
+      "prompt": "Which classical dance is linked with Hindustani music and has gharanas?",
+      "answer": "Kathak: Lucknow, Jaipur and Banaras gharanas.",
+      "section_key": "classical"
+    },
+    {
+      "key": "pacha",
+      "prompt": "What does green (pacha) make-up signify in Kathakali?",
+      "answer": "Noble and divine heroes; kathi (knife) marks arrogant or villainous characters.",
+      "section_key": "classical"
+    },
+    {
+      "key": "chhau",
+      "prompt": "Which Chhau style does not use masks?",
+      "answer": "Mayurbhanj Chhau of Odisha; Seraikela (Jharkhand) and Purulia (West Bengal) use masks.",
+      "section_key": "folk"
+    },
+    {
+      "key": "kalbelia",
+      "prompt": "Which Rajasthani folk dance is on the UNESCO intangible heritage list?",
+      "answer": "Kalbelia, inscribed in 2010 along with Chhau and Mudiyettu.",
+      "section_key": "folk"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Classical' (shastriya) status is given by the **Sangeet Natak Akademi**, set up in 1952-53; the test is adherence to the Natyashastra tradition. The Akademi lists **eight** forms; the **Ministry of Culture also counts Chhau**, giving nine. Temple sculpture (Chidambaram's karanas, Konark's natamandira) and the Rani Gumpha reliefs are early evidence of dance."
+        }
+      ]
+    },
+    {
+      "key": "theory",
+      "title": "Theory",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Nritta",
+              "definition": "Pure dance: rhythm and movement without meaning."
+            },
+            {
+              "term": "Nritya",
+              "definition": "Expressive dance conveying mood through gesture and face."
+            },
+            {
+              "term": "Natya",
+              "definition": "Dramatic representation with speech."
+            },
+            {
+              "term": "Tandava and lasya",
+              "definition": "The vigorous, masculine aspect and the graceful, feminine aspect."
+            },
+            {
+              "term": "Mudra or hasta",
+              "definition": "Hand gesture."
+            },
+            {
+              "term": "Rasa",
+              "definition": "Aesthetic flavour; eight in the Natyashastra, a ninth (shanta) added later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classical",
+      "title": "The eight classical dances",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dance",
+            "State",
+            "Features",
+            "Names"
+          ],
+          "rows": [
+            [
+              "Bharatanatyam",
+              "Tamil Nadu",
+              "From Sadir of the devadasis; codified by the Tanjore Quartet; sequence from alarippu to tillana; 'fire dance'",
+              "Rukmini Devi Arundale (Kalakshetra, 1936), E. Krishna Iyer, T. Balasaraswati"
+            ],
+            [
+              "Kathak",
+              "North India",
+              "From kathakars (story-tellers); Mughal court influence; spins (chakkars) and footwork (tatkar)",
+              "Wajid Ali Shah as patron; Birju Maharaj, Sitara Devi"
+            ],
+            [
+              "Kathakali",
+              "Kerala",
+              "Dance-drama from Ramanattam and Krishnanattam; elaborate make-up; traditionally male; no speech by actors",
+              "Vallathol Narayana Menon (Kerala Kalamandalam, 1930)"
+            ],
+            [
+              "Kuchipudi",
+              "Andhra Pradesh",
+              "From a village in Krishna district; Bhama Kalapam; tarangam on the rim of a brass plate",
+              "Siddhendra Yogi; Vempati Chinna Satyam"
+            ],
+            [
+              "Manipuri",
+              "Manipur",
+              "Ras Lila; gentle, rounded movements; face partly veiled; dancers wear no ankle bells",
+              "Rajarshi Bhagyachandra; brought to Santiniketan by Tagore"
+            ],
+            [
+              "Mohiniyattam",
+              "Kerala",
+              "Solo female lasya; white and gold costume",
+              "Swati Tirunal as patron; Vallathol's revival"
+            ],
+            [
+              "Odissi",
+              "Odisha",
+              "Tribhanga (three bends) and chauka; Mahari and Gotipua traditions; Gita Govinda",
+              "Kelucharan Mohapatra, Sanjukta Panigrahi"
+            ],
+            [
+              "Sattriya",
+              "Assam",
+              "Monastic dance of the sattras; Ankiya Nat; borgeet music",
+              "Shankaradeva, Madhavadeva"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kathakali make-up: **pacha** (green) for heroes, **kathi** for anti-heroes, **tadi** (beard: red, white, black), **kari** (black) for demonesses, **minukku** for women and sages."
+        }
+      ]
+    },
+    {
+      "key": "folk",
+      "title": "Folk and regional dances",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dance",
+            "State or region",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Chhau",
+              "Jharkhand, West Bengal, Odisha",
+              "Martial-masked dance; three styles"
+            ],
+            [
+              "Bihu",
+              "Assam",
+              "Bohag Bihu, spring"
+            ],
+            [
+              "Garba, Dandiya Raas",
+              "Gujarat",
+              "Navaratri"
+            ],
+            [
+              "Bhangra, Giddha",
+              "Punjab",
+              "Men; women"
+            ],
+            [
+              "Ghoomar, Kalbelia",
+              "Rajasthan",
+              "Women's swirling dance; snake-charmer community"
+            ],
+            [
+              "Lavani",
+              "Maharashtra",
+              "With the dholki; part of Tamasha"
+            ],
+            [
+              "Yakshagana",
+              "Coastal Karnataka",
+              "Dance-drama"
+            ],
+            [
+              "Theyyam, Mudiyettu",
+              "Kerala",
+              "Ritual performances"
+            ],
+            [
+              "Karakattam, Kummi",
+              "Tamil Nadu",
+              "Pot-balancing; women's circle dance"
+            ],
+            [
+              "Cheraw",
+              "Mizoram",
+              "Bamboo dance"
+            ],
+            [
+              "Hojagiri",
+              "Tripura",
+              "Reang women balancing on pitchers"
+            ],
+            [
+              "Rouf",
+              "Jammu and Kashmir",
+              "Women's spring dance"
+            ],
+            [
+              "Nati",
+              "Himachal Pradesh",
+              "Kullu"
+            ],
+            [
+              "Jat-Jatin; Bidesia",
+              "Bihar",
+              "Couple dance; folk theatre"
+            ],
+            [
+              "Raut Nacha",
+              "Chhattisgarh",
+              "Yadav community"
+            ],
+            [
+              "Wangala",
+              "Meghalaya",
+              "Garo harvest dance with drums"
+            ],
+            [
+              "Thang-Ta; Pung Cholam",
+              "Manipur",
+              "Martial art; drum dance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Sattriya is the most recent addition to the Sangeet Natak Akademi's list of classical dances. 2. Mohiniyattam is traditionally performed by men. 3. Tribhanga is a characteristic posture of Odissi. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: recognised in 2000, the last of the eight. Correct.",
+            "Statement 2: Mohiniyattam is a solo female form; the all-male tradition is Kathakali. Wrong.",
+            "Statement 3: head, torso and hips deflect in three bends. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kathakali",
+            "definition": "Kerala dance-drama by a troupe; heavy costume and face paint; vigorous; stories from the epics."
+          },
+          "b": {
+            "term": "Mohiniyattam",
+            "definition": "Kerala solo dance by women; simple white costume; swaying lasya movements."
+          },
+          "difference": "Group dance-drama versus solo lyrical dance.",
+          "test": "Colour-coded make-up means Kathakali.",
+          "common_error": "Listing Yakshagana or Chhau among the Akademi's eight."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on one classical form with a feature of another: tarangam (Kuchipudi), tribhanga (Odissi), chakkars (Kathak)."
+            },
+            {
+              "angle": "Pair-matching of folk dance and State: Cheraw-Mizoram, Hojagiri-Tripura, Rouf-Kashmir, Raut Nacha-Chhattisgarh, Wangala-Meghalaya."
+            },
+            {
+              "angle": "Assertion-reason: Kathak alone shows strong Persian court influence because it was patronised in Mughal and Awadh courts."
+            },
+            {
+              "angle": "Classification: which of the listed dances are classical; Chhau and Yakshagana are inserted as traps."
+            },
+            {
+              "angle": "Person matching: Rukmini Devi-Bharatanatyam, Vallathol-Kathakali, Kelucharan Mohapatra-Odissi, Birju Maharaj-Kathak."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

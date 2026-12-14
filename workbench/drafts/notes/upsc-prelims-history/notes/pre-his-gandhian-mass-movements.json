@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-gandhian-mass-movements",
+  "title": "Gandhian mass movements: Champaran to Quit India",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "29af2935-31ad-4498-8d5f-9bb5040484a3",
+    "microtopic_name": "Gandhian mass movements"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bipan Chandra and others, India's Struggle for Independence",
+    "NCERT Class XII, Themes in Indian History Part III (Mahatma Gandhi and the Nationalist Movement)",
+    "M.K. Gandhi, An Autobiography; Collected Works of Mahatma Gandhi",
+    "Sumit Sarkar, Modern India 1885-1947"
+  ],
+  "one_line": "Gandhi led three all-India movements: Non-Cooperation (1920-22), Civil Disobedience (1930-34), begun with the Dandi march of 12 March 1930, and Quit India (8 August 1942), after local satyagrahas at Champaran, Ahmedabad and Kheda.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "local",
+      "prompt": "Name Gandhi's first three satyagrahas in India with years.",
+      "answer": "Champaran (1917), Ahmedabad mill strike (1918) and Kheda (1918).",
+      "section_key": "early"
+    },
+    {
+      "key": "jallian",
+      "prompt": "When did the Jallianwala Bagh massacre occur?",
+      "answer": "13 April 1919, at Amritsar, on the orders of Brigadier-General Dyer.",
+      "section_key": "early"
+    },
+    {
+      "key": "chauri",
+      "prompt": "Why was Non-Cooperation withdrawn?",
+      "answer": "After a mob burnt a police station at Chauri Chaura, Gorakhpur, on 4 February 1922 (5 February in some accounts), killing 22 policemen.",
+      "section_key": "ncm"
+    },
+    {
+      "key": "lahore",
+      "prompt": "What did the Lahore session of 1929 resolve?",
+      "answer": "Purna Swaraj as the goal, under Jawaharlal Nehru; 26 January 1930 was observed as Independence Day.",
+      "section_key": "cdm"
+    },
+    {
+      "key": "dandi",
+      "prompt": "Give the dates and distance of the Dandi march.",
+      "answer": "12 March to 6 April 1930; about 385 km from Sabarmati with 78 followers.",
+      "section_key": "cdm"
+    },
+    {
+      "key": "pact",
+      "prompt": "When was the Gandhi-Irwin Pact signed?",
+      "answer": "5 March 1931; Gandhi then attended the Second Round Table Conference.",
+      "section_key": "cdm"
+    },
+    {
+      "key": "quit",
+      "prompt": "Where and when was the Quit India resolution passed?",
+      "answer": "Gowalia Tank Maidan, Bombay, 8 August 1942; Gandhi's call was 'Do or Die'.",
+      "section_key": "qim"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Gandhi returned from South Africa on **9 January 1915**; his political guru was **Gokhale**. His method was **satyagraha**: non-violent resistance resting on truth. The Mains note weighs the strategy; this note gives the sequence. Revolutionary and peasant movements have their own notes."
+        }
+      ]
+    },
+    {
+      "key": "early",
+      "title": "1917 to 1919",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Year",
+            "Issue",
+            "Called his first"
+          ],
+          "rows": [
+            [
+              "Champaran, Bihar",
+              "1917",
+              "Tinkathia: indigo on three-twentieths of land; invited by Rajkumar Shukla",
+              "Civil disobedience"
+            ],
+            [
+              "Ahmedabad",
+              "1918",
+              "Plague bonus for mill workers; 35 per cent rise won",
+              "Hunger strike"
+            ],
+            [
+              "Kheda, Gujarat",
+              "1918",
+              "Revenue remission after crop failure; with Vallabhbhai Patel",
+              "Non-cooperation"
+            ],
+            [
+              "Rowlatt Satyagraha",
+              "1919",
+              "Act allowing detention without trial; hartal of 6 April",
+              "All-India campaign"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After **Jallianwala Bagh**, the Hunter Committee inquired; Rabindranath Tagore renounced his knighthood. The **Khilafat** issue (Ali brothers) joined Hindu and Muslim grievances."
+        }
+      ]
+    },
+    {
+      "key": "ncm",
+      "title": "Non-Cooperation, 1920-22",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "1 August 1920, the day Tilak died; approved at the **Calcutta special session (September 1920)** and ratified at **Nagpur (December 1920)**, which also reorganised the Congress on linguistic lines."
+            },
+            {
+              "label": "Programme",
+              "text": "Surrender of titles; boycott of councils, courts, schools and foreign cloth; national schools (Jamia Millia, Kashi Vidyapith), charkha and khadi."
+            },
+            {
+              "label": "Events",
+              "text": "Boycott of the Prince of Wales's visit (November 1921); Moplah rising in Malabar; Eka and Awadh kisan movements."
+            },
+            {
+              "label": "End",
+              "text": "Chauri Chaura; the **Bardoli resolution** suspended the movement; Gandhi jailed for six years in March 1922."
+            },
+            {
+              "label": "After",
+              "text": "**Swaraj Party** formed 1 January 1923 by C.R. Das and Motilal Nehru to enter councils; 'no-changers' pursued constructive work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cdm",
+      "title": "Civil Disobedience, 1930-34",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1928",
+              "Simon Commission boycotted; Bardoli satyagraha (Patel); Nehru Report"
+            ],
+            [
+              "December 1929",
+              "Lahore session: Purna Swaraj"
+            ],
+            [
+              "31 January 1930",
+              "Gandhi's eleven demands to Irwin"
+            ],
+            [
+              "12 March-6 April 1930",
+              "Dandi march; salt law broken"
+            ],
+            [
+              "April-May 1930",
+              "Rajagopalachari's Vedaranyam march; K. Kelappan in Malabar; Dharasana raid under Sarojini Naidu; Khudai Khidmatgars at Peshawar; Rani Gaidinliu in the Naga hills"
+            ],
+            [
+              "November 1930",
+              "First Round Table Conference; Congress absent"
+            ],
+            [
+              "5 March 1931",
+              "Gandhi-Irwin Pact"
+            ],
+            [
+              "March 1931",
+              "Karachi session (Patel): resolutions on Fundamental Rights and economic programme"
+            ],
+            [
+              "September-December 1931",
+              "Second Round Table Conference; Gandhi as sole Congress delegate"
+            ],
+            [
+              "1932",
+              "Movement resumed; Communal Award; Poona Pact (24 September)"
+            ],
+            [
+              "1934",
+              "Movement withdrawn"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qim",
+      "title": "1939 to 1942",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1939",
+              "text": "Congress ministries resigned over India's inclusion in the war without consultation."
+            },
+            {
+              "label": "August Offer, 1940",
+              "text": "Linlithgow: dominion status in future, expanded executive council; rejected."
+            },
+            {
+              "label": "Individual satyagraha, 1940",
+              "text": "**Vinoba Bhave** first, **Jawaharlal Nehru** second."
+            },
+            {
+              "label": "Cripps Mission, March 1942",
+              "text": "Dominion status after the war and a constitution-making body; provinces could opt out; rejected."
+            },
+            {
+              "label": "Quit India",
+              "text": "Leaders arrested on 9 August; **Aruna Asaf Ali** hoisted the flag; **Usha Mehta** ran Congress Radio; J.P. Narayan and Ram Manohar Lohia went underground."
+            },
+            {
+              "label": "Parallel governments",
+              "text": "**Ballia** (Chittu Pandey), **Tamluk** (Jatiya Sarkar) and **Satara** (Prati Sarkar, Nana Patil)."
+            },
+            {
+              "label": "Stand of others",
+              "text": "The Muslim League, the Hindu Mahasabha and the Communist Party did not support the movement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Arrange in chronological order: 1. Gandhi-Irwin Pact. 2. Chauri Chaura incident. 3. Poona Pact. 4. Dandi march.",
+          "steps": [
+            "Chauri Chaura: February 1922.",
+            "Dandi march: March-April 1930.",
+            "Gandhi-Irwin Pact: March 1931.",
+            "Poona Pact: September 1932.",
+            "The two pacts are a year and a half apart; Irwin comes first."
+          ],
+          "answer": "2 - 4 - 1 - 3."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Non-Cooperation Movement",
+            "definition": "1920-22: refusing cooperation with government; boycott of titles, councils, courts, schools."
+          },
+          "b": {
+            "term": "Civil Disobedience Movement",
+            "definition": "1930-34: deliberate breaking of laws such as the salt law; non-payment of taxes."
+          },
+          "difference": "Withholding cooperation versus actively violating laws.",
+          "test": "Khilafat and Chauri Chaura belong to the first; Dandi and the Round Tables to the second.",
+          "common_error": "Placing the demand for Purna Swaraj in 1920; the Nagpur goal was swaraj, undefined."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering across the three movements, with the Round Table Conferences and pacts interleaved."
+            },
+            {
+              "angle": "Statement set on the Gandhi-Irwin Pact; the trap says it commuted Bhagat Singh's sentence or conceded an inquiry into police excesses."
+            },
+            {
+              "angle": "Pair-matching of regional leaders in 1930: Vedaranyam-Rajagopalachari, Dharasana-Sarojini Naidu, Peshawar-Abdul Ghaffar Khan, Malabar-Kelappan."
+            },
+            {
+              "angle": "Assertion-reason: Congress did not attend the First Round Table Conference because Civil Disobedience was in progress and its leaders were in jail."
+            },
+            {
+              "angle": "Map or location: Champaran (Bihar), Kheda and Bardoli (Gujarat), Chauri Chaura (Uttar Pradesh), Tamluk (Bengal), Satara (Maharashtra)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

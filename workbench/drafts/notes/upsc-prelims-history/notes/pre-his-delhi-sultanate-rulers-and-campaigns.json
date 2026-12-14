@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-delhi-sultanate-rulers-and-campaigns",
+  "title": "Delhi Sultanate: five dynasties, rulers and campaigns",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "f75261c6-ec9d-40a3-a5bd-d51951cb0f37",
+    "microtopic_name": "Delhi Sultanate — rulers and campaigns"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VII, Our Pasts II (The Delhi Sultans)",
+    "Satish Chandra, History of Medieval India",
+    "Ziauddin Barani, Tarikh-i-Firoz Shahi",
+    "Ibn Battuta, Rihla"
+  ],
+  "one_line": "Five dynasties ruled the Delhi Sultanate from 1206 to 1526: Mamluk, Khalji, Tughlaq, Sayyid and Lodi; Alauddin Khalji's southern campaigns and Muhammad bin Tughlaq's experiments are the most tested.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "order",
+      "prompt": "List the five dynasties of the Delhi Sultanate in order.",
+      "answer": "Mamluk (1206-90), Khalji (1290-1320), Tughlaq (1320-1414), Sayyid (1414-51) and Lodi (1451-1526).",
+      "section_key": "dyn"
+    },
+    {
+      "key": "iltutmish",
+      "prompt": "Which sultan introduced the silver tanka and copper jital?",
+      "answer": "Iltutmish; he also received investiture from the Abbasid Caliph in 1229.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "balban",
+      "prompt": "What was Balban's theory of kingship?",
+      "answer": "The sultan as God's shadow (zil-i-ilahi); he introduced sijda and paibos and broke the Chahalgani.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "kafur",
+      "prompt": "Who led Alauddin Khalji's southern campaigns?",
+      "answer": "Malik Kafur: Devagiri, Warangal (1309-10), Dwarasamudra and Madurai (1310-11).",
+      "section_key": "rulers"
+    },
+    {
+      "key": "mbt",
+      "prompt": "Where did Muhammad bin Tughlaq shift his capital?",
+      "answer": "From Delhi to Devagiri, renamed Daulatabad, in 1327.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "timur",
+      "prompt": "When did Timur invade India?",
+      "answer": "1398, in the reign of Nasiruddin Mahmud Tughlaq.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "agra",
+      "prompt": "Who founded Agra?",
+      "answer": "Sikandar Lodi, in 1504.",
+      "section_key": "rulers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Muhammad Ghori** defeated Prithviraj Chauhan at **Tarain (1192)** and Jayachandra at **Chandawar (1194)**. On his death in 1206 his slave-general **Qutbuddin Aibak** set up an independent sultanate at Lahore, later centred on Delhi. Chroniclers: Minhaj-us-Siraj (Tabaqat-i-Nasiri), Barani, Amir Khusrau, Ibn Battuta, Isami."
+        }
+      ]
+    },
+    {
+      "key": "dyn",
+      "title": "The five dynasties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Years",
+            "Founder",
+            "Last ruler"
+          ],
+          "rows": [
+            [
+              "Mamluk (Slave, Ilbari)",
+              "1206-1290",
+              "Qutbuddin Aibak",
+              "Kaiqubad (Kayumars as infant)"
+            ],
+            [
+              "Khalji",
+              "1290-1320",
+              "Jalaluddin Khalji",
+              "Khusrau Khan (usurper) after Mubarak Shah"
+            ],
+            [
+              "Tughlaq",
+              "1320-1414",
+              "Ghiyasuddin Tughlaq",
+              "Nasiruddin Mahmud"
+            ],
+            [
+              "Sayyid",
+              "1414-1451",
+              "Khizr Khan",
+              "Alauddin Alam Shah"
+            ],
+            [
+              "Lodi (Afghan)",
+              "1451-1526",
+              "Bahlul Lodi",
+              "Ibrahim Lodi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rulers",
+      "title": "Rulers to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sultan",
+            "Reign",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Qutbuddin Aibak",
+              "1206-10",
+              "'Lakh Baksh'; began the Qutb Minar and Quwwat-ul-Islam mosque; died playing chaugan"
+            ],
+            [
+              "Iltutmish",
+              "1211-36",
+              "Real consolidator; Delhi as capital; iqta system; Chahalgani (the Forty); refused shelter to Jalaluddin Mangbarni, averting Chengiz Khan (1221); completed the Qutb Minar"
+            ],
+            [
+              "Razia",
+              "1236-40",
+              "Only woman sultan; opposed by Turkish nobles"
+            ],
+            [
+              "Balban",
+              "1266-87",
+              "'Blood and iron'; Diwan-i-Arz; strong frontier against the Mongols; Persian court ceremonial and Nauroz"
+            ],
+            [
+              "Alauddin Khalji",
+              "1296-1316",
+              "Market control; standing army with dagh and chehra; Chittor (1303); repelled the Mongols; Siri fort, Alai Darwaza"
+            ],
+            [
+              "Ghiyasuddin Tughlaq",
+              "1320-25",
+              "Tughlaqabad"
+            ],
+            [
+              "Muhammad bin Tughlaq",
+              "1325-51",
+              "Capital transfer (1327); token currency (1329-30); Doab tax rise; Khurasan and Qarachil projects; Diwan-i-Kohi; Ibn Battuta as qazi of Delhi"
+            ],
+            [
+              "Firoz Shah Tughlaq",
+              "1351-88",
+              "Canals; Firozabad, Hisar, Jaunpur, Fatehabad; jizya as a separate tax, extended to brahmanas; moved Ashokan pillars from Topra and Meerut to Delhi"
+            ],
+            [
+              "Sikandar Lodi",
+              "1489-1517",
+              "Agra; gaz-i-Sikandari (measuring yard); wrote Persian verse as 'Gulrukhi'"
+            ],
+            [
+              "Ibrahim Lodi",
+              "1517-26",
+              "Defeated by Babur at Panipat, 21 April 1526"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "south",
+      "title": "Alauddin's expansion and the break-up",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "North",
+              "text": "Gujarat (1299), Ranthambhor (1301), Chittor (1303), Malwa (1305)."
+            },
+            {
+              "label": "Deccan",
+              "text": "Malik Kafur made the Yadavas of Devagiri, Kakatiyas of Warangal, Hoysalas of Dwarasamudra and Pandyas of Madurai pay tribute; they were not annexed at first."
+            },
+            {
+              "label": "Mongols",
+              "text": "Repeated invasions in 1299-1306 were beaten back; hence the large standing army."
+            },
+            {
+              "label": "Break-up",
+              "text": "Under Muhammad bin Tughlaq and after: **Madurai Sultanate (1335)**, **Vijayanagara (1336)**, **Bahmani kingdom (1347)**; after Timur, Jaunpur, Malwa and Gujarat became independent."
+            },
+            {
+              "label": "Timur",
+              "text": "Sacked Delhi in **1398**; left Khizr Khan, who founded the Sayyid line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Arrange the following in chronological order: 1. Introduction of token currency. 2. Timur's invasion. 3. Introduction of the silver tanka. 4. Foundation of Agra.",
+          "steps": [
+            "Silver tanka: Iltutmish, 1211-36.",
+            "Token currency: Muhammad bin Tughlaq, about 1329-30.",
+            "Timur's invasion: 1398.",
+            "Agra: Sikandar Lodi, 1504.",
+            "Reject options that put Timur before the token currency or the tanka after the Khaljis."
+          ],
+          "answer": "3 - 1 - 2 - 4."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is Iltutmish, not Aibak, called the real founder of the Sultanate?",
+              "a": "Aibak ruled from Lahore for only four years. Iltutmish made Delhi the capital, defeated rivals such as Yalduz and Qubacha, kept the Mongols out, organised the iqta system and coinage, and won the Caliph's recognition in 1229."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alauddin Khalji",
+            "definition": "Khalji sultan (1296-1316): price control, cash-paid army, half the produce as revenue, southern tribute."
+          },
+          "b": {
+            "term": "Muhammad bin Tughlaq",
+            "definition": "Tughlaq sultan (1325-51): Daulatabad transfer, token currency, Diwan-i-Kohi, Doab taxation."
+          },
+          "difference": "Alauddin's measures largely worked in his lifetime; Muhammad's experiments failed.",
+          "test": "Markets and dagh point to Alauddin; token coins and Daulatabad to Muhammad bin Tughlaq.",
+          "common_error": "Crediting Diwan-i-Kohi (agriculture department) to Alauddin or Firoz."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on one sultan mixing in another's measure, such as jizya on brahmanas (Firoz) or dagh (Alauddin) under Balban."
+            },
+            {
+              "angle": "Pair-matching of city and founder: Siri-Alauddin, Tughlaqabad-Ghiyasuddin, Jahanpanah-Muhammad bin Tughlaq, Firozabad-Firoz, Agra-Sikandar Lodi."
+            },
+            {
+              "angle": "Assertion-reason: Iltutmish refused asylum to Mangbarni in order to avoid a Mongol attack on the young sultanate."
+            },
+            {
+              "angle": "Chronological ordering of dynasties or of Tarain, Chandawar, the Mongol threat of 1221 and Timur's raid."
+            },
+            {
+              "angle": "Map or location: Devagiri-Daulatabad (Maharashtra), Warangal (Telangana), Dwarasamudra (Karnataka), Madurai (Tamil Nadu), Ranthambhor (Rajasthan)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

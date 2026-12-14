@@ -1,0 +1,396 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-crafts-textiles-and-geographical-indications",
+  "title": "Crafts, textiles and geographical indications: the GI law and what comes from where",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "66802b7b-2895-40e6-85a6-7bc889d64e48",
+    "microtopic_name": "Crafts, textiles and geographical indications"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Geographical Indications of Goods (Registration and Protection) Act, 1999, ss. 2(1)(e), 18, 24",
+    "TRIPS Agreement, Articles 22-24",
+    "NCERT Class XI, Living Craft Traditions of India",
+    "Geographical Indications Registry, Chennai (Office of the CGPDTM, DPIIT)"
+  ],
+  "one_line": "A geographical indication under the 1999 Act protects goods whose quality is tied to their origin, for renewable ten-year terms; Darjeeling tea was the first, and questions pair crafts with States.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "When did the GI Act come into force?",
+      "answer": "The 1999 Act came into force on 15 September 2003.",
+      "section_key": "law"
+    },
+    {
+      "key": "first",
+      "prompt": "Which product got India's first GI registration?",
+      "answer": "Darjeeling tea, in 2004-05.",
+      "section_key": "law"
+    },
+    {
+      "key": "term",
+      "prompt": "For how long is a GI registered?",
+      "answer": "Ten years, renewable for further ten-year periods without limit.",
+      "section_key": "law"
+    },
+    {
+      "key": "registry",
+      "prompt": "Where is the GI Registry and who heads it?",
+      "answer": "Chennai; the Controller General of Patents, Designs and Trade Marks is the Registrar, under DPIIT.",
+      "section_key": "law"
+    },
+    {
+      "key": "patola",
+      "prompt": "What is special about Patan Patola?",
+      "answer": "It is a double ikat silk, with both warp and weft tie-dyed before weaving; Gujarat.",
+      "section_key": "textile"
+    },
+    {
+      "key": "bidri",
+      "prompt": "What is Bidriware?",
+      "answer": "A blackened zinc-copper alloy inlaid with silver, from Bidar in Karnataka.",
+      "section_key": "craft"
+    },
+    {
+      "key": "dokra",
+      "prompt": "What technique does Dokra use?",
+      "answer": "Lost-wax (cire perdue) casting of brass or bell metal by tribal artisans of Bastar, West Bengal, Odisha and Telangana.",
+      "section_key": "craft"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Crafts link history with economy: Harappan beads and the lost-wax 'dancing girl', Mauryan polish, medieval karkhanas, and the nineteenth-century decline of handlooms under colonial trade policy. Today the **GI tag** is the main legal protection. The Geography and Economy notes treat agricultural GIs and exports; this note covers the law and handicraft-textile matching."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The GI law",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Section 2(1)(e): an indication identifying agricultural, natural or manufactured goods as originating in a territory where a given **quality, reputation or other characteristic is essentially attributable to its geographical origin**."
+            },
+            {
+              "label": "International basis",
+              "text": "**TRIPS Articles 22-24**; Article 23 gives higher protection to wines and spirits. India enacted its law to meet TRIPS obligations."
+            },
+            {
+              "label": "Who applies",
+              "text": "An association of persons, producers or an authority representing producers' interests; individual producers register as **authorised users**."
+            },
+            {
+              "label": "Term",
+              "text": "**Ten years**, renewable (section 18)."
+            },
+            {
+              "label": "Not transferable",
+              "text": "A GI is public property of the producers; it **cannot be assigned, licensed, pledged or mortgaged** (section 24)."
+            },
+            {
+              "label": "Categories",
+              "text": "Agricultural, handicraft, manufactured, foodstuff and natural goods. Handicrafts form the largest group."
+            },
+            {
+              "label": "Difference from a trade mark",
+              "text": "A trade mark distinguishes one enterprise; a GI belongs to all producers of the region who meet the standard."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gi-count",
+              "claim": "Registered geographical indications in India",
+              "value": "More than 600; 605 reported in January 2025, with a stated target of 10,000 by 2030",
+              "as_of": "2025-01-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "DPIIT, Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "textile",
+      "title": "Textiles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Textile",
+            "State",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Kanchipuram silk",
+              "Tamil Nadu",
+              "Heavy silk with contrast borders"
+            ],
+            [
+              "Banarasi brocade",
+              "Uttar Pradesh",
+              "Zari work"
+            ],
+            [
+              "Pochampally ikat",
+              "Telangana",
+              "Tie-dyed yarn"
+            ],
+            [
+              "Patan Patola",
+              "Gujarat",
+              "Double ikat"
+            ],
+            [
+              "Paithani",
+              "Maharashtra",
+              "Peacock motif; silk with zari"
+            ],
+            [
+              "Chanderi; Maheshwari",
+              "Madhya Pradesh",
+              "Light silk-cotton"
+            ],
+            [
+              "Muga silk",
+              "Assam",
+              "Natural golden silk"
+            ],
+            [
+              "Kota Doria",
+              "Rajasthan",
+              "Square-check weave"
+            ],
+            [
+              "Baluchari; Jamdani; Kantha",
+              "West Bengal",
+              "Narrative pallu; figured muslin; running-stitch embroidery"
+            ],
+            [
+              "Sambalpuri (Bandha)",
+              "Odisha",
+              "Ikat"
+            ],
+            [
+              "Kani shawl; Pashmina",
+              "Jammu and Kashmir",
+              "Woven with wooden sticks (kanis)"
+            ],
+            [
+              "Kullu shawl; Chamba Rumal",
+              "Himachal Pradesh",
+              "Geometric borders; double-sided embroidery"
+            ],
+            [
+              "Phulkari",
+              "Punjab",
+              "Floss-silk embroidery"
+            ],
+            [
+              "Chikankari",
+              "Lucknow, Uttar Pradesh",
+              "White-on-white embroidery"
+            ],
+            [
+              "Kasuti; Ilkal",
+              "Karnataka",
+              "Embroidery; sari"
+            ],
+            [
+              "Bandhani; Ajrakh",
+              "Gujarat, Rajasthan",
+              "Tie-dye; resist block print of Kutch"
+            ],
+            [
+              "Sanganeri; Bagru prints",
+              "Rajasthan",
+              "Hand block printing"
+            ],
+            [
+              "Toda embroidery",
+              "Nilgiris, Tamil Nadu",
+              "Red and black on white"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "craft",
+      "title": "Crafts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Craft",
+            "State",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Bidriware",
+              "Karnataka",
+              "Silver inlay on black alloy"
+            ],
+            [
+              "Dokra",
+              "Chhattisgarh, West Bengal, Odisha, Telangana",
+              "Lost-wax metal casting"
+            ],
+            [
+              "Channapatna toys",
+              "Karnataka",
+              "Lacquered wood"
+            ],
+            [
+              "Kondapalli toys; Etikoppaka toys",
+              "Andhra Pradesh",
+              "Soft wood"
+            ],
+            [
+              "Nirmal toys and paintings",
+              "Telangana",
+              "—"
+            ],
+            [
+              "Thanjavur doll; Swamimalai bronze",
+              "Tamil Nadu",
+              "Bobble-head doll; icon casting"
+            ],
+            [
+              "Aranmula Kannadi",
+              "Kerala",
+              "Metal-alloy mirror"
+            ],
+            [
+              "Blue pottery",
+              "Jaipur, Rajasthan",
+              "Quartz body, not clay"
+            ],
+            [
+              "Thewa",
+              "Pratapgarh, Rajasthan",
+              "Gold on coloured glass"
+            ],
+            [
+              "Rogan art",
+              "Kutch, Gujarat",
+              "Castor-oil paint on cloth"
+            ],
+            [
+              "Moradabad metal craft; Khurja pottery",
+              "Uttar Pradesh",
+              "Brassware; ceramics"
+            ],
+            [
+              "Silver filigree (Tarkashi)",
+              "Cuttack, Odisha",
+              "—"
+            ],
+            [
+              "Papier mache; walnut wood carving",
+              "Kashmir",
+              "—"
+            ],
+            [
+              "Sikki grass craft",
+              "Bihar",
+              "—"
+            ],
+            [
+              "Longpi pottery",
+              "Manipur",
+              "Black stone pottery, no wheel"
+            ],
+            [
+              "Bastar iron craft",
+              "Chhattisgarh",
+              "Wrought iron"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**National Handloom Day** is 7 August, recalling the Swadeshi resolution of 1905. Handicrafts and handlooms are under the **Ministry of Textiles**; the **GI Registry is under the Ministry of Commerce and Industry**."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about geographical indications in India: 1. A registered GI can be licensed to a company outside the region. 2. Registration is valid for ten years and can be renewed. 3. The GI Registry is located in Chennai. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: section 24 bars assignment and licensing. Wrong.",
+            "Statement 2: section 18 gives ten years, renewable. Correct.",
+            "Statement 3: correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Geographical indication",
+            "definition": "Collective right of producers of a region; cannot be sold or licensed; tied to origin."
+          },
+          "b": {
+            "term": "Trade mark",
+            "definition": "Right of one enterprise over a sign distinguishing its goods; can be assigned and licensed."
+          },
+          "difference": "Community right linked to place versus private right linked to a firm.",
+          "test": "If the right can be sold, it is not a GI.",
+          "common_error": "Saying GIs cover only agricultural goods."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of craft or textile and State; Bidri, Thewa, Longpi, Toda and Kani are frequent, with one State swapped."
+            },
+            {
+              "angle": "Statement set on the GI Act: term, registry, transferability; the trap makes the term 20 years as for patents."
+            },
+            {
+              "angle": "Assertion-reason: India passed the GI Act because, under TRIPS, other members need not protect a GI that is unprotected in its country of origin."
+            },
+            {
+              "angle": "Technique matching: double ikat-Patola, lost wax-Dokra, resist printing-Ajrakh, tie-dye-Bandhani."
+            },
+            {
+              "angle": "Ministry question: which ministry administers GIs (Commerce and Industry) versus handicrafts (Textiles)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

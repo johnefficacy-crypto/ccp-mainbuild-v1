@@ -1,0 +1,314 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-gupta-period",
+  "title": "Gupta period: rulers, administration, economy and culture",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "93e92dcb-b8d4-4779-b77e-c5a2ffcdc46b",
+    "microtopic_name": "Gupta period"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Kings, Farmers and Towns)",
+    "R.S. Sharma, India's Ancient Past",
+    "Allahabad Pillar Inscription of Samudragupta (J.F. Fleet, Corpus Inscriptionum Indicarum, Vol. III)",
+    "Faxian, A Record of Buddhist Kingdoms"
+  ],
+  "one_line": "The Guptas (about 319-550 CE) ruled north India from Pataliputra; Samudragupta's Prayag Prashasti, Chandragupta II's silver coins, land grants, Kalidasa and Aryabhata define the period.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "era",
+      "prompt": "When does the Gupta era begin and who started it?",
+      "answer": "319-320 CE, with Chandragupta I, the first Gupta Maharajadhiraja.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "prashasti",
+      "prompt": "Who composed the Prayag Prashasti?",
+      "answer": "Harisena, court poet and minister of Samudragupta; engraved on an Ashokan pillar at Allahabad.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "silver",
+      "prompt": "Which Gupta ruler first issued silver coins, and why?",
+      "answer": "Chandragupta II, after conquering the Shaka Kshatrapas of western India.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "nalanda",
+      "prompt": "Who founded Nalanda mahavihara?",
+      "answer": "Kumaragupta I (Shakraditya).",
+      "section_key": "rulers"
+    },
+    {
+      "key": "sati",
+      "prompt": "Which inscription gives the first epigraphic evidence of sati?",
+      "answer": "The Eran inscription of 510 CE, of Bhanugupta's time.",
+      "section_key": "economy"
+    },
+    {
+      "key": "bhukti",
+      "prompt": "Who headed a bhukti and a vishaya?",
+      "answer": "The uparika headed a bhukti (province); the vishayapati headed a vishaya (district).",
+      "section_key": "admin"
+    },
+    {
+      "key": "arya",
+      "prompt": "What did Aryabhata state in the Aryabhatiya (499 CE)?",
+      "answer": "That the earth rotates on its axis; he explained eclipses and gave pi as 3.1416.",
+      "section_key": "culture"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Guptas rose in the middle Ganga plain after the Kushanas declined. Sources are inscriptions (Prayag Prashasti, Mehrauli iron pillar, Bhitari and Junagadh inscriptions of Skandagupta, Mandasor inscription), gold coins and the account of **Faxian (Fa-Hien)**, who visited in the reign of Chandragupta II. The Vakatakas of the Deccan were allied contemporaries."
+        }
+      ]
+    },
+    {
+      "key": "rulers",
+      "title": "Rulers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Approximate reign (CE)",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Sri Gupta, Ghatotkacha",
+              "Late third century",
+              "Styled Maharaja"
+            ],
+            [
+              "Chandragupta I",
+              "319-335",
+              "Married the Lichchhavi princess Kumaradevi; Gupta era"
+            ],
+            [
+              "Samudragupta",
+              "335-375",
+              "Prayag Prashasti; uprooted Aryavarta kings; captured and released 12 Dakshinapatha kings; Ashvamedha; 'Kaviraja'; lyrist coins; Meghavarna of Sri Lanka built a monastery at Bodh Gaya"
+            ],
+            [
+              "Chandragupta II (Vikramaditya)",
+              "375-415",
+              "Defeated the Shakas; daughter Prabhavatigupta married the Vakataka Rudrasena II; Faxian's visit; Mehrauli iron pillar ('Chandra')"
+            ],
+            [
+              "Kumaragupta I",
+              "415-455",
+              "Nalanda; Ashvamedha coins"
+            ],
+            [
+              "Skandagupta",
+              "455-467",
+              "Repelled the Hunas; repaired the Sudarshana lake"
+            ],
+            [
+              "Later rulers",
+              "to about 550",
+              "Huna invasions under Toramana and Mihirakula; Yashodharman of Malwa defeated Mihirakula"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "admin",
+      "title": "Administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Head"
+          ],
+          "rows": [
+            [
+              "Bhukti (province)",
+              "Uparika"
+            ],
+            [
+              "Vishaya (district)",
+              "Vishayapati, aided by a board: nagarasreshthi, sarthavaha, prathama kulika, prathama kayastha"
+            ],
+            [
+              "Vithi",
+              "Group of villages"
+            ],
+            [
+              "Grama",
+              "Gramika with village elders"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Officers",
+              "text": "Kumaramatya (cadre of high officials), sandhivigrahika (minister of peace and war), mahadandanayaka (justice), mahapratihara (chief of the palace guard)."
+            },
+            {
+              "label": "Trend",
+              "text": "Posts became hereditary and several were held together (Harisena held three); rule was more decentralised than under the Mauryas, with feudatories (samantas)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Economy and society",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coins",
+              "text": "The largest number of **gold coins (dinaras)** of ancient India; silver after the Shaka conquest; few copper coins, which suggests weaker everyday money use."
+            },
+            {
+              "label": "Land grants",
+              "text": "**Agrahara** and **brahmadeya** grants to brahmanas, tax-free and hereditary; fiscal and later administrative rights passed to grantees."
+            },
+            {
+              "label": "Trade",
+              "text": "Long-distance trade with Rome declined; the Mandasor inscription records a guild of silk weavers who migrated from Lata."
+            },
+            {
+              "label": "Society",
+              "text": "Faxian notes chandalas living outside towns; Narada and other smritis; first inscriptional mention of sati at **Eran (510 CE)**; sub-castes multiplied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "culture",
+      "title": "Literature, science and art",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Person or work",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Drama and poetry",
+              "Kalidasa",
+              "Abhijnanashakuntalam, Meghaduta, Raghuvamsha, Kumarasambhava"
+            ],
+            [
+              "Drama",
+              "Shudraka; Vishakhadatta",
+              "Mrichchhakatika; Mudrarakshasa and Devichandraguptam"
+            ],
+            [
+              "Lexicon",
+              "Amarasimha",
+              "Amarakosha"
+            ],
+            [
+              "Astronomy",
+              "Aryabhata; Varahamihira",
+              "Aryabhatiya (499); Panchasiddhantika and Brihatsamhita"
+            ],
+            [
+              "Temples",
+              "Dashavatara, Deogarh; Bhitargaon",
+              "Early shikhara; brick temple"
+            ],
+            [
+              "Sculpture and painting",
+              "Sarnath Buddha; Udayagiri Varaha; Ajanta",
+              "Ajanta's later caves are Vakataka-sponsored"
+            ],
+            [
+              "Metallurgy",
+              "Mehrauli iron pillar; Sultanganj Buddha",
+              "Rust-resistant iron; copper image"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Puranas, the epics in their present form and the six systems of philosophy took shape in this age; Sanskrit replaced Prakrit in inscriptions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Gupta period: 1. Faxian visited India during the reign of Samudragupta. 2. The Guptas issued more gold coins than any other ancient Indian dynasty. 3. Provincial governors were called uparikas. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Faxian came in the time of Chandragupta II. Wrong.",
+            "Statement 2: Gupta gold dinaras are the most numerous. Correct.",
+            "Statement 3: the uparika headed a bhukti. Correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Faxian (Fa-Hien)",
+            "definition": "Chinese pilgrim, 399-414 CE; reign of Chandragupta II; came by land and returned by sea."
+          },
+          "b": {
+            "term": "Xuanzang (Hiuen Tsang)",
+            "definition": "Chinese pilgrim, 629-645 CE; court of Harsha; studied at Nalanda; wrote Si-Yu-Ki."
+          },
+          "difference": "Two centuries apart: Gupta court versus Harsha's court.",
+          "test": "Mention of Nalanda as a great university or the Kanauj assembly means Xuanzang.",
+          "common_error": "Claiming that Faxian names the Gupta king; he does not mention any ruler by name."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Gupta economy: gold coins, land grants, guilds; the trap claims flourishing Roman trade or abundant copper coinage."
+            },
+            {
+              "angle": "Pair-matching of authors and works: Shudraka-Mrichchhakatika, Vishakhadatta-Mudrarakshasa, Amarasimha-Amarakosha, Varahamihira-Brihatsamhita."
+            },
+            {
+              "angle": "Assertion-reason: Gupta administration was decentralised because land grants transferred revenue and authority to grantees."
+            },
+            {
+              "angle": "Chronological ordering of Chandragupta I, Samudragupta, Chandragupta II, Kumaragupta I and Skandagupta."
+            },
+            {
+              "angle": "Map or location: Deogarh (Uttar Pradesh), Eran and Udayagiri (Madhya Pradesh), Bhitargaon (Kanpur), Mandasor (Madhya Pradesh)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

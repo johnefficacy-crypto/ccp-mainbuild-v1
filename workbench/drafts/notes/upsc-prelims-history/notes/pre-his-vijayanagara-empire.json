@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-vijayanagara-empire",
+  "title": "Vijayanagara empire: dynasties, Krishnadevaraya, administration and Hampi",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "4d279345-05cf-4af0-b92f-32adf7b78927",
+    "microtopic_name": "Vijayanagara empire"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II (An Imperial Capital: Vijayanagara)",
+    "Satish Chandra, History of Medieval India",
+    "Robert Sewell, A Forgotten Empire (accounts of Paes and Nuniz)",
+    "UNESCO World Heritage List: Group of Monuments at Hampi (1986)"
+  ],
+  "one_line": "Founded in 1336 by Harihara and Bukka on the Tungabhadra, Vijayanagara had four dynasties, peaked under Krishnadevaraya (1509-29), ran on the nayankara system and was broken at Talikota in 1565.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "found",
+      "prompt": "Who founded Vijayanagara and when?",
+      "answer": "Harihara I and Bukka I of the Sangama family, in 1336.",
+      "section_key": "dyn"
+    },
+    {
+      "key": "four",
+      "prompt": "Name the four dynasties in order.",
+      "answer": "Sangama, Saluva, Tuluva and Aravidu.",
+      "section_key": "dyn"
+    },
+    {
+      "key": "amukta",
+      "prompt": "Which works did Krishnadevaraya write?",
+      "answer": "Amuktamalyada in Telugu and Jambavati Kalyanam in Sanskrit.",
+      "section_key": "kdr"
+    },
+    {
+      "key": "talikota",
+      "prompt": "When was the battle of Talikota and who led Vijayanagara?",
+      "answer": "1565; Rama Raya, regent for Sadashiva Raya, was killed by the allied Deccan sultanates.",
+      "section_key": "dyn"
+    },
+    {
+      "key": "nayaka",
+      "prompt": "What was the nayankara system?",
+      "answer": "Military chiefs (amara-nayakas) held territories from the raya, collected revenue and kept troops, horses and elephants for him.",
+      "section_key": "admin"
+    },
+    {
+      "key": "travellers",
+      "prompt": "Which travellers visited in Krishnadevaraya's reign?",
+      "answer": "The Portuguese Domingo Paes and Duarte Barbosa; Fernao Nuniz came under Achyuta Raya.",
+      "section_key": "hampi"
+    },
+    {
+      "key": "mackenzie",
+      "prompt": "Who first surveyed the ruins of Hampi?",
+      "answer": "Colin Mackenzie, in 1800.",
+      "section_key": "hampi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Vijayanagara ('city of victory') arose as Tughlaq control of the south collapsed. Tradition links the founders with the sage **Vidyaranya**. Its rulers called themselves **rayas**; contemporaries called it the Karnataka samrajyamu. It fought the **Bahmani kingdom (founded 1347)** and its five successor sultanates over the **Raichur doab** between the Krishna and Tungabhadra."
+        }
+      ]
+    },
+    {
+      "key": "dyn",
+      "title": "Four dynasties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Years",
+            "Key rulers"
+          ],
+          "rows": [
+            [
+              "Sangama",
+              "1336-1485",
+              "Harihara I, Bukka I, Deva Raya I, Deva Raya II ('Gajabetekara')"
+            ],
+            [
+              "Saluva",
+              "1485-1505",
+              "Saluva Narasimha"
+            ],
+            [
+              "Tuluva",
+              "1505-1570",
+              "Vira Narasimha, **Krishnadevaraya**, Achyuta Raya, Sadashiva Raya"
+            ],
+            [
+              "Aravidu",
+              "1570-about 1646",
+              "Tirumala; Venkata II; capitals at Penukonda and Chandragiri"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "At **Talikota (Rakshasi-Tangadi), 1565**, Ahmadnagar, Bijapur, Golconda and Bidar combined against **Rama Raya**; the city was sacked and the court moved to Penukonda."
+        }
+      ]
+    },
+    {
+      "key": "kdr",
+      "title": "Krishnadevaraya (1509-29)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conquests",
+              "text": "Took the Raichur doab from Bijapur (1520); defeated the Gajapatis of Odisha; kept good relations with the Portuguese, who supplied horses."
+            },
+            {
+              "label": "Letters",
+              "text": "**Amuktamalyada** (Telugu, on statecraft and the story of Andal); patron of the **Ashtadiggajas**, eight Telugu poets led by **Allasani Peddana** (Manucharitam); Tenali Ramakrishna wrote Panduranga Mahatmyam."
+            },
+            {
+              "label": "Building",
+              "text": "Added to the **Vitthala** and **Hazara Rama** temples; built **Nagalapuram**; raised gopurams; titled 'Andhra Bhoja'."
+            },
+            {
+              "label": "Contemporary",
+              "text": "Babur's memoirs name him the most powerful ruler of the south."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "admin",
+      "title": "Administration and economy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nayankara",
+              "text": "**Amara-nayakas** held amaram territories, paid tribute, and appeared with gifts at court; the raya could transfer them. Many became independent nayakas (Madurai, Thanjavur, Gingee) after 1565."
+            },
+            {
+              "label": "Ayagar",
+              "text": "Twelve hereditary village functionaries (headman, accountant, watchman, artisans) paid by tax-free land."
+            },
+            {
+              "label": "Divisions",
+              "text": "Mandalam or rajya, nadu, sthala, grama."
+            },
+            {
+              "label": "Revenue",
+              "text": "Land tax by quality of land, roughly one-sixth to one-third; taxes on trades, houses and marriages (the marriage tax was remitted by Krishnadevaraya)."
+            },
+            {
+              "label": "Coin and trade",
+              "text": "Gold **varaha (pagoda)**; ports such as Bhatkal, Mangalore, Pulicat; import of Arabian horses, export of textiles, rice, spices; diamonds from the Krishna valley."
+            },
+            {
+              "label": "Water",
+              "text": "The Kamalapuram tank and the Hiriya canal drew on the Tungabhadra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hampi",
+      "title": "Foreign visitors and Hampi",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Traveller",
+            "From",
+            "Reign visited"
+          ],
+          "rows": [
+            [
+              "Nicolo Conti",
+              "Italy",
+              "Deva Raya I (about 1420)"
+            ],
+            [
+              "Abdur Razzaq",
+              "Persia (envoy of Shah Rukh)",
+              "Deva Raya II (1443)"
+            ],
+            [
+              "Athanasius Nikitin",
+              "Russia",
+              "Bahmani kingdom (about 1470)"
+            ],
+            [
+              "Duarte Barbosa; Domingo Paes",
+              "Portugal",
+              "Krishnadevaraya"
+            ],
+            [
+              "Fernao Nuniz",
+              "Portugal",
+              "Achyuta Raya"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Structure",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Virupaksha temple",
+              "Shrine of the guardian deity; hall added by Krishnadevaraya"
+            ],
+            [
+              "Vitthala temple",
+              "Stone chariot; 'musical' pillars"
+            ],
+            [
+              "Hazara Rama temple",
+              "Royal chapel with Ramayana panels"
+            ],
+            [
+              "Mahanavami Dibba",
+              "Great platform for the Navaratri festival"
+            ],
+            [
+              "Lotus Mahal; elephant stables",
+              "Indo-Islamic arches and domes in the royal centre"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hallmarks: tall **raya gopurams**, **kalyana mandapas** and pillared halls with rearing-horse brackets. The **Group of Monuments at Hampi** was inscribed by UNESCO in **1986**."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Abdur Razzaq visited Vijayanagara in the reign of Krishnadevaraya. 2. Amara-nayakas were military commanders given territories by the raya. 3. The battle of Talikota was fought under the Sangama dynasty. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Abdur Razzaq came in 1443 under Deva Raya II. Wrong.",
+            "Statement 2: this is the nayankara system. Correct.",
+            "Statement 3: 1565 falls in the Tuluva period (Sadashiva Raya, with Rama Raya as regent). Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nayankara system",
+            "definition": "Vijayanagara's assignment of territory to military chiefs who kept troops for the raya."
+          },
+          "b": {
+            "term": "Ayagar system",
+            "definition": "Vijayanagara's village establishment of twelve hereditary functionaries paid by rent-free land."
+          },
+          "difference": "Nayankara is military and territorial; ayagar is village-level service.",
+          "test": "'Amaram' goes with nayakas; 'twelve functionaries' with ayagars.",
+          "common_error": "Treating the nayankara as identical with the iqta; nayakas were more autonomous."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of travellers and kings; Nuniz-Achyuta Raya and Razzaq-Deva Raya II are the usual swaps."
+            },
+            {
+              "angle": "Statement set on Krishnadevaraya: Amuktamalyada in Telugu, Ashtadiggajas, Tuluva dynasty; the trap calls the work Kannada or him a Sangama."
+            },
+            {
+              "angle": "Assertion-reason: Vijayanagara rulers valued the Portuguese because they controlled the import of war-horses."
+            },
+            {
+              "angle": "Chronological ordering of the four dynasties or of 1336, 1347, 1520 and 1565."
+            },
+            {
+              "angle": "Map or location: Hampi on the Tungabhadra (Vijayanagara district, Karnataka); the Raichur doab between Krishna and Tungabhadra; Penukonda and Chandragiri (Andhra Pradesh)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

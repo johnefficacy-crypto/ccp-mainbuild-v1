@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-buddhist-and-jain-rock-cut-architecture",
+  "title": "Buddhist and Jain rock-cut architecture: chaityas, viharas, Ajanta, Ellora and stupas",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "ae7b07ac-7a87-4183-b467-8924abb7d13f",
+    "microtopic_name": "Buddhist and Jain rock-cut architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I (Arts of the Mauryan Period; Post-Mauryan Trends; Later Mural Traditions)",
+    "UNESCO World Heritage List: Ajanta Caves (1983), Ellora Caves (1983), Buddhist Monuments at Sanchi (1989)",
+    "Percy Brown, Indian Architecture (Buddhist and Hindu Periods)",
+    "Archaeological Survey of India site notes"
+  ],
+  "one_line": "Rock-cut architecture runs from Ashoka's Barabar caves for the Ajivikas through the chaityas of Bhaja and Karle to Ajanta's painted halls and Ellora, whose 34 caves are Buddhist (1-12), Hindu (13-29) and Jain (30-34).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "barabar",
+      "prompt": "Which are the oldest rock-cut caves in India and for whom were they made?",
+      "answer": "The Barabar caves in Bihar, cut under Ashoka for the Ajivikas; Lomas Rishi has a carved arch facade.",
+      "section_key": "context"
+    },
+    {
+      "key": "chaitya",
+      "prompt": "Distinguish a chaitya from a vihara.",
+      "answer": "A chaitya is a prayer hall with a stupa at the apse end; a vihara is a monastery of cells around a hall.",
+      "section_key": "terms"
+    },
+    {
+      "key": "karle",
+      "prompt": "Which is the largest rock-cut chaitya hall?",
+      "answer": "Karle, near Lonavala in Maharashtra, of about the first century CE.",
+      "section_key": "deccan"
+    },
+    {
+      "key": "ajanta",
+      "prompt": "Which Ajanta caves are chaityas?",
+      "answer": "Caves 9, 10, 19 and 26; cave 29 is an unfinished chaitya; the rest are viharas.",
+      "section_key": "ajanta"
+    },
+    {
+      "key": "ellora",
+      "prompt": "How are the Ellora caves divided?",
+      "answer": "Caves 1-12 Buddhist, 13-29 Hindu, 30-34 Jain; cave 16 is the monolithic Kailasa temple.",
+      "section_key": "ajanta"
+    },
+    {
+      "key": "udaya",
+      "prompt": "Who patronised the Udayagiri-Khandagiri caves in Odisha?",
+      "answer": "Kharavela of Kalinga; they are Jain, and the Hathigumpha inscription is at Udayagiri.",
+      "section_key": "jain"
+    },
+    {
+      "key": "sitt",
+      "prompt": "Where are the Sittanavasal paintings and to which faith do they belong?",
+      "answer": "Pudukkottai district, Tamil Nadu; Jain cave paintings of the Pandya period.",
+      "section_key": "jain"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Monks needed rain-retreats near trade routes, and merchants and rulers earned merit by paying for them; hence caves cluster on the passes of the Western Ghats. The earliest are the **Barabar and Nagarjuni caves** near Gaya (**Ashoka** and his grandson **Dasharatha**, for the **Ajivikas**), with mirror-polished interiors. Temple architecture proper is in a separate note."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Chaitya",
+              "definition": "Apsidal prayer hall with a nave, side aisles and a rock-cut stupa; horseshoe 'chaitya window' on the facade."
+            },
+            {
+              "term": "Vihara",
+              "definition": "Monastery: a central hall with cells; later ones have a shrine with a Buddha image."
+            },
+            {
+              "term": "Stupa parts",
+              "definition": "Anda (dome), harmika (railed square on top), chhatra (umbrella), medhi (drum), vedika (railing), torana (gateway), pradakshinapatha (walkway)."
+            },
+            {
+              "term": "Hinayana phase",
+              "definition": "About second century BCE to second century CE; the Buddha shown by symbols; plain stupas."
+            },
+            {
+              "term": "Mahayana phase",
+              "definition": "Fifth century CE onward; Buddha and bodhisattva images; painted viharas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deccan",
+      "title": "Western Deccan caves",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "Location",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Bhaja",
+              "Pune district",
+              "Among the earliest chaityas; wooden ribs imitated in rock"
+            ],
+            [
+              "Karle",
+              "Near Lonavala",
+              "Largest chaitya; lion pillar"
+            ],
+            [
+              "Bedsa, Kondane, Pitalkhora",
+              "Maharashtra",
+              "Early Hinayana caves"
+            ],
+            [
+              "Nasik (Pandavleni)",
+              "Nasik",
+              "Satavahana and Kshatrapa inscriptions; Gautami Balashri's record"
+            ],
+            [
+              "Junnar",
+              "Pune district",
+              "Largest group of excavations in one area"
+            ],
+            [
+              "Kanheri",
+              "Mumbai (Sanjay Gandhi National Park)",
+              "Over a hundred caves; long occupation"
+            ],
+            [
+              "Bagh",
+              "Dhar district, Madhya Pradesh",
+              "Buddhist viharas with Ajanta-style murals"
+            ],
+            [
+              "Guntupalli",
+              "Andhra Pradesh",
+              "Early circular chaitya"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ajanta",
+      "title": "Ajanta and Ellora",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Ajanta",
+            "Ellora"
+          ],
+          "rows": [
+            [
+              "District",
+              "Chhatrapati Sambhajinagar (Aurangabad), on the Waghora gorge",
+              "Same district, on the Charanandri hills"
+            ],
+            [
+              "Caves",
+              "About 30, all Buddhist",
+              "34: Buddhist, Hindu, Jain"
+            ],
+            [
+              "Period",
+              "Second century BCE (Satavahana) and fifth century CE (Vakataka king Harishena)",
+              "Sixth to tenth century; Kalachuri, Chalukya, Rashtrakuta"
+            ],
+            [
+              "Known for",
+              "Murals: Padmapani and Vajrapani (cave 1), Jataka tales; Mahaparinirvana sculpture (cave 26)",
+              "Kailasa (cave 16, Krishna I); Vishvakarma chaitya (cave 10); Indra Sabha (cave 32)"
+            ],
+            [
+              "UNESCO",
+              "1983",
+              "1983"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Technique",
+              "text": "Ajanta murals are **tempera on dry plaster** (fresco-secco), with outlines in red ochre and mineral colours."
+            },
+            {
+              "label": "Rediscovery",
+              "text": "British officer John Smith came upon Ajanta in 1819."
+            },
+            {
+              "label": "Inscription",
+              "text": "Cave 16 records the gift of Varahadeva, minister of Harishena."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jain",
+      "title": "Jain caves and Buddhist stupas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "State",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Udayagiri-Khandagiri",
+              "Odisha",
+              "Rani Gumpha (double-storeyed), Ganesha Gumpha, Hathi Gumpha"
+            ],
+            [
+              "Ellora 30-34",
+              "Maharashtra",
+              "Chhota Kailasa, Indra Sabha, Jagannatha Sabha; Digambara images"
+            ],
+            [
+              "Badami cave 4",
+              "Karnataka",
+              "Jain cave beside three Hindu caves; early Chalukya"
+            ],
+            [
+              "Sittanavasal",
+              "Tamil Nadu",
+              "Lotus-pond mural"
+            ],
+            [
+              "Gopachal, Gwalior",
+              "Madhya Pradesh",
+              "Colossal tirthankara figures, fifteenth century"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stupa",
+            "State",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Sanchi",
+              "Madhya Pradesh",
+              "Core by Ashoka; enlarged under the Shungas; four toranas of Satavahana date; ivory-carvers of Vidisha donated"
+            ],
+            [
+              "Bharhut",
+              "Madhya Pradesh",
+              "Shunga railings with labelled Jataka panels; now in the Indian Museum, Kolkata"
+            ],
+            [
+              "Amaravati",
+              "Andhra Pradesh",
+              "White limestone slabs; Satavahana and Ikshvaku patronage"
+            ],
+            [
+              "Dhamekh",
+              "Sarnath, Uttar Pradesh",
+              "Marks the first sermon; Gupta-period form"
+            ],
+            [
+              "Piprahwa",
+              "Uttar Pradesh",
+              "Among the earliest; relic casket"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. All the caves at Ellora are Buddhist. 2. Ajanta's fifth-century caves were excavated under the Vakatakas. 3. The Barabar caves were donated to the Ajivikas. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Ellora has Buddhist, Hindu and Jain caves; 'all' is the trap. It is Ajanta that is wholly Buddhist. Wrong.",
+            "Statement 2: Harishena's reign saw the second phase. Correct.",
+            "Statement 3: Ashoka's inscriptions record the gift. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ajanta",
+            "definition": "About 30 Buddhist caves in a horseshoe gorge; famous for mural paintings; second century BCE to fifth century CE."
+          },
+          "b": {
+            "term": "Ellora",
+            "definition": "34 caves of three faiths along a hill face; famous for sculpture and the Kailasa monolith."
+          },
+          "difference": "Ajanta is Buddhist and painted; Ellora is multi-faith and sculptural.",
+          "test": "Kailasa, Rashtrakuta or Jain caves in an option mean Ellora.",
+          "common_error": "Placing the Kailasa temple at Ajanta or calling it a structural temple; it is carved top-down from one rock."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Ajanta: Buddhist only, Vakataka patronage, tempera; the trap calls the murals true fresco or adds Jain caves."
+            },
+            {
+              "angle": "Pair-matching of cave and State: Bagh-Madhya Pradesh, Sittanavasal-Tamil Nadu, Udayagiri-Odisha, Kanheri-Maharashtra, Guntupalli-Andhra Pradesh."
+            },
+            {
+              "angle": "Assertion-reason: caves concentrate in the Western Ghats because trade routes to the Konkan ports crossed the passes there."
+            },
+            {
+              "angle": "Chronological ordering of Barabar, Bhaja, Karle, Ajanta's Vakataka caves and Ellora's Kailasa."
+            },
+            {
+              "angle": "Term-meaning: harmika, vedika, torana, medhi, chaitya, vihara."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
