@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-as9-revenue-recognition",
+  "title": "AS 9: revenue recognition",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "445936e7-578a-4756-a0aa-ad240a9ef4a8",
+    "microtopic_name": "AS 9 — revenue recognition"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 9, Revenue Recognition",
+    "Companies (Accounting Standards) Rules, 2021",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "AS 9 recognises revenue from goods when significant risks and rewards pass, from services by the proportionate completion or completed service method, and from interest, royalties and dividends on time, accrual and right-to-receive bases.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define revenue under AS 9.",
+      "answer": "The gross inflow of cash, receivables or other consideration from sale of goods, rendering of services, and use of enterprise resources yielding interest, royalties and dividends.",
+      "section_key": "scope"
+    },
+    {
+      "key": "goods",
+      "prompt": "When is revenue from sale of goods recognised?",
+      "answer": "When property or significant risks and rewards have passed to the buyer, no effective control is retained and no significant uncertainty exists about the consideration.",
+      "section_key": "goods"
+    },
+    {
+      "key": "services",
+      "prompt": "Name the two methods for services.",
+      "answer": "Proportionate completion method and completed service contract method.",
+      "section_key": "services"
+    },
+    {
+      "key": "interest",
+      "prompt": "On what basis is interest recognised?",
+      "answer": "Time proportion basis.",
+      "section_key": "others"
+    },
+    {
+      "key": "royalty",
+      "prompt": "On what basis are royalties recognised?",
+      "answer": "Accrual basis in accordance with the terms of the agreement.",
+      "section_key": "others"
+    },
+    {
+      "key": "dividend",
+      "prompt": "When are dividends recognised?",
+      "answer": "When the owner's right to receive payment is established.",
+      "section_key": "others"
+    },
+    {
+      "key": "uncertain",
+      "prompt": "What if collection is significantly uncertain at the time of sale?",
+      "answer": "Revenue recognition is postponed until collection is reasonably certain.",
+      "section_key": "goods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scope",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Revenue** is the gross inflow arising in the course of **ordinary activities** from (a) sale of goods, (b) rendering of services, and (c) use by others of enterprise resources yielding **interest, royalties and dividends**. It is measured by the charges made to customers; amounts collected for others, such as GST, are not revenue."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "AS 9 does not deal with",
+            "See"
+          ],
+          "rows": [
+            [
+              "Construction contracts",
+              "AS 7"
+            ],
+            [
+              "Hire purchase and lease agreements",
+              "AS 19"
+            ],
+            [
+              "Government grants and subsidies",
+              "AS 12"
+            ],
+            [
+              "Revenue of insurance companies from insurance contracts",
+              "—"
+            ],
+            [
+              "Realised or unrealised gains on assets; exchange gains; changes in value of current assets",
+              "Other standards"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "goods",
+      "title": "Sale of goods",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Condition 1",
+              "text": "The seller has transferred the **property in the goods** to the buyer for a price, or all **significant risks and rewards of ownership** have been transferred, and the seller retains **no effective control**."
+            },
+            {
+              "label": "Condition 2",
+              "text": "**No significant uncertainty** exists regarding the amount of consideration."
+            },
+            {
+              "label": "Collectability",
+              "text": "If, at the time of sale, ultimate collection is not reasonably certain, recognition is **postponed**. If uncertainty arises **later**, a provision is made; the revenue already recorded is not reversed."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Revenue recognised"
+          ],
+          "rows": [
+            [
+              "Delivery delayed at buyer's request, buyer takes title and accepts billing",
+              "At the time of sale"
+            ],
+            [
+              "Goods sent on approval or sale or return",
+              "When the buyer accepts, or the time for rejection expires"
+            ],
+            [
+              "Consignment sales",
+              "When the consignee sells to a third party"
+            ],
+            [
+              "Cash on delivery sales",
+              "When cash is received"
+            ],
+            [
+              "Instalment sales",
+              "Sale price excluding interest at the date of sale; interest over the period"
+            ],
+            [
+              "Subject to installation and inspection",
+              "When installed and accepted, unless installation is simple"
+            ],
+            [
+              "Guaranteed sales (money-back)",
+              "At sale, with a provision for returns, if experience allows an estimate"
+            ],
+            [
+              "Sale and repurchase agreement",
+              "Not a sale: a financing arrangement"
+            ],
+            [
+              "Subscriptions for publications",
+              "Straight line over the period, or by sales value of items delivered"
+            ],
+            [
+              "Trade discounts and volume rebates",
+              "Deducted in determining revenue"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 28 March a company sends goods invoiced at ₹6,00,000 to a customer on sale-or-return, with 30 days to return. On 25 March it despatches goods of ₹4,00,000 on consignment, of which the consignee sells ₹1,50,000 by 31 March. It also sells a machine for ₹10,00,000 on 30 March, installation of which (a significant part of the contract) is done on 10 April. What revenue is recognised in the year ended 31 March?",
+          "steps": [
+            "Sale or return: the return period runs to late April and no acceptance has been received: nil.",
+            "Consignment: only goods sold by the consignee: ₹1,50,000.",
+            "Machine: installation and acceptance are after the year end: nil."
+          ],
+          "answer": "Revenue recognised is ₹1,50,000; the rest falls in the next year."
+        }
+      ]
+    },
+    {
+      "key": "services",
+      "title": "Rendering of services",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Use",
+            "Recognition"
+          ],
+          "rows": [
+            [
+              "Proportionate completion",
+              "Service consists of more than one act",
+              "In proportion to performance: by contract value, costs or acts completed"
+            ],
+            [
+              "Completed service contract",
+              "A single act, or the final act is so significant that performance is incomplete until it is done",
+              "When the service is completed or substantially completed"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Recognition"
+          ],
+          "rows": [
+            [
+              "Installation fees",
+              "When the equipment is installed and accepted"
+            ],
+            [
+              "Advertising commission",
+              "When the advertisement appears before the public"
+            ],
+            [
+              "Insurance agency commission",
+              "On the commencement or renewal date of the policy"
+            ],
+            [
+              "Tuition fees",
+              "Over the period of instruction"
+            ],
+            [
+              "Entrance and membership fees",
+              "By what the fee covers: capitalised if for membership only; over the period if it buys services"
+            ],
+            [
+              "Admission fees for events",
+              "When the event takes place"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Interest, royalties and dividends",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Revenue",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Interest",
+              "**Time proportion**, taking account of the amount outstanding and the rate"
+            ],
+            [
+              "Royalties",
+              "**Accrual**, according to the terms of the agreement"
+            ],
+            [
+              "Dividends",
+              "When the **right to receive** is established (declaration)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company holds a ₹10,00,000 deposit at 9% made on 1 January, interest payable on maturity next December, and shares on which a dividend of ₹50,000 was declared on 15 April for the year ended 31 March. What is recognised for the year ended 31 March?",
+          "steps": [
+            "Interest: 10,00,000 × 9% × 3 ÷ 12 = ₹22,500, accrued on time basis.",
+            "Dividend: declared after 31 March, so the right did not exist at year end: nil."
+          ],
+          "answer": "Interest income ₹22,500; dividend recognised next year."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Proportionate completion method",
+            "definition": "Revenue spread over performance as the service is rendered."
+          },
+          "b": {
+            "term": "Completed service contract method",
+            "definition": "Revenue recognised only when the service is finished."
+          },
+          "difference": "When performance is measured.",
+          "test": "Several acts over time: proportionate completion.",
+          "common_error": "Recognising the whole fee on signing the contract."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disclosure",
+              "text": "Circumstances in which revenue recognition has been postponed pending resolution of significant uncertainties."
+            },
+            {
+              "label": "Ind AS 115",
+              "text": "Replaces the risks-and-rewards test with a five-step model based on transfer of **control**: contract, performance obligations, transaction price, allocation, recognition."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is GST collected part of revenue?",
+              "a": "No. It is collected on behalf of the government and is a liability, not an inflow of economic benefit to the enterprise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interest is recognised on a time proportion basis."
+            },
+            {
+              "angle": "Dividends are recognised when the right to receive is established."
+            },
+            {
+              "angle": "Royalties are recognised on an accrual basis as per the agreement."
+            },
+            {
+              "angle": "Consignment sales: revenue when goods are sold by the consignee."
+            },
+            {
+              "angle": "AS 9 does not apply to construction contracts (AS 7)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-depreciation-methods-change-estimate-commencement",
+  "title": "Depreciation: methods, change in estimate, commencement",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "6d24067a-2f6d-4b56-8814-9176219d4de4",
+    "microtopic_name": "Depreciation — methods, change in estimate, commencement"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 10 (Revised 2016), Property, Plant and Equipment",
+    "Companies Act, 2013, Section 123 and Schedule II",
+    "AS 5, Net Profit or Loss for the Period, Prior Period Items and Changes in Accounting Policies",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Depreciation allocates an asset's depreciable amount over its useful life, starting when it is available for use; a change in method, useful life or residual value is a change in estimate applied prospectively.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define depreciation.",
+      "answer": "The systematic allocation of the depreciable amount of an asset over its useful life.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "amount",
+      "prompt": "What is the depreciable amount?",
+      "answer": "Cost (or revalued amount) less residual value.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "start",
+      "prompt": "When does depreciation begin?",
+      "answer": "When the asset is available for use: in the location and condition needed to operate as intended.",
+      "section_key": "commence"
+    },
+    {
+      "key": "methods",
+      "prompt": "Name three methods of depreciation.",
+      "answer": "Straight-line, diminishing balance (written down value) and units of production.",
+      "section_key": "methods"
+    },
+    {
+      "key": "change",
+      "prompt": "How is a change in depreciation method treated?",
+      "answer": "As a change in accounting estimate, applied prospectively.",
+      "section_key": "change"
+    },
+    {
+      "key": "schedule",
+      "prompt": "What does Schedule II prescribe?",
+      "answer": "Useful lives of assets; residual value is generally not more than 5% of original cost.",
+      "section_key": "law"
+    },
+    {
+      "key": "wdv",
+      "prompt": "Give the WDV rate formula.",
+      "answer": "Rate = 1 − (residual value ÷ cost)^(1/n).",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Depreciation** is the systematic allocation of the **depreciable amount** of an asset over its **useful life**. It is a measure of the wearing out, consumption or other loss of value from use, passage of time or obsolescence. It is a **non-cash charge** and a process of **allocation, not valuation**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Depreciable amount",
+              "definition": "Cost, or other amount substituted for cost, less residual value."
+            },
+            {
+              "term": "Useful life",
+              "definition": "The period over which the asset is expected to be available for use, or the number of production units expected from it."
+            },
+            {
+              "term": "Residual value",
+              "definition": "The estimated amount obtainable from disposal at the end of useful life, net of disposal costs."
+            },
+            {
+              "term": "Depletion and amortisation",
+              "definition": "The equivalent terms for wasting natural resources and for intangible assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Charge",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Straight-line (SLM)",
+              "Equal each year: depreciable amount ÷ useful life",
+              "Assets giving even service: buildings, furniture, patents"
+            ],
+            [
+              "Diminishing balance (WDV)",
+              "Fixed rate on the opening written down value; falls each year",
+              "Assets with higher repairs and lower output later: plant, vehicles"
+            ],
+            [
+              "Units of production",
+              "By output or usage",
+              "Assets whose wear depends on use: mines, machines with rated output"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Straight-line",
+          "latex": "\\text{Annual depreciation} = \\frac{\\text{Cost} - \\text{Residual value}}{\\text{Useful life}}"
+        },
+        {
+          "type": "formula",
+          "label": "WDV rate",
+          "latex": "r = 1 - \\sqrt[n]{\\frac{S}{C}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine costs ₹10,00,000, has a residual value of ₹1,00,000 and a life of 5 years. Find the depreciation for year 1 and year 2 under SLM and under WDV at 37%.",
+          "steps": [
+            "SLM: (10,00,000 − 1,00,000) ÷ 5 = ₹1,80,000 each year.",
+            "WDV year 1: 37% × 10,00,000 = ₹3,70,000; WDV = ₹6,30,000.",
+            "WDV year 2: 37% × 6,30,000 = ₹2,33,100; WDV = ₹3,96,900."
+          ],
+          "answer": "SLM ₹1,80,000 a year; WDV ₹3,70,000 then ₹2,33,100. (37% is the rate that brings ₹10 lakh to about ₹1 lakh in 5 years.)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The method chosen must reflect the **pattern in which the asset's economic benefits are consumed**. A method based on **revenue** generated is not appropriate."
+        }
+      ]
+    },
+    {
+      "key": "commence",
+      "title": "Commencement and cessation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Begins",
+              "text": "When the asset is **available for use**, even if it has not yet been put to use."
+            },
+            {
+              "label": "Continues",
+              "text": "While the asset is idle or retired from active use, unless fully depreciated; under the units of production method the charge can be nil when there is no production."
+            },
+            {
+              "label": "Ceases",
+              "text": "When the asset is derecognised (and, under Ind AS, when classified as held for sale, if earlier)."
+            },
+            {
+              "label": "Part-year",
+              "text": "Charged pro rata from the date the asset is available for use to the date of disposal."
+            },
+            {
+              "label": "Components",
+              "text": "Each significant part is depreciated over its own useful life; mandatory for companies from 1 April 2015."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine costing ₹12,00,000 (nil residual value, 10-year life, SLM) is installed and ready on 1 October but first used on 1 January. The year ends 31 March. Find the first year's depreciation.",
+          "steps": [
+            "Depreciation runs from 1 October: 6 months.",
+            "12,00,000 ÷ 10 × 6 ÷ 12."
+          ],
+          "answer": "₹60,000, not ₹30,000: the test is availability for use, not actual use."
+        }
+      ]
+    },
+    {
+      "key": "change",
+      "title": "Changes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Useful life or residual value revised",
+              "Change in **accounting estimate**: depreciate the remaining depreciable amount over the remaining revised life"
+            ],
+            [
+              "Depreciation method changed",
+              "Change in **accounting estimate** under AS 10 (Revised): applied **prospectively**"
+            ],
+            [
+              "Revaluation of the asset",
+              "Depreciation on the revalued amount over remaining life"
+            ],
+            [
+              "Addition or improvement",
+              "Depreciated over the remaining life of the asset, or its own life if separately identifiable"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under the withdrawn AS 6, a change of method was a change in accounting policy with **retrospective** recomputation. Since AS 10 was revised in 2016 it is a change in estimate, in line with Ind AS 16."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An asset costing ₹8,00,000 (nil residual value) was depreciated on SLM over 10 years. After 4 years its remaining life is reassessed as 3 years. Find the revised annual charge.",
+          "steps": [
+            "Accumulated depreciation = 80,000 × 4 = ₹3,20,000; carrying amount = ₹4,80,000.",
+            "Revised charge = 4,80,000 ÷ 3."
+          ],
+          "answer": "₹1,60,000 a year for the remaining 3 years; earlier years are not restated."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Change in accounting estimate",
+            "definition": "Revised judgement from new information; applied prospectively."
+          },
+          "b": {
+            "term": "Change in accounting policy",
+            "definition": "A different principle or basis; effect disclosed, generally retrospective."
+          },
+          "difference": "Estimates look forward; policy changes look back.",
+          "test": "Revised useful life: estimate. Cost model to revaluation model: policy.",
+          "common_error": "Restating past years for a change in useful life."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Companies Act and tax",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 123",
+              "text": "Dividend can be declared only out of profits after providing for depreciation as per Schedule II."
+            },
+            {
+              "label": "Schedule II",
+              "text": "Gives indicative **useful lives**, not rates; a different life may be used with justification disclosed. Residual value should generally not exceed **5% of original cost**. No method is prescribed."
+            },
+            {
+              "label": "Intangibles",
+              "text": "Amortised under AS 26 or Ind AS 38."
+            },
+            {
+              "label": "Income tax",
+              "text": "Depreciation is allowed on the written down value of **blocks of assets** at prescribed rates; this differs from book depreciation and gives rise to deferred tax."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is depreciation a source of funds?",
+              "a": "No. It does not bring in cash. It is added back in a cash flow statement only because it reduced profit without any cash outflow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Depreciation begins when the asset is available for use."
+            },
+            {
+              "angle": "A change in the method of depreciation is a change in accounting estimate."
+            },
+            {
+              "angle": "Under WDV, the amount of depreciation decreases every year."
+            },
+            {
+              "angle": "Schedule II of the Companies Act, 2013 prescribes useful lives."
+            },
+            {
+              "angle": "Depreciable amount = cost − residual value."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

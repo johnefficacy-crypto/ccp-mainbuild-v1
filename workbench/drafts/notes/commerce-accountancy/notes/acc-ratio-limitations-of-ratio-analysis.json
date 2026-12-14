@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-limitations-of-ratio-analysis",
+  "title": "Limitations of ratio analysis",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "5f979c8c-4b12-44e5-b646-93c099d53423",
+    "microtopic_name": "Limitations of ratio analysis"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)"
+  ],
+  "one_line": "Ratios are only as good as the accounts behind them: they are historical, affected by accounting policies, price changes and window dressing, lack universal standards, and show symptoms without naming causes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "historic",
+      "prompt": "Why are ratios called historical?",
+      "answer": "They are computed from past financial statements and may not reflect current or future conditions.",
+      "section_key": "limits"
+    },
+    {
+      "key": "policies",
+      "prompt": "How do accounting policies limit comparison?",
+      "answer": "Different methods of depreciation, stock valuation and recognition make ratios of two firms non-comparable.",
+      "section_key": "limits"
+    },
+    {
+      "key": "price",
+      "prompt": "How do price-level changes affect ratios?",
+      "answer": "Assets bought at different times are at different price levels, distorting turnover and return ratios.",
+      "section_key": "limits"
+    },
+    {
+      "key": "window",
+      "prompt": "What is window dressing?",
+      "answer": "Manipulating year-end figures to show a better position than the true one.",
+      "section_key": "limits"
+    },
+    {
+      "key": "standard",
+      "prompt": "Why is there no ideal ratio?",
+      "answer": "Norms vary with industry, size, age and business model.",
+      "section_key": "limits"
+    },
+    {
+      "key": "qual",
+      "prompt": "Which factors do ratios ignore?",
+      "answer": "Qualitative factors: management quality, employee skill, brand, customer loyalty.",
+      "section_key": "limits"
+    },
+    {
+      "key": "single",
+      "prompt": "Why should a single ratio not be read alone?",
+      "answer": "A ratio has meaning only in comparison: with the past, with peers and with related ratios.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "limits",
+      "title": "The limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Limitation",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Dependence on the accounts",
+              "Errors, estimates and bias in the financial statements pass straight into the ratios"
+            ],
+            [
+              "Historical",
+              "Based on past data; a poor guide if conditions have changed"
+            ],
+            [
+              "Different accounting policies",
+              "Depreciation method, inventory formula, revenue recognition and AS versus Ind AS differ between firms"
+            ],
+            [
+              "Price-level changes",
+              "Historical cost understates old assets; a firm with old plant shows higher ROCE and asset turnover"
+            ],
+            [
+              "Window dressing",
+              "Year-end manipulation: delaying purchases, pressing collections, short-term borrowing repaid just after"
+            ],
+            [
+              "No standard norms",
+              "2 : 1 or 1 : 1 are rules of thumb; what is healthy for a retailer is unhealthy for a shipbuilder"
+            ],
+            [
+              "Quantitative only",
+              "Ignores management quality, labour relations, reputation, technology"
+            ],
+            [
+              "Point-in-time figures",
+              "Balance sheet figures on one day may not represent the year, especially in seasonal businesses"
+            ],
+            [
+              "Different definitions",
+              "'Debt', 'capital employed' and 'profit' are defined differently by different analysts"
+            ],
+            [
+              "Symptoms, not causes",
+              "A ratio shows that something changed, not why"
+            ],
+            [
+              "Diversified firms",
+              "Company-wide ratios average out very different businesses"
+            ],
+            [
+              "Different year-ends and sizes",
+              "Comparisons across firms may not be like with like"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Illustrations",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Two firms each earn EBIT of ₹20 lakh with identical plants. Firm A bought its plant 12 years ago for ₹60 lakh (net book value ₹15 lakh); Firm B bought last year for ₹150 lakh (net book value ₹140 lakh). Each has working capital of ₹25 lakh and no other assets. Compare ROCE.",
+          "steps": [
+            "A: capital employed = 15 + 25 = ₹40 lakh; ROCE = 50%.",
+            "B: capital employed = 140 + 25 = ₹165 lakh; ROCE = 12.1%."
+          ],
+          "answer": "A appears four times as profitable, purely because its assets are carried at old costs. The ratios do not show that A must soon replace its plant at today's prices."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 30 March a firm has current assets of ₹9,00,000 and current liabilities of ₹6,00,000. On 31 March it pays creditors of ₹3,00,000 from its bank balance, and re-borrows on 2 April. What is the reported current ratio?",
+          "steps": [
+            "Before: 9,00,000 ÷ 6,00,000 = 1.5 : 1.",
+            "After: 6,00,000 ÷ 3,00,000 = 2 : 1."
+          ],
+          "answer": "The balance sheet shows 2 : 1; the usual position is 1.5 : 1. This is window dressing."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Firm X values stock on FIFO and Firm Y on weighted average during rising prices. Both have the same physical stock and sales. How do their ratios differ?",
+          "steps": [
+            "X's closing stock is higher, so its cost of goods sold is lower and profit higher.",
+            "X shows a higher current ratio, higher gross profit ratio and lower inventory turnover."
+          ],
+          "answer": "The differences arise from accounting policy, not from performance."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Using ratios sensibly",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of comparison",
+            "What it shows"
+          ],
+          "rows": [
+            [
+              "Time series (trend) analysis",
+              "The same firm over several years: is it improving?"
+            ],
+            [
+              "Cross-sectional analysis",
+              "Against competitors or industry averages at the same date"
+            ],
+            [
+              "Against budget or norm",
+              "Against management's own targets or a lender's covenants"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Read ratios **in groups**: liquidity with activity, leverage with coverage, margin with turnover."
+            },
+            {
+              "text": "Adjust for **different accounting policies** before comparing firms."
+            },
+            {
+              "text": "Use **averages** of opening and closing balances, or monthly data for seasonal firms."
+            },
+            {
+              "text": "Read the **notes to accounts**, contingent liabilities and the auditor's report."
+            },
+            {
+              "text": "Combine with **cash flow analysis**, common-size statements and qualitative assessment."
+            },
+            {
+              "text": "Treat a ratio as a **question to investigate**, not an answer."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trend analysis",
+            "definition": "Compares one firm's ratios across periods."
+          },
+          "b": {
+            "term": "Cross-sectional analysis",
+            "definition": "Compares different firms' ratios at one time."
+          },
+          "difference": "Over time versus across firms.",
+          "test": "Both are needed for a sound view.",
+          "common_error": "Judging a single year's ratio in isolation."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Other points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Negative figures",
+              "text": "Ratios lose meaning when the denominator is negative or near zero: ROE with negative net worth."
+            },
+            {
+              "label": "Off-balance-sheet items",
+              "text": "Guarantees and commitments do not enter the usual ratios."
+            },
+            {
+              "label": "Creative accounting",
+              "text": "Capitalising expenses, early revenue recognition and one-off gains inflate profitability ratios."
+            },
+            {
+              "label": "Inflation-adjusted statements",
+              "text": "Current cost accounts would remove the price-level distortion but are rarely prepared."
+            },
+            {
+              "label": "Schedule III",
+              "text": "Companies must disclose eleven ratios and explain changes of more than 25% from the previous year, which helps users but does not remove these limits."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Advantages of ratio analysis",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Simplifies",
+              "Condenses large statements into a few indicators"
+            ],
+            [
+              "Comparison",
+              "Between years, firms and industry norms"
+            ],
+            [
+              "Diagnosis",
+              "Points to strengths and weaknesses"
+            ],
+            [
+              "Planning and control",
+              "Basis for targets, budgets and covenants"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If ratios have so many limits, why are they used so widely?",
+              "a": "Because nothing else summarises financial statements as compactly. Used with care, in comparison and alongside other information, they direct attention to what needs investigating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ratio analysis ignores qualitative factors."
+            },
+            {
+              "angle": "Ratios are affected by window dressing."
+            },
+            {
+              "angle": "Ratios based on historical cost ignore price-level changes."
+            },
+            {
+              "angle": "Differences in accounting policies make inter-firm comparison difficult."
+            },
+            {
+              "angle": "A single ratio in isolation conveys little meaning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

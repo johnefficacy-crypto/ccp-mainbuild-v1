@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-as11-foreign-exchange-fcmitda-non-integral",
+  "title": "AS 11: foreign exchange, FCMITDA, non-integral operations",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "893c3058-a22f-46b8-818b-768a6d7bdeb5",
+    "microtopic_name": "AS 11 — foreign exchange, FCMITDA, non-integrated operations"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 11 (Revised 2003), The Effects of Changes in Foreign Exchange Rates, including paragraphs 46 and 46A",
+    "Companies (Accounting Standards) Rules, 2021",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "AS 11 records foreign currency transactions at the transaction-date rate and retranslates monetary items at the closing rate; paragraphs 46 and 46A let long-term item differences be capitalised or deferred in FCMITDA.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "initial",
+      "prompt": "At what rate is a foreign currency transaction first recorded?",
+      "answer": "The exchange rate on the date of the transaction.",
+      "section_key": "transactions"
+    },
+    {
+      "key": "monetary",
+      "prompt": "At what rate are monetary items reported at the balance sheet date?",
+      "answer": "The closing rate.",
+      "section_key": "transactions"
+    },
+    {
+      "key": "nonmon",
+      "prompt": "At what rate are non-monetary items carried at historical cost reported?",
+      "answer": "The rate on the date of the transaction.",
+      "section_key": "transactions"
+    },
+    {
+      "key": "diff",
+      "prompt": "Where do exchange differences on monetary items normally go?",
+      "answer": "To the statement of profit and loss.",
+      "section_key": "transactions"
+    },
+    {
+      "key": "fcmitda",
+      "prompt": "What is FCMITDA?",
+      "answer": "Foreign Currency Monetary Item Translation Difference Account: accumulates exchange differences on long-term monetary items for amortisation over their remaining life.",
+      "section_key": "para46"
+    },
+    {
+      "key": "nonintegral",
+      "prompt": "How are exchange differences of a non-integral foreign operation treated?",
+      "answer": "Accumulated in a foreign currency translation reserve until disposal of the net investment.",
+      "section_key": "operations"
+    },
+    {
+      "key": "integral",
+      "prompt": "How is an integral foreign operation translated?",
+      "answer": "As if its transactions were those of the reporting enterprise itself.",
+      "section_key": "operations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "transactions",
+      "title": "Foreign currency transactions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Item",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "Initial recognition",
+              "All transactions",
+              "Rate on the transaction date (an average for a period may be used if rates do not fluctuate significantly)"
+            ],
+            [
+              "Balance sheet date",
+              "Monetary items: cash, receivables, payables, loans",
+              "**Closing rate**"
+            ],
+            [
+              "Balance sheet date",
+              "Non-monetary items at historical cost: PPE, inventory, equity investments",
+              "Rate on the **transaction date**"
+            ],
+            [
+              "Balance sheet date",
+              "Non-monetary items at fair value",
+              "Rate when the value was determined"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Exchange differences** on settlement or on reporting monetary items at rates different from those initially recorded are recognised as **income or expense** in the period, subject to paragraphs 46 and 46A."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 February goods are imported for US$10,000 when US$1 = ₹84. The year ends 31 March, when the rate is ₹86. Payment is made on 30 April at ₹85. Show the treatment.",
+          "steps": [
+            "1 February: purchases and creditor recorded at 10,000 × 84 = ₹8,40,000.",
+            "31 March: creditor restated at 86 = ₹8,60,000; exchange loss ₹20,000 to profit and loss. Inventory stays at ₹8,40,000.",
+            "30 April: paid ₹8,50,000; exchange gain ₹10,000 in the next year."
+          ],
+          "answer": "Loss of ₹20,000 this year and gain of ₹10,000 next year; the cost of the goods is unaffected."
+        }
+      ]
+    },
+    {
+      "key": "para46",
+      "title": "Paragraphs 46 and 46A: long-term monetary items",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As a relaxation, an enterprise may choose **not** to charge exchange differences on **long-term foreign currency monetary items** (original term of 12 months or more) to profit and loss. Paragraph 46 covered periods up to 31 March 2020; **paragraph 46A**, for periods from 1 April 2011, has no end date. The option is irrevocable and applies to all such items."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "The long-term item relates to",
+            "Treatment of exchange difference"
+          ],
+          "rows": [
+            [
+              "Acquisition of a depreciable capital asset",
+              "Added to or deducted from the **cost of the asset** and depreciated over its balance life"
+            ],
+            [
+              "Other cases",
+              "Accumulated in the **Foreign Currency Monetary Item Translation Difference Account (FCMITDA)** and amortised over the balance period of the item"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 April a company borrows US$1,00,000 for 5 years at ₹80 to finance working capital. At 31 March the rate is ₹84. It has opted for paragraph 46A. Show the treatment for year 1.",
+          "steps": [
+            "Exchange loss = 1,00,000 × 4 = ₹4,00,000.",
+            "Not a depreciable asset: debit FCMITDA ₹4,00,000.",
+            "Amortise over the loan's balance period, including the current year: 4,00,000 ÷ 5 = ₹80,000 to profit and loss.",
+            "FCMITDA balance carried forward = ₹3,20,000."
+          ],
+          "answer": "₹80,000 is expensed; ₹3,20,000 stays in FCMITDA, shown under reserves and surplus as a debit balance."
+        },
+        {
+          "type": "paragraph",
+          "text": "Had the loan financed a machine, the ₹4,00,000 would be added to the machine's cost. **Ind AS 21** has no such option, but Ind AS 101 lets a first-time adopter continue the policy for long-term items recognised before the transition date."
+        }
+      ]
+    },
+    {
+      "key": "operations",
+      "title": "Foreign operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Integral foreign operation",
+            "Non-integral foreign operation"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Carries on business as an extension of the reporting enterprise",
+              "Operates with significant independence; accumulates cash locally"
+            ],
+            [
+              "Example",
+              "A selling branch remitting proceeds to head office",
+              "A foreign subsidiary with local financing and sales"
+            ],
+            [
+              "Monetary items",
+              "Closing rate",
+              "Closing rate"
+            ],
+            [
+              "Non-monetary items",
+              "Historical rate",
+              "Closing rate"
+            ],
+            [
+              "Income and expenses",
+              "Rate on transaction date (average)",
+              "Rate on transaction date (average)"
+            ],
+            [
+              "Exchange differences",
+              "Profit and loss",
+              "**Foreign currency translation reserve**, until disposal of the net investment"
+            ],
+            [
+              "Method",
+              "As if the reporting enterprise's own transactions",
+              "All assets and liabilities at the closing rate"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indicators of non-integral",
+              "text": "Autonomy; transactions with the parent are a small part of activity; financed from own operations or local borrowing; costs and sales mainly in local currency."
+            },
+            {
+              "label": "On disposal",
+              "text": "The cumulative reserve is recognised as income or expense along with the gain or loss on disposal."
+            },
+            {
+              "label": "Reclassification",
+              "text": "A change in classification is applied prospectively."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Integral foreign operation",
+            "definition": "An extension of the parent; exchange differences go to profit and loss."
+          },
+          "b": {
+            "term": "Non-integral foreign operation",
+            "definition": "A largely independent unit; exchange differences go to a translation reserve."
+          },
+          "difference": "Degree of independence from the reporting enterprise.",
+          "test": "Does the unit mainly remit to and depend on the parent? Then integral.",
+          "common_error": "Translating a non-integral operation's fixed assets at historical rates."
+        }
+      ]
+    },
+    {
+      "key": "forward",
+      "title": "Forward contracts and disclosure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forward exchange contract",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Not for trading or speculation (hedging)",
+              "Premium or discount at inception amortised over the life of the contract; exchange differences recognised in the period of the rate change"
+            ],
+            [
+              "For trading or speculation",
+              "Marked to market; gain or loss recognised; premium or discount not separately recognised"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disclose",
+              "text": "Exchange differences included in profit or loss; net exchange differences accumulated in the translation reserve, with a reconciliation."
+            },
+            {
+              "label": "Scope exclusion",
+              "text": "Exchange differences regarded as an adjustment to interest costs are dealt with under AS 16."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is stock bought in foreign currency restated at the closing rate?",
+              "a": "No. Inventory is a non-monetary item carried at historical cost, so it stays at the transaction-date rate. Only the unpaid creditor is restated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Monetary items are translated at the closing rate."
+            },
+            {
+              "angle": "Non-monetary items at historical cost use the transaction-date rate."
+            },
+            {
+              "angle": "FCMITDA is amortised over the balance period of the long-term monetary item."
+            },
+            {
+              "angle": "Exchange differences on a non-integral foreign operation go to foreign currency translation reserve."
+            },
+            {
+              "angle": "Under paragraph 46A, differences on loans for depreciable assets are adjusted in the asset's cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-leverage-debt-equity-capital-gearing",
+  "title": "Leverage ratios: debt-equity and capital gearing",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "bdc504eb-8d08-466c-954c-f8705705f53c",
+    "microtopic_name": "Leverage ratios — debt-equity and capital gearing"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "Companies Act, 2013, Schedule III (ratio disclosures, effective 1 April 2021)"
+  ],
+  "one_line": "Leverage ratios show how far a firm is financed by borrowed and fixed-charge funds: debt-equity compares long-term debt with shareholders' funds, and capital gearing compares fixed-charge capital with equity shareholders' funds.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "de",
+      "prompt": "Give the debt-equity ratio formula.",
+      "answer": "Long-term debt (or total debt) ÷ shareholders' funds.",
+      "section_key": "de"
+    },
+    {
+      "key": "norm",
+      "prompt": "What is the conventional debt-equity norm?",
+      "answer": "2 : 1; lower is safer.",
+      "section_key": "de"
+    },
+    {
+      "key": "gearing",
+      "prompt": "Give the capital gearing ratio formula.",
+      "answer": "(Preference share capital + debentures + long-term loans) ÷ equity shareholders' funds.",
+      "section_key": "gearing"
+    },
+    {
+      "key": "high",
+      "prompt": "When is a company highly geared?",
+      "answer": "When fixed-interest and fixed-dividend capital exceeds equity shareholders' funds.",
+      "section_key": "gearing"
+    },
+    {
+      "key": "prop",
+      "prompt": "Give the proprietary ratio formula.",
+      "answer": "Shareholders' funds ÷ total assets.",
+      "section_key": "others"
+    },
+    {
+      "key": "trading",
+      "prompt": "What is trading on equity?",
+      "answer": "Using fixed-cost funds to raise the return to equity shareholders: financial leverage.",
+      "section_key": "gearing"
+    },
+    {
+      "key": "dta",
+      "prompt": "Give the debt to total assets (or total capital) ratio.",
+      "answer": "Total debt ÷ total assets; or long-term debt ÷ (long-term debt + shareholders' funds).",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "de",
+      "title": "Debt-equity ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Debt-equity ratio",
+          "latex": "\\frac{\\text{Long-term debt}}{\\text{Shareholders' funds}}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Debt",
+              "definition": "Debentures, term loans, bonds and other long-term borrowings; some definitions use **total outside liabilities**, including current liabilities. Schedule III uses total debt ÷ shareholders' equity."
+            },
+            {
+              "term": "Shareholders' funds (net worth)",
+              "definition": "Equity share capital + preference share capital + reserves and surplus − accumulated losses and fictitious assets."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It measures **long-term solvency** and the **margin of safety for lenders**. The conventional norm is **2 : 1** (debt up to twice equity); lenders prefer a lower figure. A high ratio means more **financial risk**: interest must be paid whatever the profit."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Equity share capital ₹10,00,000; 10% preference share capital ₹2,00,000; reserves ₹4,00,000; 12% debentures ₹6,00,000; term loan ₹2,00,000; current liabilities ₹3,00,000. Compute the debt-equity ratio.",
+          "steps": [
+            "Long-term debt = 6,00,000 + 2,00,000 = ₹8,00,000.",
+            "Shareholders' funds = 10,00,000 + 2,00,000 + 4,00,000 = ₹16,00,000."
+          ],
+          "answer": "Debt-equity ratio = 8,00,000 ÷ 16,00,000 = 0.5 : 1. On a total liabilities basis it is 11,00,000 ÷ 16,00,000 = 0.69 : 1."
+        }
+      ]
+    },
+    {
+      "key": "gearing",
+      "title": "Capital gearing ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Capital gearing ratio",
+          "latex": "\\frac{\\text{Preference share capital} + \\text{Debentures} + \\text{Long-term loans}}{\\text{Equity share capital} + \\text{Reserves and surplus} - \\text{Losses}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gearing compares funds bearing a **fixed charge** (interest or preference dividend) with funds bearing a **variable return** (equity). Preference capital counts with debt here because its dividend is fixed."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "Meaning",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Highly geared",
+              "Fixed-charge capital exceeds equity funds",
+              "Equity returns magnified in good years and depressed in bad years; higher risk"
+            ],
+            [
+              "Low geared",
+              "Equity funds exceed fixed-charge capital",
+              "Stable returns; lower risk; less benefit from leverage"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the same figures, compute capital gearing. If the company earns 18% on total long-term funds of ₹24,00,000 before interest and tax, and tax is 25%, what is the return on equity shareholders' funds?",
+          "steps": [
+            "Fixed-charge capital = 2,00,000 + 6,00,000 + 2,00,000 = ₹10,00,000.",
+            "Equity funds = 10,00,000 + 4,00,000 = ₹14,00,000. Gearing = 0.71 : 1 (low geared).",
+            "EBIT = 18% × 24,00,000 = ₹4,32,000; interest = 72,000 + 24,000 (term loan at 12%) = ₹96,000.",
+            "Profit before tax = ₹3,36,000; after tax = ₹2,52,000; less preference dividend 20,000 = ₹2,32,000.",
+            "Return on equity funds = 2,32,000 ÷ 14,00,000."
+          ],
+          "answer": "Gearing 0.71 : 1; return to equity 16.6% after tax, against 13.5% after tax earned on total funds: leverage has worked in the owners' favour."
+        },
+        {
+          "type": "paragraph",
+          "text": "This gain is **trading on equity**. It works only while the return on capital employed exceeds the after-tax cost of the fixed-charge funds."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other solvency ratios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Formula",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "Proprietary (equity) ratio",
+              "Shareholders' funds ÷ total assets",
+              "Share of assets financed by owners; higher is safer"
+            ],
+            [
+              "Debt to total capital",
+              "Long-term debt ÷ (long-term debt + shareholders' funds)",
+              "Share of capital employed that is borrowed"
+            ],
+            [
+              "Debt to total assets",
+              "Total debt ÷ total assets",
+              "Share of assets financed by debt"
+            ],
+            [
+              "Solvency ratio",
+              "Total outside liabilities ÷ total assets",
+              "Complement of the proprietary ratio"
+            ],
+            [
+              "Fixed assets to net worth",
+              "Net fixed assets ÷ shareholders' funds",
+              "Below 1 means owners fund all fixed assets"
+            ],
+            [
+              "Fixed assets ratio",
+              "Net fixed assets ÷ long-term funds",
+              "Should not exceed 1"
+            ],
+            [
+              "Financial leverage (equity multiplier)",
+              "Total assets ÷ shareholders' funds",
+              "Used in DuPont analysis"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Debt-equity ratio",
+            "definition": "Outsiders' long-term funds against all shareholders' funds."
+          },
+          "b": {
+            "term": "Capital gearing ratio",
+            "definition": "Fixed-charge funds, including preference capital, against equity shareholders' funds only."
+          },
+          "difference": "Preference capital sits with equity in one and with debt in the other.",
+          "test": "Gearing asks who bears variable returns.",
+          "common_error": "Putting preference shares in the denominator of capital gearing."
+        }
+      ]
+    },
+    {
+      "key": "interpret",
+      "title": "Interpretation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lenders",
+              "text": "Prefer a low debt-equity ratio: a larger cushion of owners' funds."
+            },
+            {
+              "label": "Owners",
+              "text": "Gain from debt while returns exceed its cost, and keep control without issuing shares; but risk rises."
+            },
+            {
+              "label": "Tax shield",
+              "text": "Interest is tax-deductible, which lowers the effective cost of debt."
+            },
+            {
+              "label": "Industry",
+              "text": "Utilities and infrastructure carry high debt against stable cash flows; technology firms carry little."
+            },
+            {
+              "label": "Regulation",
+              "text": "A buy-back requires post buy-back debt-equity of not more than 2 : 1; banks and NBFCs are judged on capital adequacy instead."
+            },
+            {
+              "label": "Read with coverage",
+              "text": "A high ratio is tolerable if interest coverage is strong."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a low debt-equity ratio always mean a well-run company?",
+              "a": "It means low financial risk. It may also mean the firm is not using cheap debt to improve returns to its shareholders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Debt-equity ratio = long-term debt ÷ shareholders' funds."
+            },
+            {
+              "angle": "Capital gearing: fixed-charge capital ÷ equity shareholders' funds."
+            },
+            {
+              "angle": "Proprietary ratio = shareholders' funds ÷ total assets."
+            },
+            {
+              "angle": "A highly geared company has a high proportion of fixed-charge capital."
+            },
+            {
+              "angle": "Debt-equity ratio is a long-term solvency ratio."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

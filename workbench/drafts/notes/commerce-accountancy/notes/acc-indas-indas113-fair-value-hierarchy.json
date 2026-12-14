@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas113-fair-value-hierarchy",
+  "title": "Ind AS 113: fair value hierarchy",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "93669c53-13c1-40d0-8b2b-51b9d67f2b06",
+    "microtopic_name": "Ind AS 113 — fair value hierarchy"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 113, Fair Value Measurement",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "Ind AS 113 defines fair value as an exit price in an orderly transaction between market participants and ranks valuation inputs in three levels: quoted prices, other observable inputs and unobservable inputs.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define fair value.",
+      "answer": "The price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date.",
+      "section_key": "definition"
+    },
+    {
+      "key": "level1",
+      "prompt": "What are Level 1 inputs?",
+      "answer": "Quoted (unadjusted) prices in active markets for identical assets or liabilities.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "level2",
+      "prompt": "What are Level 2 inputs?",
+      "answer": "Inputs other than Level 1 quoted prices that are observable, directly or indirectly.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "level3",
+      "prompt": "What are Level 3 inputs?",
+      "answer": "Unobservable inputs, using the entity's own assumptions about what market participants would use.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "market",
+      "prompt": "In which market is the transaction assumed to take place?",
+      "answer": "The principal market; in its absence, the most advantageous market.",
+      "section_key": "definition"
+    },
+    {
+      "key": "techniques",
+      "prompt": "Name the three valuation approaches.",
+      "answer": "Market approach, income approach and cost approach.",
+      "section_key": "techniques"
+    },
+    {
+      "key": "hbu",
+      "prompt": "What applies to non-financial assets?",
+      "answer": "Highest and best use: physically possible, legally permissible and financially feasible.",
+      "section_key": "definition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Fair value** is 'the price that would be received to **sell an asset** or paid to **transfer a liability** in an **orderly transaction** between **market participants** at the **measurement date**'. It is an **exit price** and a **market-based**, not entity-specific, measurement."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Orderly transaction",
+              "text": "Not a forced or distress sale."
+            },
+            {
+              "label": "Market participants",
+              "text": "Independent, knowledgeable, able and willing buyers and sellers."
+            },
+            {
+              "label": "Principal market",
+              "text": "The market with the greatest volume and level of activity for the item; if none, the **most advantageous market**."
+            },
+            {
+              "label": "Transaction costs",
+              "text": "**Not** deducted from fair value; they are used only to identify the most advantageous market. **Transport costs** to the market are deducted where location is a characteristic of the asset."
+            },
+            {
+              "label": "Highest and best use",
+              "text": "For **non-financial assets**: the use that is physically possible, legally permissible and financially feasible, even if the entity uses the asset differently."
+            },
+            {
+              "label": "Liabilities",
+              "text": "Fair value reflects **non-performance risk**, including the entity's own credit risk."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ind AS 113 says **how** to measure fair value. **When** to use it is decided by other standards. It does not apply to share-based payments (Ind AS 102), leases (Ind AS 116), net realisable value (Ind AS 2) or value in use (Ind AS 36)."
+        }
+      ]
+    },
+    {
+      "key": "hierarchy",
+      "title": "The three levels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Inputs",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Level 1",
+              "Quoted prices (unadjusted) in **active markets** for **identical** assets or liabilities that the entity can access",
+              "Listed equity shares, exchange-traded futures, government securities quoted on an active market"
+            ],
+            [
+              "Level 2",
+              "Inputs other than Level 1 quoted prices that are **observable**, directly or indirectly",
+              "Quoted prices for similar items; prices in inactive markets; interest rates, yield curves, credit spreads, implied volatility"
+            ],
+            [
+              "Level 3",
+              "**Unobservable** inputs",
+              "Discounted cash flow forecasts for unlisted shares; assumptions for a private company's growth"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Priority",
+              "text": "Highest priority to Level 1; lowest to Level 3. Maximise observable inputs and minimise unobservable ones."
+            },
+            {
+              "label": "Categorising a measurement",
+              "text": "The whole measurement falls in the level of the **lowest-level input that is significant** to it."
+            },
+            {
+              "label": "Level 1 without adjustment",
+              "text": "A quoted price in an active market is used unadjusted; no blockage discount for a large holding."
+            },
+            {
+              "label": "Inputs, not techniques",
+              "text": "The hierarchy ranks the inputs; the same technique can fall in different levels."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) 1,000 shares of a company listed on NSE; (b) an interest rate swap valued from observable swap curves; (c) unlisted shares valued by discounted cash flow using management's forecasts; (d) a building valued from prices per square foot of comparable properties, with a significant adjustment for condition based on the valuer's judgement.",
+          "steps": [
+            "(a) Quoted price in an active market for the identical asset: Level 1.",
+            "(b) Observable market inputs but no quoted price for the swap itself: Level 2.",
+            "(c) Unobservable forecasts: Level 3.",
+            "(d) Observable prices, but a significant unobservable adjustment: Level 3."
+          ],
+          "answer": "(a) Level 1; (b) Level 2; (c) Level 3; (d) Level 3, because the significant adjustment is unobservable."
+        }
+      ]
+    },
+    {
+      "key": "techniques",
+      "title": "Valuation techniques",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Basis",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Market approach",
+              "Prices from market transactions in identical or comparable items",
+              "Market multiples, matrix pricing"
+            ],
+            [
+              "Income approach",
+              "Future amounts converted to a single present value",
+              "Discounted cash flow, option pricing models (Black–Scholes, binomial)"
+            ],
+            [
+              "Cost approach",
+              "Amount needed to replace the service capacity of the asset",
+              "Current replacement cost, adjusted for obsolescence"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Consistency",
+              "text": "Techniques are applied consistently; a change is a change in accounting estimate."
+            },
+            {
+              "label": "Calibration",
+              "text": "If the transaction price is fair value at initial recognition and Level 3 inputs are used later, the technique is calibrated to that price."
+            },
+            {
+              "label": "Bid and ask",
+              "text": "Use the price within the bid-ask spread most representative of fair value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disclosure",
+      "title": "Disclosure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "By level",
+              "text": "Fair value measurements at the reporting date by level of the hierarchy."
+            },
+            {
+              "label": "Transfers",
+              "text": "Transfers between levels and the reasons."
+            },
+            {
+              "label": "Level 3",
+              "text": "More disclosure: techniques and inputs, a reconciliation of opening and closing balances, unrealised gains or losses, the valuation process, and sensitivity to changes in unobservable inputs."
+            },
+            {
+              "label": "Recurring and non-recurring",
+              "text": "Both are disclosed, for example assets held for sale measured at fair value less costs to sell."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fair value",
+            "definition": "Market-based exit price; the same for any holder."
+          },
+          "b": {
+            "term": "Value in use",
+            "definition": "Entity-specific present value of cash flows from using the asset."
+          },
+          "difference": "Market view versus the entity's own view.",
+          "test": "Fair value ignores the entity's intentions.",
+          "common_error": "Deducting transaction costs to arrive at fair value."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Level 3 fair value unreliable?",
+              "a": "Not necessarily, but it rests on assumptions that cannot be checked against the market. That is why the standard demands the most disclosure for Level 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fair value is an exit price."
+            },
+            {
+              "angle": "Level 1: quoted prices in active markets for identical assets."
+            },
+            {
+              "angle": "Level 3: unobservable inputs."
+            },
+            {
+              "angle": "Highest and best use applies to non-financial assets."
+            },
+            {
+              "angle": "The measurement is classified by the lowest-level significant input."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

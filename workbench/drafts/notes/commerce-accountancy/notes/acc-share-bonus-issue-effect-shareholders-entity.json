@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-bonus-issue-effect-shareholders-entity",
+  "title": "Bonus issue: effect on shareholders and entity",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "0e0ec77a-1cc5-439c-9901-332a7879934c",
+    "microtopic_name": "Bonus issue — effect on shareholders and entity"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Section 63",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Chapter XI",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "A bonus issue converts reserves into share capital, giving existing shareholders free shares in proportion to holdings; net worth and each holder's stake are unchanged, while per-share figures fall.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What is a bonus issue?",
+      "answer": "An issue of fully paid shares to existing members without payment, by capitalising reserves.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "sources",
+      "prompt": "Out of which sources may bonus shares be issued?",
+      "answer": "Free reserves, securities premium account and capital redemption reserve account.",
+      "section_key": "law"
+    },
+    {
+      "key": "not",
+      "prompt": "Which reserve cannot be used?",
+      "answer": "Reserves created by revaluation of assets.",
+      "section_key": "law"
+    },
+    {
+      "key": "networth",
+      "prompt": "What is the effect on net worth?",
+      "answer": "None. Reserves fall and share capital rises by the same amount.",
+      "section_key": "entity"
+    },
+    {
+      "key": "eps",
+      "prompt": "What is the effect on EPS and market price?",
+      "answer": "Both fall in proportion, since the same earnings and value are spread over more shares.",
+      "section_key": "shareholders"
+    },
+    {
+      "key": "dividend",
+      "prompt": "Can bonus shares be issued in lieu of dividend?",
+      "answer": "No.",
+      "section_key": "law"
+    },
+    {
+      "key": "section",
+      "prompt": "Which section governs bonus shares?",
+      "answer": "Section 63 of the Companies Act, 2013.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **bonus issue** (capitalisation issue, scrip issue) is the allotment of **fully paid shares free of cost** to existing equity shareholders in proportion to their holdings, by **converting reserves into share capital**. A '1 : 2 bonus' means one new share for every two held. No cash comes in; it is a **book entry**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why companies do it",
+              "text": "To bring issued capital in line with the capital actually employed; to bring down a high share price and improve liquidity; to signal confidence; to reward shareholders without paying cash."
+            },
+            {
+              "label": "Partly paid shares",
+              "text": "Reserves may also be used to make existing partly paid shares fully paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Section 63: sources and conditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "May be issued out of",
+            "May not be issued out of"
+          ],
+          "rows": [
+            [
+              "Free reserves",
+              "Reserves created by **revaluation of assets**"
+            ],
+            [
+              "Securities premium account",
+              "—"
+            ],
+            [
+              "Capital redemption reserve account",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Articles",
+              "Must authorise the issue"
+            ],
+            [
+              "Approval",
+              "Recommended by the Board and authorised in general meeting"
+            ],
+            [
+              "Defaults",
+              "No default in payment of interest or principal on fixed deposits or debt securities"
+            ],
+            [
+              "Employees",
+              "No default in statutory dues of employees: provident fund, gratuity, bonus"
+            ],
+            [
+              "Partly paid shares",
+              "Outstanding partly paid shares must be made fully paid up"
+            ],
+            [
+              "Dividend",
+              "Bonus shares shall **not be issued in lieu of dividend**"
+            ],
+            [
+              "Withdrawal",
+              "Once announced by the Board, the issue cannot be withdrawn"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Listed companies also follow SEBI's ICDR Regulations: the issue must be completed within the specified time of Board or shareholder approval, and bonus shares must be reserved for holders of convertible instruments."
+        }
+      ]
+    },
+    {
+      "key": "entity",
+      "title": "Effect on the entity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Cash and total assets",
+              "No change"
+            ],
+            [
+              "Share capital",
+              "Increases"
+            ],
+            [
+              "Reserves and surplus",
+              "Decrease by the same amount"
+            ],
+            [
+              "Net worth (shareholders' funds)",
+              "No change"
+            ],
+            [
+              "Authorised capital",
+              "Must be sufficient; increased first if not"
+            ],
+            [
+              "Number of shares",
+              "Increases"
+            ],
+            [
+              "EPS and book value per share",
+              "Fall proportionately; past EPS is restated"
+            ],
+            [
+              "Free reserves available for dividend",
+              "Reduced, if free reserves are used"
+            ],
+            [
+              "Debt-equity ratio",
+              "No change"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Before bonus: equity share capital ₹20,00,000 (2,00,000 shares of ₹10); securities premium ₹5,00,000; general reserve ₹15,00,000. Profit after tax ₹12,00,000. The company issues bonus shares 1 : 2, using securities premium first. Show the entries and the effect.",
+          "steps": [
+            "Bonus shares = 2,00,000 ÷ 2 = 1,00,000 shares = ₹10,00,000.",
+            "Securities Premium Dr. 5,00,000; General Reserve Dr. 5,00,000; To Bonus to Shareholders 10,00,000.",
+            "Bonus to Shareholders Dr. 10,00,000; To Equity Share Capital 10,00,000.",
+            "After: share capital ₹30,00,000; general reserve ₹10,00,000; net worth ₹40,00,000, as before.",
+            "EPS: before 12,00,000 ÷ 2,00,000 = ₹6; after 12,00,000 ÷ 3,00,000 = ₹4.",
+            "Book value per share: before ₹20; after ₹13.33."
+          ],
+          "answer": "Net worth unchanged at ₹40,00,000; EPS falls from ₹6 to ₹4 and book value from ₹20 to ₹13.33."
+        }
+      ]
+    },
+    {
+      "key": "shareholders",
+      "title": "Effect on shareholders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Number of shares held",
+              "Increases"
+            ],
+            [
+              "Percentage holding and voting power",
+              "Unchanged"
+            ],
+            [
+              "Total value of holding",
+              "Unchanged in theory; the price adjusts ex-bonus"
+            ],
+            [
+              "Cash received",
+              "None"
+            ],
+            [
+              "Future dividends",
+              "Higher in total if the rate per share is maintained"
+            ],
+            [
+              "Tax",
+              "No tax on receipt; cost of bonus shares is nil for capital gains"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An investor holds 600 shares priced at ₹180 before a 1 : 2 bonus. Find the theoretical ex-bonus price and the value of the holding.",
+          "steps": [
+            "Value before = 600 × 180 = ₹1,08,000.",
+            "Shares after = 600 + 300 = 900.",
+            "Ex-bonus price = 180 × 2 ÷ 3 = ₹120.",
+            "Value after = 900 × 120 = ₹1,08,000."
+          ],
+          "answer": "The price falls to ₹120; the holding is still worth ₹1,08,000."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Bonus issue",
+            "Share split",
+            "Rights issue"
+          ],
+          "rows": [
+            [
+              "Cash to company",
+              "None",
+              "None",
+              "Yes"
+            ],
+            [
+              "Face value",
+              "Unchanged",
+              "Reduced",
+              "Unchanged"
+            ],
+            [
+              "Share capital",
+              "Increases",
+              "Unchanged",
+              "Increases"
+            ],
+            [
+              "Reserves",
+              "Decrease",
+              "Unchanged",
+              "Securities premium may rise"
+            ],
+            [
+              "Net worth",
+              "Unchanged",
+              "Unchanged",
+              "Increases"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bonus issue",
+            "definition": "Reserves are capitalised; face value stays the same."
+          },
+          "b": {
+            "term": "Share split",
+            "definition": "Each share is divided into several of lower face value; no accounting entry in reserves."
+          },
+          "difference": "A bonus moves reserves to capital; a split only changes the face value.",
+          "test": "After a split, share capital in rupees is unchanged.",
+          "common_error": "Saying a bonus issue increases shareholders' wealth."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are bonus shares really free?",
+              "a": "The shareholder pays nothing, but receives nothing new either: the same company is divided into more shares. Any gain comes from market sentiment or a maintained dividend rate, not from the issue itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Bonus shares can be issued out of free reserves, securities premium and CRR."
+            },
+            {
+              "angle": "Bonus shares cannot be issued out of revaluation reserve."
+            },
+            {
+              "angle": "A bonus issue does not change net worth."
+            },
+            {
+              "angle": "Bonus shares cannot be issued in lieu of dividend."
+            },
+            {
+              "angle": "EPS falls after a bonus issue."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

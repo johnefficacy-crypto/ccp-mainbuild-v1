@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-going-concern-conservatism-matching-consistency",
+  "title": "Going concern, conservatism, matching, consistency",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "00a2b878-d8d9-42c4-88ff-c3557a6465a2",
+    "microtopic_name": "Going concern, conservatism, matching, consistency"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 1, Disclosure of Accounting Policies",
+    "ICAI Study Material, Accounting (Foundation)",
+    "ICAI, Framework for the Preparation and Presentation of Financial Statements (2000)"
+  ],
+  "one_line": "Going concern, consistency and accrual are the fundamental accounting assumptions of AS 1; conservatism (prudence) anticipates losses but not profits, and matching sets the expenses of a period against the revenue they helped to earn.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "fundamental",
+      "prompt": "Name the three fundamental accounting assumptions under AS 1.",
+      "answer": "Going concern, consistency and accrual.",
+      "section_key": "fundamental"
+    },
+    {
+      "key": "disclose",
+      "prompt": "When must a fundamental assumption be disclosed?",
+      "answer": "Only when it is not followed.",
+      "section_key": "fundamental"
+    },
+    {
+      "key": "gc",
+      "prompt": "What does going concern assume?",
+      "answer": "The enterprise will continue in operation for the foreseeable future, with no intention or need to liquidate.",
+      "section_key": "gc"
+    },
+    {
+      "key": "prudence",
+      "prompt": "State the rule of conservatism.",
+      "answer": "Anticipate no profit, but provide for all possible losses.",
+      "section_key": "conservatism"
+    },
+    {
+      "key": "matching",
+      "prompt": "State the matching concept.",
+      "answer": "Expenses are recognised in the period in which the related revenue is recognised.",
+      "section_key": "matching"
+    },
+    {
+      "key": "consistency",
+      "prompt": "What does consistency require?",
+      "answer": "The same accounting policies from one period to the next, unless a change is required by law or standard or gives a better presentation.",
+      "section_key": "consistency"
+    },
+    {
+      "key": "selection",
+      "prompt": "Which three considerations govern selection of accounting policies under AS 1?",
+      "answer": "Prudence, substance over form and materiality.",
+      "section_key": "fundamental"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fundamental",
+      "title": "The framework of AS 1",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**AS 1, Disclosure of Accounting Policies**, names three **fundamental accounting assumptions**: **going concern, consistency and accrual**. They are presumed to be followed, so they need **no disclosure**; if one is **not** followed, that fact must be disclosed. In **selecting accounting policies**, the major considerations are **prudence, substance over form and materiality**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Items"
+          ],
+          "rows": [
+            [
+              "Fundamental accounting assumptions (AS 1)",
+              "Going concern, consistency, accrual"
+            ],
+            [
+              "Considerations in selecting policies (AS 1)",
+              "Prudence, substance over form, materiality"
+            ],
+            [
+              "Other concepts and conventions",
+              "Entity, money measurement, periodicity, cost, dual aspect, realisation, matching, full disclosure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gc",
+      "title": "Going concern",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The business is assumed to **continue for the foreseeable future**. It has neither the intention nor the necessity to liquidate or to curtail the scale of operations materially."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Consequences",
+              "text": "Fixed assets are shown at cost less depreciation, not realisable value; assets and liabilities are split into current and non-current; prepaid expenses and deferred items are carried forward."
+            },
+            {
+              "label": "If not valid",
+              "text": "Assets are stated at net realisable value, and the basis is disclosed."
+            },
+            {
+              "label": "Indicators of doubt",
+              "text": "Recurring losses, negative net worth, inability to pay debts, loss of key markets or licences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "conservatism",
+      "title": "Conservatism (prudence)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under uncertainty, **profits are not anticipated, but all known liabilities and losses are provided for**, even if the amount is a best estimate."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Application",
+            "How prudence shows"
+          ],
+          "rows": [
+            [
+              "Stock",
+              "Valued at cost or net realisable value, whichever is lower"
+            ],
+            [
+              "Debtors",
+              "Provision for doubtful debts and for discount on debtors"
+            ],
+            [
+              "Investments",
+              "Provision for fall in value; rise is not recorded"
+            ],
+            [
+              "Contingencies",
+              "Probable losses provided; contingent gains not recognised"
+            ],
+            [
+              "Partnership",
+              "Joint life policy shown at surrender value"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prudence must not be used to create **secret reserves** or deliberately understate assets. The **Conceptual Framework** describes prudence as caution in judgements under uncertainty, supporting **neutrality**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Closing stock cost ₹4,00,000; its net realisable value is ₹3,60,000. Debtors are ₹5,00,000, of which 4% are doubtful. An investment bought for ₹2,00,000 is now worth ₹2,50,000. What does prudence require?",
+          "steps": [
+            "Stock at ₹3,60,000: a loss of ₹40,000 recognised.",
+            "Provision for doubtful debts = 4% × 5,00,000 = ₹20,000.",
+            "Investment stays at ₹2,00,000: the ₹50,000 gain is unrealised."
+          ],
+          "answer": "Losses of ₹60,000 are recognised now; the gain of ₹50,000 is not."
+        }
+      ]
+    },
+    {
+      "key": "matching",
+      "title": "Matching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Revenue of a period is identified first (**realisation**), and then the **costs incurred to earn it** are charged against it, whether or not they have been paid. Matching rests on the **accrual** assumption."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Application",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Cost of goods sold",
+              "Opening stock + purchases − closing stock, not all purchases"
+            ],
+            [
+              "Outstanding and prepaid expenses",
+              "Adjusted to the period they relate to"
+            ],
+            [
+              "Depreciation",
+              "Cost of a fixed asset spread over the years it earns revenue"
+            ],
+            [
+              "Commission on sales",
+              "Charged in the year of the sale, even if paid later"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In its first year a firm buys goods for ₹10,00,000 and sells 80% of them for ₹12,00,000. Annual rent is ₹1,20,000, of which ₹10,000 is unpaid at year end. Find the profit.",
+          "steps": [
+            "Cost matched with sales = 80% × 10,00,000 = ₹8,00,000; ₹2,00,000 is closing stock.",
+            "Rent for the year = ₹1,20,000, including the unpaid ₹10,000.",
+            "Profit = 12,00,000 − 8,00,000 − 1,20,000."
+          ],
+          "answer": "Profit = ₹2,80,000."
+        }
+      ]
+    },
+    {
+      "key": "consistency",
+      "title": "Consistency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Accounting policies are assumed to be the same from period to period.** Consistency makes results **comparable** over time. A change is allowed only if required by **statute**, by an **accounting standard**, or if it results in a **more appropriate presentation**. The change and its effect must be disclosed (AS 5)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Conservatism",
+            "definition": "Recognise losses early, gains only when realised; may understate profit."
+          },
+          "b": {
+            "term": "Consistency",
+            "definition": "Apply the same methods each year so that periods can be compared."
+          },
+          "difference": "One governs caution; the other governs continuity.",
+          "test": "Switching stock method every year breaches consistency, not prudence.",
+          "common_error": "Listing prudence among AS 1's fundamental assumptions."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is consistency a bar to ever changing an accounting method?",
+              "a": "No. A method may be changed when law or a standard requires it or when the new method gives a fairer presentation. What is required is disclosure of the change and its effect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fundamental accounting assumptions: going concern, consistency, accrual."
+            },
+            {
+              "angle": "Valuing stock at cost or NRV, whichever is lower, follows conservatism."
+            },
+            {
+              "angle": "Classifying assets as fixed and current follows going concern."
+            },
+            {
+              "angle": "Charging depreciation follows the matching concept."
+            },
+            {
+              "angle": "Using the same method of depreciation year after year follows consistency."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

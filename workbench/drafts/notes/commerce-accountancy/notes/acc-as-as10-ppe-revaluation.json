@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-as10-ppe-revaluation",
+  "title": "AS 10: property, plant and equipment; revaluation",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "4bec3262-4880-4023-8d36-35f6619f9caf",
+    "microtopic_name": "AS 10 — property, plant and equipment; revaluation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 10 (Revised 2016), Property, Plant and Equipment",
+    "Companies (Accounting Standards) Rules, 2021",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "AS 10 recognises property, plant and equipment at cost, then allows the cost or revaluation model for a whole class; revaluation increases go to revaluation reserve, decreases to profit and loss.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define property, plant and equipment.",
+      "answer": "Tangible items held for use in production or supply, for rental or for administration, and expected to be used during more than twelve months.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "cost",
+      "prompt": "What does the cost of PPE comprise?",
+      "answer": "Purchase price with non-refundable taxes, directly attributable costs of bringing it to working condition, and the initial estimate of dismantling and restoration costs.",
+      "section_key": "cost"
+    },
+    {
+      "key": "models",
+      "prompt": "Which two models are allowed after recognition?",
+      "answer": "Cost model and revaluation model, applied to an entire class.",
+      "section_key": "models"
+    },
+    {
+      "key": "up",
+      "prompt": "Where does a revaluation increase go?",
+      "answer": "Credited directly to revaluation surplus in owners' interests, except to the extent it reverses a decrease earlier charged to profit and loss.",
+      "section_key": "revaluation"
+    },
+    {
+      "key": "down",
+      "prompt": "Where does a revaluation decrease go?",
+      "answer": "Charged to profit and loss, except to the extent of any credit balance in revaluation surplus for that asset.",
+      "section_key": "revaluation"
+    },
+    {
+      "key": "class",
+      "prompt": "Can a single asset be revalued?",
+      "answer": "No. The whole class to which it belongs must be revalued.",
+      "section_key": "revaluation"
+    },
+    {
+      "key": "component",
+      "prompt": "What is the component approach?",
+      "answer": "Each part with a cost significant in relation to the total is depreciated separately.",
+      "section_key": "models"
+    }
+  ],
+  "sections": [
+    {
+      "key": "recognition",
+      "title": "Recognition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Property, plant and equipment (PPE)** are tangible items (a) held for use in the production or supply of goods or services, for rental to others, or for administrative purposes, and (b) expected to be used during more than **twelve months**. An item is recognised when **future economic benefits are probable** and **cost can be measured reliably**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Spare parts",
+              "text": "Recognised as PPE if they meet the definition; otherwise inventory."
+            },
+            {
+              "label": "Subsequent costs",
+              "text": "Day-to-day servicing is expensed; replacement of parts and major inspections are capitalised if the recognition criteria are met, and the replaced part is derecognised."
+            },
+            {
+              "label": "Bearer plants",
+              "text": "Within AS 10; other biological assets are not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "title": "Elements of cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Included",
+            "Excluded"
+          ],
+          "rows": [
+            [
+              "Purchase price, import duties, non-refundable taxes, less trade discounts and rebates",
+              "Costs of opening a new facility"
+            ],
+            [
+              "Site preparation, delivery and handling, installation and assembly",
+              "Costs of introducing a new product, including advertising"
+            ],
+            [
+              "Professional fees; employee costs arising directly from construction or acquisition",
+              "Costs of conducting business in a new location or with a new class of customer, including training"
+            ],
+            [
+              "Costs of testing whether the asset works, net of proceeds from samples",
+              "Administration and general overheads"
+            ],
+            [
+              "Initial estimate of dismantling, removal and site restoration (decommissioning) costs",
+              "Initial operating losses; costs while the asset is idle or below capacity"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine is bought for ₹50,00,000 less 4% trade discount. Freight ₹60,000; installation ₹1,40,000; trial-run cost ₹50,000, with samples sold for ₹10,000; staff training ₹40,000; estimated dismantling cost at present value ₹1,00,000; refundable GST ₹8,64,000. Find the cost.",
+          "steps": [
+            "Purchase price = 50,00,000 − 2,00,000 = ₹48,00,000.",
+            "Add freight 60,000 + installation 1,40,000 + net trial run 40,000 + dismantling 1,00,000 = ₹3,40,000.",
+            "Training and refundable GST are excluded."
+          ],
+          "answer": "Cost of the machine = ₹51,40,000."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Self-constructed assets",
+              "text": "Same principles; internal profits and abnormal waste are excluded."
+            },
+            {
+              "label": "Exchange of assets",
+              "text": "Measured at fair value unless the exchange lacks commercial substance or fair value cannot be measured reliably."
+            },
+            {
+              "label": "Deferred payment",
+              "text": "Cost is the cash price equivalent; the difference is interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Measurement after recognition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Carrying amount"
+          ],
+          "rows": [
+            [
+              "Cost model",
+              "Cost less accumulated depreciation and impairment losses"
+            ],
+            [
+              "Revaluation model",
+              "Fair value at revaluation date less subsequent depreciation and impairment"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Depreciation",
+              "text": "The depreciable amount is allocated systematically over useful life; each significant **component** is depreciated separately."
+            },
+            {
+              "label": "Review",
+              "text": "Residual value, useful life and depreciation method are reviewed at least at each financial year-end; changes are **changes in accounting estimates** (AS 5)."
+            },
+            {
+              "label": "Start and stop",
+              "text": "Depreciation begins when the asset is available for use and does not stop when it is idle."
+            },
+            {
+              "label": "Land",
+              "text": "Not depreciated, except quarries and landfill sites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "revaluation",
+      "title": "Revaluation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Whole class",
+              "text": "If one item is revalued, the **entire class** (land, buildings, machinery, vehicles) is revalued."
+            },
+            {
+              "label": "Frequency",
+              "text": "Regularly enough that carrying amount does not differ materially from fair value: annually for volatile items, every three to five years for others."
+            },
+            {
+              "label": "Increase",
+              "text": "Credited directly to **revaluation surplus** under owners' interests; recognised in profit and loss only to reverse an earlier decrease of the same asset charged there."
+            },
+            {
+              "label": "Decrease",
+              "text": "Charged to **profit and loss**; debited to revaluation surplus to the extent of any credit balance for that asset."
+            },
+            {
+              "label": "Realisation",
+              "text": "The surplus may be transferred to **revenue reserves** when the asset is retired or disposed of, or gradually as it is used; the transfer is **not** routed through profit and loss."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Land costing ₹40 lakh is revalued to ₹55 lakh in year 1, to ₹35 lakh in year 3 and to ₹45 lakh in year 5. Show the treatment.",
+          "steps": [
+            "Year 1: increase ₹15 lakh credited to revaluation surplus.",
+            "Year 3: decrease ₹20 lakh: ₹15 lakh debited to revaluation surplus; ₹5 lakh charged to profit and loss.",
+            "Year 5: increase ₹10 lakh: ₹5 lakh credited to profit and loss (reversing the earlier charge); ₹5 lakh to revaluation surplus."
+          ],
+          "answer": "After year 5: land ₹45 lakh; revaluation surplus ₹5 lakh; net effect on profit and loss nil."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost model",
+            "definition": "Asset stays at historical cost less depreciation."
+          },
+          "b": {
+            "term": "Revaluation model",
+            "definition": "Asset is restated to fair value at intervals."
+          },
+          "difference": "Historical cost versus fair value.",
+          "test": "The choice is made class by class, not asset by asset.",
+          "common_error": "Crediting a revaluation gain to profit and loss."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 10",
+            "Ind AS 16"
+          ],
+          "rows": [
+            [
+              "Revaluation increase",
+              "Credited directly to revaluation reserve",
+              "Recognised in other comprehensive income"
+            ],
+            [
+              "Stripping costs, biological assets",
+              "Limited coverage",
+              "Detailed guidance elsewhere"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can revaluation reserve be used to pay dividends or issue bonus shares?",
+              "a": "No. It is an unrealised reserve, not a free reserve. Section 63 of the Companies Act, 2013 bars bonus shares from reserves created by revaluation of assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "If an item of PPE is revalued, the entire class must be revalued."
+            },
+            {
+              "angle": "Revaluation increase is credited to revaluation surplus."
+            },
+            {
+              "angle": "Revaluation decrease is charged to profit and loss."
+            },
+            {
+              "angle": "Staff training cost is not included in the cost of PPE."
+            },
+            {
+              "angle": "Decommissioning costs are included in the cost of PPE."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

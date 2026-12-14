@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-co-consolidation-when-required",
+  "title": "Consolidation: when required",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Company Final Accounts & Presentation",
+    "topic_id": "7234a7d5-4074-415c-ae41-fd5fbb552021",
+    "microtopic_id": "186ba6e8-19e4-478f-9d5a-b3acf8d1f9cf",
+    "microtopic_name": "Consolidation — when required"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Sections 129(3), 2(87), 2(6) and 2(46)",
+    "Companies (Accounts) Rules, 2014, Rule 6",
+    "AS 21, Consolidated Financial Statements",
+    "Ind AS 110, Consolidated Financial Statements",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Under Section 129(3), a company with one or more subsidiaries, associates or joint ventures must prepare consolidated financial statements in addition to its own, subject to an exemption for certain intermediate holding companies.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s129",
+      "prompt": "Which provision requires consolidated financial statements?",
+      "answer": "Section 129(3) of the Companies Act, 2013.",
+      "section_key": "law"
+    },
+    {
+      "key": "who",
+      "prompt": "Who must prepare them?",
+      "answer": "A company having one or more subsidiaries; 'subsidiary' includes associate company and joint venture for this purpose.",
+      "section_key": "law"
+    },
+    {
+      "key": "exempt",
+      "prompt": "When is an intermediate holding company exempt?",
+      "answer": "It is a wholly or partly owned subsidiary whose members do not object, its securities are not listed, and its ultimate or intermediate holding company files consolidated statements.",
+      "section_key": "exemption"
+    },
+    {
+      "key": "sub",
+      "prompt": "How does Section 2(87) define a subsidiary?",
+      "answer": "A company in which the holding company controls the composition of the Board, or controls more than half of the total voting power.",
+      "section_key": "control"
+    },
+    {
+      "key": "assoc",
+      "prompt": "What holding creates an associate under Section 2(6)?",
+      "answer": "Significant influence: control of at least 20% of total voting power, or of business decisions under an agreement.",
+      "section_key": "control"
+    },
+    {
+      "key": "indas",
+      "prompt": "What are the three elements of control under Ind AS 110?",
+      "answer": "Power over the investee, exposure or rights to variable returns, and ability to use power to affect those returns.",
+      "section_key": "control"
+    },
+    {
+      "key": "aoc1",
+      "prompt": "Which form gives salient features of subsidiaries' statements?",
+      "answer": "Form AOC-1.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "The requirement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 129(3)**: where a company has **one or more subsidiaries or associate companies**, it shall, **in addition to** its own (standalone) financial statements, prepare a **consolidated financial statement (CFS)** of the company and of all the subsidiaries and associate companies, in the same form and manner as its own, and lay it before the annual general meeting. For this sub-section, '**subsidiary' includes associate company and joint venture**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Form AOC-1",
+              "text": "A separate statement of the salient features of the financial statements of subsidiaries, associates and joint ventures is attached."
+            },
+            {
+              "label": "Standards",
+              "text": "Consolidation follows the applicable accounting standards: AS 21, AS 23 and AS 27, or Ind AS 110, Ind AS 28 and Ind AS 111."
+            },
+            {
+              "label": "Listed companies",
+              "text": "SEBI's Listing Regulations require annual and quarterly consolidated results."
+            },
+            {
+              "label": "Audit",
+              "text": "The CFS is audited; the auditor of the holding company reports on it."
+            },
+            {
+              "label": "Only associates",
+              "text": "A company with no subsidiary but with an associate or joint venture must still prepare a CFS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exemption",
+      "title": "Exemptions (Rule 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exemption",
+            "Conditions"
+          ],
+          "rows": [
+            [
+              "Intermediate holding company: condition 1",
+              "It is a wholly-owned subsidiary, or a partly-owned subsidiary whose other members, intimated in writing with proof of delivery, do not object"
+            ],
+            [
+              "Intermediate holding company: condition 2",
+              "Its securities are not listed, or in the process of listing, on any stock exchange in or outside India"
+            ],
+            [
+              "Intermediate holding company: condition 3",
+              "Its ultimate or any intermediate holding company files consolidated financial statements with the Registrar, complying with the applicable accounting standards"
+            ],
+            [
+              "Associate or joint venture only",
+              "Was a transitional relief for 2014-15; no longer available"
+            ],
+            [
+              "Investment entities under Ind AS 110",
+              "Measure subsidiaries at fair value through profit or loss instead of consolidating"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "P Ltd (listed) holds 100% of Q Ltd (unlisted), which holds 80% of R Ltd. Q Ltd's only shareholder is P Ltd, and P Ltd files a CFS covering Q and R. Must Q Ltd prepare a CFS?",
+          "steps": [
+            "Q has a subsidiary, so Section 129(3) applies on its face.",
+            "Q is a wholly-owned subsidiary; it is unlisted; its holding company P files a CFS."
+          ],
+          "answer": "Q Ltd is exempt under Rule 6. P Ltd must consolidate both Q and R."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Subsidiary, associate, joint venture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Companies Act, 2013",
+            "Test"
+          ],
+          "rows": [
+            [
+              "Subsidiary",
+              "Section 2(87)",
+              "Holding company **controls the composition of the Board of Directors**, or exercises or controls **more than one-half of the total voting power**, itself or with its subsidiaries"
+            ],
+            [
+              "Holding company",
+              "Section 2(46)",
+              "A company of which such companies are subsidiaries"
+            ],
+            [
+              "Associate",
+              "Section 2(6)",
+              "**Significant influence**: control of at least **20% of total voting power**, or control of or participation in business decisions under an agreement; includes a joint venture company"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "AS 21",
+            "Ind AS 110"
+          ],
+          "rows": [
+            [
+              "Control",
+              "Ownership of more than half the voting power, or control of the composition of the board",
+              "Power over the investee + exposure to variable returns + ability to use power to affect returns"
+            ],
+            [
+              "Potential voting rights",
+              "Not considered",
+              "Considered if substantive"
+            ],
+            [
+              "Exclusions",
+              "Control intended to be temporary; subsidiary under severe long-term restrictions on transferring funds",
+              "No such exclusions; investment entity exception"
+            ],
+            [
+              "Non-controlling interest",
+              "'Minority interest', shown separately from liabilities and equity",
+              "Within equity; can have a deficit balance"
+            ],
+            [
+              "Uniform policies",
+              "Required; if impracticable, disclose",
+              "Required"
+            ],
+            [
+              "Reporting dates",
+              "Gap up to six months",
+              "Gap up to three months"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "method",
+      "title": "How consolidation is done",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Investee",
+            "Method"
+          ],
+          "rows": [
+            [
+              "Subsidiary",
+              "Line-by-line consolidation: add like items; eliminate the parent's investment against its share of equity; eliminate intra-group balances, transactions and unrealised profits; show non-controlling interest"
+            ],
+            [
+              "Associate",
+              "Equity method: investment at cost plus share of post-acquisition profits (AS 23 / Ind AS 28)"
+            ],
+            [
+              "Joint venture",
+              "Proportionate consolidation under AS 27; equity method under Ind AS 111 and Ind AS 28"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "H Ltd buys 80% of S Ltd for ₹50 lakh when S Ltd's equity is ₹50 lakh (share capital ₹40 lakh, reserves ₹10 lakh). Compute goodwill and minority interest at acquisition under AS 21.",
+          "steps": [
+            "H's share of equity = 80% × 50 = ₹40 lakh.",
+            "Goodwill = cost 50 − 40 = ₹10 lakh.",
+            "Minority interest = 20% × 50 = ₹10 lakh."
+          ],
+          "answer": "Goodwill ₹10 lakh; minority interest ₹10 lakh. If cost were below the share of equity, the difference would be a capital reserve."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Standalone financial statements",
+            "definition": "The company's own accounts; investments in subsidiaries shown at cost (or as permitted)."
+          },
+          "b": {
+            "term": "Consolidated financial statements",
+            "definition": "The group presented as a single economic entity."
+          },
+          "difference": "Legal entity versus economic entity.",
+          "test": "Dividends are declared from standalone profits.",
+          "common_error": "Thinking a CFS replaces the standalone statements."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a company with only a 30% holding in another company have to consolidate?",
+              "a": "It has an associate, so Section 129(3) requires a CFS. The associate is brought in by the equity method, not line by line."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Consolidated financial statements are required by Section 129(3)."
+            },
+            {
+              "angle": "For Section 129(3), subsidiary includes associate and joint venture."
+            },
+            {
+              "angle": "Subsidiary: control of more than half the voting power or of the Board's composition."
+            },
+            {
+              "angle": "Associate: at least 20% of total voting power."
+            },
+            {
+              "angle": "Salient features of subsidiaries are given in Form AOC-1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

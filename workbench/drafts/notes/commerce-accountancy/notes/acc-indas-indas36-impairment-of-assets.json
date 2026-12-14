@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas36-impairment-of-assets",
+  "title": "Ind AS 36: impairment of assets",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "3158483a-772c-4c02-81e6-602e4f943897",
+    "microtopic_name": "Ind AS 36 — impairment of assets"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 36, Impairment of Assets",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "An asset is impaired when its carrying amount exceeds its recoverable amount, the higher of fair value less costs of disposal and value in use; goodwill is tested annually and its impairment is never reversed.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "when",
+      "prompt": "When is an asset impaired?",
+      "answer": "When its carrying amount exceeds its recoverable amount.",
+      "section_key": "test"
+    },
+    {
+      "key": "recoverable",
+      "prompt": "Define recoverable amount.",
+      "answer": "The higher of fair value less costs of disposal and value in use.",
+      "section_key": "test"
+    },
+    {
+      "key": "viu",
+      "prompt": "Define value in use.",
+      "answer": "The present value of future cash flows expected from the asset or cash-generating unit.",
+      "section_key": "test"
+    },
+    {
+      "key": "cgu",
+      "prompt": "What is a cash-generating unit?",
+      "answer": "The smallest identifiable group of assets generating cash inflows largely independent of other assets.",
+      "section_key": "cgu"
+    },
+    {
+      "key": "annual",
+      "prompt": "Which assets are tested annually regardless of indication?",
+      "answer": "Goodwill, intangible assets with indefinite useful lives and intangible assets not yet available for use.",
+      "section_key": "test"
+    },
+    {
+      "key": "order",
+      "prompt": "How is a CGU's impairment loss allocated?",
+      "answer": "First to goodwill, then to other assets pro rata to carrying amounts.",
+      "section_key": "cgu"
+    },
+    {
+      "key": "reverse",
+      "prompt": "Can impairment of goodwill be reversed?",
+      "answer": "No.",
+      "section_key": "reversal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "test",
+      "title": "The impairment test",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Recoverable amount",
+          "latex": "\\text{Recoverable amount} = \\max(\\text{Fair value less costs of disposal},\\ \\text{Value in use})"
+        },
+        {
+          "type": "formula",
+          "label": "Impairment loss",
+          "latex": "\\text{Impairment loss} = \\text{Carrying amount} - \\text{Recoverable amount}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The standard ensures assets are **not carried above the amount recoverable** through use or sale. At each reporting date an entity assesses whether there is any **indication** of impairment; if there is, it estimates the recoverable amount. **Goodwill, indefinite-life intangibles and intangibles not yet available for use** are tested **every year** whether or not there is an indication."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "External indications",
+            "Internal indications"
+          ],
+          "rows": [
+            [
+              "Significant fall in market value",
+              "Obsolescence or physical damage"
+            ],
+            [
+              "Adverse changes in technology, market, economy or law",
+              "Asset idle, plans to discontinue or restructure"
+            ],
+            [
+              "Rise in market interest rates",
+              "Worse economic performance than expected"
+            ],
+            [
+              "Net assets exceed market capitalisation",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Not covered by Ind AS 36",
+            "Standard"
+          ],
+          "rows": [
+            [
+              "Inventories",
+              "Ind AS 2"
+            ],
+            [
+              "Deferred tax assets",
+              "Ind AS 12"
+            ],
+            [
+              "Employee benefit assets",
+              "Ind AS 19"
+            ],
+            [
+              "Financial assets",
+              "Ind AS 109"
+            ],
+            [
+              "Assets held for sale",
+              "Ind AS 105"
+            ],
+            [
+              "Contract assets",
+              "Ind AS 115"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine has a carrying amount of ₹50 lakh. It could be sold for ₹38 lakh with disposal costs of ₹2 lakh. Expected net cash flows are ₹12 lakh a year for 4 years; discount rate 10% (annuity factor 3.170). Find the impairment loss.",
+          "steps": [
+            "Fair value less costs of disposal = 38 − 2 = ₹36 lakh.",
+            "Value in use = 12 × 3.170 = ₹38.04 lakh.",
+            "Recoverable amount = higher = ₹38.04 lakh.",
+            "Impairment loss = 50 − 38.04."
+          ],
+          "answer": "Impairment loss ₹11.96 lakh; the machine is carried at ₹38.04 lakh and depreciated over its remaining life."
+        }
+      ]
+    },
+    {
+      "key": "viu",
+      "title": "Value in use",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash flows",
+              "text": "Based on reasonable and supportable assumptions and the most recent budgets, normally for up to **five years**, then extrapolated at a steady or declining growth rate."
+            },
+            {
+              "label": "Exclude",
+              "text": "Cash flows from **financing** and **income tax**; future restructurings not yet committed; future enhancements of the asset."
+            },
+            {
+              "label": "Discount rate",
+              "text": "A **pre-tax** rate reflecting the time value of money and risks specific to the asset."
+            },
+            {
+              "label": "Shortcut",
+              "text": "If either fair value less costs of disposal or value in use exceeds carrying amount, the asset is not impaired and the other need not be estimated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cgu",
+      "title": "Cash-generating units and goodwill",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the recoverable amount of an individual asset cannot be estimated, the test is applied to its **cash-generating unit (CGU)**. **Goodwill** from a business combination is allocated to the CGUs expected to benefit, at a level not larger than an operating segment. **Corporate assets** are allocated to CGUs on a reasonable basis."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A CGU has goodwill ₹20 lakh, plant ₹60 lakh and building ₹40 lakh (total ₹120 lakh). Its recoverable amount is ₹85 lakh. Allocate the loss.",
+          "steps": [
+            "Impairment loss = 120 − 85 = ₹35 lakh.",
+            "Goodwill first: ₹20 lakh, reducing it to nil.",
+            "Balance ₹15 lakh pro rata 60 : 40: plant ₹9 lakh; building ₹6 lakh."
+          ],
+          "answer": "Goodwill nil; plant ₹51 lakh; building ₹34 lakh."
+        },
+        {
+          "type": "paragraph",
+          "text": "No asset is reduced below the **highest of** its fair value less costs of disposal, its value in use and zero."
+        }
+      ]
+    },
+    {
+      "key": "reversal",
+      "title": "Recognition and reversal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Asset",
+            "Impairment loss recognised in",
+            "Reversal"
+          ],
+          "rows": [
+            [
+              "Carried at cost",
+              "Profit or loss",
+              "Allowed if estimates of recoverable amount change; credited to profit or loss"
+            ],
+            [
+              "Carried at revalued amount",
+              "Treated as a revaluation decrease: OCI to the extent of surplus, then profit or loss",
+              "Treated as a revaluation increase"
+            ],
+            [
+              "Goodwill",
+              "Profit or loss",
+              "**Prohibited**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cap on reversal",
+              "text": "The increased carrying amount must not exceed what it would have been, net of depreciation, had no impairment been recognised."
+            },
+            {
+              "label": "After impairment",
+              "text": "Depreciation is revised to spread the new carrying amount over the remaining life."
+            },
+            {
+              "label": "Disclosure",
+              "text": "Losses and reversals by class and segment; for material items the events, recoverable amount basis and discount rate."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fair value less costs of disposal",
+            "definition": "Market-based: what a sale would fetch, net of selling costs."
+          },
+          "b": {
+            "term": "Value in use",
+            "definition": "Entity-specific: present value of cash flows from continuing to use the asset."
+          },
+          "difference": "Selling the asset versus using it.",
+          "test": "Recoverable amount is the higher of the two.",
+          "common_error": "Taking the lower of the two."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is impairment the same as depreciation?",
+              "a": "No. Depreciation is the planned allocation of cost over useful life. Impairment is an unplanned write-down when the asset can no longer recover its carrying amount."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Recoverable amount = higher of fair value less costs of disposal and value in use."
+            },
+            {
+              "angle": "Impairment loss on goodwill cannot be reversed."
+            },
+            {
+              "angle": "Goodwill is tested for impairment annually."
+            },
+            {
+              "angle": "CGU impairment is allocated first to goodwill."
+            },
+            {
+              "angle": "Inventories are outside the scope of Ind AS 36."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

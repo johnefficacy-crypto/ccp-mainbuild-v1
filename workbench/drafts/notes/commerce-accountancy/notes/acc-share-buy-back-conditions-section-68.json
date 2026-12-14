@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-buy-back-conditions-section-68",
+  "title": "Buy-back: conditions and section 68",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "f09fe982-a28f-4a96-a5bc-9c5dfcb28a28",
+    "microtopic_name": "Buy-back — conditions and section 68"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Sections 68, 69 and 70",
+    "Companies (Share Capital and Debentures) Rules, 2014, Rule 17",
+    "SEBI (Buy-Back of Securities) Regulations, 2018",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Section 68 lets a company buy back its shares from free reserves, securities premium or proceeds of a different kind of issue, up to 25% of paid-up capital and free reserves.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sources",
+      "prompt": "From which sources can a buy-back be made?",
+      "answer": "Free reserves, securities premium account, or proceeds of an issue of other specified securities (not the same kind).",
+      "section_key": "sources"
+    },
+    {
+      "key": "limit",
+      "prompt": "What is the overall limit?",
+      "answer": "25% of aggregate paid-up capital and free reserves; for equity shares, 25% of paid-up equity capital in a financial year.",
+      "section_key": "conditions"
+    },
+    {
+      "key": "board",
+      "prompt": "When is a Board resolution enough?",
+      "answer": "When the buy-back is up to 10% of paid-up equity capital and free reserves.",
+      "section_key": "conditions"
+    },
+    {
+      "key": "de",
+      "prompt": "What debt-equity ratio must hold after buy-back?",
+      "answer": "Secured and unsecured debt not more than twice paid-up capital and free reserves (2 : 1).",
+      "section_key": "conditions"
+    },
+    {
+      "key": "crr",
+      "prompt": "When is capital redemption reserve created?",
+      "answer": "When the buy-back is out of free reserves or securities premium: a sum equal to the nominal value bought back (Section 69).",
+      "section_key": "accounting"
+    },
+    {
+      "key": "time",
+      "prompt": "Within what time must the buy-back be completed?",
+      "answer": "One year from the date of the special or Board resolution.",
+      "section_key": "conditions"
+    },
+    {
+      "key": "extinguish",
+      "prompt": "Within what time must bought-back shares be extinguished?",
+      "answer": "Seven days of the last date of completion of the buy-back.",
+      "section_key": "after"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sources",
+      "title": "Meaning and sources",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **buy-back** is the purchase by a company of its **own shares or other specified securities** from holders. It returns surplus cash, raises EPS and promoter holding, supports the share price and adjusts the capital structure. **Section 68** permits it as an exception to the ban in Section 67."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Permitted source",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Free reserves",
+              "Capital redemption reserve must be created"
+            ],
+            [
+              "Securities premium account",
+              "Capital redemption reserve must be created"
+            ],
+            [
+              "Proceeds of issue of any shares or other specified securities",
+              "Not out of the proceeds of an **earlier issue of the same kind** of shares or securities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "conditions",
+      "title": "Conditions: Section 68(2)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Articles",
+              "Buy-back must be authorised by the articles"
+            ],
+            [
+              "Authority",
+              "**Special resolution** in general meeting; a **Board resolution** suffices up to **10%** of paid-up equity capital and free reserves"
+            ],
+            [
+              "Overall limit",
+              "Not more than **25%** of aggregate paid-up capital and free reserves"
+            ],
+            [
+              "Equity limit",
+              "Buy-back of equity shares in a financial year not more than **25% of paid-up equity capital**"
+            ],
+            [
+              "Debt-equity ratio",
+              "After buy-back, secured and unsecured debts not more than **twice** paid-up capital and free reserves (higher ratio may be prescribed for a class)"
+            ],
+            [
+              "Fully paid",
+              "Only fully paid-up shares or securities"
+            ],
+            [
+              "Completion",
+              "Within **one year** of the resolution"
+            ],
+            [
+              "Cooling-off",
+              "No offer of buy-back within **one year** from the closure of the preceding offer"
+            ],
+            [
+              "Solvency",
+              "Declaration of solvency (Form SH-9) filed with the Registrar, signed by at least two directors including the managing director"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company has paid-up equity capital of ₹40 crore (4 crore shares of ₹10), free reserves of ₹60 crore and debt of ₹120 crore. It proposes to buy back shares at ₹50 each. Find the maximum number of shares.",
+          "steps": [
+            "Test 1 (shares): 25% of paid-up equity = 1 crore shares.",
+            "Test 2 (amount): 25% × (40 + 60) = ₹25 crore; at ₹50 = 50 lakh shares.",
+            "Test 3 (debt-equity): post buy-back capital and free reserves must be at least 120 ÷ 2 = ₹60 crore. Spending ₹25 crore cancels ₹5 crore of capital (50 lakh × ₹10), uses ₹20 crore of free reserves as premium and moves ₹5 crore to CRR, which is not a free reserve. Capital 35 + free reserves 35 = ₹70 crore: satisfied.",
+            "Lowest of the tests = 50 lakh shares."
+          ],
+          "answer": "Maximum buy-back: 50 lakh shares for ₹25 crore."
+        }
+      ]
+    },
+    {
+      "key": "accounting",
+      "title": "Accounting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Entry"
+          ],
+          "rows": [
+            [
+              "Shares bought back and cancelled",
+              "Equity Share Capital Dr. (face value); Premium on Buy-back Dr.; To Shareholders / Bank"
+            ],
+            [
+              "Premium on buy-back provided",
+              "Securities Premium / Free Reserves Dr.; To Premium on Buy-back"
+            ],
+            [
+              "Capital redemption reserve (Section 69)",
+              "Free Reserves / Securities Premium Dr.; To Capital Redemption Reserve (nominal value of shares bought back)"
+            ],
+            [
+              "Buy-back expenses and tax",
+              "Charged to free reserves"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**CRR** is required when the buy-back is out of free reserves or securities premium, so that capital is maintained. It can be used **only to issue fully paid bonus shares**. No CRR is needed to the extent the buy-back is financed by a **fresh issue** of a different kind."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company buys back 1,00,000 shares of ₹10 at ₹60 out of free reserves, with securities premium of ₹20,00,000 available. Pass the entries.",
+          "steps": [
+            "Equity Share Capital Dr. 10,00,000; Premium on Buy-back Dr. 50,00,000; To Bank 60,00,000.",
+            "Securities Premium Dr. 20,00,000; General Reserve Dr. 30,00,000; To Premium on Buy-back 50,00,000.",
+            "General Reserve Dr. 10,00,000; To Capital Redemption Reserve 10,00,000."
+          ],
+          "answer": "Share capital falls by ₹10 lakh; reserves used ₹60 lakh in all, of which ₹10 lakh reappears as CRR."
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "Methods and after the buy-back",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Methods (Section 68(5))",
+            "Note"
+          ],
+          "rows": [
+            [
+              "From existing holders on a proportionate basis",
+              "Tender offer"
+            ],
+            [
+              "From the open market",
+              "For listed companies, SEBI phased out the stock-exchange route by 1 April 2025; book-building remains"
+            ],
+            [
+              "From employees, of securities issued under stock option or sweat equity schemes",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extinguishment",
+              "text": "Bought-back securities are extinguished and physically destroyed within **7 days** of completion."
+            },
+            {
+              "label": "No further issue",
+              "text": "No issue of the same kind of shares for **6 months**, except bonus shares or discharge of subsisting obligations: conversion of warrants, stock options, sweat equity, conversion of preference shares or debentures."
+            },
+            {
+              "label": "Register and return",
+              "text": "A register of buy-back is kept; a return (Form SH-11) is filed within 30 days of completion."
+            },
+            {
+              "label": "Section 70: prohibitions",
+              "text": "No buy-back through a subsidiary or investment company; none while in default on deposits, interest, debentures, preference shares, dividend or term loans (unless remedied and three years have passed); none if the company has not complied with Sections 92, 123, 127 and 129."
+            },
+            {
+              "label": "Listed companies",
+              "text": "SEBI (Buy-Back of Securities) Regulations, 2018 apply in addition."
+            },
+            {
+              "label": "Tax",
+              "text": "From 1 October 2024 the amount received on buy-back is taxed in shareholders' hands as dividend; the earlier buy-back tax on companies (Section 115QA) no longer applies."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Buy-back",
+            "definition": "Company purchases its own shares from holders and cancels them; governed by Section 68."
+          },
+          "b": {
+            "term": "Redemption of preference shares",
+            "definition": "Repayment of redeemable preference shares on terms fixed at issue; governed by Section 55."
+          },
+          "difference": "Buy-back is optional and applies to equity; redemption is contractual.",
+          "test": "Both need CRR when financed from profits.",
+          "common_error": "Using proceeds of a fresh equity issue to buy back equity."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company hold the bought-back shares as treasury stock and reissue them?",
+              "a": "No. In India bought-back shares must be extinguished within seven days. Treasury stock is not permitted under Section 68."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Buy-back limit: 25% of paid-up capital and free reserves."
+            },
+            {
+              "angle": "Post buy-back debt-equity ratio must not exceed 2 : 1."
+            },
+            {
+              "angle": "Board resolution is enough for a buy-back up to 10%."
+            },
+            {
+              "angle": "CRR is created under Section 69."
+            },
+            {
+              "angle": "Bought-back shares are extinguished within 7 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

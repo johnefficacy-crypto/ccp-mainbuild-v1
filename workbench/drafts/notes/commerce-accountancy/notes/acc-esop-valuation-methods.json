@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-esop-valuation-methods",
+  "title": "ESOP valuation methods",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "ESOP & Employee Benefits",
+    "topic_id": "36b08d99-97df-4205-857c-47ae1afba05b",
+    "microtopic_id": "e150a45a-9706-47a3-b57a-a2768913db7e",
+    "microtopic_name": "ESOP valuation methods"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI, Guidance Note on Accounting for Share-based Payments (Revised 2020)",
+    "Ind AS 102, Share-based Payment",
+    "SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021",
+    "Companies Act, 2013, Section 62(1)(b)"
+  ],
+  "one_line": "Employee stock options are valued by the intrinsic value method, market price less exercise price, or by the fair value method using an option pricing model; the value is expensed over the vesting period.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "Name the two methods of valuing employee stock options.",
+      "answer": "Intrinsic value method and fair value method.",
+      "section_key": "methods"
+    },
+    {
+      "key": "intrinsic",
+      "prompt": "Define intrinsic value.",
+      "answer": "The excess of the market price (fair value) of the share at grant date over the exercise price.",
+      "section_key": "methods"
+    },
+    {
+      "key": "fv",
+      "prompt": "How is fair value of an option estimated?",
+      "answer": "By an option pricing model such as Black–Scholes–Merton or a binomial model.",
+      "section_key": "methods"
+    },
+    {
+      "key": "inputs",
+      "prompt": "Name the six inputs to an option pricing model.",
+      "answer": "Exercise price, expected life, current share price, expected volatility, expected dividends and risk-free interest rate.",
+      "section_key": "inputs"
+    },
+    {
+      "key": "indas",
+      "prompt": "Which method does Ind AS 102 require?",
+      "answer": "Fair value at grant date for equity-settled awards to employees.",
+      "section_key": "frameworks"
+    },
+    {
+      "key": "spread",
+      "prompt": "Over what period is the cost recognised?",
+      "answer": "The vesting period, on a straight-line basis for the number of options expected to vest.",
+      "section_key": "accounting"
+    },
+    {
+      "key": "vest",
+      "prompt": "What is the minimum vesting period?",
+      "answer": "One year between grant and vesting.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Employee stock option",
+              "definition": "A right, not an obligation, given to an employee to buy the company's shares at a fixed exercise price."
+            },
+            {
+              "term": "Grant date",
+              "definition": "The date the company and employee agree to the terms."
+            },
+            {
+              "term": "Vesting",
+              "definition": "The process by which the employee earns the right to exercise; **vesting period** is the time over which conditions are met."
+            },
+            {
+              "term": "Exercise price",
+              "definition": "The price payable by the employee for a share."
+            },
+            {
+              "term": "Exercise period",
+              "definition": "The time after vesting within which the option can be exercised."
+            },
+            {
+              "term": "Lapse or forfeiture",
+              "definition": "Options not vested or not exercised."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Section 62(1)(b) of the Companies Act, 2013 and Rule 12 of the Companies (Share Capital and Debentures) Rules, 2014: special resolution; **minimum one year** between grant and vesting."
+            },
+            {
+              "label": "Listed companies",
+              "text": "SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021."
+            },
+            {
+              "label": "Types of plans",
+              "text": "Stock option scheme (ESOS), stock purchase scheme (ESPS), stock appreciation rights (SARs), restricted stock units."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Two methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Value of an option",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Intrinsic value",
+              "Market price of share at grant date − exercise price (nil if negative)",
+              "Simple; ignores time value; an option granted at market price has no cost"
+            ],
+            [
+              "Fair value",
+              "Estimated with an **option pricing model** at grant date",
+              "Includes time value; needs assumptions"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Option value",
+          "latex": "\\text{Fair value} = \\text{Intrinsic value} + \\text{Time value}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Options are granted when the share price is ₹250 at an exercise price of ₹220. A Black–Scholes valuation gives ₹72 an option. Find the intrinsic value and the time value.",
+          "steps": [
+            "Intrinsic value = 250 − 220 = ₹30.",
+            "Time value = 72 − 30 = ₹42."
+          ],
+          "answer": "Intrinsic value ₹30; fair value ₹72. The intrinsic value method would expense less than half the fair value."
+        }
+      ]
+    },
+    {
+      "key": "inputs",
+      "title": "Option pricing models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Input",
+            "Effect of an increase on option value"
+          ],
+          "rows": [
+            [
+              "Current share price",
+              "Rises"
+            ],
+            [
+              "Exercise price",
+              "Falls"
+            ],
+            [
+              "Expected life of the option",
+              "Rises"
+            ],
+            [
+              "Expected volatility of the share price",
+              "Rises"
+            ],
+            [
+              "Expected dividends",
+              "Falls"
+            ],
+            [
+              "Risk-free interest rate",
+              "Rises"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Black–Scholes–Merton",
+              "Closed-form formula; assumes exercise at a single date; widely used"
+            ],
+            [
+              "Binomial (lattice)",
+              "Models price paths and early exercise; more flexible"
+            ],
+            [
+              "Monte Carlo simulation",
+              "Used for awards with market conditions"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unlisted companies",
+              "text": "Volatility may be taken from comparable listed companies; the share price needs a valuation."
+            },
+            {
+              "label": "Vesting conditions",
+              "text": "Service and non-market performance conditions are reflected in the **number** of options expected to vest; market conditions are built into the **fair value**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "accounting",
+      "title": "Accounting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Entry"
+          ],
+          "rows": [
+            [
+              "Each year of the vesting period",
+              "Employee compensation expense Dr.; To Stock (share) options outstanding account"
+            ],
+            [
+              "On exercise",
+              "Bank Dr. (exercise price); Stock options outstanding Dr.; To Share capital; To Securities premium"
+            ],
+            [
+              "Vested options lapse",
+              "Stock options outstanding Dr.; To General reserve (the expense is not reversed)"
+            ],
+            [
+              "Unvested options forfeited",
+              "Expense recognised earlier is reversed through the estimate of options expected to vest"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 April year 1, 1,000 options are granted to each of 100 employees, vesting after 3 years of service. Fair value per option is ₹60. At the end of year 1, 10% of employees are expected to leave in total; at the end of year 2 the estimate is 12%; finally 85 employees stay. Compute the expense each year.",
+          "steps": [
+            "Year 1: 1,00,000 × 90% × 60 × 1/3 = ₹18,00,000.",
+            "Year 2: cumulative 1,00,000 × 88% × 60 × 2/3 = ₹35,20,000; expense = 35,20,000 − 18,00,000 = ₹17,20,000.",
+            "Year 3: cumulative 85,000 × 60 = ₹51,00,000; expense = 51,00,000 − 35,20,000 = ₹15,80,000."
+          ],
+          "answer": "Expense ₹18,00,000, ₹17,20,000 and ₹15,80,000; total ₹51,00,000 = 85,000 options × ₹60."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balance sheet",
+              "text": "Stock options outstanding is shown under reserves and surplus (other equity)."
+            },
+            {
+              "label": "Graded vesting",
+              "text": "Each tranche is treated as a separate grant."
+            },
+            {
+              "label": "Cash-settled awards (SARs)",
+              "text": "A liability, remeasured at each reporting date until settled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frameworks",
+      "title": "Which method applies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Framework",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Ind AS 102",
+              "**Fair value** at grant date for equity-settled awards; intrinsic value only in rare cases where fair value cannot be estimated reliably"
+            ],
+            [
+              "ICAI Guidance Note (AS companies)",
+              "The revised Guidance Note (2020) requires the fair value method for grants on or after 1 April 2021; earlier, the intrinsic value method was permitted with disclosure of fair value impact"
+            ],
+            [
+              "SEBI regulations",
+              "Listed companies follow the applicable accounting standards or Guidance Note"
+            ],
+            [
+              "Income tax",
+              "The perquisite is taxed in the employee's hands on exercise, on fair market value less exercise price"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Intrinsic value method",
+            "definition": "Cost = market price − exercise price at grant; often nil."
+          },
+          "b": {
+            "term": "Fair value method",
+            "definition": "Cost = option value from a pricing model, including time value."
+          },
+          "difference": "Whether time value is counted.",
+          "test": "An at-the-money option has zero intrinsic value but positive fair value.",
+          "common_error": "Remeasuring an equity-settled option's fair value every year."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is an expense recorded when the company pays no cash?",
+              "a": "Because the options are remuneration for services. The company gives up value, in the form of shares at a discount to their worth, which would otherwise have fetched cash."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Intrinsic value = market price − exercise price."
+            },
+            {
+              "angle": "Ind AS 102 requires the fair value method."
+            },
+            {
+              "angle": "Black–Scholes is an option pricing model."
+            },
+            {
+              "angle": "ESOP cost is recognised over the vesting period."
+            },
+            {
+              "angle": "Minimum vesting period: one year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

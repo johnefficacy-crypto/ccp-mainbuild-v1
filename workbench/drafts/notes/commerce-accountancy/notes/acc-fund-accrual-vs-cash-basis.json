@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-accrual-vs-cash-basis",
+  "title": "Accrual vs cash basis",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "9a3d5d30-7b6d-4220-8e29-3bd4251eedfc",
+    "microtopic_name": "Accrual vs cash basis"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 1, Disclosure of Accounting Policies",
+    "ICAI Study Material, Accounting (Foundation)",
+    "Companies Act, 2013, Section 128(1)"
+  ],
+  "one_line": "On the accrual basis revenue and expenses are recognised when earned and incurred; on the cash basis, only when cash moves. Companies must use accrual under Section 128 of the Companies Act, 2013.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "accrual",
+      "prompt": "Define the accrual basis.",
+      "answer": "Transactions are recognised when they occur, not when cash is received or paid.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "cash",
+      "prompt": "Define the cash basis.",
+      "answer": "Revenue is recorded when cash is received and expenses when cash is paid.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "law",
+      "prompt": "Which basis must companies follow?",
+      "answer": "Accrual basis and double entry, under Section 128(1) of the Companies Act, 2013.",
+      "section_key": "law"
+    },
+    {
+      "key": "items",
+      "prompt": "Which adjustments arise only under accrual?",
+      "answer": "Outstanding and prepaid expenses, accrued income and income received in advance.",
+      "section_key": "adjust"
+    },
+    {
+      "key": "hybrid",
+      "prompt": "What is the hybrid basis?",
+      "answer": "Income on cash basis and expenses on accrual basis; used by some professionals.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "convert",
+      "prompt": "How is cash paid converted to expense for the year?",
+      "answer": "Cash paid + closing outstanding − opening outstanding − closing prepaid + opening prepaid.",
+      "section_key": "adjust"
+    },
+    {
+      "key": "npo",
+      "prompt": "Which statement of a non-profit body is on cash basis?",
+      "answer": "The receipts and payments account; the income and expenditure account is on accrual basis.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "The two bases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Accrual (mercantile)",
+            "Cash"
+          ],
+          "rows": [
+            [
+              "Revenue recognised",
+              "When earned",
+              "When received"
+            ],
+            [
+              "Expense recognised",
+              "When incurred",
+              "When paid"
+            ],
+            [
+              "Credit transactions",
+              "Recorded",
+              "Ignored until settled"
+            ],
+            [
+              "Outstanding, prepaid, accrued items",
+              "Appear",
+              "Do not appear"
+            ],
+            [
+              "Profit",
+              "Matches effort and result of the period",
+              "Depends on timing of cash"
+            ],
+            [
+              "Balance sheet",
+              "Shows debtors, creditors, accruals",
+              "Incomplete"
+            ],
+            [
+              "Acceptance",
+              "Required by AS 1 and the Companies Act",
+              "Small traders, professionals, some government accounts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Accrual** is a fundamental accounting assumption under AS 1. A **hybrid** basis (income when received, expenses when incurred) is sometimes used by professionals for prudence."
+        }
+      ]
+    },
+    {
+      "key": "adjust",
+      "title": "Adjustments under accrual",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Meaning",
+            "Balance sheet"
+          ],
+          "rows": [
+            [
+              "Outstanding expense",
+              "Incurred, not yet paid",
+              "Current liability"
+            ],
+            [
+              "Prepaid expense",
+              "Paid, relates to the next period",
+              "Current asset"
+            ],
+            [
+              "Accrued income",
+              "Earned, not yet received",
+              "Current asset"
+            ],
+            [
+              "Income received in advance",
+              "Received, not yet earned",
+              "Current liability"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Expense for the year",
+          "latex": "\\text{Paid} + \\text{Closing outstanding} - \\text{Opening outstanding} + \\text{Opening prepaid} - \\text{Closing prepaid}"
+        },
+        {
+          "type": "formula",
+          "label": "Income for the year",
+          "latex": "\\text{Received} + \\text{Closing accrued} - \\text{Opening accrued} + \\text{Opening advance} - \\text{Closing advance}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Salaries paid in the year are ₹6,00,000. Outstanding salaries were ₹40,000 at the start and ₹55,000 at the end. Rent received is ₹2,40,000; rent received in advance was ₹20,000 at the start and ₹30,000 at the end. Find salary expense and rent income on accrual basis.",
+          "steps": [
+            "Salaries = 6,00,000 + 55,000 − 40,000 = ₹6,15,000.",
+            "Rent income = 2,40,000 + 20,000 − 30,000 = ₹2,30,000."
+          ],
+          "answer": "Salary expense ₹6,15,000; rent income ₹2,30,000."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Effect on profit",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In March a consultant bills ₹5,00,000, of which ₹3,00,000 is received in March and the rest in April. March expenses are ₹2,00,000, of which ₹50,000 is paid in April. Find March profit on both bases.",
+          "steps": [
+            "Accrual: 5,00,000 − 2,00,000 = ₹3,00,000.",
+            "Cash: 3,00,000 − 1,50,000 = ₹1,50,000."
+          ],
+          "answer": "Accrual profit ₹3,00,000; cash profit ₹1,50,000. The difference is the debtors of ₹2,00,000 less outstanding expenses of ₹50,000."
+        },
+        {
+          "type": "formula",
+          "label": "Reconciliation",
+          "latex": "\\text{Accrual profit} = \\text{Cash profit} + \\Delta\\,\\text{Debtors and prepaid} - \\Delta\\,\\text{Creditors and outstanding}"
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Accrual basis",
+            "definition": "Recognises income earned and expenses incurred in the period."
+          },
+          "b": {
+            "term": "Cash basis",
+            "definition": "Recognises only cash received and paid in the period."
+          },
+          "difference": "The timing of recognition.",
+          "test": "Are there debtors or outstanding expenses in the accounts? Then it is accrual.",
+          "common_error": "Thinking accrual accounts ignore cash: cash transactions are recorded too."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Law and practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Companies",
+              "text": "Section 128(1) requires books on the **accrual basis** and according to the **double-entry system**."
+            },
+            {
+              "label": "Income tax",
+              "text": "Section 145 of the Income-tax Act lets an assessee follow either the cash or the mercantile system regularly for business and professional income."
+            },
+            {
+              "label": "Government",
+              "text": "Government of India accounts are largely on cash basis; a move to accrual accounting has been recommended."
+            },
+            {
+              "label": "Non-profit bodies",
+              "text": "The receipts and payments account is a cash summary; the income and expenditure account is on accrual."
+            },
+            {
+              "label": "Cash flow statement",
+              "text": "Restates accrual results on a cash basis for users."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Merits of accrual",
+              "text": "Proper matching; a true and fair view; shows amounts owed and owing."
+            },
+            {
+              "label": "Demerits of accrual",
+              "text": "More complex; involves estimates; profit may not be backed by cash."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under accrual, year-end **cut-off** matters: goods despatched and invoiced before the year end are sales of that year even if unpaid, and expenses for services already received are provided for even if the bill has not arrived."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a profitable company on accrual basis always have cash?",
+              "a": "No. Profit may be tied up in debtors and stock. That is why the cash flow statement is prepared alongside the profit and loss account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Under the accrual basis, income is recorded when earned."
+            },
+            {
+              "angle": "Outstanding expenses arise only under the accrual basis."
+            },
+            {
+              "angle": "Companies must maintain books on accrual basis (Section 128)."
+            },
+            {
+              "angle": "Receipts and payments account is prepared on cash basis."
+            },
+            {
+              "angle": "Accrual is a fundamental accounting assumption under AS 1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

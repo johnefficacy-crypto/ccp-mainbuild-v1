@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-oth-as22-deferred-tax",
+  "title": "AS 22: deferred tax",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Other Accounting Topics",
+    "topic_id": "37d508c2-98ce-4e2b-9a41-bc4d058942f3",
+    "microtopic_id": "45fdd5a8-54b2-4f57-86f8-e3dbcb964dd9",
+    "microtopic_name": "AS 22 — deferred tax"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 22, Accounting for Taxes on Income",
+    "Companies (Accounting Standards) Rules, 2021",
+    "ICAI Study Material, Advanced Accounting (Intermediate)",
+    "Ind AS 12, Income Taxes"
+  ],
+  "one_line": "AS 22 recognises deferred tax on timing differences between accounting and taxable income; a deferred tax asset needs reasonable certainty of future taxable income, or virtual certainty where there are unabsorbed losses.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "expense",
+      "prompt": "What does tax expense comprise?",
+      "answer": "Current tax and deferred tax.",
+      "section_key": "concept"
+    },
+    {
+      "key": "timing",
+      "prompt": "Define timing differences.",
+      "answer": "Differences between taxable income and accounting income that originate in one period and can reverse in later periods.",
+      "section_key": "concept"
+    },
+    {
+      "key": "permanent",
+      "prompt": "Define permanent differences.",
+      "answer": "Differences that originate in one period and do not reverse later; no deferred tax arises.",
+      "section_key": "concept"
+    },
+    {
+      "key": "dtl",
+      "prompt": "When does a deferred tax liability arise?",
+      "answer": "When accounting income exceeds taxable income because of timing differences, as with higher tax depreciation.",
+      "section_key": "concept"
+    },
+    {
+      "key": "dta",
+      "prompt": "When is a deferred tax asset recognised?",
+      "answer": "Only if there is reasonable certainty of sufficient future taxable income.",
+      "section_key": "asset"
+    },
+    {
+      "key": "virtual",
+      "prompt": "What test applies with unabsorbed depreciation or carried-forward losses?",
+      "answer": "Virtual certainty supported by convincing evidence.",
+      "section_key": "asset"
+    },
+    {
+      "key": "rate",
+      "prompt": "At what rates is deferred tax measured?",
+      "answer": "Tax rates and laws enacted or substantively enacted by the balance sheet date; not discounted.",
+      "section_key": "measure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Accounting income** follows the Companies Act and accounting standards; **taxable income** follows the Income-tax Act. The two differ. Charging only the tax actually payable would mismatch tax with the profit reported. **AS 22** therefore requires **deferred tax** on **timing differences**, so that **tax expense = current tax + deferred tax**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Difference",
+            "Meaning",
+            "Examples",
+            "Deferred tax?"
+          ],
+          "rows": [
+            [
+              "Timing",
+              "Originates in one period and is capable of reversing in one or more later periods",
+              "Depreciation by different methods or rates; expenses allowed on payment (Section 43B); provision for doubtful debts; preliminary expenses",
+              "Yes"
+            ],
+            [
+              "Permanent",
+              "Does not reverse",
+              "Donations and fines disallowed; exempt income; personal expenses",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Accounting income > taxable income (timing)",
+              "**Deferred tax liability (DTL)**: more tax will be paid later"
+            ],
+            [
+              "Accounting income < taxable income (timing)",
+              "**Deferred tax asset (DTA)**: less tax will be paid later"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit before depreciation and tax is ₹10,00,000. Book depreciation is ₹1,00,000; tax depreciation is ₹1,60,000. A fine of ₹20,000 is charged in the books. Tax rate 25%. Compute current tax, deferred tax and tax expense.",
+          "steps": [
+            "Accounting income = 10,00,000 − 1,00,000 − 20,000 = ₹8,80,000.",
+            "Taxable income = 10,00,000 − 1,60,000 = ₹8,40,000 (fine disallowed).",
+            "Current tax = 25% × 8,40,000 = ₹2,10,000.",
+            "Timing difference = 60,000; DTL = 25% × 60,000 = ₹15,000.",
+            "Tax expense = 2,10,000 + 15,000 = ₹2,25,000."
+          ],
+          "answer": "Current tax ₹2,10,000; deferred tax liability ₹15,000; total tax expense ₹2,25,000. The fine is a permanent difference and creates no deferred tax."
+        }
+      ]
+    },
+    {
+      "key": "asset",
+      "title": "Deferred tax assets: prudence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Recognise the DTA when there is"
+          ],
+          "rows": [
+            [
+              "General",
+              "**Reasonable certainty** that sufficient future taxable income will be available"
+            ],
+            [
+              "Unabsorbed depreciation or carry-forward of losses under tax laws",
+              "**Virtual certainty supported by convincing evidence** that sufficient future taxable income will be available"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convincing evidence",
+              "text": "For example, a binding export order or a profitable contract already in hand; projections alone are not enough."
+            },
+            {
+              "label": "Review",
+              "text": "The carrying amount of DTAs is reviewed at each balance sheet date and written down or written back."
+            },
+            {
+              "label": "Deferred tax liabilities",
+              "text": "Recognised for all timing differences, subject to materiality."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company has a tax loss of ₹40 lakh to carry forward. It has no firm orders but expects a recovery. Tax rate 25%. Should it recognise a DTA of ₹10 lakh?",
+          "steps": [
+            "Carried-forward losses exist, so the test is virtual certainty supported by convincing evidence.",
+            "An expected recovery without binding evidence does not meet it."
+          ],
+          "answer": "No DTA is recognised. It is reassessed each year and recognised when the evidence exists."
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measurement and presentation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rates",
+              "text": "Tax rates and tax laws **enacted or substantively enacted** by the balance sheet date."
+            },
+            {
+              "label": "No discounting",
+              "text": "Deferred tax assets and liabilities are **not discounted** to present value."
+            },
+            {
+              "label": "Offsetting",
+              "text": "DTA and DTL are set off if there is a legally enforceable right to set off current tax and they relate to the same taxation law."
+            },
+            {
+              "label": "Balance sheet",
+              "text": "Shown as **deferred tax liabilities (net)** under non-current liabilities, or **deferred tax assets (net)** under non-current assets; separate from current tax."
+            },
+            {
+              "label": "Profit and loss",
+              "text": "Deferred tax is part of tax expense for the period."
+            },
+            {
+              "label": "Tax holiday (Sections 10A, 10B, 80-IA)",
+              "text": "Deferred tax on timing differences that **reverse during the holiday** is not recognised; that on differences reversing after it is recognised."
+            },
+            {
+              "label": "MAT",
+              "text": "Minimum alternate tax is current tax; MAT credit is recognised as an asset when there is convincing evidence of normal tax liability in the set-off period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indas",
+      "title": "AS 22 and Ind AS 12",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "AS 22",
+            "Ind AS 12"
+          ],
+          "rows": [
+            [
+              "Approach",
+              "Income statement: timing differences",
+              "Balance sheet: temporary differences between carrying amount and tax base"
+            ],
+            [
+              "Scope",
+              "Narrower",
+              "Wider: includes revaluations, fair value adjustments in business combinations"
+            ],
+            [
+              "DTA recognition",
+              "Reasonable certainty; virtual certainty with losses",
+              "Probable that future taxable profit will be available"
+            ],
+            [
+              "Recognition outside profit or loss",
+              "In profit and loss",
+              "Follows the item: OCI or equity where the item is there"
+            ],
+            [
+              "Discounting",
+              "Not permitted",
+              "Not permitted"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Timing difference",
+            "definition": "Reverses in a later period; gives rise to deferred tax."
+          },
+          "b": {
+            "term": "Permanent difference",
+            "definition": "Never reverses; affects only the current tax of the period."
+          },
+          "difference": "Capable of reversal or not.",
+          "test": "Depreciation: timing. Fines and donations: permanent.",
+          "common_error": "Creating deferred tax on a disallowed penalty."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a deferred tax liability payable to the government?",
+              "a": "Not at the balance sheet date. It is an accounting recognition of tax that will become payable when the timing difference reverses, for example when tax depreciation falls below book depreciation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Deferred tax arises from timing differences."
+            },
+            {
+              "angle": "Permanent differences do not give rise to deferred tax."
+            },
+            {
+              "angle": "DTA with unabsorbed losses requires virtual certainty supported by convincing evidence."
+            },
+            {
+              "angle": "Deferred tax is not discounted."
+            },
+            {
+              "angle": "Higher depreciation for tax than in the books creates a deferred tax liability."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
