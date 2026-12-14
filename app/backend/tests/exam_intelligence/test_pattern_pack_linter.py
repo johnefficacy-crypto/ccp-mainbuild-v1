@@ -261,7 +261,7 @@ _AUTHORED = sorted(WORKBENCH.glob("*/*.json"))
 
 
 def test_the_authored_packs_are_the_expected_set():
-    assert [f"{p.parent.name}/{p.name}" for p in _AUTHORED] == [
+    assert [f"{p.parent.name}/{p.name}" for p in _AUTHORED] == sorted([
         "ifsca-grade-a/2025-phase-i.json", "ifsca-grade-a/2025-phase-ii.json",
         "national-nabard-grade-a/2025-phase-i.json", "national-nabard-grade-a/2025-phase-ii.json",
         "national-ssc-combined-graduate-level-cgl/2026-tier-i.json",
@@ -275,7 +275,36 @@ def test_the_authored_packs_are_the_expected_set():
         "pfrda-grade-a/2026-phase-i.json", "pfrda-grade-a/2026-phase-ii.json",
         "sebi-grade-a/2025-phase-i.json", "sebi-grade-a/2025-phase-ii.json",
         "upsc-cse/2026-mains.json", "upsc-cse/2026-prelims.json",
-    ]
+    ] + _PATTERN_DATA_5)
+
+
+#: PATTERN-DATA-5 (2026-12-14): notices with a local official PDF and a structure the format can state.
+_PATTERN_DATA_5 = [
+    "ibps-po/2026-mains.json", "ibps-po/2026-prelims.json",
+    "national-ibps-clerk/2026-mains.json", "national-ibps-clerk/2026-prelims.json",
+    "national-ibps-rrb-office-assistant/2026-mains.json", "national-ibps-rrb-office-assistant/2026-prelims.json",
+    "national-ibps-rrb-officer-scale-i-ii-iii/2026-mains.json",
+    "national-ibps-rrb-officer-scale-i-ii-iii/2026-prelims.json",
+    "national-rbi-assistant/2025-mains.json", "national-rbi-assistant/2025-prelims.json",
+    "national-sbi-clerk-junior-associate/2026-mains.json", "national-sbi-clerk-junior-associate/2026-prelims.json",
+    "sbi-po/2026-mains.json",
+    # COV-WAVES-1 D9 (owner, 2026-12-14): prelims section marks = questions, 1 mark each (the notice gives
+    # only "Total Maximum Marks 100").
+    "sbi-po/2026-prelims.json",
+    # COV-WAVES-1 D4: question counts from UPSC's own question papers (secondary_web, upsc.gov.in).
+    "national-upsc-combined-defence-services-cds/2027-written-exam.json",
+    "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
+    # COV-WAVES-1 D5: the 2026 notice's pattern carried to the 2027 cycle (cycle.pattern_from_year).
+    "national-upsc-capf-assistant-commandant/2027-written.json",
+    "national-upsc-indian-forest-service/2027-cse-prelims.json",
+    # COV-WAVES-1-FIX1 F5: the D7 hold lifts; CAT-WAVES-1 defines teaching-research-aptitude from the UGC Paper-I
+    # syllabus (workbench/eligibility/sources/national-ugc-net/paper-i-syllabus.*).
+    "national-ugc-net/2026-cbt.json",
+]
+
+#: Held out of staging (workbench/pattern/held, see its README): SSC JE until PACK-SEL-1 (D2). UGC NET's D7 hold
+#: lifted in COV-WAVES-1-FIX1. They must still lint clean.
+_HELD = sorted(WORKBENCH.parent.glob("held/*/*.json"))
 
 
 @pytest.mark.parametrize("path", _AUTHORED, ids=lambda p: f"{p.parent.name}/{p.stem}")
@@ -345,6 +374,104 @@ def test_nabard_phase_ii_objective_paper_is_never_averaged():
     assert varying == ["Paper II: ESI & ARD (Objective)"]
 
 
+#: Subjects CAT-WAVES-1 creates (not live when PATTERN-DATA-5 was written): a pack may name only these by
+#: slug, and the importer resolves them at stage time (422 subject_not_resolved until CAT-WAVES-1 has run).
+_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary", "teaching-research-aptitude"}
+_HELD_SLUG_SUBJECTS_ALLOWED = {"civil-engineering", "mechanical-engineering", "electrical-engineering"}
+
+
 def test_no_authored_pack_names_a_subject_by_slug():
     for path in _AUTHORED:
-        assert "subject_slug" not in path.read_text(encoding="utf-8"), path.name
+        pack = json.loads(path.read_text(encoding="utf-8"))
+        slugs = {s["subject_slug"] for ph in pack["phases"] for sec in ph["sections"] for s in sec["subjects"]
+                 if "subject_slug" in s}
+        assert slugs <= _SLUG_SUBJECTS_ALLOWED, (path.name, slugs - _SLUG_SUBJECTS_ALLOWED)
+    for path in _HELD:
+        pack = json.loads(path.read_text(encoding="utf-8"))
+        slugs = {s["subject_slug"] for ph in pack["phases"] for sec in ph["sections"] for s in sec["subjects"]
+                 if "subject_slug" in s}
+        assert slugs <= _HELD_SLUG_SUBJECTS_ALLOWED, (path.name, slugs - _HELD_SLUG_SUBJECTS_ALLOWED)
+
+
+def test_held_packs_are_the_expected_set_and_lint_clean():
+    assert [f"{p.parent.name}/{p.name}" for p in _HELD] == [
+        "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
+    ]
+    for path in _HELD:
+        report = lint_file(path, repo_root=REPO_ROOT)
+        assert report["ok"], (path.name, report["errors"])
+
+
+def test_carried_forward_packs_cite_the_earlier_notice():
+    for name, year, notice in [("national-upsc-capf-assistant-commandant/2027-written.json", 2027, 2026),
+                               ("national-upsc-indian-forest-service/2027-cse-prelims.json", 2027, 2026)]:
+        pack = Pack.model_validate(_authored(name))
+        assert (pack.cycle.year, pack.cycle.pattern_from_year) == (year, notice)
+        assert pack.source.manifest_path.endswith(f"/{notice}.manifest.json")
+        assert pack.cycle.pattern_note() == f"pattern from {notice} notice"
+        report = lint_file(WORKBENCH / name, repo_root=REPO_ROOT)
+        assert "pattern_carried_forward" in [w["code"] for w in report["warnings"]]
+
+
+_UPSC_2027 = ["national-upsc-combined-defence-services-cds/2027-written-exam.json",
+              "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
+              "national-upsc-capf-assistant-commandant/2027-written.json",
+              "national-upsc-indian-forest-service/2027-cse-prelims.json"]
+
+
+def test_upsc_question_counts_cite_upsc_question_papers_as_official_documents():
+    """F3: the counts the notices do not state come from UPSC's own question papers, cited as
+    official_document (url, sha256, page), never secondary_web."""
+    for name in _UPSC_2027:
+        pack = _authored(name)
+        external = [ev for ev in pack["evidence"] if ev.get("kind", "pdf") != "pdf"]
+        assert external and all(ev["kind"] == "official_document" for ev in external), name
+        for ev in external:
+            assert ev["url"].startswith("https://www.upsc.gov.in/uploads/"), (name, ev["url"])
+        counts = {ev["field_path"] for ev in external if ev["field_path"].endswith(".question_count")}
+        sections = {f"phases.0.sections.{j}.question_count" for j, sec in enumerate(pack["phases"][0]["sections"])
+                    if sec.get("question_count") is not None}
+        assert counts == sections, name
+
+
+#: The source rule (F3, locked 2026-12-14): secondary_web never proves a pack field. The one pack that
+#: predates it keeps its two question counts until it is re-authored; no other pack may carry one.
+_SECONDARY_WEB_GRANDFATHERED = {"upsc-cse/2026-prelims.json"}
+
+
+def test_no_new_pack_proves_a_field_with_secondary_web():
+    for path in _AUTHORED + _HELD:
+        name = f"{path.parent.name}/{path.name}"
+        kinds = {ev.get("kind", "pdf") for ev in json.loads(path.read_text(encoding="utf-8"))["evidence"]}
+        if name in _SECONDARY_WEB_GRANDFATHERED:
+            continue
+        assert "secondary_web" not in kinds, name
+
+
+def test_nda_general_ability_test_is_two_parts_of_one_paper():
+    pack = _authored("national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json")
+    phase = pack["phases"][0]
+    assert [(p["label"], p["duration_mins"]) for p in phase["papers"]] == [
+        ("Paper I: Mathematics", 150), ("Paper II: General Ability Test", 150)]
+    rows = [(s["section_label"], s["question_count"], s["marks"], s["paper"],
+             [r.get("subject_id") or r.get("subject_slug") for r in s["subjects"]]) for s in phase["sections"]]
+    assert rows == [
+        ("Mathematics", 120, 300, "Paper I: Mathematics", ["mathematics-senior-secondary"]),
+        ("Part A — English", 50, 200, "Paper II: General Ability Test", ["55555555-5555-5555-5555-555555555552"]),
+        ("Part B — General Knowledge", 100, 400, "Paper II: General Ability Test",
+         ["cf18392b-3ee8-4046-b6bf-8a0b415bf209"])]
+    ranges = {ev["field_path"]: ev.get("item_range") for ev in pack["evidence"]
+              if ev.get("kind") == "official_document"}
+    assert ranges["phases.0.sections.1.question_count"] == [1, 50]
+    assert ranges["phases.0.sections.2.question_count"] == [51, 150]
+
+
+def test_sbi_po_prelims_marks_are_one_per_question_by_owner_decision_d9():
+    """D9: the SBI PO 2026 notice states the prelims counts (40/30/30) and "Total Maximum Marks 100", not
+    per-section marks. The owner set 1 mark per question; the sections must add up to the stated total."""
+    pack = _authored("sbi-po/2026-prelims.json")
+    phase = pack["phases"][0]
+    assert [(s["section_label"], s["question_count"], s["marks"]) for s in phase["sections"]] == [
+        ("English Language", 40, 40), ("Quantitative Aptitude", 30, 30), ("Reasoning Ability", 30, 30)]
+    assert sum(s["marks"] for s in phase["sections"]) == phase["total_marks"] == 100
+    assert all(s["negative_marking"] == {"form": "fraction", "value": "1/4"} for s in phase["sections"])

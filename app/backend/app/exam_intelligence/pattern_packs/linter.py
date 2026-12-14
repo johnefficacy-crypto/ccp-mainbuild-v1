@@ -43,6 +43,23 @@ PATTERN-DATA-3 (all backward compatible: packs without these lint as before):
   evidence_kind_conflict       a field has both a pdf and a secondary_web entry
                                (official text wins: drop the secondary one)
   secondary_url_invalid        secondary_web evidence whose url is not https
+
+COV-WAVES-1-FIX1:
+
+  official_url_invalid         official_document evidence whose url is not https on an
+                               official host (OFFICIAL_HOST_SUFFIXES)
+  item_range_mismatch          an item_range whose size is not the claimed count, on a
+                               field that is not a count, or whose first/last item
+                               number is not in the quote
+  page_out_of_bounds / evidence_quote_length / evidence_number_missing apply to
+  official_document entries too (pages are bounds-checked only for order).
+  Warning secondary_web_pack_field: a pack field proved by secondary_web. The source
+  rule (F3, locked) allows secondary_web only for syllabus lines, never for a pack
+  field; the one pack that predates the rule (upsc-cse/2026-prelims) is listed by the
+  authored-pack tests.
+
+Vulgar fractions (F2): a duration in minutes also matches "N½ hours" / "N ¼ hour"
+/ "N ¾ hrs" (½ ¼ ¾, with or without a space): "2½ Hours" proves 150.
   duplicate_paper              two papers of a phase share a label
   paper_unknown                a section names a paper its phase does not list
   paper_unused                 a listed paper no section belongs to
@@ -67,7 +84,8 @@ The sums are checked only when both sides are present. Phase-level
 (SSC CGL Tier-II: 1 mark vs 0.50) records them per section.
 
 Warnings: ``phase_unverified`` (offline, phase slugs not checked against the
-cycle).
+cycle); ``pattern_carried_forward`` (``cycle.pattern_from_year`` is set: the
+notice is for an earlier cycle and the manifest is checked against that year).
 """
 from __future__ import annotations
 
@@ -94,7 +112,7 @@ from app.exam_intelligence.pattern_packs.normalise import NotNormalisable, fract
 
 __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources",
            "claimed_values", "claim_in_quote", "quote_issues", "number_word_in", "secondary_entries",
-           "SECONDARY_LABEL"]
+           "SECONDARY_LABEL", "official_document_entries", "OFFICIAL_DOCUMENT_LABEL"]
 
 MIN_QUOTE_WORDS = 2
 MAX_QUOTE_WORDS = 40
@@ -103,6 +121,12 @@ PHASE_FIELDS = ("total_questions", "total_marks", "duration_mins", "negative_mar
 SECTION_FIELDS = ("question_count", "marks", "duration_mins", "negative_marking")
 PAPER_FIELDS = ("duration_mins",)
 SECONDARY_LABEL = "SECONDARY (not machine-verified)"
+OFFICIAL_DOCUMENT_LABEL = "OFFICIAL DOCUMENT (not the staged PDF; not machine-verified)"
+#: Hosts an official_document url may name (host equals one, or ends with "." + one).
+OFFICIAL_HOST_SUFFIXES = ("gov.in", "nic.in", "upsc.gov.in", "rbi.org.in", "ibps.in", "sbi.co.in", "sbi.bank.in",
+                          "bank.sbi", "nta.ac.in")
+_VULGAR = {"½": Decimal("0.5"), "¼": Decimal("0.25"), "¾": Decimal("0.75")}
+_FRACTION_HOURS = re.compile(r"(\d+)?\s*([½¼¾])\s*(?:hours?|hrs?)\b", re.IGNORECASE)
 
 _UNITS = ("one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
           "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen", "twenty")
@@ -232,12 +256,65 @@ def claim_in_quote(field_path: str, value: Any, quote: str) -> bool:
             return False
         if minutes == 30 and "half an hour" in text:
             return True
+        if minutes in _fraction_hour_minutes(quote):
+            return True
         if minutes % 60 == 0 and "hour" in text:
             hours = minutes / 60
-            return number_in_quote(hours, quote) or (minutes == 60 and "one hour" in text) \
-                or number_word_in(hours, text)
+            # "2½ Hours" is 150 minutes, never "2 hours" (F2): fraction forms are read above only.
+            whole = _FRACTION_HOURS.sub(" ", quote)
+            return number_in_quote(hours, whole) or (minutes == 60 and "one hour" in text) \
+                or number_word_in(hours, normalise(whole))
         return number_word_in(minutes, text)
     return False
+
+
+def _fraction_hour_minutes(quote: str) -> set[Decimal]:
+    """Minutes stated with a vulgar fraction of an hour: "2½ Hours" -> 150,
+    "2 ¼ hours" -> 135, "¾ hour" -> 45 (F2)."""
+    out: set[Decimal] = set()
+    for m in _FRACTION_HOURS.finditer(quote or ""):
+        whole = Decimal(m.group(1)) if m.group(1) else Decimal(0)
+        out.add((whole + _VULGAR[m.group(2)]) * 60)
+    return out
+
+
+def _official_host(url: str) -> bool:
+    m = re.match(r"^https://([^\s/:]+)", url or "")
+    if not m:
+        return False
+    host = m.group(1).lower()
+    return any(host == s or host.endswith("." + s) for s in OFFICIAL_HOST_SUFFIXES)
+
+
+def _official_document_issues(ev) -> list[dict[str, str]]:
+    """Shape only (the document is not the staged PDF): an official https url,
+    ordered pages, a 2-40 word quote holding the value, or an item_range whose
+    size is the count and whose first or last item number is quoted."""
+    out: list[dict[str, str]] = []
+    if not _official_host(ev.url):
+        out.append(_issue("official_url_invalid", "url",
+                          "official_document evidence needs an https url on an official host"))
+    if ev.page_end < ev.page_start:
+        out.append(_issue("page_out_of_bounds", "page_start", "page_end is before page_start"))
+    words = word_count(ev.quote)
+    if not MIN_QUOTE_WORDS <= words <= MAX_QUOTE_WORDS:
+        out.append(_issue("evidence_quote_length", "quote",
+                          f"{words} words; must be {MIN_QUOTE_WORDS}-{MAX_QUOTE_WORDS}"))
+        return out
+    if ev.item_range is not None:
+        first, last = ev.item_range
+        size = _decimal(ev.claim_value)
+        quoted = {int(n) for n in re.findall(r"(?<![\d.])(\d+)\s*\.", ev.quote)}
+        if (not ev.field_path.endswith(_COUNT_FIELDS) or size != Decimal(last - first + 1)
+                or not ({first, last} & quoted)):
+            out.append(_issue("item_range_mismatch", "item_range",
+                              f"items {first}-{last} do not prove the count {ev.claim_value} "
+                              "(size, count field, and the first or last item number quoted as 'N.')"))
+        return out
+    if not claim_in_quote(ev.field_path, ev.claim_value, ev.quote):
+        out.append(_issue("evidence_number_missing", "quote",
+                          f"the claimed value {ev.claim_value} is not in the quote"))
+    return out
 
 
 def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
@@ -247,6 +324,8 @@ def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
     out: list[dict[str, str]] = []
     if getattr(ev, "is_secondary", False):
         return _secondary_issues(ev)
+    if getattr(ev, "is_official_document", False):
+        return _official_document_issues(ev)
     in_bounds = ev.page_end >= ev.page_start and (page_count is None or ev.page_end <= page_count)
     if not in_bounds:
         out.append(_issue("page_out_of_bounds", "page_start",
@@ -300,6 +379,15 @@ def secondary_entries(pack: Pack) -> list[dict[str, Any]]:
              "publisher": ev.publisher, "retrieved_on": ev.retrieved_on.isoformat() if ev.retrieved_on else None,
              "quote": ev.quote}
             for ev in pack.evidence if ev.is_secondary]
+
+
+def official_document_entries(pack: Pack) -> list[dict[str, Any]]:
+    """The pack's official_document values (not on the staged PDF)."""
+    return [{"field_path": ev.field_path, "claim_value": ev.claim_value, "url": ev.url,
+             "pdf_sha256": ev.pdf_sha256.lower(), "page_start": ev.page_start, "page_end": ev.page_end,
+             "item_range": ev.item_range, "publisher": ev.publisher,
+             "retrieved_on": ev.retrieved_on.isoformat() if ev.retrieved_on else None, "quote": ev.quote}
+            for ev in pack.evidence if ev.is_official_document]
 
 
 def _schema_errors(exc: ValidationError) -> list[dict[str, str]]:
@@ -454,12 +542,17 @@ def lint_pack(
     except ValidationError as exc:
         errors.extend(_schema_errors(exc))
         return report
-    report.update(pack_version=pack.pack_version, exam_slug=pack.exam_slug, cycle=pack.cycle.model_dump())
+    report.update(pack_version=pack.pack_version, exam_slug=pack.exam_slug, cycle=pack.cycle.model_dump(
+        exclude={"pattern_from_year"} if pack.cycle.pattern_from_year is None else None))
 
     slugs = None if phase_slugs is None else set(phase_slugs)
     if slugs is None:
         warnings.append(_issue("phase_unverified", "phases",
                                "phase slugs were not checked against the cycle's phases"))
+    if pack.cycle.pattern_from_year is not None:
+        warnings.append(_issue("pattern_carried_forward", "cycle.pattern_from_year",
+                               f"{pack.cycle.pattern_note()} carried to the {pack.cycle.year} cycle; "
+                               "re-check when that cycle's notice lands"))
     errors.extend(_structure_errors(pack, slugs))
     errors.extend(_coverage_errors(pack))
 
@@ -480,8 +573,9 @@ def lint_pack(
                               "pdf_filename": manifest.pdf_filename, "official_url": manifest.official_url}
         if manifest.exam_slug != pack.exam_slug:
             errors.append(_issue("manifest_mismatch", "exam_slug", f"manifest is for '{manifest.exam_slug}'"))
-        if manifest.cycle_year != pack.cycle.year:
-            errors.append(_issue("manifest_mismatch", "cycle.year", f"manifest is for {manifest.cycle_year}"))
+        if manifest.cycle_year != pack.cycle.notice_year:
+            field = "cycle.pattern_from_year" if pack.cycle.pattern_from_year is not None else "cycle.year"
+            errors.append(_issue("manifest_mismatch", field, f"manifest is for {manifest.cycle_year}"))
         if manifest.pdf_sha256.lower() != pack.source.pdf_sha256.lower():
             errors.append(_issue("manifest_mismatch", "source.pdf_sha256",
                                  "the pack and the manifest name different PDFs"))
@@ -526,5 +620,13 @@ def lint_pack(
     if secondary:
         report["summary"]["secondary_evidence"] = len(secondary)
         report["secondary"] = {"label": SECONDARY_LABEL, "entries": secondary}
+        for entry in secondary:
+            warnings.append(_issue("secondary_web_pack_field", entry["field_path"],
+                                   "secondary_web may prove syllabus lines only, never a pack field (F3): "
+                                   "cite the notice or an official document"))
+    official = official_document_entries(pack)
+    if official:
+        report["summary"]["official_document_evidence"] = len(official)
+        report["official_documents"] = {"label": OFFICIAL_DOCUMENT_LABEL, "entries": official}
     report["ok"] = not errors
     return report

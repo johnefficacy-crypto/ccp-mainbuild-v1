@@ -1,0 +1,14 @@
+{
+  "exam_slug": "national-ctet-central-teacher-eligibility-test",
+  "cycle_year": 2026,
+  "cycle_name": "CTET 2026 (II)",
+  "official_url": "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+  "pdf_filename": "ctet-2026-ii.pdf",
+  "pdf_sha256": "c0a090661789d33489953dbee37efb5b06db326babae4b2efdb64013a89b87d4",
+  "page_count": 34,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-14",
+  "server_text_path": "workbench/eligibility/sources/national-ctet-central-teacher-eligibility-test/2026-ii.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)",
+  "notes": "CTET-September 2026 Information Bulletin (22nd edition). The exam moved to 12-13 Dec 2026 (CTET public notice dated 14 Sep 2026, sha256 a6f21bff9e2130f53ab15b6f255a6aca74ac471f1cfd8657a365ec965978b3ef). This is the 2026 (II) cycle ba093f68; 2026.manifest.json is the February 2026 bulletin (2026 (I))."
+}

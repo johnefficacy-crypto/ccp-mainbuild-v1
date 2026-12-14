@@ -1,0 +1,194 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-sbi-clerk-junior-associate",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "5018c4660bc945253f56e7b866d8b22114cdf3fff439311d05a67846f426508b",
+    "document_kind": "notification",
+    "title": "SBI Junior Associates (Customer Support & Sales) 2026 - Detailed Advertisement (CRPD/CR/2026-27/17)",
+    "manifest_path": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "prelims",
+      "answer_mode": "objective",
+      "total_questions": 100,
+      "total_marks": 100,
+      "duration_mins": 60,
+      "negative_marking": {
+        "form": "fraction",
+        "value": "1/4"
+      },
+      "sections": [
+        {
+          "section_label": "English Language",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "marks": 30,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Numerical Ability",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 35,
+          "marks": 35,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Reasoning Ability",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 35,
+          "marks": 35,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 100,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "Total * 100 100 1 Hour"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 100,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "Total * 100 100 1 Hour"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 60,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "Total * 100 100 1 Hour"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4 th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 30,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. English language English 30 30 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 30,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. English language English 30 30 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 20,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. English language English 30 30 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4 th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. Numerical Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. Numerical Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 20,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. Numerical Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4 th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Reasoning Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Reasoning Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 20,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Reasoning Ability * 35 35 20 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4 th of mark assigned for question will be deducted for each wrong answer."
+    }
+  ]
+}

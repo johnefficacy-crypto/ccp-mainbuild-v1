@@ -36,6 +36,25 @@ PATTERN-DATA-3 adds, all optional (packs without them read exactly as before):
   phase ``papers``       ``[{label, duration_mins}]``: a paper whose time is
                          stated for the paper, not per section (PAPER-TIME-1).
   section ``paper``      the label of the phase paper the section belongs to.
+
+COV-WAVES-1-FIX1 adds evidence ``kind`` ``official_document`` (F3): a value an
+official body states in a document other than the pack's notice, e.g. a UPSC
+question paper's "contains 150 items". It carries ``url`` (on an official host),
+``pdf_sha256`` of that document, ``page_start``/``page_end``, ``retrieved_on``,
+``publisher`` and the ``quote``. A count read off a span of numbered items gives
+``item_range`` ``[first, last]`` and quotes the first or last item. Like
+secondary_web it is not on the staged PDF, so the server never checks it and the
+review needs the operator's confirmation. The source rule (locked, F3):
+secondary_web is never used for a new pack field.
+
+COV-WAVES-1 (D5) adds, optional:
+
+  cycle ``pattern_from_year``  the pattern is carried forward from an earlier
+                         cycle's notice: ``cycle.year`` is the cycle the pack
+                         writes to, ``pattern_from_year`` the year of the notice
+                         it cites (the manifest's ``cycle_year``). The source
+                         document is stored with the note "pattern from <year>
+                         notice"; re-check the pack when the later notice lands.
 """
 from __future__ import annotations
 
@@ -93,6 +112,24 @@ def marking_claim(marking: FractionMarking | AbsoluteMarking | NoMarking) -> str
 class PackCycle(_Strict):
     year: int
     cycle_name: NonBlank | None = None
+    #: The year of the earlier notice whose pattern this pack carries forward
+    #: to ``year`` (COV-WAVES-1 D5). Absent: the notice is for ``year`` itself.
+    pattern_from_year: int | None = None
+
+    @model_validator(mode="after")
+    def _carried_from_earlier(self) -> "PackCycle":
+        if self.pattern_from_year is not None and self.pattern_from_year >= self.year:
+            raise ValueError("pattern_from_year must be earlier than year")
+        return self
+
+    @property
+    def notice_year(self) -> int:
+        """The cycle year of the notice the pack cites."""
+        return self.pattern_from_year if self.pattern_from_year is not None else self.year
+
+    def pattern_note(self) -> str | None:
+        """'pattern from <year> notice' for a carried-forward pack, else None."""
+        return None if self.pattern_from_year is None else f"pattern from {self.pattern_from_year} notice"
 
 
 class PackSource(_Strict):
@@ -160,6 +197,7 @@ class PackPhase(_Strict):
 
 EVIDENCE_PDF = "pdf"
 EVIDENCE_SECONDARY_WEB = "secondary_web"
+EVIDENCE_OFFICIAL_DOCUMENT = "official_document"
 
 
 class PackEvidence(_Strict):
@@ -172,21 +210,36 @@ class PackEvidence(_Strict):
     #: ``pdf`` (default): the quote is on ``page_start``-``page_end`` of the
     #: pack's source text. ``secondary_web``: the quote is from ``url``
     #: (internal record only, never shown to aspirants).
-    kind: Literal["pdf", "secondary_web"] = EVIDENCE_PDF
+    #: ``official_document``: the quote is on ``page_start``-``page_end`` of the
+    #: official PDF at ``url`` (sha ``pdf_sha256``), not the pack's notice.
+    kind: Literal["pdf", "secondary_web", "official_document"] = EVIDENCE_PDF
     page_start: Page | None = None
     page_end: Page | None = None
     url: NonBlank | None = None
     retrieved_on: date | None = None
     publisher: NonBlank | None = None
+    #: official_document only: the sha256 of the document at ``url``.
+    pdf_sha256: Sha256 | None = None
+    #: official_document only: a count read off numbered items ``[first, last]``.
+    item_range: Annotated[list[Annotated[int, Field(ge=1)]], Field(min_length=2, max_length=2)] | None = None
     quote: NonBlank
 
     @model_validator(mode="after")
     def _fields_of_kind(self) -> "PackEvidence":
+        if self.kind != EVIDENCE_OFFICIAL_DOCUMENT and (self.pdf_sha256 is not None or self.item_range is not None):
+            raise ValueError("pdf_sha256 / item_range belong to official_document evidence only")
         if self.kind == EVIDENCE_PDF:
             if self.page_start is None or self.page_end is None:
                 raise ValueError("pdf evidence needs page_start and page_end")
             if self.url is not None or self.retrieved_on is not None or self.publisher is not None:
                 raise ValueError("url / retrieved_on / publisher belong to secondary_web evidence only")
+        elif self.kind == EVIDENCE_OFFICIAL_DOCUMENT:
+            if None in (self.url, self.retrieved_on, self.publisher, self.pdf_sha256,
+                        self.page_start, self.page_end):
+                raise ValueError("official_document evidence needs url, pdf_sha256, page_start, page_end, "
+                                 "retrieved_on and publisher")
+            if self.item_range is not None and self.item_range[0] > self.item_range[1]:
+                raise ValueError("item_range must be [first, last] with first <= last")
         else:
             if self.url is None or self.retrieved_on is None or self.publisher is None:
                 raise ValueError("secondary_web evidence needs url, retrieved_on and publisher")
@@ -197,6 +250,15 @@ class PackEvidence(_Strict):
     @property
     def is_secondary(self) -> bool:
         return self.kind == EVIDENCE_SECONDARY_WEB
+
+    @property
+    def is_official_document(self) -> bool:
+        return self.kind == EVIDENCE_OFFICIAL_DOCUMENT
+
+    @property
+    def is_external(self) -> bool:
+        """Not on the staged PDF: never checked by the server, confirmed at review."""
+        return self.kind != EVIDENCE_PDF
 
 
 class Pack(_Strict):

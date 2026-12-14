@@ -1,0 +1,255 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sbi-po",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "22dd33b5141eeb8214937dd4af5121d715bdf85f4a05a2cffdecda3ffe7b509b",
+    "document_kind": "notification",
+    "title": "SBI Probationary Officers 2026 - Detailed Advertisement",
+    "manifest_path": "workbench/eligibility/sources/sbi-po/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/sbi-po/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "mains",
+      "answer_mode": "mixed",
+      "total_marks": 230,
+      "sections": [
+        {
+          "section_label": "Reasoning & Computer Aptitude",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 60,
+          "duration_mins": 50,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            },
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        },
+        {
+          "section_label": "Data Analysis & Interpretation",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 30,
+          "marks": 60,
+          "duration_mins": 45,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness / Economy/ Banking Knowledge",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 60,
+          "marks": 60,
+          "duration_mins": 45,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "eefc39fd-868d-48a6-8fb3-265ed57999d8"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "English Language",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 20,
+          "duration_mins": 40,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Descriptive Paper: Communication Skills",
+          "sort_order": 5,
+          "answer_mode": "descriptive",
+          "question_count": 3,
+          "marks": 30,
+          "duration_mins": 30,
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 230,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "Grand Total 230 3 hours 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 40,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "I Reasoning & Computer Aptitude 40 60 50 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 60,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "I Reasoning & Computer Aptitude 40 60 50 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 50,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "I Reasoning & Computer Aptitude 40 60 50 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "1/4th of marks assigned to that question will be deducted as penalty to arrive at corrected score."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 30,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "II Data Analysis & Interpretation 30 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 60,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "II Data Analysis & Interpretation 30 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 45,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "II Data Analysis & Interpretation 30 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "1/4th of marks assigned to that question will be deducted as penalty to arrive at corrected score."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 60,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "III General Awareness / Economy/ Banking Knowledge 60 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 60,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "III General Awareness / Economy/ Banking Knowledge 60 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 45,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "III General Awareness / Economy/ Banking Knowledge 60 60 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "1/4th of marks assigned to that question will be deducted as penalty to arrive at corrected score."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 40,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "IV English Language 40 20 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 20,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "IV English Language 40 20 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 40,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "IV English Language 40 20 40 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "1/4th of marks assigned to that question will be deducted as penalty to arrive at corrected score."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 3,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "Either Reports writing or Precis Writing (Anyone out of 2 options). 3 30 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 30,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "Descriptive test for 30 marks."
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 30,
+      "page_start": 7,
+      "page_end": 7,
+      "quote": "(Anyone out of 2 options). 3 30 30 minutes"
+    }
+  ]
+}

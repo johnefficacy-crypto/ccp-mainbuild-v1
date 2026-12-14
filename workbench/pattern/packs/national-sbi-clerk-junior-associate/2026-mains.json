@@ -1,0 +1,240 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-sbi-clerk-junior-associate",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "5018c4660bc945253f56e7b866d8b22114cdf3fff439311d05a67846f426508b",
+    "document_kind": "notification",
+    "title": "SBI Junior Associates (Customer Support & Sales) 2026 - Detailed Advertisement (CRPD/CR/2026-27/17)",
+    "manifest_path": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "mains",
+      "answer_mode": "objective",
+      "total_questions": 190,
+      "total_marks": 200,
+      "negative_marking": {
+        "form": "fraction",
+        "value": "1/4"
+      },
+      "sections": [
+        {
+          "section_label": "General/ Financial Awareness",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 50,
+          "duration_mins": 35,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "eefc39fd-868d-48a6-8fb3-265ed57999d8"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "General English",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 35,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 50,
+          "duration_mins": 45,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Reasoning Ability & Computer Aptitude",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 60,
+          "duration_mins": 45,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            },
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 190,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "Total 190 200 2 Hr. 40 min."
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 200,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "Total 190 200 2 Hr. 40 min."
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 50,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. General/ Financial Awareness * 50 50 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 50,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. General/ Financial Awareness * 50 50 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1. General/ Financial Awareness * 50 50 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 40,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. General English English 40 40 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 40,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. General English English 40 40 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 35,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "2. General English English 40 40 35 min."
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 50,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Quantitative Aptitude * 50 50 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 50,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Quantitative Aptitude * 50 50 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 45,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "3. Quantitative Aptitude * 50 50 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4th of mark assigned for question will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 50,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "4. Reasoning Ability & Computer Aptitude * 50 60 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 60,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "4. Reasoning Ability & Computer Aptitude * 50 60 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 45,
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "4. Reasoning Ability & Computer Aptitude * 50 60 45 min."
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 5,
+      "page_end": 5,
+      "quote": "1/4th of mark assigned for question will be deducted for each wrong answer."
+    }
+  ]
+}

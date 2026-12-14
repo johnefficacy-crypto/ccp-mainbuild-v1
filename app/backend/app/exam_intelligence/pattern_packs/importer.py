@@ -59,11 +59,13 @@ from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import usable_pool
 from app.exam_intelligence.pattern_packs.linter import (
     REPO_ROOT,
+    OFFICIAL_DOCUMENT_LABEL,
     SECONDARY_LABEL,
     SourceFiles,
     lint_pack,
     quote_issues,
     read_sources,
+    official_document_entries,
     secondary_entries,
 )
 from app.exam_intelligence.pattern_packs.models import Pack, PackPhase, PackSection
@@ -507,7 +509,10 @@ def stage(
             sb, admin, exam_id=exam_id, exam_cycle_id=cycle_id,
             document_kind=ASSET_DOCUMENT_KIND, title=pack.source.title,
             filename=pdf_filename or "notification.pdf", data=pdf_bytes,
-            source_kind="official_archive", extra_metadata={"pattern_pack_import_id": import_id})
+            source_kind="official_archive",
+            extra_metadata={"pattern_pack_import_id": import_id,
+                            **({"pattern_note": pack.cycle.pattern_note()}
+                               if pack.cycle.pattern_from_year is not None else {})})
         doc_report = {"document_id": str(document["id"]), "reused": False}
     else:
         doc_report = {"document_id": str(document["id"]), "reused": True}
@@ -525,6 +530,8 @@ def stage(
         "status": "awaiting_extraction", "pack": raw, "created_by": admin.get("id"),
         "report": {"lint": lint, "plan": summary, "document": doc_report,
                    "superseded_imports": [str(r["id"]) for r in older],
+                   **({"pattern_note": pack.cycle.pattern_note()}
+                      if pack.cycle.pattern_from_year is not None else {}),
                    **_secondary_report(pack)},
     }
     inserted = _rows(sb.table(TABLE).insert(row))
@@ -556,7 +563,11 @@ def _secondary_report(pack: Pack) -> dict[str, Any]:
     """``{"secondary": {label, entries}}`` when the pack carries secondary_web
     values (shape-linted only, never checked against the PDF), else ``{}``."""
     entries = secondary_entries(pack)
-    return {"secondary": {"label": SECONDARY_LABEL, "entries": entries}} if entries else {}
+    out = {"secondary": {"label": SECONDARY_LABEL, "entries": entries}} if entries else {}
+    official = official_document_entries(pack)
+    if official:
+        out["official_documents"] = {"label": OFFICIAL_DOCUMENT_LABEL, "entries": official}
+    return out
 
 
 def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
@@ -566,7 +577,7 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     ``SECONDARY (not machine-verified)`` instead and gate the review."""
     failures: list[dict[str, Any]] = []
     for k, ev in enumerate(pack.evidence):
-        if ev.is_secondary:
+        if ev.is_external:
             continue
         where = {"path": f"evidence.{k}", "field_path": ev.field_path,
                  "page_start": ev.page_start, "page_end": ev.page_end}
@@ -635,7 +646,7 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     failures = check_evidence(pack, _server_pages(sb, document_id))
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
-                          "entries_checked": sum(1 for ev in pack.evidence if not ev.is_secondary),
+                          "entries_checked": sum(1 for ev in pack.evidence if not ev.is_external),
                           "failures": failures}
     report.update(_secondary_report(pack))
     if failures:
@@ -743,12 +754,14 @@ def review(sb, admin: dict, import_id: str, *, reason: str, confirm_secondary: b
         return {**view(imp), "review": (imp.get("report") or {}).get("review")}
     if imp.get("status") != "committed":
         raise PackImportError(409, {"code": "IMPORT_NOT_COMMITTED", "status": imp.get("status")})
-    secondary = secondary_entries(_pack_of(imp))
+    pack = _pack_of(imp)
+    secondary = secondary_entries(pack) + official_document_entries(pack)
     if secondary and not confirm_secondary:
         raise PackImportError(409, {
             "code": "secondary_unconfirmed", "label": SECONDARY_LABEL, "entries": secondary,
-            "message": "This pack has values from a secondary source that were not machine-verified. "
-                       "Check them, then review again with confirm_secondary (-ConfirmSecondary)."})
+            "message": "This pack has values not on the staged PDF (a secondary source or another official "
+                       "document) that were not machine-verified. Check them, then review again with "
+                       "confirm_secondary (-ConfirmSecondary)."})
     outcome = {"reviewed_by": admin.get("id"), "reviewed_at": _now(), "reason": reason}
     if secondary:
         outcome["secondary_confirmed"] = [e["field_path"] for e in secondary]
