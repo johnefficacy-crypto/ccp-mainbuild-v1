@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-total-productive-maintenance-oee",
+  "title": "Total Productive Maintenance and OEE",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "49ba0646-ce84-4931-b7f9-ceb31f43f40d",
+    "microtopic_name": "Total Productive Maintenance and OEE"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Nakajima, S. (1988), Introduction to TPM",
+    "Japan Institute of Plant Maintenance (JIPM)"
+  ],
+  "one_line": "Total productive maintenance involves every employee in keeping equipment at peak condition, aiming at zero breakdowns, defects and accidents; overall equipment effectiveness measures it as availability × performance × quality.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define total productive maintenance.",
+      "answer": "A company-wide system of maintaining and improving equipment through the participation of all employees, especially operators.",
+      "section_key": "tpm"
+    },
+    {
+      "key": "who",
+      "prompt": "Who is regarded as the father of TPM?",
+      "answer": "Seiichi Nakajima of the Japan Institute of Plant Maintenance.",
+      "section_key": "tpm"
+    },
+    {
+      "key": "oee",
+      "prompt": "Give the OEE formula.",
+      "answer": "Availability × performance × quality.",
+      "section_key": "oee"
+    },
+    {
+      "key": "world",
+      "prompt": "What is the world-class OEE benchmark?",
+      "answer": "85%: availability 90%, performance 95%, quality 99%.",
+      "section_key": "oee"
+    },
+    {
+      "key": "pillars",
+      "prompt": "How many pillars does TPM have?",
+      "answer": "Eight, resting on a 5S foundation.",
+      "section_key": "pillars"
+    },
+    {
+      "key": "jishu",
+      "prompt": "What is autonomous maintenance?",
+      "answer": "Operators themselves clean, inspect, lubricate and do minor repairs on their machines (jishu hozen).",
+      "section_key": "pillars"
+    },
+    {
+      "key": "losses",
+      "prompt": "Name the six big losses.",
+      "answer": "Breakdowns; set-up and adjustment; idling and minor stops; reduced speed; defects and rework; start-up losses.",
+      "section_key": "oee"
+    }
+  ],
+  "sections": [
+    {
+      "key": "tpm",
+      "title": "What TPM is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Total productive maintenance (TPM)** combines preventive maintenance with **total employee involvement**. Operators look after their own machines; maintenance staff concentrate on skilled work and improvement. It developed in Japan from the 1960s; **Nippondenso** was the first company recognised for it (1971), and **Seiichi Nakajima** of **JIPM** set out the method."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "'Total'",
+              "text": "Total effectiveness, total maintenance system, total participation."
+            },
+            {
+              "label": "Goals",
+              "text": "**Zero breakdowns, zero defects, zero accidents.**"
+            },
+            {
+              "label": "Why it matters to lean",
+              "text": "With little buffer stock, an unreliable machine stops the whole flow."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Maintenance type",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Breakdown",
+              "Repair after failure"
+            ],
+            [
+              "Preventive",
+              "Scheduled servicing to prevent failure"
+            ],
+            [
+              "Predictive",
+              "Condition monitoring: maintain when signs appear"
+            ],
+            [
+              "Corrective",
+              "Modify equipment to make it more reliable or easier to maintain"
+            ],
+            [
+              "Maintenance prevention",
+              "Design new equipment to need little maintenance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pillars",
+      "title": "The eight pillars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pillar",
+            "Japanese term",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Autonomous maintenance",
+              "Jishu hozen",
+              "Operators clean, inspect, lubricate, tighten"
+            ],
+            [
+              "Focused improvement",
+              "Kobetsu kaizen",
+              "Small teams eliminate specific losses"
+            ],
+            [
+              "Planned maintenance",
+              "Keikaku hozen",
+              "Scheduled, preventive and predictive maintenance"
+            ],
+            [
+              "Quality maintenance",
+              "Hinshitsu hozen",
+              "Set equipment conditions that prevent defects"
+            ],
+            [
+              "Early equipment management",
+              "—",
+              "Build maintainability into new equipment and products"
+            ],
+            [
+              "Education and training",
+              "—",
+              "Raise skills of operators and maintenance staff"
+            ],
+            [
+              "Safety, health and environment",
+              "—",
+              "Zero accidents and pollution"
+            ],
+            [
+              "Office TPM",
+              "—",
+              "Apply the method to administrative and support functions"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**5S** is the foundation on which the pillars stand."
+        }
+      ]
+    },
+    {
+      "key": "oee",
+      "title": "Overall equipment effectiveness",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "OEE",
+          "latex": "\\text{OEE} = \\text{Availability} \\times \\text{Performance} \\times \\text{Quality}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Formula",
+            "Losses it captures"
+          ],
+          "rows": [
+            [
+              "Availability",
+              "Run time ÷ planned production time",
+              "Breakdowns; set-up and adjustment"
+            ],
+            [
+              "Performance",
+              "(Ideal cycle time × total count) ÷ run time",
+              "Idling and minor stops; reduced speed"
+            ],
+            [
+              "Quality",
+              "Good count ÷ total count",
+              "Defects and rework; start-up (yield) losses"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A shift is 480 minutes with 30 minutes of planned breaks. Downtime is 50 minutes. Ideal cycle time is 1 minute a unit. Output is 340 units, of which 323 are good. Compute OEE.",
+          "steps": [
+            "Planned production time = 450 minutes; run time = 400 minutes.",
+            "Availability = 400 ÷ 450 = 88.9%.",
+            "Performance = (1 × 340) ÷ 400 = 85%.",
+            "Quality = 323 ÷ 340 = 95%.",
+            "OEE = 0.889 × 0.85 × 0.95 = 71.8%.",
+            "Check: good units × ideal cycle ÷ planned time = 323 ÷ 450 = 71.8%."
+          ],
+          "answer": "OEE is 71.8%, below the 85% world-class mark; speed losses (performance 85%) are the largest gap."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Availability",
+            "definition": "Share of planned time the machine is actually running."
+          },
+          "b": {
+            "term": "Performance",
+            "definition": "Speed while running, against the ideal rate."
+          },
+          "difference": "Stopped time versus slow running.",
+          "test": "A machine can be 100% available and still perform poorly.",
+          "common_error": "Including planned breaks in downtime."
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Benefits and costing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Higher output from existing plant, fewer defects, lower maintenance cost, longer equipment life, safer workplace, operator ownership."
+            },
+            {
+              "label": "Cost view",
+              "text": "Maintenance spending rises on prevention but falls on breakdowns; the hidden cost of lost output is usually far larger than the repair bill."
+            },
+            {
+              "label": "Measures",
+              "text": "OEE, mean time between failures (MTBF), mean time to repair (MTTR)."
+            },
+            {
+              "label": "TPM and TQM",
+              "text": "TQM focuses on quality of output; TPM on the equipment that produces it. Both rely on total participation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "TPM is introduced in stages over about three years: announcement and training, a pilot on model machines, roll-out of the pillars across the plant, and finally audit for the JIPM award. Operators' daily check sheets and 'one-point lessons' are its everyday tools."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why multiply the three OEE factors instead of averaging them?",
+              "a": "Because the losses compound: quality is measured only on what was produced, and production only on the time the machine ran. Three factors of 90% give 72.9%, not 90%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "OEE = availability × performance × quality."
+            },
+            {
+              "angle": "World-class OEE is 85%."
+            },
+            {
+              "angle": "Autonomous maintenance (jishu hozen) is done by operators."
+            },
+            {
+              "angle": "TPM aims at zero breakdowns, zero defects and zero accidents."
+            },
+            {
+              "angle": "TPM has eight pillars with 5S as the foundation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

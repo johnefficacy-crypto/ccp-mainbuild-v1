@@ -1,0 +1,267 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-cellular-manufacturing-one-piece-flow",
+  "title": "Cellular manufacturing / one-piece flow",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "756bd372-5226-4127-b3e6-a0ed35747f80",
+    "microtopic_name": "Cellular manufacturing / one-piece flow"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Burbidge, J. (1975), The Introduction of Group Technology",
+    "Sekine, K. (1992), One-Piece Flow"
+  ],
+  "one_line": "Cellular manufacturing groups the different machines needed for a family of similar parts into a compact cell, often U-shaped, so that parts move one piece at a time without queues.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is cellular manufacturing?",
+      "answer": "A layout in which dissimilar machines are grouped into cells, each dedicated to a family of similar parts.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "gt",
+      "prompt": "On what concept is it based?",
+      "answer": "Group technology: classifying parts into families with similar processing needs.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "flow",
+      "prompt": "What is one-piece flow?",
+      "answer": "Moving one unit at a time from operation to operation with no batches or queues between.",
+      "section_key": "flow"
+    },
+    {
+      "key": "shape",
+      "prompt": "Why are cells often U-shaped?",
+      "answer": "Operators can tend several machines, walking distance is short, and start and finish are close together.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "takt",
+      "prompt": "Define takt time.",
+      "answer": "Available production time ÷ customer demand: the pace at which units must be completed.",
+      "section_key": "flow"
+    },
+    {
+      "key": "layout",
+      "prompt": "Which layouts does a cell improve on?",
+      "answer": "The functional (process) layout, where similar machines are grouped together.",
+      "section_key": "compare"
+    },
+    {
+      "key": "workers",
+      "prompt": "What kind of workers does a cell need?",
+      "answer": "Multi-skilled operators who can run several machines.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a **functional layout**, all lathes are in one shop, all drills in another, and parts travel long distances in batches, waiting at each stage. **Cellular manufacturing** rearranges the plant: the lathe, drill, mill and grinder needed for one **part family** are placed side by side in a **cell**, in the order of operations."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Group technology",
+              "text": "Parts are coded and classified by shape and process route; each family gets a cell."
+            },
+            {
+              "label": "U-shaped cell",
+              "text": "Machines line the inside of a U; one operator can reach several; the cell's output can be changed by adding or removing operators."
+            },
+            {
+              "label": "Multi-skilled operators",
+              "text": "Each can run every machine, do set-ups, inspect their own work and carry out basic maintenance."
+            },
+            {
+              "label": "Small, right-sized machines",
+              "text": "Placed close together, often on wheels."
+            },
+            {
+              "label": "Cell ownership",
+              "text": "The team is responsible for quality, output and improvement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "flow",
+      "title": "One-piece flow and takt time",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In **one-piece (single-piece, continuous) flow**, each unit moves to the next operation as soon as it is finished. There is no batch waiting to be completed and no queue."
+        },
+        {
+          "type": "formula",
+          "label": "Takt time",
+          "latex": "\\text{Takt time} = \\frac{\\text{Available production time}}{\\text{Customer demand}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cell works one shift of 480 minutes with 30 minutes of breaks. Demand is 540 units a day. Total work content per unit is 200 seconds. Find the takt time and the number of operators.",
+          "steps": [
+            "Available time = 450 minutes = 27,000 seconds.",
+            "Takt time = 27,000 ÷ 540 = 50 seconds.",
+            "Operators = 200 ÷ 50 = 4."
+          ],
+          "answer": "One unit must leave the cell every 50 seconds; 4 operators are needed."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A batch of 10 units passes through 3 operations of 1 minute each. Compare the time to finish the batch under batch-and-queue and under one-piece flow.",
+          "steps": [
+            "Batch: 10 minutes at each operation = 30 minutes; the first finished unit appears at minute 21.",
+            "One-piece flow: the first unit is finished at minute 3; the tenth at minute 12."
+          ],
+          "answer": "Lead time falls from 30 to 12 minutes, and a defect is found after 3 minutes instead of 21."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Layouts compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Functional (process) layout",
+            "Cellular layout",
+            "Product (line) layout"
+          ],
+          "rows": [
+            [
+              "Grouping",
+              "Similar machines together",
+              "Different machines for one part family",
+              "Machines in sequence for one product"
+            ],
+            [
+              "Flow",
+              "Jumbled; long distances",
+              "Short, smooth within the cell",
+              "Straight line"
+            ],
+            [
+              "Batch size",
+              "Large",
+              "Small or one",
+              "Continuous"
+            ],
+            [
+              "Work-in-progress",
+              "High",
+              "Low",
+              "Low"
+            ],
+            [
+              "Flexibility",
+              "High",
+              "Medium to high",
+              "Low"
+            ],
+            [
+              "Suits",
+              "Jobbing; wide variety",
+              "Medium variety, medium volume",
+              "Mass production"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Functional layout",
+            "definition": "Machines grouped by type; parts travel between departments in batches."
+          },
+          "b": {
+            "term": "Cellular layout",
+            "definition": "Machines grouped by part family; parts flow through a cell piece by piece."
+          },
+          "difference": "Grouped by process versus grouped by product family.",
+          "test": "Are all the lathes in one room? Then it is functional.",
+          "common_error": "Calling an assembly line a cell."
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Benefits, limits and costing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Shorter lead time and travel distance; less work-in-progress and floor space; faster detection of defects; quicker set-ups within a family; teamwork and ownership."
+            },
+            {
+              "label": "Limits",
+              "text": "Machines may be duplicated across cells and under-used; rearrangement is costly; part families must be stable; a breakdown stops the cell."
+            },
+            {
+              "label": "Costing",
+              "text": "More costs become **direct to the cell**: its machines, operators and maintenance. This supports value-stream costing and reduces arbitrary overhead apportionment."
+            },
+            {
+              "label": "Measures",
+              "text": "Cell lead time, output per operator, first-pass yield, on-time delivery."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does one-piece flow mean a batch size of exactly one?",
+              "a": "It is the ideal. Where set-ups or transport make it impractical, the aim is the smallest transfer batch possible, reduced further as set-ups improve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cellular manufacturing is based on group technology."
+            },
+            {
+              "angle": "Cells are commonly arranged in a U shape."
+            },
+            {
+              "angle": "Takt time = available time ÷ customer demand."
+            },
+            {
+              "angle": "One-piece flow reduces work-in-progress and lead time."
+            },
+            {
+              "angle": "Cellular manufacturing needs multi-skilled workers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

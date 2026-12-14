@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-kaizen-and-kaizen-costing",
+  "title": "Kaizen and Kaizen costing",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "d8f39c01-afc3-4b9e-86dd-719af5298a9b",
+    "microtopic_name": "Kaizen and Kaizen costing"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Imai, M. (1986), Kaizen: The Key to Japan's Competitive Success",
+    "Monden and Hamada (1991), 'Target Costing and Kaizen Costing in Japanese Automobile Companies'"
+  ],
+  "one_line": "Kaizen is continuous improvement in small steps by everyone; Kaizen costing applies it to cost during the manufacturing phase, setting period-by-period reduction targets below the current actual cost.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What does Kaizen mean?",
+      "answer": "'Change for the better': continuous, incremental improvement involving everyone.",
+      "section_key": "kaizen"
+    },
+    {
+      "key": "who",
+      "prompt": "Who popularised the term?",
+      "answer": "Masaaki Imai, in his 1986 book.",
+      "section_key": "kaizen"
+    },
+    {
+      "key": "costing",
+      "prompt": "What is Kaizen costing?",
+      "answer": "Continuous cost reduction during the manufacturing phase of an existing product.",
+      "section_key": "costing"
+    },
+    {
+      "key": "phase",
+      "prompt": "At which life-cycle stage does Kaizen costing apply?",
+      "answer": "The production stage; target costing applies at the design and development stage.",
+      "section_key": "costing"
+    },
+    {
+      "key": "pdca",
+      "prompt": "Which cycle drives Kaizen?",
+      "answer": "PDCA: plan, do, check, act (the Deming cycle).",
+      "section_key": "kaizen"
+    },
+    {
+      "key": "base",
+      "prompt": "What is the cost base for a Kaizen target?",
+      "answer": "The actual cost of the previous period.",
+      "section_key": "costing"
+    },
+    {
+      "key": "innovation",
+      "prompt": "How does Kaizen differ from innovation?",
+      "answer": "Kaizen is gradual, low-cost and people-based; innovation is a large, sudden, capital-intensive change.",
+      "section_key": "kaizen"
+    }
+  ],
+  "sections": [
+    {
+      "key": "kaizen",
+      "title": "Kaizen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Kaizen** joins *kai* (change) and *zen* (good). It means **never-ending improvement in small steps**, made by the people who do the work, from top management to operators. **Masaaki Imai** brought the term to the West in 1986."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Kaizen",
+            "Innovation (kaikaku)"
+          ],
+          "rows": [
+            [
+              "Pace",
+              "Small steps, continuous",
+              "Big steps, occasional"
+            ],
+            [
+              "Investment",
+              "Low",
+              "High"
+            ],
+            [
+              "Who",
+              "Everyone",
+              "A few specialists"
+            ],
+            [
+              "Basis",
+              "Conventional know-how, common sense",
+              "Technological breakthrough"
+            ],
+            [
+              "Effect",
+              "Long-term, undramatic",
+              "Short-term, dramatic"
+            ],
+            [
+              "Risk",
+              "Low",
+              "High"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PDCA cycle",
+              "text": "Plan a change, do it on a small scale, check the result, act to standardise or try again."
+            },
+            {
+              "label": "Gemba",
+              "text": "The 'real place': go and see where the work is done."
+            },
+            {
+              "label": "Standardise",
+              "text": "Each improvement becomes the new standard, the base for the next."
+            },
+            {
+              "label": "Vehicles",
+              "text": "Suggestion schemes, quality circles, Kaizen events (focused workshops of a few days)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "costing",
+      "title": "Kaizen costing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Kaizen costing** is the cost side of Kaizen. For a product already in production, management sets a **cost reduction target for each period** (often monthly) and the workforce achieves it through many small improvements. It was described by **Yasuhiro Monden** from practice in Japanese car makers."
+        },
+        {
+          "type": "formula",
+          "label": "Kaizen cost target",
+          "latex": "\\text{Target cost for the period} = \\text{Actual cost of previous period} \\times (1 - \\text{target reduction rate})"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A component cost ₹500 a unit last year. The Kaizen target is a 4% reduction a year. Find the target cost for each of the next three years. If output is 20,000 units and actual cost in year 1 is ₹483, what is the variance?",
+          "steps": [
+            "Year 1 target = 500 × 0.96 = ₹480.",
+            "Year 2 target = 480 × 0.96 = ₹460.80; year 3 = ₹442.37.",
+            "Year 1 variance = (480 − 483) × 20,000 = ₹60,000 adverse."
+          ],
+          "answer": "Targets ₹480, ₹460.80 and ₹442.37. In year 1 the reduction achieved was 3.4%, short of target by ₹60,000."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Standard costing",
+            "Kaizen costing"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Cost control: meet the standard",
+              "Cost reduction: beat last period's actual"
+            ],
+            [
+              "Assumption",
+              "Stable processes",
+              "Continuous improvement"
+            ],
+            [
+              "Targets set",
+              "Annually or half-yearly",
+              "Monthly, and tightened each time"
+            ],
+            [
+              "Variance",
+              "Actual v. standard cost",
+              "Actual reduction v. target reduction"
+            ],
+            [
+              "Who knows best",
+              "Engineers and managers set standards",
+              "Workers closest to the process"
+            ],
+            [
+              "Investigation",
+              "When standards are not met",
+              "When reduction targets are not met"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "target",
+      "title": "Target costing and Kaizen costing",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Target costing",
+            "definition": "Applied at design stage: target cost = target price − required profit."
+          },
+          "b": {
+            "term": "Kaizen costing",
+            "definition": "Applied during production: reduce actual cost period by period."
+          },
+          "difference": "Design phase versus manufacturing phase.",
+          "test": "Before launch: target costing. After launch: Kaizen costing.",
+          "common_error": "Calling any cost reduction 'target costing'."
+        },
+        {
+          "type": "paragraph",
+          "text": "The two form a pair in Japanese cost management. Most of a product's cost (often quoted as 70–80%) is **committed at the design stage**, where target costing and value engineering work; Kaizen costing then squeezes the remainder through its life."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Life-cycle stage",
+            "Cost management tool"
+          ],
+          "rows": [
+            [
+              "Planning and design",
+              "Target costing, value engineering"
+            ],
+            [
+              "Production",
+              "Kaizen costing, standard costing"
+            ],
+            [
+              "Whole life",
+              "Life-cycle costing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "Practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope",
+              "text": "Covers variable and fixed costs: material usage, set-up time, labour hours, energy, defects."
+            },
+            {
+              "label": "Empowerment",
+              "text": "Workers are given the responsibility and the information to find savings."
+            },
+            {
+              "label": "Culture",
+              "text": "No blame for raising problems; small ideas are valued; management follows up visibly."
+            },
+            {
+              "label": "Limits",
+              "text": "Returns diminish as easy savings are used up; constant pressure can strain the workforce; unsuited to a product needing radical redesign."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Kaizen costing the same as cost control?",
+              "a": "No. Cost control holds cost to a fixed standard. Kaizen costing treats the standard as something to be beaten each period, so the target itself keeps falling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kaizen means continuous improvement."
+            },
+            {
+              "angle": "Kaizen costing is applied during the production phase."
+            },
+            {
+              "angle": "Target costing is applied at the design stage."
+            },
+            {
+              "angle": "Kaizen follows the PDCA cycle."
+            },
+            {
+              "angle": "Kaizen involves small, incremental changes by all employees."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

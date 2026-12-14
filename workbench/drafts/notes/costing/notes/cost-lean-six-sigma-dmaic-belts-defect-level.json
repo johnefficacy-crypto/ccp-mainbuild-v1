@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-six-sigma-dmaic-belts-defect-level",
+  "title": "Six Sigma: DMAIC, belts, defect level",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "477e5dfd-2a09-4e42-9704-e6d82082e24d",
+    "microtopic_name": "Six Sigma — DMAIC, belts, defect level"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Harry and Schroeder (2000), Six Sigma",
+    "Pyzdek and Keller, The Six Sigma Handbook"
+  ],
+  "one_line": "Six Sigma is a data-driven method for reducing process variation to no more than 3.4 defects per million opportunities; existing processes are improved through DMAIC, led by trained belts.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "level",
+      "prompt": "What defect level does Six Sigma represent?",
+      "answer": "3.4 defects per million opportunities (DPMO): 99.99966% defect-free.",
+      "section_key": "level"
+    },
+    {
+      "key": "origin",
+      "prompt": "Where did Six Sigma originate?",
+      "answer": "At Motorola in 1986, developed by Bill Smith; later adopted by GE under Jack Welch.",
+      "section_key": "origin"
+    },
+    {
+      "key": "dmaic",
+      "prompt": "Expand DMAIC.",
+      "answer": "Define, measure, analyse, improve, control.",
+      "section_key": "dmaic"
+    },
+    {
+      "key": "dmadv",
+      "prompt": "Expand DMADV and state its use.",
+      "answer": "Define, measure, analyse, design, verify; for new products and processes (Design for Six Sigma).",
+      "section_key": "dmaic"
+    },
+    {
+      "key": "dpmo",
+      "prompt": "Give the DPMO formula.",
+      "answer": "Defects ÷ (units × opportunities per unit) × 1,000,000.",
+      "section_key": "level"
+    },
+    {
+      "key": "belts",
+      "prompt": "List the belts in rising order.",
+      "answer": "White, yellow, green, black, master black belt; champions sponsor projects.",
+      "section_key": "belts"
+    },
+    {
+      "key": "sigma",
+      "prompt": "What does sigma measure?",
+      "answer": "Standard deviation: the variation of a process.",
+      "section_key": "origin"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Meaning and origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Sigma (σ)** is the statistical symbol for **standard deviation**. A process is at 'six sigma' when the nearest specification limit is **six standard deviations** from the process mean, so that defects are extremely rare. **Six Sigma** as a management method began at **Motorola in 1986** under engineer **Bill Smith**; **Mikel Harry** developed it, and **General Electric** under **Jack Welch** made it famous from 1995."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Focus on the **customer's critical-to-quality (CTQ)** requirements."
+            },
+            {
+              "text": "Decisions based on **data and statistical analysis**."
+            },
+            {
+              "text": "**Reduce variation** and centre the process."
+            },
+            {
+              "text": "Improvement through **projects** with measured financial benefit."
+            },
+            {
+              "text": "A trained infrastructure of **belts**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "level",
+      "title": "Defect levels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sigma level",
+            "DPMO",
+            "Yield"
+          ],
+          "rows": [
+            [
+              "1",
+              "6,91,462",
+              "30.85%"
+            ],
+            [
+              "2",
+              "3,08,537",
+              "69.15%"
+            ],
+            [
+              "3",
+              "66,807",
+              "93.32%"
+            ],
+            [
+              "4",
+              "6,210",
+              "99.38%"
+            ],
+            [
+              "5",
+              "233",
+              "99.977%"
+            ],
+            [
+              "6",
+              "3.4",
+              "99.99966%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The table allows for a **1.5 sigma shift** of the process mean over the long run. Without the shift, six sigma would mean about 2 defects per **billion**."
+        },
+        {
+          "type": "formula",
+          "label": "Defects per million opportunities",
+          "latex": "\\text{DPMO} = \\frac{\\text{Number of defects}}{\\text{Units} \\times \\text{Opportunities per unit}} \\times 10^{6}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An inspection of 500 loan files, each with 10 fields that can be wrong, finds 25 errors. Compute DPMO and the approximate sigma level.",
+          "steps": [
+            "Opportunities = 500 × 10 = 5,000.",
+            "DPMO = 25 ÷ 5,000 × 10,00,000 = 5,000."
+          ],
+          "answer": "5,000 DPMO: a little better than 4 sigma (6,210 DPMO), far short of 6 sigma (3.4)."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Defect",
+              "definition": "Any failure to meet a customer requirement."
+            },
+            {
+              "term": "Opportunity",
+              "definition": "A chance for a defect to occur."
+            },
+            {
+              "term": "CTQ",
+              "definition": "Critical-to-quality characteristic."
+            },
+            {
+              "term": "Process capability",
+              "definition": "Cp and Cpk compare the specification width with process variation; Cp = 2 at six sigma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dmaic",
+      "title": "DMAIC and DMADV",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "What is done",
+            "Typical tools"
+          ],
+          "rows": [
+            [
+              "Define",
+              "Problem, customer, scope, goal",
+              "Project charter, SIPOC, voice of the customer"
+            ],
+            [
+              "Measure",
+              "Current performance and data system",
+              "Process map, data collection plan, baseline sigma"
+            ],
+            [
+              "Analyse",
+              "Root causes of defects",
+              "Fishbone diagram, Pareto chart, hypothesis tests, regression"
+            ],
+            [
+              "Improve",
+              "Develop and test solutions",
+              "Design of experiments, poka-yoke, pilot runs"
+            ],
+            [
+              "Control",
+              "Hold the gains",
+              "Control charts, control plan, standard procedures"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DMAIC",
+            "definition": "Improves an existing process that falls short."
+          },
+          "b": {
+            "term": "DMADV",
+            "definition": "Designs a new product or process to six sigma quality (DFSS)."
+          },
+          "difference": "Existing process versus new design.",
+          "test": "'Improve, control' against 'design, verify'.",
+          "common_error": "Applying DMAIC to something that does not yet exist."
+        }
+      ]
+    },
+    {
+      "key": "belts",
+      "title": "Belts and roles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Executive leadership",
+              "Sets vision; provides resources"
+            ],
+            [
+              "Champion (sponsor)",
+              "Senior manager who selects projects and removes obstacles"
+            ],
+            [
+              "Master black belt",
+              "Full-time expert; trains and coaches black belts"
+            ],
+            [
+              "Black belt",
+              "Full-time project leader"
+            ],
+            [
+              "Green belt",
+              "Leads smaller projects or supports black belts, part-time"
+            ],
+            [
+              "Yellow and white belts",
+              "Basic awareness; team members"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lean Six Sigma",
+              "text": "Combines lean's attack on waste and delay with Six Sigma's attack on variation."
+            },
+            {
+              "label": "Cost of poor quality",
+              "text": "Projects are justified by savings in scrap, rework, warranty and lost sales."
+            },
+            {
+              "label": "Criticism",
+              "text": "Can become bureaucratic; less suited to innovation; gains depend on management commitment."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Six Sigma",
+            "definition": "A structured, project-based method with statistical tools and a defect target."
+          },
+          "b": {
+            "term": "Total quality management",
+            "definition": "A broad philosophy of continuous improvement and customer focus."
+          },
+          "difference": "Six Sigma is more quantified and project-driven.",
+          "test": "A 3.4 DPMO target and belts point to Six Sigma.",
+          "common_error": "Saying Six Sigma means zero defects."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Six Sigma project is chosen for its **measurable financial benefit**, has a defined start and end, and is closed only when the finance function has verified the savings."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Six Sigma only for manufacturing?",
+              "a": "No. It is widely used in banking, insurance, healthcare and call centres, where the 'defects' are errors, delays and complaints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Six Sigma = 3.4 defects per million opportunities."
+            },
+            {
+              "angle": "DMAIC: define, measure, analyse, improve, control."
+            },
+            {
+              "angle": "Six Sigma was developed at Motorola."
+            },
+            {
+              "angle": "A black belt leads Six Sigma projects full time."
+            },
+            {
+              "angle": "DMADV is used for designing new processes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-meth-which-method-suits-which-industry",
+  "title": "Which costing method suits which industry",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Methods of Costing",
+    "topic_id": "dfaf7614-f789-4647-9f30-d633091984f8",
+    "microtopic_id": "8ae22500-d6b0-4477-9480-d7199e784b1b",
+    "microtopic_name": "Which costing method suits which industry"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "The costing method follows the nature of production: specific order methods (job, batch, contract) for work to order, and operation methods (process, unit, operating) for continuous, uniform output; multiple costing combines them.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "What are the two basic families of costing methods?",
+      "answer": "Specific order costing and operation (continuous) costing.",
+      "section_key": "families"
+    },
+    {
+      "key": "job",
+      "prompt": "Give two industries using job costing.",
+      "answer": "Printing, repair shops, tool-making, furniture to order, interior decoration.",
+      "section_key": "table"
+    },
+    {
+      "key": "contract",
+      "prompt": "Give two industries using contract costing.",
+      "answer": "Construction of buildings, roads, bridges; ship-building.",
+      "section_key": "table"
+    },
+    {
+      "key": "process",
+      "prompt": "Give three industries using process costing.",
+      "answer": "Chemicals, oil refining, sugar, paper, cement, textiles, soap.",
+      "section_key": "table"
+    },
+    {
+      "key": "unit",
+      "prompt": "Give two industries using unit (single output) costing.",
+      "answer": "Brick-making, mining, collieries, quarries, flour mills.",
+      "section_key": "table"
+    },
+    {
+      "key": "operating",
+      "prompt": "Give two industries using operating (service) costing.",
+      "answer": "Transport, hospitals, hotels, electricity supply, cinemas.",
+      "section_key": "table"
+    },
+    {
+      "key": "multiple",
+      "prompt": "Give two industries using multiple (composite) costing.",
+      "answer": "Motor cars, aircraft, televisions, bicycles: products assembled from many components.",
+      "section_key": "table"
+    }
+  ],
+  "sections": [
+    {
+      "key": "families",
+      "title": "Methods and techniques",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **method** of costing is the way costs are collected and averaged, and it depends on **how the product is made**. A **technique** (marginal, standard, absorption, budgetary control) is a way of analysing and presenting costs and can be used with any method."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Family",
+            "Used when",
+            "Methods"
+          ],
+          "rows": [
+            [
+              "Specific order costing",
+              "Work is done to separate orders; each order differs",
+              "Job, batch, contract"
+            ],
+            [
+              "Operation (continuous) costing",
+              "Output is continuous and uniform",
+              "Process, unit (single or output), operating (service)"
+            ],
+            [
+              "Combination",
+              "Components made by several methods and then assembled",
+              "Multiple (composite)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "Method by industry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Cost unit",
+            "Industries"
+          ],
+          "rows": [
+            [
+              "Job costing",
+              "Each job",
+              "Printing, engineering jobbing shops, repair garages, tool-making, tailoring to order, interior decoration, audit and consultancy"
+            ],
+            [
+              "Batch costing",
+              "A batch",
+              "Pharmaceuticals, readymade garments, footwear, toys, spare parts, biscuits, nuts and bolts"
+            ],
+            [
+              "Contract (terminal) costing",
+              "Each contract",
+              "Buildings, roads, bridges, dams, ship-building, heavy engineering"
+            ],
+            [
+              "Process costing",
+              "Process output for a period",
+              "Chemicals, oil refining, sugar, paper, cement, textiles, soap, paints, steel, food processing"
+            ],
+            [
+              "Unit (single, output) costing",
+              "Tonne, 1,000 bricks, quintal",
+              "Brick-making, collieries, quarries, mines, flour mills, breweries, cement"
+            ],
+            [
+              "Operating (service) costing",
+              "Composite unit: passenger-km, patient-day, kWh",
+              "Transport, hospitals, hotels, power, cinemas, canteens, schools"
+            ],
+            [
+              "Multiple (composite) costing",
+              "Component and finished product",
+              "Motor cars, aircraft, cycles, refrigerators, televisions, typewriters, radios"
+            ],
+            [
+              "Operation costing",
+              "Each operation within a process",
+              "Mass production through repeated operations: cycle parts, toys, shoe-making"
+            ],
+            [
+              "Departmental costing",
+              "Department",
+              "Where each department's cost is found before products are costed"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Some industries appear under two heads: cement and steel are continuous (process), and where one grade is made, unit costing is enough."
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "title": "Cost units for operating costing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Cost unit"
+          ],
+          "rows": [
+            [
+              "Passenger transport",
+              "Passenger-kilometre"
+            ],
+            [
+              "Goods transport",
+              "Tonne-kilometre"
+            ],
+            [
+              "Hospital",
+              "Patient-day; bed-day; per out-patient visit"
+            ],
+            [
+              "Hotel",
+              "Room-day; per guest-night"
+            ],
+            [
+              "Electricity",
+              "Kilowatt-hour"
+            ],
+            [
+              "Canteen",
+              "Per meal"
+            ],
+            [
+              "Cinema",
+              "Per seat or per show"
+            ],
+            [
+              "Boiler house",
+              "1,000 kg of steam"
+            ],
+            [
+              "College",
+              "Per student-year"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A lorry carries 8 tonnes for 100 km on the outward trip and 6 tonnes for 100 km on the return. Operating cost for the round trip is ₹7,000. Find the cost per tonne-kilometre.",
+          "steps": [
+            "Absolute tonne-km = 8 × 100 + 6 × 100 = 1,400.",
+            "Cost per tonne-km = 7,000 ÷ 1,400 = ₹5."
+          ],
+          "answer": "₹5 per tonne-kilometre (absolute basis). On the commercial basis, average load 7 tonnes × 200 km = 1,400 tonne-km: the same here."
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "How to choose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Question",
+            "If yes"
+          ],
+          "rows": [
+            [
+              "Is each order different and made to specification?",
+              "Job costing (contract if large and at site)"
+            ],
+            [
+              "Are identical units made in lots?",
+              "Batch costing"
+            ],
+            [
+              "Is output continuous and homogeneous, through stages?",
+              "Process costing"
+            ],
+            [
+              "Is there one product, one process?",
+              "Unit costing"
+            ],
+            [
+              "Is the output a service?",
+              "Operating costing"
+            ],
+            [
+              "Are many different parts made and assembled?",
+              "Multiple costing"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Unit costing",
+            "definition": "One uniform product; cost per unit from a cost sheet; no stages."
+          },
+          "b": {
+            "term": "Process costing",
+            "definition": "Product passes through distinct processes; cost found for each stage."
+          },
+          "difference": "Unit costing has a single stage; process costing has several.",
+          "test": "Bricks: unit costing. Sugar: process costing.",
+          "common_error": "Using job costing for a continuous process industry."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Method of costing",
+            "definition": "How cost is collected: job, process and so on; fixed by the nature of production."
+          },
+          "b": {
+            "term": "Technique of costing",
+            "definition": "How cost is analysed: marginal, standard, absorption; chosen by management."
+          },
+          "difference": "A method is dictated; a technique is chosen.",
+          "test": "Standard costing can be used with job or process costing.",
+          "common_error": "Calling marginal costing a method of costing."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which method does an oil refinery use?",
+              "a": "Process costing, with joint-product costing for petrol, diesel, kerosene and other outputs that emerge from the same process."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Oil refineries use process costing."
+            },
+            {
+              "angle": "Ship-building uses contract costing."
+            },
+            {
+              "angle": "Transport undertakings use operating costing."
+            },
+            {
+              "angle": "Brick-making uses unit (single output) costing."
+            },
+            {
+              "angle": "Automobile manufacturing uses multiple (composite) costing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

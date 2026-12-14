@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-mlo-under-over-absorption-normal-abnormal",
+  "title": "Under- and over-absorption: normal vs abnormal factors",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Material, Labour & Overheads",
+    "topic_id": "67cb7ce3-a61f-4d91-87cb-13cefcd02efc",
+    "microtopic_id": "bde1f682-75ac-478a-8ff1-1ba2845ff0f8",
+    "microtopic_name": "Under- and over-absorption — normal vs abnormal factors"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "ICMAI, Cost Accounting Standards, CAS 3 (Production and Operation Overheads)"
+  ],
+  "one_line": "When overheads absorbed at a predetermined rate differ from actual overheads, the gap is under- or over-absorption; normal causes are adjusted by a supplementary rate, abnormal causes go to costing profit and loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "under",
+      "prompt": "Define under-absorption.",
+      "answer": "Overheads absorbed are less than actual overheads incurred.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "over",
+      "prompt": "Define over-absorption.",
+      "answer": "Overheads absorbed are more than actual overheads incurred.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "rate",
+      "prompt": "How is the predetermined rate computed?",
+      "answer": "Budgeted overheads ÷ budgeted base (hours, units).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "causes",
+      "prompt": "Name the two broad causes.",
+      "answer": "Actual overhead differs from budget, or actual activity differs from budget.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "abnormal",
+      "prompt": "How is under-absorption due to abnormal factors treated?",
+      "answer": "Written off to the costing profit and loss account.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "normal",
+      "prompt": "How is a large under-absorption due to normal factors treated?",
+      "answer": "By a supplementary rate, spread over cost of sales, finished stock and work-in-progress.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "supp",
+      "prompt": "How is the supplementary rate computed?",
+      "answer": "Amount of under- or over-absorption ÷ actual base (units or hours).",
+      "section_key": "treatment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning and causes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Overheads are charged to production during the year at a **predetermined rate**, because actual overheads are known only at the end. Absorbed and actual amounts rarely agree."
+        },
+        {
+          "type": "formula",
+          "label": "Predetermined overhead rate",
+          "latex": "\\frac{\\text{Budgeted overheads}}{\\text{Budgeted base}}"
+        },
+        {
+          "type": "formula",
+          "label": "Under- or over-absorption",
+          "latex": "\\text{Actual overheads} - (\\text{Actual base} \\times \\text{Predetermined rate})"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cause",
+            "Type"
+          ],
+          "rows": [
+            [
+              "Error in estimating overheads or the base",
+              "Normal"
+            ],
+            [
+              "Seasonal fluctuation in overheads or output",
+              "Normal"
+            ],
+            [
+              "Unforeseen change in capacity or method of production",
+              "Normal or abnormal, by size and nature"
+            ],
+            [
+              "Strikes, lockouts, major breakdowns, fire, power failure",
+              "Abnormal"
+            ],
+            [
+              "Abnormal idle capacity or abnormal waste",
+              "Abnormal"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Budgeted overheads are ₹6,00,000 and budgeted machine hours 30,000. Actual hours are 28,000 and actual overheads ₹6,10,000. Find the under- or over-absorption.",
+          "steps": [
+            "Rate = 6,00,000 ÷ 30,000 = ₹20 an hour.",
+            "Absorbed = 28,000 × 20 = ₹5,60,000.",
+            "Actual = ₹6,10,000.",
+            "Under-absorbed = 6,10,000 − 5,60,000 = ₹50,000."
+          ],
+          "answer": "Under-absorption ₹50,000: ₹10,000 from overspending and ₹40,000 from 2,000 hours not worked."
+        }
+      ]
+    },
+    {
+      "key": "treatment",
+      "title": "Treatment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Amount is small",
+              "Write off to costing profit and loss account"
+            ],
+            [
+              "Due to abnormal factors",
+              "Write off to costing profit and loss account, whatever the size"
+            ],
+            [
+              "Large, due to normal factors (wrong estimates)",
+              "Apply a **supplementary rate**: positive for under-absorption, negative for over-absorption, across cost of sales, finished goods and work-in-progress"
+            ],
+            [
+              "Seasonal or new business, expected to reverse",
+              "Carry forward to the next period (not generally favoured)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Of the ₹50,000 under-absorbed, 40% is due to an abnormal breakdown. During the year 20,000 units were sold; 3,000 remain in finished stock and work-in-progress is equivalent to 2,000 units. Show the treatment.",
+          "steps": [
+            "Abnormal part = 40% × 50,000 = ₹20,000: charge to costing profit and loss.",
+            "Normal part = ₹30,000 over 25,000 units: supplementary rate = ₹1.20 a unit.",
+            "Cost of sales 20,000 × 1.20 = ₹24,000; finished stock 3,000 × 1.20 = ₹3,600; WIP 2,000 × 1.20 = ₹2,400."
+          ],
+          "answer": "₹20,000 written off; ₹24,000 added to cost of sales, ₹3,600 to finished stock and ₹2,400 to work-in-progress."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Under-absorption",
+            "definition": "Absorbed overhead is below actual: product costs are understated."
+          },
+          "b": {
+            "term": "Over-absorption",
+            "definition": "Absorbed overhead is above actual: product costs are overstated."
+          },
+          "difference": "Under needs a further charge; over needs a credit.",
+          "test": "Actual > absorbed means under-absorbed.",
+          "common_error": "Comparing actual with budgeted, instead of with absorbed, overhead."
+        }
+      ]
+    },
+    {
+      "key": "normal-abnormal",
+      "title": "Why the normal and abnormal split matters",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principle",
+              "text": "Product cost should carry only costs incurred under normal efficient working. Abnormal losses are not costs of production and would distort stock values and prices."
+            },
+            {
+              "label": "Normal factors",
+              "text": "Arise from the limits of estimation; they belong to the products and are passed on through the supplementary rate."
+            },
+            {
+              "label": "Abnormal factors",
+              "text": "Arise from events outside normal working; they are period losses."
+            },
+            {
+              "label": "CAS 3 and Ind AS 2",
+              "text": "Fixed production overheads are absorbed on **normal capacity**; unabsorbed overhead from low production or idle plant is expensed, and stock is not valued above cost."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rate type",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Actual rate",
+              "Computed after the period; accurate but late and fluctuating"
+            ],
+            [
+              "Predetermined rate",
+              "Set in advance; allows prompt costing; causes under- or over-absorption"
+            ],
+            [
+              "Blanket (plant-wide) rate",
+              "One rate for the whole factory"
+            ],
+            [
+              "Departmental rates",
+              "Separate rate for each production department"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "accounts",
+      "title": "In the accounts",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overhead control account",
+              "text": "Debited with actual overheads; credited with overheads absorbed. A debit balance is under-absorption, a credit balance over-absorption."
+            },
+            {
+              "label": "Reconciliation",
+              "text": "Under-absorbed overhead not charged in cost accounts makes costing profit higher than financial profit; it is deducted in the reconciliation."
+            },
+            {
+              "label": "Analysis",
+              "text": "The balance can be split into expenditure and volume effects, as in standard costing."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why not use actual overhead rates and avoid the problem?",
+              "a": "Because job costs, quotations and monthly accounts cannot wait until year-end, and actual rates would swing with seasonal activity, giving different costs for identical products."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "When absorbed overheads are less than actual overheads, there is under-absorption."
+            },
+            {
+              "angle": "Under-absorption due to abnormal reasons is charged to costing profit and loss account."
+            },
+            {
+              "angle": "A supplementary rate is used to adjust under- or over-absorbed overheads."
+            },
+            {
+              "angle": "Predetermined rate = budgeted overheads ÷ budgeted base."
+            },
+            {
+              "angle": "A positive supplementary rate is used for under-absorption."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

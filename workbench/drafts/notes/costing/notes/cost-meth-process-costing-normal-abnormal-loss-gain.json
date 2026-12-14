@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-meth-process-costing-normal-abnormal-loss-gain",
+  "title": "Process costing: normal loss, abnormal loss, abnormal gain",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Methods of Costing",
+    "topic_id": "dfaf7614-f789-4647-9f30-d633091984f8",
+    "microtopic_id": "440c8813-032d-4fab-955f-99dd9a3acde3",
+    "microtopic_name": "Process costing — normal loss, abnormal loss, abnormal gain"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Normal loss is borne by good output, net of scrap value; abnormal loss and abnormal gain are valued at the cost per unit of good output and taken to costing profit and loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "normal",
+      "prompt": "Define normal loss.",
+      "answer": "The loss expected under normal conditions; unavoidable and inherent in the process.",
+      "section_key": "losses"
+    },
+    {
+      "key": "abnormal",
+      "prompt": "Define abnormal loss.",
+      "answer": "Loss in excess of normal loss; avoidable, due to inefficiency or accidents.",
+      "section_key": "losses"
+    },
+    {
+      "key": "gain",
+      "prompt": "Define abnormal gain.",
+      "answer": "Actual loss less than normal loss: output exceeds the expected output.",
+      "section_key": "losses"
+    },
+    {
+      "key": "cost-unit",
+      "prompt": "Give the formula for cost per unit.",
+      "answer": "(Total process cost − scrap value of normal loss) ÷ (input units − normal loss units).",
+      "section_key": "valuation"
+    },
+    {
+      "key": "value",
+      "prompt": "At what rate are abnormal loss and gain valued?",
+      "answer": "At the cost per unit of good output.",
+      "section_key": "valuation"
+    },
+    {
+      "key": "pl",
+      "prompt": "What is charged to costing profit and loss for abnormal loss?",
+      "answer": "Its cost less its scrap value.",
+      "section_key": "valuation"
+    },
+    {
+      "key": "gain-pl",
+      "prompt": "What is credited to costing profit and loss for abnormal gain?",
+      "answer": "Its value less the scrap value not realised on normal loss.",
+      "section_key": "valuation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "losses",
+      "title": "The three items",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Process costing** applies where identical units pass through a sequence of continuous processes: chemicals, oil refining, paper, sugar, cement. Cost is collected **by process for a period** and averaged over the output."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Meaning",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Normal loss",
+              "Expected, unavoidable: evaporation, chemical reaction, trimming",
+              "No cost is assigned to it; good units absorb it. Any scrap value is credited to the process."
+            ],
+            [
+              "Abnormal loss",
+              "Actual loss exceeds normal",
+              "Valued like good units; transferred to an abnormal loss account; net of scrap value to costing profit and loss"
+            ],
+            [
+              "Abnormal gain (abnormal effectives)",
+              "Actual loss is below normal",
+              "Valued like good units; debited to the process; credited to costing profit and loss after adjusting normal loss scrap not realised"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Normal loss is usually stated as a **percentage of input** (or of throughput)."
+        }
+      ]
+    },
+    {
+      "key": "valuation",
+      "title": "Valuation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cost per unit of normal output",
+          "latex": "\\frac{\\text{Total process cost} - \\text{Scrap value of normal loss}}{\\text{Input units} - \\text{Normal loss units}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Process A: input 1,000 units at ₹10; processing cost ₹6,400. Normal loss is 10% of input, sold as scrap at ₹2 a unit. Actual output is 880 units. Prepare the figures.",
+          "steps": [
+            "Total cost = 10,000 + 6,400 = ₹16,400.",
+            "Normal loss = 100 units; scrap value = ₹200.",
+            "Cost per unit = (16,400 − 200) ÷ (1,000 − 100) = 16,200 ÷ 900 = ₹18.",
+            "Good output = 880 × 18 = ₹15,840.",
+            "Abnormal loss = 900 − 880 = 20 units × 18 = ₹360.",
+            "Check: 15,840 + 360 + 200 = 16,400.",
+            "Costing profit and loss: 360 − scrap 20 × 2 (₹40) = ₹320."
+          ],
+          "answer": "Cost ₹18 a unit; output ₹15,840; abnormal loss ₹360, of which ₹320 is written off after scrap proceeds."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Same process, but actual output is 920 units.",
+          "steps": [
+            "Cost per unit is still ₹18 (based on normal output).",
+            "Abnormal gain = 920 − 900 = 20 units × 18 = ₹360.",
+            "Good output = 920 × 18 = ₹16,560. Check: 16,400 + 360 = 16,560 + 200.",
+            "Only 80 units were actually scrapped, so normal loss scrap falls short by 20 × 2 = ₹40.",
+            "Credit to costing profit and loss = 360 − 40 = ₹320."
+          ],
+          "answer": "Abnormal gain ₹360; net credit to costing profit and loss ₹320."
+        }
+      ]
+    },
+    {
+      "key": "accounts",
+      "title": "The accounts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Process account",
+              "Input, processing costs, abnormal gain",
+              "Normal loss (scrap value), abnormal loss, output to next process"
+            ],
+            [
+              "Normal loss account",
+              "Scrap value of normal loss",
+              "Cash realised; shortfall transferred from abnormal gain"
+            ],
+            [
+              "Abnormal loss account",
+              "Cost of abnormal loss",
+              "Scrap realised; balance to costing profit and loss"
+            ],
+            [
+              "Abnormal gain account",
+              "Normal loss scrap not realised; balance to costing profit and loss",
+              "Value of abnormal gain"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Normal loss",
+            "definition": "Expected and unavoidable; a cost of good production."
+          },
+          "b": {
+            "term": "Abnormal loss",
+            "definition": "Unexpected and avoidable; a period loss kept out of product cost."
+          },
+          "difference": "Normal loss raises unit cost; abnormal loss does not.",
+          "test": "Unit cost is computed on normal output, whatever the actual output.",
+          "common_error": "Dividing process cost by actual output."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Related points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inter-process transfer",
+              "text": "Output of one process becomes the input ('material') of the next at its cost."
+            },
+            {
+              "label": "Work-in-progress",
+              "text": "Where opening or closing WIP exists, equivalent units are computed first; abnormal loss is included in equivalent units, normal loss is not."
+            },
+            {
+              "label": "Joint and by-products",
+              "text": "Arise from a common process; joint costs are apportioned at the split-off point."
+            },
+            {
+              "label": "Inter-process profit",
+              "text": "Some firms transfer at market price to judge each process; unrealised profit in stock must then be eliminated."
+            },
+            {
+              "label": "Causes of abnormal loss",
+              "text": "Bad material, careless work, breakdowns, accidents; reported by cause for control."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is abnormal loss valued at full cost and not just at scrap value?",
+              "a": "Because those units consumed material and processing like any other. Showing their full cost makes the size of the avoidable loss visible to management and keeps the cost of good units unaffected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The cost of normal loss is absorbed by good units."
+            },
+            {
+              "angle": "Abnormal loss is transferred to the costing profit and loss account."
+            },
+            {
+              "angle": "Abnormal gain arises when actual loss is less than normal loss."
+            },
+            {
+              "angle": "Abnormal loss is valued at the cost per unit of normal output."
+            },
+            {
+              "angle": "Scrap value of normal loss is credited to the process account."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

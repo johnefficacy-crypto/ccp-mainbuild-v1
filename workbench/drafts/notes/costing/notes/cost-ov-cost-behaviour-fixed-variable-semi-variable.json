@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-cost-behaviour-fixed-variable-semi-variable",
+  "title": "Cost classification by behaviour: fixed, variable, semi-variable",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "3837dacd-cfd3-4432-8e4b-6a0961279185",
+    "microtopic_name": "Cost classification by behaviour — fixed, variable, semi-variable"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Variable costs change in total with output and stay constant per unit; fixed costs stay constant in total and fall per unit; semi-variable costs have both parts and are split by the high-low method.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "variable",
+      "prompt": "How does a variable cost behave?",
+      "answer": "Total varies in direct proportion to output; cost per unit is constant.",
+      "section_key": "three"
+    },
+    {
+      "key": "fixed",
+      "prompt": "How does a fixed cost behave?",
+      "answer": "Total is constant within the relevant range; cost per unit falls as output rises.",
+      "section_key": "three"
+    },
+    {
+      "key": "semi",
+      "prompt": "What is a semi-variable cost?",
+      "answer": "A cost with a fixed and a variable element, such as a telephone bill or maintenance.",
+      "section_key": "three"
+    },
+    {
+      "key": "step",
+      "prompt": "What is a step cost?",
+      "answer": "A cost that is fixed over a range of activity and jumps to a new level beyond it, such as supervisors' salaries.",
+      "section_key": "three"
+    },
+    {
+      "key": "highlow",
+      "prompt": "State the high-low formula for variable cost per unit.",
+      "answer": "(Cost at highest activity − cost at lowest activity) ÷ (highest activity − lowest activity).",
+      "section_key": "split"
+    },
+    {
+      "key": "range",
+      "prompt": "What is the relevant range?",
+      "answer": "The band of activity within which the assumed cost behaviour holds.",
+      "section_key": "three"
+    },
+    {
+      "key": "committed",
+      "prompt": "Distinguish committed and discretionary fixed costs.",
+      "answer": "Committed costs follow from past decisions (rent, depreciation); discretionary costs are set by management each period (advertising, training).",
+      "section_key": "fixed-types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "Patterns of behaviour",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cost",
+            "Total cost as output rises",
+            "Cost per unit as output rises",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Variable",
+              "Rises proportionately",
+              "Constant",
+              "Direct material, piece wages, sales commission"
+            ],
+            [
+              "Fixed",
+              "Constant",
+              "Falls",
+              "Rent, salaries, insurance, straight-line depreciation"
+            ],
+            [
+              "Semi-variable (mixed)",
+              "Rises, but less than proportionately",
+              "Falls",
+              "Telephone, electricity with a fixed charge, repairs"
+            ],
+            [
+              "Step (stepped fixed)",
+              "Constant, then jumps",
+              "Falls within each step",
+              "Supervision, rented warehouse space"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Linear cost function",
+          "latex": "y = a + bx"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here y is total cost, a the fixed cost, b the variable cost per unit and x the level of activity. The pattern is assumed to hold only within the **relevant range**; outside it fixed costs may step up and variable cost per unit may change."
+        }
+      ]
+    },
+    {
+      "key": "split",
+      "title": "Splitting a semi-variable cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How"
+          ],
+          "rows": [
+            [
+              "High-low (range) method",
+              "Use the highest and lowest activity levels"
+            ],
+            [
+              "Comparison by period or level of activity",
+              "Use any two levels"
+            ],
+            [
+              "Scatter graph",
+              "Plot the points and fit a line by eye"
+            ],
+            [
+              "Least squares (regression)",
+              "Fit the line statistically: the most accurate"
+            ],
+            [
+              "Analytical (engineering) method",
+              "Judge the fixed share from technical study"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Maintenance cost was ₹46,000 at 8,000 machine hours (highest) and ₹31,000 at 3,000 hours (lowest). Split it and estimate the cost at 6,000 hours.",
+          "steps": [
+            "Variable cost per hour = (46,000 − 31,000) ÷ (8,000 − 3,000) = ₹3.",
+            "Fixed cost = 46,000 − 8,000 × 3 = ₹22,000 (check: 31,000 − 9,000 = 22,000).",
+            "At 6,000 hours: 22,000 + 6,000 × 3 = ₹40,000."
+          ],
+          "answer": "Variable ₹3 per hour; fixed ₹22,000; estimated cost ₹40,000 at 6,000 hours."
+        }
+      ]
+    },
+    {
+      "key": "fixed-types",
+      "title": "Types of fixed cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Committed",
+              "Arises from past decisions on capacity; cannot be cut quickly",
+              "Rent, depreciation, insurance"
+            ],
+            [
+              "Discretionary (managed, programmed)",
+              "Fixed by management's periodic decision",
+              "Advertising, research, training"
+            ],
+            [
+              "Shutdown (unavoidable)",
+              "Continues even if operations stop",
+              "Minimum security, lease rent"
+            ],
+            [
+              "Avoidable",
+              "Saved if an activity is closed",
+              "A product manager's salary"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fixed cost per unit",
+            "definition": "Falls as output rises, because a constant total is spread over more units."
+          },
+          "b": {
+            "term": "Variable cost per unit",
+            "definition": "Stays the same at every output level."
+          },
+          "difference": "In total they behave the other way round.",
+          "test": "'Fixed' and 'variable' describe the total, not the unit cost.",
+          "common_error": "Saying fixed cost per unit is fixed."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Why it matters",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Marginal costing",
+              "text": "Contribution = sales − variable cost; fixed costs are treated as period costs."
+            },
+            {
+              "label": "Break-even analysis",
+              "text": "Needs costs split into fixed and variable."
+            },
+            {
+              "label": "Flexible budgeting",
+              "text": "Variable items are flexed to actual activity."
+            },
+            {
+              "label": "Decisions",
+              "text": "In the short run only costs that change with the decision are relevant."
+            },
+            {
+              "label": "Long run",
+              "text": "All costs are variable in the long run."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Fixed cost is ₹60,000 and variable cost ₹12 per unit. Find the total and unit cost at 5,000 and 10,000 units.",
+          "steps": [
+            "5,000 units: total = 60,000 + 60,000 = ₹1,20,000; per unit ₹24.",
+            "10,000 units: total = 60,000 + 1,20,000 = ₹1,80,000; per unit ₹18."
+          ],
+          "answer": "Unit cost falls from ₹24 to ₹18 because fixed cost per unit falls from ₹12 to ₹6."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is direct labour a variable cost?",
+              "a": "On piece rates, yes. Where workers are paid monthly whatever the output, labour behaves as a fixed or step cost in the short run."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fixed cost per unit decreases as output increases."
+            },
+            {
+              "angle": "Variable cost per unit remains constant."
+            },
+            {
+              "angle": "A telephone bill with rental plus call charges is semi-variable."
+            },
+            {
+              "angle": "High-low method: difference in cost ÷ difference in activity."
+            },
+            {
+              "angle": "Advertising is a discretionary fixed cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

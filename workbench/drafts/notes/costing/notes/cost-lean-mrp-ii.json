@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-mrp-ii",
+  "title": "MRP II",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "ebc74bab-ff51-46a2-a559-37d2267351ca",
+    "microtopic_name": "MRP II"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Wight, O. (1981), MRP II: Unlocking America's Productivity Potential",
+    "Orlicky, J. (1975), Material Requirements Planning"
+  ],
+  "one_line": "Manufacturing resource planning (MRP II) extends material requirements planning to all resources of a plant, linking production plans with capacity, shop-floor control, purchasing and finance in one closed-loop system; ERP grew out of it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "expand",
+      "prompt": "Expand MRP II.",
+      "answer": "Manufacturing Resource Planning.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "mrp1",
+      "prompt": "What does MRP I do?",
+      "answer": "Computes what materials are needed, how many and when, from the master production schedule, bill of materials and inventory records.",
+      "section_key": "mrp1"
+    },
+    {
+      "key": "add",
+      "prompt": "What does MRP II add to MRP I?",
+      "answer": "Capacity planning, shop-floor control, purchasing, and integration with financial and business planning.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "who",
+      "prompt": "Who is associated with MRP II?",
+      "answer": "Oliver Wight; Joseph Orlicky developed MRP I.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "inputs",
+      "prompt": "Name the three inputs of MRP.",
+      "answer": "Master production schedule, bill of materials and inventory status file.",
+      "section_key": "mrp1"
+    },
+    {
+      "key": "push",
+      "prompt": "Is MRP II a push or a pull system?",
+      "answer": "A push system: production is driven by a plan based on forecasts and orders.",
+      "section_key": "compare"
+    },
+    {
+      "key": "erp",
+      "prompt": "How is ERP related to MRP II?",
+      "answer": "ERP extends MRP II to the whole enterprise: finance, HR, sales, supply chain.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mrp1",
+      "title": "MRP I: the starting point",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Material requirements planning (MRP or MRP I)**, developed by **Joseph Orlicky** in the 1960s, is a computer-based system for items with **dependent demand**: components whose requirement follows from the demand for the finished product."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Input",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Master production schedule (MPS)",
+              "What end products are to be made, how many, and when"
+            ],
+            [
+              "Bill of materials (BOM)",
+              "The components and quantities in each product, level by level"
+            ],
+            [
+              "Inventory status file",
+              "Stock on hand, on order, lead times, lot sizes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MRP 'explodes' the MPS through the BOM, nets off stock, and offsets by lead time. Its outputs are **planned order releases** for purchase and production, and rescheduling notices."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "60 units of product P are needed in week 8. Each P needs 2 units of component C. Stock of C is 30 units, with 20 more due in week 5. Lead time for C is 3 weeks and P takes 1 week to assemble. When, and for how many, should an order for C be released?",
+          "steps": [
+            "P must start assembly in week 7; gross requirement of C in week 7 = 60 × 2 = 120.",
+            "Available = 30 + 20 = 50; net requirement = 70.",
+            "Order release = week 7 − 3 = week 4."
+          ],
+          "answer": "Release an order for 70 units of C in week 4."
+        }
+      ]
+    },
+    {
+      "key": "meaning",
+      "title": "MRP II",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Manufacturing resource planning (MRP II)**, set out by **Oliver Wight** around 1980, widens the plan from materials to **all manufacturing resources**: machines, labour, tools and money. It is a single integrated system with one database, used by production, purchasing, marketing, engineering and finance."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Module",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Business and sales planning",
+              "Long-range plan in money terms; sales and operations planning"
+            ],
+            [
+              "Master production scheduling",
+              "What will be built"
+            ],
+            [
+              "Material requirements planning",
+              "The MRP I calculation"
+            ],
+            [
+              "Capacity requirements planning (CRP)",
+              "Checks whether machine and labour capacity can meet the plan"
+            ],
+            [
+              "Shop-floor control",
+              "Releases and tracks work orders"
+            ],
+            [
+              "Purchasing",
+              "Places and follows up supplier orders"
+            ],
+            [
+              "Financial integration",
+              "Converts plans into budgets, inventory values and cash needs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Closed loop",
+              "text": "Feedback from the shop floor and suppliers is used to revise the plans."
+            },
+            {
+              "label": "'What if' simulation",
+              "text": "Managers can test the effect of a change in the schedule."
+            },
+            {
+              "label": "Evolution",
+              "text": "MRP I (1960s) → closed-loop MRP → MRP II (1980s) → **ERP** (1990s), which covers the entire enterprise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "MRP I",
+            "MRP II"
+          ],
+          "rows": [
+            [
+              "Full form",
+              "Material requirements planning",
+              "Manufacturing resource planning"
+            ],
+            [
+              "Scope",
+              "Materials only",
+              "All manufacturing resources, with finance"
+            ],
+            [
+              "Capacity",
+              "Assumed infinite",
+              "Checked through capacity planning"
+            ],
+            [
+              "Feedback",
+              "Open loop",
+              "Closed loop"
+            ],
+            [
+              "Users",
+              "Production and inventory control",
+              "All functions"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MRP II",
+            "definition": "A push system: a central plan tells each work centre what to make and when."
+          },
+          "b": {
+            "term": "JIT / kanban",
+            "definition": "A pull system: each stage makes only what the next stage withdraws."
+          },
+          "difference": "Plan-driven versus demand-driven.",
+          "test": "Many firms plan with MRP II and execute on the floor with kanban.",
+          "common_error": "Describing MRP II as a pull system."
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Benefits, limits and costing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Lower inventories, fewer shortages, better delivery performance, better use of capacity, one set of numbers for operations and finance."
+            },
+            {
+              "label": "Requirements",
+              "text": "Accurate bills of materials and stock records (accuracy above 95% is usually cited), realistic lead times, disciplined data entry."
+            },
+            {
+              "label": "Limits",
+              "text": "Costly and slow to implement; fixed lead times and lot sizes can build in stock; 'garbage in, garbage out'; less suited to very short product cycles."
+            },
+            {
+              "label": "Costing link",
+              "text": "MRP II holds standard costs, routings and bills of materials, so it supplies product costing, inventory valuation and variance analysis."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are MRP II and ERP the same thing?",
+              "a": "No. MRP II covers manufacturing and its financial consequences. ERP adds the rest of the business, such as human resources, sales, distribution and accounting, on one platform, and applies to non-manufacturing firms too."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MRP II stands for Manufacturing Resource Planning."
+            },
+            {
+              "angle": "Inputs of MRP: master production schedule, bill of materials, inventory records."
+            },
+            {
+              "angle": "MRP II includes capacity requirements planning."
+            },
+            {
+              "angle": "MRP II is a push system."
+            },
+            {
+              "angle": "ERP evolved from MRP II."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

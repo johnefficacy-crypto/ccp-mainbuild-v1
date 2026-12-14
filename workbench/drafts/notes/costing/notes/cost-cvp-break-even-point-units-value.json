@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-cvp-break-even-point-units-value",
+  "title": "Break-even point in units and value",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "82d92984-3129-4d68-b68d-bbc6c2442bb2",
+    "microtopic_name": "Break-even point in units and value"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "At break-even, contribution equals fixed cost and profit is nil: in units it is fixed cost divided by contribution per unit; in value, fixed cost divided by the P/V ratio.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is the break-even point?",
+      "answer": "The level of sales at which total revenue equals total cost: no profit, no loss.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "units",
+      "prompt": "Give the formula for BEP in units.",
+      "answer": "Fixed cost ÷ contribution per unit.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "value",
+      "prompt": "Give the formula for BEP in value.",
+      "answer": "Fixed cost ÷ P/V ratio.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "fixed-up",
+      "prompt": "What happens to the BEP if fixed cost rises?",
+      "answer": "It rises.",
+      "section_key": "changes"
+    },
+    {
+      "key": "price-up",
+      "prompt": "What happens to the BEP if the selling price rises?",
+      "answer": "It falls, because contribution per unit rises.",
+      "section_key": "changes"
+    },
+    {
+      "key": "cash",
+      "prompt": "Define the cash break-even point.",
+      "answer": "Cash fixed costs ÷ contribution per unit; non-cash items such as depreciation are left out.",
+      "section_key": "variants"
+    },
+    {
+      "key": "capacity",
+      "prompt": "How is BEP expressed as a percentage of capacity?",
+      "answer": "BEP units ÷ capacity units × 100.",
+      "section_key": "variants"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formulae",
+      "title": "Formulae",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Break-even point in units",
+          "latex": "\\text{BEP (units)} = \\frac{F}{S - V}=\\frac{\\text{Fixed cost}}{\\text{Contribution per unit}}"
+        },
+        {
+          "type": "formula",
+          "label": "Break-even point in value",
+          "latex": "\\text{BEP (₹)} = \\frac{F}{\\text{P/V ratio}} = \\frac{F \\times S}{S - V}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Selling price ₹100 per unit; variable cost ₹60; fixed cost ₹2,00,000; capacity 10,000 units. Find the BEP in units, in value and as a percentage of capacity.",
+          "steps": [
+            "Contribution per unit = ₹40; P/V ratio = 40%.",
+            "BEP units = 2,00,000 ÷ 40 = 5,000.",
+            "BEP value = 2,00,000 ÷ 0.40 = ₹5,00,000 (check: 5,000 × 100).",
+            "Capacity = 5,000 ÷ 10,000 = 50%."
+          ],
+          "answer": "Break-even at 5,000 units, ₹5,00,000 of sales, 50% of capacity."
+        },
+        {
+          "type": "paragraph",
+          "text": "Below the BEP the firm makes a loss equal to the shortfall of contribution against fixed cost; above it, **every unit's contribution is profit**: profit = (units sold − BEP units) × contribution per unit."
+        }
+      ]
+    },
+    {
+      "key": "chart",
+      "title": "The break-even chart",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Axes",
+              "text": "Output or sales on the horizontal axis; cost and revenue on the vertical axis."
+            },
+            {
+              "label": "Fixed cost line",
+              "text": "Horizontal."
+            },
+            {
+              "label": "Total cost line",
+              "text": "Starts at the fixed cost level and rises with variable cost."
+            },
+            {
+              "label": "Sales line",
+              "text": "Starts at the origin."
+            },
+            {
+              "label": "Break-even point",
+              "text": "Where the sales line cuts the total cost line; loss area to the left, profit area to the right."
+            },
+            {
+              "label": "Angle of incidence",
+              "text": "The angle between the two lines at the BEP; a wider angle means profit grows faster beyond break-even."
+            },
+            {
+              "label": "Profit-volume graph",
+              "text": "Plots profit or loss directly against sales; it starts at a loss equal to fixed cost and crosses the axis at the BEP."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Chart type",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Traditional",
+              "Fixed cost line drawn first, total cost above it"
+            ],
+            [
+              "Contribution",
+              "Variable cost line drawn first, so contribution is visible as a wedge"
+            ],
+            [
+              "Profit-volume",
+              "One line showing profit against volume"
+            ],
+            [
+              "Cash break-even",
+              "Uses cash costs only"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "changes",
+      "title": "Effect of changes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Contribution per unit",
+            "BEP"
+          ],
+          "rows": [
+            [
+              "Selling price rises",
+              "Rises",
+              "Falls"
+            ],
+            [
+              "Variable cost per unit rises",
+              "Falls",
+              "Rises"
+            ],
+            [
+              "Fixed cost rises",
+              "No change",
+              "Rises"
+            ],
+            [
+              "Volume sold rises",
+              "No change",
+              "No change (margin of safety rises)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the example, price is cut to ₹90 to raise volume. What is the new BEP, and what volume keeps profit at the old level if 8,000 units were sold before?",
+          "steps": [
+            "New contribution = 90 − 60 = ₹30.",
+            "New BEP = 2,00,000 ÷ 30 = 6,667 units.",
+            "Old profit = 8,000 × 40 − 2,00,000 = ₹1,20,000.",
+            "Required units = (2,00,000 + 1,20,000) ÷ 30 = 10,667."
+          ],
+          "answer": "BEP rises to 6,667 units; 10,667 units are needed to keep the profit, which exceeds the 10,000-unit capacity."
+        }
+      ]
+    },
+    {
+      "key": "variants",
+      "title": "Variants",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Variant",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Cash BEP",
+              "Cash fixed cost ÷ contribution per unit"
+            ],
+            [
+              "Composite BEP (multi-product)",
+              "Total fixed cost ÷ composite or weighted average P/V ratio"
+            ],
+            [
+              "Cost indifference point",
+              "Difference in fixed cost ÷ difference in variable cost per unit"
+            ],
+            [
+              "Shutdown point",
+              "Avoidable fixed cost ÷ contribution per unit"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Machine A has fixed cost ₹1,00,000 and variable cost ₹20 a unit; Machine B has fixed cost ₹1,60,000 and variable cost ₹12. At what output are they equally costly?",
+          "steps": [
+            "Indifference point = (1,60,000 − 1,00,000) ÷ (20 − 12) = 7,500 units."
+          ],
+          "answer": "At 7,500 units both cost the same; above it choose B (lower variable cost), below it A."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Break-even point",
+            "definition": "Sales level at which profit is nil."
+          },
+          "b": {
+            "term": "Margin of safety",
+            "definition": "Excess of actual sales over break-even sales."
+          },
+          "difference": "BEP is a level; margin of safety is a cushion above it.",
+          "test": "Sales = BEP + margin of safety.",
+          "common_error": "Saying higher sales volume lowers the BEP."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assumptions",
+              "text": "Costs are linear and neatly fixed or variable; price is constant; production equals sales; a single product or a constant mix."
+            },
+            {
+              "label": "Limitation",
+              "text": "A static picture; real cost and revenue lines curve."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a firm have more than one break-even point?",
+              "a": "Yes, with curved cost and revenue lines, as in economics, or when fixed costs step up at certain volumes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "BEP (units) = fixed cost ÷ contribution per unit."
+            },
+            {
+              "angle": "BEP (value) = fixed cost ÷ P/V ratio."
+            },
+            {
+              "angle": "At break-even, contribution equals fixed cost."
+            },
+            {
+              "angle": "An increase in fixed cost raises the break-even point."
+            },
+            {
+              "angle": "Cash break-even excludes depreciation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

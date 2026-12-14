@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-std-labour-variances-rate-efficiency",
+  "title": "Labour variances: rate and efficiency",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "25a29f87-d2f6-40d8-a129-ce8261b22117",
+    "microtopic_name": "Labour variances — rate and efficiency"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Labour cost variance splits into rate variance, on hours paid, and efficiency variance, at the standard rate on hours worked; abnormal idle time is shown separately, and gang changes give mix and yield variances.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "lcv",
+      "prompt": "Give the labour cost variance formula.",
+      "answer": "(Standard hours for actual output × standard rate) − (actual hours × actual rate).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "lrv",
+      "prompt": "Give the labour rate variance formula.",
+      "answer": "Actual hours paid × (standard rate − actual rate).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "lev",
+      "prompt": "Give the labour efficiency variance formula.",
+      "answer": "Standard rate × (standard hours for actual output − actual hours worked).",
+      "section_key": "formulae"
+    },
+    {
+      "key": "idle",
+      "prompt": "Give the idle time variance formula.",
+      "answer": "Idle hours × standard rate; always adverse.",
+      "section_key": "idle"
+    },
+    {
+      "key": "check",
+      "prompt": "State the check.",
+      "answer": "Cost variance = rate + efficiency + idle time variance.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "resp",
+      "prompt": "Who is usually responsible for rate and efficiency variances?",
+      "answer": "Personnel or HR for rate; the production supervisor for efficiency.",
+      "section_key": "causes"
+    },
+    {
+      "key": "mix",
+      "prompt": "What is labour mix (gang composition) variance?",
+      "answer": "Standard rate × (revised standard hours − actual hours), arising when grades of labour differ from the standard gang.",
+      "section_key": "mix"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formulae",
+      "title": "Formulae",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Labour cost variance",
+          "latex": "\\text{LCV} = (SH \\times SR) - (AH \\times AR)"
+        },
+        {
+          "type": "formula",
+          "label": "Labour rate variance",
+          "latex": "\\text{LRV} = AH_{\\text{paid}} \\times (SR - AR)"
+        },
+        {
+          "type": "formula",
+          "label": "Labour efficiency variance",
+          "latex": "\\text{LEV} = SR \\times (SH - AH_{\\text{worked}})"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "SH",
+              "definition": "Standard hours allowed for the **actual output**."
+            },
+            {
+              "term": "AH paid",
+              "definition": "Hours for which wages are paid."
+            },
+            {
+              "term": "AH worked",
+              "definition": "Hours paid less abnormal idle hours."
+            },
+            {
+              "term": "SR, AR",
+              "definition": "Standard and actual wage rate per hour."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard: 4 hours at ₹50 a unit. Actual output 1,000 units; 4,200 hours paid at ₹52. Compute the variances.",
+          "steps": [
+            "SH = 4,000; standard cost = ₹2,00,000; actual cost = 4,200 × 52 = ₹2,18,400.",
+            "LCV = 2,00,000 − 2,18,400 = ₹18,400 A.",
+            "LRV = 4,200 × (50 − 52) = ₹8,400 A.",
+            "LEV = 50 × (4,000 − 4,200) = ₹10,000 A.",
+            "Check: 8,400 A + 10,000 A = 18,400 A."
+          ],
+          "answer": "Cost variance ₹18,400 A: ₹8,400 from a higher wage rate and ₹10,000 from 200 excess hours."
+        }
+      ]
+    },
+    {
+      "key": "idle",
+      "title": "Idle time variance",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Idle time variance",
+          "latex": "\\text{ITV} = \\text{Idle hours} \\times SR"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Abnormal idle time** (power failure, breakdown, material shortage) is paid for but not worked. It is separated so that the efficiency variance reflects only the hours actually worked."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the example, 100 of the 4,200 hours were lost in a power failure. Recompute.",
+          "steps": [
+            "LRV = 4,200 × (50 − 52) = ₹8,400 A (on hours paid).",
+            "Idle time variance = 100 × 50 = ₹5,000 A.",
+            "LEV = 50 × (4,000 − 4,100) = ₹5,000 A (on hours worked).",
+            "Total = 8,400 + 5,000 + 5,000 = ₹18,400 A."
+          ],
+          "answer": "The ₹10,000 of excess hours is split: ₹5,000 for idle time outside the workers' control and ₹5,000 for inefficiency."
+        }
+      ]
+    },
+    {
+      "key": "mix",
+      "title": "Mix and yield",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Labour mix variance",
+          "latex": "\\text{LMV} = SR \\times (RSH - AH)"
+        },
+        {
+          "type": "formula",
+          "label": "Labour yield (sub-efficiency) variance",
+          "latex": "\\text{LYV} = SR \\times (SH - RSH)"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Revised standard hours (RSH)** are the actual total hours worked, divided in the standard gang proportions."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard gang for a job: 30 skilled hours at ₹60 and 20 unskilled hours at ₹30 (50 hours, ₹2,400). Actual: 25 skilled and 30 unskilled hours (55 hours), paid at standard rates, for the same output. Find efficiency, mix and yield variances.",
+          "steps": [
+            "Efficiency: skilled 60 × (30 − 25) = 300 F; unskilled 30 × (20 − 30) = 300 A; total nil.",
+            "RSH for 55 hours: skilled 33, unskilled 22.",
+            "Mix: skilled 60 × (33 − 25) = 480 F; unskilled 30 × (22 − 30) = 240 A; total ₹240 F.",
+            "Yield: skilled 60 × (30 − 33) = 180 A; unskilled 30 × (20 − 22) = 60 A; total ₹240 A."
+          ],
+          "answer": "Efficiency variance is nil overall: a cheaper gang saved ₹240, but the gang took 5 hours longer, costing ₹240."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rate variance",
+            "definition": "Effect of paying a wage rate different from standard, on hours paid."
+          },
+          "b": {
+            "term": "Efficiency variance",
+            "definition": "Effect of taking more or fewer hours than standard, valued at the standard rate."
+          },
+          "difference": "Rate is about pay; efficiency is about time.",
+          "test": "Efficiency always uses the standard rate.",
+          "common_error": "Computing efficiency variance on hours paid when idle time is given."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes and responsibility",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Variance",
+            "Possible causes",
+            "Usually responsible"
+          ],
+          "rows": [
+            [
+              "Rate",
+              "Wage revision, overtime premium, using a higher or lower grade of worker",
+              "Personnel department; production if grade was changed"
+            ],
+            [
+              "Efficiency",
+              "Poor supervision, bad material, faulty tools, untrained workers, better methods",
+              "Production supervisor"
+            ],
+            [
+              "Idle time",
+              "Breakdowns, power cuts, material shortage, poor scheduling",
+              "Maintenance, purchasing or planning"
+            ],
+            [
+              "Mix",
+              "Non-availability of a grade; deliberate substitution",
+              "Production manager"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interdependence",
+              "text": "Higher-paid skilled workers (adverse rate) may work faster (favourable efficiency), and the reverse."
+            },
+            {
+              "label": "Parallel with materials",
+              "text": "Rate corresponds to price; efficiency to usage; gang mix to material mix."
+            },
+            {
+              "label": "Variable overhead",
+              "text": "Its efficiency variance uses the same hours as labour efficiency."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is idle time variance ever favourable?",
+              "a": "No. Abnormal idle time is a loss, so the variance is always adverse. Normal idle time is built into the standard and gives no variance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "LRV = actual hours paid × (standard rate − actual rate)."
+            },
+            {
+              "angle": "LEV = standard rate × (standard hours − actual hours worked)."
+            },
+            {
+              "angle": "Idle time variance is always adverse."
+            },
+            {
+              "angle": "Labour efficiency variance corresponds to material usage variance."
+            },
+            {
+              "angle": "LCV = rate variance + efficiency variance (+ idle time variance)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

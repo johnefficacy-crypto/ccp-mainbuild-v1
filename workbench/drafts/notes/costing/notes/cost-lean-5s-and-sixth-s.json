@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-5s-and-sixth-s",
+  "title": "5S and the sixth S",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "35b08297-73eb-4538-872c-4c46518eebf6",
+    "microtopic_name": "5S and the sixth S"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Hirano, H. (1995), 5 Pillars of the Visual Workplace",
+    "Osada, T. (1991), The 5S's: Five Keys to a Total Quality Environment"
+  ],
+  "one_line": "5S is a workplace organisation method from Japan: sort, set in order, shine, standardise and sustain; many firms add safety as a sixth S. It is the foundation for other lean tools.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "List the 5S in Japanese and English.",
+      "answer": "Seiri (sort), seiton (set in order), seiso (shine), seiketsu (standardise), shitsuke (sustain).",
+      "section_key": "five"
+    },
+    {
+      "key": "sixth",
+      "prompt": "What is the sixth S?",
+      "answer": "Safety.",
+      "section_key": "sixth"
+    },
+    {
+      "key": "seiri",
+      "prompt": "What is done in seiri?",
+      "answer": "Separate needed from unneeded items and remove the unneeded; red tagging.",
+      "section_key": "five"
+    },
+    {
+      "key": "seiton",
+      "prompt": "What is done in seiton?",
+      "answer": "Arrange needed items so they are easy to find, use and return: a place for everything.",
+      "section_key": "five"
+    },
+    {
+      "key": "seiso",
+      "prompt": "What is done in seiso?",
+      "answer": "Clean the workplace and equipment; cleaning doubles as inspection.",
+      "section_key": "five"
+    },
+    {
+      "key": "seiketsu",
+      "prompt": "What is done in seiketsu?",
+      "answer": "Set standards and visual controls so the first three S are maintained uniformly.",
+      "section_key": "five"
+    },
+    {
+      "key": "shitsuke",
+      "prompt": "What is done in shitsuke?",
+      "answer": "Build discipline and habit through training, audits and leadership.",
+      "section_key": "five"
+    }
+  ],
+  "sections": [
+    {
+      "key": "five",
+      "title": "The five S",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Japanese",
+            "English",
+            "Meaning",
+            "Typical action"
+          ],
+          "rows": [
+            [
+              "Seiri",
+              "Sort",
+              "Keep only what is needed",
+              "**Red-tag** doubtful items; remove them to a holding area"
+            ],
+            [
+              "Seiton",
+              "Set in order (straighten, systematise)",
+              "A place for everything and everything in its place",
+              "Shadow boards, labels, floor markings; frequent items nearest"
+            ],
+            [
+              "Seiso",
+              "Shine (sweep)",
+              "Clean and inspect",
+              "Daily cleaning by operators; find leaks and loose parts"
+            ],
+            [
+              "Seiketsu",
+              "Standardise",
+              "Make the first three routine",
+              "Checklists, colour codes, visual standards"
+            ],
+            [
+              "Shitsuke",
+              "Sustain (self-discipline)",
+              "Keep to the standards",
+              "Audits, training, recognition, management example"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The first three are **activities**; the fourth makes them a **system**; the fifth makes them a **habit**. 5S is usually the **first step** in a lean or TPM programme because a tidy, visual workplace makes abnormalities obvious."
+        }
+      ]
+    },
+    {
+      "key": "sixth",
+      "title": "The sixth S",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many organisations add **Safety**, giving **6S**: identify hazards, guard machines, mark walkways, keep exits clear and provide protective equipment. Some argue that safety already results from the other five; adding it makes the priority explicit. Other additions seen in practice are **security** and **satisfaction**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seiri (sort)",
+            "definition": "Decide what is needed and remove the rest."
+          },
+          "b": {
+            "term": "Seiton (set in order)",
+            "definition": "Give every needed item a fixed, marked place."
+          },
+          "difference": "Sort removes; set in order arranges.",
+          "test": "Sort comes first: do not organise what should be thrown out.",
+          "common_error": "Translating seiton as 'sorting'."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seiso (shine)",
+            "definition": "The act of cleaning and inspecting."
+          },
+          "b": {
+            "term": "Seiketsu (standardise)",
+            "definition": "Rules that keep sorting, ordering and cleaning uniform."
+          },
+          "difference": "One is doing; the other is the standard for doing.",
+          "test": "A cleaning checklist belongs to seiketsu.",
+          "common_error": "Treating seiketsu as personal cleanliness only."
+        }
+      ]
+    },
+    {
+      "key": "benefits",
+      "title": "Benefits and implementation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Less waste",
+              "text": "Less searching, walking and waiting; faster changeovers."
+            },
+            {
+              "label": "Quality",
+              "text": "Dirt and clutter hide defects and cause errors."
+            },
+            {
+              "label": "Safety",
+              "text": "Fewer trips, spills and fires."
+            },
+            {
+              "label": "Space",
+              "text": "Floor area freed by removing unneeded items."
+            },
+            {
+              "label": "Equipment",
+              "text": "Cleaning reveals wear early, supporting maintenance."
+            },
+            {
+              "label": "Morale",
+              "text": "A workplace people take pride in."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Management commitment and a 5S council"
+            ],
+            [
+              "2",
+              "Train everyone; choose a pilot area"
+            ],
+            [
+              "3",
+              "Take 'before' photographs"
+            ],
+            [
+              "4",
+              "Carry out each S in order"
+            ],
+            [
+              "5",
+              "Audit with a scoring sheet; display results"
+            ],
+            [
+              "6",
+              "Extend to all areas, including offices"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An operator makes 40 tool changes a shift and spends on average 90 seconds searching for each tool. After shadow boards are fitted, search time falls to 15 seconds. Labour cost is ₹300 an hour and the plant runs 600 shifts a year. Find the annual saving for this workstation.",
+          "steps": [
+            "Time saved per change = 75 seconds; per shift = 40 × 75 = 3,000 seconds = 50 minutes.",
+            "Per year = 50 × 600 = 30,000 minutes = 500 hours.",
+            "Saving = 500 × 300 = ₹1,50,000."
+          ],
+          "answer": "About 500 hours, or ₹1,50,000 a year, from one workstation, before counting faster output."
+        }
+      ]
+    },
+    {
+      "key": "links",
+      "title": "Links with other tools",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Visual management",
+              "text": "Colour codes, labels and markings let anyone see the normal state at a glance."
+            },
+            {
+              "label": "Total productive maintenance",
+              "text": "5S is the foundation of the TPM pillars; seiso leads to autonomous maintenance."
+            },
+            {
+              "label": "Kaizen",
+              "text": "5S audits generate small improvement ideas."
+            },
+            {
+              "label": "Standard work",
+              "text": "Fixed locations make standard methods possible."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A common failure is to treat 5S as a one-time clean-up campaign. Without the fourth and fifth S, the area drifts back within weeks; regular scored audits and visible management interest are what keep it in place."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is 5S just housekeeping?",
+              "a": "No. Housekeeping cleans up; 5S removes the causes of disorder, sets standards and builds discipline so that problems become visible and stay solved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Seiri means sort; seiton means set in order."
+            },
+            {
+              "angle": "Seiso means shine (clean)."
+            },
+            {
+              "angle": "Seiketsu means standardise; shitsuke means sustain."
+            },
+            {
+              "angle": "The sixth S in 6S is safety."
+            },
+            {
+              "angle": "Red tagging is used in the sort (seiri) stage."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

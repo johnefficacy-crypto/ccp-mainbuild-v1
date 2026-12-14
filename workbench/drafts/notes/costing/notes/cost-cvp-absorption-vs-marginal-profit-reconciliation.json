@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-cvp-absorption-vs-marginal-profit-reconciliation",
+  "title": "Absorption vs marginal costing: profit reconciliation",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "12d0d3f7-2c54-4842-bf73-6b88b195d776",
+    "microtopic_name": "Absorption vs marginal costing — profit reconciliation"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology",
+    "Ind AS 2, Inventories"
+  ],
+  "one_line": "Absorption costing carries fixed production overhead in stock while marginal costing writes it off in the period, so the two profits differ by the change in stock multiplied by the fixed overhead rate per unit.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "difference",
+      "prompt": "What is the basic difference?",
+      "answer": "Absorption costing treats fixed production overhead as a product cost; marginal costing treats it as a period cost.",
+      "section_key": "compare"
+    },
+    {
+      "key": "formula",
+      "prompt": "State the reconciliation formula.",
+      "answer": "Difference in profit = change in stock units × fixed production overhead per unit.",
+      "section_key": "reconcile"
+    },
+    {
+      "key": "up",
+      "prompt": "Which profit is higher when production exceeds sales?",
+      "answer": "Absorption costing profit, because part of the fixed overhead is carried forward in closing stock.",
+      "section_key": "reconcile"
+    },
+    {
+      "key": "down",
+      "prompt": "Which profit is higher when sales exceed production?",
+      "answer": "Marginal costing profit.",
+      "section_key": "reconcile"
+    },
+    {
+      "key": "equal",
+      "prompt": "When are the two profits equal?",
+      "answer": "When production equals sales, so that opening and closing stock are the same.",
+      "section_key": "reconcile"
+    },
+    {
+      "key": "reporting",
+      "prompt": "Which is required for external reporting?",
+      "answer": "Absorption costing (Ind AS 2 / AS 2).",
+      "section_key": "compare"
+    },
+    {
+      "key": "under",
+      "prompt": "Which method shows under- or over-absorbed overhead?",
+      "answer": "Absorption costing only.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "compare",
+      "title": "The two systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Absorption costing",
+            "Marginal costing"
+          ],
+          "rows": [
+            [
+              "Fixed production overhead",
+              "Product cost: absorbed into units",
+              "Period cost: written off in full"
+            ],
+            [
+              "Stock valuation",
+              "Full production cost",
+              "Variable production cost"
+            ],
+            [
+              "Profit depends on",
+              "Sales and production",
+              "Sales only"
+            ],
+            [
+              "Statement shows",
+              "Gross profit, then net profit",
+              "Contribution, then profit"
+            ],
+            [
+              "Under- or over-absorption",
+              "Arises",
+              "Does not arise"
+            ],
+            [
+              "Use",
+              "External reporting; long-run pricing",
+              "Internal decisions"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Selling and administration costs are period costs under both. The only difference is the **timing** of fixed production overhead: absorption costing carries some of it forward in closing stock."
+        }
+      ]
+    },
+    {
+      "key": "reconcile",
+      "title": "The reconciliation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Difference in profit",
+          "latex": "\\text{Absorption profit} - \\text{Marginal profit} = (\\text{Closing stock} - \\text{Opening stock}) \\times \\text{Fixed production overhead per unit}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Stock",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Production = sales",
+              "Unchanged",
+              "Profits equal"
+            ],
+            [
+              "Production > sales",
+              "Rises",
+              "Absorption profit is higher"
+            ],
+            [
+              "Production < sales",
+              "Falls",
+              "Marginal profit is higher"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Production 10,000 units (normal capacity); sales 8,000 units at ₹100. Variable production cost ₹60 a unit; fixed production overhead ₹2,00,000; fixed selling cost ₹50,000. No opening stock. Find the profit under each method and reconcile.",
+          "steps": [
+            "Marginal: contribution = 8,000 × (100 − 60) = ₹3,20,000; less fixed costs 2,50,000; profit ₹70,000.",
+            "Absorption: fixed overhead rate = 2,00,000 ÷ 10,000 = ₹20; full cost ₹80 a unit.",
+            "Gross profit = 8,000 × (100 − 80) = ₹1,60,000; less selling 50,000; profit ₹1,10,000.",
+            "Difference = 1,10,000 − 70,000 = ₹40,000.",
+            "Closing stock 2,000 units × ₹20 = ₹40,000."
+          ],
+          "answer": "Marginal profit ₹70,000; absorption profit ₹1,10,000. The ₹40,000 difference is the fixed overhead carried in the 2,000 units of closing stock."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Next period: production 10,000 units, sales 12,000 units, same costs. Opening stock 2,000 units. Find both profits.",
+          "steps": [
+            "Marginal: 12,000 × 40 − 2,50,000 = ₹2,30,000.",
+            "Absorption: 12,000 × 20 − 50,000 = ₹1,90,000.",
+            "Difference = 2,000 units of stock fall × ₹20 = ₹40,000, with marginal profit higher."
+          ],
+          "answer": "Marginal ₹2,30,000; absorption ₹1,90,000. Over the two periods together both total ₹3,00,000."
+        }
+      ]
+    },
+    {
+      "key": "under-over",
+      "title": "When production differs from normal capacity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under absorption costing the fixed overhead rate is based on **normal capacity**. If actual production differs, overhead is **under- or over-absorbed**, and the balance is adjusted in the profit statement."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Normal capacity 10,000 units; fixed overhead ₹2,00,000 (rate ₹20). Actual production 9,000 units; sales 8,000 units; other data as before. Find the absorption profit.",
+          "steps": [
+            "Overhead absorbed = 9,000 × 20 = ₹1,80,000; under-absorbed ₹20,000.",
+            "Gross profit before adjustment = 8,000 × 20 = ₹1,60,000.",
+            "Less under-absorption 20,000 and selling cost 50,000.",
+            "Profit = ₹90,000."
+          ],
+          "answer": "Absorption profit ₹90,000 against marginal profit ₹70,000: difference ₹20,000 = 1,000 units of closing stock × ₹20."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Product cost",
+            "definition": "Attached to units and held in stock until the units are sold."
+          },
+          "b": {
+            "term": "Period cost",
+            "definition": "Charged against the revenue of the period in which it is incurred."
+          },
+          "difference": "Fixed production overhead is the item that changes sides.",
+          "test": "Marginal costing: period cost. Absorption costing: product cost.",
+          "common_error": "Including fixed selling cost in stock under absorption costing."
+        }
+      ]
+    },
+    {
+      "key": "implications",
+      "title": "Implications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Profit and stock building",
+              "text": "Under absorption costing a manager can raise reported profit by producing for stock; under marginal costing this is not possible."
+            },
+            {
+              "label": "Seasonal business",
+              "text": "Absorption costing avoids showing losses in months when goods are made for later sale."
+            },
+            {
+              "label": "Pricing",
+              "text": "Absorption cost ensures all costs are covered in the long run; marginal cost gives the short-run floor."
+            },
+            {
+              "label": "Long run",
+              "text": "Total profit over the life of a business is the same under both; only the timing differs."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does accounting regulation require absorption costing?",
+              "a": "Because inventory is to be carried at the cost of bringing it to its present condition, which includes a systematic share of fixed production overhead based on normal capacity (Ind AS 2)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "When production exceeds sales, absorption costing shows the higher profit."
+            },
+            {
+              "angle": "Difference in profit = change in stock × fixed overhead rate per unit."
+            },
+            {
+              "angle": "Under marginal costing, closing stock is valued at variable cost."
+            },
+            {
+              "angle": "Profits are the same when production equals sales."
+            },
+            {
+              "angle": "Fixed production overhead is a product cost under absorption costing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
