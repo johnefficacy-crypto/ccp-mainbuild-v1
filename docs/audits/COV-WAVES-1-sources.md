@@ -100,6 +100,23 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 | UGC NET | UGC "General Paper on Teaching and Research Aptitude (Paper-I)" syllabus (linked from the notice, p.44 L675) | the teaching-research-aptitude catalogue and coverage |
 | UPPSC, BPSC, MPSC, RPSC, MPPSC | each commission's latest combined state services notification with syllabus (uppsc.up.nic.in, bpsc.bih.nic.in, mpsc.gov.in, rpsc.rajasthan.gov.in, mppsc.mp.gov.in) | state subjects (L3), packs, coverage |
 
+## Source rule (FIX1 F3, locked 2026-12-14)
+
+- **`secondary_web` is for syllabus text only.** It may support a topic or microtopic line, and only where no official
+  copy is reachable. It never supports a pack field: question counts, marks, negative marking, durations or
+  sections.
+- **Coaching-institute sites.** Allowed only if they reproduce the official syllabus verbatim and cite it. The
+  official document they cite is recorded with the line.
+- **Tagging.** Every catalogue or coverage line citing `secondary_web` is tagged in its data file
+  (`secondary_web_lines` in `workbench/catalogs/cov_waves_1_topics.json`, `source_kind` on the item in
+  `workbench/catalogs/cat_waves_1_topics.json`). It is also listed in the table below.
+
+### secondary_web lines
+
+| exam | line (subject › topic) | URL | official document it cites |
+|---|---|---|---|
+| — | none: every catalogue and coverage line in this run cites an official notice or syllabus | — | — |
+
 ## REGISTRY-GAP and registry notes (to INV-REG-DUP-01, D8)
 
 - **REGISTRY-GAP: RRB JE and RRB ALP.** Neither has an exam of its own. There is one combined
@@ -129,10 +146,12 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 
 Pattern details that follow from D4/D5:
 
-- **NDA General Ability Test is one section** (one booklet, 150 items: Part A English items 1–50, Part B GK
-  items 51–150). The notice states only the part marks (200 / 400). It has `general-knowledge` primary and
-  `english-language` secondary, so the English and GK topics place on it.
-- **NDA duration is null.** "2½ Hours" is not machine-readable.
+- **NDA General Ability Test is two sections** (FIX1 F1): Part A — English (items 1–50, 200 marks,
+  `english-language`) and Part B — General Knowledge (items 51–150, 400 marks, `general-knowledge`). The marks are
+  from the notice scheme; the item split is from the NDA & NA (II) 2026 GAT paper (p.7, item 50; p.9, "PART - B 51.").
+- **NDA durations are 150 minutes per paper** ("2½ Hours"; the linter reads vulgar fractions, FIX1 F2).
+- **Question-paper values are `official_document` evidence** (FIX1 F3): upsc.gov.in url, sha256 and page. They are
+  not `secondary_web`.
 - **CAPF Grammar is UNPLACED.** Paper II (descriptive) is the only section that maps `english-language`, and W1
   keeps a non-descriptive topic off a descriptive section.
 - **CDS follows the IMA/INA/AFA scheme.** OTA candidates sit English and GK only.

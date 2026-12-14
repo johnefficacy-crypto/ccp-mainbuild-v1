@@ -156,3 +156,20 @@ def test_ssc_je_is_held_out_of_the_waves_file_until_pack_sel_1():
     assert held.ticket == "COV-WAVES-1"
     assert [e.slug for e in held.exams] == ["national-ssc-junior-engineer-je"]
     assert sum(len(v) for e in held.exams for v in e.topics.values()) == 49
+
+
+def test_every_secondary_web_line_is_tagged_and_listed_in_the_audit():
+    """F3 (locked): a coverage line citing secondary_web is tagged in the data file with its URL and the
+    official document it reproduces, and appears in the audit's "secondary_web lines" table."""
+    doc = json.loads(WAVES.read_text(encoding="utf-8"))
+    lines = doc["secondary_web_lines"]
+    audit = (_ROOT / "docs" / "audits" / "COV-WAVES-1-sources.md").read_text(encoding="utf-8")
+    table = audit.split("### secondary_web lines", 1)[1].split("\n## ", 1)[0]
+    exams = {e["slug"]: e for e in doc["exams"]}
+    for line in lines:
+        assert set(line) >= {"exam", "subject", "topic", "url", "official_document"}, line
+        assert line["url"].startswith("https://"), line
+        assert line["topic"] in exams[line["exam"]]["topics"][line["subject"]], line
+        assert line["url"] in table and line["topic"] in table, line
+    if not lines:
+        assert "none:" in table

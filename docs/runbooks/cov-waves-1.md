@@ -76,7 +76,8 @@ current-events lines left to the current-affairs module.
    | CDS · Written exam · General Knowledge | 3 |
    | CDS · Written exam · Elementary Mathematics (QA 10 + statistics 2) | 12 |
    | NDA · Written exam · Mathematics | 8 |
-   | NDA · Written exam · General Ability Test (GK 7 + English 4) | 11 |
+   | NDA · Written exam · Part A — English | 4 |
+   | NDA · Written exam · Part B — General Knowledge | 7 |
    | CAPF · Written · Paper I: General Ability and Intelligence (GS 7 + CSAT 3) | 10 |
    | CAPF · Written · Paper II: General Studies, Essay and Comprehension (Essay Writing, Précis Writing, Comprehension and Summary) | 3 |
    | IFoS · CSE Prelims · General Studies Paper I | 7 |
