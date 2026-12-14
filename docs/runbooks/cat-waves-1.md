@@ -2,7 +2,7 @@
 
 ## Why
 
-Coverage for CTET, NDA and SSC JE needs topics that no live subject holds yet. Each one is an official syllabus heading
+Coverage for CTET, NDA, SSC JE and UGC NET Paper I needs topics that no live subject holds yet. Each one is an official syllabus heading
 (topic) or an official sub-item (microtopic) from the exam's own notice. Mapping tables, citations and spot checks are in
 `docs/audits/COV-WAVES-1-sources.md`, which lands in the COV-WAVES-1 PR.
 
@@ -19,13 +19,17 @@ script writes it to the row's `metadata.source`.
 | `civil-engineering` | 13 | 80 | SSC JE 2026 notice §14, Part-A |
 | `electrical-engineering` | 11 | 49 | SSC JE 2026 notice §14, Part-B |
 | `mechanical-engineering` | 11 | 91 | SSC JE 2026 notice §14, Part-C |
+| `teaching-research-aptitude` | 10 | 47 | UGC NET Bureau syllabus, Paper-I (code 00), linked from the UGC-NET Dec 2026 bulletin p.44 L675 (COV-WAVES-1-FIX1 F5) |
 
-Total: 6 subjects, 57 topics and 360 microtopics (417 rows).
+Total: 7 subjects, 67 topics and 407 microtopics (474 rows).
 
 - **Subjects the script may create.** Only those in `LOCKED_NEW_SUBJECTS["CAT-WAVES-1"]` (the brief's L3 list).
   Any other `create_if_missing` subject STOPs the run.
-- **L3 subjects not created.** `teaching-research-aptitude`, `basic-science-engineering` and the five state subjects
-  are not created now: their sources are BLOCKED. Existing shared topics are reused, never duplicated.
+- **L3 subjects not created.** `basic-science-engineering` and the five state subjects are not created now: their
+  sources are BLOCKED. `teaching-research-aptitude` was added in COV-WAVES-1-FIX1 from the official UGC Paper-I
+  syllabus (`workbench/eligibility/sources/national-ugc-net/paper-i-syllabus.*`, sha256 `222d54ea…8dd919`). Its units
+  are the 10 topics and their bullets the microtopics; Unit III (Comprehension) has none, and the Unit VII bullet
+  "Data Interpretation" is not repeated under the topic of the same name. Existing shared topics are reused, never duplicated.
 - **Metadata.** The new subjects are body-agnostic and carry no `metadata.exams` key.
 
 ## Tool
@@ -45,7 +49,7 @@ creates only what is absent, runs a dry run by default, and gates `--live` on th
    ```
    Expected on a clean catalogue:
    ```
-   to create: subjects 6, topic-level 57, microtopics 360; skipped 0
+   to create: subjects 7, topic-level 67, microtopics 407; skipped 0
    ```
    - Any `skip` is a topic that already exists live. Check it in the plan.
    - Any `!` warning is a name that exists under another parent. Read it before going live.
@@ -73,6 +77,7 @@ creates only what is absent, runs a dry run by default, and gates `--live` on th
    | environmental-studies | 6 | 4 |
    | mathematics-senior-secondary | 8 | 66 |
    | mechanical-engineering | 11 | 91 |
+   | teaching-research-aptitude | 10 | 47 |
 
 Then run COV-WAVES-1 (`docs/runbooks/cov-waves-1.md`) and stage the PATTERN-DATA-5 packs that name these subjects by
-slug (SSC JE).
+slug (SSC JE, held until PACK-SEL-1; UGC NET Paper I).
