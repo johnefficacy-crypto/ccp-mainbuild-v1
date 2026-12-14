@@ -12,11 +12,12 @@ SSC JE and UGC NET are held out of staging (D2, D7); CDS and NDA question counts
 papers (D4); CAPF (AC) and IFoS carry the 2026 notice forward to the 2027 cycle (D5); the IBPS PO prelims
 quarter penalty is accepted as normalised (D3).
 
-## Packs (18 to stage, every one `lint ok`; the only warnings are `phase_unverified` and, for CAPF and IFoS, `pattern_carried_forward`)
+## Packs (19 to stage, every one `lint ok`; the only warnings are `phase_unverified` and, for CAPF and IFoS, `pattern_carried_forward`)
 
 | exam | file | sections | notes |
 |---|---|---|---|
 | SBI PO 2026 | `sbi-po/2026-mains.json` | RCA, DA&I, GA/Economy/Banking, English, Descriptive | phase questions and time null ("3 hours 30 minutes" is not machine-readable) |
+| SBI PO 2026 | `sbi-po/2026-prelims.json` | 3 | English 40 Q, QA 30 Q, Reasoning 30 Q, 20 min each, 1 hour, 1/4 penalty (notice p.7). **Section marks 40/30/30 are an owner decision (D9, 2026-12-14): 1 mark per question.** The notice gives only "Total Maximum Marks 100", so each marks entry quotes its section row (the count), and the sections add up to the stated 100 |
 | IBPS PO 2026 | `ibps-po/2026-{prelims,mains}.json` | 3 / 5 (incl. descriptive) | Prelims QA 35 Q / 30 marks and RA 35 Q / 40 marks: the 1/4 penalty is normalised as uniform marks (accepted, D3: the notice gives no other rule) |
 | IBPS Clerk 2026 | `national-ibps-clerk/2026-{prelims,mains}.json` | 3 / 4 | |
 | IBPS RRB Officer Scale I 2026 | `national-ibps-rrb-officer-scale-i-ii-iii/2026-{prelims,mains}.json` | 2 / 5 | Mains language test: English (4a) only, Hindi out of scope. `single-exam` (Scale II/III) not packed |
@@ -47,7 +48,6 @@ quarter penalty is accepted as normalised (D3).
 
 | exam | missing from the notice |
 |---|---|
-| SBI PO prelims | per-section marks (the Prelims handout is not on sbi.bank.in; only the Mains handout is, FIX1 F5) |
 | RBI Grade B Phase I and II | negative marking; Phase I per-test counts |
 | CTET 2026 (II) | nothing missing: the bulletin is staged as `workbench/eligibility/sources/national-ctet-central-teacher-eligibility-test/2026-ii.*` (FIX1 F5; manifest `cycle_name` CTET 2026 (II)). Not written because Paper II's "Mathematics and Science 60 OR Social Studies 60" and the Language I/II choice are electives (PACK-SEL-1, as SSC JE under D2), and there are no live science, social-science or non-English language subjects. The pattern (server text p.9–10) is two papers × 150 one-mark MCQs, 2½ hours each, no negative marking |
 

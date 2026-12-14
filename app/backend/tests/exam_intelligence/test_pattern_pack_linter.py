@@ -288,6 +288,9 @@ _PATTERN_DATA_5 = [
     "national-rbi-assistant/2025-mains.json", "national-rbi-assistant/2025-prelims.json",
     "national-sbi-clerk-junior-associate/2026-mains.json", "national-sbi-clerk-junior-associate/2026-prelims.json",
     "sbi-po/2026-mains.json",
+    # COV-WAVES-1 D9 (owner, 2026-12-14): prelims section marks = questions, 1 mark each (the notice gives
+    # only "Total Maximum Marks 100").
+    "sbi-po/2026-prelims.json",
     # COV-WAVES-1 D4: question counts from UPSC's own question papers (secondary_web, upsc.gov.in).
     "national-upsc-combined-defence-services-cds/2027-written-exam.json",
     "national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json",
@@ -461,3 +464,14 @@ def test_nda_general_ability_test_is_two_parts_of_one_paper():
               if ev.get("kind") == "official_document"}
     assert ranges["phases.0.sections.1.question_count"] == [1, 50]
     assert ranges["phases.0.sections.2.question_count"] == [51, 150]
+
+
+def test_sbi_po_prelims_marks_are_one_per_question_by_owner_decision_d9():
+    """D9: the SBI PO 2026 notice states the prelims counts (40/30/30) and "Total Maximum Marks 100", not
+    per-section marks. The owner set 1 mark per question; the sections must add up to the stated total."""
+    pack = _authored("sbi-po/2026-prelims.json")
+    phase = pack["phases"][0]
+    assert [(s["section_label"], s["question_count"], s["marks"]) for s in phase["sections"]] == [
+        ("English Language", 40, 40), ("Quantitative Aptitude", 30, 30), ("Reasoning Ability", 30, 30)]
+    assert sum(s["marks"] for s in phase["sections"]) == phase["total_marks"] == 100
+    assert all(s["negative_marking"] == {"form": "fraction", "value": "1/4"} for s in phase["sections"])
