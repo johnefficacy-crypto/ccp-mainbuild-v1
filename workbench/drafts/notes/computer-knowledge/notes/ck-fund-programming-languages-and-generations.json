@@ -1,0 +1,412 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-fund-programming-languages-and-generations",
+  "title": "Programming languages and their generations",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Computer Fundamentals and Evolution",
+    "topic_id": "12f99a63-79ff-4a62-a057-92d79ff890db",
+    "microtopic_id": "a7d6abac-5d55-47fe-be5d-c5d32a43a105",
+    "microtopic_name": "Programming languages and their generations"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Programming languages run from machine language (1GL) and assembly (2GL) to high-level (3GL), query and report languages (4GL) and AI languages (5GL); translators convert them to machine code.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "one",
+      "prompt": "What is first-generation language?",
+      "answer": "Machine language: binary 0s and 1s, understood directly by the computer.",
+      "section_key": "gens"
+    },
+    {
+      "key": "two",
+      "prompt": "What is second-generation language?",
+      "answer": "Assembly language, using mnemonics such as ADD and MOV.",
+      "section_key": "gens"
+    },
+    {
+      "key": "assembler",
+      "prompt": "What does an assembler do?",
+      "answer": "Translates assembly language into machine language.",
+      "section_key": "translators"
+    },
+    {
+      "key": "compiler",
+      "prompt": "How does a compiler differ from an interpreter?",
+      "answer": "A compiler translates the whole program at once; an interpreter translates and executes line by line.",
+      "section_key": "translators"
+    },
+    {
+      "key": "fortran",
+      "prompt": "Which is regarded as the first high-level language?",
+      "answer": "FORTRAN (1957), developed by John Backus at IBM.",
+      "section_key": "languages"
+    },
+    {
+      "key": "sql",
+      "prompt": "Which generation does SQL belong to?",
+      "answer": "Fourth generation.",
+      "section_key": "gens"
+    },
+    {
+      "key": "oop",
+      "prompt": "Name the four pillars of object-oriented programming.",
+      "answer": "Encapsulation, abstraction, inheritance and polymorphism.",
+      "section_key": "languages"
+    }
+  ],
+  "sections": [
+    {
+      "key": "gens",
+      "title": "Generations of languages",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Type",
+            "Features",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "1GL",
+              "**Machine language**",
+              "Binary; machine-dependent; fastest; no translator; hard to write and debug",
+              "Binary codes"
+            ],
+            [
+              "2GL",
+              "**Assembly language**",
+              "Mnemonics and symbolic addresses; machine-dependent; needs an **assembler**",
+              "ADD, SUB, MOV, JMP"
+            ],
+            [
+              "3GL",
+              "**High-level language** (procedural)",
+              "English-like; machine-independent (portable); needs a **compiler or interpreter**",
+              "FORTRAN, COBOL, BASIC, Pascal, C, C++, Java"
+            ],
+            [
+              "4GL",
+              "**Very high-level / non-procedural**",
+              "States what is needed, not how; query languages, report and application generators",
+              "SQL, MATLAB, SAS, Oracle Reports"
+            ],
+            [
+              "5GL",
+              "**Natural and AI languages**",
+              "Constraint and logic-based; used in artificial intelligence and expert systems",
+              "Prolog, LISP, Mercury, OPS5"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "1GL and 2GL are **low-level languages**: close to hardware and machine-dependent. 3GL onwards are **high-level**: closer to human language and portable."
+        }
+      ]
+    },
+    {
+      "key": "translators",
+      "title": "Language translators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Translator",
+            "Converts",
+            "How"
+          ],
+          "rows": [
+            [
+              "Assembler",
+              "Assembly language to machine code",
+              "One-to-one translation"
+            ],
+            [
+              "Compiler",
+              "High-level source code to machine (object) code",
+              "**Whole program at once**; lists all errors after scanning; faster execution; creates an object file"
+            ],
+            [
+              "Interpreter",
+              "High-level code to machine code",
+              "**Line by line**; stops at the first error; slower; no object file"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Source code",
+              "Program written by the programmer"
+            ],
+            [
+              "Object code",
+              "Machine-language output of a compiler"
+            ],
+            [
+              "Linker",
+              "Combines object files and libraries into one executable"
+            ],
+            [
+              "Loader",
+              "Loads the executable into memory to run"
+            ],
+            [
+              "Debugging",
+              "Finding and removing errors (bugs)"
+            ],
+            [
+              "Syntax error",
+              "Violation of the language's grammar; caught by the translator"
+            ],
+            [
+              "Logical error",
+              "Program runs but gives wrong results"
+            ],
+            [
+              "Run-time error",
+              "Occurs during execution, such as division by zero"
+            ],
+            [
+              "Algorithm",
+              "Step-by-step procedure to solve a problem"
+            ],
+            [
+              "Flowchart",
+              "Pictorial representation of an algorithm"
+            ],
+            [
+              "Pseudocode",
+              "Algorithm written in plain structured English"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A programmer writes a C program, and separately a Python script. Each has a syntax error on line 40 of 100. Describe what each translator does.",
+          "steps": [
+            "C is compiled: the compiler scans all 100 lines, reports the error on line 40 (and any others) and produces no executable until they are fixed.",
+            "Python is interpreted: lines are executed one by one, and the program halts when the faulty line is reached and reported.",
+            "After correction, the C program runs faster from its executable; the Python script is translated again each time it runs."
+          ],
+          "answer": "Compiler: whole program, all errors listed, then fast execution. Interpreter: line by line, stops at the first error."
+        }
+      ]
+    },
+    {
+      "key": "languages",
+      "title": "Languages to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Language",
+            "Year",
+            "Developer",
+            "Use"
+          ],
+          "rows": [
+            [
+              "FORTRAN (Formula Translation)",
+              "1957",
+              "John Backus, IBM",
+              "Scientific and engineering computation"
+            ],
+            [
+              "LISP (List Processing)",
+              "1958",
+              "John McCarthy",
+              "Artificial intelligence"
+            ],
+            [
+              "COBOL (Common Business Oriented Language)",
+              "1959",
+              "CODASYL; Grace Hopper",
+              "Business data processing"
+            ],
+            [
+              "BASIC (Beginner's All-purpose Symbolic Instruction Code)",
+              "1964",
+              "Kemeny and Kurtz",
+              "Teaching"
+            ],
+            [
+              "Pascal",
+              "1970",
+              "Niklaus Wirth",
+              "Structured programming, teaching"
+            ],
+            [
+              "C",
+              "1972",
+              "Dennis Ritchie, Bell Labs",
+              "System programming; UNIX"
+            ],
+            [
+              "SQL",
+              "1974",
+              "Chamberlin and Boyce, IBM",
+              "Database queries"
+            ],
+            [
+              "C++",
+              "1985",
+              "Bjarne Stroustrup",
+              "Object-oriented extension of C"
+            ],
+            [
+              "Python",
+              "1991",
+              "Guido van Rossum",
+              "General purpose; data science"
+            ],
+            [
+              "Java",
+              "1995",
+              "James Gosling, Sun Microsystems",
+              "Platform-independent; 'write once, run anywhere'"
+            ],
+            [
+              "JavaScript",
+              "1995",
+              "Brendan Eich",
+              "Web scripting"
+            ],
+            [
+              "HTML",
+              "1991 to 1993",
+              "Tim Berners-Lee",
+              "Markup for web pages: not a programming language"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Paradigm",
+            "Idea",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Procedural",
+              "Sequence of procedures",
+              "C, Pascal, FORTRAN"
+            ],
+            [
+              "Object-oriented",
+              "Objects with data and methods; encapsulation, abstraction, inheritance, polymorphism",
+              "C++, Java, Python"
+            ],
+            [
+              "Logic",
+              "Facts and rules",
+              "Prolog"
+            ],
+            [
+              "Functional",
+              "Functions without side effects",
+              "LISP, Haskell"
+            ],
+            [
+              "Scripting",
+              "Interpreted, for automation",
+              "JavaScript, PHP, Perl"
+            ],
+            [
+              "Markup",
+              "Tags describing structure",
+              "HTML, XML"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Low-level language",
+            "definition": "Machine or assembly language; hardware-dependent; fast."
+          },
+          "b": {
+            "term": "High-level language",
+            "definition": "English-like; portable; needs compiling or interpreting."
+          },
+          "difference": "Machine-oriented versus problem-oriented.",
+          "test": "Assembly is low-level even though it uses words.",
+          "common_error": "Calling assembly language a high-level language."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Compiler",
+            "definition": "Translates the entire program before execution."
+          },
+          "b": {
+            "term": "Interpreter",
+            "definition": "Translates and executes one statement at a time."
+          },
+          "difference": "Batch translation versus statement-by-statement.",
+          "test": "C and C++ are compiled; Python and BASIC are interpreted; Java uses both.",
+          "common_error": "Saying an interpreter produces an object file."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Java compiled or interpreted?",
+              "a": "Both. The Java compiler turns source code into bytecode, and the Java Virtual Machine interprets or just-in-time compiles the bytecode on each platform, which is what makes Java portable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Machine language is the first-generation language."
+            },
+            {
+              "angle": "Assembly language uses mnemonics and needs an assembler."
+            },
+            {
+              "angle": "A compiler translates the whole program at once."
+            },
+            {
+              "angle": "FORTRAN was the first high-level language."
+            },
+            {
+              "angle": "SQL is a fourth-generation language."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

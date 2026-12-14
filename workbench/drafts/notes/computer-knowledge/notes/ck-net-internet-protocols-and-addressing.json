@@ -1,0 +1,452 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-internet-protocols-and-addressing",
+  "title": "Internet protocols and addressing",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "6886047d-8a37-4358-a794-10776d047ada",
+    "microtopic_name": "Internet protocols and addressing"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "Andrew S. Tanenbaum, Computer Networks",
+    "IANA service name and port number registry",
+    "ICANN, domain name system overview"
+  ],
+  "one_line": "The internet runs on TCP/IP: HTTP and HTTPS for web pages, FTP for files, SMTP, POP3 and IMAP for mail, DNS for names and DHCP for assigning addresses.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "http",
+      "prompt": "What are the default ports of HTTP and HTTPS?",
+      "answer": "80 and 443.",
+      "section_key": "protocols"
+    },
+    {
+      "key": "smtp",
+      "prompt": "Which protocol sends email and which retrieve it?",
+      "answer": "SMTP sends; POP3 and IMAP retrieve.",
+      "section_key": "protocols"
+    },
+    {
+      "key": "dns",
+      "prompt": "What does DNS do?",
+      "answer": "Translates domain names into IP addresses.",
+      "section_key": "names"
+    },
+    {
+      "key": "dhcp",
+      "prompt": "What does DHCP do?",
+      "answer": "Assigns IP addresses to devices automatically.",
+      "section_key": "protocols"
+    },
+    {
+      "key": "tcp",
+      "prompt": "How does TCP differ from UDP?",
+      "answer": "TCP is connection-oriented and reliable; UDP is connectionless and faster but unreliable.",
+      "section_key": "protocols"
+    },
+    {
+      "key": "url",
+      "prompt": "Expand URL.",
+      "answer": "Uniform Resource Locator: the address of a resource on the web.",
+      "section_key": "names"
+    },
+    {
+      "key": "tld",
+      "prompt": "What does the top-level domain .in denote?",
+      "answer": "India: a country-code top-level domain.",
+      "section_key": "names"
+    }
+  ],
+  "sections": [
+    {
+      "key": "protocols",
+      "title": "Protocols",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Protocol",
+            "Full form",
+            "Purpose",
+            "Port"
+          ],
+          "rows": [
+            [
+              "TCP",
+              "Transmission Control Protocol",
+              "Reliable, connection-oriented delivery; three-way handshake",
+              "—"
+            ],
+            [
+              "UDP",
+              "User Datagram Protocol",
+              "Fast, connectionless delivery; streaming, DNS queries",
+              "—"
+            ],
+            [
+              "IP",
+              "Internet Protocol",
+              "Addressing and routing of packets",
+              "—"
+            ],
+            [
+              "HTTP",
+              "Hypertext Transfer Protocol",
+              "Transfers web pages",
+              "**80**"
+            ],
+            [
+              "HTTPS",
+              "HTTP Secure",
+              "HTTP encrypted with SSL/TLS",
+              "**443**"
+            ],
+            [
+              "FTP",
+              "File Transfer Protocol",
+              "Uploads and downloads files",
+              "**21** (control), 20 (data)"
+            ],
+            [
+              "SMTP",
+              "Simple Mail Transfer Protocol",
+              "**Sends** email",
+              "**25** (587 for submission)"
+            ],
+            [
+              "POP3",
+              "Post Office Protocol version 3",
+              "**Downloads** mail to the device, usually deleting it from the server",
+              "**110**"
+            ],
+            [
+              "IMAP",
+              "Internet Message Access Protocol",
+              "Reads mail **on the server**; syncs across devices",
+              "**143**"
+            ],
+            [
+              "DNS",
+              "Domain Name System",
+              "Resolves names to IP addresses",
+              "**53**"
+            ],
+            [
+              "DHCP",
+              "Dynamic Host Configuration Protocol",
+              "Assigns IP addresses automatically",
+              "67, 68"
+            ],
+            [
+              "Telnet",
+              "Terminal Network",
+              "Remote login, unencrypted",
+              "**23**"
+            ],
+            [
+              "SSH",
+              "Secure Shell",
+              "Encrypted remote login",
+              "**22**"
+            ],
+            [
+              "SNMP",
+              "Simple Network Management Protocol",
+              "Manages network devices",
+              "161"
+            ],
+            [
+              "ICMP",
+              "Internet Control Message Protocol",
+              "Error messages; used by ping",
+              "—"
+            ],
+            [
+              "ARP",
+              "Address Resolution Protocol",
+              "Maps an IP address to a MAC address",
+              "—"
+            ],
+            [
+              "VoIP",
+              "Voice over Internet Protocol",
+              "Voice calls over IP networks",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "names",
+      "title": "Domain names and URLs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "People use **domain names**; computers use **IP addresses**. The **Domain Name System** is the internet's directory that maps one to the other. Domain names are coordinated globally by **ICANN**; the **.in** registry is run by **NIXI**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Part of https://www.nabard.org/content.aspx?id=2",
+            "Name"
+          ],
+          "rows": [
+            [
+              "https",
+              "Protocol (scheme)"
+            ],
+            [
+              "www",
+              "Sub-domain (host)"
+            ],
+            [
+              "nabard",
+              "Second-level domain"
+            ],
+            [
+              ".org",
+              "Top-level domain (TLD)"
+            ],
+            [
+              "/content.aspx",
+              "Path to the resource"
+            ],
+            [
+              "?id=2",
+              "Query string"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Top-level domain",
+            "Meant for"
+          ],
+          "rows": [
+            [
+              ".com",
+              "Commercial"
+            ],
+            [
+              ".org",
+              "Organisations, non-profits"
+            ],
+            [
+              ".net",
+              "Network providers"
+            ],
+            [
+              ".edu",
+              "Educational institutions"
+            ],
+            [
+              ".gov",
+              "Government"
+            ],
+            [
+              ".mil",
+              "Military"
+            ],
+            [
+              ".int",
+              "International organisations"
+            ],
+            [
+              ".in, .uk, .us, .jp",
+              "Country-code TLDs: India, United Kingdom, United States, Japan"
+            ],
+            [
+              ".gov.in, .nic.in",
+              "Government of India"
+            ],
+            [
+              ".ac.in, .edu.in",
+              "Indian academic institutions"
+            ],
+            [
+              ".bank.in, .fin.in",
+              "Indian banks and financial entities, introduced by RBI"
+            ],
+            [
+              ".bharat",
+              "Internationalised domain for India in Indian scripts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Internet terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "WWW",
+              "World Wide Web: linked hypertext pages accessed over the internet"
+            ],
+            [
+              "HTML",
+              "Hypertext Markup Language: the language of web pages"
+            ],
+            [
+              "Hyperlink",
+              "A clickable link to another page or resource"
+            ],
+            [
+              "Web server",
+              "Stores and serves web pages"
+            ],
+            [
+              "Website and home page",
+              "A collection of related pages; its first page"
+            ],
+            [
+              "ISP",
+              "Internet Service Provider"
+            ],
+            [
+              "Upload / download",
+              "Send from your device to the network / receive from it"
+            ],
+            [
+              "Bandwidth",
+              "Data rate, in bps"
+            ],
+            [
+              "Search engine",
+              "Finds pages by keywords: Google, Bing, DuckDuckGo"
+            ],
+            [
+              "Web crawler (spider)",
+              "Program that indexes pages for search engines"
+            ],
+            [
+              "Cookie",
+              "Small file a site stores in the browser to remember the user"
+            ],
+            [
+              "Proxy server",
+              "An intermediary between the user and the internet"
+            ],
+            [
+              "Packet switching",
+              "Data is broken into packets routed independently: the basis of the internet"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A user types https://www.rbi.org.in in a browser. Describe, in order, the main protocols involved until the page appears, and name the protocol that would be used to: send an email; download a large file from a file server; log in securely to a remote server.",
+          "steps": [
+            "DHCP has already given the PC its IP address.",
+            "DNS (port 53) resolves www.rbi.org.in to an IP address.",
+            "TCP opens a connection to the server on port 443 with a three-way handshake.",
+            "TLS sets up encryption; HTTP requests and responses travel inside it: HTTPS.",
+            "IP routes the packets across networks.",
+            "Email: SMTP. File download: FTP. Secure remote login: SSH."
+          ],
+          "answer": "DHCP, DNS, TCP, TLS with HTTP (HTTPS), over IP. Then SMTP, FTP and SSH."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "TCP",
+            "definition": "Connection-oriented; acknowledges and retransmits; ordered."
+          },
+          "b": {
+            "term": "UDP",
+            "definition": "Connectionless; no acknowledgement; faster."
+          },
+          "difference": "Reliability versus speed.",
+          "test": "Web and email use TCP; live video and DNS queries use UDP.",
+          "common_error": "Saying UDP guarantees delivery."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "POP3",
+            "definition": "Downloads mail to one device; port 110."
+          },
+          "b": {
+            "term": "IMAP",
+            "definition": "Keeps mail on the server, synced on all devices; port 143."
+          },
+          "difference": "Download-and-delete versus server-side access.",
+          "test": "SMTP only sends; it does not retrieve.",
+          "common_error": "Saying SMTP is used to receive mail."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HTTP",
+            "definition": "Plain text; port 80; not secure."
+          },
+          "b": {
+            "term": "HTTPS",
+            "definition": "Encrypted by TLS; port 443; padlock in the browser."
+          },
+          "difference": "Unencrypted versus encrypted.",
+          "test": "Banking sites must use HTTPS.",
+          "common_error": "Saying the S stands for 'server'."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the web the same as the internet?",
+              "a": "No. The internet is the network infrastructure; the web is one service on it, alongside email, file transfer and others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "HTTP uses port 80; HTTPS uses port 443."
+            },
+            {
+              "angle": "SMTP is used for sending email."
+            },
+            {
+              "angle": "DNS converts domain names into IP addresses."
+            },
+            {
+              "angle": "FTP is used for transferring files."
+            },
+            {
+              "angle": "DHCP assigns IP addresses automatically."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

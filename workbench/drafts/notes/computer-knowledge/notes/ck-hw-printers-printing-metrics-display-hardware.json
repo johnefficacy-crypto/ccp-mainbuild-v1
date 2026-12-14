@@ -1,0 +1,454 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-printers-printing-metrics-display-hardware",
+  "title": "Printers, printing metrics and display hardware",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "9f0a4265-4d8f-417c-8cf7-686e86ee2f72",
+    "microtopic_name": "Printers, printing metrics and display hardware"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Printers are impact (dot matrix, line) or non-impact (inkjet, laser, thermal); quality is in DPI and speed in PPM. Displays are judged by resolution and refresh rate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "impact",
+      "prompt": "Name two impact printers.",
+      "answer": "Dot matrix and daisy wheel (also line printers such as drum and chain).",
+      "section_key": "printers"
+    },
+    {
+      "key": "laser",
+      "prompt": "What does a laser printer use to print?",
+      "answer": "A laser beam, a photosensitive drum and toner (dry powder).",
+      "section_key": "printers"
+    },
+    {
+      "key": "dpi",
+      "prompt": "In what unit is print resolution measured?",
+      "answer": "Dots per inch (DPI).",
+      "section_key": "metrics"
+    },
+    {
+      "key": "speed",
+      "prompt": "How are printer speeds measured?",
+      "answer": "Character printers in CPS, line printers in LPM, page printers in PPM.",
+      "section_key": "metrics"
+    },
+    {
+      "key": "pixel",
+      "prompt": "What is a pixel?",
+      "answer": "A picture element: the smallest controllable dot on a display.",
+      "section_key": "display"
+    },
+    {
+      "key": "refresh",
+      "prompt": "In what unit is refresh rate measured?",
+      "answer": "Hertz: the number of times the screen is redrawn per second.",
+      "section_key": "display"
+    },
+    {
+      "key": "plotter",
+      "prompt": "What is a plotter used for?",
+      "answer": "Large, precise drawings such as maps and engineering designs.",
+      "section_key": "printers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "printers",
+      "title": "Printers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Impact printers",
+            "Non-impact printers"
+          ],
+          "rows": [
+            [
+              "Method",
+              "A head or hammer **strikes an inked ribbon** against paper",
+              "No striking: ink spray, laser and toner, or heat"
+            ],
+            [
+              "Noise",
+              "Noisy",
+              "Quiet"
+            ],
+            [
+              "Speed and quality",
+              "Slower; lower quality",
+              "Faster; higher quality"
+            ],
+            [
+              "Carbon copies",
+              "**Possible** (multi-part stationery)",
+              "Not possible"
+            ],
+            [
+              "Running cost",
+              "Low",
+              "Higher"
+            ],
+            [
+              "Examples",
+              "Dot matrix, daisy wheel, line (drum, chain)",
+              "Inkjet, laser, thermal"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Printer",
+            "Type",
+            "How it prints",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Dot matrix",
+              "Impact; character",
+              "Pins (9 or 24) strike a ribbon to form dots",
+              "Bills, bank passbooks, multi-copy forms"
+            ],
+            [
+              "Daisy wheel",
+              "Impact; character",
+              "A wheel of petals carrying characters; letter quality",
+              "Obsolete"
+            ],
+            [
+              "Line printers (drum, chain, band)",
+              "Impact; line",
+              "Print a whole line at once",
+              "High-volume reports"
+            ],
+            [
+              "Inkjet",
+              "Non-impact",
+              "Sprays tiny droplets of liquid ink through nozzles",
+              "Home, photos, colour"
+            ],
+            [
+              "Laser",
+              "Non-impact; page",
+              "Laser draws the image on a **drum**; **toner** sticks and is fused by heat",
+              "Offices; fast, sharp text"
+            ],
+            [
+              "Thermal",
+              "Non-impact",
+              "Heat on special paper",
+              "ATM slips, POS receipts"
+            ],
+            [
+              "Plotter",
+              "—",
+              "Pens or inkjet on large sheets: drum or flatbed",
+              "Maps, engineering drawings, CAD"
+            ],
+            [
+              "3D printer",
+              "—",
+              "Builds objects layer by layer (additive manufacturing)",
+              "Prototypes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "metrics",
+      "title": "Printing metrics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Metric",
+            "Full form",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "DPI",
+              "Dots per inch",
+              "**Print resolution**: more dots, sharper output"
+            ],
+            [
+              "PPM",
+              "Pages per minute",
+              "Speed of **page printers** (laser, inkjet)"
+            ],
+            [
+              "CPS",
+              "Characters per second",
+              "Speed of **character printers** (dot matrix)"
+            ],
+            [
+              "LPM",
+              "Lines per minute",
+              "Speed of **line printers**"
+            ],
+            [
+              "Duty cycle",
+              "—",
+              "Maximum pages a printer can handle per month"
+            ],
+            [
+              "CMYK",
+              "Cyan, Magenta, Yellow, Key (black)",
+              "Colour model for printing (subtractive)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Hard copy",
+              "Output on paper"
+            ],
+            [
+              "Soft copy",
+              "Output on screen or in a file"
+            ],
+            [
+              "Spooling",
+              "Simultaneous Peripheral Operations On-Line: print jobs queued on disk"
+            ],
+            [
+              "Duplex printing",
+              "Printing on both sides"
+            ],
+            [
+              "Portrait / landscape",
+              "Tall / wide page orientation"
+            ],
+            [
+              "Multifunction printer",
+              "Prints, scans, copies, sometimes faxes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "display",
+      "title": "Display hardware",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Display",
+            "Full form",
+            "Features"
+          ],
+          "rows": [
+            [
+              "CRT",
+              "Cathode Ray Tube",
+              "Electron gun and phosphor screen; bulky; high power; obsolete"
+            ],
+            [
+              "LCD",
+              "Liquid Crystal Display",
+              "Liquid crystals with a fluorescent (CCFL) backlight; thin, low power"
+            ],
+            [
+              "LED",
+              "Light Emitting Diode",
+              "An LCD with **LED backlight**; brighter, thinner, more efficient"
+            ],
+            [
+              "OLED",
+              "Organic LED",
+              "Each pixel emits its own light; true blacks; flexible screens"
+            ],
+            [
+              "TFT",
+              "Thin Film Transistor",
+              "Active-matrix LCD technology"
+            ],
+            [
+              "Plasma",
+              "—",
+              "Ionised gas cells; large TVs; discontinued"
+            ],
+            [
+              "Projector",
+              "DLP, LCD",
+              "Throws the image on a screen"
+            ],
+            [
+              "E-ink",
+              "—",
+              "Paper-like, very low power; e-readers"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Pixel",
+              "Picture element: the smallest dot of an image"
+            ],
+            [
+              "Resolution",
+              "Number of pixels: width × height, such as 1920 × 1080 (Full HD), 3840 × 2160 (4K)"
+            ],
+            [
+              "Refresh rate",
+              "Redraws per second, in **hertz**: 60 Hz, 120 Hz"
+            ],
+            [
+              "Aspect ratio",
+              "Width to height: 4:3, 16:9"
+            ],
+            [
+              "Screen size",
+              "Measured **diagonally**, in inches"
+            ],
+            [
+              "Dot pitch",
+              "Distance between adjacent pixels; smaller is sharper"
+            ],
+            [
+              "PPI",
+              "Pixels per inch"
+            ],
+            [
+              "RGB",
+              "Red, Green, Blue: colour model for displays (additive)"
+            ],
+            [
+              "VDU",
+              "Visual Display Unit: another name for the monitor"
+            ],
+            [
+              "GPU",
+              "Graphics Processing Unit: renders images"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Choose the output device: (a) a bank branch printing passbooks and triplicate challans; (b) an office printing 2,000 pages of text a day quickly; (c) a photo studio printing colour photographs; (d) an ATM printing a receipt; (e) an architect printing an A0 building plan. Then say which metric describes: speed of a laser printer; sharpness of print; smoothness of a monitor's motion.",
+          "steps": [
+            "(a) Dot matrix: impact, so carbon copies are possible.",
+            "(b) Laser printer.",
+            "(c) Inkjet.",
+            "(d) Thermal printer.",
+            "(e) Plotter.",
+            "Speed: PPM. Sharpness: DPI. Smoothness: refresh rate in Hz."
+          ],
+          "answer": "Dot matrix; laser; inkjet; thermal; plotter. PPM; DPI; Hz."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inkjet printer",
+            "definition": "Liquid ink sprayed through nozzles; cheap to buy, costly per page."
+          },
+          "b": {
+            "term": "Laser printer",
+            "definition": "Dry toner fused by heat; costlier to buy, cheaper per page, faster."
+          },
+          "difference": "Liquid ink versus toner powder.",
+          "test": "Laser printers work like photocopiers.",
+          "common_error": "Saying laser printers use ink cartridges."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DPI",
+            "definition": "Dots per inch: quality of printed output."
+          },
+          "b": {
+            "term": "PPM",
+            "definition": "Pages per minute: speed of printing."
+          },
+          "difference": "Quality versus speed.",
+          "test": "A 1200 DPI, 30 PPM printer is both sharp and fast.",
+          "common_error": "Using DPI to describe speed."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RGB",
+            "definition": "Additive colour model for screens."
+          },
+          "b": {
+            "term": "CMYK",
+            "definition": "Subtractive colour model for printing."
+          },
+          "difference": "Light emitted versus ink on paper.",
+          "test": "Screens mix light; printers mix pigment.",
+          "common_error": "Saying printers use RGB inks."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is an LED monitor different from an LCD monitor?",
+              "a": "An LED monitor is an LCD panel lit by LEDs instead of fluorescent tubes. OLED is different: it has no backlight, since each pixel produces its own light."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Dot matrix is an impact printer."
+            },
+            {
+              "angle": "Laser printers use toner."
+            },
+            {
+              "angle": "Print resolution is measured in DPI."
+            },
+            {
+              "angle": "Speed of a laser printer is measured in PPM."
+            },
+            {
+              "angle": "A pixel is the smallest element of a display."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

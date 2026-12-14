@@ -1,0 +1,434 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-os-operating-systems-utilities-system-software",
+  "title": "Operating systems, utilities and system software",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Operating Systems and File Management",
+    "topic_id": "cc87af89-1910-4c6e-bd1c-81d761d0c1ea",
+    "microtopic_id": "4e5250f3-b424-4de9-afa3-fe1a1f614d66",
+    "microtopic_name": "Operating systems, utilities and system software"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Silberschatz, Galvin and Gagne, Operating System Concepts",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Software is system software or application software; the operating system is the core system software that manages processor, memory, files and devices, helped by utilities and language translators.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "os",
+      "prompt": "What is an operating system?",
+      "answer": "System software that manages hardware and software resources and acts as an interface between the user and the computer.",
+      "section_key": "os"
+    },
+    {
+      "key": "functions",
+      "prompt": "Name four functions of an operating system.",
+      "answer": "Process management, memory management, file management, device management; also security and user interface.",
+      "section_key": "os"
+    },
+    {
+      "key": "kernel",
+      "prompt": "What is the kernel?",
+      "answer": "The core of the operating system that interacts directly with hardware.",
+      "section_key": "os"
+    },
+    {
+      "key": "utility",
+      "prompt": "Give three examples of utility software.",
+      "answer": "Antivirus, disk defragmenter, file compression tool, backup tool, disk cleanup.",
+      "section_key": "software"
+    },
+    {
+      "key": "open",
+      "prompt": "Name an open-source operating system.",
+      "answer": "Linux; Android is built on the Linux kernel.",
+      "section_key": "types"
+    },
+    {
+      "key": "multi",
+      "prompt": "What is multitasking?",
+      "answer": "Running several tasks apparently at the same time by rapid switching of the CPU.",
+      "section_key": "types"
+    },
+    {
+      "key": "rtos",
+      "prompt": "Where is a real-time operating system used?",
+      "answer": "Where response within a fixed time is essential: air traffic control, missiles, medical devices.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "software",
+      "title": "Kinds of software",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Purpose",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**System software**",
+              "Runs and manages the computer itself",
+              "Operating system, device drivers, language translators, utilities, firmware"
+            ],
+            [
+              "**Application software**",
+              "Does tasks for the user",
+              "MS Word, Excel, Tally, browsers, core banking software"
+            ],
+            [
+              "General-purpose application",
+              "For wide use",
+              "Word processor, spreadsheet, DBMS, presentation"
+            ],
+            [
+              "Special-purpose (customised) application",
+              "For one organisation or task",
+              "Railway reservation, payroll, hospital management"
+            ],
+            [
+              "**Utility software**",
+              "Maintains and optimises the system",
+              "Antivirus, disk defragmenter, disk cleanup, backup, file compression (WinZip, WinRAR), file manager"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "By licence",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Proprietary",
+              "Owned; source code closed; paid licence",
+              "Windows, MS Office, macOS"
+            ],
+            [
+              "Open source",
+              "Source code available to study, modify and share",
+              "Linux, LibreOffice, Firefox, Android"
+            ],
+            [
+              "Freeware",
+              "Free to use; source closed",
+              "Adobe Reader"
+            ],
+            [
+              "Shareware",
+              "Free trial, then payment",
+              "WinRAR"
+            ],
+            [
+              "Firmware",
+              "Embedded in hardware",
+              "BIOS"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "os",
+      "title": "The operating system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **operating system** is system software that **manages computer resources** and provides the **interface between user and hardware**. It is the first program loaded at start-up and stays in memory."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Process management",
+              "Creates, schedules and ends processes; CPU scheduling (FCFS, SJF, round robin, priority)"
+            ],
+            [
+              "Memory management",
+              "Allocates RAM; paging, segmentation, virtual memory"
+            ],
+            [
+              "File management",
+              "Creates, names, stores and protects files and folders"
+            ],
+            [
+              "Device management",
+              "Controls peripherals through device drivers; spooling"
+            ],
+            [
+              "Security",
+              "User accounts, passwords, permissions"
+            ],
+            [
+              "User interface",
+              "CLI (command line) or GUI (graphical)"
+            ],
+            [
+              "Error detection and accounting",
+              "Logs faults; tracks resource use"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Kernel",
+              "definition": "The core that manages CPU, memory and devices."
+            },
+            {
+              "term": "Shell",
+              "definition": "The interface that takes the user's commands to the kernel."
+            },
+            {
+              "term": "Process",
+              "definition": "A program in execution."
+            },
+            {
+              "term": "Thread",
+              "definition": "A lightweight unit of a process."
+            },
+            {
+              "term": "Deadlock",
+              "definition": "Processes wait for each other indefinitely."
+            },
+            {
+              "term": "Device driver",
+              "definition": "Software letting the OS use a hardware device."
+            },
+            {
+              "term": "Spooling",
+              "definition": "Queuing jobs on disk for a slow device such as a printer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of operating system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Batch",
+              "Similar jobs grouped and run without interaction",
+              "Early IBM systems; payroll runs"
+            ],
+            [
+              "Multiprogramming",
+              "Several programs in memory; CPU switches when one waits for I/O",
+              "—"
+            ],
+            [
+              "Multitasking (time-sharing)",
+              "CPU time sliced among tasks or users",
+              "Windows, UNIX"
+            ],
+            [
+              "Multiprocessing",
+              "Two or more CPUs work in parallel",
+              "Servers"
+            ],
+            [
+              "Multi-user",
+              "Many users at once",
+              "UNIX, Linux, mainframes"
+            ],
+            [
+              "Real-time (RTOS)",
+              "Guaranteed response within a deadline: hard or soft",
+              "VxWorks, QNX; air traffic control, ABS brakes"
+            ],
+            [
+              "Distributed",
+              "Many machines appear as one system",
+              "Amoeba, cloud platforms"
+            ],
+            [
+              "Network",
+              "Runs on a server managing network resources",
+              "Windows Server, Novell NetWare"
+            ],
+            [
+              "Embedded",
+              "Built into devices",
+              "Embedded Linux, in ATMs and appliances"
+            ],
+            [
+              "Mobile",
+              "For phones and tablets",
+              "Android, iOS"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Operating system",
+            "Developer",
+            "Note"
+          ],
+          "rows": [
+            [
+              "MS-DOS",
+              "Microsoft, 1981",
+              "Single-user, single-tasking, command line"
+            ],
+            [
+              "Windows",
+              "Microsoft, 1985 onwards",
+              "GUI; Windows 10 (2015), Windows 11 (2021)"
+            ],
+            [
+              "UNIX",
+              "Bell Labs, 1969 (Thompson and Ritchie)",
+              "Multi-user, multitasking; written in C"
+            ],
+            [
+              "Linux",
+              "Linus Torvalds, 1991",
+              "Open-source kernel; Ubuntu, Fedora, Debian; BOSS is India's distribution by C-DAC"
+            ],
+            [
+              "macOS",
+              "Apple",
+              "For Mac computers"
+            ],
+            [
+              "Android",
+              "Google (Open Handset Alliance)",
+              "Linux-based mobile OS"
+            ],
+            [
+              "iOS",
+              "Apple",
+              "For iPhone"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each as system, utility or application software, and name the OS type where asked: (a) Windows 11; (b) an antivirus program; (c) a spreadsheet; (d) a printer driver; (e) a C compiler; (f) WinZip; (g) the software controlling an aircraft's autopilot (OS type); (h) a bank server handling thousands of users at once (OS type).",
+          "steps": [
+            "(a) System software: operating system.",
+            "(b) Utility (a kind of system software).",
+            "(c) Application.",
+            "(d) System: device driver.",
+            "(e) System: language translator.",
+            "(f) Utility.",
+            "(g) Real-time operating system.",
+            "(h) Multi-user, multiprocessing operating system."
+          ],
+          "answer": "System; utility; application; system; system; utility; real-time; multi-user."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "System software",
+            "definition": "Manages the computer; runs in the background."
+          },
+          "b": {
+            "term": "Application software",
+            "definition": "Performs user tasks; runs on top of system software."
+          },
+          "difference": "For the machine versus for the user.",
+          "test": "An application cannot run without an operating system.",
+          "common_error": "Classifying MS Word as system software."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CLI",
+            "definition": "Command Line Interface: typed commands; MS-DOS, Linux terminal."
+          },
+          "b": {
+            "term": "GUI",
+            "definition": "Graphical User Interface: windows, icons, menus, pointer (WIMP)."
+          },
+          "difference": "Typing versus pointing.",
+          "test": "A GUI is easier; a CLI uses fewer resources.",
+          "common_error": "Calling MS-DOS a GUI system."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Multiprogramming",
+            "definition": "Several programs share one CPU."
+          },
+          "b": {
+            "term": "Multiprocessing",
+            "definition": "Several CPUs share the work."
+          },
+          "difference": "One processor versus many.",
+          "test": "Multitasking is multiprogramming with time slices.",
+          "common_error": "Using the two terms as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Android an operating system or an application?",
+              "a": "An operating system. It is built on the Linux kernel and manages the phone's hardware; apps such as WhatsApp are applications that run on it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The operating system is system software."
+            },
+            {
+              "angle": "The kernel is the core of the operating system."
+            },
+            {
+              "angle": "Linux is an open-source operating system."
+            },
+            {
+              "angle": "Antivirus is utility software."
+            },
+            {
+              "angle": "MS-DOS has a command line interface."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

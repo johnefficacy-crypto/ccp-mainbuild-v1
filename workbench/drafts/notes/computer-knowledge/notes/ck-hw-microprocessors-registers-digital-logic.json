@@ -1,0 +1,482 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-microprocessors-registers-digital-logic",
+  "title": "Microprocessors, registers and digital logic",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "c53b855a-5559-4479-83ea-9901a2d9c9ee",
+    "microtopic_name": "Microprocessors, registers and digital logic"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "M. Morris Mano, Digital Logic and Computer Design",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "William Stallings, Computer Organization and Architecture"
+  ],
+  "one_line": "A microprocessor is a CPU on a single chip that runs the fetch, decode and execute cycle using registers; all its circuits are built from logic gates, of which NAND and NOR are universal.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Which was the first microprocessor?",
+      "answer": "Intel 4004, a 4-bit chip, in 1971.",
+      "section_key": "micro"
+    },
+    {
+      "key": "cycle",
+      "prompt": "Name the steps of the instruction cycle.",
+      "answer": "Fetch, decode, execute (and store).",
+      "section_key": "micro"
+    },
+    {
+      "key": "pc",
+      "prompt": "What does the program counter hold?",
+      "answer": "The address of the next instruction to be executed.",
+      "section_key": "registers"
+    },
+    {
+      "key": "acc",
+      "prompt": "What does the accumulator hold?",
+      "answer": "Intermediate results of arithmetic and logic operations.",
+      "section_key": "registers"
+    },
+    {
+      "key": "universal",
+      "prompt": "Which gates are called universal gates?",
+      "answer": "NAND and NOR.",
+      "section_key": "logic"
+    },
+    {
+      "key": "basic",
+      "prompt": "Name the three basic logic gates.",
+      "answer": "AND, OR and NOT.",
+      "section_key": "logic"
+    },
+    {
+      "key": "hertz",
+      "prompt": "In what unit is processor clock speed measured?",
+      "answer": "Hertz: megahertz or gigahertz.",
+      "section_key": "micro"
+    }
+  ],
+  "sections": [
+    {
+      "key": "micro",
+      "title": "The microprocessor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **microprocessor** is a complete **central processing unit on a single integrated circuit**. It contains the **arithmetic logic unit**, the **control unit** and **registers**. A **microcontroller** adds memory and input/output ports on the same chip, for embedded uses."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Instruction cycle step",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Fetch",
+              "The instruction is brought from memory, at the address in the program counter, into the instruction register"
+            ],
+            [
+              "Decode",
+              "The control unit interprets the instruction"
+            ],
+            [
+              "Execute",
+              "The ALU or other units carry it out"
+            ],
+            [
+              "Store",
+              "The result is written to a register or memory"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Clock speed",
+              "Cycles per second, in **MHz or GHz**"
+            ],
+            [
+              "Word length",
+              "Bits processed at a time: 8, 16, 32 or 64-bit"
+            ],
+            [
+              "MIPS, FLOPS",
+              "Million instructions per second; floating-point operations per second (supercomputers)"
+            ],
+            [
+              "Core",
+              "An independent processing unit; dual-core has two, quad-core four, octa-core eight"
+            ],
+            [
+              "CISC",
+              "Complex Instruction Set Computer: many complex instructions (Intel x86)"
+            ],
+            [
+              "RISC",
+              "Reduced Instruction Set Computer: few simple, fast instructions (ARM, used in phones)"
+            ],
+            [
+              "Bus",
+              "Data bus (bidirectional), address bus (unidirectional), control bus"
+            ],
+            [
+              "Chipset, heat sink",
+              "Supporting circuits on the motherboard; cooling for the processor"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Processor",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Intel 4004",
+              "1971",
+              "First microprocessor; 4-bit"
+            ],
+            [
+              "Intel 8008, 8080",
+              "1972, 1974",
+              "8-bit"
+            ],
+            [
+              "Intel 8085",
+              "1976",
+              "8-bit; common in teaching"
+            ],
+            [
+              "Intel 8086",
+              "1978",
+              "16-bit; start of x86"
+            ],
+            [
+              "Intel 80386",
+              "1985",
+              "32-bit"
+            ],
+            [
+              "Pentium",
+              "1993",
+              "—"
+            ],
+            [
+              "Core series",
+              "2006 onwards",
+              "Multi-core"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Makers include Intel, AMD, ARM (designs), Qualcomm, Apple and MediaTek. India's indigenous processors include **SHAKTI** (IIT Madras) and **VEGA** (C-DAC), both on the RISC-V architecture."
+        }
+      ]
+    },
+    {
+      "key": "registers",
+      "title": "Registers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Registers** are small, very fast storage locations **inside the CPU** that hold data, instructions and addresses during processing."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Register",
+            "Holds"
+          ],
+          "rows": [
+            [
+              "Program counter (PC)",
+              "Address of the **next instruction**"
+            ],
+            [
+              "Instruction register (IR)",
+              "The instruction **currently being executed**"
+            ],
+            [
+              "Memory address register (MAR)",
+              "Address of the memory location to be read or written"
+            ],
+            [
+              "Memory data (buffer) register (MDR/MBR)",
+              "Data being transferred to or from memory"
+            ],
+            [
+              "Accumulator (AC)",
+              "Intermediate **results** of ALU operations"
+            ],
+            [
+              "Stack pointer (SP)",
+              "Address of the top of the stack"
+            ],
+            [
+              "Flag (status) register",
+              "Condition bits: zero, carry, sign, overflow"
+            ],
+            [
+              "General-purpose registers",
+              "Temporary data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "logic",
+      "title": "Digital logic",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Digital circuits work on two levels, **0 and 1**, following **Boolean algebra** (George Boole). **Logic gates** are their building blocks."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Gate",
+            "Output is 1 when",
+            "Expression"
+          ],
+          "rows": [
+            [
+              "AND",
+              "**All** inputs are 1",
+              "Y = A·B"
+            ],
+            [
+              "OR",
+              "**Any** input is 1",
+              "Y = A + B"
+            ],
+            [
+              "NOT (inverter)",
+              "Input is 0",
+              "Y = A′"
+            ],
+            [
+              "NAND",
+              "**Not all** inputs are 1 (AND followed by NOT)",
+              "Y = (A·B)′"
+            ],
+            [
+              "NOR",
+              "**All** inputs are 0 (OR followed by NOT)",
+              "Y = (A + B)′"
+            ],
+            [
+              "XOR",
+              "Inputs are **different**",
+              "Y = A ⊕ B"
+            ],
+            [
+              "XNOR",
+              "Inputs are the **same**",
+              "Y = (A ⊕ B)′"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "A",
+            "B",
+            "AND",
+            "OR",
+            "NAND",
+            "NOR",
+            "XOR",
+            "XNOR"
+          ],
+          "rows": [
+            [
+              "0",
+              "0",
+              "0",
+              "0",
+              "1",
+              "1",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "1",
+              "0",
+              "1",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0",
+              "0",
+              "1",
+              "1",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "0",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Basic gates",
+              "text": "AND, OR, NOT."
+            },
+            {
+              "label": "Universal gates",
+              "text": "**NAND and NOR**: any other gate or circuit can be built from either alone."
+            },
+            {
+              "label": "De Morgan's theorems",
+              "text": "(A·B)′ = A′ + B′ and (A + B)′ = A′·B′."
+            },
+            {
+              "label": "Combinational circuits",
+              "text": "Output depends only on present inputs: adder, multiplexer, decoder, encoder."
+            },
+            {
+              "label": "Sequential circuits",
+              "text": "Output depends on inputs and stored state: flip-flops, counters, registers."
+            },
+            {
+              "label": "Flip-flop",
+              "text": "Stores **one bit**; the basic memory element."
+            },
+            {
+              "label": "Half adder and full adder",
+              "text": "Add two bits; add three bits including carry."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Find the output Y = (A AND B) OR (NOT C) for A = 1, B = 0, C = 0, and for A = 1, B = 1, C = 1. Then give the outputs of NAND and XOR for inputs 1 and 1.",
+          "steps": [
+            "Case 1: A·B = 1·0 = 0; C′ = 1; Y = 0 + 1 = 1.",
+            "Case 2: A·B = 1; C′ = 0; Y = 1 + 0 = 1.",
+            "NAND(1, 1) = NOT(1) = 0.",
+            "XOR(1, 1) = 0, since the inputs are the same."
+          ],
+          "answer": "Y = 1 in both cases; NAND gives 0; XOR gives 0."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Microprocessor",
+            "definition": "CPU on a chip; needs external memory and I/O."
+          },
+          "b": {
+            "term": "Microcontroller",
+            "definition": "CPU, memory and I/O on one chip."
+          },
+          "difference": "General computing versus embedded control.",
+          "test": "A PC has a microprocessor; a washing machine has a microcontroller.",
+          "common_error": "Using the two terms as the same thing."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Program counter",
+            "definition": "Points to the next instruction."
+          },
+          "b": {
+            "term": "Instruction register",
+            "definition": "Holds the current instruction."
+          },
+          "difference": "Address of the next versus content of the present.",
+          "test": "After each fetch the program counter is incremented.",
+          "common_error": "Saying the program counter counts programs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RISC",
+            "definition": "Few simple instructions; fast; low power."
+          },
+          "b": {
+            "term": "CISC",
+            "definition": "Many complex instructions; fewer lines of code."
+          },
+          "difference": "Simplicity versus richness of instruction set.",
+          "test": "ARM is RISC; Intel x86 is CISC.",
+          "common_error": "Reversing the two expansions."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why are NAND and NOR called universal?",
+              "a": "Because AND, OR and NOT can each be built using only NAND gates, or only NOR gates. Any digital circuit can therefore be made from one type of gate, which simplifies manufacturing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The first microprocessor was the Intel 4004."
+            },
+            {
+              "angle": "The program counter holds the address of the next instruction."
+            },
+            {
+              "angle": "NAND and NOR are universal gates."
+            },
+            {
+              "angle": "AND gives 1 only when all inputs are 1."
+            },
+            {
+              "angle": "Processor speed is measured in GHz."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

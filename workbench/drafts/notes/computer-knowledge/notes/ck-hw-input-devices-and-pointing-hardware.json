@@ -1,0 +1,386 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-input-devices-and-pointing-hardware",
+  "title": "Input devices and pointing hardware",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "9a74f982-0866-4eba-a6e9-1c8361e0837c",
+    "microtopic_name": "Input devices and pointing hardware"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Input devices convert data and commands into a form the computer can process: keyboards, pointing devices such as the mouse and trackball, scanners and readers such as OCR, OMR, MICR and barcode readers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mouse",
+      "prompt": "Who invented the mouse?",
+      "answer": "Douglas Engelbart, in the 1960s.",
+      "section_key": "pointing"
+    },
+    {
+      "key": "keys",
+      "prompt": "How many keys does a standard keyboard have, and what layout?",
+      "answer": "104 keys (101 on older ones), in the QWERTY layout.",
+      "section_key": "keyboard"
+    },
+    {
+      "key": "micr",
+      "prompt": "Where is MICR used?",
+      "answer": "On bank cheques, to read characters printed in magnetic ink.",
+      "section_key": "readers"
+    },
+    {
+      "key": "omr",
+      "prompt": "Where is OMR used?",
+      "answer": "To read pencil or pen marks on answer sheets and forms.",
+      "section_key": "readers"
+    },
+    {
+      "key": "ocr",
+      "prompt": "What does OCR do?",
+      "answer": "Converts printed or handwritten text in an image into editable text.",
+      "section_key": "readers"
+    },
+    {
+      "key": "function",
+      "prompt": "How many function keys are there?",
+      "answer": "Twelve: F1 to F12.",
+      "section_key": "keyboard"
+    },
+    {
+      "key": "light",
+      "prompt": "What is a light pen?",
+      "answer": "A light-sensitive pointing device used to draw or select directly on a screen.",
+      "section_key": "pointing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "keyboard",
+      "title": "Keyboard",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The keyboard is the most common input device. The standard layout is **QWERTY**, named after the first six letters of the top letter row, designed by Christopher Latham Sholes for typewriters. A standard PC keyboard has **104 keys** (older ones 101; laptops fewer)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Key group",
+            "Keys",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Alphanumeric (typing) keys",
+              "A to Z, 0 to 9, punctuation",
+              "Entering text"
+            ],
+            [
+              "Function keys",
+              "**F1 to F12**",
+              "Program-specific: F1 help, F2 rename, F5 refresh, F7 spelling"
+            ],
+            [
+              "Numeric keypad",
+              "17 keys on the right",
+              "Fast number entry; needs Num Lock on"
+            ],
+            [
+              "Navigation (cursor control) keys",
+              "Arrow keys, Home, End, Page Up, Page Down, Insert, Delete",
+              "Moving through a document"
+            ],
+            [
+              "Modifier keys",
+              "Shift, Ctrl, Alt, Windows",
+              "Used in combination with other keys"
+            ],
+            [
+              "Toggle keys",
+              "Caps Lock, Num Lock, Scroll Lock",
+              "Switch a mode on or off"
+            ],
+            [
+              "Special keys",
+              "Enter, Esc, Tab, Backspace, Spacebar, Print Screen",
+              "Enter confirms; Esc cancels; Spacebar is the longest key"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Backspace versus Delete",
+              "text": "Backspace erases the character to the left of the cursor; Delete erases the one to the right."
+            },
+            {
+              "label": "Other layouts",
+              "text": "Dvorak, AZERTY; InScript for Indian languages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pointing",
+      "title": "Pointing devices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "How it works",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Mouse",
+              "Moves a pointer; buttons click, double-click, right-click, drag; scroll wheel. Types: mechanical (ball), optical (LED), laser, wireless",
+              "General use; invented by **Douglas Engelbart**"
+            ],
+            [
+              "Trackball",
+              "A ball rotated with the fingers; the device stays still",
+              "CAD work, limited desk space"
+            ],
+            [
+              "Touchpad (trackpad)",
+              "Pressure- and touch-sensitive pad",
+              "Laptops"
+            ],
+            [
+              "Joystick",
+              "A stick pivoting on a base",
+              "Games, simulators"
+            ],
+            [
+              "Light pen",
+              "Light-sensitive pen pointed at the screen",
+              "Drawing, selecting on CRT screens"
+            ],
+            [
+              "Touch screen",
+              "Display that senses a finger or stylus: resistive or capacitive",
+              "Phones, ATMs, kiosks: both input and output"
+            ],
+            [
+              "Graphics tablet (digitiser)",
+              "Flat board with a stylus that converts drawings into digital form",
+              "Design, maps"
+            ],
+            [
+              "Stylus",
+              "Pen-like tool for touch screens",
+              "Tablets, signature pads"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "readers",
+      "title": "Scanners and readers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "Full form",
+            "Reads",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Scanner",
+              "—",
+              "Printed pages and photographs as images: flatbed, sheet-fed, handheld, drum",
+              "Digitising documents"
+            ],
+            [
+              "OCR",
+              "Optical Character Recognition",
+              "Printed or handwritten characters, converting them to editable text",
+              "Digitising books, forms, number plates"
+            ],
+            [
+              "OMR",
+              "Optical Mark Recognition",
+              "Presence or absence of marks at fixed positions",
+              "Objective answer sheets, surveys"
+            ],
+            [
+              "MICR",
+              "Magnetic Ink Character Recognition",
+              "Characters printed in magnetic ink (E-13B font)",
+              "**Bank cheques**: the code line has cheque number, 9-digit MICR code, account and transaction codes"
+            ],
+            [
+              "BCR",
+              "Barcode Reader",
+              "Patterns of bars of varying width",
+              "Retail billing, libraries, inventory"
+            ],
+            [
+              "QR code scanner",
+              "Quick Response",
+              "Two-dimensional matrix codes",
+              "UPI payments, tickets"
+            ],
+            [
+              "Magnetic stripe and smart card readers",
+              "—",
+              "Data on a card's stripe or chip",
+              "ATM and credit cards"
+            ],
+            [
+              "Biometric devices",
+              "—",
+              "Fingerprint, iris, face, voice",
+              "Aadhaar authentication, attendance"
+            ],
+            [
+              "RFID reader",
+              "Radio Frequency Identification",
+              "Tags by radio waves, without line of sight",
+              "FASTag toll collection, inventory"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other input devices",
+            "Input"
+          ],
+          "rows": [
+            [
+              "Microphone",
+              "Sound; voice commands"
+            ],
+            [
+              "Webcam and digital camera",
+              "Images and video"
+            ],
+            [
+              "Sensors",
+              "Temperature, motion, light"
+            ],
+            [
+              "Kinect-type devices",
+              "Body movement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Choose the input device: (a) reading cheque numbers at a clearing house; (b) evaluating a multiple-choice answer sheet; (c) converting a scanned letter into an editable document; (d) billing packaged goods at a store; (e) collecting toll from a moving vehicle; (f) verifying identity for a ration card; (g) drawing a building plan freehand.",
+          "steps": [
+            "(a) MICR.",
+            "(b) OMR.",
+            "(c) Scanner with OCR.",
+            "(d) Barcode reader.",
+            "(e) RFID reader (FASTag).",
+            "(f) Biometric scanner.",
+            "(g) Graphics tablet with stylus."
+          ],
+          "answer": "MICR; OMR; OCR; barcode reader; RFID; biometric; graphics tablet."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "OCR",
+            "definition": "Recognises the shapes of characters and turns them into text."
+          },
+          "b": {
+            "term": "OMR",
+            "definition": "Detects whether a mark exists at a set position."
+          },
+          "difference": "Characters versus marks.",
+          "test": "OMR cannot read what is written, only where it is marked.",
+          "common_error": "Saying OMR reads handwriting."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MICR",
+            "definition": "Reads magnetic-ink characters; works even if overwritten or stamped."
+          },
+          "b": {
+            "term": "Barcode reader",
+            "definition": "Reads optical bar patterns."
+          },
+          "difference": "Magnetic versus optical.",
+          "test": "Cheques use MICR; products use barcodes.",
+          "common_error": "Saying cheques are read by barcode."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Input device",
+            "definition": "Sends data to the computer: keyboard, scanner."
+          },
+          "b": {
+            "term": "Output device",
+            "definition": "Receives results from it: monitor, printer."
+          },
+          "difference": "Direction of data flow.",
+          "test": "A touch screen and a modem do both.",
+          "common_error": "Classifying a touch screen as output only."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does MICR use magnetic ink rather than plain printing?",
+              "a": "Magnetic characters can be read accurately at high speed even when the cheque is stamped, signed over or soiled, and they are hard to forge. That is why banks retained MICR even after image-based clearing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MICR is used in banks for cheque processing."
+            },
+            {
+              "angle": "OMR is used to evaluate objective answer sheets."
+            },
+            {
+              "angle": "The mouse was invented by Douglas Engelbart."
+            },
+            {
+              "angle": "A keyboard has 12 function keys."
+            },
+            {
+              "angle": "A light pen is a pointing device."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

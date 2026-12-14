@@ -1,0 +1,417 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-off-ms-excel-charts-and-macros",
+  "title": "MS Excel charts and macros",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Office Productivity Software",
+    "topic_id": "01ecba9b-396c-482c-8121-d970ae144f85",
+    "microtopic_id": "746131c7-4003-4c07-af32-3f189a111c62",
+    "microtopic_name": "MS Excel charts and macros"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation for Excel (functions; cell references; charts; macros)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Charts present worksheet data visually, with column, bar, line, pie and scatter the main types; a macro is a recorded or written set of actions in VBA that automates repetitive work.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "f11",
+      "prompt": "Which key creates a chart on a new sheet?",
+      "answer": "F11; Alt + F1 creates an embedded chart.",
+      "section_key": "charts"
+    },
+    {
+      "key": "pie",
+      "prompt": "What does a pie chart show?",
+      "answer": "The share of each item in a whole, for a single data series.",
+      "section_key": "types"
+    },
+    {
+      "key": "line",
+      "prompt": "Which chart is best for trends over time?",
+      "answer": "A line chart.",
+      "section_key": "types"
+    },
+    {
+      "key": "scatter",
+      "prompt": "Which chart shows the relationship between two numeric variables?",
+      "answer": "A scatter (XY) chart.",
+      "section_key": "types"
+    },
+    {
+      "key": "macro",
+      "prompt": "What is a macro?",
+      "answer": "A stored series of commands and actions that can be run to automate a task.",
+      "section_key": "macros"
+    },
+    {
+      "key": "vba",
+      "prompt": "In which language are Excel macros written?",
+      "answer": "Visual Basic for Applications (VBA).",
+      "section_key": "macros"
+    },
+    {
+      "key": "xlsm",
+      "prompt": "With which extension is a workbook with macros saved?",
+      "answer": ".xlsm.",
+      "section_key": "macros"
+    }
+  ],
+  "sections": [
+    {
+      "key": "charts",
+      "title": "Charts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **chart** is a graphical representation of worksheet data, **linked** to it so that it updates when the data change. Charts are inserted from the **Insert tab**. An **embedded chart** sits on the worksheet; a **chart sheet** is a separate sheet."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Chart element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Chart area",
+              "The whole chart"
+            ],
+            [
+              "Plot area",
+              "The region where data are drawn"
+            ],
+            [
+              "Data series",
+              "A set of related values; one row or column of the data"
+            ],
+            [
+              "Data point (marker)",
+              "One value"
+            ],
+            [
+              "Category (X) axis",
+              "Horizontal axis: categories"
+            ],
+            [
+              "Value (Y) axis",
+              "Vertical axis: numbers"
+            ],
+            [
+              "Legend",
+              "Key identifying each series by colour or pattern"
+            ],
+            [
+              "Chart title, axis titles",
+              "Labels"
+            ],
+            [
+              "Data labels",
+              "Values shown on the markers"
+            ],
+            [
+              "Gridlines",
+              "Lines across the plot area to aid reading"
+            ],
+            [
+              "Trendline",
+              "Line showing the general direction of data"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**F11**: chart on a **new chart sheet**. **Alt + F1**: **embedded** chart on the current sheet."
+            },
+            {
+              "text": "**Recommended Charts** and **Quick Analysis** (Ctrl + Q) suggest suitable types."
+            },
+            {
+              "text": "Chart Tools tabs: **Chart Design** and **Format**."
+            },
+            {
+              "text": "**Sparklines** are tiny charts inside a single cell: line, column, win/loss."
+            },
+            {
+              "text": "A **PivotChart** is linked to a PivotTable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Chart types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Best for",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Column**",
+              "Comparing values across categories",
+              "Vertical bars; clustered, stacked, 100% stacked"
+            ],
+            [
+              "**Bar**",
+              "Comparison when category names are long",
+              "Horizontal bars"
+            ],
+            [
+              "**Line**",
+              "**Trends over time**",
+              "Points joined by lines"
+            ],
+            [
+              "**Pie**",
+              "**Parts of a whole**",
+              "**One data series** only; no axes"
+            ],
+            [
+              "**Doughnut**",
+              "Parts of a whole",
+              "Can show more than one series"
+            ],
+            [
+              "**Area**",
+              "Magnitude of change over time",
+              "Filled line chart"
+            ],
+            [
+              "**Scatter (XY)**",
+              "**Relationship between two numeric variables**",
+              "Both axes are value axes"
+            ],
+            [
+              "**Bubble**",
+              "Three variables",
+              "Size of bubble is the third"
+            ],
+            [
+              "**Stock**",
+              "High, low, close prices",
+              "—"
+            ],
+            [
+              "**Radar**",
+              "Comparing several attributes",
+              "Spider chart"
+            ],
+            [
+              "**Histogram**",
+              "Frequency distribution",
+              "—"
+            ],
+            [
+              "**Combo**",
+              "Two types together, such as column and line",
+              "Often with a secondary axis"
+            ],
+            [
+              "**Waterfall, treemap, sunburst, funnel, box and whisker**",
+              "Cumulative effect; hierarchy; stages; distribution",
+              "Added from Excel 2016"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Choose a chart: (a) share of crop loans, term loans and other loans in total lending for one year; (b) NPA ratio of a bank over ten years; (c) deposits of six branches compared; (d) whether rainfall and crop yield move together across 40 districts; (e) rainfall as columns and yield as a line in one chart; (f) how the 2024 profit moved to the 2025 profit through gains and losses.",
+          "steps": [
+            "(a) Pie chart: parts of a whole, one series.",
+            "(b) Line chart: trend over time.",
+            "(c) Column (or bar) chart.",
+            "(d) Scatter chart.",
+            "(e) Combo chart with a secondary axis.",
+            "(f) Waterfall chart."
+          ],
+          "answer": "Pie; line; column; scatter; combo; waterfall."
+        }
+      ]
+    },
+    {
+      "key": "macros",
+      "title": "Macros",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **macro** is a **recorded or programmed sequence of actions** that Excel can replay on command. Macros are stored as **VBA (Visual Basic for Applications)** code in modules."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Where",
+              "**View tab → Macros**, or the **Developer tab** (enabled through File → Options → Customize Ribbon)"
+            ],
+            [
+              "Record",
+              "Record Macro → give a **name** (no spaces; must begin with a letter), an optional **shortcut key** (Ctrl + letter) and a **storage location** → perform the actions → Stop Recording"
+            ],
+            [
+              "Stored in",
+              "**This Workbook**, a **New Workbook**, or the **Personal Macro Workbook** (PERSONAL.XLSB), which makes the macro available in all workbooks"
+            ],
+            [
+              "Run",
+              "**Alt + F8** opens the macro list; or the assigned shortcut, a button or a shape"
+            ],
+            [
+              "Edit",
+              "**Alt + F11** opens the **Visual Basic Editor**"
+            ],
+            [
+              "Save",
+              "As a **macro-enabled workbook, .xlsm**; a plain .xlsx discards macros"
+            ],
+            [
+              "Relative references",
+              "'Use Relative References' records actions relative to the active cell instead of fixed addresses"
+            ],
+            [
+              "Security",
+              "File → Options → **Trust Center** → Macro Settings: disable all with notification (default); enable all; only digitally signed. Files from the internet open in Protected View, with macros blocked"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why security matters",
+              "text": "Macros can carry **macro viruses**; enable them only in files from trusted sources."
+            },
+            {
+              "label": "Uses",
+              "text": "Formatting reports, importing and cleaning data, generating repeated statements, custom functions."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An officer formats a weekly report in the same twelve steps. She wants to do it with one key press in any workbook, and to email the template to colleagues. What should she do, and what should her colleagues watch for?",
+          "steps": [
+            "Record a macro of the twelve steps (View → Macros → Record Macro).",
+            "Assign a shortcut, say Ctrl + Shift + R, and store it in the Personal Macro Workbook so that it works in every workbook on her PC.",
+            "For colleagues, store the macro in the template and save it as .xlsm (or .xltm).",
+            "On opening, they will see a security warning; they should click Enable Content only because the file comes from a known source."
+          ],
+          "answer": "Record, assign a shortcut, save as macro-enabled; recipients must enable macros knowingly."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Column chart",
+            "definition": "Vertical bars."
+          },
+          "b": {
+            "term": "Bar chart",
+            "definition": "Horizontal bars."
+          },
+          "difference": "Orientation of the bars.",
+          "test": "Excel uses the two names for different orientations.",
+          "common_error": "Calling every bar-shaped chart a bar chart in Excel."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pie chart",
+            "definition": "One data series; parts of a whole."
+          },
+          "b": {
+            "term": "Doughnut chart",
+            "definition": "Like a pie with a hole; can carry several series."
+          },
+          "difference": "Single series versus multiple.",
+          "test": "Neither has axes.",
+          "common_error": "Using a pie chart for a trend."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Embedded chart",
+            "definition": "An object on a worksheet, beside the data: Alt + F1."
+          },
+          "b": {
+            "term": "Chart sheet",
+            "definition": "A sheet holding only the chart: F11."
+          },
+          "difference": "On the sheet versus its own sheet.",
+          "test": "Move Chart switches between them.",
+          "common_error": "Interchanging F11 and Alt + F1."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Macro",
+            "definition": "Automates a sequence of actions; VBA."
+          },
+          "b": {
+            "term": "Function",
+            "definition": "Returns a value in a cell."
+          },
+          "difference": "Procedure versus calculation.",
+          "test": "A macro can format, copy and print; a function only computes.",
+          "common_error": "Saying a macro is a built-in formula."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do macros vanish after saving?",
+              "a": "Because the workbook was saved as .xlsx, which cannot hold VBA code. Excel warns before discarding; choosing .xlsm keeps the macros."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "F11 creates a chart on a new sheet."
+            },
+            {
+              "angle": "A pie chart shows parts of a whole for one data series."
+            },
+            {
+              "angle": "A line chart shows trends over time."
+            },
+            {
+              "angle": "A macro automates repetitive tasks and is written in VBA."
+            },
+            {
+              "angle": "Macro-enabled workbooks are saved as .xlsm."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

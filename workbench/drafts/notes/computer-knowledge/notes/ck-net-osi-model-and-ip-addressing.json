@@ -1,0 +1,430 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-osi-model-and-ip-addressing",
+  "title": "OSI model and IP addressing",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "549537a6-0ac0-489e-8e68-72e20d7391f6",
+    "microtopic_name": "OSI model and IP addressing"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "Andrew S. Tanenbaum, Computer Networks",
+    "ISO/IEC 7498-1 (OSI basic reference model)",
+    "RFC 791 (IPv4), RFC 1918 (private addresses), RFC 8200 (IPv6)"
+  ],
+  "one_line": "The OSI model has seven layers from physical to application; an IPv4 address is 32 bits in four octets and falls in classes A to E, while IPv6 uses 128 bits.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "seven",
+      "prompt": "List the seven OSI layers from bottom to top.",
+      "answer": "Physical, Data link, Network, Transport, Session, Presentation, Application.",
+      "section_key": "osi"
+    },
+    {
+      "key": "who",
+      "prompt": "Who developed the OSI model?",
+      "answer": "The International Organization for Standardization (ISO), in 1984.",
+      "section_key": "osi"
+    },
+    {
+      "key": "network",
+      "prompt": "Which layer handles routing and logical addressing?",
+      "answer": "The network layer.",
+      "section_key": "osi"
+    },
+    {
+      "key": "ipv4",
+      "prompt": "How many bits are in an IPv4 address?",
+      "answer": "32 bits, in four octets written in dotted decimal.",
+      "section_key": "ip"
+    },
+    {
+      "key": "ipv6",
+      "prompt": "How many bits are in an IPv6 address?",
+      "answer": "128 bits, written as eight groups of hexadecimal digits.",
+      "section_key": "ip"
+    },
+    {
+      "key": "classa",
+      "prompt": "What is the first-octet range of Class A, B and C?",
+      "answer": "A: 1 to 126. B: 128 to 191. C: 192 to 223.",
+      "section_key": "ip"
+    },
+    {
+      "key": "loop",
+      "prompt": "What is 127.0.0.1?",
+      "answer": "The loopback address, used to test the local machine.",
+      "section_key": "ip"
+    }
+  ],
+  "sections": [
+    {
+      "key": "osi",
+      "title": "The OSI model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Open Systems Interconnection** model, published by the **ISO** in 1984, is a **conceptual seven-layer framework** describing how data moves between systems."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "Layer",
+            "Function",
+            "Data unit",
+            "Protocols and devices"
+          ],
+          "rows": [
+            [
+              "7",
+              "**Application**",
+              "Services to the user's applications",
+              "Data",
+              "HTTP, FTP, SMTP, DNS, Telnet"
+            ],
+            [
+              "6",
+              "**Presentation**",
+              "Translation, **encryption**, **compression**",
+              "Data",
+              "SSL/TLS, JPEG, ASCII"
+            ],
+            [
+              "5",
+              "**Session**",
+              "Establishes, manages and ends sessions",
+              "Data",
+              "NetBIOS, RPC"
+            ],
+            [
+              "4",
+              "**Transport**",
+              "End-to-end delivery, segmentation, flow and error control",
+              "Segment",
+              "TCP, UDP"
+            ],
+            [
+              "3",
+              "**Network**",
+              "**Routing**, logical (IP) addressing",
+              "Packet",
+              "IP, ICMP; router"
+            ],
+            [
+              "2",
+              "**Data link**",
+              "Framing, physical (MAC) addressing, error detection",
+              "Frame",
+              "Ethernet, PPP; switch, bridge"
+            ],
+            [
+              "1",
+              "**Physical**",
+              "Transmission of raw bits over the medium",
+              "Bit",
+              "Cables, hub, repeater"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mnemonic, layer 7 to 1",
+              "text": "**A**ll **P**eople **S**eem **T**o **N**eed **D**ata **P**rocessing."
+            },
+            {
+              "label": "Mnemonic, layer 1 to 7",
+              "text": "**P**lease **D**o **N**ot **T**hrow **S**ausage **P**izza **A**way."
+            },
+            {
+              "label": "Upper layers",
+              "text": "5 to 7: software, application-oriented."
+            },
+            {
+              "label": "Lower layers",
+              "text": "1 to 4: data transport."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "TCP/IP model (4 layers)",
+            "Corresponding OSI layers"
+          ],
+          "rows": [
+            [
+              "Application",
+              "Application, Presentation, Session"
+            ],
+            [
+              "Transport",
+              "Transport"
+            ],
+            [
+              "Internet",
+              "Network"
+            ],
+            [
+              "Network access (link)",
+              "Data link, Physical"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ip",
+      "title": "IP addressing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **IP address** is a logical address identifying a device on a network. **IPv4**: **32 bits**, four **octets** in **dotted decimal** (such as 192.168.1.10), giving about 4.3 billion addresses. **IPv6**: **128 bits**, eight groups of four **hexadecimal** digits separated by colons."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "First octet",
+            "Leading bits",
+            "Default mask",
+            "Use"
+          ],
+          "rows": [
+            [
+              "A",
+              "**1 to 126**",
+              "0",
+              "255.0.0.0 (/8)",
+              "Very large networks"
+            ],
+            [
+              "B",
+              "**128 to 191**",
+              "10",
+              "255.255.0.0 (/16)",
+              "Medium networks"
+            ],
+            [
+              "C",
+              "**192 to 223**",
+              "110",
+              "255.255.255.0 (/24)",
+              "Small networks; 254 hosts"
+            ],
+            [
+              "D",
+              "224 to 239",
+              "1110",
+              "—",
+              "Multicasting"
+            ],
+            [
+              "E",
+              "240 to 255",
+              "1111",
+              "—",
+              "Experimental, reserved"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Special address",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "127.0.0.0 to 127.255.255.255",
+              "**Loopback**; 127.0.0.1 is 'localhost'"
+            ],
+            [
+              "10.0.0.0 to 10.255.255.255",
+              "Private (Class A)"
+            ],
+            [
+              "172.16.0.0 to 172.31.255.255",
+              "Private (Class B)"
+            ],
+            [
+              "192.168.0.0 to 192.168.255.255",
+              "Private (Class C)"
+            ],
+            [
+              "169.254.x.x",
+              "APIPA: self-assigned when no DHCP server responds"
+            ],
+            [
+              "255.255.255.255",
+              "Limited broadcast"
+            ],
+            [
+              "0.0.0.0",
+              "Default or unspecified"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Static and dynamic",
+              "text": "Static is fixed manually; dynamic is assigned by a **DHCP** server."
+            },
+            {
+              "label": "Public and private",
+              "text": "Public is unique on the internet; private is used inside a network and translated by **NAT**."
+            },
+            {
+              "label": "Subnet mask",
+              "text": "Separates the network part from the host part."
+            },
+            {
+              "label": "Hosts per network",
+              "text": "2ⁿ − 2, where n is the number of host bits (network and broadcast addresses excluded)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "For the address 192.168.10.75 with mask 255.255.255.0: (a) class; (b) public or private; (c) network address; (d) broadcast address; (e) number of usable hosts. Then name the OSI layer for: a router; a switch; TCP; encryption; HTTP.",
+          "steps": [
+            "(a) First octet 192: Class C.",
+            "(b) 192.168.x.x: private.",
+            "(c) Network address: 192.168.10.0.",
+            "(d) Broadcast: 192.168.10.255.",
+            "(e) Host bits = 8; hosts = 2⁸ − 2 = 254.",
+            "Router: network (3). Switch: data link (2). TCP: transport (4). Encryption: presentation (6). HTTP: application (7)."
+          ],
+          "answer": "Class C, private, network 192.168.10.0, broadcast 192.168.10.255, 254 hosts. Layers 3, 2, 4, 6, 7."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "IPv4",
+            "IPv6"
+          ],
+          "rows": [
+            [
+              "Length",
+              "32 bits",
+              "128 bits"
+            ],
+            [
+              "Notation",
+              "Dotted decimal",
+              "Colon-separated hexadecimal"
+            ],
+            [
+              "Addresses",
+              "About 4.3 billion",
+              "About 3.4 × 10³⁸"
+            ],
+            [
+              "Configuration",
+              "Manual or DHCP",
+              "Auto-configuration"
+            ],
+            [
+              "Security",
+              "IPsec optional",
+              "IPsec built in"
+            ],
+            [
+              "Broadcast",
+              "Yes",
+              "No; uses multicast and anycast"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "OSI model",
+            "definition": "Seven layers; a reference model from the ISO."
+          },
+          "b": {
+            "term": "TCP/IP model",
+            "definition": "Four layers; the practical model the internet uses."
+          },
+          "difference": "Theoretical reference versus working suite.",
+          "test": "TCP/IP merges OSI's top three layers into one.",
+          "common_error": "Saying the internet runs on the OSI protocols."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MAC address",
+            "definition": "48-bit physical address fixed in the network card; data link layer."
+          },
+          "b": {
+            "term": "IP address",
+            "definition": "32- or 128-bit logical address assigned to the device; network layer."
+          },
+          "difference": "Hardware identity versus network location.",
+          "test": "ARP maps an IP address to a MAC address.",
+          "common_error": "Saying an IP address is burned into hardware."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is 127 missing from Class A?",
+              "a": "The whole 127.x.x.x block is reserved for loopback testing, so Class A networks run from 1 to 126 and Class B starts at 128."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The OSI model has seven layers."
+            },
+            {
+              "angle": "Routing is a function of the network layer."
+            },
+            {
+              "angle": "IPv4 is 32 bits; IPv6 is 128 bits."
+            },
+            {
+              "angle": "Class C addresses start from 192."
+            },
+            {
+              "angle": "127.0.0.1 is the loopback address."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
