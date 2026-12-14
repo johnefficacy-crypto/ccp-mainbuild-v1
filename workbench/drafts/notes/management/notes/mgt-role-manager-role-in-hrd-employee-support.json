@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-role-manager-role-in-hrd-employee-support",
+  "title": "Manager's role in HRD and employee support",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Managerial Roles",
+    "topic_id": "1e9a8ce8-ff22-45f3-8cf1-b37f8f788d21",
+    "microtopic_id": "9d49be7e-b784-4b8a-a469-3bf272bf77dd",
+    "microtopic_name": "Manager's role in HRD and employee support"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pareek and Rao, Designing and Managing Human Resource Systems",
+    "T.V. Rao, HRD Missionary; Readings in Human Resource Development",
+    "Drucker, P.F. (1954), The Practice of Management"
+  ],
+  "one_line": "Line managers, not the HR department alone, develop people: they appraise, coach, counsel, give feedback, delegate, identify training needs and create a climate of trust in which employees can grow.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who has the primary responsibility for developing subordinates?",
+      "answer": "The line manager; HR provides systems and support.",
+      "section_key": "why"
+    },
+    {
+      "key": "roles",
+      "prompt": "Name four HRD roles of a manager.",
+      "answer": "Appraiser, coach, counsellor, mentor, trainer, delegator and climate-builder.",
+      "section_key": "roles"
+    },
+    {
+      "key": "coach",
+      "prompt": "Distinguish coaching and counselling.",
+      "answer": "Coaching improves job performance and skills; counselling helps with personal or emotional problems affecting work.",
+      "section_key": "roles"
+    },
+    {
+      "key": "mentor",
+      "prompt": "What is mentoring?",
+      "answer": "A senior person guiding a junior's long-term career and personal growth, usually outside the reporting line.",
+      "section_key": "roles"
+    },
+    {
+      "key": "octapace",
+      "prompt": "Expand OCTAPACE.",
+      "answer": "Openness, Confrontation, Trust, Authenticity, Proaction, Autonomy, Collaboration, Experimentation.",
+      "section_key": "climate"
+    },
+    {
+      "key": "feedback",
+      "prompt": "What makes feedback effective?",
+      "answer": "It is specific, timely, descriptive, focused on behaviour and balanced.",
+      "section_key": "support"
+    },
+    {
+      "key": "delegate",
+      "prompt": "Why is delegation a development tool?",
+      "answer": "It gives the subordinate real responsibility and a chance to learn by doing.",
+      "section_key": "roles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why the manager, not only HR",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Human resource development (HRD)** is the process of helping employees acquire competencies for present and future roles, develop their potential and build a culture of teamwork and trust. HR specialists **design** the systems (appraisal, training, career planning); **line managers operate them**. People learn most on the job, from the work they are given and from how their boss treats them. As **T.V. Rao and Udai Pareek** put it, HRD is the joint responsibility of **top management, line managers, the HRD department and the employee**. Drucker listed '**develops people**, including himself' among the five basic operations of every manager."
+        }
+      ]
+    },
+    {
+      "key": "roles",
+      "title": "The manager's HRD roles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "What the manager does"
+          ],
+          "rows": [
+            [
+              "Appraiser",
+              "Sets goals with the subordinate; reviews performance objectively; discusses it openly"
+            ],
+            [
+              "Coach",
+              "Observes, guides and gives feedback to improve skills and performance on the job"
+            ],
+            [
+              "Counsellor",
+              "Listens and helps the employee work through problems, stress and conflicts"
+            ],
+            [
+              "Mentor",
+              "Shares experience; advises on career; sponsors and protects"
+            ],
+            [
+              "Trainer",
+              "Identifies training needs; instructs on the job; ensures learning is applied"
+            ],
+            [
+              "Delegator",
+              "Assigns challenging tasks with authority; lets the subordinate decide and learn"
+            ],
+            [
+              "Potential spotter",
+              "Notices capabilities for higher roles; recommends job rotation and promotion"
+            ],
+            [
+              "Role model",
+              "Demonstrates the values and behaviour expected"
+            ],
+            [
+              "Climate-builder",
+              "Encourages openness, trust and experimentation in the team"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Coaching",
+            "Counselling",
+            "Mentoring"
+          ],
+          "rows": [
+            [
+              "Focus",
+              "Task and performance",
+              "Personal and emotional issues",
+              "Career and whole-person growth"
+            ],
+            [
+              "By",
+              "Immediate superior",
+              "Superior or a professional",
+              "A senior, often not the boss"
+            ],
+            [
+              "Time frame",
+              "Short-term",
+              "As needed",
+              "Long-term"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "support",
+      "title": "Employee support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Feedback",
+              "text": "Regular, **specific, timely and descriptive** feedback on behaviour, not on the person; praise in public, correct in private."
+            },
+            {
+              "label": "Resources and clarity",
+              "text": "Clear roles and targets; the tools, information and authority needed."
+            },
+            {
+              "label": "Recognition",
+              "text": "Acknowledge effort and results; non-financial recognition matters."
+            },
+            {
+              "label": "Grievance handling",
+              "text": "Hear and settle complaints at the first level, promptly and fairly."
+            },
+            {
+              "label": "Work-life and well-being",
+              "text": "Reasonable workloads, flexibility where possible, referral to employee assistance."
+            },
+            {
+              "label": "Career conversations",
+              "text": "Discuss aspirations and development plans, not only last year's rating."
+            },
+            {
+              "label": "Fairness",
+              "text": "Consistent treatment; no favouritism."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A capable officer's performance has dropped over three months: missed deadlines, irritability with colleagues. The manager's options are (a) a warning letter, (b) a lower appraisal rating, (c) a private conversation. What does an HRD-minded manager do?",
+          "steps": [
+            "Start with (c): a private, non-judgemental conversation with specific examples of the change.",
+            "Listen for causes: workload, unclear role, skills gap, or a personal problem.",
+            "If a skills gap: coach or arrange training. If personal: counsel, adjust workload temporarily, refer to support.",
+            "Agree a short improvement plan and review dates; document it.",
+            "Use (a) or (b) only if the pattern continues without cause."
+          ],
+          "answer": "Diagnosis and support come before discipline; the aim is to restore a good performer, not to record a failure."
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "Building an HRD climate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "OCTAPACE value",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Openness",
+              "Free sharing of ideas and feelings"
+            ],
+            [
+              "Confrontation",
+              "Facing problems squarely instead of avoiding them"
+            ],
+            [
+              "Trust",
+              "Keeping confidences; not misusing information"
+            ],
+            [
+              "Authenticity",
+              "Congruence between what one feels, says and does"
+            ],
+            [
+              "Proaction",
+              "Taking initiative; planning ahead"
+            ],
+            [
+              "Autonomy",
+              "Freedom to act within one's role"
+            ],
+            [
+              "Collaboration",
+              "Working together; helping each other"
+            ],
+            [
+              "Experimentation",
+              "Trying new ways; tolerating honest mistakes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The OCTAPACE profile was developed by **Udai Pareek**. A manager shapes this climate in his own team by what he rewards, tolerates and does himself."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Line manager's role in HRD",
+            "definition": "Develops his own people daily: goals, feedback, coaching, delegation."
+          },
+          "b": {
+            "term": "HRD department's role",
+            "definition": "Designs and maintains the systems, trains managers to use them, monitors and advises."
+          },
+          "difference": "Doing versus enabling.",
+          "test": "The appraisal form comes from HR; the appraisal conversation is the manager's.",
+          "common_error": "Leaving development entirely to the training department."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Supportive manager",
+            "definition": "Removes obstacles, listens, develops; holds people to standards."
+          },
+          "b": {
+            "term": "Permissive manager",
+            "definition": "Avoids hard conversations; tolerates poor work."
+          },
+          "difference": "Support includes honest feedback.",
+          "test": "Supporting an employee does not mean lowering the standard.",
+          "common_error": "Confusing support with leniency."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does developing subordinates reduce the manager's own importance?",
+              "a": "The reverse. A manager with capable subordinates can delegate more, take on larger work and is more promotable, because a successor is ready."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The line manager has primary responsibility for developing subordinates."
+            },
+            {
+              "angle": "Coaching focuses on improving job performance."
+            },
+            {
+              "angle": "Counselling addresses personal and emotional problems."
+            },
+            {
+              "angle": "OCTAPACE describes HRD climate (Udai Pareek)."
+            },
+            {
+              "angle": "Delegation is a method of developing subordinates."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

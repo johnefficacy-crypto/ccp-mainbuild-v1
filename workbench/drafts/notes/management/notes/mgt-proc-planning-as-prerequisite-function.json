@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-planning-as-prerequisite-function",
+  "title": "Planning as a prerequisite function",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "1436482d-86b1-46ff-8ee7-521cbd1ed3f7",
+    "microtopic_name": "Planning as a prerequisite function"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "Planning is deciding in advance what to do, how, when and by whom; it comes before every other managerial function, because organising, staffing, directing and controlling all take their purpose from the plan.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define planning.",
+      "answer": "Deciding in advance what to do, how to do it, when to do it and who is to do it (Koontz and O'Donnell).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "primacy",
+      "prompt": "What is meant by primacy of planning?",
+      "answer": "Planning precedes all other managerial functions and provides their basis.",
+      "section_key": "primacy"
+    },
+    {
+      "key": "pervasive",
+      "prompt": "Why is planning called pervasive?",
+      "answer": "It is required at all levels and in all departments.",
+      "section_key": "features"
+    },
+    {
+      "key": "bridge",
+      "prompt": "Complete: planning bridges the gap between...",
+      "answer": "Where we are and where we want to go.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "control",
+      "prompt": "How are planning and controlling related?",
+      "answer": "Planning sets the standards; controlling measures against them. Control without planning is impossible.",
+      "section_key": "primacy"
+    },
+    {
+      "key": "limit",
+      "prompt": "Name two limitations of planning.",
+      "answer": "It creates rigidity, may not work in a dynamic environment, is costly and time-consuming, and does not guarantee success.",
+      "section_key": "limits"
+    },
+    {
+      "key": "mental",
+      "prompt": "Why is planning called an intellectual process?",
+      "answer": "It requires thinking, foresight, imagination and judgement, not guesswork.",
+      "section_key": "features"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Planning** is '**deciding in advance** what to do, how to do it, when to do it and who is to do it. Planning **bridges the gap** from where we are to where we want to go' (Koontz and O'Donnell). It involves setting **objectives** and choosing a **course of action** from among alternatives. It is thinking before doing."
+        }
+      ]
+    },
+    {
+      "key": "primacy",
+      "title": "Primacy of planning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Planning is the **first** function logically. Until a manager knows **what is to be achieved**, he cannot decide what structure is needed, which people to appoint, how to direct them or what to measure. All other functions are designed to **carry out the plan**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "What it takes from planning"
+          ],
+          "rows": [
+            [
+              "Organising",
+              "The activities to be grouped and the structure needed to reach the objectives"
+            ],
+            [
+              "Staffing",
+              "The number and kind of people required"
+            ],
+            [
+              "Directing",
+              "The goals towards which people are to be led and motivated"
+            ],
+            [
+              "Controlling",
+              "The standards against which performance is measured"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Planning and controlling are inseparable.** Unplanned action cannot be controlled, because control means keeping activities on course, and the course is set by the plan. Control in turn supplies the facts for the next plan."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company decides to enter the electric two-wheeler market. Show how the other functions depend on the plan.",
+          "steps": [
+            "Plan: sell 20,000 scooters in year 1 through 100 dealers at a set price.",
+            "Organising: a new division with design, production and dealer-development units.",
+            "Staffing: battery engineers and regional sales managers are recruited.",
+            "Directing: targets and incentives are communicated to teams.",
+            "Controlling: monthly sales, cost per unit and dealer count are compared with the plan."
+          ],
+          "answer": "Each later function has no content until the plan fixes the objective; that is the primacy of planning."
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Features and importance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Goal-oriented",
+              "Focuses on achieving objectives"
+            ],
+            [
+              "Primary function",
+              "Precedes all others"
+            ],
+            [
+              "Pervasive",
+              "At all levels and in all departments; scope differs by level"
+            ],
+            [
+              "Continuous",
+              "A plan is for a period; new plans follow"
+            ],
+            [
+              "Futuristic",
+              "Looks ahead; based on forecasts"
+            ],
+            [
+              "Involves decision-making",
+              "Choice among alternatives"
+            ],
+            [
+              "Mental exercise",
+              "Intellectual activity requiring foresight and judgement"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Provides direction",
+              "text": "Everyone knows what is to be done."
+            },
+            {
+              "label": "Reduces the risk of uncertainty",
+              "text": "Anticipates change and prepares responses."
+            },
+            {
+              "label": "Reduces overlapping and wasteful activities",
+              "text": "Coordinates departments."
+            },
+            {
+              "label": "Promotes innovative ideas",
+              "text": "Managers must think of new ways."
+            },
+            {
+              "label": "Facilitates decision-making",
+              "text": "Alternatives are evaluated against objectives."
+            },
+            {
+              "label": "Establishes standards for controlling",
+              "text": "Deviations can be found and corrected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Limitation",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Leads to rigidity",
+              "Managers may be unable to depart from the plan when circumstances change"
+            ],
+            [
+              "May not work in a dynamic environment",
+              "Forecasts fail when economic, political or technological conditions shift"
+            ],
+            [
+              "Reduces creativity",
+              "Plans made at the top leave middle and lower managers to implement, not think"
+            ],
+            [
+              "Involves huge costs",
+              "Time, money and expert effort"
+            ],
+            [
+              "Time-consuming",
+              "Little time may be left for implementation"
+            ],
+            [
+              "Does not guarantee success",
+              "A past plan that worked may not work again; false security"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are reasons for **flexible** planning, not for skipping it."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of plans",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Plan",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Objective",
+              "End result to be achieved"
+            ],
+            [
+              "Strategy",
+              "Comprehensive plan in the light of the environment and competition"
+            ],
+            [
+              "Policy",
+              "General statement that guides thinking and decisions"
+            ],
+            [
+              "Procedure",
+              "Chronological steps for a routine activity"
+            ],
+            [
+              "Method",
+              "Prescribed way of performing one step"
+            ],
+            [
+              "Rule",
+              "Specific statement of what must or must not be done; no discretion"
+            ],
+            [
+              "Programme",
+              "Detailed combination of plans for a project"
+            ],
+            [
+              "Budget",
+              "Plan expressed in numerical terms"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Single-use plan",
+            "definition": "For a one-time event or project: programme, budget."
+          },
+          "b": {
+            "term": "Standing plan",
+            "definition": "For recurring situations: policy, procedure, method, rule."
+          },
+          "difference": "One-time versus repeated use.",
+          "test": "A budget for the annual sports day is single-use.",
+          "common_error": "Calling a policy a single-use plan."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Policy",
+            "definition": "A guide to thinking; allows discretion."
+          },
+          "b": {
+            "term": "Rule",
+            "definition": "A fixed requirement; allows none."
+          },
+          "difference": "Flexibility.",
+          "test": "'No smoking' is a rule; 'promote from within' is a policy.",
+          "common_error": "Using policy and rule as synonyms."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If control comes last, how can it be linked to planning?",
+              "a": "Control looks back at what was done and forward to what must change. Its standards come from the plan, and its findings start the next round of planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Planning is the primary (first) function of management."
+            },
+            {
+              "angle": "Planning is pervasive: needed at all levels."
+            },
+            {
+              "angle": "Planning provides the basis for controlling."
+            },
+            {
+              "angle": "Planning is a mental (intellectual) exercise."
+            },
+            {
+              "angle": "Rigidity is a limitation of planning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

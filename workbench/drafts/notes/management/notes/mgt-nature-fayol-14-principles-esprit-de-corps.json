@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-fayol-14-principles-esprit-de-corps",
+  "title": "Fayol's 14 principles; Esprit de Corps",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "050b2b61-b9eb-428a-8abd-bba50bc74ed8",
+    "microtopic_name": "Fayol's 14 principles; Esprit de Corps"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fayol, H. (1916), Administration Industrielle et Générale; English translation, General and Industrial Management (1949)",
+    "Koontz and Weihrich, Essentials of Management",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "Henri Fayol gave fourteen general principles of management, from division of work to esprit de corps, the last meaning team spirit: union is strength.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who gave the 14 principles of management?",
+      "answer": "Henri Fayol, a French mining engineer, in 1916.",
+      "section_key": "fayol"
+    },
+    {
+      "key": "esprit",
+      "prompt": "What does esprit de corps mean?",
+      "answer": "Team spirit: harmony and unity among employees; 'union is strength'.",
+      "section_key": "esprit"
+    },
+    {
+      "key": "command",
+      "prompt": "State the principle of unity of command.",
+      "answer": "Each employee should receive orders from one superior only.",
+      "section_key": "list"
+    },
+    {
+      "key": "direction",
+      "prompt": "State the principle of unity of direction.",
+      "answer": "One head and one plan for a group of activities having the same objective.",
+      "section_key": "list"
+    },
+    {
+      "key": "scalar",
+      "prompt": "What is the scalar chain?",
+      "answer": "The line of authority from the top to the lowest rank; a gang plank allows direct contact across it.",
+      "section_key": "list"
+    },
+    {
+      "key": "order",
+      "prompt": "What does the principle of order mean?",
+      "answer": "A place for everything and everyone, and everything and everyone in its place.",
+      "section_key": "list"
+    },
+    {
+      "key": "equity",
+      "prompt": "What does equity mean in Fayol's principles?",
+      "answer": "Kindliness and justice in dealing with employees.",
+      "section_key": "list"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fayol",
+      "title": "Fayol",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Henri Fayol** (1841–1925) was managing director of a French mining company, Commentry-Fourchambault, which he rescued from near bankruptcy. He set out his ideas in ***Administration Industrielle et Générale*** (**1916**). He is called the **father of general (administrative) management** or of modern management theory. He divided business activities into six groups (technical, commercial, financial, security, accounting and managerial) and held that managerial ability can be taught through principles, which are **flexible guides, not rigid rules**."
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "The fourteen principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "Principle",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1",
+              "Division of work",
+              "Specialisation raises output and skill"
+            ],
+            [
+              "2",
+              "Authority and responsibility",
+              "The right to give orders goes with accountability for results; the two must be equal"
+            ],
+            [
+              "3",
+              "Discipline",
+              "Obedience and respect for agreements; needs good supervisors, clear agreements and fair penalties"
+            ],
+            [
+              "4",
+              "Unity of command",
+              "One employee, one boss"
+            ],
+            [
+              "5",
+              "Unity of direction",
+              "One head, one plan for activities with the same objective"
+            ],
+            [
+              "6",
+              "Subordination of individual interest to general interest",
+              "The organisation's interest comes first"
+            ],
+            [
+              "7",
+              "Remuneration of personnel",
+              "Fair pay, satisfying both employee and employer"
+            ],
+            [
+              "8",
+              "Centralisation",
+              "The right balance between concentrating and dispersing authority, depending on circumstances"
+            ],
+            [
+              "9",
+              "Scalar chain",
+              "Chain of superiors from top to bottom; communication follows it, with the gang plank for urgency"
+            ],
+            [
+              "10",
+              "Order",
+              "Material order and social order: right thing, right person, right place"
+            ],
+            [
+              "11",
+              "Equity",
+              "Kindliness and justice"
+            ],
+            [
+              "12",
+              "Stability of tenure of personnel",
+              "Low turnover; time to settle into a job"
+            ],
+            [
+              "13",
+              "Initiative",
+              "Freedom to think out and execute a plan"
+            ],
+            [
+              "14",
+              "Esprit de corps",
+              "Team spirit; union is strength"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gang plank",
+              "text": "A direct horizontal link between two employees at the same level in different departments, used with their superiors' knowledge, to avoid delay."
+            },
+            {
+              "label": "Order",
+              "text": "Close to the modern 5S idea: a place for everything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "esprit",
+      "title": "Esprit de corps",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Esprit de corps** is French for the **spirit of the body**: loyalty, harmony and pride shared by members of a group. Fayol's rule is '**union is strength**'. Management should build teamwork and should **not 'divide and rule'**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Replace 'I' with 'we'",
+              "text": "Managers should speak and think in terms of the team."
+            },
+            {
+              "label": "Prefer spoken to written communication",
+              "text": "Fayol warned against the abuse of written communication: face-to-face contact is faster, clearer and builds harmony."
+            },
+            {
+              "label": "Avoid splitting the team",
+              "text": "Dividing one's own staff weakens the firm; dividing the enemy's forces is clever, dividing one's own is a grave fault."
+            },
+            {
+              "label": "Effect",
+              "text": "Mutual trust, a sense of belonging, less need for penalties."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Two sales teams in one company hide leads from each other because the regional head rewards only the top team and criticises the other in public. Which of Fayol's principles are violated, and what should the head do?",
+          "steps": [
+            "Esprit de corps: the head is dividing the team.",
+            "Subordination of individual to general interest: team gains are put above the company's.",
+            "Equity: one team is treated unfairly.",
+            "Remedy: shared targets, joint rewards, face-to-face meetings."
+          ],
+          "answer": "Esprit de corps is the main principle broken; the cure is to reward cooperation and build one team."
+        }
+      ]
+    },
+    {
+      "key": "confused",
+      "title": "Pairs that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Unity of command",
+            "definition": "Concerns an individual employee: one boss."
+          },
+          "b": {
+            "term": "Unity of direction",
+            "definition": "Concerns a group of activities: one head and one plan."
+          },
+          "difference": "Command is about who gives orders to a person; direction is about how activities are grouped.",
+          "test": "A worker reporting to two supervisors breaks unity of command.",
+          "common_error": "Treating the two as the same principle."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Unity of command",
+            "Unity of direction"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Orders from one superior only",
+              "One head, one plan"
+            ],
+            [
+              "Aim",
+              "Prevent dual subordination",
+              "Prevent overlapping of activities"
+            ],
+            [
+              "Applies to",
+              "Each employee",
+              "The whole organisation or department"
+            ],
+            [
+              "Result",
+              "Clear responsibility",
+              "Coordination"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Centralisation",
+            "definition": "Authority concentrated at the top."
+          },
+          "b": {
+            "term": "Scalar chain",
+            "definition": "The line along which authority and communication pass from top to bottom."
+          },
+          "difference": "Where decisions are taken versus the route of command.",
+          "test": "Gang plank is an exception to the scalar chain.",
+          "common_error": "Confusing the gang plank with decentralisation."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Universal",
+              "text": "Fayol held that the principles apply to all organisations."
+            },
+            {
+              "label": "Flexible",
+              "text": "They are guides to be applied with judgement and a sense of proportion."
+            },
+            {
+              "label": "Criticism",
+              "text": "Too formal; little attention to workers' social needs; some principles conflict (specialisation versus unity of command); based on one man's experience, not research."
+            },
+            {
+              "label": "Still used",
+              "text": "Unity of command, scalar chain and division of work shape almost every organisation chart."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which Fayol principle does Taylor's functional foremanship contradict?",
+              "a": "Unity of command, since each worker reports to eight foremen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Esprit de corps means team spirit: union is strength."
+            },
+            {
+              "angle": "'One head and one plan' is unity of direction."
+            },
+            {
+              "angle": "'One boss' is unity of command."
+            },
+            {
+              "angle": "Gang plank is related to the scalar chain."
+            },
+            {
+              "angle": "Fayol is the father of general (administrative) management."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-drucker-on-hrd-interventions",
+  "title": "Drucker on HRD interventions",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "29439db3-323c-4aa1-9e65-313a22c6a8d3",
+    "microtopic_name": "Drucker on HRD interventions"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Drucker, P.F. (1954), The Practice of Management",
+    "Drucker, P.F. (1967), The Effective Executive",
+    "Drucker, P.F. (1973), Management: Tasks, Responsibilities, Practices",
+    "Drucker, P.F. (1999), 'Managing Oneself', Harvard Business Review"
+  ],
+  "one_line": "Drucker treated people as the organisation's key resource and their development as every manager's job: management by objectives and self-control, building on strengths, manager development, meaningful work design and continuous learning for knowledge workers.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "resource",
+      "prompt": "How did Drucker view people in an organisation?",
+      "answer": "As a resource to be developed, not a cost to be controlled; the human being is the one resource that can grow.",
+      "section_key": "view"
+    },
+    {
+      "key": "develops",
+      "prompt": "Which of the manager's five basic operations concerns HRD?",
+      "answer": "'Develops people, including himself.'",
+      "section_key": "view"
+    },
+    {
+      "key": "mbo",
+      "prompt": "Which Drucker concept is used as a development and appraisal intervention?",
+      "answer": "Management by objectives and self-control.",
+      "section_key": "interventions"
+    },
+    {
+      "key": "strengths",
+      "prompt": "What principle did Drucker give for staffing and development?",
+      "answer": "Build on strengths: staff for what a person can do, and make weaknesses irrelevant.",
+      "section_key": "interventions"
+    },
+    {
+      "key": "selfdev",
+      "prompt": "What did Drucker say about responsibility for development?",
+      "answer": "Development is always self-development; the organisation provides opportunity and challenge.",
+      "section_key": "interventions"
+    },
+    {
+      "key": "knowledge",
+      "prompt": "What does the knowledge worker need, according to Drucker?",
+      "answer": "Autonomy, continuous learning and teaching, and to be treated as an asset.",
+      "section_key": "knowledge"
+    },
+    {
+      "key": "feedback",
+      "prompt": "What is feedback analysis?",
+      "answer": "Writing down expected results of key decisions and comparing them with actual results later to discover one's strengths.",
+      "section_key": "interventions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "view",
+      "title": "Drucker's view of people and development",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Peter Drucker** did not write a theory of 'HRD', but his books shaped it. In ***The Practice of Management*** (1954) he argued that the **human resource is the most productive, most versatile and most resourceful** of all resources, and the only one that can **grow and develop**. A manager's job includes **'developing people, including himself'**: the fifth of his **five basic operations** (setting objectives, organising, motivating and communicating, measuring, developing people)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Drucker's idea",
+            "Meaning for HRD"
+          ],
+          "rows": [
+            [
+              "People are a resource, not a cost",
+              "Spending on development is investment"
+            ],
+            [
+              "The manager develops people",
+              "HRD is a line responsibility, not a staff programme"
+            ],
+            [
+              "Development is self-development",
+              "The individual owns his growth; the organisation creates conditions"
+            ],
+            [
+              "'Manager development' is distinct from promotion planning",
+              "It must cover all managers, not a chosen few 'crown princes'"
+            ],
+            [
+              "Integrity of character",
+              "The one quality a manager cannot acquire by training and must bring with him"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "He warned that **manager development must not be 'a programme for promotable men'**: tomorrow's managers must be developed from all of today's, and development for the present job is as important as development for a higher one."
+        }
+      ]
+    },
+    {
+      "key": "interventions",
+      "title": "Interventions that follow from Drucker",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Intervention",
+            "Drucker's contribution",
+            "HRD use"
+          ],
+          "rows": [
+            [
+              "Management by objectives and self-control (MBO)",
+              "Managers set their own objectives in line with the organisation's and measure their own performance",
+              "Goal-setting, performance appraisal and self-development plans"
+            ],
+            [
+              "Building on strengths",
+              "'Staff from strength': ask what a person can do, not what he cannot",
+              "Placement, job design, coaching, appraisal that begins with strengths"
+            ],
+            [
+              "Feedback analysis",
+              "Record expected outcomes of decisions; compare with results after 9 to 12 months",
+              "Self-assessment; discovering one's strengths and learning style"
+            ],
+            [
+              "Making work productive and the worker achieving",
+              "Job design, clear standards, the information to control oneself, opportunity to learn",
+              "Job enrichment, self-managed teams"
+            ],
+            [
+              "Decentralisation",
+              "Small, autonomous units give early responsibility",
+              "A proving ground for managers"
+            ],
+            [
+              "Placement and promotion decisions",
+              "The most important decisions; made carefully, they show what the organisation really values",
+              "Potential appraisal, succession planning"
+            ],
+            [
+              "Continuous learning",
+              "Knowledge becomes obsolete; learning must be built into the job",
+              "Training, 'learning by teaching'"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A division head wants to 'apply Drucker' to develop his eight managers. He sets each manager's targets himself, sends the two weakest on a remedial course, and reserves special assignments for one favourite. Evaluate.",
+          "steps": [
+            "MBO requires that managers set their own objectives, agreed with the superior, and control their own performance: imposed targets miss the point.",
+            "Drucker would start from each manager's strengths and place him where they count, not concentrate on weaknesses.",
+            "Developing one 'crown prince' is what Drucker warned against; all managers must be developed.",
+            "Better: joint objective-setting with self-review data; assignments matched to strengths; a development discussion with each manager; delegation of real responsibility."
+          ],
+          "answer": "The head has used Drucker's vocabulary without his principles: self-control, strengths and development for all."
+        }
+      ]
+    },
+    {
+      "key": "knowledge",
+      "title": "Knowledge workers and managing oneself",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Drucker coined '**knowledge worker**' (1959). For such workers, he argued, **productivity depends on development**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Requirement for knowledge-worker productivity",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Ask 'what is the task?'",
+              "Define the work clearly"
+            ],
+            [
+              "Autonomy",
+              "Knowledge workers must manage themselves"
+            ],
+            [
+              "Continuing innovation",
+              "Part of the job"
+            ],
+            [
+              "Continuous learning and continuous teaching",
+              "Built into the work"
+            ],
+            [
+              "Quality at least as important as quantity",
+              "Output is not volume alone"
+            ],
+            [
+              "Treated as an asset, not a cost",
+              "They must want to work for the organisation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In '**Managing Oneself**' (1999) he asked each person to answer: What are my **strengths**? How do I **perform** (reader or listener; how do I learn)? What are my **values**? Where do I **belong**? What should I **contribute**? This is self-directed HRD."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Placing Drucker among HRD thinkers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Thinker",
+            "Emphasis"
+          ],
+          "rows": [
+            [
+              "Nadler",
+              "HRD as organised learning: training, education, development"
+            ],
+            [
+              "Pareek and Rao",
+              "HRD as an integrated system of mechanisms and climate"
+            ],
+            [
+              "Drucker",
+              "Development as the manager's and the individual's responsibility, through objectives, strengths and self-control"
+            ],
+            [
+              "McGregor",
+              "Theory Y assumptions that make development possible"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MBO as Drucker meant it",
+            "definition": "A philosophy of self-control: managers direct themselves by objectives."
+          },
+          "b": {
+            "term": "MBO as often practised",
+            "definition": "A control and appraisal system with targets handed down."
+          },
+          "difference": "Self-control versus control from above.",
+          "test": "The phrase is 'management by objectives and self-control'.",
+          "common_error": "Describing MBO as merely a target-setting technique."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Building on strengths",
+            "definition": "Place and develop people for what they do well."
+          },
+          "b": {
+            "term": "Remedying weaknesses",
+            "definition": "Train people to overcome what they do badly."
+          },
+          "difference": "Drucker: 'one cannot build performance on weakness'.",
+          "test": "Fix only weaknesses that block a strength from being effective.",
+          "common_error": "Designing development plans only around gaps."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Limits",
+              "text": "Drucker offered principles and questions, not tested models; MBO in practice often became paperwork; 'building on strengths' does not remove the need for baseline competence."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did Drucker favour formal training programmes?",
+              "a": "He valued them but regarded them as secondary. In his view people develop mainly through the job: its challenge, the objectives they set, the feedback they receive and the example of their superiors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Develops people, including himself' is one of Drucker's five operations of a manager."
+            },
+            {
+              "angle": "MBO and self-control: Peter Drucker."
+            },
+            {
+              "angle": "Drucker: build on strengths, not weaknesses."
+            },
+            {
+              "angle": "The term 'knowledge worker' was coined by Drucker."
+            },
+            {
+              "angle": "Drucker held that development is self-development."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

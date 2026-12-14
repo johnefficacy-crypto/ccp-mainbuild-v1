@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-mcgregor-theory-x-and-theory-y",
+  "title": "McGregor Theory X and Theory Y",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "aed378cb-e6de-419c-890c-4adefc54d12e",
+    "microtopic_name": "McGregor Theory X and Theory Y"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "McGregor, D. (1960), The Human Side of Enterprise",
+    "Robbins and Judge, Organizational Behavior",
+    "Ouchi, W. (1981), Theory Z"
+  ],
+  "one_line": "McGregor described two sets of managerial assumptions about people: Theory X sees workers as lazy and needing control; Theory Y sees them as self-directed and seeking responsibility. The assumptions shape the style of management.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who proposed Theory X and Theory Y?",
+      "answer": "Douglas McGregor, in The Human Side of Enterprise (1960).",
+      "section_key": "idea"
+    },
+    {
+      "key": "theory-x",
+      "prompt": "State the Theory X view of the average worker.",
+      "answer": "Dislikes work, avoids responsibility, lacks ambition, and must be coerced and controlled.",
+      "section_key": "assumptions"
+    },
+    {
+      "key": "theory-y",
+      "prompt": "State the Theory Y view.",
+      "answer": "Work is as natural as play; people exercise self-direction, seek responsibility and are creative.",
+      "section_key": "assumptions"
+    },
+    {
+      "key": "style",
+      "prompt": "Which leadership style follows from each?",
+      "answer": "Theory X: autocratic, close supervision. Theory Y: democratic, participative.",
+      "section_key": "practice"
+    },
+    {
+      "key": "needs",
+      "prompt": "Which needs does each assume to dominate?",
+      "answer": "Theory X: lower-order needs. Theory Y: higher-order needs.",
+      "section_key": "practice"
+    },
+    {
+      "key": "theory-z",
+      "prompt": "Who proposed Theory Z?",
+      "answer": "William Ouchi (1981), blending American and Japanese management.",
+      "section_key": "related"
+    },
+    {
+      "key": "prophecy",
+      "prompt": "What is the self-fulfilling prophecy in McGregor's argument?",
+      "answer": "People behave the way they are treated: Theory X management produces Theory X behaviour.",
+      "section_key": "practice"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Douglas McGregor** of MIT argued in ***The Human Side of Enterprise*** (**1960**) that behind every managerial decision lie **assumptions about human nature**. He described two contrasting sets, which he neutrally labelled **Theory X** (the traditional view of direction and control) and **Theory Y** (the integration of individual and organisational goals). They are **assumptions held by managers**, not types of workers or styles in themselves."
+        }
+      ]
+    },
+    {
+      "key": "assumptions",
+      "title": "The assumptions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory X",
+            "Theory Y"
+          ],
+          "rows": [
+            [
+              "The average person inherently dislikes work and will avoid it if he can",
+              "Expenditure of physical and mental effort in work is as natural as play or rest"
+            ],
+            [
+              "People must be coerced, controlled, directed or threatened with punishment to work towards goals",
+              "People will exercise self-direction and self-control in the service of objectives to which they are committed"
+            ],
+            [
+              "The average person prefers to be directed and wishes to avoid responsibility",
+              "Under proper conditions, people learn not only to accept but to seek responsibility"
+            ],
+            [
+              "He has relatively little ambition and wants security above all",
+              "Commitment to objectives depends on the rewards associated with achievement, especially esteem and self-actualisation"
+            ],
+            [
+              "Creativity is narrowly held",
+              "The capacity for imagination, ingenuity and creativity is widely, not narrowly, distributed"
+            ],
+            [
+              "—",
+              "The intellectual potential of the average person is only partially used in modern industry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "What follows in practice",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Theory X management",
+            "Theory Y management"
+          ],
+          "rows": [
+            [
+              "Leadership style",
+              "Autocratic",
+              "Democratic, participative"
+            ],
+            [
+              "Control",
+              "External: close supervision, rules",
+              "Self-control; management by objectives"
+            ],
+            [
+              "Motivation",
+              "Carrot and stick: money and punishment",
+              "Recognition, responsibility, growth"
+            ],
+            [
+              "Needs assumed dominant",
+              "Physiological and safety",
+              "Social, esteem, self-actualisation"
+            ],
+            [
+              "Authority",
+              "Centralised",
+              "Decentralised and delegated"
+            ],
+            [
+              "Job design",
+              "Narrow, specialised",
+              "Job enlargement and enrichment"
+            ],
+            [
+              "Communication",
+              "One-way, downward",
+              "Two-way"
+            ],
+            [
+              "Appraisal",
+              "Judging by the superior",
+              "Self-appraisal against agreed targets"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "McGregor believed **Theory Y assumptions are more valid** and that Theory X management creates a **self-fulfilling prophecy**: treated as lazy and irresponsible, people become passive and resistant, which 'proves' the manager right. He recommended **participation in decisions, responsible and challenging jobs, and good group relations**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Two call-centre team leaders have similar teams. P monitors every call, scripts every reply, docks pay for lateness and announces targets by e-mail. Q explains the service goals, lets agents handle non-standard calls their own way, reviews results weekly with the team and asks for improvements. After a year, P's team meets call-count targets but has high attrition and customers complain of rigid answers; Q's team has slightly fewer calls per hour, better customer ratings and low attrition. Interpret.",
+          "steps": [
+            "P acts on Theory X assumptions: control, coercion, no discretion. Agents comply and take no initiative: the prophecy fulfils itself.",
+            "Q acts on Theory Y assumptions: commitment through involvement, self-control within agreed goals.",
+            "Outcomes follow the assumptions, not the people: the teams were similar."
+          ],
+          "answer": "The managers' beliefs, not the workers' nature, explain the difference. Theory Y gave better quality and retention."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related ideas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Idea",
+            "Author",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Theory Z",
+              "William Ouchi (1981)",
+              "Long-term employment, consensual decision-making, individual responsibility, slow evaluation and promotion, informal control, holistic concern for employees"
+            ],
+            [
+              "Immaturity–maturity theory",
+              "Chris Argyris",
+              "Formal organisations keep adults in an immature, dependent state"
+            ],
+            [
+              "System 1 to System 4",
+              "Rensis Likert",
+              "From exploitative-authoritative to participative-group"
+            ],
+            [
+              "Maslow's hierarchy",
+              "Abraham Maslow",
+              "McGregor drew directly on it: X appeals to lower needs, Y to higher"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Theory X",
+            "definition": "Assumes people must be driven; relies on external control."
+          },
+          "b": {
+            "term": "Theory Y",
+            "definition": "Assumes people can drive themselves; relies on commitment."
+          },
+          "difference": "Pessimistic versus optimistic view of human nature.",
+          "test": "'Carrot and stick' signals Theory X.",
+          "common_error": "Describing X and Y as two kinds of employees."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Theory Y",
+            "definition": "McGregor: assumptions about individuals' self-direction."
+          },
+          "b": {
+            "term": "Theory Z",
+            "definition": "Ouchi: a whole management system stressing long-term employment and group consensus."
+          },
+          "difference": "A set of assumptions versus an organisational model.",
+          "test": "Theory Z is not McGregor's.",
+          "common_error": "Listing Theory Z as McGregor's third theory."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Contribution",
+              "text": "Made managers examine their own assumptions; gave a foundation for participative management, MBO and job enrichment."
+            },
+            {
+              "label": "Not either/or",
+              "text": "McGregor described two ends; real managers hold mixed assumptions, and most people are somewhere between."
+            },
+            {
+              "label": "Situational",
+              "text": "Theory X methods may be needed in emergencies, with unskilled or unwilling groups; Theory Y works where people are educated and jobs allow discretion."
+            },
+            {
+              "label": "Evidence",
+              "text": "No research confirms that either set of assumptions is universally valid, or that Theory Y management always raises performance."
+            },
+            {
+              "label": "Misreading",
+              "text": "Theory Y is not 'soft' management: it expects high performance through commitment."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Theory Y always the better way to manage?",
+              "a": "McGregor favoured it, but he did not claim it suits every situation. It needs mature employees, jobs with some discretion and managers willing to share control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Theory X and Theory Y: Douglas McGregor."
+            },
+            {
+              "angle": "Theory X assumes employees dislike work and avoid responsibility."
+            },
+            {
+              "angle": "Theory Y assumes work is as natural as play."
+            },
+            {
+              "angle": "Theory X managers use an autocratic style."
+            },
+            {
+              "angle": "Theory Z was given by William Ouchi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-upward-downward-lateral-communication",
+  "title": "Upward, downward and lateral communication",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "3a832583-6e5b-41c8-9af7-7e3e8d73781d",
+    "microtopic_name": "Upward, downward and lateral communication"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Robbins and Judge, Organizational Behavior",
+    "NCERT, Business Studies, Class XII",
+    "Davis, K., Human Behavior at Work",
+    "Katz and Kahn (1966), The Social Psychology of Organizations"
+  ],
+  "one_line": "Formal communication flows downward from superiors as instructions and policy, upward from subordinates as reports and feedback, and laterally between peers for coordination; diagonal flows cut across levels and departments.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "down",
+      "prompt": "What flows in downward communication?",
+      "answer": "Orders, instructions, policies, goals, procedures and performance feedback.",
+      "section_key": "three"
+    },
+    {
+      "key": "up",
+      "prompt": "What flows in upward communication?",
+      "answer": "Reports, suggestions, grievances, complaints and feedback on progress.",
+      "section_key": "three"
+    },
+    {
+      "key": "lateral",
+      "prompt": "What is lateral (horizontal) communication?",
+      "answer": "Communication between people at the same level, in the same or different departments.",
+      "section_key": "three"
+    },
+    {
+      "key": "diagonal",
+      "prompt": "What is diagonal (crosswise) communication?",
+      "answer": "Communication between people at different levels in different departments.",
+      "section_key": "three"
+    },
+    {
+      "key": "filter",
+      "prompt": "What is filtering?",
+      "answer": "A sender's deliberate manipulation of information so that the receiver sees it more favourably; common in upward communication.",
+      "section_key": "problems"
+    },
+    {
+      "key": "grapevine",
+      "prompt": "What is the grapevine?",
+      "answer": "The informal communication network, which flows in all directions.",
+      "section_key": "informal"
+    },
+    {
+      "key": "gangplank",
+      "prompt": "Which Fayol concept permits direct lateral contact?",
+      "answer": "The gang plank.",
+      "section_key": "three"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "The directions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Direction",
+            "From → to",
+            "Purpose",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Downward",
+              "Higher level → lower level",
+              "Direct and inform: assign goals, give job instructions, explain policies, point out problems, give feedback",
+              "Circulars, orders, manuals, staff meetings, appraisal feedback"
+            ],
+            [
+              "Upward",
+              "Lower level → higher level",
+              "Report and respond: progress, problems, suggestions, feelings",
+              "Reports, suggestion schemes, grievance procedures, employee surveys, open-door meetings"
+            ],
+            [
+              "Lateral (horizontal)",
+              "Same level, same or different department",
+              "Coordinate and solve problems; save time",
+              "Inter-departmental meetings, cross-functional teams, a production manager calling the sales manager"
+            ],
+            [
+              "Diagonal (crosswise)",
+              "Different levels, different departments",
+              "Speed; access to expertise",
+              "An accounts officer asking a regional sales manager for figures"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Katz and Kahn** list five kinds of downward message: job instructions, job rationale, procedures and practices, feedback on performance, and indoctrination of goals. Fayol's **gang plank** legitimises direct lateral contact in urgent matters, with superiors kept informed."
+        }
+      ]
+    },
+    {
+      "key": "problems",
+      "title": "Problems in each direction",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Direction",
+            "Typical problems",
+            "Remedies"
+          ],
+          "rows": [
+            [
+              "Downward",
+              "Distortion and loss of content as messages pass through levels; delay; one-way nature; overload; managers do not explain 'why'",
+              "Fewer levels; explain reasons; use several media; ask for feedback"
+            ],
+            [
+              "Upward",
+              "**Filtering** of bad news; fear of the superior; status barriers; long chain; superiors do not listen",
+              "Open-door policy, skip-level meetings, anonymous surveys, suggestion boxes, a non-punitive climate"
+            ],
+            [
+              "Lateral",
+              "Departmental rivalry; specialists' jargon; by-passing the superior",
+              "Common goals, joint committees, liaison roles"
+            ],
+            [
+              "Diagonal",
+              "Breaks the chain of command; superiors feel by-passed",
+              "Keep superiors informed; clear rules on what may be shared"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank's head office issues a circular on a new loan product. At regional level it is summarised; at branch level the manager mentions it in passing. Tellers hear only that 'a new loan has come'. Meanwhile branch staff notice that the product's documentation requirement is impractical, but the monthly report to head office says 'implementation satisfactory'. Identify the communication failures.",
+          "steps": [
+            "Downward: content was lost at each level (serial distortion), and the 'why' was never explained.",
+            "Upward: staff feedback was filtered; the report told head office what it wanted to hear.",
+            "Lateral: branches facing the same problem did not share it.",
+            "Remedy: direct briefing by video for all staff, a feedback form to head office, a forum for branch managers."
+          ],
+          "answer": "Messages thinned out going down and were sweetened going up; neither end knew what the other knew."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Downward",
+            "Upward"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Directive, authoritative",
+              "Informative, participative"
+            ],
+            [
+              "Speed",
+              "Fast",
+              "Slow"
+            ],
+            [
+              "Frequency",
+              "High",
+              "Lower; needs encouragement"
+            ],
+            [
+              "Purpose",
+              "Get work done",
+              "Give feedback, suggestions, grievances"
+            ],
+            [
+              "Main risk",
+              "Distortion and overload",
+              "Filtering and suppression"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vertical communication",
+            "definition": "Flows up or down the chain of command."
+          },
+          "b": {
+            "term": "Horizontal communication",
+            "definition": "Flows across, between peers."
+          },
+          "difference": "Along the hierarchy versus across it.",
+          "test": "A report to the boss is vertical; a call to a colleague in another department is horizontal.",
+          "common_error": "Calling diagonal communication horizontal."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lateral communication",
+            "definition": "Between people of the same rank."
+          },
+          "b": {
+            "term": "Diagonal communication",
+            "definition": "Between people of different ranks in different departments."
+          },
+          "difference": "Same level or different level.",
+          "test": "Two branch managers: lateral. A clerk and another department's manager: diagonal.",
+          "common_error": "Treating any cross-department contact as lateral."
+        }
+      ]
+    },
+    {
+      "key": "informal",
+      "title": "Formal networks and the grapevine",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Formal network",
+            "Pattern",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Chain",
+              "Along the line of command",
+              "Accurate; moderate speed; low satisfaction"
+            ],
+            [
+              "Wheel",
+              "All through a central person",
+              "Fast and accurate for simple tasks; leader emerges; low member satisfaction"
+            ],
+            [
+              "Circle",
+              "Each with two neighbours",
+              "Slow; higher satisfaction"
+            ],
+            [
+              "All-channel (free flow)",
+              "Everyone with everyone",
+              "Fast; highest member satisfaction; no leader"
+            ],
+            [
+              "Inverted V",
+              "With immediate superior and his superior",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Grapevine pattern (Keith Davis)",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Single strand",
+              "A tells B, B tells C, in a line"
+            ],
+            [
+              "Gossip",
+              "One person tells everyone"
+            ],
+            [
+              "Probability",
+              "Each tells others at random"
+            ],
+            [
+              "Cluster",
+              "Each tells a few selected others: the most common pattern"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Grapevine",
+              "text": "Informal, fast, flows in all directions, not controlled by management, often largely accurate but prone to rumour."
+            },
+            {
+              "label": "Use",
+              "text": "Managers should supply accurate information early and listen to the grapevine as a gauge of feeling."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which direction is most neglected?",
+              "a": "Upward. Organisations invest heavily in telling employees things and little in hearing from them, and subordinates naturally hold back bad news. Upward channels need deliberate design and a climate of trust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Orders and instructions flow in downward communication."
+            },
+            {
+              "angle": "Suggestions and grievances flow in upward communication."
+            },
+            {
+              "angle": "Communication between two departmental heads is lateral (horizontal)."
+            },
+            {
+              "angle": "Communication between persons at different levels in different departments is diagonal."
+            },
+            {
+              "angle": "The cluster pattern is the most common grapevine network."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

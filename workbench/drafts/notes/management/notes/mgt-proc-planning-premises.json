@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-planning-premises",
+  "title": "Planning premises",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "c1eb7815-50ba-46e1-ac59-75fa6cd35b98",
+    "microtopic_name": "Planning premises"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "L.M. Prasad, Principles and Practice of Management",
+    "NCERT, Business Studies, Class XII, Part I"
+  ],
+  "one_line": "Planning premises are the assumptions about the future environment on which plans are based; they are classified as internal or external, tangible or intangible, and controllable, semi-controllable or uncontrollable.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define planning premises.",
+      "answer": "The anticipated environment in which plans are expected to operate: assumptions and forecasts about the future.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "internal",
+      "prompt": "Give two internal premises.",
+      "answer": "Sales forecasts, capital investment policy, skills of the workforce, management philosophy.",
+      "section_key": "types"
+    },
+    {
+      "key": "external",
+      "prompt": "Give two external premises.",
+      "answer": "Government policy, economic conditions, technology, population trends, competition.",
+      "section_key": "types"
+    },
+    {
+      "key": "uncontrollable",
+      "prompt": "Give two uncontrollable premises.",
+      "answer": "Natural calamities, war, new inventions, changes in tax law.",
+      "section_key": "types"
+    },
+    {
+      "key": "semi",
+      "prompt": "Give two semi-controllable premises.",
+      "answer": "The firm's market share, labour turnover, pricing policy.",
+      "section_key": "types"
+    },
+    {
+      "key": "forecast",
+      "prompt": "How are premises related to forecasting?",
+      "answer": "Forecasting is the technique used to develop premises; forecasts become the premises of plans.",
+      "section_key": "forecast"
+    },
+    {
+      "key": "consistent",
+      "prompt": "Why must premises be consistent across managers?",
+      "answer": "Plans built on different assumptions will not fit together.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Planning premises** are '**the anticipated environment in which plans are expected to operate**. They include assumptions or forecasts of the future and known conditions that will affect the operation of plans' (Koontz and O'Donnell). Planning is about the future, and the future is uncertain; a manager must therefore **assume** certain conditions. These assumptions are the premises, or the **base** on which plans are built."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Second step of planning",
+              "text": "Developed after objectives are set and before alternatives are identified."
+            },
+            {
+              "label": "Must be agreed",
+              "text": "All managers should plan on the **same premises**; if sales plans for 8% growth and production for 3%, the plans will clash. This is the **principle of planning premises**."
+            },
+            {
+              "label": "Not all factors",
+              "text": "Only those critical or strategic to the plan are premised."
+            },
+            {
+              "label": "Subject to revision",
+              "text": "When a premise proves wrong, the plan is revised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Type",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Location",
+              "Internal",
+              "Exist within the enterprise",
+              "Sales forecast, capital resources, plant capacity, skills, policies, management's values"
+            ],
+            [
+              "Location",
+              "External",
+              "Arise in the outside environment",
+              "Economic growth, inflation, government policy, technology, demographics, competitors' moves"
+            ],
+            [
+              "Measurability",
+              "Tangible",
+              "Can be expressed in numbers",
+              "Units of output, rupees of capital, labour hours, population"
+            ],
+            [
+              "Measurability",
+              "Intangible",
+              "Cannot be quantified",
+              "Company reputation, employee morale, public relations, political stability"
+            ],
+            [
+              "Control",
+              "Controllable",
+              "Entirely within management's decision",
+              "Policies, programmes, rules, expansion plans"
+            ],
+            [
+              "Control",
+              "Semi-controllable",
+              "Partly influenced by management",
+              "Market share, labour turnover, labour efficiency, pricing"
+            ],
+            [
+              "Control",
+              "Uncontrollable",
+              "Outside management's influence",
+              "War, natural calamities, new inventions, population growth, tax changes, business cycles"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "External premises",
+            "Content"
+          ],
+          "rows": [
+            [
+              "General environment",
+              "Political, economic, social, technological, legal and ecological conditions"
+            ],
+            [
+              "Product market",
+              "Demand, prices, competition"
+            ],
+            [
+              "Factor market",
+              "Availability and cost of land, labour, capital and materials"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "forecast",
+      "title": "Forecasting and premising",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Forecasting** is the systematic attempt to estimate future conditions. **Forecasts are the raw material of premises**: a forecast that GDP will grow 7% becomes a premise of the sales plan. Some forecasts are themselves the **result** of plans: a sales forecast depends on the firm's planned advertising and prices."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Trend extrapolation, time series",
+              "Projecting past patterns"
+            ],
+            [
+              "Regression and econometric models",
+              "Linking demand to income, prices"
+            ],
+            [
+              "Delphi technique",
+              "Structured consensus of experts"
+            ],
+            [
+              "Scenario planning",
+              "Alternative pictures of the future"
+            ],
+            [
+              "Market surveys, sales force opinion",
+              "Demand for new products"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cement company is planning a new plant. List its key premises and classify each.",
+          "steps": [
+            "Demand for cement will grow 8% a year in the region: external, tangible, uncontrollable.",
+            "Government will keep its infrastructure spending: external, uncontrollable.",
+            "Coal and power costs will rise 5% a year: external, tangible, uncontrollable.",
+            "The company can raise ₹800 crore of debt: internal, tangible, largely controllable.",
+            "It will hold a 15% regional market share: semi-controllable.",
+            "Its reputation with dealers will stay strong: internal, intangible."
+          ],
+          "answer": "Six premises of different kinds. If the demand premise fails, capacity and financing plans must be reworked, which is why critical premises are monitored."
+        }
+      ]
+    },
+    {
+      "key": "dealing",
+      "title": "Dealing with uncertain premises",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Alternative premises",
+              "text": "Prepare contingency plans for different sets of assumptions: 'if the monsoon fails...'."
+            },
+            {
+              "label": "Flexibility",
+              "text": "Build plans that can be changed at reasonable cost."
+            },
+            {
+              "label": "Monitoring",
+              "text": "Track critical premises and revise when they change: the principle of navigational change."
+            },
+            {
+              "label": "Communication",
+              "text": "Circulate the agreed premises to all planners, often in a planning or budget manual."
+            },
+            {
+              "label": "Selection",
+              "text": "Too many premises make planning unwieldy; choose the strategic ones."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Planning premise",
+            "definition": "An assumption about future conditions; the basis for a plan."
+          },
+          "b": {
+            "term": "Objective",
+            "definition": "The end the plan aims to achieve."
+          },
+          "difference": "Premises describe the expected setting; objectives describe the desired result.",
+          "test": "'Inflation will be 5%' is a premise; 'raise sales by 10%' is an objective.",
+          "common_error": "Listing a target as a premise."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Controllable premise",
+            "definition": "Set by management's own decisions."
+          },
+          "b": {
+            "term": "Uncontrollable premise",
+            "definition": "Imposed by the environment."
+          },
+          "difference": "Whether management can influence it.",
+          "test": "Advertising budget: controllable. Tax rate: uncontrollable.",
+          "common_error": "Treating market share as fully controllable."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are premises the same as forecasts?",
+              "a": "Closely related but not identical. A forecast is an estimate of a future condition. A premise is an assumption adopted for planning, which may be a forecast, a known fact or a policy already decided."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Planning premises are assumptions about the future."
+            },
+            {
+              "angle": "Developing premises is the second step in planning."
+            },
+            {
+              "angle": "Government policy is an external premise."
+            },
+            {
+              "angle": "Employee morale is an intangible premise."
+            },
+            {
+              "angle": "Natural calamities are uncontrollable premises."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

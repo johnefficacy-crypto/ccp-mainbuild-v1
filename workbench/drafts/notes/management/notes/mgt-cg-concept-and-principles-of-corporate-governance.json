@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-cg-concept-and-principles-of-corporate-governance",
+  "title": "Concept and principles of corporate governance",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Corporate Governance",
+    "topic_id": "deb91064-0165-4aed-82e7-5fbe1bcf98b5",
+    "microtopic_id": "cd4fb6ad-ad93-464a-a936-40a8e9427b07",
+    "microtopic_name": "Concept and principles of corporate governance"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Committee on the Financial Aspects of Corporate Governance (Cadbury Report, 1992)",
+    "G20/OECD Principles of Corporate Governance (2023)",
+    "Companies Act, 2013",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "RBI, Corporate Governance in Banks: Appointment of Directors and Constitution of Committees of the Board (circular of 26 April 2021)"
+  ],
+  "one_line": "Corporate governance is the system by which companies are directed and controlled, balancing the interests of shareholders, management and other stakeholders through accountability, transparency, fairness and responsibility.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cadbury",
+      "prompt": "Give the Cadbury definition of corporate governance.",
+      "answer": "The system by which companies are directed and controlled.",
+      "section_key": "concept"
+    },
+    {
+      "key": "pillars",
+      "prompt": "Name the four pillars of corporate governance.",
+      "answer": "Accountability, transparency, fairness and responsibility.",
+      "section_key": "principles"
+    },
+    {
+      "key": "agency",
+      "prompt": "Which problem does corporate governance address?",
+      "answer": "The agency problem arising from separation of ownership and management.",
+      "section_key": "concept"
+    },
+    {
+      "key": "oecd",
+      "prompt": "How many principles do the G20/OECD Principles (2023) have?",
+      "answer": "Six.",
+      "section_key": "principles"
+    },
+    {
+      "key": "birla",
+      "prompt": "Which committee led to Clause 49 of the Listing Agreement?",
+      "answer": "The Kumar Mangalam Birla Committee (1999).",
+      "section_key": "india"
+    },
+    {
+      "key": "lodr",
+      "prompt": "Which regulations govern listed companies' governance today?",
+      "answer": "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
+      "section_key": "india"
+    },
+    {
+      "key": "id",
+      "prompt": "What proportion of independent directors does the Companies Act require for a listed public company?",
+      "answer": "At least one-third of the total number of directors.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Cadbury Committee** (UK, 1992): 'Corporate governance is the **system by which companies are directed and controlled**. Boards of directors are responsible for the governance of their companies. The shareholders' role in governance is to appoint the directors and the auditors and to satisfy themselves that an appropriate governance structure is in place.' The **OECD** describes it as 'a set of **relationships between a company's management, its board, its shareholders and other stakeholders**', providing the structure through which objectives are set, attained and monitored."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it arises",
+              "text": "In a company, **ownership is separated from control**. Managers (agents) may pursue their own interests at the expense of shareholders (principals): the **agency problem** (Berle and Means; Jensen and Meckling)."
+            },
+            {
+              "label": "In India",
+              "text": "The typical conflict is also between **controlling (promoter) shareholders and minority shareholders**."
+            },
+            {
+              "label": "Aim",
+              "text": "To ensure the company is run **in the interest of its shareholders and other stakeholders**, lawfully and ethically, so as to create long-term value and trust."
+            },
+            {
+              "label": "Triggers",
+              "text": "Failures such as Maxwell and BCCI (UK), Enron and WorldCom (US), Satyam (India, 2009), and later IL&FS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pillar",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Accountability",
+              "Management is answerable to the board, and the board to shareholders; clear roles"
+            ],
+            [
+              "Transparency (disclosure)",
+              "Timely, accurate disclosure of financial position, performance, ownership and governance"
+            ],
+            [
+              "Fairness",
+              "Equitable treatment of all shareholders, including minority and foreign shareholders"
+            ],
+            [
+              "Responsibility",
+              "Compliance with law; recognition of stakeholders' interests and of society"
+            ],
+            [
+              "Independence",
+              "Independent directors, auditors and committees free from undue influence"
+            ],
+            [
+              "Integrity and ethics",
+              "Honest conduct; codes of conduct; vigil mechanism"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "G20/OECD Principles (2023)",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "I",
+              "Ensuring the basis for an effective corporate governance framework"
+            ],
+            [
+              "II",
+              "The rights and equitable treatment of shareholders and key ownership functions"
+            ],
+            [
+              "III",
+              "Institutional investors, stock markets and other intermediaries"
+            ],
+            [
+              "IV",
+              "Disclosure and transparency"
+            ],
+            [
+              "V",
+              "The responsibilities of the board"
+            ],
+            [
+              "VI",
+              "Sustainability and resilience"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The OECD Principles were first issued in **1999**, revised in 2004 and 2015, and again in **2023**, when a chapter on **sustainability and resilience** was added."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Development in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Milestone"
+          ],
+          "rows": [
+            [
+              "1998",
+              "CII's Desirable Corporate Governance: A Code (voluntary)"
+            ],
+            [
+              "1999–2000",
+              "**Kumar Mangalam Birla Committee** (SEBI); **Clause 49** of the Listing Agreement"
+            ],
+            [
+              "2002",
+              "Naresh Chandra Committee on auditor independence"
+            ],
+            [
+              "2003",
+              "N.R. Narayana Murthy Committee (SEBI): revised Clause 49"
+            ],
+            [
+              "2005",
+              "J.J. Irani Committee on company law"
+            ],
+            [
+              "2009",
+              "Satyam fraud; voluntary guidelines by the Ministry of Corporate Affairs"
+            ],
+            [
+              "2013",
+              "**Companies Act, 2013**: independent directors, woman director, audit and nomination committees, CSR, auditor rotation, class action"
+            ],
+            [
+              "2015",
+              "**SEBI (LODR) Regulations, 2015** replace the Listing Agreement"
+            ],
+            [
+              "2017",
+              "**Uday Kotak Committee**: stronger board independence and disclosures"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mechanism",
+            "Requirement (broadly)"
+          ],
+          "rows": [
+            [
+              "Independent directors",
+              "Companies Act: at least one-third of the board of a listed public company. LODR: one-third where the chairperson is a non-executive non-promoter; one-half otherwise"
+            ],
+            [
+              "Woman director",
+              "At least one; top listed entities need an independent woman director"
+            ],
+            [
+              "Audit committee",
+              "Minimum three directors; two-thirds independent under LODR"
+            ],
+            [
+              "Nomination and remuneration committee; stakeholders relationship committee; risk management committee",
+              "Mandatory for specified companies"
+            ],
+            [
+              "Related party transactions",
+              "Audit committee approval; shareholder approval for material ones"
+            ],
+            [
+              "Vigil mechanism",
+              "Whistle-blower policy"
+            ],
+            [
+              "Disclosures",
+              "Corporate governance report; quarterly compliance report"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "Governance in banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Banks are **highly leveraged** and hold **public deposits**, so their governance also protects **depositors and financial stability**. The **Basel Committee's** Corporate Governance Principles for Banks (2015) and **RBI's** directions apply. RBI's **April 2021** circular for private sector and other banks requires, among other things, a **board chaired by an independent director**, an audit committee of only non-executive directors, a risk management committee with a majority of non-executive directors, and limits on the **tenure of the managing director and whole-time directors** (15 years; 12 years for a promoter or major shareholder)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A listed company's chairman, who is also the promoter and managing director, proposes a large loan to a firm owned by his family. The audit committee has three members, two of them executives reporting to him. Which governance principles are at risk and what safeguards apply?",
+          "steps": [
+            "Fairness: minority shareholders may be harmed by a related party transaction.",
+            "Accountability and independence: concentration of power; an audit committee that is not independent.",
+            "Safeguards: audit committee with two-thirds independent directors must approve; material related party transactions need shareholders' approval with related parties not voting to approve; disclosure in the annual report; separation of chairperson and MD roles is encouraged."
+          ],
+          "answer": "The structure fails on independence. Proper committee composition, approval rules and disclosure are the safeguards."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Related ideas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory or model",
+            "Idea"
+          ],
+          "rows": [
+            [
+              "Agency theory",
+              "Align managers with shareholders through monitoring and incentives"
+            ],
+            [
+              "Stewardship theory",
+              "Managers are trustworthy stewards"
+            ],
+            [
+              "Stakeholder theory (Freeman)",
+              "The company owes duties to all stakeholders"
+            ],
+            [
+              "Anglo-American model",
+              "Unitary board; shareholder focus"
+            ],
+            [
+              "German model",
+              "Two-tier board with employee representation"
+            ],
+            [
+              "Japanese model",
+              "Banks and business groups (keiretsu) central"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Corporate governance",
+            "definition": "How the board directs and controls the company and answers for it."
+          },
+          "b": {
+            "term": "Corporate management",
+            "definition": "How executives run day-to-day operations."
+          },
+          "difference": "Direction and oversight versus execution.",
+          "test": "The board governs; the managing director manages.",
+          "common_error": "Treating governance as compliance paperwork only."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is corporate governance only for listed companies?",
+              "a": "The detailed SEBI requirements apply to listed entities, but the Companies Act applies governance provisions to other companies by size, and RBI and other regulators apply their own to banks, NBFCs and insurers. The principles hold for any organisation that uses other people's money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'The system by which companies are directed and controlled': Cadbury Committee."
+            },
+            {
+              "angle": "Pillars: accountability, transparency, fairness, responsibility."
+            },
+            {
+              "angle": "Clause 49 followed the Kumar Mangalam Birla Committee."
+            },
+            {
+              "angle": "The Uday Kotak Committee (2017) dealt with corporate governance."
+            },
+            {
+              "angle": "Corporate governance addresses the agency problem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

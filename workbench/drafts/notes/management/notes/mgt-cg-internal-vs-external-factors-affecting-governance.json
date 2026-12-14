@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-cg-internal-vs-external-factors-affecting-governance",
+  "title": "Internal vs external factors affecting governance",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Corporate Governance",
+    "topic_id": "deb91064-0165-4aed-82e7-5fbe1bcf98b5",
+    "microtopic_id": "0e5b478f-5048-4be2-a4da-997415ef0843",
+    "microtopic_name": "Internal vs external factors affecting governance"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Denis and McConnell (2003), 'International Corporate Governance', Journal of Financial and Quantitative Analysis",
+    "G20/OECD Principles of Corporate Governance (2023)",
+    "Companies Act, 2013",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "Basel Committee on Banking Supervision (2015), Corporate Governance Principles for Banks"
+  ],
+  "one_line": "Governance is shaped by internal mechanisms within the company, such as the board, ownership, management incentives and internal controls, and by external mechanisms such as law, regulators, markets, auditors, lenders and the media.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "internal",
+      "prompt": "Name four internal governance mechanisms.",
+      "answer": "Board of directors and its committees, ownership structure, executive compensation, internal audit and controls, codes of conduct.",
+      "section_key": "internal"
+    },
+    {
+      "key": "external",
+      "prompt": "Name four external governance mechanisms.",
+      "answer": "Legal and regulatory framework, market for corporate control, statutory auditors, capital and product markets, creditors, rating agencies, media.",
+      "section_key": "external"
+    },
+    {
+      "key": "control",
+      "prompt": "What is the market for corporate control?",
+      "answer": "The threat of takeover, which disciplines under-performing management.",
+      "section_key": "external"
+    },
+    {
+      "key": "board",
+      "prompt": "Which is the primary internal mechanism?",
+      "answer": "The board of directors.",
+      "section_key": "internal"
+    },
+    {
+      "key": "auditor",
+      "prompt": "Is the statutory auditor an internal or external mechanism?",
+      "answer": "External; the internal auditor and audit committee are internal.",
+      "section_key": "external"
+    },
+    {
+      "key": "india",
+      "prompt": "Which internal factor is especially important in India?",
+      "answer": "Concentrated promoter ownership.",
+      "section_key": "internal"
+    },
+    {
+      "key": "bank",
+      "prompt": "Which external party is specific to bank governance?",
+      "answer": "The prudential regulator and supervisor (RBI), protecting depositors.",
+      "section_key": "banks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "frame",
+      "title": "The framework",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Corporate governance mechanisms are commonly divided into two groups (Denis and McConnell). **Internal mechanisms** operate **within the company** and are largely under the control of its shareholders and board. **External mechanisms** operate **from outside**, through law, markets and third parties. Good governance results from the two working together; each compensates for weaknesses in the other."
+        }
+      ]
+    },
+    {
+      "key": "internal",
+      "title": "Internal factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Internal factor",
+            "How it affects governance"
+          ],
+          "rows": [
+            [
+              "Board of directors",
+              "Composition, independence, diversity, skills; separation of chairperson and chief executive; frequency and quality of meetings"
+            ],
+            [
+              "Board committees",
+              "Audit, nomination and remuneration, risk management, stakeholders relationship committees"
+            ],
+            [
+              "Ownership structure",
+              "Dispersed or concentrated; promoter, institutional, government or foreign holding; pledging of promoter shares"
+            ],
+            [
+              "Management and executive compensation",
+              "Pay linked to long-term performance aligns managers with shareholders; excessive or short-term pay distorts"
+            ],
+            [
+              "Internal control and internal audit",
+              "Reliability of reporting, safeguarding of assets, compliance"
+            ],
+            [
+              "Risk management systems",
+              "Identification and control of risks"
+            ],
+            [
+              "Corporate culture and ethics",
+              "Tone at the top; code of conduct; whistle-blower mechanism"
+            ],
+            [
+              "Charter documents and shareholder rights",
+              "Articles, voting rights, general meetings"
+            ],
+            [
+              "Disclosure policy",
+              "Voluntary transparency beyond the legal minimum"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In India, **concentrated promoter ownership** is the dominant internal factor: it reduces the manager–owner conflict but creates risk for **minority shareholders** through related party transactions and tunnelling."
+        }
+      ]
+    },
+    {
+      "key": "external",
+      "title": "External factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "External factor",
+            "How it affects governance"
+          ],
+          "rows": [
+            [
+              "Legal and regulatory framework",
+              "Companies Act, SEBI regulations, sectoral regulators; enforcement and courts"
+            ],
+            [
+              "Market for corporate control",
+              "Threat of hostile takeover disciplines poor management"
+            ],
+            [
+              "Capital markets",
+              "Share price, analysts and the cost of capital reward or punish governance"
+            ],
+            [
+              "Institutional investors and proxy advisers",
+              "Monitoring, voting and engagement; stewardship codes; shareholder activism"
+            ],
+            [
+              "Statutory auditors",
+              "Independent assurance on financial statements; rotation of auditors"
+            ],
+            [
+              "Creditors and lenders",
+              "Loan covenants, monitoring, nominee directors"
+            ],
+            [
+              "Credit rating agencies",
+              "Independent opinion on creditworthiness"
+            ],
+            [
+              "Product market competition",
+              "Inefficient firms lose business"
+            ],
+            [
+              "Managerial labour market",
+              "Reputation affects executives' careers"
+            ],
+            [
+              "Stock exchanges",
+              "Listing requirements"
+            ],
+            [
+              "Media, civil society and whistle-blowers",
+              "Public exposure of misconduct"
+            ],
+            [
+              "Economic, political and cultural environment",
+              "Rule of law, corruption levels, business norms"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison and interaction",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Internal factors",
+            "External factors"
+          ],
+          "rows": [
+            [
+              "Location",
+              "Inside the company",
+              "Outside the company"
+            ],
+            [
+              "Control",
+              "Largely set by shareholders and board",
+              "Set by legislators, regulators and markets"
+            ],
+            [
+              "Main actor",
+              "Board of directors",
+              "Regulators and markets"
+            ],
+            [
+              "Nature",
+              "Proactive, continuous oversight",
+              "Rules, discipline and correction after failure"
+            ],
+            [
+              "Examples",
+              "Independent directors, audit committee, internal audit, incentive pay",
+              "Takeover threat, statutory audit, SEBI, rating agencies"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify as internal or external: (a) a nomination and remuneration committee; (b) an activist fund voting against a director's reappointment; (c) a whistle-blower policy; (d) a credit rating downgrade; (e) rotation of the statutory auditor under the Companies Act; (f) promoters pledging 80% of their shares.",
+          "steps": [
+            "(a) Internal: board committee.",
+            "(b) External: institutional investor activism.",
+            "(c) Internal: ethics and control system.",
+            "(d) External: rating agency.",
+            "(e) External: legal requirement concerning the external auditor.",
+            "(f) Internal: ownership structure, a risk factor."
+          ],
+          "answer": "Internal: (a), (c), (f). External: (b), (d), (e)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internal audit",
+            "definition": "An internal mechanism: reports to the audit committee on controls and risks."
+          },
+          "b": {
+            "term": "Statutory audit",
+            "definition": "An external mechanism: an independent firm reports to shareholders on the financial statements."
+          },
+          "difference": "Inside the company versus independent outsider.",
+          "test": "The audit committee links the two.",
+          "common_error": "Listing the statutory auditor as an internal mechanism."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Substitutes and complements",
+              "text": "Where takeovers are rare and law enforcement weak, internal mechanisms and concentrated ownership carry more weight; strong external discipline allows more dispersed ownership."
+            },
+            {
+              "label": "Failure pattern",
+              "text": "Major scandals usually show both failing: a captive board (internal) and auditors or regulators who missed the signs (external)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "In banks and regulated entities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Additional factor",
+            "Type",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Prudential regulator and supervisor (RBI)",
+              "External",
+              "Licensing, 'fit and proper' criteria for directors, capital and exposure norms, inspection, power to remove management"
+            ],
+            [
+              "Depositors and deposit insurance",
+              "External",
+              "Depositors have little incentive to monitor, so the regulator acts for them"
+            ],
+            [
+              "Government as owner (public sector banks)",
+              "Internal (ownership)",
+              "Appointment of boards and chief executives"
+            ],
+            [
+              "Risk management and compliance functions; chief risk officer",
+              "Internal",
+              "Independent second line of defence"
+            ],
+            [
+              "Three lines of defence",
+              "Internal",
+              "Business units, risk and compliance, internal audit"
+            ],
+            [
+              "Market discipline (Basel Pillar 3 disclosures)",
+              "External",
+              "Investors and counterparties react to disclosed risk"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because banks are **leveraged, opaque and systemically important**, external regulation plays a much larger part in their governance than in non-financial companies."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which matter more, internal or external factors?",
+              "a": "Neither alone. External rules set the minimum and punish failure; internal mechanisms decide how the company actually behaves day to day. A strong board in a weak legal system, or strict law over a captive board, both leave gaps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The board of directors is an internal governance mechanism."
+            },
+            {
+              "angle": "The market for corporate control is an external mechanism."
+            },
+            {
+              "angle": "Statutory auditors and regulators are external factors."
+            },
+            {
+              "angle": "Ownership structure and executive compensation are internal factors."
+            },
+            {
+              "angle": "Institutional investor activism is an external governance force."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-controlling-and-supervision-day-to-day",
+  "title": "Controlling and supervision of day-to-day activities",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "87d209e9-dc7e-4bda-ab68-45774ff65364",
+    "microtopic_name": "Controlling and supervision of day-to-day activities"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management",
+    "Robbins and Coulter, Management"
+  ],
+  "one_line": "Controlling compares actual performance with standards and corrects deviations; supervision is the direct, on-the-spot overseeing of workers, which is how first-line managers keep daily operations on track.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define controlling.",
+      "answer": "Measuring and correcting performance to make sure that enterprise objectives and plans are being accomplished.",
+      "section_key": "control"
+    },
+    {
+      "key": "steps",
+      "prompt": "List the steps in the control process.",
+      "answer": "Setting standards, measuring actual performance, comparing with standards, analysing deviations and taking corrective action.",
+      "section_key": "control"
+    },
+    {
+      "key": "exception",
+      "prompt": "What is management by exception?",
+      "answer": "Managers attend only to significant deviations beyond permissible limits.",
+      "section_key": "control"
+    },
+    {
+      "key": "critical",
+      "prompt": "What is critical point control?",
+      "answer": "Focusing control on key result areas that are critical to success.",
+      "section_key": "control"
+    },
+    {
+      "key": "supervision",
+      "prompt": "Define supervision.",
+      "answer": "Direct overseeing of subordinates at work to ensure they work according to plans and instructions.",
+      "section_key": "supervision"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the three types of control by timing.",
+      "answer": "Feedforward (preventive), concurrent and feedback control.",
+      "section_key": "types"
+    },
+    {
+      "key": "link",
+      "prompt": "Who is the link between management and workers?",
+      "answer": "The supervisor.",
+      "section_key": "supervision"
+    }
+  ],
+  "sections": [
+    {
+      "key": "control",
+      "title": "The control process",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Controlling** is 'the measurement and correction of performance in order to make sure that enterprise objectives and the plans devised to attain them are being accomplished' (Koontz and O'Donnell). It is **goal-oriented, pervasive, continuous**, both **backward-looking** (it evaluates the past) and **forward-looking** (it improves the future)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Content"
+          ],
+          "rows": [
+            [
+              "1. Setting performance standards",
+              "Quantitative (units, cost, time) or qualitative (morale, goodwill); attainable and flexible"
+            ],
+            [
+              "2. Measurement of actual performance",
+              "Observation, sampling, reports, ratios; in the same units as the standard"
+            ],
+            [
+              "3. Comparing actual with standards",
+              "Reveals the deviation"
+            ],
+            [
+              "4. Analysing deviations",
+              "**Critical point control**: focus on key result areas. **Management by exception**: act only on significant deviations"
+            ],
+            [
+              "5. Taking corrective action",
+              "Remove the cause; revise the standard if it was unrealistic"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard output on a line is 500 units a day with a tolerance of ±2%. Reported output for five days is 495, 503, 470, 498 and 460. Apply management by exception.",
+          "steps": [
+            "Acceptable range = 490 to 510.",
+            "Days 1, 2 and 4 are within range: no action.",
+            "Days 3 (470) and 5 (460) are outside: investigate.",
+            "Possible causes: machine breakdown, absenteeism, defective material; act on the cause found."
+          ],
+          "answer": "Only two of five days need the manager's attention; the supervisor handles the rest."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of control",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "When",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Feedforward (preliminary, preventive)",
+              "Before the activity",
+              "Inspection of raw material, selection tests, budgets, preventive maintenance"
+            ],
+            [
+              "Concurrent (steering, real-time)",
+              "During the activity",
+              "Direct supervision, statistical process control, dashboards"
+            ],
+            [
+              "Feedback (post-action)",
+              "After the activity",
+              "Financial statements, variance reports, performance appraisal, audits"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Technique",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Personal observation",
+              "Oldest method; first-hand information"
+            ],
+            [
+              "Budgetary control",
+              "Performance against budgets"
+            ],
+            [
+              "Break-even analysis, ratio analysis, ROI",
+              "Financial control"
+            ],
+            [
+              "PERT and CPM",
+              "Control of project time and cost"
+            ],
+            [
+              "Management audit, MIS, balanced scorecard",
+              "Overall control"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "supervision",
+      "title": "Supervision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Supervision** ('super' = over, 'vision' = seeing) is **overseeing people at work** and instructing and guiding them. It is an element of **directing** and also the main means of **concurrent control**. The **supervisor** (foreman, section officer) is the **first-line manager**, in direct contact with operatives."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Role of the supervisor",
+            "What it involves"
+          ],
+          "rows": [
+            [
+              "Link between management and workers",
+              "Conveys management's plans downward and workers' problems upward"
+            ],
+            [
+              "Guide and trainer",
+              "Gives on-the-job instruction; corrects methods"
+            ],
+            [
+              "Planner of daily work",
+              "Schedules jobs, allots work, arranges materials and tools"
+            ],
+            [
+              "Controller of performance",
+              "Checks output, quality, attendance and safety against targets"
+            ],
+            [
+              "Motivator and leader",
+              "Maintains discipline and morale; handles grievances first"
+            ],
+            [
+              "Reporter",
+              "Gives feedback to middle management"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Close supervision",
+              "text": "Suited to new or unskilled workers and routine, risky tasks."
+            },
+            {
+              "label": "General supervision",
+              "text": "Suited to skilled, experienced workers; preferred for morale."
+            },
+            {
+              "label": "Span of supervision",
+              "text": "Too many subordinates dilute attention; too few is costly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "daily",
+      "title": "Day-to-day control in practice",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Daily activity",
+            "Control point",
+            "Supervisor's action"
+          ],
+          "rows": [
+            [
+              "Output",
+              "Units per shift against schedule",
+              "Reassign workers; clear bottlenecks"
+            ],
+            [
+              "Quality",
+              "Rejections per batch",
+              "Stop the line; retrain; reset machine"
+            ],
+            [
+              "Attendance and time",
+              "Absentees; idle time",
+              "Rearrange work; report patterns"
+            ],
+            [
+              "Materials",
+              "Wastage against norm",
+              "Check handling; report defective lots"
+            ],
+            [
+              "Safety",
+              "Unsafe acts and conditions",
+              "Correct on the spot"
+            ],
+            [
+              "Cash and documents (in a bank or office)",
+              "Daily balancing; maker-checker",
+              "Verify; escalate exceptions"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Controlling",
+            "definition": "A function of all managers: standards, measurement, correction."
+          },
+          "b": {
+            "term": "Supervision",
+            "definition": "Face-to-face overseeing by first-line managers; an element of directing that also achieves control."
+          },
+          "difference": "Control is the wider function; supervision is one way of exercising it.",
+          "test": "A monthly variance report is control without supervision.",
+          "common_error": "Equating control with supervision."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Limitation of control",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Difficulty in setting quantitative standards",
+              "Job satisfaction, morale and reputation are hard to measure"
+            ],
+            [
+              "Little control over external factors",
+              "Policy, technology, competition"
+            ],
+            [
+              "Resistance from employees",
+              "Seen as a restriction on freedom"
+            ],
+            [
+              "Costly",
+              "Must be worth more than it costs"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is control a purely negative, fault-finding activity?",
+              "a": "No. Its purpose is to keep performance on course and to improve future plans. Good control gives timely feedback, focuses on causes and recognises good results as well as deviations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The first step in controlling is setting performance standards."
+            },
+            {
+              "angle": "Management by exception: attend only to significant deviations."
+            },
+            {
+              "angle": "Supervision is an element of directing."
+            },
+            {
+              "angle": "The supervisor is the link between management and workers."
+            },
+            {
+              "angle": "Controlling is both backward-looking and forward-looking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

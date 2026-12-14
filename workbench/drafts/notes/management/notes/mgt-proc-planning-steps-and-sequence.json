@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-planning-steps-and-sequence",
+  "title": "Planning: steps and sequence",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "cd2697fb-dd5c-4afd-98a4-3128223a3a9e",
+    "microtopic_name": "Planning — steps and sequence"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "The planning process runs in sequence: set objectives, develop premises, identify alternatives, evaluate them, select one, formulate derivative plans, implement and follow up.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "What is the first step in planning (NCERT sequence)?",
+      "answer": "Setting objectives.",
+      "section_key": "steps"
+    },
+    {
+      "key": "second",
+      "prompt": "What follows setting objectives?",
+      "answer": "Developing planning premises.",
+      "section_key": "steps"
+    },
+    {
+      "key": "koontz-first",
+      "prompt": "What is the first step in Koontz's sequence?",
+      "answer": "Being aware of opportunities.",
+      "section_key": "koontz"
+    },
+    {
+      "key": "derivative",
+      "prompt": "What are derivative plans?",
+      "answer": "Supporting plans for departments, such as plans to buy equipment or hire staff, drawn from the basic plan.",
+      "section_key": "steps"
+    },
+    {
+      "key": "last",
+      "prompt": "What is the last step?",
+      "answer": "Follow-up action: monitoring whether the plan is working (or numberising plans through budgets, in Koontz's list).",
+      "section_key": "steps"
+    },
+    {
+      "key": "select",
+      "prompt": "On what basis is an alternative selected?",
+      "answer": "Feasibility, profitability and least negative consequences; often a combination of alternatives.",
+      "section_key": "steps"
+    },
+    {
+      "key": "premise",
+      "prompt": "What are planning premises?",
+      "answer": "Assumptions about the future conditions in which the plan will operate.",
+      "section_key": "steps"
+    }
+  ],
+  "sections": [
+    {
+      "key": "steps",
+      "title": "The steps in sequence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What is done"
+          ],
+          "rows": [
+            [
+              "1. Setting objectives",
+              "State what the organisation and each department is to achieve; specific and measurable"
+            ],
+            [
+              "2. Developing premises",
+              "Agree the assumptions about the future: demand, prices, policy, competition"
+            ],
+            [
+              "3. Identifying alternative courses of action",
+              "List all the ways of reaching the objective, routine and innovative"
+            ],
+            [
+              "4. Evaluating alternative courses",
+              "Weigh the pros and cons of each against the objective and the premises"
+            ],
+            [
+              "5. Selecting an alternative",
+              "Choose the most feasible, profitable course with the least negative consequences"
+            ],
+            [
+              "6. Formulating derivative plans",
+              "Prepare supporting plans: purchase, recruitment, finance, training"
+            ],
+            [
+              "7. Implementing the plan",
+              "Put it into action: organise, direct and initiate"
+            ],
+            [
+              "8. Follow-up action",
+              "Monitor and check that activities proceed according to schedule"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Indian school and banking examinations follow this sequence. Steps 7 and 8 take planning into the other functions, which is why some texts stop at six."
+        }
+      ]
+    },
+    {
+      "key": "koontz",
+      "title": "Koontz's sequence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Koontz and Weihrich"
+          ],
+          "rows": [
+            [
+              "1",
+              "Being aware of opportunities"
+            ],
+            [
+              "2",
+              "Establishing objectives"
+            ],
+            [
+              "3",
+              "Developing premises"
+            ],
+            [
+              "4",
+              "Determining alternative courses"
+            ],
+            [
+              "5",
+              "Evaluating alternative courses"
+            ],
+            [
+              "6",
+              "Selecting a course"
+            ],
+            [
+              "7",
+              "Formulating derivative plans"
+            ],
+            [
+              "8",
+              "Quantifying plans by budgets (numberising)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Koontz adds **awareness of opportunities** before objectives, as the real starting point, and ends with **budgets**, which turn plans into numbers and become standards for control."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "A worked illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A regional rural bank wants to raise its agricultural lending. Trace the planning steps.",
+          "steps": [
+            "Objective: increase farm credit outstanding by 20% in the year.",
+            "Premises: normal monsoon; repo rate unchanged; state crop-loan scheme continues.",
+            "Alternatives: (a) more Kisan Credit Cards through branches; (b) lending through self-help groups; (c) tie-ups with farmer producer organisations; (d) business correspondents.",
+            "Evaluation: cost per account, risk of default, staff needed, reach.",
+            "Selection: a mix of (a) and (c), as the cheapest with acceptable risk.",
+            "Derivative plans: staff training, a marketing calendar tied to sowing seasons, a branch-wise budget.",
+            "Implementation and follow-up: monthly review of disbursement against branch targets."
+          ],
+          "answer": "The plan moves from one clear objective to supporting plans and a monitoring routine; if the monsoon premise fails, the plan is revised."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Objectives first",
+              "text": "Alternatives cannot be judged without a yardstick."
+            },
+            {
+              "label": "Premises before alternatives",
+              "text": "Options are realistic only under agreed assumptions; all managers must use the same premises."
+            },
+            {
+              "label": "Combination",
+              "text": "The best course is often a blend of two alternatives."
+            },
+            {
+              "label": "Limiting factor",
+              "text": "In choosing among alternatives, concentrate on the factor that most constrains the goal (the principle of the limiting or strategic factor)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "techniques",
+      "title": "Aids to the steps",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Useful techniques"
+          ],
+          "rows": [
+            [
+              "Awareness and objectives",
+              "SWOT analysis, environmental scanning, SMART goal-setting, MBO"
+            ],
+            [
+              "Premises",
+              "Forecasting: trend analysis, Delphi technique, scenario planning"
+            ],
+            [
+              "Alternatives",
+              "Brainstorming, benchmarking"
+            ],
+            [
+              "Evaluation and selection",
+              "Cost-benefit analysis, break-even analysis, decision trees, operations research"
+            ],
+            [
+              "Derivative plans and budgets",
+              "Budgeting, PERT and CPM, Gantt charts"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Principle of planning",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Contribution to objectives",
+              "Every plan must help achieve the enterprise's goals"
+            ],
+            [
+              "Primacy of planning",
+              "It precedes other functions"
+            ],
+            [
+              "Planning premises",
+              "Consistent premises give coordinated plans"
+            ],
+            [
+              "Commitment",
+              "Plan for the period needed to fulfil the commitments made"
+            ],
+            [
+              "Flexibility",
+              "Build in the ability to change direction"
+            ],
+            [
+              "Navigational change",
+              "Check the course periodically and redraw plans"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Basic (master) plan",
+            "definition": "The overall plan for achieving the objective."
+          },
+          "b": {
+            "term": "Derivative plan",
+            "definition": "A supporting plan for a department or activity that follows from it."
+          },
+          "difference": "The second is derived from the first.",
+          "test": "An airline's decision to add routes needs derivative plans for aircraft, crew and fuel.",
+          "common_error": "Skipping derivative plans and going straight to implementation."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which answer is right when one question says the first step is 'setting objectives' and another 'being aware of opportunities'?",
+              "a": "Both, depending on the source. The eight-step school sequence begins with setting objectives; Koontz's begins with awareness of opportunities. Check which list the options follow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First step in the planning process: setting objectives."
+            },
+            {
+              "angle": "Developing premises comes after setting objectives."
+            },
+            {
+              "angle": "Evaluating alternatives precedes selecting an alternative."
+            },
+            {
+              "angle": "Formulating derivative plans follows selection of the course of action."
+            },
+            {
+              "angle": "Follow-up action is the last step."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

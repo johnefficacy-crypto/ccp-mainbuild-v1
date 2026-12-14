@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-cpm-and-pert",
+  "title": "CPM and PERT",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "fc31d10b-cacf-4c18-9855-6c36558e0ca5",
+    "microtopic_name": "CPM and PERT"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Kelley and Walker (1959), 'Critical-Path Planning and Scheduling', Proceedings of the Eastern Joint Computer Conference",
+    "Malcolm, Roseboom, Clark and Fazar (1959), 'Application of a Technique for Research and Development Program Evaluation', Operations Research",
+    "Koontz and Weihrich, Essentials of Management",
+    "ICAI Study Material, Advanced Management Accounting (network analysis)"
+  ],
+  "one_line": "CPM and PERT are network techniques for planning and controlling projects: CPM uses one deterministic time per activity and trades time against cost; PERT uses three time estimates and treats duration as probabilistic.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "expand",
+      "prompt": "Expand CPM and PERT.",
+      "answer": "Critical Path Method; Programme Evaluation and Review Technique.",
+      "section_key": "origin"
+    },
+    {
+      "key": "origin",
+      "prompt": "Where did each originate?",
+      "answer": "CPM: DuPont and Remington Rand, 1957. PERT: US Navy's Polaris missile project, 1958, with Booz Allen Hamilton and Lockheed.",
+      "section_key": "origin"
+    },
+    {
+      "key": "te",
+      "prompt": "Give the PERT expected time formula.",
+      "answer": "te = (to + 4tm + tp) ÷ 6.",
+      "section_key": "pert"
+    },
+    {
+      "key": "var",
+      "prompt": "Give the PERT variance formula for an activity.",
+      "answer": "σ² = ((tp − to) ÷ 6)².",
+      "section_key": "pert"
+    },
+    {
+      "key": "critical",
+      "prompt": "What is the critical path?",
+      "answer": "The longest path through the network; it fixes the minimum project duration and has zero float.",
+      "section_key": "network"
+    },
+    {
+      "key": "float",
+      "prompt": "What is float (slack)?",
+      "answer": "The time by which an activity can be delayed without delaying the project.",
+      "section_key": "network"
+    },
+    {
+      "key": "crash",
+      "prompt": "What is crashing?",
+      "answer": "Shortening the project by reducing critical activity times at extra cost.",
+      "section_key": "cpm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and purpose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "CPM",
+            "PERT"
+          ],
+          "rows": [
+            [
+              "Full form",
+              "Critical Path Method",
+              "Programme Evaluation and Review Technique"
+            ],
+            [
+              "Developed",
+              "1957, by Morgan Walker (DuPont) and James Kelley (Remington Rand) for plant maintenance and construction",
+              "1958, by the US Navy Special Projects Office with Booz Allen Hamilton and Lockheed for the Polaris missile programme"
+            ],
+            [
+              "Time estimates",
+              "One: deterministic",
+              "Three: optimistic, most likely, pessimistic: probabilistic"
+            ],
+            [
+              "Orientation",
+              "Activity-oriented",
+              "Event-oriented"
+            ],
+            [
+              "Focus",
+              "Time–cost trade-off",
+              "Time, under uncertainty"
+            ],
+            [
+              "Suits",
+              "Repetitive projects with known times: construction, maintenance",
+              "Non-repetitive projects: research and development"
+            ],
+            [
+              "Crashing",
+              "Central",
+              "Not originally"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both break a project into **activities**, show their **sequence** in a **network**, find the **critical path** and so direct management attention to the activities that govern completion."
+        }
+      ]
+    },
+    {
+      "key": "network",
+      "title": "Network terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Activity",
+              "definition": "A task that consumes time and resources; shown by an arrow (activity-on-arrow) or a node."
+            },
+            {
+              "term": "Event (node)",
+              "definition": "A point in time marking the start or end of activities; consumes no time."
+            },
+            {
+              "term": "Dummy activity",
+              "definition": "A dotted arrow showing only a dependency; zero time and resources."
+            },
+            {
+              "term": "Critical path",
+              "definition": "The **longest** path from start to finish; its length is the project duration."
+            },
+            {
+              "term": "Earliest and latest times",
+              "definition": "Found by the forward pass and the backward pass."
+            },
+            {
+              "term": "Float or slack",
+              "definition": "Latest time − earliest time; zero on the critical path."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Float",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Total float",
+              "Delay possible without delaying the project"
+            ],
+            [
+              "Free float",
+              "Delay possible without delaying the earliest start of the next activity"
+            ],
+            [
+              "Independent float",
+              "Delay possible without affecting preceding or succeeding activities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pert",
+      "title": "PERT calculations",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Expected time",
+          "latex": "t_e = \\frac{t_o + 4t_m + t_p}{6}"
+        },
+        {
+          "type": "formula",
+          "label": "Variance of an activity",
+          "latex": "\\sigma^2 = \\left(\\frac{t_p - t_o}{6}\\right)^2"
+        },
+        {
+          "type": "formula",
+          "label": "Probability of completion by time T",
+          "latex": "Z = \\frac{T - T_e}{\\sigma_{cp}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "PERT assumes activity times follow a **beta distribution**. The project's expected duration Tₑ is the sum of tₑ along the critical path; its variance is the **sum of the variances of critical activities**; project duration is taken as **normally distributed**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Activities and estimates (days: optimistic, most likely, pessimistic): A (1–2): 2, 4, 6; B (1–3): 3, 5, 13; C (2–4): 4, 6, 8; D (3–4): 2, 3, 4; E (4–5): 1, 2, 3. Find the critical path, expected duration and the probability of finishing within 14 days.",
+          "steps": [
+            "Expected times: A = (2 + 16 + 6) ÷ 6 = 4; B = (3 + 20 + 13) ÷ 6 = 6; C = 6; D = 3; E = 2.",
+            "Paths: A–C–E = 4 + 6 + 2 = 12; B–D–E = 6 + 3 + 2 = 11.",
+            "Critical path: A–C–E; expected duration 12 days. Path B–D–E has a float of 1 day.",
+            "Variances on the critical path: A = (4 ÷ 6)² = 0.444; C = 0.444; E = (2 ÷ 6)² = 0.111; total = 1.0; σ = 1.",
+            "Z = (14 − 12) ÷ 1 = 2; probability ≈ 97.7%."
+          ],
+          "answer": "Critical path A–C–E, 12 days; about a 97.7% chance of completion within 14 days."
+        }
+      ]
+    },
+    {
+      "key": "cpm",
+      "title": "CPM: crashing",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cost slope",
+          "latex": "\\text{Cost slope} = \\frac{\\text{Crash cost} - \\text{Normal cost}}{\\text{Normal time} - \\text{Crash time}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Each activity has a **normal time and cost** and a **crash time and cost**. To shorten the project, crash the **critical activity with the lowest cost slope** first; recheck the critical path after each step, since another path may become critical. Direct cost rises with crashing while indirect cost falls with a shorter duration; the **optimum duration** minimises total cost."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A critical activity has normal time 10 days at ₹40,000 and crash time 7 days at ₹58,000. Indirect cost is ₹8,000 a day. Should it be crashed?",
+          "steps": [
+            "Cost slope = (58,000 − 40,000) ÷ (10 − 7) = ₹6,000 a day.",
+            "Each day saved costs ₹6,000 and saves ₹8,000 of indirect cost."
+          ],
+          "answer": "Yes: crashing saves ₹2,000 a day net, as long as the activity stays on the critical path."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Uses and limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Uses",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Forces detailed planning and logical sequencing",
+              "Needs clearly defined, independent activities"
+            ],
+            [
+              "Shows which activities are critical",
+              "Time estimates are subjective; PERT's three estimates may be biased"
+            ],
+            [
+              "Basis for scheduling, resource allocation and control",
+              "Emphasis on time; cost and quality may be neglected"
+            ],
+            [
+              "Allows 'what if' analysis and crashing",
+              "Critical path can shift; near-critical paths are ignored in probability estimates"
+            ],
+            [
+              "Management by exception",
+              "Large networks are complex to maintain"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CPM",
+            "definition": "Deterministic; one time estimate; time–cost trade-off."
+          },
+          "b": {
+            "term": "PERT",
+            "definition": "Probabilistic; three time estimates; probability of meeting a date."
+          },
+          "difference": "Certain versus uncertain activity times.",
+          "test": "A building: CPM. A new drug trial: PERT.",
+          "common_error": "Calling the shortest path the critical path."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is the longest path 'critical'?",
+              "a": "Because the project cannot finish until every path is complete. The longest path sets the earliest finish, and any delay on it delays the whole project; shorter paths have slack."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PERT uses three time estimates; CPM uses one."
+            },
+            {
+              "angle": "Expected time = (to + 4tm + tp) ÷ 6."
+            },
+            {
+              "angle": "The critical path is the longest path in the network."
+            },
+            {
+              "angle": "Activities on the critical path have zero float."
+            },
+            {
+              "angle": "PERT was developed for the Polaris missile project; CPM by DuPont."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

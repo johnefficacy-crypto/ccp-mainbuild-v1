@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-pygmalion-effect",
+  "title": "Pygmalion effect",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "e56a7181-1d23-4ba7-a73d-e7c056d702fc",
+    "microtopic_name": "Pygmalion effect"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Rosenthal and Jacobson (1968), Pygmalion in the Classroom",
+    "Livingston, J.S. (1969), 'Pygmalion in Management', Harvard Business Review",
+    "Eden, D. (1990), Pygmalion in Management: Productivity as a Self-Fulfilling Prophecy",
+    "Merton, R.K. (1948), 'The Self-Fulfilling Prophecy', Antioch Review"
+  ],
+  "one_line": "The Pygmalion effect is a self-fulfilling prophecy: a manager's high expectations of subordinates raise their performance, because expectations change how the manager treats them; low expectations depress performance, the Golem effect.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is the Pygmalion effect?",
+      "answer": "People perform better when more is expected of them: others' high expectations become a self-fulfilling prophecy.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "study",
+      "prompt": "Which study established it?",
+      "answer": "Rosenthal and Jacobson's 'Pygmalion in the Classroom' (1968).",
+      "section_key": "study"
+    },
+    {
+      "key": "management",
+      "prompt": "Who applied it to management?",
+      "answer": "J. Sterling Livingston, in 'Pygmalion in Management' (1969).",
+      "section_key": "management"
+    },
+    {
+      "key": "golem",
+      "prompt": "What is the Golem effect?",
+      "answer": "Low expectations leading to lower performance.",
+      "section_key": "related"
+    },
+    {
+      "key": "galatea",
+      "prompt": "What is the Galatea effect?",
+      "answer": "A person's own high expectations of himself raising his performance.",
+      "section_key": "related"
+    },
+    {
+      "key": "sfp",
+      "prompt": "Who coined 'self-fulfilling prophecy'?",
+      "answer": "Robert K. Merton, in 1948.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "four",
+      "prompt": "Name Rosenthal's four factors through which expectations work.",
+      "answer": "Climate, feedback, input and output.",
+      "section_key": "how"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Pygmalion effect** is the phenomenon in which **higher expectations lead to higher performance**. It is a form of **self-fulfilling prophecy**, a term coined by sociologist **Robert K. Merton** (1948): a belief or expectation, initially unfounded, **causes behaviour that makes it come true**. The name comes from the Greek myth of **Pygmalion**, a sculptor who fell in love with the statue he had carved, which then came to life; George Bernard Shaw used it for his play about a flower girl transformed by a professor's belief and training."
+        }
+      ]
+    },
+    {
+      "key": "study",
+      "title": "The classroom study",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Robert Rosenthal and Lenore Jacobson** (1968) gave pupils at a California elementary school an intelligence test and told teachers that certain children, about 20% **chosen at random**, were 'intellectual bloomers' who would show unusual gains. Eight months later those children, especially in the first two grades, showed **significantly greater IQ gains** than the others. The only difference was in the **teachers' expectations**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step in the self-fulfilling prophecy",
+            "In the study"
+          ],
+          "rows": [
+            [
+              "1. An expectation is formed",
+              "Teachers believed certain pupils would bloom"
+            ],
+            [
+              "2. Behaviour towards the person changes",
+              "More warmth, attention, challenging material and feedback"
+            ],
+            [
+              "3. The person responds",
+              "Pupils gained confidence and effort"
+            ],
+            [
+              "4. Performance rises, confirming the expectation",
+              "Higher measured gains"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How expectations are transmitted",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor (Rosenthal)",
+            "Leader's behaviour towards those of whom more is expected"
+          ],
+          "rows": [
+            [
+              "Climate",
+              "Warmer, more supportive: tone, eye contact, encouragement"
+            ],
+            [
+              "Feedback",
+              "More, and more detailed, feedback, including praise and constructive criticism"
+            ],
+            [
+              "Input",
+              "More information, more challenging assignments, more coaching"
+            ],
+            [
+              "Output",
+              "More opportunity to speak, ask questions and show results; more patience"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Much of this is **unintentional and non-verbal**. Subordinates read these signals accurately; what the manager really believes shows through."
+        }
+      ]
+    },
+    {
+      "key": "management",
+      "title": "Pygmalion in management",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**J. Sterling Livingston** (1969) argued that 'the way managers treat their subordinates is **subtly influenced by what they expect of them**'. His propositions:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "What managers expect of subordinates and the way they treat them **largely determine their performance** and career progress."
+            },
+            {
+              "text": "A characteristic of **superior managers** is the ability to create **high performance expectations** that subordinates fulfil."
+            },
+            {
+              "text": "Less effective managers fail to develop such expectations, and their subordinates' productivity suffers."
+            },
+            {
+              "text": "Subordinates, more often than not, appear to **do what they believe they are expected to do**."
+            },
+            {
+              "text": "Expectations must be **realistic**: if seen as unattainable, they are ignored and effort falls."
+            },
+            {
+              "text": "The effect is strongest on **young, new employees**; the first boss matters most."
+            },
+            {
+              "text": "A manager's expectations of subordinates depend on his **confidence in his own ability** to train and motivate them."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Two branch managers each receive five new officers of similar ability. Manager A tells his group they are among the best recruited, gives them independent portfolios within three months and reviews their work weekly. Manager B remarks that 'new recruits these days need watching', assigns them filing and data entry and corrects their errors publicly. After a year A's officers are rated well above B's. Explain.",
+          "steps": [
+            "Expectations: A high, B low; ability equal.",
+            "Climate, feedback, input and output all favour A's group: challenge, coaching, opportunity.",
+            "A's officers gained skill and confidence: Pygmalion effect.",
+            "B's officers had no chance to learn and lost confidence: Golem effect.",
+            "Each manager's ratings then 'confirmed' his original view."
+          ],
+          "answer": "The difference was created by the managers' expectations and the treatment that followed, a self-fulfilling prophecy in both directions."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related effects and assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Effect",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Pygmalion effect",
+              "Others' high expectations raise performance"
+            ],
+            [
+              "Golem effect",
+              "Others' low expectations lower performance"
+            ],
+            [
+              "Galatea effect",
+              "One's own high self-expectations (self-efficacy) raise performance"
+            ],
+            [
+              "Hawthorne effect",
+              "Performance changes because people know they are observed"
+            ],
+            [
+              "Halo effect",
+              "One trait colours the overall judgement of a person"
+            ],
+            [
+              "Placebo effect",
+              "Belief in a treatment produces improvement"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Using it",
+              "text": "Set challenging but attainable goals; express genuine confidence; give stretch assignments and feedback; avoid labels such as 'weak'; train supervisors, since the effect cannot be faked."
+            },
+            {
+              "label": "Link to motivation theory",
+              "text": "McGregor's Theory Y (assumptions shape outcomes) and Vroom's expectancy (belief that effort leads to performance)."
+            },
+            {
+              "label": "Evidence",
+              "text": "**Dov Eden's** field experiments in the Israeli Defence Forces found strong effects on trainees whose instructors were told they had high potential."
+            },
+            {
+              "label": "Criticism",
+              "text": "Rosenthal and Jacobson's original results were modest and hard to replicate fully; effects are weaker where the leader already knows the people well; deliberately creating false expectations raises ethical questions."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pygmalion effect",
+            "definition": "Works through the **leader's** expectations of the follower."
+          },
+          "b": {
+            "term": "Galatea effect",
+            "definition": "Works through the **follower's** expectations of himself."
+          },
+          "difference": "External versus internal expectation.",
+          "test": "A coach's belief is Pygmalion; the athlete's self-belief is Galatea.",
+          "common_error": "Attributing the Pygmalion effect to the employee's own confidence alone."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pygmalion effect",
+            "definition": "High expectations, better performance."
+          },
+          "b": {
+            "term": "Golem effect",
+            "definition": "Low expectations, poorer performance."
+          },
+          "difference": "Positive and negative forms of the same mechanism.",
+          "test": "Labelling someone a poor performer tends to make it true.",
+          "common_error": "Thinking expectations only work upward."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a manager simply announce high expectations to get the effect?",
+              "a": "No. The effect operates through hundreds of small behaviours that flow from what the manager actually believes. Stated confidence contradicted by distrustful treatment is not believed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Pygmalion effect is a self-fulfilling prophecy."
+            },
+            {
+              "angle": "High expectations of a superior lead to better performance by subordinates."
+            },
+            {
+              "angle": "'Pygmalion in Management' was written by J. Sterling Livingston."
+            },
+            {
+              "angle": "The classroom study was by Rosenthal and Jacobson (1968)."
+            },
+            {
+              "angle": "The Golem effect is the negative counterpart of the Pygmalion effect."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

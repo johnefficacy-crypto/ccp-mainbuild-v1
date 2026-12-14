@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-katz-managerial-skills",
+  "title": "Katz's managerial skills: technical, human, conceptual",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "5a9b61eb-b1be-4bbe-acd5-ae322ac8d56a",
+    "microtopic_name": "Katz's managerial skills — technical, human, conceptual"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Katz, R.L. (1955), 'Skills of an Effective Administrator', Harvard Business Review",
+    "Koontz and Weihrich, Essentials of Management",
+    "Robbins and Coulter, Management"
+  ],
+  "one_line": "Robert Katz identified three managerial skills: technical, human and conceptual. Technical skill matters most at lower levels, conceptual skill at the top, and human skill equally at every level.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name Katz's three managerial skills.",
+      "answer": "Technical, human and conceptual skills.",
+      "section_key": "skills"
+    },
+    {
+      "key": "technical",
+      "prompt": "What is technical skill?",
+      "answer": "Proficiency in specific methods, processes and techniques of a specialised field.",
+      "section_key": "skills"
+    },
+    {
+      "key": "human",
+      "prompt": "What is human skill?",
+      "answer": "The ability to work with, understand and motivate people, individually and in groups.",
+      "section_key": "skills"
+    },
+    {
+      "key": "conceptual",
+      "prompt": "What is conceptual skill?",
+      "answer": "The ability to see the organisation as a whole and how its parts relate to each other and to the environment.",
+      "section_key": "skills"
+    },
+    {
+      "key": "top",
+      "prompt": "Which skill is most important for top management?",
+      "answer": "Conceptual skill.",
+      "section_key": "levels"
+    },
+    {
+      "key": "lower",
+      "prompt": "Which skill is most important for first-line managers?",
+      "answer": "Technical skill.",
+      "section_key": "levels"
+    },
+    {
+      "key": "all",
+      "prompt": "Which skill is equally important at all levels?",
+      "answer": "Human skill.",
+      "section_key": "levels"
+    }
+  ],
+  "sections": [
+    {
+      "key": "skills",
+      "title": "The three skills",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In his 1955 Harvard Business Review article, **Robert L. Katz** argued that effective administration rests on **skills that can be developed**, not on inborn traits. A skill is an ability shown in performance."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "Meaning",
+            "Works with",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Technical",
+              "Knowledge of and proficiency in a specific kind of activity, involving methods, processes, procedures and techniques",
+              "Things",
+              "An engineer's design ability; an accountant's knowledge of standards; a programmer's coding"
+            ],
+            [
+              "Human (interpersonal)",
+              "Ability to work effectively as a group member and to build cooperative effort in the team one leads",
+              "People",
+              "Communicating, motivating, resolving conflict, listening, building trust"
+            ],
+            [
+              "Conceptual",
+              "Ability to see the enterprise as a whole: how functions depend on one another and how the business relates to its industry, community and economy",
+              "Ideas",
+              "Framing strategy, spotting opportunities, judging how a change in one part affects the rest"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Koontz and Weihrich add a fourth, **design skill**: the ability to solve problems in ways that benefit the enterprise. Other writers add diagnostic, analytical and political skills."
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "Skills and levels of management",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Technical",
+            "Human",
+            "Conceptual"
+          ],
+          "rows": [
+            [
+              "Top management",
+              "Least",
+              "High",
+              "**Most**"
+            ],
+            [
+              "Middle management",
+              "Moderate",
+              "High",
+              "Moderate"
+            ],
+            [
+              "First-line (supervisory) management",
+              "**Most**",
+              "High",
+              "Least"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Technical skill",
+              "text": "Most needed where the manager directly supervises operating work and trains workers."
+            },
+            {
+              "label": "Human skill",
+              "text": "Needed in **equal** measure at every level, because every manager gets work done through people."
+            },
+            {
+              "label": "Conceptual skill",
+              "text": "Grows in importance as one moves up: top managers deal with abstract, long-range, organisation-wide problems."
+            },
+            {
+              "label": "Promotion trap",
+              "text": "A first-rate technician promoted to manager often struggles, because the mix of skills required has changed."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank promotes its best credit analyst to regional head of 40 branches. Within a year, loan quality is good but staff turnover is high and the region has missed two market opportunities. Diagnose using Katz.",
+          "steps": [
+            "Technical skill (credit appraisal) is strong, which is why loan quality held.",
+            "Human skill is weak: high turnover points to poor handling of people.",
+            "Conceptual skill is undeveloped: missed opportunities show he is not seeing the region as a whole in its market.",
+            "At regional-head level, the weight shifts from technical to human and conceptual skills."
+          ],
+          "answer": "He needs development in human and conceptual skills; technical excellence alone does not make a senior manager."
+        }
+      ]
+    },
+    {
+      "key": "develop",
+      "title": "Developing the skills",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "How developed"
+          ],
+          "rows": [
+            [
+              "Technical",
+              "Formal education, on-the-job training, job instruction"
+            ],
+            [
+              "Human",
+              "Coaching, role play, sensitivity training, feedback, experience of leading teams"
+            ],
+            [
+              "Conceptual",
+              "Job rotation, special assignments, strategy projects, management education, mentoring by senior managers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Katz's key point: these skills are **learnable**. Selection should look for evidence of skill, and development should be planned for the level the person is moving to."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Technical skill",
+            "definition": "Knowing how to do a specialised task."
+          },
+          "b": {
+            "term": "Conceptual skill",
+            "definition": "Understanding how all tasks and units fit into the whole."
+          },
+          "difference": "Depth in one field versus breadth across the organisation.",
+          "test": "Importance moves from technical to conceptual as one rises.",
+          "common_error": "Saying top managers need no technical skill: they need less, not none."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related frameworks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Framework",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Mintzberg's managerial roles (1973)",
+              "Ten roles: interpersonal, informational, decisional"
+            ],
+            [
+              "Levels of management",
+              "Top (strategic), middle (tactical), lower (operational)"
+            ],
+            [
+              "Competency models",
+              "Clusters of knowledge, skills and behaviours for a role"
+            ],
+            [
+              "Emotional intelligence (Goleman)",
+              "Self-awareness, self-regulation, motivation, empathy, social skill: an elaboration of human skill"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Typical titles",
+            "Main concern"
+          ],
+          "rows": [
+            [
+              "Top",
+              "Chairman, managing director, chief executive, board",
+              "Objectives, policies, long-range plans, external relations"
+            ],
+            [
+              "Middle",
+              "Departmental and divisional heads, branch managers",
+              "Interpreting policy, departmental plans, coordination"
+            ],
+            [
+              "Lower",
+              "Supervisors, foremen, section officers",
+              "Day-to-day work, direct supervision of operatives"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "In later comment, did Katz change his view?",
+              "a": "In a 1974 retrospective he observed that human skill has two sides, leading one's own unit and working across groups, and that conceptual skill may be harder to develop later in life than he first thought. The three-skill model itself stood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Managerial skills (technical, human, conceptual) were given by Robert Katz."
+            },
+            {
+              "angle": "Conceptual skills are most important at the top level."
+            },
+            {
+              "angle": "Technical skills are most important at the lower level."
+            },
+            {
+              "angle": "Human skills are equally important at all levels."
+            },
+            {
+              "angle": "Ability to see the organisation as a whole: conceptual skill."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

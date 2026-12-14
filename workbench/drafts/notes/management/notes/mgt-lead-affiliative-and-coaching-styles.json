@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-affiliative-and-coaching-styles",
+  "title": "Affiliative and coaching styles",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "4e158637-cac6-4973-85d1-5b763f30fa3d",
+    "microtopic_name": "Affiliative and coaching styles"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Goleman, D. (2000), 'Leadership That Gets Results', Harvard Business Review",
+    "Goleman, Boyatzis and McKee (2002), Primal Leadership",
+    "Whitmore, J. (1992), Coaching for Performance"
+  ],
+  "one_line": "The affiliative style puts people and harmony first, building emotional bonds and loyalty; the coaching style develops each person's long-term strengths. Both improve climate but need to be balanced with direction.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "aff",
+      "prompt": "What is the affiliative style's motto?",
+      "answer": "'People come first.'",
+      "section_key": "affiliative"
+    },
+    {
+      "key": "coach",
+      "prompt": "What is the coaching style's phrase?",
+      "answer": "'Try this.'",
+      "section_key": "coaching"
+    },
+    {
+      "key": "aff-when",
+      "prompt": "When does the affiliative style work best?",
+      "answer": "To heal rifts in a team, rebuild trust, or motivate people during stressful times.",
+      "section_key": "affiliative"
+    },
+    {
+      "key": "coach-when",
+      "prompt": "When does the coaching style work best?",
+      "answer": "When employees are aware of their weaknesses and want to improve; for long-term development.",
+      "section_key": "coaching"
+    },
+    {
+      "key": "aff-risk",
+      "prompt": "What is the risk of relying only on the affiliative style?",
+      "answer": "Poor performance goes uncorrected and employees lack clear direction.",
+      "section_key": "affiliative"
+    },
+    {
+      "key": "least",
+      "prompt": "Which of Goleman's styles is used least often?",
+      "answer": "Coaching, because leaders say they lack the time.",
+      "section_key": "coaching"
+    },
+    {
+      "key": "grow",
+      "prompt": "Expand the GROW model of coaching.",
+      "answer": "Goal, Reality, Options, Will (way forward).",
+      "section_key": "coaching"
+    }
+  ],
+  "sections": [
+    {
+      "key": "affiliative",
+      "title": "The affiliative style",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **affiliative** leader says, '**People come first.**' The style revolves around people: the leader values individuals and their emotions **more than tasks and goals**, and works to keep employees happy and to create **harmony** among them."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Affiliative style"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Create harmony and build emotional bonds"
+            ],
+            [
+              "Emotional intelligence base",
+              "Empathy, building relationships, communication"
+            ],
+            [
+              "Typical behaviour",
+              "Generous positive feedback; attention to personal circumstances; celebrating together; freedom to do the job in one's own way"
+            ],
+            [
+              "Effect on climate",
+              "Positive: strong on communication, flexibility, loyalty and sense of belonging"
+            ],
+            [
+              "Best used",
+              "To heal rifts, rebuild broken trust, raise morale in stressful periods"
+            ],
+            [
+              "Risk",
+              "Exclusive focus on praise lets poor performance go uncorrected; people get no advice on how to improve and may sense mediocrity is tolerated"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Goleman's advice: do **not use it alone**. Pair it with the **authoritative** style: the authoritative leader states a vision and sets standards, and the affiliative side supplies the caring."
+        }
+      ]
+    },
+    {
+      "key": "coaching",
+      "title": "The coaching style",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **coaching** leader says, '**Try this.**' Coaching leaders help employees identify their **strengths and weaknesses** and tie them to their **personal and career aspirations**. They agree development goals, give plentiful instruction and feedback, and **delegate challenging assignments**, even if the task will be done more slowly at first. They tolerate **short-term failure** for the sake of long-term learning."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Coaching style"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Develop people for the future"
+            ],
+            [
+              "Emotional intelligence base",
+              "Developing others, empathy, self-awareness"
+            ],
+            [
+              "Typical behaviour",
+              "Ongoing dialogue; questions more than answers; stretch assignments; honest feedback"
+            ],
+            [
+              "Effect on climate",
+              "Positive: employees know what is expected and how their work fits a larger plan; commitment rises"
+            ],
+            [
+              "Best used",
+              "With employees who want to improve and are aware of their gaps"
+            ],
+            [
+              "Works poorly",
+              "When employees resist change, or the leader lacks the skill or patience to coach"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Goleman found coaching the **least used** of the six styles: leaders say they have no time for the slow work of teaching. Yet the paradox is that its focus on development, not on immediate tasks, **improves results**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "GROW model (Whitmore)",
+            "Coach's question"
+          ],
+          "rows": [
+            [
+              "Goal",
+              "What do you want to achieve?"
+            ],
+            [
+              "Reality",
+              "Where are you now? What have you tried?"
+            ],
+            [
+              "Options",
+              "What could you do?"
+            ],
+            [
+              "Will (way forward)",
+              "What will you do, by when?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The two compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Affiliative",
+            "Coaching"
+          ],
+          "rows": [
+            [
+              "Motto",
+              "'People come first.'",
+              "'Try this.'"
+            ],
+            [
+              "Focus",
+              "Feelings, harmony, belonging",
+              "Growth, capability, career"
+            ],
+            [
+              "Time horizon",
+              "Present relationships",
+              "Long-term development"
+            ],
+            [
+              "Feedback",
+              "Mostly praise",
+              "Praise and constructive criticism"
+            ],
+            [
+              "Attitude to performance gaps",
+              "May avoid confronting them",
+              "Addresses them as learning needs"
+            ],
+            [
+              "Main benefit",
+              "Trust, loyalty, communication",
+              "Competence, commitment, succession"
+            ],
+            [
+              "Main risk",
+              "Drift and tolerance of mediocrity",
+              "Fails with the unwilling; takes time"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Affiliative style",
+            "definition": "Makes people feel valued; smooths conflict."
+          },
+          "b": {
+            "term": "Coaching style",
+            "definition": "Makes people more capable; accepts some discomfort."
+          },
+          "difference": "Comfort versus growth.",
+          "test": "An affiliative leader praises; a coach also challenges.",
+          "common_error": "Treating coaching as merely being friendly."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Application",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "After two departments are merged, the combined team is split by mistrust, and three talented juniors have stopped volunteering ideas. Which styles should the head use, and how?",
+          "steps": [
+            "Affiliative first: listen to each side, acknowledge losses, arrange joint informal sessions, give recognition for cooperation.",
+            "Add authoritative: state what the merged unit is for and the standards expected, so that harmony has a direction.",
+            "Coaching for the three juniors: individual conversations on strengths and aspirations, a stretch assignment each, regular feedback.",
+            "Avoid relying on affiliation alone: set clear performance expectations."
+          ],
+          "answer": "Affiliative to heal, authoritative to direct, coaching to develop: three styles used together."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related concept",
+            "Link"
+          ],
+          "rows": [
+            [
+              "Ohio State 'consideration'",
+              "Close to the affiliative style"
+            ],
+            [
+              "Country club management (1,9) on the managerial grid",
+              "Affiliative style overused"
+            ],
+            [
+              "Individualised consideration (transformational leadership)",
+              "Close to the coaching style"
+            ],
+            [
+              "Mentoring",
+              "Longer-term, broader than coaching; usually by someone outside the reporting line"
+            ],
+            [
+              "Hersey–Blanchard S2 'selling' (also called coaching)",
+              "Different meaning: high direction with high support"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coaching",
+            "definition": "By the manager; about performance and specific development; shorter-term."
+          },
+          "b": {
+            "term": "Mentoring",
+            "definition": "By a senior guide; about career and personal growth; longer-term."
+          },
+          "difference": "Scope and relationship.",
+          "test": "A boss coaches; a mentor is often not the boss.",
+          "common_error": "Using the terms interchangeably."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the affiliative style the same as being a 'soft' leader?",
+              "a": "It is people-centred, but its purpose is to build the trust and communication that performance depends on. It becomes soft only when used alone, without standards or direction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'People come first': affiliative style."
+            },
+            {
+              "angle": "'Try this': coaching style."
+            },
+            {
+              "angle": "The affiliative style is best for healing rifts in a team."
+            },
+            {
+              "angle": "The coaching style develops people for the future."
+            },
+            {
+              "angle": "Both are among Goleman's six leadership styles."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

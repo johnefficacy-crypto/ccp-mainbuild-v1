@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-smart-goal-setting",
+  "title": "SMART goal setting",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "c1fa98af-2c17-4db9-a426-37e68c2b271b",
+    "microtopic_name": "SMART goal setting"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Doran, G.T. (1981), 'There's a S.M.A.R.T. Way to Write Management's Goals and Objectives', Management Review",
+    "Locke and Latham (1990), A Theory of Goal Setting and Task Performance",
+    "Drucker, P.F. (1954), The Practice of Management",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "A SMART goal is specific, measurable, achievable, relevant and time-bound; the acronym turns a vague intention into a target that can be acted on and checked, in line with goal-setting theory.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "expand",
+      "prompt": "Expand SMART.",
+      "answer": "Specific, Measurable, Achievable (Attainable), Relevant (Realistic), Time-bound.",
+      "section_key": "smart"
+    },
+    {
+      "key": "who",
+      "prompt": "Who introduced the SMART acronym?",
+      "answer": "George T. Doran, in 1981.",
+      "section_key": "smart"
+    },
+    {
+      "key": "original",
+      "prompt": "What were Doran's original five words?",
+      "answer": "Specific, Measurable, Assignable, Realistic, Time-related.",
+      "section_key": "smart"
+    },
+    {
+      "key": "locke",
+      "prompt": "What does Locke's goal-setting theory say?",
+      "answer": "Specific and difficult goals, with feedback, lead to higher performance than vague or easy goals.",
+      "section_key": "theory"
+    },
+    {
+      "key": "mbo",
+      "prompt": "With which management system is SMART associated?",
+      "answer": "Management by objectives.",
+      "section_key": "theory"
+    },
+    {
+      "key": "smarter",
+      "prompt": "What does SMARTER add?",
+      "answer": "Evaluated and Reviewed (or Rewarded).",
+      "section_key": "smart"
+    },
+    {
+      "key": "measurable",
+      "prompt": "Why must a goal be measurable?",
+      "answer": "So that progress and achievement can be tracked and verified.",
+      "section_key": "smart"
+    }
+  ],
+  "sections": [
+    {
+      "key": "smart",
+      "title": "The five criteria",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**George T. Doran** published the acronym in *Management Review* in **November 1981**. His original words were **Specific, Measurable, Assignable, Realistic and Time-related**. Usage has since settled on the version below."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Letter",
+            "Criterion",
+            "Question",
+            "Poor → better"
+          ],
+          "rows": [
+            [
+              "S",
+              "Specific",
+              "What exactly is to be achieved, by whom, where?",
+              "'Improve service' → 'Reduce average account-opening time at the branch'"
+            ],
+            [
+              "M",
+              "Measurable",
+              "How will we know it is achieved? What indicator?",
+              "→ 'from 45 minutes to 20 minutes'"
+            ],
+            [
+              "A",
+              "Achievable (attainable)",
+              "Is it within reach, given resources and constraints?",
+              "→ 'using the new tablet-based form' (not 'to 2 minutes')"
+            ],
+            [
+              "R",
+              "Relevant (realistic)",
+              "Does it matter to the wider objective?",
+              "→ 'supporting the bank's target of 30% more new accounts'"
+            ],
+            [
+              "T",
+              "Time-bound",
+              "By when?",
+              "→ 'by 30 September'"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Result: 'Reduce the average account-opening time at the branch from 45 to 20 minutes by 30 September, using the tablet-based form, to support the target of 30% more new accounts.' Variants: A as **agreed** or **assignable**; R as **realistic** or **results-oriented**; T as **timely**. **SMARTER** adds **evaluated** and **reviewed** (or rewarded)."
+        }
+      ]
+    },
+    {
+      "key": "theory",
+      "title": "The theory behind it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Edwin Locke's goal-setting theory** (1968; with **Gary Latham**, 1990) is the research base. Its findings:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Finding",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Specificity",
+              "Specific goals produce higher output than 'do your best'"
+            ],
+            [
+              "Difficulty",
+              "Difficult goals, when accepted, produce higher performance than easy ones"
+            ],
+            [
+              "Feedback",
+              "People do better when they get feedback on progress; self-generated feedback is strongest"
+            ],
+            [
+              "Goal commitment",
+              "The person must accept the goal; participation and public commitment help"
+            ],
+            [
+              "Self-efficacy and task characteristics",
+              "Belief in one's ability matters; the effect is strongest for simple, familiar, independent tasks"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Management by objectives (MBO)**, introduced by **Drucker** in 1954, puts goal-setting into a system: goals are **specific**, set **participatively**, for an **explicit time period**, with **feedback** on progress. SMART is the usual test applied to MBO objectives and to key result areas in performance appraisal."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "'Achievable' in SMART",
+            "definition": "The goal must be within reach."
+          },
+          "b": {
+            "term": "'Difficult' in goal-setting theory",
+            "definition": "The goal should stretch the person."
+          },
+          "difference": "They pull in opposite directions; the aim is a challenging but attainable goal.",
+          "test": "Too easy: no effort. Impossible: no commitment.",
+          "common_error": "Reading 'achievable' as 'easy'."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Application",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Rewrite as SMART goals: (a) 'Increase deposits.' (b) 'Reduce NPAs.' (c) 'Train the staff.'",
+          "steps": [
+            "(a) 'Raise the branch's savings and current account balances from ₹40 crore to ₹46 crore (15%) by 31 March through 600 new salary accounts.'",
+            "(b) 'Bring gross NPAs in the MSME portfolio from 4.2% to below 3% by 31 December by resolving the 25 largest overdue accounts.'",
+            "(c) 'Ensure that all 18 front-office staff complete and pass the cyber-fraud awareness module by 30 June.'"
+          ],
+          "answer": "Each now states what, how much and by when, is tied to a business aim, and names the means, so that progress can be reviewed."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Test",
+            "Check against goal (b)"
+          ],
+          "rows": [
+            [
+              "Specific",
+              "MSME portfolio; gross NPAs: yes"
+            ],
+            [
+              "Measurable",
+              "4.2% to below 3%: yes"
+            ],
+            [
+              "Achievable",
+              "25 accounts identified; recoverable? Needs judgement"
+            ],
+            [
+              "Relevant",
+              "Asset quality is a bank priority: yes"
+            ],
+            [
+              "Time-bound",
+              "31 December: yes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cascade",
+              "text": "Organisational goals are broken down into unit and individual goals."
+            },
+            {
+              "label": "Few goals",
+              "text": "Three to five key goals per person; more dilutes attention."
+            },
+            {
+              "label": "Outcome and process goals",
+              "text": "'Reduce complaints by 20%' (outcome) and 'call back every complainant within 24 hours' (process)."
+            },
+            {
+              "label": "Review",
+              "text": "Goals are checked periodically and revised if circumstances change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Merits and limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Merits",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Clarity: everyone knows what is expected",
+              "Favours what can be counted; qualitative aims (culture, ethics) are neglected"
+            ],
+            [
+              "Basis for measurement, feedback and appraisal",
+              "Can encourage short-termism and narrow focus"
+            ],
+            [
+              "Motivates through a definite target",
+              "May lead to gaming or unethical shortcuts to hit numbers"
+            ],
+            [
+              "Aligns individual effort with organisational goals",
+              "'Achievable' may discourage ambition"
+            ],
+            [
+              "Simple to remember and apply",
+              "Rigid goals become irrelevant in fast-changing conditions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related idea",
+            "Note"
+          ],
+          "rows": [
+            [
+              "OKRs (objectives and key results)",
+              "An ambitious objective with a few measurable key results; popularised by Andy Grove and John Doerr"
+            ],
+            [
+              "KRAs and KPIs",
+              "Key result areas and the indicators that measure them"
+            ],
+            [
+              "Balanced scorecard (Kaplan and Norton)",
+              "Goals in four perspectives: financial, customer, internal process, learning and growth"
+            ],
+            [
+              "Stretch goals",
+              "Deliberately beyond current capability"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Goal (objective)",
+            "definition": "The end result sought."
+          },
+          "b": {
+            "term": "Plan",
+            "definition": "The means and steps for reaching it."
+          },
+          "difference": "What versus how.",
+          "test": "'Open 600 accounts by March' is a goal; the campaign calendar is the plan.",
+          "common_error": "Writing an activity ('hold meetings') as a goal."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did Drucker invent SMART?",
+              "a": "No. Drucker's MBO stressed clear, measurable objectives, which is why the two are linked, but the acronym first appeared in George Doran's 1981 article."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "SMART: specific, measurable, achievable, relevant, time-bound."
+            },
+            {
+              "angle": "The SMART acronym was introduced by George T. Doran (1981)."
+            },
+            {
+              "angle": "Goal-setting theory was proposed by Edwin Locke."
+            },
+            {
+              "angle": "Specific and difficult goals lead to higher performance."
+            },
+            {
+              "angle": "'T' in SMART stands for time-bound."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

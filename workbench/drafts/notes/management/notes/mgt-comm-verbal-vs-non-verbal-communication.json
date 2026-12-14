@@ -1,0 +1,385 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-verbal-vs-non-verbal-communication",
+  "title": "Verbal vs non-verbal communication",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "f99a5f86-7b21-4036-8de3-2c5f633fff73",
+    "microtopic_name": "Verbal vs non-verbal communication"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mehrabian, A. (1971), Silent Messages",
+    "Hall, E.T. (1966), The Hidden Dimension",
+    "Birdwhistell, R. (1952), Introduction to Kinesics",
+    "Lesikar and Flatley, Basic Business Communication",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Verbal communication uses words, spoken or written; non-verbal communication conveys meaning without words through body language, space, voice, touch, time and appearance. When the two conflict, people tend to believe the non-verbal.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "verbal",
+      "prompt": "What does verbal communication include?",
+      "answer": "Communication through words: both oral and written.",
+      "section_key": "verbal"
+    },
+    {
+      "key": "kinesics",
+      "prompt": "What is kinesics?",
+      "answer": "The study of body movements: gestures, facial expressions, posture, eye contact.",
+      "section_key": "types"
+    },
+    {
+      "key": "proxemics",
+      "prompt": "What is proxemics?",
+      "answer": "The study of how people use space and distance in communication.",
+      "section_key": "types"
+    },
+    {
+      "key": "para",
+      "prompt": "What is paralanguage?",
+      "answer": "How something is said: tone, pitch, volume, speed, pauses.",
+      "section_key": "types"
+    },
+    {
+      "key": "zones",
+      "prompt": "Name Hall's four distance zones.",
+      "answer": "Intimate, personal, social and public.",
+      "section_key": "types"
+    },
+    {
+      "key": "chron",
+      "prompt": "What is chronemics?",
+      "answer": "The use of time in communication: punctuality, waiting, pace.",
+      "section_key": "types"
+    },
+    {
+      "key": "conflict",
+      "prompt": "What happens when verbal and non-verbal messages conflict?",
+      "answer": "The receiver tends to trust the non-verbal message.",
+      "section_key": "relation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "verbal",
+      "title": "Verbal communication",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Verbal** means **using words**. It includes both **oral** communication (speech) and **written** communication. It is **structured**, governed by grammar, **conscious**, and suited to conveying **facts and ideas** precisely. (In everyday speech 'verbal' is often used to mean 'spoken'; in communication theory it covers the written word too.)"
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Non-verbal communication",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Non-verbal communication** is the transmission of messages **without words**. It conveys **feelings, attitudes and relationships**, is largely **unconscious** and **continuous**, and is strongly shaped by **culture**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Deals with",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Kinesics (body language)",
+              "Body movements",
+              "Gestures, facial expression, posture, nodding, eye movement"
+            ],
+            [
+              "Oculesics",
+              "Eye behaviour",
+              "Eye contact, gaze, blinking"
+            ],
+            [
+              "Proxemics",
+              "Space and distance",
+              "How close people stand; seating arrangement; size of office"
+            ],
+            [
+              "Paralanguage (vocalics)",
+              "Voice, not words",
+              "Tone, pitch, volume, rate, stress, pauses, sighs"
+            ],
+            [
+              "Haptics",
+              "Touch",
+              "Handshake, pat on the back"
+            ],
+            [
+              "Chronemics",
+              "Time",
+              "Punctuality, keeping someone waiting, time given to a person"
+            ],
+            [
+              "Appearance and artefacts",
+              "Dress, grooming, objects",
+              "Uniform, formal wear, office décor"
+            ],
+            [
+              "Silence",
+              "Absence of speech",
+              "Agreement, disapproval, thought, depending on context"
+            ],
+            [
+              "Sign language and symbols",
+              "Visual signs",
+              "Traffic lights, logos, charts"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Hall's zone",
+            "Distance (approx.)",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "Intimate",
+              "Up to 18 inches (0.45 m)",
+              "Family, very close relations"
+            ],
+            [
+              "Personal",
+              "18 inches to 4 feet (0.45–1.2 m)",
+              "Friends, informal conversation"
+            ],
+            [
+              "Social",
+              "4 to 12 feet (1.2–3.6 m)",
+              "Business dealings, formal interaction"
+            ],
+            [
+              "Public",
+              "Beyond 12 feet (3.6 m)",
+              "Public speaking"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Ray Birdwhistell** founded kinesics; **Edward T. Hall** coined proxemics. **Albert Mehrabian's** often-quoted figures (7% words, 38% tone of voice, 55% facial expression) come from experiments on **feelings and attitudes when words and tone conflict**; they do not mean that 93% of all communication is non-verbal."
+        }
+      ]
+    },
+    {
+      "key": "relation",
+      "title": "How the two work together",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function of non-verbal cues",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Repeating",
+              "Pointing while giving directions"
+            ],
+            [
+              "Complementing",
+              "A smile with words of praise"
+            ],
+            [
+              "Accenting",
+              "Pounding the table for emphasis"
+            ],
+            [
+              "Substituting",
+              "Nodding instead of saying yes"
+            ],
+            [
+              "Regulating",
+              "Looking at someone to invite them to speak"
+            ],
+            [
+              "Contradicting",
+              "Saying 'I'm not angry' through clenched teeth"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When the verbal and non-verbal messages **contradict**, receivers generally **believe the non-verbal**, because it is harder to fake."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In an appraisal meeting a manager says, 'Your work this year has been good, and I value your contribution.' While saying it he looks at his laptop, glances at his watch twice, sits behind a large desk with arms folded and speaks in a flat tone. What does the employee conclude, and why?",
+          "steps": [
+            "Verbal message: appreciation.",
+            "Kinesics and oculesics: no eye contact, folded arms: disinterest.",
+            "Chronemics: checking the watch: 'you are not worth my time'.",
+            "Proxemics: the desk as a barrier: distance and status.",
+            "Paralanguage: flat tone: lack of sincerity."
+          ],
+          "answer": "The employee believes the non-verbal message: the praise is a formality. To be credible, words, voice, eyes and posture must agree."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Verbal",
+            "Non-verbal"
+          ],
+          "rows": [
+            [
+              "Medium",
+              "Words: spoken or written",
+              "Body, voice, space, time, objects"
+            ],
+            [
+              "Structure",
+              "Formal rules of language",
+              "No formal structure"
+            ],
+            [
+              "Awareness",
+              "Conscious, deliberate",
+              "Often unconscious"
+            ],
+            [
+              "Continuity",
+              "Starts and stops",
+              "Continuous: one cannot not communicate"
+            ],
+            [
+              "Best conveys",
+              "Information, ideas",
+              "Emotions, attitudes"
+            ],
+            [
+              "Record",
+              "Possible",
+              "Rarely"
+            ],
+            [
+              "Culture",
+              "Language varies",
+              "Meaning of gestures, distance and time varies widely"
+            ],
+            [
+              "Reliability of intent",
+              "Can be controlled",
+              "Harder to control; seen as more truthful"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Verbal communication",
+            "definition": "Any communication in words, including writing."
+          },
+          "b": {
+            "term": "Oral communication",
+            "definition": "Spoken communication only."
+          },
+          "difference": "Verbal is the wider term.",
+          "test": "A letter is verbal but not oral.",
+          "common_error": "Using 'verbal' to exclude written communication."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kinesics",
+            "definition": "Movement of the body."
+          },
+          "b": {
+            "term": "Proxemics",
+            "definition": "Use of space around the body."
+          },
+          "difference": "Movement versus distance.",
+          "test": "A frown is kinesics; standing too close is proxemics.",
+          "common_error": "Classifying tone of voice as kinesics: it is paralanguage."
+        }
+      ]
+    },
+    {
+      "key": "culture",
+      "title": "Culture and practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gestures differ",
+              "text": "A thumbs-up, a head shake or the 'OK' sign means different things in different countries."
+            },
+            {
+              "label": "Eye contact",
+              "text": "Shows attention and honesty in some cultures and disrespect in others."
+            },
+            {
+              "label": "Space and time",
+              "text": "Comfortable distance and attitudes to punctuality vary: Hall's monochronic and polychronic cultures."
+            },
+            {
+              "label": "In interviews and presentations",
+              "text": "Posture, eye contact, voice and dress shape first impressions."
+            },
+            {
+              "label": "In remote work",
+              "text": "Video calls restore some cues that e-mail and chat remove."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is silence a form of communication?",
+              "a": "Yes. It can express agreement, disagreement, respect, anger or thought. Its meaning depends on context and culture, which is why it is easily misread."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kinesics is the study of body language."
+            },
+            {
+              "angle": "Proxemics is the study of space in communication."
+            },
+            {
+              "angle": "Tone, pitch and volume are paralanguage."
+            },
+            {
+              "angle": "Haptics relates to touch; chronemics to time."
+            },
+            {
+              "angle": "Written communication is a form of verbal communication."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

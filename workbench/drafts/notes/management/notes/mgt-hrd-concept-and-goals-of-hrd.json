@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-concept-and-goals-of-hrd",
+  "title": "Concept and goals of HRD",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "7afdeee6-b2a7-46b6-99cf-fe1f23970ac7",
+    "microtopic_name": "Concept and goals of HRD"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pareek and Rao, Designing and Managing Human Resource Systems",
+    "T.V. Rao, Readings in Human Resource Development; HRD Audit",
+    "Nadler, L. (1970), Developing Human Resources; Nadler and Nadler (1989), Developing Human Resources (3rd ed.)",
+    "McLagan, P. (1989), Models for HRD Practice, ASTD"
+  ],
+  "one_line": "Human resource development is the planned, continuous process of helping employees acquire capabilities for present and future roles, develop their potential, and build a culture of trust and teamwork.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Give T.V. Rao's definition of HRD.",
+      "answer": "A process by which employees are continuously helped, in a planned way, to acquire capabilities for present and future roles, develop their potential and build an enabling culture.",
+      "section_key": "concept"
+    },
+    {
+      "key": "coined",
+      "prompt": "Who coined the term HRD?",
+      "answer": "Leonard Nadler, in 1969.",
+      "section_key": "concept"
+    },
+    {
+      "key": "india",
+      "prompt": "Who introduced HRD in India, and where?",
+      "answer": "Udai Pareek and T.V. Rao, at Larsen & Toubro in 1975.",
+      "section_key": "concept"
+    },
+    {
+      "key": "goals",
+      "prompt": "State three goals of HRD.",
+      "answer": "Develop individual capabilities, improve dyadic and team relationships, and build organisational capability and culture.",
+      "section_key": "goals"
+    },
+    {
+      "key": "mclagan",
+      "prompt": "Name McLagan's three components of HRD.",
+      "answer": "Training and development, organisation development and career development.",
+      "section_key": "concept"
+    },
+    {
+      "key": "hrm",
+      "prompt": "How does HRD differ from HRM?",
+      "answer": "HRM is the wider maintenance-oriented function; HRD is its development-oriented part, proactive and continuous.",
+      "section_key": "compare"
+    },
+    {
+      "key": "climate",
+      "prompt": "What does HRD climate stand on?",
+      "answer": "OCTAPACE values: openness, confrontation, trust, authenticity, proaction, autonomy, collaboration, experimentation.",
+      "section_key": "goals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Leonard Nadler** introduced the term **human resource development** at an American Society for Training and Development conference in **1969**, defining it as '**organised learning experiences in a definite time period to increase the possibility of improving job performance and growth**'. In India, **Udai Pareek and T.V. Rao** designed the first integrated HRD system for **Larsen & Toubro** in **1975**."
+        },
+        {
+          "type": "paragraph",
+          "text": "**T.V. Rao**: HRD is 'a process by which the employees of an organisation are **continuously helped in a planned way** to: (a) acquire or sharpen **capabilities** required to perform various functions associated with their **present or expected future roles**; (b) develop their general capabilities as individuals and **discover and exploit their inner potential** for their own and organisational development purposes; and (c) develop an **organisational culture** in which supervisor–subordinate relationships, teamwork and collaboration among sub-units are strong and contribute to the professional well-being, motivation and pride of employees.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Planned and systematic",
+              "Not left to chance"
+            ],
+            [
+              "Continuous",
+              "No end point: learning goes on"
+            ],
+            [
+              "Development of competencies",
+              "Knowledge, skills, attitudes, values"
+            ],
+            [
+              "Individual, dyad, team and organisation",
+              "Operates at all four levels"
+            ],
+            [
+              "Both ends and means",
+              "Serves employees' growth and organisational effectiveness"
+            ],
+            [
+              "A system of sub-systems",
+              "Appraisal, training, career planning, OD and others, mutually linked"
+            ],
+            [
+              "Joint responsibility",
+              "Top management, line managers, HRD department and the employee"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Patricia McLagan** (1989) defined HRD as 'the integrated use of **training and development, organisation development and career development** to improve individual, group and organisational effectiveness'."
+        }
+      ]
+    },
+    {
+      "key": "goals",
+      "title": "Goals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "Individual",
+              "Develop each employee's capabilities and potential; increase self-awareness, motivation and commitment"
+            ],
+            [
+              "Dyad (superior–subordinate)",
+              "Build trust, mutuality and help between each employee and his supervisor"
+            ],
+            [
+              "Team",
+              "Strengthen collaboration within and between groups"
+            ],
+            [
+              "Organisation",
+              "Build self-renewing capability, a healthy climate and readiness for change"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Right people for present and future jobs: **competent** employees."
+            },
+            {
+              "text": "A **committed** workforce with high morale."
+            },
+            {
+              "text": "A **culture** of openness, trust and collaboration (the **OCTAPACE** values)."
+            },
+            {
+              "text": "Higher **productivity, quality** and customer satisfaction."
+            },
+            {
+              "text": "Better **quality of work life** and employee growth."
+            },
+            {
+              "text": "Capacity to manage **change** and to provide **succession**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rao sums up the outcome as **competence, commitment and culture**: the three Cs."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "HRD, HRM and personnel management",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Personnel management / HRM (maintenance view)",
+            "HRD"
+          ],
+          "rows": [
+            [
+              "Orientation",
+              "Maintenance: recruit, pay, administer, discipline",
+              "Development: build capability"
+            ],
+            [
+              "Nature",
+              "Often reactive",
+              "Proactive"
+            ],
+            [
+              "Scope",
+              "Wider: all people-related functions",
+              "A part of HRM, focused on learning and growth"
+            ],
+            [
+              "View of people",
+              "A resource to be managed; a cost",
+              "An asset with unlimited potential"
+            ],
+            [
+              "Responsibility",
+              "Mainly the personnel department",
+              "Every manager"
+            ],
+            [
+              "Motivators",
+              "Pay and rewards",
+              "Job challenge, growth, recognition"
+            ],
+            [
+              "Aim",
+              "Efficiency",
+              "Competence, commitment, culture"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HRM",
+            "definition": "The whole function of acquiring, developing, rewarding and maintaining people."
+          },
+          "b": {
+            "term": "HRD",
+            "definition": "The developmental part: training, career, appraisal for growth, OD."
+          },
+          "difference": "HRD is a sub-set of HRM.",
+          "test": "Payroll and compliance are HRM; a mentoring scheme is HRD.",
+          "common_error": "Treating HRD as another name for training."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A public sector bank recruits 500 officers a year. Attrition in the first three years is 22%, branch managers complain that new officers 'cannot take decisions', and a third of chief managers retire within five years. Frame HRD goals for the bank at each level.",
+          "steps": [
+            "Individual: structured induction and role-based training so that officers handle credit and operations independently within 18 months.",
+            "Dyad: each new officer assigned a mentor; branch managers trained in coaching and feedback.",
+            "Team: cross-functional projects to reduce silos between credit and operations.",
+            "Organisation: a succession pipeline for chief manager posts; a climate survey to track trust and openness."
+          ],
+          "answer": "Four goals at four levels, tied to the bank's needs: competence (decision-making), commitment (lower attrition) and continuity (succession)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why HRD matters now",
+              "text": "Technology change, competition, a knowledge economy and employees' rising expectations."
+            },
+            {
+              "label": "Pre-conditions",
+              "text": "Top management commitment, a supportive climate, competent HRD staff, line managers' involvement, linkage with business plans."
+            },
+            {
+              "label": "Measured by",
+              "text": "HRD audit, climate surveys, competency levels, retention and readiness for key posts."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is HRD the HR department's job?",
+              "a": "The department designs and monitors the systems, but development happens on the job. Without line managers who appraise, coach and delegate, and employees who take responsibility for their own growth, HRD systems remain forms and procedures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The term HRD was coined by Leonard Nadler."
+            },
+            {
+              "angle": "HRD in India was pioneered by Udai Pareek and T.V. Rao at L&T."
+            },
+            {
+              "angle": "HRD is a continuous and planned process."
+            },
+            {
+              "angle": "HRD aims at competence, commitment and culture."
+            },
+            {
+              "angle": "McLagan: training and development, organisation development, career development."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

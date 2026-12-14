@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-leader-vs-manager",
+  "title": "Leader vs manager",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "d27a11ec-2154-4311-bc6e-2e1cc659fab6",
+    "microtopic_name": "Leader vs manager"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Zaleznik, A. (1977), 'Managers and Leaders: Are They Different?', Harvard Business Review",
+    "Kotter, J. (1990), A Force for Change: How Leadership Differs from Management",
+    "Bennis and Nanus (1985), Leaders",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "A manager holds formal authority and works through planning, organising and control to produce order; a leader influences people through vision and personal qualities to produce change. Organisations need both.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "leadership",
+      "prompt": "Define leadership.",
+      "answer": "The ability to influence a group towards the achievement of a vision or set of goals.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "power",
+      "prompt": "What is the source of a manager's power?",
+      "answer": "Formal authority from position.",
+      "section_key": "compare"
+    },
+    {
+      "key": "lpower",
+      "prompt": "What is the source of a leader's power?",
+      "answer": "Personal qualities and the acceptance of followers.",
+      "section_key": "compare"
+    },
+    {
+      "key": "bennis",
+      "prompt": "State Bennis's distinction.",
+      "answer": "Managers do things right; leaders do the right things.",
+      "section_key": "compare"
+    },
+    {
+      "key": "kotter",
+      "prompt": "How does Kotter distinguish the two?",
+      "answer": "Management copes with complexity (planning, organising, controlling); leadership copes with change (direction, aligning, motivating).",
+      "section_key": "kotter"
+    },
+    {
+      "key": "all",
+      "prompt": "Are all managers leaders?",
+      "answer": "No. A manager is a leader only if subordinates follow willingly; and a leader may hold no managerial post.",
+      "section_key": "compare"
+    },
+    {
+      "key": "informal",
+      "prompt": "What is an informal leader?",
+      "answer": "A person who influences others without holding formal authority.",
+      "section_key": "definitions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Definitions",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Management",
+              "definition": "Getting things done through others by planning, organising, staffing, directing and controlling."
+            },
+            {
+              "term": "Manager",
+              "definition": "A person appointed to a position with formal authority over subordinates and resources."
+            },
+            {
+              "term": "Leadership",
+              "definition": "The ability to **influence** a group towards the achievement of a vision or set of goals."
+            },
+            {
+              "term": "Leader",
+              "definition": "A person others **follow willingly**; may be formal (appointed) or informal (emergent)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Leadership is **one part of managing**: it belongs to the directing function. But it also exists **outside** management: in informal groups, movements and teams with no appointed head."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Manager",
+            "Leader"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Appointed to a position",
+              "Emerges; accepted by followers"
+            ],
+            [
+              "Power",
+              "Formal authority: legitimate, reward, coercive",
+              "Personal influence: referent and expert power"
+            ],
+            [
+              "Relationship",
+              "Superior and subordinates",
+              "Leader and followers"
+            ],
+            [
+              "Focus",
+              "Systems, structure, procedures",
+              "People, vision, direction"
+            ],
+            [
+              "Orientation",
+              "Stability, order, short-term results",
+              "Change, innovation, long-term"
+            ],
+            [
+              "Approach",
+              "Plans, organises, controls",
+              "Inspires, aligns, motivates"
+            ],
+            [
+              "Asks",
+              "How and when?",
+              "What and why?"
+            ],
+            [
+              "Relies on",
+              "Control",
+              "Trust"
+            ],
+            [
+              "Attitude to status quo",
+              "Accepts and administers it",
+              "Challenges it"
+            ],
+            [
+              "Scope",
+              "Exists only in formal organisations",
+              "Exists in formal and informal groups"
+            ],
+            [
+              "Functions",
+              "All five managerial functions",
+              "Mainly directing: influencing people"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Warren Bennis**: 'Managers are people who **do things right**; leaders are people who **do the right things**.' **Abraham Zaleznik** (1977) argued that the two are different kinds of people: managers seek order and are impersonal about goals; leaders tolerate chaos and are personally committed to goals."
+        }
+      ]
+    },
+    {
+      "key": "kotter",
+      "title": "Kotter's view",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Task",
+            "Management: coping with complexity",
+            "Leadership: coping with change"
+          ],
+          "rows": [
+            [
+              "Deciding what to do",
+              "Planning and budgeting",
+              "Setting a direction: vision and strategy"
+            ],
+            [
+              "Creating the network to do it",
+              "Organising and staffing",
+              "Aligning people: communicating the direction, building coalitions"
+            ],
+            [
+              "Ensuring it gets done",
+              "Controlling and problem-solving",
+              "Motivating and inspiring"
+            ],
+            [
+              "Outcome",
+              "Predictability and order",
+              "Useful change"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**John Kotter** holds that both are necessary: strong management without leadership gives a bureaucratic, stifling organisation; strong leadership without management gives a messianic, chaotic one. Most firms, he argued, are **over-managed and under-led**."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A public sector bank's regional office gets a new head. She (a) fixes branch-wise targets and a monthly review calendar; (b) reorganises the credit processing cell; (c) tours branches telling staff the region will be the bank's first fully digital region within two years and why it matters to their careers; (d) persuades sceptical senior branch managers to champion the idea. Which acts are management and which leadership?",
+          "steps": [
+            "(a) Planning and control: management.",
+            "(b) Organising: management.",
+            "(c) Setting direction and inspiring: leadership.",
+            "(d) Aligning people: leadership."
+          ],
+          "answer": "She is acting as both. Targets and structure alone would give compliance; vision alone would give enthusiasm without delivery."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Combination",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Strong manager, strong leader",
+              "Order and direction: the ideal"
+            ],
+            [
+              "Strong manager, weak leader",
+              "Efficient but uninspired; resists change"
+            ],
+            [
+              "Weak manager, strong leader",
+              "Exciting but disorganised; promises outrun delivery"
+            ],
+            [
+              "Weak in both",
+              "Drift"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Formal leader",
+            "definition": "Holds a position and has authority to direct."
+          },
+          "b": {
+            "term": "Informal leader",
+            "definition": "Has no position but commands following through personality or expertise."
+          },
+          "difference": "Authority versus acceptance.",
+          "test": "A senior clerk whom everyone consults is an informal leader.",
+          "common_error": "Assuming the person with the title is the one people follow."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Authority",
+            "definition": "The right to command, given by the organisation."
+          },
+          "b": {
+            "term": "Influence",
+            "definition": "The ability to change others' behaviour, earned from followers."
+          },
+          "difference": "A manager needs only the first; a leader needs the second.",
+          "test": "Followers can withdraw influence but not authority.",
+          "common_error": "Equating power with leadership."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Every manager should be a leader, but **not every leader is a manager**."
+            },
+            {
+              "text": "Leadership is a **part** of management (directing), not the whole of it."
+            },
+            {
+              "text": "The distinction is of **roles**, not necessarily of persons: the same individual can do both."
+            },
+            {
+              "text": "Followers make a leader; **subordinates** are assigned to a manager."
+            },
+            {
+              "text": "Management is concerned with **efficiency**; leadership with **effectiveness** and direction."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is leadership superior to management?",
+              "a": "No. The modern view is that they are complementary. Vision without planning, budgets and control does not get executed; systems without direction and commitment do not adapt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Managers do things right; leaders do the right things (Bennis)."
+            },
+            {
+              "angle": "A manager's authority is formal; a leader's power is personal."
+            },
+            {
+              "angle": "Leadership is part of the directing function."
+            },
+            {
+              "angle": "Kotter: management copes with complexity, leadership with change."
+            },
+            {
+              "angle": "All managers are not leaders; all leaders are not managers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

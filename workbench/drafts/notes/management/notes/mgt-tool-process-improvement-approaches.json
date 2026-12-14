@@ -1,0 +1,404 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-process-improvement-approaches",
+  "title": "Process improvement approaches",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "c3f45149-5b60-442a-a1de-917f2d39dfb6",
+    "microtopic_name": "Process improvement approaches"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Deming, W.E. (1986), Out of the Crisis",
+    "Juran, J.M., Juran's Quality Handbook",
+    "Hammer and Champy (1993), Reengineering the Corporation",
+    "Womack and Jones (1996), Lean Thinking",
+    "Goldratt, E.M. (1984), The Goal",
+    "ISO 9001:2015, Quality management systems"
+  ],
+  "one_line": "Process improvement approaches range from continuous, incremental methods (PDCA, Kaizen, TQM, Lean, Six Sigma) to radical redesign (business process re-engineering); benchmarking and the theory of constraints help decide where to act.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pdca",
+      "prompt": "Expand PDCA.",
+      "answer": "Plan, Do, Check, Act: the Deming (Shewhart) cycle.",
+      "section_key": "continuous"
+    },
+    {
+      "key": "kaizen",
+      "prompt": "What is Kaizen?",
+      "answer": "Continuous, incremental improvement involving everyone.",
+      "section_key": "continuous"
+    },
+    {
+      "key": "bpr",
+      "prompt": "What is BPR?",
+      "answer": "Fundamental rethinking and radical redesign of processes for dramatic improvement.",
+      "section_key": "radical"
+    },
+    {
+      "key": "six",
+      "prompt": "What is the Six Sigma improvement cycle?",
+      "answer": "DMAIC: define, measure, analyse, improve, control.",
+      "section_key": "continuous"
+    },
+    {
+      "key": "lean",
+      "prompt": "What does Lean target?",
+      "answer": "Waste: activities that add no value for the customer.",
+      "section_key": "continuous"
+    },
+    {
+      "key": "toc",
+      "prompt": "What does the theory of constraints focus on?",
+      "answer": "The bottleneck that limits the output of the whole system.",
+      "section_key": "others"
+    },
+    {
+      "key": "bench",
+      "prompt": "What is benchmarking?",
+      "answer": "Comparing one's processes and performance with the best in class to find and adopt better practices.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "frame",
+      "title": "What a process is, and two routes to improving it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **process** is a set of linked activities that takes inputs and produces an output of value to a customer: sanctioning a loan, settling a claim, opening an account. **Process improvement** aims to make it **faster, cheaper, more reliable and better** for the customer."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Route",
+            "Nature",
+            "Approaches"
+          ],
+          "rows": [
+            [
+              "Continuous improvement",
+              "Incremental, ongoing, low-risk, bottom-up",
+              "PDCA, Kaizen, TQM, Lean, Six Sigma, quality circles"
+            ],
+            [
+              "Radical redesign",
+              "One-time, dramatic, high-risk, top-down",
+              "Business process re-engineering"
+            ],
+            [
+              "Supporting methods",
+              "Help find where and what to improve",
+              "Benchmarking, theory of constraints, ISO 9001, process mapping"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "continuous",
+      "title": "Continuous improvement approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Core idea",
+            "Key names and tools"
+          ],
+          "rows": [
+            [
+              "PDCA cycle",
+              "**Plan** a change, **do** it on a small scale, **check** results, **act** to standardise or revise; repeat",
+              "Shewhart, Deming; also PDSA (study)"
+            ],
+            [
+              "Kaizen",
+              "Small improvements every day by everyone",
+              "Masaaki Imai; suggestion schemes, gemba walks, 5S"
+            ],
+            [
+              "Total quality management (TQM)",
+              "Organisation-wide commitment to customer-defined quality, continuous improvement, employee involvement, decisions on data",
+              "Deming's 14 points, Juran's trilogy (planning, control, improvement), Crosby ('quality is free', zero defects), Ishikawa"
+            ],
+            [
+              "Lean",
+              "Eliminate waste (muda); flow and pull; value stream",
+              "Toyota Production System; Ohno; value stream mapping, kanban, just-in-time"
+            ],
+            [
+              "Six Sigma",
+              "Reduce variation to 3.4 defects per million opportunities using data",
+              "Motorola (Bill Smith), GE; DMAIC, belts"
+            ],
+            [
+              "Lean Six Sigma",
+              "Speed (Lean) plus accuracy (Six Sigma)",
+              "—"
+            ],
+            [
+              "Quality circles",
+              "Small volunteer groups of workers solving work problems",
+              "Ishikawa; Japan, 1960s"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "The seven basic quality tools (Ishikawa)",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Cause-and-effect (fishbone) diagram",
+              "Find root causes"
+            ],
+            [
+              "Check sheet",
+              "Collect data"
+            ],
+            [
+              "Control chart",
+              "Monitor process stability"
+            ],
+            [
+              "Histogram",
+              "Show distribution"
+            ],
+            [
+              "Pareto chart",
+              "Rank causes: the vital few"
+            ],
+            [
+              "Scatter diagram",
+              "Show relationships"
+            ],
+            [
+              "Flow chart / stratification",
+              "Map the process; separate data by source"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "radical",
+      "title": "Radical redesign: BPR",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Business process re-engineering** (Hammer and Champy, 1993) is 'the **fundamental rethinking and radical redesign** of business processes to achieve **dramatic improvements** in critical measures of performance such as cost, quality, service and speed'. It starts from a **clean sheet**, is driven from the top, and uses **information technology** as an enabler."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Continuous improvement (Kaizen / TQM)",
+            "Re-engineering (BPR)"
+          ],
+          "rows": [
+            [
+              "Change",
+              "Incremental",
+              "Radical"
+            ],
+            [
+              "Starting point",
+              "Existing process",
+              "Clean slate"
+            ],
+            [
+              "Frequency",
+              "Continuous",
+              "One-time"
+            ],
+            [
+              "Participation",
+              "Bottom-up",
+              "Top-down"
+            ],
+            [
+              "Risk",
+              "Low to moderate",
+              "High"
+            ],
+            [
+              "Typical scope",
+              "Within functions",
+              "Cross-functional"
+            ],
+            [
+              "Primary enabler",
+              "Statistical control, people",
+              "Information technology"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Supporting approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Idea"
+          ],
+          "rows": [
+            [
+              "Benchmarking",
+              "Measure against the best: internal, competitive, functional or generic; pioneered at Xerox (Robert Camp)"
+            ],
+            [
+              "Theory of constraints (Goldratt)",
+              "Every system has a bottleneck; five focusing steps: identify, exploit, subordinate, elevate, repeat"
+            ],
+            [
+              "ISO 9001",
+              "A quality management system standard based on the process approach, risk-based thinking and PDCA"
+            ],
+            [
+              "Process mapping and value stream mapping",
+              "Draw the process as it is; find delays, hand-offs and rework"
+            ],
+            [
+              "Business process management (BPM)",
+              "Ongoing discipline of modelling, automating, measuring and optimising processes"
+            ],
+            [
+              "Robotic process automation",
+              "Software robots perform rule-based steps"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank's home-loan sanction takes 21 days against a competitor's 7. Mapping shows 9 hand-offs, files waiting 12 days in queues, 18% of applications returned for missing documents, and legal verification as the slowest step. Which approaches apply, and how?",
+          "steps": [
+            "Benchmarking: the 7-day competitor sets the target and shows practices to study.",
+            "Lean: queues and hand-offs are waste; cut hand-offs, process files in flow, not in batches.",
+            "Six Sigma (DMAIC): the 18% return rate is a defect; find root causes (unclear checklist) and control them.",
+            "Theory of constraints: legal verification is the bottleneck; add capacity there first.",
+            "Kaizen / PDCA: branch teams test a single-visit document checklist and standardise what works.",
+            "BPR, if incremental gains are not enough: redesign as a digital, straight-through process with one case owner."
+          ],
+          "answer": "Several approaches are combined: benchmarking sets the goal, Lean removes delay, Six Sigma removes errors, TOC fixes the bottleneck, and BPR is held for a full redesign."
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "Choosing and comparing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "If the main problem is",
+            "Lead approach"
+          ],
+          "rows": [
+            [
+              "Delay, queues, excess steps",
+              "Lean"
+            ],
+            [
+              "Errors, defects, variation",
+              "Six Sigma"
+            ],
+            [
+              "One step limiting the whole flow",
+              "Theory of constraints"
+            ],
+            [
+              "A process that is fundamentally obsolete",
+              "BPR"
+            ],
+            [
+              "Unknown performance gap",
+              "Benchmarking"
+            ],
+            [
+              "Need for a general improvement culture",
+              "TQM and Kaizen"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lean",
+            "definition": "Removes waste to improve flow and speed."
+          },
+          "b": {
+            "term": "Six Sigma",
+            "definition": "Removes variation to improve accuracy and consistency."
+          },
+          "difference": "Speed versus precision.",
+          "test": "Waiting time: Lean. Error rate: Six Sigma.",
+          "common_error": "Treating the two as rival systems; they are combined."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "TQM",
+            "definition": "A philosophy and culture of quality across the organisation."
+          },
+          "b": {
+            "term": "Six Sigma",
+            "definition": "A structured, project-based method with a numerical defect target and trained belts."
+          },
+          "difference": "Broad philosophy versus specific methodology.",
+          "test": "TQM came first; Six Sigma added statistical rigour and financial accountability.",
+          "common_error": "Saying Six Sigma replaced the need for a quality culture."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should an organisation pick one approach?",
+              "a": "No. They address different problems and share common roots: customer focus, measurement and the PDCA logic. Most organisations use continuous improvement as the norm and reserve radical redesign for processes that incremental change cannot rescue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PDCA: plan, do, check, act (Deming cycle)."
+            },
+            {
+              "angle": "Kaizen means continuous improvement."
+            },
+            {
+              "angle": "BPR involves radical redesign of processes."
+            },
+            {
+              "angle": "Six Sigma uses the DMAIC methodology."
+            },
+            {
+              "angle": "Benchmarking compares performance with the best in class."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

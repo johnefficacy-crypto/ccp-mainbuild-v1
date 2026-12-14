@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-goleman-leadership-styles",
+  "title": "Goleman's leadership styles",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "bff56ed0-87bb-469d-9054-d64a8f4f47ad",
+    "microtopic_name": "Goleman's leadership styles"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Goleman, D. (2000), 'Leadership That Gets Results', Harvard Business Review",
+    "Goleman, Boyatzis and McKee (2002), Primal Leadership"
+  ],
+  "one_line": "Daniel Goleman described six leadership styles, each rooted in emotional intelligence: coercive, authoritative, affiliative, democratic, pacesetting and coaching. Effective leaders switch among them as the situation requires.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Name Goleman's six leadership styles.",
+      "answer": "Coercive (commanding), authoritative (visionary), affiliative, democratic, pacesetting and coaching.",
+      "section_key": "six"
+    },
+    {
+      "key": "best",
+      "prompt": "Which style has the most positive effect on climate?",
+      "answer": "Authoritative (visionary).",
+      "section_key": "climate"
+    },
+    {
+      "key": "negative",
+      "prompt": "Which two styles have a negative effect on climate?",
+      "answer": "Coercive and pacesetting.",
+      "section_key": "climate"
+    },
+    {
+      "key": "phrase-auth",
+      "prompt": "Which phrase sums up the authoritative style?",
+      "answer": "'Come with me.'",
+      "section_key": "six"
+    },
+    {
+      "key": "phrase-pace",
+      "prompt": "Which phrase sums up the pacesetting style?",
+      "answer": "'Do as I do, now.'",
+      "section_key": "six"
+    },
+    {
+      "key": "basis",
+      "prompt": "On what are the six styles based?",
+      "answer": "Components of emotional intelligence.",
+      "section_key": "six"
+    },
+    {
+      "key": "how-many",
+      "prompt": "How many styles do the most effective leaders use?",
+      "answer": "Four or more, switching flexibly; especially authoritative, democratic, affiliative and coaching.",
+      "section_key": "climate"
+    }
+  ],
+  "sections": [
+    {
+      "key": "six",
+      "title": "The six styles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In '**Leadership That Gets Results**' (Harvard Business Review, **2000**), **Daniel Goleman** drew on a study by the consulting firm Hay/McBer of nearly 3,900 executives. It found **six distinct leadership styles**, each springing from different components of **emotional intelligence**, and each with a measurable effect on the working **climate** and hence on results."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "In a phrase",
+            "What the leader does",
+            "Underlying EI competencies"
+          ],
+          "rows": [
+            [
+              "Coercive (commanding)",
+              "'Do what I tell you.'",
+              "Demands immediate compliance",
+              "Drive to achieve, initiative, self-control"
+            ],
+            [
+              "Authoritative (visionary)",
+              "'Come with me.'",
+              "Mobilises people towards a vision",
+              "Self-confidence, empathy, change catalyst"
+            ],
+            [
+              "Affiliative",
+              "'People come first.'",
+              "Creates harmony and emotional bonds",
+              "Empathy, building relationships, communication"
+            ],
+            [
+              "Democratic",
+              "'What do you think?'",
+              "Forges consensus through participation",
+              "Collaboration, team leadership, communication"
+            ],
+            [
+              "Pacesetting",
+              "'Do as I do, now.'",
+              "Sets high standards for performance and exemplifies them",
+              "Conscientiousness, drive to achieve, initiative"
+            ],
+            [
+              "Coaching",
+              "'Try this.'",
+              "Develops people for the future",
+              "Developing others, empathy, self-awareness"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In *Primal Leadership* (2002) the first two were renamed **commanding** and **visionary**; the first four below are called **resonant** styles and the other two **dissonant** if overused."
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "Effect on climate, and when to use each",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "Overall impact on climate",
+            "Works best"
+          ],
+          "rows": [
+            [
+              "Coercive",
+              "**Negative**",
+              "In a crisis, to kick-start a turnaround, or with problem employees"
+            ],
+            [
+              "Authoritative",
+              "**Most strongly positive**",
+              "When change requires a new vision or clear direction is needed"
+            ],
+            [
+              "Affiliative",
+              "Positive",
+              "To heal rifts in a team or motivate people in stressful times"
+            ],
+            [
+              "Democratic",
+              "Positive",
+              "To build buy-in or consensus, or get input from valuable employees"
+            ],
+            [
+              "Pacesetting",
+              "**Negative**",
+              "To get quick results from a highly motivated and competent team"
+            ],
+            [
+              "Coaching",
+              "Positive",
+              "To help an employee improve performance or develop long-term strengths"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Climate was measured on six factors: **flexibility, responsibility, standards, rewards, clarity and commitment**. Goleman's central finding: leaders who have **mastered four or more styles**, especially the authoritative, democratic, affiliative and coaching styles, have the best climate and business performance. The styles are like **golf clubs in a bag**: the skilled player picks the club the shot requires."
+        }
+      ]
+    },
+    {
+      "key": "cautions",
+      "title": "Cautions for each style",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "Risk when overused"
+          ],
+          "rows": [
+            [
+              "Coercive",
+              "Kills flexibility and motivation; people stop taking initiative"
+            ],
+            [
+              "Authoritative",
+              "Fails when the leader works with experts who know more than he does, or becomes overbearing"
+            ],
+            [
+              "Affiliative",
+              "Poor performance goes uncorrected; people get little direction"
+            ],
+            [
+              "Democratic",
+              "Endless meetings; confusion in a crisis"
+            ],
+            [
+              "Pacesetting",
+              "Staff feel overwhelmed and distrusted; the leader takes over tasks instead of developing people"
+            ],
+            [
+              "Coaching",
+              "Fails with employees who resist learning, or when the leader lacks skill or time"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A new chief executive inherits a demoralised company after a failed merger. In her first year she (a) announces an immediate freeze on discretionary spending and removes two obstructive executives; (b) lays out where the company will be in three years and why; (c) holds informal lunches to rebuild trust between the two legacy teams; (d) asks functional heads to work out the integration plan together; (e) spends an hour a month with each direct report on their development. Name the styles.",
+          "steps": [
+            "(a) Coercive: a crisis measure, used briefly.",
+            "(b) Authoritative.",
+            "(c) Affiliative.",
+            "(d) Democratic.",
+            "(e) Coaching."
+          ],
+          "answer": "Five styles in one year, each fitted to a need. She has avoided pacesetting, which would overwhelm a shaken organisation."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Authoritative (Goleman)",
+            "definition": "States the end and gives people freedom over the means; inspiring."
+          },
+          "b": {
+            "term": "Authoritarian / autocratic (Lewin)",
+            "definition": "Dictates both ends and means; demands obedience."
+          },
+          "difference": "Vision with freedom versus command with control.",
+          "test": "Goleman's authoritative is positive; his coercive style is the autocratic one.",
+          "common_error": "Reading 'authoritative' as 'autocratic'."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pacesetting",
+            "definition": "Leader models high standards and expects others to match immediately; low patience."
+          },
+          "b": {
+            "term": "Coaching",
+            "definition": "Leader helps others build their own capability over time; high patience."
+          },
+          "difference": "Results now versus development for later.",
+          "test": "A pacesetter redoes weak work himself; a coach asks questions.",
+          "common_error": "Thinking a hard-working role model is always a good leader."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Lewin (1939)",
+            "Nearest Goleman style"
+          ],
+          "rows": [
+            [
+              "Autocratic",
+              "Coercive"
+            ],
+            [
+              "Democratic",
+              "Democratic"
+            ],
+            [
+              "Laissez-faire",
+              "None: Goleman has no hands-off style"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a leader really change style, or is style personality?",
+              "a": "Goleman's answer is that styles rest on emotional intelligence competencies, which can be learned with practice and feedback. A leader weak in one style can build the underlying competency or add team members who have it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Goleman identified six leadership styles."
+            },
+            {
+              "angle": "'Come with me': authoritative (visionary) style."
+            },
+            {
+              "angle": "'People come first': affiliative style."
+            },
+            {
+              "angle": "'Do as I do, now': pacesetting style."
+            },
+            {
+              "angle": "Coercive and pacesetting styles have a negative impact on climate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

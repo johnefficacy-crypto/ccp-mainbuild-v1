@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-nadlers-hrd-functions",
+  "title": "Nadler's HRD functions",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "b04d31f5-95b1-4930-81e9-a553b2c55328",
+    "microtopic_name": "Nadler's HRD functions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Nadler, L. (1970), Developing Human Resources; Nadler and Nadler (1989), Developing Human Resources (3rd ed.)",
+    "Nadler, L. (ed.) (1984), The Handbook of Human Resource Development",
+    "Dessler, G., Human Resource Management"
+  ],
+  "one_line": "Leonard Nadler divided HRD into three activity areas: training, focused on the present job; education, focused on a future job; and development, focused on general growth with no specific job in view.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name Nadler's three HRD activity areas.",
+      "answer": "Training, education and development.",
+      "section_key": "three"
+    },
+    {
+      "key": "training",
+      "prompt": "What is the focus of training in Nadler's model?",
+      "answer": "The employee's present job.",
+      "section_key": "three"
+    },
+    {
+      "key": "education",
+      "prompt": "What is the focus of education?",
+      "answer": "A future job for which the employee is being prepared.",
+      "section_key": "three"
+    },
+    {
+      "key": "development",
+      "prompt": "What is the focus of development?",
+      "answer": "General growth of the individual and the organisation, not related to a specific job.",
+      "section_key": "three"
+    },
+    {
+      "key": "risk",
+      "prompt": "Which of the three carries the highest risk for the organisation?",
+      "answer": "Development, since returns are distant and uncertain; training carries the least.",
+      "section_key": "three"
+    },
+    {
+      "key": "definition",
+      "prompt": "How did Nadler define HRD?",
+      "answer": "Organised learning experiences in a definite time period to increase the possibility of improving job performance and growth.",
+      "section_key": "definition"
+    },
+    {
+      "key": "roles",
+      "prompt": "Name Nadler's three roles of the HRD practitioner.",
+      "answer": "Learning specialist, manager of HRD and consultant.",
+      "section_key": "roles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Nadler's definition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Leonard Nadler** of George Washington University, who gave HRD its name in **1969**, defined it as '**organised learning experiences provided by employers within a specified period of time to bring about the possibility of performance improvement and/or personal growth**'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phrase",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Organised learning experiences",
+              "Intentional and structured, with objectives, a plan and evaluation; not incidental learning"
+            ],
+            [
+              "Provided by employers",
+              "The organisation is responsible, though delivery may be outside"
+            ],
+            [
+              "Within a specified period",
+              "A definite time frame allows evaluation"
+            ],
+            [
+              "Possibility of",
+              "Learning can be ensured; its use on the job depends on the supervisor and the workplace"
+            ],
+            [
+              "Performance improvement and/or personal growth",
+              "The two purposes of HRD"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "three",
+      "title": "The three activity areas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Training",
+            "Education",
+            "Development"
+          ],
+          "rows": [
+            [
+              "Focus",
+              "**Present job** of the learner",
+              "A **future job** for which the learner is being prepared",
+              "**Not job-related**: growth of the person and the organisation"
+            ],
+            [
+              "Purpose",
+              "Improve performance now",
+              "Prepare for promotion or a different, identified position",
+              "Broaden outlook; prepare for an uncertain future"
+            ],
+            [
+              "Time of use",
+              "Immediately",
+              "In the near future",
+              "Indefinite"
+            ],
+            [
+              "Evaluation",
+              "Easy: behaviour on the job",
+              "Harder: must wait until the person is in the new job",
+              "Very difficult"
+            ],
+            [
+              "Financial classification",
+              "Expense",
+              "Investment, short-term",
+              "Investment, long-term"
+            ],
+            [
+              "Risk to the organisation",
+              "Low",
+              "Medium",
+              "High"
+            ],
+            [
+              "Example",
+              "A teller trained on a new core banking module",
+              "An officer sent on a credit management course before promotion to branch manager",
+              "A sabbatical, a liberal arts seminar, a leadership retreat"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nadler's use of the words differs from everyday use: for him **'education' is preparation for a specified future job**, and **'development' is open-ended growth**. Many later writers (and Gilley and Eggland) regroup the field as individual development, career development and organisation development."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the model",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify under Nadler's model: (a) a two-day workshop for loan officers on a revised appraisal format they must use from next month; (b) a six-month programme for selected assistant managers identified to head branches next year; (c) the company sponsoring employees for any evening course of their choice; (d) a machine operator shown how to run the lathe he has just been assigned.",
+          "steps": [
+            "(a) Training: present job, immediate use.",
+            "(b) Education: an identified future job.",
+            "(c) Development: no specific job in view.",
+            "(d) Training."
+          ],
+          "answer": "(a) and (d) are training; (b) is education; (c) is development. Risk and difficulty of evaluation rise from training to development."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Question a manager asks",
+            "If yes"
+          ],
+          "rows": [
+            [
+              "Is the learning for the job the person holds now?",
+              "Training"
+            ],
+            [
+              "Is it for a specific job the person will move to?",
+              "Education"
+            ],
+            [
+              "Is it for growth with no particular job in mind?",
+              "Development"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "roles",
+      "title": "Roles of the HRD practitioner",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Sub-roles"
+          ],
+          "rows": [
+            [
+              "Learning specialist",
+              "Facilitator of learning; designer of learning programmes; developer of instructional strategies"
+            ],
+            [
+              "Manager of HRD",
+              "Supervisor of HRD programmes; developer of HRD personnel; arranger of facilities and finance; maintainer of relations"
+            ],
+            [
+              "Consultant",
+              "Expert; advocate; stimulator; change agent"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nadler also set out the **critical events model** for designing training: identify the needs of the organisation, specify job performance, identify learner needs, determine objectives, build the curriculum, select instructional strategies, obtain instructional resources and conduct the training, with **evaluation and feedback** at every step."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison with common usage",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Nadler",
+            "Common textbook usage"
+          ],
+          "rows": [
+            [
+              "Training",
+              "Learning for the present job",
+              "Job-specific skill learning; short-term"
+            ],
+            [
+              "Education",
+              "Learning for a future job",
+              "Formal, general learning in institutions"
+            ],
+            [
+              "Development",
+              "Growth not tied to any job",
+              "Long-term growth of managers for future roles"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Training (Nadler)",
+            "definition": "For the job held now; payoff immediate; low risk."
+          },
+          "b": {
+            "term": "Education (Nadler)",
+            "definition": "For a job to be held later; payoff after the move; medium risk."
+          },
+          "difference": "Present job versus identified future job.",
+          "test": "Promotion-linked courses are education in Nadler's scheme.",
+          "common_error": "Calling preparation for promotion 'development' in a question on Nadler."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Education (Nadler)",
+            "definition": "Aimed at a known future position."
+          },
+          "b": {
+            "term": "Development (Nadler)",
+            "definition": "Aimed at no particular position; broad growth."
+          },
+          "difference": "Specific versus open-ended.",
+          "test": "If no target job can be named, it is development.",
+          "common_error": "Treating the two as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does Nadler say 'the possibility of' improved performance?",
+              "a": "Because HRD can produce learning but cannot guarantee that it is used. Whether the learner applies it depends on the supervisor's support, the tools available and the work climate, which lie outside the HRD function."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nadler's HRD functions: training, education, development."
+            },
+            {
+              "angle": "Training (Nadler): learning related to the present job."
+            },
+            {
+              "angle": "Education (Nadler): learning to prepare for a different, future job."
+            },
+            {
+              "angle": "Development (Nadler): learning for growth, not job-related."
+            },
+            {
+              "angle": "The term HRD was first used by Leonard Nadler in 1969."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

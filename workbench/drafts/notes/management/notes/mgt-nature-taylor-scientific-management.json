@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-taylor-scientific-management",
+  "title": "Taylor's scientific management",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "13785b33-e6ef-4cb5-839e-94394ed1ff49",
+    "microtopic_name": "Taylor's scientific management"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Taylor, F.W. (1911), The Principles of Scientific Management",
+    "Koontz and Weihrich, Essentials of Management",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "F.W. Taylor replaced rule of thumb with scientific study of work: finding the one best method, selecting and training workers scientifically, and securing cooperation through a mental revolution and incentive pay.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "father",
+      "prompt": "Who is the father of scientific management?",
+      "answer": "Frederick Winslow Taylor (1856–1915).",
+      "section_key": "taylor"
+    },
+    {
+      "key": "book",
+      "prompt": "Name his main book and year.",
+      "answer": "The Principles of Scientific Management, 1911.",
+      "section_key": "taylor"
+    },
+    {
+      "key": "principles",
+      "prompt": "State Taylor's four principles.",
+      "answer": "Science, not rule of thumb; harmony, not discord; cooperation, not individualism; development of each person to greatest efficiency.",
+      "section_key": "principles"
+    },
+    {
+      "key": "foremen",
+      "prompt": "How many foremen did functional foremanship use?",
+      "answer": "Eight: four in planning and four in production.",
+      "section_key": "techniques"
+    },
+    {
+      "key": "piece",
+      "prompt": "What is the differential piece rate system?",
+      "answer": "A higher rate per piece for workers who reach the standard output and a lower rate for those who do not.",
+      "section_key": "techniques"
+    },
+    {
+      "key": "mental",
+      "prompt": "What is mental revolution?",
+      "answer": "A complete change in the attitude of workers and management towards each other, from conflict to cooperation.",
+      "section_key": "principles"
+    },
+    {
+      "key": "motion",
+      "prompt": "Who developed motion study and therbligs?",
+      "answer": "Frank and Lillian Gilbreth.",
+      "section_key": "techniques"
+    }
+  ],
+  "sections": [
+    {
+      "key": "taylor",
+      "title": "Taylor and his work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Frederick Winslow Taylor** (1856–1915) rose from labourer to chief engineer at the **Midvale Steel Company** and later worked at **Bethlehem Steel**. He saw workers deliberately working slowly ('**soldiering**'), methods fixed by habit, and no standard for a fair day's work. He set out to find, by measurement and experiment, the **one best way** of doing each job. His books are *Shop Management* (1903) and ***The Principles of Scientific Management*** (**1911**). He defined management as 'knowing exactly what you want men to do and then seeing that they do it in the best and cheapest way'."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Four principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Science, not rule of thumb",
+              "Study each element of work scientifically and set the best method, in place of guesswork and tradition"
+            ],
+            [
+              "Harmony, not discord",
+              "Management and workers should see their interests as the same; this needs a **mental revolution** on both sides"
+            ],
+            [
+              "Cooperation, not individualism",
+              "Management and workers work together: management plans, workers execute; almost equal division of responsibility"
+            ],
+            [
+              "Development of each person to his or her greatest efficiency and prosperity",
+              "Scientific selection, training and placement of workers"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mental revolution** is the core: both sides stop quarrelling over the division of the surplus and work together to **increase** it, so that higher wages and higher profits come together."
+        }
+      ]
+    },
+    {
+      "key": "techniques",
+      "title": "Techniques",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Technique",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Time study",
+              "Stopwatch study to set the standard time for a job: a fair day's work"
+            ],
+            [
+              "Motion study",
+              "Eliminate wasteful movements (developed further by the **Gilbreths**: therbligs)"
+            ],
+            [
+              "Fatigue study",
+              "Decide the timing and length of rest pauses"
+            ],
+            [
+              "Method study",
+              "Find the one best way of doing the job"
+            ],
+            [
+              "Standardisation and simplification",
+              "Standard tools, materials and conditions; fewer varieties"
+            ],
+            [
+              "Differential piece rate system",
+              "Higher rate for those who meet the standard, lower for those who do not"
+            ],
+            [
+              "Functional foremanship",
+              "Specialised foremen in place of one all-purpose supervisor"
+            ],
+            [
+              "Scientific selection and training",
+              "Match the worker to the job"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Under the planning in-charge",
+            "Under the production in-charge"
+          ],
+          "rows": [
+            [
+              "Route clerk",
+              "Gang boss"
+            ],
+            [
+              "Instruction card clerk",
+              "Speed boss"
+            ],
+            [
+              "Time and cost clerk",
+              "Repair boss"
+            ],
+            [
+              "Disciplinarian",
+              "Inspector"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Standard output is 10 units a day. The rate is ₹50 a unit for workers reaching the standard and ₹40 a unit for others. Worker A makes 11 units and worker B makes 9. Find their wages.",
+          "steps": [
+            "A: 11 × 50 = ₹550.",
+            "B: 9 × 40 = ₹360."
+          ],
+          "answer": "A earns ₹550 and B ₹360: a difference of ₹190 for two units, a strong reward for reaching the standard and a penalty for missing it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Functional foremanship breaks Fayol's principle of **unity of command**: each worker takes orders from eight specialists."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Benefits",
+            "Criticism"
+          ],
+          "rows": [
+            [
+              "Large rises in productivity and wages",
+              "Treats workers as machines: 'economic man'"
+            ],
+            [
+              "Standard methods, tools and times",
+              "Monotony from extreme specialisation"
+            ],
+            [
+              "Planning separated from doing",
+              "Planning taken away from workers: no initiative"
+            ],
+            [
+              "Basis for work study and industrial engineering",
+              "Trade unions saw speeding-up, job losses and weaker bargaining"
+            ],
+            [
+              "Incentive wage systems",
+              "Narrow: shop-floor only; ignores the wider organisation and social needs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Contributor",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "Henry Gantt",
+              "Gantt chart; task and bonus plan"
+            ],
+            [
+              "Frank and Lillian Gilbreth",
+              "Motion study, therbligs, fatigue reduction"
+            ],
+            [
+              "Harrington Emerson",
+              "Twelve principles of efficiency"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Taylor",
+            "definition": "Bottom-up: efficiency of the worker and the shop floor; an engineer's view."
+          },
+          "b": {
+            "term": "Fayol",
+            "definition": "Top-down: general principles for managing the whole enterprise; an administrator's view."
+          },
+          "difference": "Shop floor versus general management.",
+          "test": "Functional foremanship (Taylor) conflicts with unity of command (Fayol).",
+          "common_error": "Attributing the 14 principles to Taylor."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is scientific management still relevant?",
+              "a": "Yes. Time and motion study, standard operating procedures, incentive pay and lean production all descend from it, though modern practice adds worker participation and attention to job satisfaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "F.W. Taylor is the father of scientific management."
+            },
+            {
+              "angle": "'Science, not rule of thumb' is a principle of scientific management."
+            },
+            {
+              "angle": "Functional foremanship has eight foremen."
+            },
+            {
+              "angle": "Mental revolution: change in attitude of workers and management."
+            },
+            {
+              "angle": "Motion study: Gilbreth; Gantt chart: Henry Gantt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
