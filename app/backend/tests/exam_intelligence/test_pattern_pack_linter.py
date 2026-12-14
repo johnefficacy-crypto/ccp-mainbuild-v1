@@ -261,7 +261,7 @@ _AUTHORED = sorted(WORKBENCH.glob("*/*.json"))
 
 
 def test_the_authored_packs_are_the_expected_set():
-    assert [f"{p.parent.name}/{p.name}" for p in _AUTHORED] == [
+    assert [f"{p.parent.name}/{p.name}" for p in _AUTHORED] == sorted([
         "ifsca-grade-a/2025-phase-i.json", "ifsca-grade-a/2025-phase-ii.json",
         "national-nabard-grade-a/2025-phase-i.json", "national-nabard-grade-a/2025-phase-ii.json",
         "national-ssc-combined-graduate-level-cgl/2026-tier-i.json",
@@ -275,7 +275,22 @@ def test_the_authored_packs_are_the_expected_set():
         "pfrda-grade-a/2026-phase-i.json", "pfrda-grade-a/2026-phase-ii.json",
         "sebi-grade-a/2025-phase-i.json", "sebi-grade-a/2025-phase-ii.json",
         "upsc-cse/2026-mains.json", "upsc-cse/2026-prelims.json",
-    ]
+    ] + _PATTERN_DATA_5)
+
+
+#: PATTERN-DATA-5 (2026-12-14): notices with a local official PDF and a structure the format can state.
+_PATTERN_DATA_5 = [
+    "ibps-po/2026-mains.json", "ibps-po/2026-prelims.json",
+    "national-ibps-clerk/2026-mains.json", "national-ibps-clerk/2026-prelims.json",
+    "national-ibps-rrb-office-assistant/2026-mains.json", "national-ibps-rrb-office-assistant/2026-prelims.json",
+    "national-ibps-rrb-officer-scale-i-ii-iii/2026-mains.json",
+    "national-ibps-rrb-officer-scale-i-ii-iii/2026-prelims.json",
+    "national-rbi-assistant/2025-mains.json", "national-rbi-assistant/2025-prelims.json",
+    "national-sbi-clerk-junior-associate/2026-mains.json", "national-sbi-clerk-junior-associate/2026-prelims.json",
+    "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
+    "national-ugc-net/2026-cbt.json",
+    "sbi-po/2026-mains.json",
+]
 
 
 @pytest.mark.parametrize("path", _AUTHORED, ids=lambda p: f"{p.parent.name}/{p.stem}")
@@ -345,6 +360,15 @@ def test_nabard_phase_ii_objective_paper_is_never_averaged():
     assert varying == ["Paper II: ESI & ARD (Objective)"]
 
 
+#: Subjects CAT-WAVES-1 creates (not live when PATTERN-DATA-5 was written): a pack may name only these by
+#: slug, and the importer resolves them at stage time (422 subject_not_resolved until CAT-WAVES-1 has run).
+_SLUG_SUBJECTS_ALLOWED = {"teaching-research-aptitude", "civil-engineering", "mechanical-engineering",
+                          "electrical-engineering"}
+
+
 def test_no_authored_pack_names_a_subject_by_slug():
     for path in _AUTHORED:
-        assert "subject_slug" not in path.read_text(encoding="utf-8"), path.name
+        pack = json.loads(path.read_text(encoding="utf-8"))
+        slugs = {s["subject_slug"] for ph in pack["phases"] for sec in ph["sections"] for s in sec["subjects"]
+                 if "subject_slug" in s}
+        assert slugs <= _SLUG_SUBJECTS_ALLOWED, (path.name, slugs - _SLUG_SUBJECTS_ALLOWED)
