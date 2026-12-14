@@ -9,7 +9,11 @@ COV-WAVES-1 (coverage lists). Nothing was written live. The operator runs everyt
   of the official PDF. The PDF's sha256 and official URL are in `<year>.manifest.json`, and the same PDF is the one
   under `D:\GovtExamAgent\Resources\Notifications` (by `pdf_filename`).
 - **Page numbers** count form-feed chunks of the text, i.e. physical PDF pages. Line numbers (`L…`) are into `<year>.txt`.
-- **No web source.** From this session only `upsc.gov.in` was reachable. ssc.gov.in, rrbcdg.gov.in, ibps.in,
+- **UPSC question papers (owner decision D4).** For the CDS, NDA, CAPF (AC) and IFoS question counts, the notices
+  are silent. The counts come from UPSC's own question papers (`www.upsc.gov.in/uploads/…`, the "This Test Booklet
+  contains N items" line), recorded as `secondary_web` evidence in the packs. They were read from the scanned covers
+  on 2026-12-14.
+- **No other web source.** At first only `upsc.gov.in` was reachable. ssc.gov.in, rrbcdg.gov.in, ibps.in,
   sbi.co.in, opportunities.rbi.org.in, ctet.nic.in, ugcnet.nta.ac.in and the five state PSC hosts were all refused by
   the network allowlist (2026-12-14). No coaching site and no memory was used.
 - **Linked syllabi.** Where a notice only links to its syllabus, the exam is BLOCKED-SOURCE and the document is listed
@@ -66,13 +70,13 @@ Status values:
 | 9 | RBI Grade B | — | BLOCKED (penalty and Phase I per-test counts not in the notice) | 170 rows wait for the pack | BLOCKED-SOURCE (handout) |
 | 10 | CTET | ✓ 14 topics, 74 microtopics | PDF needed (current cycle is 2026 (II)) | ✓ 23 topics | UNPLACED-no-pack |
 | 11 | UPPSC PCS | — | — | — | BLOCKED-SOURCE |
-| 12 | UPSC CDS | none needed | BLOCKED (question counts absent) | ✓ 17 topics | UNPLACED-no-pack |
-| 13 | UPSC NDA | ✓ 8 topics, 66 microtopics | BLOCKED (question counts absent; "2½ Hours") | ✓ 19 topics | UNPLACED-no-pack |
-| 14 | UPSC CAPF (AC) | none needed | PDF needed (2027 notice) | ✓ 14 topics | UNPLACED-no-pack |
-| 15 | UPSC IFoS | none needed (CSE prelims tree) | PDF needed (2027 notice) | ✓ 13 topics | UNPLACED-no-pack |
+| 12 | UPSC CDS | none needed | ✓ 2027 (I) (counts from UPSC papers, D4) | ✓ 17 topics | DONE (17 to place) |
+| 13 | UPSC NDA | ✓ 8 topics, 66 microtopics | ✓ 2027 (I) (counts from UPSC papers, D4; time null, "2½ Hours") | ✓ 19 topics | DONE (19 to place) |
+| 14 | UPSC CAPF (AC) | none needed | ✓ 2027, pattern from the 2026 notice (D5) | ✓ 14 topics | DONE (13 to place; Grammar UNPLACED) |
+| 15 | UPSC IFoS | none needed (CSE prelims tree) | ✓ 2027 prelims, pattern from the 2026 notice (D5) | ✓ 13 topics | DONE (13 to place) |
 | 16–19 | BPSC, MPSC, RAS, MPPSC | — | — | — | BLOCKED-SOURCE |
-| 20 | UGC NET Paper 1 | — | ✓ (Paper I section; stages only once `teaching-research-aptitude` exists) | — | BLOCKED-SOURCE (syllabus) |
-| 21 | SSC JE | ✓ 35 topics, 220 microtopics | paper-i ✓ paper-ii ✓ | ✓ 49 topics | DONE |
+| 20 | UGC NET Paper 1 | — | HELD (D7) until `teaching-research-aptitude` exists | — | BLOCKED-SOURCE (syllabus) |
+| 21 | SSC JE | ✓ 35 topics, 220 microtopics | paper-i, paper-ii HELD until PACK-SEL-1 (D2) | ✓ 49 topics, HELD (separate file) | BLOCKED-PACK-SEL-1 |
 | 22–23 | RRB JE, RRB ALP | — | — | — | BLOCKED-SOURCE |
 
 Banking (3–8): each notice defers its syllabus to an Information Handout or an "Acquaint Yourself" booklet
@@ -91,13 +95,12 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 | RBI Assistant | RBI Assistant 2025 Information Handout | syllabus |
 | RBI Grade B | RBI Officers Grade 'B' (DR) General 2026 Information Handouts, Phase I and Phase II | per-test counts, marks and time for Phase I; the negative-marking rule for both phases. The pack, and then the COV-RESECT-1 placement of the 170 rows |
 | CTET | CTET 2026 (II) Information Bulletin (ctet.nic.in) | pack for the current cycle |
-| UPSC CDS-I / NDA-I 2027 | an official statement of questions per paper (UPSC question papers on upsc.gov.in), or an operator decision to accept `secondary_web` counts as for UPSC CSE prelims | packs |
-| UPSC CAPF (AC) 2027 | the CAPF (AC) 2027 notice | pack for the current cycle |
-| UPSC IFoS 2027 | the IFoS 2027 notice (prelims = CSE 2027 prelims) | pack for the current cycle |
+| UPSC CAPF (AC) 2027 | the CAPF (AC) 2027 notice | replacing the carried-forward 2026 pattern (D5) |
+| UPSC IFoS 2027 | the IFoS 2027 notice (prelims = CSE 2027 prelims) | replacing the carried-forward 2026 pattern (D5) |
 | UGC NET | UGC "General Paper on Teaching and Research Aptitude (Paper-I)" syllabus (linked from the notice, p.44 L675) | the teaching-research-aptitude catalogue and coverage |
 | UPPSC, BPSC, MPSC, RPSC, MPPSC | each commission's latest combined state services notification with syllabus (uppsc.up.nic.in, bpsc.bih.nic.in, mpsc.gov.in, rpsc.rajasthan.gov.in, mppsc.mp.gov.in) | state subjects (L3), packs, coverage |
 
-## REGISTRY-GAP and registry notes
+## REGISTRY-GAP and registry notes (to INV-REG-DUP-01, D8)
 
 - **REGISTRY-GAP: RRB JE and RRB ALP.** Neither has an exam of its own. There is one combined
   `national-rrb-je-alp-technician`. Its 2026 cycle has no phases.
@@ -111,6 +114,29 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 
   Every one of them has only a year-less placeholder cycle.
 
+## Owner decisions (2026-12-14)
+
+| # | decision | done in |
+|---|---|---|
+| D1 | CAT-WAVES-1 catalogue accepted as is; all 6 subjects load live | operator (CAT-WAVES-1 runbook); no change |
+| D2 | SSC JE packs held out of staging: three plain branch sections would put Civil + Electrical + Mechanical in one full mock. PACK-SEL-1 first (section `selection_kind` = elective / qualifying in the pack format; also the CGL Tier II Statistics / Paper-III gap). JE coverage loads after | PATTERN-DATA-5: packs moved to `workbench/pattern/held/`. COV-WAVES-1: JE list moved to `workbench/catalogs/cov_waves_1_held_ssc_je.json` |
+| D3 | IBPS PO prelims: the equal-marks quarter penalty is accepted (the notice gives no other rule) | PATTERN-DATA-5 runbook; pack unchanged |
+| D4 | CDS / NDA question counts from UPSC's own previous question papers on upsc.gov.in | PATTERN-DATA-5: CDS (I) and NDA & NA (I) 2027 packs. Counts from the CDS (II) 2026 and NDA & NA (II) 2026 papers |
+| D5 | CAPF (AC) / IFoS: the 2026 pattern carried forward to the 2027 cycle, noted "pattern from 2026 notice"; re-check when the 2027 notice lands | PATTERN-DATA-5: pack format gains optional `cycle.pattern_from_year`; CAPF and IFoS 2027 packs |
+| D6 | Loose mappings accepted: CDS statistics → statistics topics; CTET arithmetic → Number System; current-events lines left to the current-affairs module | coverage lists unchanged |
+| D7 | UGC NET pack held until `teaching-research-aptitude` exists (needs the UGC Paper-I syllabus PDF) | PATTERN-DATA-5: pack moved to `workbench/pattern/held/` |
+| D8 | The combined RRB JE/ALP slug and the duplicate state-PSC slugs go to an investigation, **INV-REG-DUP-01**, before any state or RRB work | recorded here; INV-REG-DUP-01 is a separate ticket. No state or RRB work proceeds until it closes |
+
+Pattern details that follow from D4/D5:
+
+- **NDA General Ability Test is one section** (one booklet, 150 items: Part A English items 1–50, Part B GK
+  items 51–150). The notice states only the part marks (200 / 400). It has `general-knowledge` primary and
+  `english-language` secondary, so the English and GK topics place on it.
+- **NDA duration is null.** "2½ Hours" is not machine-readable.
+- **CAPF Grammar is UNPLACED.** Paper II (descriptive) is the only section that maps `english-language`, and W1
+  keeps a non-descriptive topic off a descriptive section.
+- **CDS follows the IMA/INA/AFA scheme.** OTA candidates sit English and GK only.
+
 ## Decisions taken in this run (repo-grounded, not new product decisions)
 
 - **Banking pack subjects.**
@@ -119,7 +145,8 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
   - "Reasoning & Computer Aptitude": GIR with `computer-knowledge` secondary.
   - Descriptive English: an `english-language` descriptive section.
 - **SSC JE branches.** Parts A, B and C (Civil / Electrical / Mechanical) are three plain sections. The pack format
-  has no elective flag, the same as the UPSC mains optionals, so a full mock would include all three.
+  has no elective flag, the same as the UPSC mains optionals, so a full mock would include all three. Superseded
+  by D2: held for PACK-SEL-1.
 - **Out of scope.**
   - SSC JE Parts D–G (IMD Scientific Assistant and JE Telecom).
   - The RRB Mains Hindi test (4b).

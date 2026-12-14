@@ -18,11 +18,7 @@
   "english-language": "55555555-5555-5555-5555-555555555552",
   "statistics": "a234856d-5970-493a-b378-1eef9828b6d9",
   "upsc-csat": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859",
-  "upsc-cse-prelims-gs": "09db7afb-0864-46c9-b900-1510b60c0011",
-  "general-intelligence-reasoning": "55555555-5555-5555-5555-555555555553",
-  "civil-engineering": null,
-  "electrical-engineering": null,
-  "mechanical-engineering": null
+  "upsc-cse-prelims-gs": "09db7afb-0864-46c9-b900-1510b60c0011"
  },
  "exams": [
   {
@@ -175,72 +171,6 @@
      "Logical reasoning and analytical ability",
      "Quant and DI",
      "Reading Comprehension"
-    ]
-   }
-  },
-  {
-   "slug": "national-ssc-junior-engineer-je",
-   "label": "SSC Junior Engineer (JE)",
-   "source": "national-ssc-junior-engineer-je/2026.txt",
-   "topics": {
-    "general-intelligence-reasoning": [
-     "Analogy and Classification",
-     "Non-verbal Reasoning",
-     "Critical Reasoning",
-     "Blood Relation",
-     "Series",
-     "Coding-Decoding",
-     "Input-Output"
-    ],
-    "general-knowledge": [
-     "History",
-     "Geography",
-     "Indian Economy",
-     "Indian Polity and Constitution",
-     "General Science",
-     "International Relations",
-     "Miscellaneous"
-    ],
-    "civil-engineering": [
-     "Engineering Mechanics",
-     "Solid Mechanics",
-     "Structural Analysis",
-     "Construction Materials and Management",
-     "Estimating, Costing and Valuation",
-     "Concrete Structures",
-     "Steel Structures",
-     "Surveying",
-     "Soil Mechanics (Geotechnical Engineering)",
-     "Fluid Mechanics and Hydraulics",
-     "Hydrology and Irrigation Engineering",
-     "Environmental Engineering",
-     "Transportation (Traffic) Engineering"
-    ],
-    "electrical-engineering": [
-     "Fundamentals of Electrical Engineering",
-     "Magnetic Circuits",
-     "A.C. Fundamentals",
-     "Measurement and Measuring Instruments",
-     "Electrical Machines",
-     "Special Electric Machines and Synchronous Generators",
-     "Generation, Transmission and Distribution",
-     "Estimation & Costing",
-     "Utilization of Electrical Energy",
-     "Basic Electronics",
-     "Power Electronics"
-    ],
-    "mechanical-engineering": [
-     "Engineering Mechanics",
-     "Strength of Materials",
-     "Theory of Machines",
-     "Machine Design",
-     "Materials Science and Engineering",
-     "Thermal Engineering",
-     "Fluid Mechanics and Hydraulic Machinery",
-     "Industrial Engineering",
-     "Manufacturing Engineering",
-     "Metrology and Measurement",
-     "Advanced Manufacturing Processes"
     ]
    }
   }

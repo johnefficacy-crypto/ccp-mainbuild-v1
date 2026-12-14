@@ -140,3 +140,19 @@ def test_waves_data_file_loads_with_its_ticket():
     cat = cs.load_catalogue(WAVES)
     assert cat.ticket == "COV-WAVES-1"
     assert cat.exams and all(e.topics for e in cat.exams)
+
+
+def test_ssc_je_is_held_out_of_the_waves_file_until_pack_sel_1():
+    """D2 (2026-12-14): SSC JE coverage loads after PACK-SEL-1, from its own file and the same ticket."""
+    cat = cs.load_catalogue(WAVES)
+    assert [e.slug for e in cat.exams] == [
+        "national-ctet-central-teacher-eligibility-test",
+        "national-upsc-national-defence-academy-naval-academy-nda-na",
+        "national-upsc-combined-defence-services-cds",
+        "national-upsc-capf-assistant-commandant",
+        "national-upsc-indian-forest-service",
+    ]
+    held = cs.load_catalogue(WAVES.parent / "cov_waves_1_held_ssc_je.json")
+    assert held.ticket == "COV-WAVES-1"
+    assert [e.slug for e in held.exams] == ["national-ssc-junior-engineer-je"]
+    assert sum(len(v) for e in held.exams for v in e.topics.values()) == 49

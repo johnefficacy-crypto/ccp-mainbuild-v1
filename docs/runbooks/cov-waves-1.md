@@ -22,14 +22,20 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
 
 `workbench/catalogs/cov_waves_1_topics.json` (`ticket` `COV-WAVES-1`). Topic counts per exam:
 
-| exam | topics by subject | current cycle | today |
+| exam | topics by subject | current cycle | placed by |
 |---|---|---|---|
-| CTET | child-development-pedagogy 8, environmental-studies 6, QA 5, GK 4 | 2026 (II), no sections | UNPLACED (no pack) |
-| NDA | mathematics-senior-secondary 8, English 4, GK 7 | 2027 (I), no sections | UNPLACED (no pack) |
-| CDS | English 2, GK 3, QA 10, statistics 2 | 2027 (I), no sections | UNPLACED (no pack) |
-| CAPF (AC) | upsc-csat 3, upsc-cse-prelims-gs 7, English 4 (descriptive-writing topics, Paper II) | 2027, no sections | UNPLACED (no pack) |
-| IFoS | upsc-cse-prelims-gs 7, upsc-csat 6 (CSE prelims) | 2027, no sections | UNPLACED (no pack) |
-| SSC JE | GIR 7, GK 7, civil 13, electrical 11, mechanical 11 | 2026 | placed once the PATTERN-DATA-5 packs load |
+| CTET | child-development-pedagogy 8, environmental-studies 6, QA 5, GK 4 | 2026 (II) | nothing yet: UNPLACED (pack needs the 2026 (II) bulletin) |
+| NDA | mathematics-senior-secondary 8, English 4, GK 7 | 2027 (I) | PATTERN-DATA-5 `national-upsc-national-defence-academy-naval-academy-nda-na/2027-written-exam.json` |
+| CDS | English 2, GK 3, QA 10, statistics 2 | 2027 (I) | PATTERN-DATA-5 `national-upsc-combined-defence-services-cds/2027-written-exam.json` |
+| CAPF (AC) | upsc-csat 3, upsc-cse-prelims-gs 7, English 4 (3 descriptive-writing topics for Paper II, plus Grammar) | 2027 | PATTERN-DATA-5 `national-upsc-capf-assistant-commandant/2027-written.json` (pattern from the 2026 notice) |
+| IFoS | upsc-cse-prelims-gs 7, upsc-csat 6 (CSE prelims) | 2027 | PATTERN-DATA-5 `national-upsc-indian-forest-service/2027-cse-prelims.json` (pattern from the 2026 notice) |
+
+**SSC JE is held** (owner decision D2, 2026-12-14). Its list (GIR 7, GK 7, civil 13, electrical 11, mechanical 11)
+is in `workbench/catalogs/cov_waves_1_held_ssc_je.json`, same ticket. It loads after PACK-SEL-1 re-authors the JE
+packs with elective branch sections. See "SSC JE (after PACK-SEL-1)" below.
+
+Loose mappings accepted as written (D6): CDS statistics → `statistics` topics; CTET arithmetic → Number System;
+current-events lines left to the current-affairs module.
 
 ## Tool
 
@@ -42,8 +48,9 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
 
 ## Preconditions
 
-- **CAT-WAVES-1 has run live.** The CTET, NDA and SSC JE topics must resolve, otherwise the dry run STOPs.
-- **PATTERN-DATA-5 SSC JE packs are committed and reviewed.** Without them SSC JE is also UNPLACED.
+- **CAT-WAVES-1 has run live.** The CTET and NDA topics must resolve, otherwise the dry run STOPs.
+- **PATTERN-DATA-5 CDS, NDA, CAPF and IFoS packs are committed and reviewed.** An exam whose pack is not in yet is
+  UNPLACED and creates nothing; re-run once it is.
 - **Admin JWT.** It needs `exam_intelligence.cms` and `exam_intelligence.review`.
 - **Backend.** `ADMIN_STUDY_OS_ENABLED` is on.
 
@@ -61,22 +68,24 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
 3. **Review `cov_waves_1_out\plan.txt` against the expected shape.** STOP and ask if it differs for a reason you
    cannot explain.
 
-   Once the SSC JE packs are in:
+   With the four UPSC packs in:
 
    | exam · phase · section | rows |
    |---|---|
-   | SSC JE · Paper I · General Intelligence and Reasoning | 7 |
-   | SSC JE · Paper I · General Awareness | 7 |
-   | SSC JE · Paper I · Part-A General Engineering (Civil & Structural) | 13 |
-   | SSC JE · Paper I · Part-B General Engineering (Electrical) | 11 |
-   | SSC JE · Paper I · Part-C General Engineering (Mechanical) | 11 |
-   | SSC JE · Paper II · Part-A General Engineering (Civil & Structural) | 13 |
-   | SSC JE · Paper II · Part-B General Engineering (Electrical) | 11 |
-   | SSC JE · Paper II · Part-C General Engineering (Mechanical) | 11 |
-   | **total to create** | **84** |
+   | CDS · Written exam · English | 2 |
+   | CDS · Written exam · General Knowledge | 3 |
+   | CDS · Written exam · Elementary Mathematics (QA 10 + statistics 2) | 12 |
+   | NDA · Written exam · Mathematics | 8 |
+   | NDA · Written exam · General Ability Test (GK 7 + English 4) | 11 |
+   | CAPF · Written · Paper I: General Ability and Intelligence (GS 7 + CSAT 3) | 10 |
+   | CAPF · Written · Paper II: General Studies, Essay and Comprehension (Essay Writing, Précis Writing, Comprehension and Summary) | 3 |
+   | IFoS · CSE Prelims · General Studies Paper I | 7 |
+   | IFoS · CSE Prelims · General Studies Paper II / CSAT | 6 |
+   | **total to create** | **62** |
 
-   - **UNPLACED** (`current cycle has no sections`): CTET 23, NDA 19, CDS 17, CAPF 14, IFoS 13. Total 86.
-   - If the SSC JE packs are not loaded yet, SSC JE adds 49 UNPLACED and creates 0.
+   - **UNPLACED:** CTET 23 (`current cycle has no sections`) and CAPF Grammar 1 (english-language is mapped only to
+     the descriptive Paper II, W1). Total 24.
+   - An exam whose pack is not committed yet moves its rows from the table to UNPLACED.
 4. **Live run:**
    ```powershell
    python scripts\cov_ssc_1.py --data workbench\catalogs\cov_waves_1_topics.json --out-dir cov_waves_1_out --live --workers 8
@@ -84,8 +93,8 @@ spot checks and the per-exam status are in `docs/audits/COV-WAVES-1-sources.md`.
    - **Expected end state.** The closing re-read shows 0 to create and 0 to resume. Only the UNPLACED topics
      remain.
    - **Exit 4** lists failures. Fix the cause, then repeat steps 2–4.
-5. **Per-phase snapshots.** Recompute and lock the score snapshots for each phase that got rows (SSC JE Paper I and
-   Paper II), as in `docs/runbooks/cov-ssc-1-ssc-coverage.md` step 5.
+5. **Per-phase snapshots.** Recompute and lock the score snapshots for each phase that got rows (CDS Written exam,
+   NDA Written exam, CAPF Written, IFoS CSE Prelims), as in `docs/runbooks/cov-ssc-1-ssc-coverage.md` step 5.
    - Do it per phase, with an `exam_phase_id`.
    - Never recompute exam-wide.
 6. **Read-only verify (Supabase SQL editor)**, one statement per block:
@@ -123,8 +132,16 @@ group by 1, 2, 3 having count(*) > 1;
    - **Statement 2.** Every count after `rows` is 0.
    - **Statement 3.** Returns no rows.
 
-7. **Re-runs after more packs load** (CTET, NDA, CDS, CAPF, IFoS, once their "PDF needed" documents arrive and the
-   packs are committed). Repeat steps 2–6. Only the newly placeable topics are planned.
+7. **Re-runs after more packs load** (CTET once its 2026 (II) bulletin is packed; CAPF and IFoS when their 2027
+   notices replace the carried-forward packs). Repeat steps 2–6. Only the newly placeable topics are planned.
+
+## SSC JE (after PACK-SEL-1)
+
+Held by D2. Once PACK-SEL-1 has landed and the JE packs (re-authored with elective branch sections, from
+`workbench/pattern/held/`) are committed and reviewed, run steps 2–6 with
+`--data workbench\catalogs\cov_waves_1_held_ssc_je.json`. Expected: GIR 7 and General Awareness 7 on Paper I, and
+civil 13, electrical 11 and mechanical 11 on each paper's branch section (84 rows), if the branch sections keep
+their subjects.
 
 ## RBI Grade B: placing the 170 rows (after its pack)
 
