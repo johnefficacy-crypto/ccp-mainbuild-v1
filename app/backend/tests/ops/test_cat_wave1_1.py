@@ -250,3 +250,69 @@ def test_rerun_after_live_plans_only_skips():
     n = len(api.writes)
     _, again = _plan(api)
     assert again.creates() == [] and _run(api) == 0 and len(api.writes) == n
+
+
+# ── CAT-WAVES-1: --data generalisation ────────────────────────────────────
+
+WAVES = _ROOT / "workbench" / "catalogs" / "cat_waves_1_topics.json"
+
+
+class _ReasonApi(FakeApi):
+    def __init__(self):
+        super().__init__()
+        self.reasons: list[str] = []
+
+    def post(self, path, body):
+        self.reasons.append(body["reason"])
+        return super().post(path, body)
+
+
+def test_default_data_keeps_wave1_reason_and_metadata():
+    api = _ReasonApi()
+    _, plan = _plan(api)
+    assert plan.ticket == "CAT-WAVE1-1"
+    assert _run(api, "--live", "--plan-sha", plan.sha) == 0
+    assert set(api.reasons) == {cw.REASON}
+    assert all(r.get("metadata") == {"tier": "official", "ticket": "CAT-WAVE1-1"}
+               for k, r in api.writes if k != "subject")
+
+
+def test_new_subject_outside_the_locked_list_stops(tmp_path):
+    doc = json.loads(DATA.read_text(encoding="utf-8"))
+    doc["subjects"].append({"slug": "hindi-language", "name": "Hindi", "create_if_missing": True})
+    path = tmp_path / "bad.json"
+    path.write_text(json.dumps(doc), encoding="utf-8")
+    with pytest.raises(cw.Stop, match="not a locked new subject"):
+        cw.load_data(path)
+    doc = json.loads(WAVES.read_text(encoding="utf-8"))
+    doc["subjects"].append({"slug": "statistics", "name": "Statistics", "create_if_missing": True})
+    path.write_text(json.dumps(doc), encoding="utf-8")
+    with pytest.raises(cw.Stop, match="not a locked new subject"):
+        cw.load_data(path)
+
+
+def _waves_api():
+    doc = cw.load_data(WAVES)
+    existing = {s["slug"] for s in doc["subjects"] if not s.get("create_if_missing")}
+    subjects = [{"id": f"s-{slug}", "slug": slug, "name": slug} for slug in sorted(existing)]
+    return doc, FakeApi(subjects=subjects, topics=[])
+
+
+def test_waves_data_file_new_subjects_are_l3_and_every_item_cites_a_source():
+    doc = cw.load_data(WAVES)
+    assert doc["ticket"] == "CAT-WAVES-1"
+    new = {s["slug"] for s in doc["subjects"] if s.get("create_if_missing")}
+    assert new <= cw.LOCKED_NEW_SUBJECTS["CAT-WAVES-1"]
+    assert all(it.get("source") for it in doc["items"])
+    assert "exams" not in doc["row_metadata"] and "exams" not in doc["subject_metadata"]
+
+
+def test_waves_live_writes_reason_and_source_metadata():
+    doc, api = _waves_api()
+    plan = cw.build_plan(doc, cw.load_snapshot(api, doc, log=lambda *_: None))
+    assert cw.main(["--no-wake", "--data", str(WAVES), "--live", "--plan-sha", plan.sha], api=api) == 0
+    rows = [r for k, r in api.writes if k != "subject"]
+    assert len(rows) == len(doc["items"])
+    assert all(r["metadata"]["ticket"] == "CAT-WAVES-1" and r["metadata"]["source"] for r in rows)
+    again = cw.build_plan(doc, cw.load_snapshot(api, doc, log=lambda *_: None))
+    assert again.creates() == []
