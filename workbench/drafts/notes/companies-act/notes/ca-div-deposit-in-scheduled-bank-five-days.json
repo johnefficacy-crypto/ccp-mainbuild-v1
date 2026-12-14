@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-deposit-in-scheduled-bank-five-days",
+  "title": "Deposit in a scheduled bank within five days",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "b80626e8-69e4-46d2-9066-163b603f98d2",
+    "microtopic_name": "Deposit in a scheduled bank within five days"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 123(4), 123(5), 124, 127",
+    "Companies (Declaration and Payment of Dividend) Rules, 2014"
+  ],
+  "one_line": "Section 123(4) requires the amount of every dividend, interim included, to be deposited in a separate account with a scheduled bank within five days of declaration; payment must follow within 30 days.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "Within how many days must dividend be deposited in a bank?",
+      "answer": "Five days from the date of declaration.",
+      "section_key": "rule"
+    },
+    {
+      "key": "where",
+      "prompt": "Where must it be deposited?",
+      "answer": "In a scheduled bank, in a separate account.",
+      "section_key": "rule"
+    },
+    {
+      "key": "interim",
+      "prompt": "Does the rule apply to interim dividend?",
+      "answer": "Yes: 'including interim dividend'.",
+      "section_key": "rule"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Which companies are exempt from s.123(4)?",
+      "answer": "Government companies wholly owned by the Central or State Governments or by other such government companies.",
+      "section_key": "rule"
+    },
+    {
+      "key": "thirty",
+      "prompt": "Within what time must dividend be paid?",
+      "answer": "Thirty days from the date of declaration.",
+      "section_key": "pay"
+    },
+    {
+      "key": "punish",
+      "prompt": "What follows failure to pay within 30 days?",
+      "answer": "Directors knowingly party: imprisonment up to two years and fine of at least ₹1,000 a day; company pays 18% simple interest.",
+      "section_key": "pay"
+    },
+    {
+      "key": "seven",
+      "prompt": "What happens to dividend unpaid after 30 days?",
+      "answer": "It is transferred within seven days to the Unpaid Dividend Account.",
+      "section_key": "pay"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 123(4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The **amount of the dividend, including interim dividend**, shall be **deposited in a scheduled bank in a separate account within five days from the date of declaration** of such dividend.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Amount of the dividend",
+              "The whole amount declared"
+            ],
+            [
+              "Including interim dividend",
+              "Board-declared dividend is covered equally"
+            ],
+            [
+              "Scheduled bank",
+              "A bank in the Second Schedule to the RBI Act, 1934"
+            ],
+            [
+              "Separate account",
+              "Not mixed with the company's operating funds; used only to pay that dividend"
+            ],
+            [
+              "Five days",
+              "From the date of declaration: the annual general meeting for final dividend, the Board meeting for interim dividend"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Purpose",
+              "text": "Ring-fences the money so that it cannot be diverted, and ensures funds exist before warrants are issued."
+            },
+            {
+              "label": "Exemption",
+              "text": "By notification of 5 June 2015, s.123(4) does not apply to a **government company** in which the **entire paid-up share capital** is held by the Central Government, a State Government, or both, or by one or more such government companies."
+            },
+            {
+              "label": "Payable in cash",
+              "text": "Dividend is payable only in cash, by **cheque, warrant or any electronic mode**, to the **registered shareholder, his order or his banker** (s.123(5)). Capitalisation of profits for bonus shares is not barred."
+            },
+            {
+              "label": "Record date",
+              "text": "A listed company fixes a record date; members on that date are entitled."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pay",
+      "title": "The dividend timeline",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Day",
+            "Event",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "0",
+              "Declaration",
+              "s.123"
+            ],
+            [
+              "Within 5 days",
+              "Deposit in a separate account with a scheduled bank",
+              "s.123(4)"
+            ],
+            [
+              "Within 30 days",
+              "Payment, or posting of warrant",
+              "s.127"
+            ],
+            [
+              "Within 7 days after the 30 days (by day 37)",
+              "Unpaid or unclaimed amount transferred to the **Unpaid Dividend Account**",
+              "s.124(1)"
+            ],
+            [
+              "Within 90 days of that transfer",
+              "Statement of names and amounts placed on the company's website",
+              "s.124(2)"
+            ],
+            [
+              "After 7 years from that transfer",
+              "Amount, with interest, transferred to the **IEPF**",
+              "s.124(5)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company declares a final dividend of ₹6 crore at its annual general meeting on 10 September. State the last dates for deposit, payment, and transfer of unclaimed amounts to the Unpaid Dividend Account.",
+          "steps": [
+            "Deposit: within 5 days: by 15 September, in a separate account with a scheduled bank.",
+            "Payment: within 30 days: by 10 October.",
+            "Unpaid or unclaimed on 10 October: transfer within 7 days: by 17 October."
+          ],
+          "answer": "15 September; 10 October; 17 October."
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Failure to pay (s.127)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a dividend has been declared but **not paid, or the warrant not posted, within thirty days** from the date of declaration, every **director** who is **knowingly a party** to the default is punishable with **imprisonment up to two years** and with **fine of not less than ₹1,000 for every day** of default; and the **company** is liable to pay **simple interest at 18% per annum** for the period of default."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "No offence under s.127 where"
+          ],
+          "rows": [
+            [
+              "1",
+              "The dividend could not be paid by reason of the **operation of any law**"
+            ],
+            [
+              "2",
+              "A shareholder has given **directions** regarding payment and those directions cannot be complied with, and this has been communicated to him"
+            ],
+            [
+              "3",
+              "There is a **dispute** regarding the right to receive the dividend"
+            ],
+            [
+              "4",
+              "The dividend has been lawfully **adjusted** against any sum due from the shareholder"
+            ],
+            [
+              "5",
+              "The failure was **not due to any default on the part of the company**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Default",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Not depositing within 5 days",
+              "General penalty under s.450; evidence of default under s.127"
+            ],
+            [
+              "Not paying within 30 days",
+              "s.127: imprisonment up to 2 years, fine ₹1,000 a day; 18% interest"
+            ],
+            [
+              "Not transferring to the Unpaid Dividend Account within 7 days",
+              "Interest at **12% per annum** on the amount not transferred, for the benefit of members: s.124(3)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Numbers that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Five days",
+            "definition": "To deposit the dividend in a separate bank account after declaration."
+          },
+          "b": {
+            "term": "Seven days",
+            "definition": "To move unpaid dividend to the Unpaid Dividend Account after the 30-day payment period."
+          },
+          "difference": "Five is at the start; seven is after thirty.",
+          "test": "5 → 30 → 7 → 90 → 7 years.",
+          "common_error": "Saying unpaid dividend is transferred within five days."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "18% interest",
+            "definition": "Payable by the company for delay in paying declared dividend (s.127)."
+          },
+          "b": {
+            "term": "12% interest",
+            "definition": "Payable for delay in transferring to the Unpaid Dividend Account (s.124(3))."
+          },
+          "difference": "Late payment to shareholders versus late transfer to the special account.",
+          "test": "Both are simple interest per annum.",
+          "common_error": "Interchanging the rates."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Separate account versus Unpaid Dividend Account",
+              "text": "The first holds the whole declared dividend from day 5; the second, opened later, holds only what is still unpaid after day 30."
+            },
+            {
+              "label": "TDS",
+              "text": "Since 1 April 2020 dividend is taxable in shareholders' hands and tax is deducted at source under the Income-tax Act; the net amount is paid."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the money in the separate account be used for working capital until payment?",
+              "a": "No. The deposit must be in a separate account so that it is available only for paying the dividend. Using it for other purposes defeats s.123(4) and exposes directors under s.127 if payment then fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Dividend to be deposited in a scheduled bank in a separate account within five days of declaration."
+            },
+            {
+              "angle": "The rule covers interim dividend."
+            },
+            {
+              "angle": "Dividend must be paid within 30 days of declaration."
+            },
+            {
+              "angle": "Delay in payment: 18% simple interest by the company."
+            },
+            {
+              "angle": "Unpaid dividend moves to the Unpaid Dividend Account within seven days after the 30-day period."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

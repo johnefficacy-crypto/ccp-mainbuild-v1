@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-format-of-financial-statements-schedule-iii",
+  "title": "Format of financial statements governed by Schedule III",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Financial Statements & Schedule III",
+    "topic_id": "8b7a9dc5-70c9-41de-94ca-de667fd71f60",
+    "microtopic_id": "3d5f6cd3-9ade-43c2-945a-89dc9f9d13f4",
+    "microtopic_name": "Format of financial statements governed by Schedule III"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(40), 129, 133, 134; Schedule III",
+    "MCA notification of 24 March 2021 amending Schedule III"
+  ],
+  "one_line": "Financial statements must give a true and fair view, comply with accounting standards and follow Schedule III, which has Divisions for Accounting Standards companies, Ind AS companies and Ind AS NBFCs.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "section",
+      "prompt": "Which section prescribes the form of financial statements?",
+      "answer": "Section 129, read with Schedule III.",
+      "section_key": "rule"
+    },
+    {
+      "key": "divisions",
+      "prompt": "Name the three Divisions of Schedule III.",
+      "answer": "Division I: Accounting Standards companies. Division II: Ind AS companies. Division III: NBFCs following Ind AS.",
+      "section_key": "divisions"
+    },
+    {
+      "key": "fs",
+      "prompt": "What does 'financial statement' include under s.2(40)?",
+      "answer": "Balance sheet, statement of profit and loss, cash flow statement, statement of changes in equity if applicable, and explanatory notes.",
+      "section_key": "rule"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Which companies need not prepare a cash flow statement?",
+      "answer": "One Person Company, small company, dormant company and a private company that is a start-up.",
+      "section_key": "rule"
+    },
+    {
+      "key": "not",
+      "prompt": "Which companies do not follow Schedule III?",
+      "answer": "Insurance, banking and electricity companies, and others whose form is specified by their governing Act.",
+      "section_key": "rule"
+    },
+    {
+      "key": "round",
+      "prompt": "What is the rounding rule?",
+      "answer": "Total income below ₹100 crore: nearest hundreds, thousands, lakhs or millions. ₹100 crore or more: nearest lakhs, millions or crores.",
+      "section_key": "instructions"
+    },
+    {
+      "key": "conflict",
+      "prompt": "What prevails if Schedule III and accounting standards conflict?",
+      "answer": "The accounting standards.",
+      "section_key": "instructions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 129",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "129(1)",
+              "Financial statements shall give a **true and fair view** of the state of affairs, **comply with the accounting standards notified under s.133**, and be **in the form or forms provided for different classes of companies in Schedule III**"
+            ],
+            [
+              "129(1), proviso",
+              "Does not apply to any **insurance or banking company**, or company engaged in **generation or supply of electricity**, or any other class for which a **form of financial statement is specified in the Act governing** it"
+            ],
+            [
+              "129(2)",
+              "The Board lays the financial statements before the **annual general meeting**"
+            ],
+            [
+              "129(3)",
+              "A company with subsidiaries, associates or joint ventures also prepares **consolidated financial statements** in the same form, with a statement of salient features in **Form AOC-1**"
+            ],
+            [
+              "129(5)",
+              "Where the statements do not comply with accounting standards, the company discloses the **deviation, the reasons and the financial effect**"
+            ],
+            [
+              "129(7)",
+              "Contravention: the managing director, whole-time director in charge of finance, chief financial officer or other charged person: imprisonment up to one year, or fine of ₹50,000 to ₹5 lakh, or both"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 2(40)**: 'financial statement' includes (i) a **balance sheet** as at the end of the financial year; (ii) a **profit and loss account**, or an income and expenditure account for a company not for profit; (iii) a **cash flow statement**; (iv) a **statement of changes in equity**, if applicable; and (v) any **explanatory note**. A **One Person Company, small company, dormant company** and a **private company that is a start-up** may omit the cash flow statement."
+        }
+      ]
+    },
+    {
+      "key": "divisions",
+      "title": "The three Divisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Division",
+            "Applies to",
+            "Statements"
+          ],
+          "rows": [
+            [
+              "**I**",
+              "Companies whose financial statements comply with the **Companies (Accounting Standards) Rules**",
+              "Balance sheet; statement of profit and loss; notes"
+            ],
+            [
+              "**II**",
+              "Companies whose financial statements comply with the **Companies (Indian Accounting Standards) Rules, 2015**",
+              "Balance sheet; statement of profit and loss including other comprehensive income; statement of changes in equity; notes"
+            ],
+            [
+              "**III**",
+              "**Non-banking financial companies** that comply with Ind AS (inserted in October 2018)",
+              "Balance sheet in order of liquidity; statement of profit and loss; statement of changes in equity; notes"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Division I balance sheet",
+            "Heads"
+          ],
+          "rows": [
+            [
+              "I. Equity and liabilities",
+              "(1) Shareholders' funds: share capital, reserves and surplus, money received against share warrants. (2) Share application money pending allotment. (3) Non-current liabilities. (4) Current liabilities"
+            ],
+            [
+              "II. Assets",
+              "(1) Non-current assets: property, plant and equipment and intangible assets, non-current investments, deferred tax assets (net), long-term loans and advances, other non-current assets. (2) Current assets: current investments, inventories, trade receivables, cash and cash equivalents, short-term loans and advances, other current assets"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Division II balance sheet",
+            "Heads"
+          ],
+          "rows": [
+            [
+              "Assets",
+              "Non-current assets, then current assets"
+            ],
+            [
+              "Equity and liabilities",
+              "Equity (equity share capital; **other equity**), then non-current liabilities, then current liabilities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "instructions",
+      "title": "General instructions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Format",
+              "text": "**Vertical** form only."
+            },
+            {
+              "label": "Current and non-current",
+              "text": "An asset or liability is current if expected to be realised or settled within the **operating cycle** or **twelve months** after the reporting date, held primarily for trading, or (for assets) is unrestricted cash. Where the operating cycle cannot be identified, it is taken as **twelve months**."
+            },
+            {
+              "label": "Standards prevail",
+              "text": "Where compliance with the Act or accounting standards requires a change in treatment or disclosure, it is made, and Schedule III stands modified accordingly."
+            },
+            {
+              "label": "Minimum requirements",
+              "text": "Line items, sub-items and sub-totals are added when relevant to understanding."
+            },
+            {
+              "label": "Comparatives",
+              "text": "Corresponding amounts for the **immediately preceding reporting period** are shown, except in the first financial statements."
+            },
+            {
+              "label": "Rounding off",
+              "text": "Depending on **total income**: below **₹100 crore**: to the nearest hundreds, thousands, lakhs or millions, or decimals thereof. **₹100 crore or more**: to the nearest lakhs, millions or crores, or decimals thereof. The same unit is used uniformly. (Before 2021 the test was turnover and rounding was optional.)"
+            },
+            {
+              "label": "Notes",
+              "text": "Cross-referenced; contain narrative descriptions and disaggregations."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Added from 1 April 2021",
+            "Disclosure"
+          ],
+          "rows": [
+            [
+              "Shareholding of promoters",
+              "With percentage change during the year"
+            ],
+            [
+              "Ageing schedules",
+              "Trade payables, trade receivables, capital work-in-progress and intangible assets under development"
+            ],
+            [
+              "Ratios",
+              "Eleven ratios, with explanation for changes above 25%"
+            ],
+            [
+              "Title deeds",
+              "Immovable property not held in the company's name"
+            ],
+            [
+              "Others",
+              "Loans to promoters, directors and related parties repayable on demand or without terms; benami property; wilful defaulter status; struck-off companies; crypto or virtual currency; undisclosed income; CSR details; utilisation of borrowed funds; compliance with number of layers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Place each item under the Division I balance sheet: (a) securities premium; (b) a term loan repayable after three years, with ₹20 lakh due in the next twelve months; (c) trade receivables due in 60 days; (d) share application money received, allotment pending; (e) goodwill; (f) provision for employee benefits payable in five years. A company's total income is ₹240 crore: how may it round figures?",
+          "steps": [
+            "(a) Shareholders' funds: reserves and surplus.",
+            "(b) Long-term borrowings under non-current liabilities; the ₹20 lakh as current maturity under current liabilities.",
+            "(c) Current assets: trade receivables.",
+            "(d) Share application money pending allotment: a separate head between shareholders' funds and non-current liabilities.",
+            "(e) Non-current assets: intangible assets.",
+            "(f) Non-current liabilities: long-term provisions.",
+            "Total income of ₹100 crore or more: round to the nearest lakhs, millions or crores."
+          ],
+          "answer": "Each item has a fixed place; rounding for this company is to lakhs, millions or crores."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Division I",
+            "definition": "Accounting Standards companies; 'reserves and surplus'; no other comprehensive income."
+          },
+          "b": {
+            "term": "Division II",
+            "definition": "Ind AS companies; 'other equity'; statement of changes in equity and other comprehensive income."
+          },
+          "difference": "Old standards versus Ind AS.",
+          "test": "Division I lists equity and liabilities first; Division II lists assets first.",
+          "common_error": "Asking for a statement of changes in equity from a Division I company."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Schedule III (2013 Act)",
+            "definition": "Form of financial statements."
+          },
+          "b": {
+            "term": "Schedule VI (1956 Act)",
+            "definition": "Its predecessor; revised in 2011 into the vertical, current and non-current format."
+          },
+          "difference": "Same purpose, different numbers.",
+          "test": "Schedule VI of the 2013 Act is about infrastructure.",
+          "common_error": "Citing Schedule VI for today's balance sheet format."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a bank follow Schedule III?",
+              "a": "No. A banking company prepares its balance sheet and profit and loss account in the forms in the Third Schedule to the Banking Regulation Act, 1949; insurance companies follow IRDAI's formats; electricity companies follow the Electricity Act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Form of financial statements is prescribed by Schedule III under s.129."
+            },
+            {
+              "angle": "Division I: Accounting Standards; Division II: Ind AS; Division III: NBFCs under Ind AS."
+            },
+            {
+              "angle": "Banking, insurance and electricity companies are outside Schedule III."
+            },
+            {
+              "angle": "Accounting standards prevail over Schedule III."
+            },
+            {
+              "angle": "Rounding depends on total income: ₹100 crore is the dividing line."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

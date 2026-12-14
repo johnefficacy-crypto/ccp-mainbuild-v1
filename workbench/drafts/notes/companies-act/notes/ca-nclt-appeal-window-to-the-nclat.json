@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-appeal-window-to-the-nclat",
+  "title": "Appeal window to the NCLAT",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "1fe0aca8-570d-408d-b423-fc96ff776da8",
+    "microtopic_name": "Appeal window to the NCLAT"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 421, 422",
+    "National Company Law Appellate Tribunal Rules, 2016",
+    "Insolvency and Bankruptcy Code, 2016, s. 61",
+    "Competition Act, 2002, s. 53B"
+  ],
+  "one_line": "An appeal from the NCLT lies to the NCLAT within 45 days of the order being made available, extendable by 45 days; none lies from a consent order.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who may appeal to the NCLAT?",
+      "answer": "Any person aggrieved by an order of the Tribunal.",
+      "section_key": "rule"
+    },
+    {
+      "key": "days",
+      "prompt": "Within what time must the appeal be filed?",
+      "answer": "Forty-five days from the date on which a copy of the Tribunal's order is made available to the person aggrieved.",
+      "section_key": "rule"
+    },
+    {
+      "key": "extend",
+      "prompt": "By how much may the NCLAT extend the time?",
+      "answer": "A further period not exceeding 45 days, if satisfied of sufficient cause.",
+      "section_key": "rule"
+    },
+    {
+      "key": "consent",
+      "prompt": "Is there an appeal from a consent order?",
+      "answer": "No: s.421(2).",
+      "section_key": "rule"
+    },
+    {
+      "key": "ibc",
+      "prompt": "What is the appeal period under the IBC?",
+      "answer": "Thirty days, extendable by not more than 15 days.",
+      "section_key": "others"
+    },
+    {
+      "key": "dispose",
+      "prompt": "Within what time should matters be disposed of?",
+      "answer": "Endeavour within three months from presentation; s.422.",
+      "section_key": "disposal"
+    },
+    {
+      "key": "powers",
+      "prompt": "What orders may the NCLAT pass?",
+      "answer": "Confirming, modifying or setting aside the order appealed against.",
+      "section_key": "rule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 421",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "421(1)",
+              "**Any person aggrieved** by an order of the Tribunal may prefer an appeal to the Appellate Tribunal"
+            ],
+            [
+              "421(2)",
+              "**No appeal** shall lie from an order made by the Tribunal **with the consent of parties**"
+            ],
+            [
+              "421(3)",
+              "Every appeal shall be filed within **forty-five days from the date on which a copy of the order of the Tribunal is made available** to the person aggrieved, in the prescribed form and with the prescribed fees"
+            ],
+            [
+              "421(3), proviso",
+              "The Appellate Tribunal may entertain an appeal **after the expiry of the said forty-five days, but within a further period not exceeding forty-five days**, if it is satisfied that the appellant was **prevented by sufficient cause** from filing the appeal within that period"
+            ],
+            [
+              "421(4)",
+              "On receipt of an appeal, the Appellate Tribunal shall, after giving the parties a **reasonable opportunity of being heard**, pass such orders as it thinks fit, **confirming, modifying or setting aside** the order appealed against"
+            ],
+            [
+              "421(5)",
+              "It shall send a **copy of every order** to the Tribunal and the parties to the appeal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'Any person aggrieved' is wider than 'party': a shareholder or creditor affected by an order may appeal with leave."
+            },
+            {
+              "text": "The outer limit is **90 days** (45 + 45). Beyond it the NCLAT has **no power to condone** delay; s.5 of the Limitation Act cannot be used to go further where the statute fixes the outer limit."
+            },
+            {
+              "text": "The first appeal is on **facts and law**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Computing the window",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The NCLT pronounces an order under s.241 on 2 January. The certified copy is made available to the petitioner on 10 January. (a) What is the last date to appeal as of right? (b) Up to what date can delay be condoned? (c) The petitioner files on 20 April citing illness. (d) Would the dates differ if the order had been passed under the IBC and pronounced on 2 January?",
+          "steps": [
+            "(a) 45 days from 10 January: 24 February.",
+            "(b) A further 45 days at most: 10 April, on showing sufficient cause.",
+            "(c) 20 April is beyond 90 days: the NCLAT cannot entertain the appeal, whatever the cause.",
+            "(d) IBC s.61: 30 days, plus not more than 15. The Supreme Court held in *V. Nagarajan v. SKS Ispat* (2021) that under the IBC time runs from pronouncement, with only the time taken to obtain a certified copy, if applied for, excluded. So about 1 February, extendable to mid-February."
+          ],
+          "answer": "As of right by 24 February; condonable up to 10 April; 20 April is too late. Under the IBC the window is 30 + 15 days."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Appeal periods under related laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Order of",
+            "Appeal to",
+            "Period",
+            "Extension",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "NCLT under the Companies Act",
+              "NCLAT",
+              "**45 days** from copy being made available",
+              "Up to **45 days**",
+              "s.421"
+            ],
+            [
+              "NCLT as Adjudicating Authority under the IBC",
+              "NCLAT",
+              "**30 days**",
+              "Up to **15 days**",
+              "IBC, s.61"
+            ],
+            [
+              "Competition Commission of India",
+              "NCLAT",
+              "**60 days** from communication",
+              "On sufficient cause",
+              "Competition Act, s.53B"
+            ],
+            [
+              "National Financial Reporting Authority",
+              "NCLAT",
+              "As prescribed",
+              "—",
+              "Companies Act, s.132(5)"
+            ],
+            [
+              "NCLAT",
+              "Supreme Court",
+              "**60 days**, on a question of law",
+              "Up to **60 days**",
+              "s.423"
+            ],
+            [
+              "NCLAT under the IBC",
+              "Supreme Court",
+              "**45 days**, on a question of law",
+              "Up to **15 days**",
+              "IBC, s.62"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disposal",
+      "title": "Disposal and procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "s.422(1)",
+              "Every application, petition or appeal shall be dealt with and disposed of **as expeditiously as possible**, and every endeavour made to dispose of it **within three months** from the date of its presentation"
+            ],
+            [
+              "s.422(2)",
+              "Where it is not disposed of in that period, the Tribunal or Appellate Tribunal shall **record the reasons**; the President or Chairperson may, after considering the reasons, **extend the period by not more than ninety days**"
+            ],
+            [
+              "s.424",
+              "The NCLAT is guided by natural justice, has civil court powers and regulates its own procedure"
+            ],
+            [
+              "s.432",
+              "Parties may appear in person or through a chartered accountant, company secretary, cost accountant or legal practitioner"
+            ],
+            [
+              "NCLAT Rules",
+              "Appeal in Form NCLAT-1 with a certified copy of the impugned order; fees as scheduled"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "45 + 45 days",
+            "definition": "Appeal to the NCLAT under the Companies Act."
+          },
+          "b": {
+            "term": "30 + 15 days",
+            "definition": "Appeal to the NCLAT under the IBC."
+          },
+          "difference": "Company law: 90 days at most. Insolvency: 45 days at most.",
+          "test": "The same Tribunal's order has different windows depending on the statute it was passed under.",
+          "common_error": "Applying 45 days to an IBC order."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Copy made available",
+            "definition": "Starting point under s.421(3) of the Companies Act."
+          },
+          "b": {
+            "term": "Date of pronouncement",
+            "definition": "Starting point under s.61 of the IBC, as interpreted by the Supreme Court."
+          },
+          "difference": "Receipt-based versus order-based.",
+          "test": "IBC litigants must apply for the certified copy at once.",
+          "common_error": "Assuming time always runs from receipt of a free copy."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a consent order ever be challenged?",
+              "a": "Not by appeal under s.421. A party alleging that consent was obtained by fraud or was never given must go back to the Tribunal to recall the order under its inherent powers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appeal to the NCLAT: within 45 days from the date the copy of the order is made available."
+            },
+            {
+              "angle": "Further period for sufficient cause: not exceeding 45 days."
+            },
+            {
+              "angle": "No appeal lies from an order made with the consent of parties."
+            },
+            {
+              "angle": "The NCLAT may confirm, modify or set aside the order."
+            },
+            {
+              "angle": "Under the IBC the appeal period is 30 days plus 15."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

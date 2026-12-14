@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-eligibility-of-a-firm-as-auditor",
+  "title": "Eligibility of a firm as auditor",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "a680ce6d-3b3d-470f-b145-982baabe761f",
+    "microtopic_name": "Eligibility of a firm as auditor"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 139, 141(1), (2), (3)(a), 145",
+    "Companies (Audit and Auditors) Rules, 2014, rules 5 and 6",
+    "Chartered Accountants Act, 1949"
+  ],
+  "one_line": "A firm, including an LLP, may be appointed auditor in its firm name if the majority of its partners practising in India are chartered accountants; only those partners may act and sign.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "majority",
+      "prompt": "What makes a firm eligible for appointment as auditor?",
+      "answer": "The majority of its partners practising in India are qualified for appointment as auditor.",
+      "section_key": "firm"
+    },
+    {
+      "key": "name",
+      "prompt": "In whose name is a firm appointed?",
+      "answer": "In its firm name.",
+      "section_key": "firm"
+    },
+    {
+      "key": "sign",
+      "prompt": "Who may sign the audit report for a firm?",
+      "answer": "Only partners who are chartered accountants.",
+      "section_key": "firm"
+    },
+    {
+      "key": "llp",
+      "prompt": "Can a limited liability partnership be an auditor?",
+      "answer": "Yes; it is the only body corporate that can.",
+      "section_key": "firm"
+    },
+    {
+      "key": "rotate",
+      "prompt": "For how long may an audit firm serve a listed or prescribed company?",
+      "answer": "Two terms of five consecutive years, then a five-year cooling-off.",
+      "section_key": "rotation"
+    },
+    {
+      "key": "common",
+      "prompt": "What bars a firm with a common partner during cooling-off?",
+      "answer": "A firm with a common partner to the outgoing firm cannot be appointed for five years.",
+      "section_key": "rotation"
+    },
+    {
+      "key": "ceiling",
+      "prompt": "How does the twenty-company ceiling apply to a firm?",
+      "answer": "Twenty per partner who is not in full-time employment elsewhere.",
+      "section_key": "firm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "firm",
+      "title": "When a firm qualifies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "s.141(1), proviso",
+              "A **firm whereof majority of partners practising in India are qualified** for appointment may be appointed **by its firm name** to be auditor of a company"
+            ],
+            [
+              "s.141(2)",
+              "Where a firm **including a limited liability partnership** is appointed, **only the partners who are chartered accountants** shall be authorised to act and sign on behalf of the firm"
+            ],
+            [
+              "s.141(3)(a)",
+              "A **body corporate other than an LLP** registered under the Limited Liability Partnership Act, 2008 is not eligible"
+            ],
+            [
+              "s.139(1), Explanation",
+              "'Appointment' includes reappointment; the firm gives written consent and an eligibility certificate"
+            ],
+            [
+              "s.145",
+              "The person appointed as auditor **signs the auditor's report** and certifies other documents"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2013 Act opened the door to **multidisciplinary firms**: a firm may include partners who are not chartered accountants (company secretaries, cost accountants and others), provided the **majority of partners practising in India** are chartered accountants. The Chartered Accountants Act and ICAI regulations separately govern which partnerships members may enter."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disqualifications apply through partners",
+              "text": "A person 'or his relative or partner' holding securities, owing money or giving guarantees disqualifies under s.141(3)(d); a firm with a business relationship is barred under (e)."
+            },
+            {
+              "label": "Ceiling on audits",
+              "text": "Twenty companies **per partner** in whole-time practice; a partner employed full-time elsewhere is not counted."
+            },
+            {
+              "label": "Joint audit",
+              "text": "Members may resolve that the audit be conducted by more than one auditor."
+            },
+            {
+              "label": "Signing partner",
+              "text": "The company may resolve that the audit partner and team be rotated, or that the firm conduct the audit with more than one partner signing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rotation",
+      "title": "Rotation of audit firms (s.139(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Auditor",
+            "Maximum term",
+            "Cooling-off"
+          ],
+          "rows": [
+            [
+              "Individual",
+              "**One term of five consecutive years**",
+              "Five years from completion of the term"
+            ],
+            [
+              "Audit firm",
+              "**Two terms of five consecutive years**",
+              "Five years from completion of the second term"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Applies to",
+              "text": "**Listed companies** and (rule 5) **unlisted public companies** with paid-up share capital of **₹10 crore or more**; **private limited companies** with paid-up share capital of **₹50 crore or more**; and companies below those thresholds with **public borrowings from financial institutions, banks or public deposits of ₹50 crore or more**. One person companies and small companies are excluded."
+            },
+            {
+              "label": "Common partner",
+              "text": "As on the date of appointment, **no audit firm having a common partner or partners** to the outgoing audit firm shall be appointed for **five years**."
+            },
+            {
+              "label": "Same network",
+              "text": "The incoming firm shall not be an associate of the outgoing firm under the same network or brand name."
+            },
+            {
+              "label": "Partner who certified",
+              "text": "If a partner in charge who certified the financial statements joins another firm, that firm is also ineligible for five years."
+            },
+            {
+              "label": "Counting",
+              "text": "Periods served before the Act commenced count; a break of less than five years does not restart the term."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "PQR & Co has seven partners practising in India: four chartered accountants, two company secretaries and one cost accountant. It has been auditor of a listed company for two terms ending with the 2026 annual general meeting. Partner P (a chartered accountant) moves to XYZ LLP, which the company now wishes to appoint. (a) Was PQR & Co eligible? (b) Who could sign? (c) Can XYZ LLP be appointed?",
+          "steps": [
+            "(a) Four of seven partners practising in India are chartered accountants: a majority. Eligible in its firm name.",
+            "(b) Only the four chartered accountant partners.",
+            "(c) PQR & Co has completed two terms of five years and must cool off for five years.",
+            "XYZ LLP now has a partner common to, or who certified for, the outgoing firm: it is barred for five years."
+          ],
+          "answer": "PQR & Co was eligible; only its chartered accountant partners could sign; XYZ LLP cannot be appointed while P is a partner."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form of practice",
+            "Can be company auditor?"
+          ],
+          "rows": [
+            [
+              "Individual chartered accountant in practice",
+              "Yes"
+            ],
+            [
+              "Partnership firm with a majority of chartered accountant partners practising in India",
+              "Yes, in firm name"
+            ],
+            [
+              "Limited liability partnership with such a majority",
+              "Yes"
+            ],
+            [
+              "Private or public company of accountants",
+              "No: a body corporate other than an LLP"
+            ],
+            [
+              "Firm in which chartered accountants are a minority of partners practising in India",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Individual auditor",
+            "definition": "One term of five consecutive years in rotation-bound companies."
+          },
+          "b": {
+            "term": "Audit firm",
+            "definition": "Two terms of five consecutive years."
+          },
+          "difference": "Five years versus ten years.",
+          "test": "Both then cool off for five years.",
+          "common_error": "Giving individuals two terms."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Eligibility of the firm",
+            "definition": "Tested on the majority of partners practising in India."
+          },
+          "b": {
+            "term": "Authority to sign",
+            "definition": "Limited to partners who are chartered accountants."
+          },
+          "difference": "A firm can qualify with non-CA partners, but they cannot sign.",
+          "test": "The audit report names the firm, its registration number, and the signing partner's membership number.",
+          "common_error": "Saying all partners of an eligible firm may sign."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the limited liability of an LLP a bar?",
+              "a": "No. Section 141(3)(a) expressly exempts LLPs from the body corporate bar. Where an LLP's partner acts fraudulently, s.147 makes the liability for penalty fall on the firm and jointly and severally on the partners concerned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A firm is eligible if the majority of partners practising in India are chartered accountants."
+            },
+            {
+              "angle": "Only partners who are chartered accountants may sign on behalf of the firm."
+            },
+            {
+              "angle": "An LLP can be appointed auditor."
+            },
+            {
+              "angle": "An audit firm can serve two terms of five consecutive years."
+            },
+            {
+              "angle": "Cooling-off period after rotation: five years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

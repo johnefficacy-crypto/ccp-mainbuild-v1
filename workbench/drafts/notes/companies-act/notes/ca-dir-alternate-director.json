@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-alternate-director",
+  "title": "Alternate director",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "812979dc-d8a3-4b9f-be98-83ed6600d82d",
+    "microtopic_name": "Alternate director"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 161(2)",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014",
+    "Secretarial Standard 1 (SS-1)"
+  ],
+  "one_line": "The Board may, if the articles or a general meeting resolution authorise it, appoint an alternate director to act for a director who is absent from India for at least three months.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who appoints an alternate director?",
+      "answer": "The Board of Directors.",
+      "section_key": "rule"
+    },
+    {
+      "key": "authority",
+      "prompt": "What authority does the Board need?",
+      "answer": "Authorisation by the articles or by a resolution passed by the company in general meeting.",
+      "section_key": "rule"
+    },
+    {
+      "key": "three",
+      "prompt": "What absence triggers the appointment?",
+      "answer": "Absence of the original director from India for a period of not less than three months.",
+      "section_key": "rule"
+    },
+    {
+      "key": "bar",
+      "prompt": "Who cannot be appointed alternate director?",
+      "answer": "A person holding an alternate directorship for another director in the company, or already a director of the same company.",
+      "section_key": "rule"
+    },
+    {
+      "key": "id",
+      "prompt": "Who can be alternate for an independent director?",
+      "answer": "Only a person qualified to be appointed an independent director.",
+      "section_key": "rule"
+    },
+    {
+      "key": "vacate",
+      "prompt": "When does the alternate vacate office?",
+      "answer": "When the original director returns to India, or the original's term ends.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "reappoint",
+      "prompt": "To whom does automatic reappointment of retiring directors apply?",
+      "answer": "To the original director, not the alternate.",
+      "section_key": "tenure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 161(2)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The **Board of Directors** of a company may, **if so authorised by its articles or by a resolution passed by the company in general meeting**, appoint a person, **not being a person holding any alternate directorship for any other director in the company or holding directorship in the same company**, to act as an **alternate director for a director during his absence for a period of not less than three months from India**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Appointing authority",
+              "The Board; not the absent director himself and not the members"
+            ],
+            [
+              "Source of power",
+              "Articles, or a general meeting resolution"
+            ],
+            [
+              "Occasion",
+              "Original director's **absence from India** for **not less than three months**"
+            ],
+            [
+              "Who cannot be appointed",
+              "A person who is **alternate for another director of the same company**, or who is **already a director of the same company** (words added in 2017)"
+            ],
+            [
+              "Independent director",
+              "'No person shall be appointed as an alternate director for an independent director unless he is **qualified to be appointed as an independent director**'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The alternate needs a **DIN**, must give **consent** (DIR-2) and must not be disqualified under s.164."
+            },
+            {
+              "text": "The company files **DIR-12** within 30 days."
+            },
+            {
+              "text": "An alternate directorship **counts** towards the limit of twenty directorships (s.165)."
+            },
+            {
+              "text": "Absence must be **from India**: absence from the State of the registered office, the test under the 1956 Act, is no longer the test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure and vacation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Proviso",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Second",
+              "An alternate director shall **not hold office for a period longer than that permissible to the director in whose place** he has been appointed"
+            ],
+            [
+              "Second",
+              "He shall **vacate the office if and when the director in whose place he has been appointed returns to India**"
+            ],
+            [
+              "Third",
+              "If the term of the original director is determined before he returns, any provision for **automatic reappointment of retiring directors in default of another appointment applies to the original, and not to the alternate** director"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Mr O, a rotational director of Q Ltd, leaves for an overseas assignment on 1 May for seven months. The articles authorise alternates. The Board considers: (a) appointing Ms R, already a director of Q Ltd; (b) appointing Mr S, who is alternate for another Q Ltd director; (c) appointing Mr T, an outsider with a DIN. Mr O is due to retire by rotation at the annual general meeting on 20 September, where no one else is proposed. He returns on 10 November. Advise.",
+          "steps": [
+            "(a) Not permitted: Ms R holds directorship in the same company.",
+            "(b) Not permitted: Mr S holds an alternate directorship for another director of the company.",
+            "(c) Permitted: absence exceeds three months and the articles authorise it.",
+            "At the annual general meeting, automatic reappointment applies to Mr O, the original director; Mr T continues as alternate only because Mr O continues.",
+            "Mr T vacates office on 10 November when Mr O returns to India."
+          ],
+          "answer": "Only Mr T can be appointed; he acts until 10 November."
+        }
+      ]
+    },
+    {
+      "key": "position",
+      "title": "Position of an alternate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Status",
+              "text": "A director in his own right while in office: he owes fiduciary duties, attends and votes at Board meetings, and is liable for his own acts. He is not the agent of the original director."
+            },
+            {
+              "label": "Quorum and notice",
+              "text": "He is counted for quorum and receives notice of meetings; the original director, though abroad, should also be sent notice."
+            },
+            {
+              "label": "Sitting fees",
+              "text": "Paid to the alternate for meetings he attends."
+            },
+            {
+              "label": "Interest",
+              "text": "He must disclose his own interests under s.184."
+            },
+            {
+              "label": "Video conference",
+              "text": "Since directors can now attend by video conference from abroad, alternates are used less often."
+            },
+            {
+              "label": "Original attends from abroad",
+              "text": "If the original director participates electronically, the alternate should not also act on the same matter."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Director appointed by the Board under s.161",
+            "Occasion",
+            "Holds office"
+          ],
+          "rows": [
+            [
+              "Additional director: s.161(1)",
+              "Board wishes to add a director; articles authorise",
+              "Till the next annual general meeting or its due date"
+            ],
+            [
+              "Alternate director: s.161(2)",
+              "Original absent from India for three months or more",
+              "Till the original returns or his term ends"
+            ],
+            [
+              "Nominee director: s.161(3)",
+              "Nomination by an institution or government",
+              "As nominated"
+            ],
+            [
+              "Casual vacancy: s.161(4)",
+              "Office of a director appointed in general meeting vacated before term (public company)",
+              "Till the vacating director's term would have ended; needs members' approval at the next general meeting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alternate director",
+            "definition": "Stands in for one absent director; office ends on his return."
+          },
+          "b": {
+            "term": "Additional director",
+            "definition": "An extra director; holds office until the next annual general meeting."
+          },
+          "difference": "Substitute versus addition.",
+          "test": "Both are appointed by the Board under the articles.",
+          "common_error": "Saying an alternate holds office until the next annual general meeting."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alternate director",
+            "definition": "A director with his own duties and vote."
+          },
+          "b": {
+            "term": "Proxy",
+            "definition": "A person voting for a member at a general meeting; directors cannot appoint proxies for Board meetings."
+          },
+          "difference": "Board level versus members' meeting.",
+          "test": "An alternate is the only way an absent director's seat can be filled at Board meetings.",
+          "common_error": "Describing an alternate as a director's proxy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Companies Act, 1956 (s.313)",
+            "Companies Act, 2013 (s.161(2))"
+          ],
+          "rows": [
+            [
+              "Absence from",
+              "The State in which Board meetings are ordinarily held",
+              "India"
+            ],
+            [
+              "Period",
+              "Not less than three months",
+              "Not less than three months"
+            ],
+            [
+              "Bar on same-company directors",
+              "Not stated",
+              "Stated"
+            ],
+            [
+              "Alternate for independent director",
+              "Not stated",
+              "Must be qualified as independent"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a director nominate his own alternate?",
+              "a": "No. The power lies with the Board. Articles sometimes let a director propose a name, but the appointment is still made by Board resolution under s.161(2)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An alternate director is appointed by the Board."
+            },
+            {
+              "angle": "The original director must be absent from India for not less than three months."
+            },
+            {
+              "angle": "The power must be authorised by the articles or a general meeting resolution."
+            },
+            {
+              "angle": "The alternate vacates office when the original director returns to India."
+            },
+            {
+              "angle": "An alternate for an independent director must be qualified to be one."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

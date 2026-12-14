@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-nclat-chairperson-age-limit",
+  "title": "NCLAT chairperson: age limit",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "bbf89bc7-a311-4d7e-b032-be8ab0bb0b7d",
+    "microtopic_name": "NCLAT chairperson — age limit"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 411, 413, 415, 416, 417",
+    "Tribunals Reforms Act, 2021"
+  ],
+  "one_line": "The NCLAT Chairperson holds office for five years or until 70, whichever is earlier; NCLAT Members and the NCLT President until 67; NCLT Members until 65.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "seventy",
+      "prompt": "Until what age may the NCLAT Chairperson hold office?",
+      "answer": "Seventy years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "member",
+      "prompt": "Until what age may another Member of the NCLAT hold office?",
+      "answer": "Sixty-seven years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "president",
+      "prompt": "Until what age may the NCLT President hold office?",
+      "answer": "Sixty-seven years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "nclt",
+      "prompt": "Until what age may an NCLT Member hold office?",
+      "answer": "Sixty-five years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "term",
+      "prompt": "What is the term of office under s.413?",
+      "answer": "Five years from entering office, with eligibility for reappointment for another five years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "min",
+      "prompt": "What is the minimum age for appointment as a Member?",
+      "answer": "Fifty years.",
+      "section_key": "limits"
+    },
+    {
+      "key": "resign",
+      "prompt": "How long does a Member continue after giving notice of resignation?",
+      "answer": "Until three months from receipt of the notice, or a successor takes office, or the term expires, whichever is earliest.",
+      "section_key": "leaving"
+    }
+  ],
+  "sections": [
+    {
+      "key": "limits",
+      "title": "Section 413",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Term",
+            "Upper age limit"
+          ],
+          "rows": [
+            [
+              "**Chairperson, NCLAT**",
+              "Five years; eligible for reappointment for another term of five years",
+              "**70 years**"
+            ],
+            [
+              "Member, NCLAT",
+              "Five years; eligible for reappointment for another five",
+              "**67 years**"
+            ],
+            [
+              "President, NCLT",
+              "Five years; eligible for reappointment for another five",
+              "**67 years**"
+            ],
+            [
+              "Member, NCLT",
+              "Five years; eligible for reappointment for another five",
+              "**65 years**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The term runs **from the date on which he enters upon his office**."
+            },
+            {
+              "text": "He holds office for the term **or until he attains the age limit, whichever is earlier**."
+            },
+            {
+              "text": "**Minimum age**: 'a person who has **not completed fifty years of age** shall not be eligible for appointment as Member' (s.413(2), proviso)."
+            },
+            {
+              "text": "A Member may retain his **lien** with the parent cadre, Ministry or Department for **not more than one year**."
+            },
+            {
+              "text": "The Chairperson must be a person who **is or has been a Judge of the Supreme Court or the Chief Justice of a High Court** (s.411(1)); Supreme Court judges retire at 65 and High Court judges at 62, so the limit of 70 leaves room for a full five-year term."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Compute the last date in office under s.413: (a) Justice A, appointed NCLAT Chairperson on 1 March 2024 at the age of 66 (born 1 March 1958); (b) Mr B, appointed NCLT Technical Member on 1 July 2023 at 58 (born 1 July 1965); (c) Ms C, appointed NCLAT Judicial Member on 1 January 2025 at 63 and a half (born 1 July 1961); (d) Justice D, appointed NCLT President on 1 October 2022 at 63 (born 1 October 1959).",
+          "steps": [
+            "(a) Five years end 28 February 2029; age 70 on 1 March 2028. Earlier: 1 March 2028.",
+            "(b) Five years end 30 June 2028 at age 63; age 65 on 1 July 2030. Earlier: 30 June 2028; eligible for reappointment up to 65.",
+            "(c) Five years end 31 December 2029; age 67 on 1 July 2028. Earlier: 1 July 2028.",
+            "(d) Five years end 30 September 2027; age 67 on 1 October 2026. Earlier: 1 October 2026."
+          ],
+          "answer": "A: 1 March 2028. B: 30 June 2028. C: 1 July 2028. D: 1 October 2026."
+        }
+      ]
+    },
+    {
+      "key": "leaving",
+      "title": "Acting head, resignation and removal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "414",
+              "Salary, allowances and terms of service as prescribed; **not to be varied to a Member's disadvantage** after appointment"
+            ],
+            [
+              "415",
+              "Vacancy in the office of President or Chairperson by death, resignation or otherwise: the **senior-most Member acts** until a new one enters office. The same applies during absence or illness"
+            ],
+            [
+              "416",
+              "Resignation by **notice in writing to the Central Government**; he continues until the expiry of **three months** from receipt of the notice, or until a successor enters office, or until the term expires, **whichever is the earliest**"
+            ],
+            [
+              "417(1)",
+              "Removal by the Central Government, **after consultation with the Chief Justice of India**, of a person who has been adjudged insolvent; convicted of an offence involving moral turpitude; become physically or mentally incapable; acquired a financial or other interest likely to affect his functions; or abused his position so as to render continuance prejudicial to the public interest"
+            ],
+            [
+              "417(2)",
+              "Removal for **proved misbehaviour or incapacity** only after an **inquiry by a Judge of the Supreme Court** nominated by the Chief Justice of India, on a reference by the Central Government, with a reasonable opportunity of being heard"
+            ],
+            [
+              "417(3)",
+              "The Central Government may, with the concurrence of the Chief Justice of India, **suspend** a Member under inquiry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "The Tribunals Reforms Act, 2021",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Companies Act, s.413",
+            "Tribunals Reforms Act, 2021"
+          ],
+          "rows": [
+            [
+              "Term",
+              "Five years; one reappointment",
+              "Four years; eligible for reappointment"
+            ],
+            [
+              "Chairperson's age limit",
+              "70",
+              "70"
+            ],
+            [
+              "Member's age limit",
+              "67 (NCLAT), 65 (NCLT); President NCLT 67",
+              "67"
+            ],
+            [
+              "Minimum age",
+              "50",
+              "50"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2021 Act applies common conditions of service to chairpersons and members of specified tribunals, including the NCLT and NCLAT, notwithstanding their parent statutes. Its four-year tenure and fifty-year minimum age repeated provisions the Supreme Court had earlier struck down, and they were challenged again. The Chairperson's limit of **70 years is the same under both laws**, which is why it is the figure usually asked."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Age limits that are confused",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Age limit"
+          ],
+          "rows": [
+            [
+              "Chairperson, NCLAT",
+              "70"
+            ],
+            [
+              "Member, NCLAT",
+              "67"
+            ],
+            [
+              "President, NCLT",
+              "67"
+            ],
+            [
+              "Member, NCLT",
+              "65"
+            ],
+            [
+              "Judge of the Supreme Court",
+              "65"
+            ],
+            [
+              "Judge of a High Court",
+              "62"
+            ],
+            [
+              "Chairperson, Competition Commission of India",
+              "65"
+            ],
+            [
+              "Managing director of a company (s.196)",
+              "70, unless special resolution"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chairperson, NCLAT",
+            "definition": "Appellate head; up to 70."
+          },
+          "b": {
+            "term": "President, NCLT",
+            "definition": "Head of the original tribunal; up to 67."
+          },
+          "difference": "Three years apart.",
+          "test": "Members: 67 at the NCLAT and 65 at the NCLT, also apart.",
+          "common_error": "Giving 67 for the NCLAT Chairperson."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Age limit",
+            "definition": "The age at which office must end."
+          },
+          "b": {
+            "term": "Term of office",
+            "definition": "Five years from entering office."
+          },
+          "difference": "Whichever comes first applies.",
+          "test": "A Chairperson appointed at 68 serves only two years.",
+          "common_error": "Assuming every appointee serves the full five years."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the Chairperson be reappointed?",
+              "a": "Section 413(3) allows reappointment for another term of five years, but the age limit of 70 still applies, so a second term is possible only to the extent age permits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chairperson of the NCLAT holds office until the age of 70."
+            },
+            {
+              "angle": "Members of the NCLAT hold office until 67."
+            },
+            {
+              "angle": "President of the NCLT holds office until 67; other Members until 65."
+            },
+            {
+              "angle": "Term of office: five years, with eligibility for reappointment."
+            },
+            {
+              "angle": "Minimum age for appointment as Member: 50 years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

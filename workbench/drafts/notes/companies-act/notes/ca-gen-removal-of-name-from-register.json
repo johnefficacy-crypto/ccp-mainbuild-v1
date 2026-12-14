@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-removal-of-name-from-register",
+  "title": "Removal of name from the register of companies",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Incorporation & Company Types",
+    "topic_id": "a9e89598-3faa-4590-8264-ca085b2bdefd",
+    "microtopic_id": "807ee256-d2aa-4804-8c21-bf4deaf30dc3",
+    "microtopic_name": "Removal of name from the register of companies"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 248 to 252, 10A, 12(9), 455",
+    "Companies (Removal of Names of Companies from the Register of Companies) Rules, 2016"
+  ],
+  "one_line": "Under s.248 the Registrar may strike a company's name off the register on specified grounds of inactivity, or the company may apply after clearing its liabilities with a special resolution or 75% consent.",
+  "est_minutes": 10,
+  "remember": [
+    {
+      "key": "grounds",
+      "prompt": "Name three grounds for strike-off by the Registrar.",
+      "answer": "Not commencing business within one year; no business for two preceding financial years without dormant status; subscribers not paying and no s.10A declaration within 180 days.",
+      "section_key": "registrar"
+    },
+    {
+      "key": "notice",
+      "prompt": "What notice must the Registrar give?",
+      "answer": "Notice to the company and all its directors, asking for representations within 30 days.",
+      "section_key": "registrar"
+    },
+    {
+      "key": "voluntary",
+      "prompt": "How can a company itself apply?",
+      "answer": "After extinguishing all liabilities, by special resolution or consent of 75% of members by paid-up share capital; Form STK-2.",
+      "section_key": "voluntary"
+    },
+    {
+      "key": "dissolve",
+      "prompt": "When does the company stand dissolved?",
+      "answer": "On publication of the notice of striking off in the Official Gazette.",
+      "section_key": "effect"
+    },
+    {
+      "key": "liability",
+      "prompt": "Does strike-off end the liability of directors and members?",
+      "answer": "No. It continues and may be enforced as if the company had not been dissolved.",
+      "section_key": "effect"
+    },
+    {
+      "key": "appeal",
+      "prompt": "Within what time may a person aggrieved appeal to the Tribunal?",
+      "answer": "Three years from the date of the Registrar's order: s.252(1).",
+      "section_key": "restore"
+    },
+    {
+      "key": "twenty",
+      "prompt": "Within what time may the company, a member or creditor apply for restoration?",
+      "answer": "Before the expiry of twenty years from publication of the notice in the Official Gazette: s.252(3).",
+      "section_key": "restore"
+    }
+  ],
+  "sections": [
+    {
+      "key": "registrar",
+      "title": "Strike-off by the Registrar (s.248(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where the Registrar has **reasonable cause to believe** that:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Ground"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "A company has **failed to commence its business within one year** of its incorporation"
+            ],
+            [
+              "(c)",
+              "A company is **not carrying on any business or operation for a period of two immediately preceding financial years** and has **not made any application within such period for obtaining the status of a dormant company** under s.455"
+            ],
+            [
+              "(d)",
+              "The **subscribers to the memorandum have not paid the subscription** they undertook to pay at incorporation, and the **declaration under s.10A** has not been filed within **180 days** of incorporation"
+            ],
+            [
+              "(e)",
+              "The company is **not carrying on any business or operations**, as revealed after the **physical verification** of the registered office under s.12(9)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Clause (b) was omitted in 2015; clauses (d) and (e) were added in 2019."
+            },
+            {
+              "text": "The Registrar sends a **notice (STK-1)** to the company and **all the directors** of his intention to remove the name, requesting **representations within thirty days** from the date of the notice."
+            },
+            {
+              "text": "He then publishes a notice in the **Official Gazette** and on the MCA website (STK-5), inviting objections, and intimates the income-tax and other regulatory authorities."
+            },
+            {
+              "text": "On expiry, unless cause to the contrary is shown, he **strikes off the name** and publishes notice in the Official Gazette (STK-7)."
+            },
+            {
+              "text": "Before striking off, he satisfies himself that **sufficient provision** has been made for realising amounts due to the company and discharging its liabilities, and may obtain undertakings from the managing director or directors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "voluntary",
+      "title": "Strike-off on the company's application (s.248(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Pre-condition",
+              "The company has **extinguished all its liabilities**"
+            ],
+            [
+              "Approval",
+              "A **special resolution**, or **consent of seventy-five per cent of members in terms of paid-up share capital**"
+            ],
+            [
+              "Grounds",
+              "Any of the grounds in s.248(1)"
+            ],
+            [
+              "Form",
+              "**STK-2**, with indemnity bond, statement of accounts not older than 30 days, affidavit and the resolution; since May 2023 processed by the **Centre for Processing Accelerated Corporate Exit (C-PACE)**"
+            ],
+            [
+              "Regulated companies",
+              "Approval of the concerned regulatory body is needed where the company is regulated under a special Act"
+            ],
+            [
+              "Not available to",
+              "Listed companies, section 8 companies, vanishing companies, companies under inspection or investigation, with pending prosecutions or compounding applications, with outstanding public deposits or charges pending satisfaction"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "s.249 bar: in the previous three months the company has",
+            "Clause"
+          ],
+          "rows": [
+            [
+              "Changed its **name** or shifted its **registered office from one State to another**",
+              "(a)"
+            ],
+            [
+              "Made a **disposal for value** of property or rights held for disposal in the normal course of trading, immediately before cesser of business",
+              "(b)"
+            ],
+            [
+              "Engaged in **any other activity** except what is necessary for making the application, concluding affairs or complying with statutory requirements",
+              "(c)"
+            ],
+            [
+              "Made an application to the **Tribunal** for a **compromise or arrangement** that is not finally concluded",
+              "(d)"
+            ],
+            [
+              "Is being **wound up** under the Act or the Insolvency and Bankruptcy Code",
+              "(e)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Filing in violation of s.249: fine up to **₹1 lakh**. An application made with intent to **evade liabilities or defraud creditors** makes those in charge jointly and severally liable and punishable for fraud (s.251)."
+        }
+      ]
+    },
+    {
+      "key": "effect",
+      "title": "Effect (ss.248(5) to (8), 250)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "On publication of the notice in the Official Gazette, the company **stands dissolved**."
+            },
+            {
+              "text": "From the date in the notice, it **ceases to operate as a company** and the **certificate of incorporation is deemed cancelled**, **except for the purpose of realising the amount due to the company and for the payment or discharge of its liabilities or obligations** (s.250)."
+            },
+            {
+              "text": "The **liability, if any, of every director, manager or other officer** exercising any power of management, and of **every member**, **continues and may be enforced** as if the company had not been dissolved (s.248(7))."
+            },
+            {
+              "text": "Nothing affects the **power of the Tribunal to wind up** a company whose name has been struck off (s.248(8))."
+            },
+            {
+              "text": "Assets remaining vest as provided by law; directors of companies struck off for not filing returns may also face disqualification under s.164(2)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "H Pvt Ltd, incorporated in 2019, has done no business and filed no returns for 2023-24 and 2024-25. (a) Can the Registrar strike it off, and how? (b) It shifted its registered office from Gujarat to Maharashtra last month and now wants to apply itself: can it? (c) After strike-off, a supplier with an unpaid 2022 invoice wants to recover: what can he do?",
+          "steps": [
+            "(a) Yes: no business for two immediately preceding financial years and no dormant-status application. Notice STK-1 to the company and all directors; 30 days for representations; Gazette notice; then strike-off.",
+            "(b) No: s.249 bars an application within three months of shifting the registered office to another State; also, liabilities must first be extinguished.",
+            "(c) Directors' and members' liability continues under s.248(7). He may apply to the Tribunal under s.252(3) within twenty years for restoration of the name, and then sue."
+          ],
+          "answer": "Registrar may strike off after notice; voluntary route barred for three months; the creditor can seek restoration."
+        }
+      ]
+    },
+    {
+      "key": "restore",
+      "title": "Restoration (s.252)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Applicant",
+            "Time limit",
+            "Ground"
+          ],
+          "rows": [
+            [
+              "252(1)",
+              "**Any person aggrieved** by the Registrar's order",
+              "Appeal within **three years** from the date of the order",
+              "Removal is **not justified** in view of the absence of any of the grounds"
+            ],
+            [
+              "252(1), proviso",
+              "**Registrar** himself",
+              "Within **three years**",
+              "Name struck off **inadvertently** or on **incorrect information** from the company or its directors"
+            ],
+            [
+              "252(3)",
+              "The **company, any member, creditor or workman**",
+              "Before the expiry of **twenty years** from publication in the Official Gazette",
+              "The company was **carrying on business or in operation** at the time, or it is otherwise **just** that the name be restored"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Tribunal may order restoration and give directions to place the company and all persons **in the same position as nearly as may be as if the name had not been struck off**. A certified copy is filed with the Registrar within 30 days."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Strike-off: s.248",
+            "definition": "Administrative removal of a defunct company's name by the Registrar."
+          },
+          "b": {
+            "term": "Winding up",
+            "definition": "Formal process of realising assets and paying creditors through a liquidator."
+          },
+          "difference": "A quick exit for companies with no assets or liabilities versus a full liquidation.",
+          "test": "Both end in dissolution; only strike-off can be reversed for twenty years.",
+          "common_error": "Using strike-off for a company with unpaid creditors."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dormant company: s.455",
+            "definition": "Inactive company that keeps its registration with minimal compliance."
+          },
+          "b": {
+            "term": "Struck-off company",
+            "definition": "Company whose name is removed and which stands dissolved."
+          },
+          "difference": "Sleeping versus dissolved.",
+          "test": "Applying for dormant status prevents strike-off under clause (c).",
+          "common_error": "Treating dormant status as a form of strike-off."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a struck-off company's bank account be operated?",
+              "a": "No, except through restoration. The company ceases to operate; its certificate is deemed cancelled save for realising dues and discharging liabilities, which in practice needs the Tribunal's order restoring the name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Registrar may strike off a company that has not commenced business within one year."
+            },
+            {
+              "angle": "Or one not carrying on business for two preceding financial years without dormant status."
+            },
+            {
+              "angle": "Voluntary application needs a special resolution or consent of 75% of members by paid-up capital."
+            },
+            {
+              "angle": "Liability of directors and members continues after strike-off."
+            },
+            {
+              "angle": "Restoration may be sought within twenty years under s.252(3)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

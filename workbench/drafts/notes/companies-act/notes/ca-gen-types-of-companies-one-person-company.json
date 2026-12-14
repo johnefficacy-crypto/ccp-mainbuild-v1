@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-types-of-companies-one-person-company",
+  "title": "Types of companies; One Person Company",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Incorporation & Company Types",
+    "topic_id": "a9e89598-3faa-4590-8264-ca085b2bdefd",
+    "microtopic_id": "5e163aac-f27a-4fd2-af0c-c66585baf15f",
+    "microtopic_name": "Types of companies; One Person Company"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(6), 2(20), 2(42), 2(45), 2(46), 2(62), 2(68), 2(71), 2(85), 2(87), 3, 8",
+    "Companies (Incorporation) Rules, 2014, rules 3 and 4"
+  ],
+  "one_line": "Companies are classified by liability, members and control; a One Person Company is a private company whose single member is an Indian citizen who names a nominee.",
+  "est_minutes": 10,
+  "remember": [
+    {
+      "key": "opc",
+      "prompt": "Define a One Person Company.",
+      "answer": "A company which has only one person as a member: s.2(62).",
+      "section_key": "opc"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can form a One Person Company?",
+      "answer": "Only a natural person who is an Indian citizen, whether resident in India or otherwise.",
+      "section_key": "opc"
+    },
+    {
+      "key": "resident",
+      "prompt": "What does 'resident in India' mean for this purpose?",
+      "answer": "Stay in India for not less than 120 days during the immediately preceding financial year.",
+      "section_key": "opc"
+    },
+    {
+      "key": "nominee",
+      "prompt": "What must the memorandum of a One Person Company state?",
+      "answer": "The name of a nominee, with his written consent, who becomes the member on the subscriber's death or incapacity.",
+      "section_key": "opc"
+    },
+    {
+      "key": "members",
+      "prompt": "State the minimum members for public and private companies.",
+      "answer": "Public company: seven. Private company: two, with a maximum of 200.",
+      "section_key": "members"
+    },
+    {
+      "key": "small",
+      "prompt": "What are the current small company limits?",
+      "answer": "Paid-up share capital not exceeding ₹4 crore and turnover not exceeding ₹40 crore.",
+      "section_key": "members"
+    },
+    {
+      "key": "govt",
+      "prompt": "Define a government company.",
+      "answer": "One in which not less than 51% of paid-up share capital is held by the Central or State Governments; includes its subsidiary.",
+      "section_key": "control"
+    }
+  ],
+  "sections": [
+    {
+      "key": "liability",
+      "title": "By liability (s.3(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Definition",
+            "Member's liability"
+          ],
+          "rows": [
+            [
+              "Company **limited by shares**: s.2(22)",
+              "Liability limited by the memorandum to the amount unpaid on shares held",
+              "Unpaid amount on his shares"
+            ],
+            [
+              "Company **limited by guarantee**: s.2(21)",
+              "Liability limited to the amount each member undertakes to contribute to the assets on winding up",
+              "The guaranteed amount, payable only on winding up"
+            ],
+            [
+              "**Unlimited** company: s.2(92)",
+              "No limit on the liability of its members",
+              "Unlimited, but enforceable only through the company on winding up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "members",
+      "title": "By number of members",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Minimum members",
+            "Maximum",
+            "Minimum directors",
+            "Key features"
+          ],
+          "rows": [
+            [
+              "**Public company**: s.2(71)",
+              "7",
+              "No limit",
+              "3",
+              "Not a private company; a subsidiary of a public company is deemed public even if it remains private by its articles"
+            ],
+            [
+              "**Private company**: s.2(68)",
+              "2",
+              "**200**, excluding present employees and former employees who became members while employed; joint holders count as one",
+              "2",
+              "Articles **restrict the right to transfer shares** and **prohibit any invitation to the public** to subscribe for securities"
+            ],
+            [
+              "**One Person Company**: s.2(62)",
+              "1",
+              "1",
+              "1",
+              "A private company with a single member"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum paid-up capital",
+              "text": "The requirement of ₹1 lakh (private) and ₹5 lakh (public) was **removed in 2015**."
+            },
+            {
+              "label": "Small company: s.2(85)",
+              "text": "A company, **other than a public company**, with paid-up share capital **not exceeding ₹4 crore** and turnover **not exceeding ₹40 crore** (limits from September 2022). Excluded: a holding or subsidiary company, a section 8 company, and a company governed by a special Act."
+            },
+            {
+              "label": "Dormant company: s.455",
+              "text": "Formed for a future project or to hold an asset or intellectual property, with no significant accounting transaction; may apply for dormant status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "opc",
+      "title": "One Person Company",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Formation: s.3(1)(c)",
+              "**One person** may form a company for any lawful purpose, as a **private company**"
+            ],
+            [
+              "Who: rule 3",
+              "Only a **natural person who is an Indian citizen, whether resident in India or otherwise** (non-residents allowed from 1 April 2021)"
+            ],
+            [
+              "Resident",
+              "Stayed in India for **not less than 120 days** during the immediately preceding financial year (reduced from 182 days)"
+            ],
+            [
+              "Nominee",
+              "The memorandum names **another person, with his prior written consent** (Form INC-3), who becomes the member on the subscriber's **death or incapacity to contract**. The nominee must meet the same eligibility and may withdraw consent"
+            ],
+            [
+              "One at a time",
+              "A person can incorporate **not more than one** One Person Company and be nominee in **not more than one**"
+            ],
+            [
+              "Minor",
+              "Cannot be a member or nominee, or hold a beneficial interest"
+            ],
+            [
+              "Restrictions",
+              "Cannot be incorporated as or converted into a **section 8 company**; cannot carry out **non-banking financial investment activities**, including investment in securities of bodies corporate"
+            ],
+            [
+              "Name",
+              "The words **'One Person Company'** in brackets below the name, wherever it is printed"
+            ],
+            [
+              "Conversion",
+              "The earlier compulsory conversion on crossing paid-up capital of ₹50 lakh or turnover of ₹2 crore, and the two-year bar on voluntary conversion, were **omitted in 2021**; it may convert at any time by raising members and directors"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Relaxations",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "No annual general meeting",
+              "s.96"
+            ],
+            [
+              "Cash flow statement not required",
+              "s.2(40)"
+            ],
+            [
+              "Board meetings: one in each half of the calendar year, at least 90 days apart; none needed if there is only one director",
+              "s.173(5)"
+            ],
+            [
+              "Financial statements signed by one director; annual return by the company secretary or the director",
+              "ss.134, 92"
+            ],
+            [
+              "Financial statements filed within 180 days of the close of the financial year",
+              "s.137"
+            ],
+            [
+              "Resolutions: communicated by the member to the company and entered in the minutes book",
+              "s.122"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "By control and by special status",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "**Holding company**: s.2(46)",
+              "A company of which other companies are subsidiaries"
+            ],
+            [
+              "**Subsidiary**: s.2(87)",
+              "A company in which the holding company **controls the composition of the Board**, or **exercises or controls more than one-half of the total voting power**, by itself or with its subsidiaries"
+            ],
+            [
+              "**Associate company**: s.2(6)",
+              "A company in which another has **significant influence** (control of at least **20% of total voting power**, or of business decisions under an agreement), not being a subsidiary; includes a **joint venture**"
+            ],
+            [
+              "**Government company**: s.2(45)",
+              "Not less than **51% of paid-up share capital** held by the Central Government, any State Government or Governments, or partly by each; includes a subsidiary of such a company"
+            ],
+            [
+              "**Foreign company**: s.2(42)",
+              "Incorporated outside India, with a **place of business in India**, by itself or through an agent, physically or electronically, and conducting business activity in India"
+            ],
+            [
+              "**Section 8 company**",
+              "Formed to promote commerce, art, science, sports, education, research, social welfare, religion, charity or environment; applies profits to its objects; **no dividend**; licensed by the Central Government; need not use 'Limited'"
+            ],
+            [
+              "**Listed company**: s.2(52)",
+              "Has any of its securities listed on a recognised stock exchange; rules exclude specified classes that list only debt"
+            ],
+            [
+              "**Nidhi**: s.406; **producer company**: Chapter XXIA",
+              "Mutual benefit society among members; company of primary producers"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) A Ltd, in which the Central Government holds 30% and a State Government 25%; (b) B Pvt Ltd, a private company with paid-up capital of ₹3 crore and turnover of ₹35 crore that is a subsidiary of a listed company; (c) C, in which X Ltd holds 26% of voting power; (d) Mr D, an Indian citizen living in Dubai, wants to form a company alone; (e) E Pvt Ltd has 195 outside shareholders, 20 employee shareholders and 5 ex-employees who got shares while employed.",
+          "steps": [
+            "(a) Government company: 55% held by governments together.",
+            "(b) Not a small company: a subsidiary is excluded; as a subsidiary of a public company it is deemed a public company.",
+            "(c) Associate company of X Ltd: at least 20% of voting power.",
+            "(d) He can form a One Person Company: non-resident Indian citizens are eligible; he needs a nominee.",
+            "(e) Members counted: 195; employees and qualifying former employees are excluded. Within 200."
+          ],
+          "answer": "Government company; deemed public, not small; associate; One Person Company possible; within the 200 limit."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Private company",
+            "definition": "Two to 200 members; restricts transfer; no public invitation."
+          },
+          "b": {
+            "term": "Public company",
+            "definition": "Seven or more members; freely transferable shares; may invite the public."
+          },
+          "difference": "Closely held versus widely held.",
+          "test": "A private subsidiary of a public company is treated as public.",
+          "common_error": "Saying a private company cannot have more than 50 members, the old limit."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One Person Company",
+            "definition": "A company: separate legal entity, limited liability, perpetual succession through a nominee."
+          },
+          "b": {
+            "term": "Sole proprietorship",
+            "definition": "Not separate from its owner; unlimited liability."
+          },
+          "difference": "Incorporated versus unincorporated.",
+          "test": "The One Person Company's debts are not the member's debts.",
+          "common_error": "Treating a One Person Company as a proprietorship."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company or an LLP be the member of a One Person Company?",
+              "a": "No. Only a natural person who is an Indian citizen can be the member or the nominee. A body corporate that wants a single-shareholder vehicle forms a wholly owned subsidiary with a nominee shareholder instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "One Person Company: only one member; a natural person who is an Indian citizen."
+            },
+            {
+              "angle": "Private company: maximum 200 members."
+            },
+            {
+              "angle": "Public company: minimum seven members and three directors."
+            },
+            {
+              "angle": "Government company: at least 51% of paid-up share capital with government."
+            },
+            {
+              "angle": "Small company: paid-up capital up to ₹4 crore and turnover up to ₹40 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

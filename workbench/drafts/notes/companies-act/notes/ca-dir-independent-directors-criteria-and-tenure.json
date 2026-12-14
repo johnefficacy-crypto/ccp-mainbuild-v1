@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-independent-directors-criteria-and-tenure",
+  "title": "Independent directors: criteria and tenure",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "64c13fc5-76e1-4e82-91ff-b7fff31de44b",
+    "microtopic_name": "Independent directors — criteria and tenure"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 149(4) to (13), 150, 152; Schedule IV",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014, rules 4, 5 and 6",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulations 16, 17 and 25"
+  ],
+  "one_line": "An independent director serves a term of up to five consecutive years, renewable once by special resolution, followed by a three-year cooling-off; he does not retire by rotation and cannot receive stock options.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "term",
+      "prompt": "What is the maximum single term of an independent director?",
+      "answer": "Up to five consecutive years.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "second",
+      "prompt": "What is needed for a second term?",
+      "answer": "A special resolution, with disclosure in the Board's report.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "cool",
+      "prompt": "What is the cooling-off after two consecutive terms?",
+      "answer": "Three years, during which he must not be associated with the company in any capacity.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "rotation",
+      "prompt": "Is an independent director liable to retire by rotation?",
+      "answer": "No: s.149(13).",
+      "section_key": "tenure"
+    },
+    {
+      "key": "pay",
+      "prompt": "What may an independent director receive?",
+      "answer": "Sitting fees, reimbursement of expenses and profit-related commission approved by members; no stock options.",
+      "section_key": "terms"
+    },
+    {
+      "key": "declare",
+      "prompt": "When does he declare his independence?",
+      "answer": "At the first Board meeting he attends as director, at the first meeting of each financial year, and on any change of circumstances.",
+      "section_key": "terms"
+    },
+    {
+      "key": "liability",
+      "prompt": "When is an independent director liable?",
+      "answer": "Only for acts or omissions with his knowledge through Board processes, with his consent or connivance, or where he did not act diligently.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Who must have them",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Number"
+          ],
+          "rows": [
+            [
+              "Listed public company",
+              "At least **one-third** of the total number of directors (s.149(4))"
+            ],
+            [
+              "Unlisted public company: paid-up capital ₹10 crore or more; or turnover ₹100 crore or more; or outstanding loans, debentures and deposits exceeding ₹50 crore",
+              "At least **two** (rule 4)"
+            ],
+            [
+              "Joint venture, wholly owned subsidiary, dormant company",
+              "Exempt from rule 4"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An independent director is 'a director **other than a managing director or a whole-time director or a nominee director**' who meets the tests in s.149(6): integrity and expertise, no promoter link, no material pecuniary relationship, and no disqualifying connection through relatives, employment, professional firms, shareholding or non-profit bodies."
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure (s.149(10), (11), (13))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Term",
+              "Up to **five consecutive years** on the Board"
+            ],
+            [
+              "Reappointment",
+              "Eligible on passing a **special resolution** and disclosure of the appointment in the Board's report"
+            ],
+            [
+              "Ceiling",
+              "Not more than **two consecutive terms**"
+            ],
+            [
+              "Cooling-off",
+              "Eligible again after the expiration of **three years** from ceasing to be an independent director; during those three years he shall **not be appointed in or associated with the company in any other capacity**, directly or indirectly"
+            ],
+            [
+              "Rotation",
+              "Provisions on **retirement by rotation do not apply**: ss.152(6) and (7) excluded"
+            ],
+            [
+              "Earlier service",
+              "Tenure before 1 April 2014 is not counted"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Mr D was appointed an independent director of a listed company on 1 August 2016 for five years and reappointed by special resolution on 1 August 2021 for a second five-year term. (a) When does his second term end? (b) Can he continue as a non-executive, non-independent director from the next day? (c) When is he next eligible as an independent director?",
+          "steps": [
+            "(a) 31 July 2026: ten years in all, two consecutive terms.",
+            "(b) No. During the three-year cooling-off he cannot be appointed in or associated with the company in any capacity.",
+            "(c) After three years from ceasing: from 1 August 2029.",
+            "A fresh appointment then needs members' approval, and under the LODR a special resolution."
+          ],
+          "answer": "Term ends 31 July 2026; no role during cooling-off; eligible again from 1 August 2029."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Appointment, pay, duties and liability",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Selection: s.150",
+              "May be drawn from the **data bank** maintained by the Indian Institute of Corporate Affairs; responsibility for due diligence stays with the company"
+            ],
+            [
+              "Data bank and test: rule 6",
+              "Every independent director must be enrolled in the data bank and pass an **online proficiency self-assessment test within two years** of enrolment, unless exempt by ten years' experience as director or key managerial personnel or in specified capacities"
+            ],
+            [
+              "Approval",
+              "By the company in **general meeting**; the explanatory statement states the Board's opinion that he fulfils the conditions. Formalised by a **letter of appointment** (Schedule IV)"
+            ],
+            [
+              "Declaration: s.149(7)",
+              "At the **first Board meeting in which he participates** as director, thereafter at the **first Board meeting of every financial year**, and whenever circumstances change"
+            ],
+            [
+              "Code: s.149(8); Schedule IV",
+              "Professional conduct, role, functions and duties; at least **one separate meeting** of independent directors a year without non-independent directors and management; review of the chairperson, non-independent directors and the Board"
+            ],
+            [
+              "Remuneration: s.149(9)",
+              "**No stock option**; may receive **sitting fees** (up to ₹1 lakh per meeting), **reimbursement of expenses** and **profit-related commission** approved by members. Where profits are absent or inadequate, remuneration under Schedule V"
+            ],
+            [
+              "Liability: s.149(12)",
+              "Only for acts of omission or commission which occurred with his **knowledge, attributable through Board processes**, and with his **consent or connivance**, or where he **had not acted diligently**"
+            ],
+            [
+              "Resignation or removal",
+              "Replaced within three months or by the next Board meeting, whichever is later. Removal in a second term needs a **special resolution** (s.169)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "LODR additions",
+              "text": "Appointment, reappointment and removal by **special resolution**; not an independent director in more than **seven listed entities** (three if he is a whole-time director or managing director in any listed entity); minimum age 21; the Board must have an independent director on the board of each unlisted material subsidiary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Independent director",
+            "Other non-executive director"
+          ],
+          "rows": [
+            [
+              "Rotation",
+              "Not liable",
+              "Liable in a public company"
+            ],
+            [
+              "Term",
+              "Up to five years, twice",
+              "Until retirement by rotation; re-electable"
+            ],
+            [
+              "Stock options",
+              "Barred",
+              "Permitted, unless a promoter"
+            ],
+            [
+              "Liability",
+              "Limited by s.149(12)",
+              "General"
+            ],
+            [
+              "Reappointment",
+              "Special resolution",
+              "Ordinary resolution"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Five years",
+            "definition": "Maximum length of one term of an independent director."
+          },
+          "b": {
+            "term": "Three years",
+            "definition": "Cooling-off after two consecutive terms."
+          },
+          "difference": "5 + 5, then 3 out.",
+          "test": "The small shareholders' director has a three-year term with no reappointment.",
+          "common_error": "Stating a five-year cooling-off, which is the auditor's rule."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Independent director",
+            "definition": "Has no material relationship with the company or its promoters."
+          },
+          "b": {
+            "term": "Nominee director",
+            "definition": "Represents the lender, investor or government that nominated him."
+          },
+          "difference": "Section 149(6) excludes nominee directors from being independent.",
+          "test": "A nominee looks to his nominator's interest.",
+          "common_error": "Counting a bank's nominee as an independent director."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the second term automatic if performance is good?",
+              "a": "No. Reappointment requires a special resolution of members, based on the performance evaluation report, and disclosure in the Board's report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An independent director's term: up to five consecutive years."
+            },
+            {
+              "angle": "Reappointment requires a special resolution."
+            },
+            {
+              "angle": "Not more than two consecutive terms; cooling-off three years."
+            },
+            {
+              "angle": "Independent directors are not liable to retire by rotation."
+            },
+            {
+              "angle": "Independent directors are not entitled to stock options."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

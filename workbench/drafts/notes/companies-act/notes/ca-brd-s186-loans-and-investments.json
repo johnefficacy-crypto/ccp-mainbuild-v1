@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-s186-loans-and-investments",
+  "title": "s.186 loans and investments by a company",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "a4ad5214-6ac5-49ac-a96e-eeb11eadad0e",
+    "microtopic_name": "s.186 loans and investments by a company"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 179, 185, 186",
+    "Companies (Meetings of Board and its Powers) Rules, 2014, rules 11, 12 and 13",
+    "Companies (Restriction on Number of Layers) Rules, 2017"
+  ],
+  "one_line": "Section 186 caps loans, guarantees and investments at 60% of capital, free reserves and securities premium, or 100% of free reserves and premium, unless a special resolution allows more.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "limit",
+      "prompt": "State the limit in s.186(2).",
+      "answer": "60% of paid-up share capital, free reserves and securities premium account, or 100% of free reserves and securities premium account, whichever is more.",
+      "section_key": "limit"
+    },
+    {
+      "key": "beyond",
+      "prompt": "What is needed to exceed the limit?",
+      "answer": "Prior approval by a special resolution passed at a general meeting.",
+      "section_key": "limit"
+    },
+    {
+      "key": "board",
+      "prompt": "What Board approval is needed in every case?",
+      "answer": "A resolution passed at a Board meeting with the consent of all the directors present.",
+      "section_key": "conditions"
+    },
+    {
+      "key": "layers",
+      "prompt": "Through how many layers of investment companies may investment be made?",
+      "answer": "Not more than two.",
+      "section_key": "layers"
+    },
+    {
+      "key": "rate",
+      "prompt": "What is the minimum interest rate on a loan?",
+      "answer": "Not lower than the prevailing yield of one, three, five or ten year government security closest to the loan's tenor.",
+      "section_key": "conditions"
+    },
+    {
+      "key": "wos",
+      "prompt": "For whom is the special resolution not required even above the limit?",
+      "answer": "A loan or guarantee to a wholly owned subsidiary or joint venture, or acquisition of securities of a wholly owned subsidiary.",
+      "section_key": "limit"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Name three companies exempt from the limit.",
+      "answer": "A banking company, an insurance company and a housing finance company in the ordinary course of business; also infrastructure financing companies.",
+      "section_key": "exempt"
+    }
+  ],
+  "sections": [
+    {
+      "key": "layers",
+      "title": "Layers of investment companies (s.186(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Without prejudice to the provisions contained in this Act, a company shall, unless otherwise prescribed, make investment through **not more than two layers of investment companies**.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "An '**investment company**' is one whose **principal business is the acquisition of shares, debentures or other securities**; a company is deemed to be so if its assets in the form of investment in securities are **not less than 50% of its total assets**, or its income from investment business is **not less than 50% of its total income** (Explanation, as amended in 2020)."
+            },
+            {
+              "text": "'**Layer**' in relation to a holding company means its subsidiary or subsidiaries."
+            },
+            {
+              "text": "Does **not** affect: (i) acquiring a company **incorporated outside India** that has investment subsidiaries beyond two layers as per the laws of that country; (ii) a subsidiary having an investment subsidiary to **meet the requirements of any law**."
+            },
+            {
+              "text": "The separate 2017 Rules under s.2(87) bar a company from having more than two layers of **subsidiaries** of any kind, with one layer of wholly owned subsidiaries ignored."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limit",
+      "title": "The limit (s.186(2) and (3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'No company shall directly or indirectly': **(a) give any loan to any person or other body corporate**; **(b) give any guarantee or provide security in connection with a loan to any other body corporate or person**; and **(c) acquire by way of subscription, purchase or otherwise, the securities of any other body corporate**, 'exceeding **sixty per cent of its paid-up share capital, free reserves and securities premium account or one hundred per cent of its free reserves and securities premium account, whichever is more**'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Where the **aggregate** of loans, investments, guarantees and securities **already made** together with the proposed one **exceeds** the limit, **prior approval by a special resolution** in general meeting is necessary (s.186(3))."
+            },
+            {
+              "text": "**No special resolution** is needed where a loan or guarantee is given or security provided to its **wholly owned subsidiary** or a **joint venture company**, or securities of its wholly owned subsidiary are acquired; such amounts are still disclosed in the financial statements (rule 11)."
+            },
+            {
+              "text": "'Person' does not include an **individual who is in the employment of the company** (Explanation), so staff loans under service conditions are outside the section."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company has paid-up share capital of ₹100 crore, free reserves of ₹60 crore and securities premium of ₹20 crore. Existing loans and investments total ₹95 crore. It proposes (a) a loan of ₹25 crore to an unrelated company; and alternatively (b) a guarantee of ₹25 crore for its wholly owned subsidiary. Is a special resolution needed?",
+          "steps": [
+            "Limit A: 60% × (100 + 60 + 20) = 60% × 180 = ₹108 crore.",
+            "Limit B: 100% × (60 + 20) = ₹80 crore.",
+            "Applicable limit: the higher, ₹108 crore.",
+            "(a) 95 + 25 = ₹120 crore, which exceeds ₹108 crore: prior special resolution required, in addition to the unanimous Board resolution.",
+            "(b) Guarantee to a wholly owned subsidiary: no special resolution; unanimous Board resolution and disclosure still needed."
+          ],
+          "answer": "Limit ₹108 crore. Special resolution for (a); not for (b)."
+        }
+      ]
+    },
+    {
+      "key": "conditions",
+      "title": "Conditions and procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "186(4)",
+              "**Disclose** to members in the financial statement the **full particulars** of loans given, investments made, guarantees given or security provided, and the **purpose** for which the recipient proposes to use the loan, guarantee or security"
+            ],
+            [
+              "186(5)",
+              "No investment, loan, guarantee or security unless the resolution sanctioning it is passed **at a meeting of the Board with the consent of all the directors present**; and **prior approval of the public financial institution** where any term loan is subsisting"
+            ],
+            [
+              "186(5), proviso",
+              "Approval of the financial institution is **not required** where the aggregate is **within the s.186(2) limit** and there is **no default** in repayment of loan instalments or interest to it"
+            ],
+            [
+              "186(6)",
+              "A company registered under s.12 of the SEBI Act and covered by notified classes shall not take **inter-corporate loans or deposits** beyond the prescribed limit, and shall disclose them"
+            ],
+            [
+              "186(7)",
+              "**No loan at a rate of interest lower than the prevailing yield of one year, three year, five year or ten year Government Security closest to the tenor of the loan**"
+            ],
+            [
+              "186(8)",
+              "A company **in default in repayment of deposits** or interest shall not give any loan or guarantee, provide security or make an acquisition **till the default subsists**"
+            ],
+            [
+              "186(9), (10)",
+              "**Register** of loans, guarantees, security and investments in **Form MBP-2**, kept at the registered office, entries within seven days, open to inspection by members"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The power to invest funds, grant loans and give guarantees is exercisable **only at a Board meeting** (s.179(3)); it may be delegated to a committee, managing director or principal officers by Board resolution, but the s.186(5) unanimity rule still governs the sanction."
+        }
+      ]
+    },
+    {
+      "key": "exempt",
+      "title": "Exemptions and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "s.186(11): the section, except sub-section (1), does not apply to",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "(a) A **banking company**, an **insurance company** or a **housing finance company** in the ordinary course of its business; a company established with the object of **financing industrial enterprises or of providing infrastructural facilities**",
+              "Any loan made, guarantee given or security provided"
+            ],
+            [
+              "(b)(i) A **non-banking financial company** registered under the RBI Act whose principal business is acquisition of securities",
+              "Its investment and lending activities"
+            ],
+            [
+              "(b)(ii) A company whose principal business is the **acquisition of securities**",
+              "Any acquisition"
+            ],
+            [
+              "(b)(iii) **Rights shares** allotted under s.62(1)(a)",
+              "Any acquisition"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Government companies",
+              "text": "Exempt if engaged in **defence production**; other unlisted government companies are exempt if they obtain approval of the administrative Ministry or Department."
+            },
+            {
+              "label": "Penalty: s.186(13)",
+              "text": "Company: fine of **₹25,000 to ₹5 lakh**. Every officer in default: imprisonment up to **two years** and fine of **₹25,000 to ₹1 lakh**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 185",
+            "definition": "Restricts loans, guarantees and security to directors and persons in whom directors are interested."
+          },
+          "b": {
+            "term": "Section 186",
+            "definition": "Limits loans, guarantees, security and investments to any person or body corporate."
+          },
+          "difference": "Who the borrower is versus how much in total.",
+          "test": "A loan to a director's firm must satisfy both.",
+          "common_error": "Using s.186 limits to justify a loan barred by s.185."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "60% test",
+            "definition": "On paid-up capital plus free reserves plus securities premium."
+          },
+          "b": {
+            "term": "100% test",
+            "definition": "On free reserves plus securities premium only."
+          },
+          "difference": "Take whichever gives the higher figure.",
+          "test": "Reserve-rich companies benefit from the 100% test.",
+          "common_error": "Taking the lower of the two."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does s.186 apply to a private company?",
+              "a": "Yes. Unlike the 1956 Act's s.372A, which exempted private companies, s.186 applies to all companies except those listed in sub-section (11) and the notified government companies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Limit: 60% of paid-up capital, free reserves and securities premium, or 100% of free reserves and securities premium, whichever is more."
+            },
+            {
+              "angle": "Beyond the limit: prior special resolution."
+            },
+            {
+              "angle": "Board resolution with consent of all directors present."
+            },
+            {
+              "angle": "Investment through not more than two layers of investment companies."
+            },
+            {
+              "angle": "Interest not lower than the yield of government security closest to the loan's tenor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-pros-public-offer-private-placement-rights-bonus",
+  "title": "Public offer, private placement and rights or bonus issue",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. III — Prospectus & Allotment of Securities",
+    "topic_id": "d95f9620-df5f-4190-9fd3-21f7bd716501",
+    "microtopic_id": "9780c7bb-c428-4dbc-958c-cd88b49eddb0",
+    "microtopic_name": "Public offer, private placement and rights or bonus issue"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 23, 42, 62, 63",
+    "Companies (Prospectus and Allotment of Securities) Rules, 2014",
+    "Companies (Share Capital and Debentures) Rules, 2014",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018"
+  ],
+  "one_line": "Section 23 lets a public company issue securities by public offer through a prospectus, by private placement, or by rights or bonus issue; a private company cannot make a public offer.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "routes",
+      "prompt": "Name the three routes open to a public company under s.23.",
+      "answer": "Public offer through a prospectus; private placement; rights issue or bonus issue.",
+      "section_key": "routes"
+    },
+    {
+      "key": "private",
+      "prompt": "Which routes are open to a private company?",
+      "answer": "Rights or bonus issue, and private placement; it cannot offer securities to the public.",
+      "section_key": "routes"
+    },
+    {
+      "key": "limit",
+      "prompt": "To how many persons may a private placement offer be made in a financial year?",
+      "answer": "Not more than 200 in aggregate, excluding qualified institutional buyers and employees offered ESOPs.",
+      "section_key": "placement"
+    },
+    {
+      "key": "allot",
+      "prompt": "Within what time must private placement securities be allotted?",
+      "answer": "Within 60 days of receiving application money; otherwise refund within 15 days, after which interest at 12% a year runs.",
+      "section_key": "placement"
+    },
+    {
+      "key": "rights",
+      "prompt": "For how long must a rights offer stay open?",
+      "answer": "Not less than 7 days (15 days in the section, reduced by rules) and not more than 30 days.",
+      "section_key": "rights"
+    },
+    {
+      "key": "bonus",
+      "prompt": "From which sources may bonus shares be issued?",
+      "answer": "Free reserves, securities premium account and capital redemption reserve account; not from revaluation reserves.",
+      "section_key": "bonus"
+    },
+    {
+      "key": "publicoffer",
+      "prompt": "What does 'public offer' include?",
+      "answer": "Initial public offer, further public offer, and an offer for sale of securities to the public by an existing shareholder.",
+      "section_key": "routes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "routes",
+      "title": "Section 23: how securities may be issued",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Permitted modes"
+          ],
+          "rows": [
+            [
+              "Public company",
+              "(a) To the public through a **prospectus** ('public offer'), complying with Part I of Chapter III; (b) through **private placement**, complying with Part II; (c) through a **rights issue or bonus issue**, and for a listed company or one intending to list, also SEBI regulations"
+            ],
+            [
+              "Private company",
+              "(a) By way of **rights issue or bonus issue**; (b) through **private placement**. No public offer: its articles prohibit any invitation to the public"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "'**Public offer**' includes an **initial public offer (IPO)**, a **further public offer (FPO)** and an **offer for sale** of securities to the public by an existing shareholder through the issue of a prospectus. Section 23(3) and (4), added in 2020, allow prescribed classes of public companies to list securities on permitted stock exchanges in permissible foreign jurisdictions."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Public offer",
+            "Private placement",
+            "Rights issue",
+            "Bonus issue"
+          ],
+          "rows": [
+            [
+              "Offered to",
+              "Public at large",
+              "Select group of identified persons",
+              "Existing equity shareholders, in proportion",
+              "Existing members, in proportion"
+            ],
+            [
+              "Document",
+              "Prospectus",
+              "Private placement offer letter (PAS-4)",
+              "Letter of offer (notice)",
+              "Board and members' resolution"
+            ],
+            [
+              "Section",
+              "23, 26 to 41",
+              "42",
+              "62(1)(a)",
+              "63"
+            ],
+            [
+              "Consideration",
+              "Cash",
+              "Cash, through banking channels",
+              "Cash",
+              "None: capitalisation of reserves"
+            ],
+            [
+              "Who can use",
+              "Public company only",
+              "Public or private",
+              "Public or private",
+              "Public or private"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "placement",
+      "title": "Private placement (s.42)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning",
+              "text": "Any offer or invitation to subscribe to securities made to a **select group of persons** identified by the Board, other than by public offer, through a private placement offer-cum-application."
+            },
+            {
+              "label": "Ceiling",
+              "text": "Not more than **50 persons or such higher number as prescribed**: the rules fix **200 persons in aggregate in a financial year**, counted separately for each kind of security. **Qualified institutional buyers** and **employees** offered securities under an ESOP scheme are excluded."
+            },
+            {
+              "label": "Approval",
+              "text": "Special resolution of members for each offer (for non-convertible debentures within the s.180(1)(c) limits, a Board resolution suffices)."
+            },
+            {
+              "label": "Payment",
+              "text": "Only by cheque, demand draft or other banking channel; **not cash**. Money is kept in a **separate bank account in a scheduled commercial bank**."
+            },
+            {
+              "label": "Allotment",
+              "text": "Within **60 days** of receipt of application money. If not, repay within **15 days** from the expiry of the 60 days; thereafter with **interest at 12% per annum** from the expiry of the sixtieth day."
+            },
+            {
+              "label": "Return of allotment",
+              "text": "Form **PAS-3** with the Registrar within **15 days** of allotment. Money cannot be used until allotment is made and PAS-3 is filed."
+            },
+            {
+              "label": "No advertisement",
+              "text": "No public advertisement or use of media, marketing or distribution channels."
+            },
+            {
+              "label": "One at a time",
+              "text": "No fresh offer unless allotments under an earlier offer are completed, or the offer is withdrawn or abandoned."
+            },
+            {
+              "label": "Deemed public offer",
+              "text": "An offer not in compliance with s.42 is treated as a public offer, attracting the Act, the SCRA and the SEBI Act."
+            },
+            {
+              "label": "Penalty",
+              "text": "Company, promoters and directors: up to the **amount raised or ₹2 crore, whichever is lower**; and refund to subscribers within 30 days of the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rights",
+      "title": "Rights issue (s.62)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a company having share capital proposes to increase its **subscribed capital** by issue of further shares, they must be offered to **existing equity shareholders in proportion** to the paid-up capital on their shares: the **pre-emptive right**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The offer is by **notice** specifying the number of shares and the time limit, sent at least **three days before the opening** of the issue."
+            },
+            {
+              "text": "The offer stays open for **not less than 15 days or such lesser number of days as prescribed** (the rules now allow **7 days**) and **not more than 30 days**; if not accepted in time it is deemed declined."
+            },
+            {
+              "text": "Unless the articles provide otherwise, the shareholder may **renounce** the shares in favour of any other person."
+            },
+            {
+              "text": "After expiry, or on earlier refusal, the Board may dispose of the shares in a manner **not disadvantageous** to shareholders and the company."
+            },
+            {
+              "text": "**Exceptions** to the pre-emptive right: s.62(1)(b) **employees' stock option** (special resolution); s.62(1)(c) **preferential allotment** to any persons (special resolution, at a price determined by a registered valuer's report); s.62(3) conversion of debentures or loans under terms approved earlier by special resolution."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company with 10,00,000 equity shares of ₹10 offers rights in the ratio 1:4 at ₹30. A member holds 2,000 shares. The notice is dispatched on 1 June. What is her entitlement, the earliest opening date, and the minimum and maximum period for which the offer may stay open?",
+          "steps": [
+            "Entitlement = 2,000 × 1 ÷ 4 = 500 shares; amount payable = 500 × ₹30 = ₹15,000.",
+            "Notice at least three days before opening: earliest opening 4 June.",
+            "Open for not less than 7 days (as prescribed) and not more than 30 days.",
+            "She may subscribe, renounce in favour of another person, or let the offer lapse."
+          ],
+          "answer": "500 shares for ₹15,000; opening not before 4 June; open for 7 to 30 days."
+        }
+      ]
+    },
+    {
+      "key": "bonus",
+      "title": "Bonus issue (s.63)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Sources",
+              "(i) Free reserves; (ii) securities premium account; (iii) capital redemption reserve account"
+            ],
+            [
+              "Barred source",
+              "Reserves created by **revaluation of assets**"
+            ],
+            [
+              "Authorisation",
+              "By the **articles**; recommended by the Board and **authorised in general meeting**"
+            ],
+            [
+              "No default",
+              "In payment of interest or principal on fixed deposits or debt securities, or of statutory dues of employees (provident fund, gratuity, bonus)"
+            ],
+            [
+              "Partly paid shares",
+              "Must be made **fully paid-up** before the bonus issue"
+            ],
+            [
+              "Not in lieu of dividend",
+              "Bonus shares shall not be issued in lieu of dividend"
+            ],
+            [
+              "No withdrawal",
+              "Once announced by the Board, the decision cannot be withdrawn (rule 14)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rights issue",
+            "definition": "Further shares offered to existing shareholders for a price."
+          },
+          "b": {
+            "term": "Bonus issue",
+            "definition": "Fully paid shares given free by capitalising reserves."
+          },
+          "difference": "Rights raise fresh cash; a bonus issue raises none.",
+          "test": "Rights can be renounced; bonus shares cannot be.",
+          "common_error": "Saying a bonus issue increases the company's net worth."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Private placement",
+            "definition": "Offer to a select group, at most 200 persons a year."
+          },
+          "b": {
+            "term": "Preferential allotment",
+            "definition": "Issue of shares to any persons on a preferential basis under s.62(1)(c)."
+          },
+          "difference": "Section 42 is the procedure; s.62(1)(c) is the power to bypass pre-emption.",
+          "test": "A preferential issue of shares by an unlisted company must also follow s.42.",
+          "common_error": "Treating the two as alternatives."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a private company issue a prospectus?",
+              "a": "No. Section 2(68) requires its articles to prohibit any invitation to the public to subscribe for its securities. It raises capital by rights issue, bonus issue or private placement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A public company may issue securities by public offer, private placement, or rights or bonus issue."
+            },
+            {
+              "angle": "Private placement: maximum 200 persons in a financial year, excluding QIBs and ESOP employees."
+            },
+            {
+              "angle": "Allotment under private placement within 60 days; refund within 15 days thereafter; interest 12%."
+            },
+            {
+              "angle": "Bonus shares cannot be issued out of revaluation reserves."
+            },
+            {
+              "angle": "Rights issue is governed by s.62(1)(a); bonus issue by s.63."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

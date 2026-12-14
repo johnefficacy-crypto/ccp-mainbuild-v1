@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-pros-public-offers-in-dematerialised-form",
+  "title": "Public offers to be in dematerialised form",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. III — Prospectus & Allotment of Securities",
+    "topic_id": "d95f9620-df5f-4190-9fd3-21f7bd716501",
+    "microtopic_id": "6e9c3b33-a36e-4816-ac7f-f4867572655e",
+    "microtopic_name": "Public offers to be in dematerialised form"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 29",
+    "Companies (Prospectus and Allotment of Securities) Rules, 2014, rules 9, 9A and 9B",
+    "Depositories Act, 1996",
+    "SEBI (Depositories and Participants) Regulations, 2018"
+  ],
+  "one_line": "Section 29 requires every company making a public offer, and other prescribed classes of companies, to issue securities only in dematerialised form under the Depositories Act, 1996.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s29",
+      "prompt": "What does s.29(1) require?",
+      "answer": "Every company making a public offer, and prescribed classes of companies, must issue securities only in dematerialised form.",
+      "section_key": "rule"
+    },
+    {
+      "key": "others",
+      "prompt": "What option do other companies have under s.29(2)?",
+      "answer": "They may convert securities into demat form, or issue them in physical form or in demat form.",
+      "section_key": "rule"
+    },
+    {
+      "key": "unlisted",
+      "prompt": "What does rule 9A require of unlisted public companies?",
+      "answer": "To issue securities only in demat form and facilitate dematerialisation of all existing securities.",
+      "section_key": "extension"
+    },
+    {
+      "key": "privateco",
+      "prompt": "Which private companies are covered by rule 9B?",
+      "answer": "Private companies other than small companies.",
+      "section_key": "extension"
+    },
+    {
+      "key": "promoters",
+      "prompt": "What must a company ensure before making any offer under these rules?",
+      "answer": "That the entire holding of its promoters, directors and key managerial personnel is dematerialised.",
+      "section_key": "extension"
+    },
+    {
+      "key": "bo",
+      "prompt": "Who is the registered owner of dematerialised securities?",
+      "answer": "The depository; the investor is the beneficial owner.",
+      "section_key": "system"
+    },
+    {
+      "key": "depositories",
+      "prompt": "Name India's two depositories.",
+      "answer": "NSDL and CDSL.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 29",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "29(1)(a)",
+              "Every company making a **public offer** shall issue the securities **only in dematerialised form**, complying with the Depositories Act, 1996 and regulations under it"
+            ],
+            [
+              "29(1)(b)",
+              "So shall **such other class or classes of companies as may be prescribed** (words widened in 2017 from 'public companies' to 'companies')"
+            ],
+            [
+              "29(1A)",
+              "Prescribed classes of **unlisted companies** shall hold and transfer securities only in demat form (inserted by the 2019 amendment)"
+            ],
+            [
+              "29(2)",
+              "Any other company **may** convert its securities into demat form, or issue securities in physical form under the Act or in demat form under the Depositories Act"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Dematerialisation** converts physical certificates into electronic balances held with a depository. It removes the risks of bad delivery, forgery, loss and theft, cuts stamping and paperwork, and allows rapid settlement. For listed securities SEBI independently requires demat: since **1 April 2019** transfers of listed securities are processed only in demat form (LODR regulation 40), and IPO investors must apply with a demat account."
+        }
+      ]
+    },
+    {
+      "key": "extension",
+      "title": "Extension by rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Applies to",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Rule 9",
+              "Promoters of every company making a public offer",
+              "Their **entire holding** must be in demat form before the offer"
+            ],
+            [
+              "Rule 9A (from 2 October 2018)",
+              "Every **unlisted public company**",
+              "Issue securities only in demat form; facilitate dematerialisation of all existing securities"
+            ],
+            [
+              "Rule 9B (notified 27 October 2023)",
+              "Every **private company other than a small company**",
+              "Issue only in demat form and facilitate dematerialisation within 18 months of the close of the financial year in which it ceased to be a small company; first deadline 30 September 2024, later extended to 30 June 2025"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Before any issue, buy-back, bonus or rights offer",
+              "text": "The company must ensure that the **entire holding of promoters, directors and key managerial personnel** is dematerialised."
+            },
+            {
+              "label": "Holders",
+              "text": "A holder who wishes to **transfer** securities must first dematerialise them; one who **subscribes** to new securities must hold all existing securities in demat form."
+            },
+            {
+              "label": "Company's duties",
+              "text": "Obtain an **ISIN** for each type of security; appoint a registrar and transfer agent; pay depository fees; file half-yearly **PAS-6** (reconciliation of share capital audit report) within 60 days of each half-year."
+            },
+            {
+              "label": "Exemptions from rule 9A",
+              "text": "A Nidhi, a government company and a wholly owned subsidiary."
+            },
+            {
+              "label": "Grievances",
+              "text": "Go to the IEPF Authority, which acts in consultation with SEBI."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify whether demat issue is compulsory: (a) a public company filing a prospectus for an IPO; (b) an unlisted public company making a rights issue; (c) a private company with paid-up capital of ₹12 crore making a private placement; (d) a small private company issuing bonus shares; (e) a government company that is unlisted.",
+          "steps": [
+            "(a) Yes: s.29(1)(a).",
+            "(b) Yes: rule 9A; promoters', directors' and KMPs' holdings must be demat first.",
+            "(c) Yes: not a small company, so rule 9B applies.",
+            "(d) No: small companies are outside rule 9B; s.29(2) gives the option.",
+            "(e) No: government companies are exempt from rule 9A."
+          ],
+          "answer": "Compulsory in (a), (b) and (c); optional in (d) and (e)."
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "title": "The depository system",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Depository",
+              "definition": "A company registered with SEBI that holds securities in electronic form: **NSDL** (1996) and **CDSL** (1999)."
+            },
+            {
+              "term": "Depository participant (DP)",
+              "definition": "The agent (bank, broker) through whom investors open demat accounts."
+            },
+            {
+              "term": "Issuer",
+              "definition": "The company whose securities are admitted to the depository."
+            },
+            {
+              "term": "Registered owner",
+              "definition": "The **depository**, whose name is entered in the company's records for securities held in demat form."
+            },
+            {
+              "term": "Beneficial owner",
+              "definition": "The **investor** whose name is recorded with the depository; entitled to all rights and benefits and subject to all liabilities."
+            },
+            {
+              "term": "ISIN",
+              "definition": "International Securities Identification Number, unique to each security."
+            },
+            {
+              "term": "Rematerialisation",
+              "definition": "Conversion of demat holdings back into physical certificates."
+            },
+            {
+              "term": "Fungibility",
+              "definition": "Demat securities have no distinctive numbers; all units are interchangeable."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Physical form",
+            "Dematerialised form"
+          ],
+          "rows": [
+            [
+              "Evidence of title",
+              "Share certificate",
+              "Statement of account from the depository participant"
+            ],
+            [
+              "Distinctive numbers",
+              "Yes (s.45)",
+              "No"
+            ],
+            [
+              "Transfer",
+              "Instrument of transfer (SH-4), stamped",
+              "Delivery instruction; no transfer deed"
+            ],
+            [
+              "Register of members",
+              "Kept by the company",
+              "Register of beneficial owners kept by the depository is deemed the register (s.88(3))"
+            ],
+            [
+              "Risks",
+              "Loss, forgery, bad delivery",
+              "Largely removed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Points that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registered owner",
+            "definition": "The depository, for the purpose of effecting transfer on behalf of the beneficial owner."
+          },
+          "b": {
+            "term": "Beneficial owner",
+            "definition": "The investor, who alone has voting, dividend and other rights."
+          },
+          "difference": "The depository holds the name; the investor holds the rights.",
+          "test": "The depository as registered owner has no voting rights.",
+          "common_error": "Saying the depository participant is the registered owner."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 29(1)",
+            "definition": "Mandatory demat: public offers and prescribed classes."
+          },
+          "b": {
+            "term": "Section 29(2)",
+            "definition": "Optional demat: all other companies."
+          },
+          "difference": "'Shall' versus 'may'.",
+          "test": "A small private company falls under s.29(2).",
+          "common_error": "Stating that every company must issue only in demat form."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why extend demat to unlisted companies",
+              "text": "Transparency of ownership, prevention of benami holdings and back-dated transfers, and easier corporate actions."
+            },
+            {
+              "label": "Consequence of non-compliance",
+              "text": "The company cannot issue securities or buy back; the holder cannot transfer or subscribe; general penalty under s.450 applies."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does s.29 force existing holders of a listed company to dematerialise?",
+              "a": "It regulates how the company issues securities. Holders may continue to hold old physical certificates, but they cannot transfer them except in demat form, so in practice they must dematerialise before selling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Companies making a public offer must issue securities only in dematerialised form: s.29."
+            },
+            {
+              "angle": "Dematerialisation is governed by the Depositories Act, 1996."
+            },
+            {
+              "angle": "In demat holdings the depository is the registered owner and the investor the beneficial owner."
+            },
+            {
+              "angle": "Unlisted public companies must issue securities in demat form (rule 9A)."
+            },
+            {
+              "angle": "NSDL and CDSL are the two depositories in India."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

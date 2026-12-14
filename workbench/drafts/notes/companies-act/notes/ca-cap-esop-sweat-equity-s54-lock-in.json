@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-esop-sweat-equity-s54-lock-in",
+  "title": "ESOP and sweat equity: s.54 lock-in",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "9819dd19-eba4-4ec7-b821-c6463a0e4630",
+    "microtopic_name": "ESOP and sweat equity — s.54 lock-in"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(37), 2(88), 54, 62(1)(b)",
+    "Companies (Share Capital and Debentures) Rules, 2014, rules 8 and 12",
+    "SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021"
+  ],
+  "one_line": "Sweat equity shares under s.54 go to directors or employees at a discount or for non-cash consideration, locked in for three years; stock options need one year between grant and vesting.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "Define sweat equity shares.",
+      "answer": "Equity shares issued to directors or employees at a discount or for consideration other than cash, for know-how, intellectual property rights or value additions.",
+      "section_key": "sweat"
+    },
+    {
+      "key": "lockin",
+      "prompt": "What is the lock-in on sweat equity shares?",
+      "answer": "Three years from the date of allotment; non-transferable in that period.",
+      "section_key": "sweat"
+    },
+    {
+      "key": "annual",
+      "prompt": "What is the annual limit on sweat equity?",
+      "answer": "15% of existing paid-up equity share capital in a year, or shares of issue value ₹5 crore, whichever is higher.",
+      "section_key": "sweat"
+    },
+    {
+      "key": "overall",
+      "prompt": "What is the overall cap?",
+      "answer": "25% of paid-up equity capital at any time; 50% for a start-up for ten years from incorporation.",
+      "section_key": "sweat"
+    },
+    {
+      "key": "vesting",
+      "prompt": "What is the minimum period between grant and vesting of an ESOP?",
+      "answer": "One year.",
+      "section_key": "esop"
+    },
+    {
+      "key": "excluded",
+      "prompt": "Who cannot be granted ESOPs?",
+      "answer": "An independent director; a promoter or member of the promoter group; a director holding more than 10% of equity (start-ups excepted for ten years).",
+      "section_key": "esop"
+    },
+    {
+      "key": "resolution",
+      "prompt": "Which resolution is needed for each?",
+      "answer": "A special resolution (an ordinary resolution suffices for ESOPs in a private company).",
+      "section_key": "esop"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sweat",
+      "title": "Sweat equity shares (s.54 and rule 8)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 2(88)**: sweat equity shares are 'equity shares issued by a company to its **directors or employees at a discount or for consideration other than cash**, for providing their **know-how** or making available rights in the nature of **intellectual property rights or value additions**, by whatever name called'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Class",
+              "Shares of a **class already issued**"
+            ],
+            [
+              "Authority",
+              "**Special resolution**, specifying the number of shares, current market price, consideration, and the class of directors or employees"
+            ],
+            [
+              "Timing",
+              "The former bar on issue within one year of commencing business was **removed in 2017**"
+            ],
+            [
+              "Validity of resolution",
+              "Allotment within **12 months** of passing it"
+            ],
+            [
+              "Annual ceiling",
+              "Not more than **15% of existing paid-up equity share capital in a year, or shares of issue value of ₹5 crore, whichever is higher**"
+            ],
+            [
+              "Overall ceiling",
+              "Not more than **25% of paid-up equity capital at any time**; a **start-up** may go up to **50%** for **ten years** from incorporation"
+            ],
+            [
+              "Lock-in",
+              "**Non-transferable for three years from the date of allotment**; the certificate carries this legend in bold"
+            ],
+            [
+              "Valuation",
+              "Shares, and the know-how or intellectual property received, valued by a **registered valuer**"
+            ],
+            [
+              "Accounting",
+              "Non-cash consideration that is a depreciable or amortisable asset is carried in the balance sheet; otherwise it is expensed"
+            ],
+            [
+              "Listed company",
+              "Follows SEBI regulations"
+            ],
+            [
+              "Status",
+              "Rights, limitations and restrictions of equity shares apply; holders **rank pari passu** with other equity shareholders"
+            ],
+            [
+              "Register",
+              "Form **SH-3**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "'Employee' here means a permanent employee working in or outside India, a director (whole-time or not), or an employee or director of a subsidiary or holding company."
+        }
+      ]
+    },
+    {
+      "key": "esop",
+      "title": "Employees' stock option (s.62(1)(b) and rule 12)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 2(37)**: an employees' stock option is 'the option given to the directors, officers or employees of a company or of its holding company or subsidiary company or companies, if any, which gives such directors, officers or employees, the **benefit or right to purchase, or to subscribe for, the shares** of the company at a **future date at a pre-determined price**'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule for unlisted companies (rule 12)"
+          ],
+          "rows": [
+            [
+              "Approval",
+              "**Special resolution** (ordinary resolution for a private company); separate resolution for grants to employees of a subsidiary or holding company, or to an employee in one year of options equal to **1% or more** of issued capital"
+            ],
+            [
+              "Eligible",
+              "Permanent employees and directors, including those of a subsidiary or holding company"
+            ],
+            [
+              "Not eligible",
+              "**Independent directors**; an employee who is a **promoter** or in the promoter group; a director who, with relatives or bodies corporate, holds **more than 10%** of outstanding equity. The last two bars do not apply to a **start-up** for **ten years**"
+            ],
+            [
+              "Vesting",
+              "Minimum **one year between grant and vesting**"
+            ],
+            [
+              "Lock-in after exercise",
+              "The company is **free to specify** a lock-in period"
+            ],
+            [
+              "Exercise price",
+              "Company free to determine, in conformity with accounting policies"
+            ],
+            [
+              "Until shares are issued",
+              "No dividend, no vote, no shareholder rights"
+            ],
+            [
+              "Transferability",
+              "Options cannot be transferred, pledged or hypothecated; exercisable only by the employee. On **death**, options vest in legal heirs or nominees; on **permanent incapacity**, they vest in the employee on that day"
+            ],
+            [
+              "Register",
+              "Form **SH-6**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The two compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Sweat equity shares",
+            "ESOP"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Shares issued now",
+              "Option to acquire shares later"
+            ],
+            [
+              "Consideration",
+              "Know-how, intellectual property, value addition; or cash at a discount",
+              "Cash, at the exercise price"
+            ],
+            [
+              "Discount to face value",
+              "Allowed (exception to s.53)",
+              "Not allowed"
+            ],
+            [
+              "Section",
+              "54",
+              "62(1)(b)"
+            ],
+            [
+              "Promoters and directors",
+              "Directors are eligible",
+              "Promoters and directors holding over 10% are barred (start-ups excepted)"
+            ],
+            [
+              "Lock-in",
+              "**Three years**, mandatory",
+              "As the company specifies; minimum one-year vesting"
+            ],
+            [
+              "Quantitative cap",
+              "15% a year or ₹5 crore; 25% overall",
+              "None in the Act"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An unlisted company (not a start-up) has paid-up equity capital of ₹20 crore. On 1 July 2026 it allots sweat equity shares with an issue value of ₹4 crore to its technical director, and grants 50,000 stock options to a manager. (a) Is the sweat equity within limits? (b) When can the director sell? (c) When is the earliest the manager's options can vest?",
+          "steps": [
+            "(a) Annual limit: higher of 15% × ₹20 crore = ₹3 crore and ₹5 crore = ₹5 crore. ₹4 crore is within it. Overall cap: 25% × ₹20 crore = ₹5 crore of paid-up equity capital, to be checked on nominal value held as sweat equity.",
+            "(b) Lock-in of three years from allotment: not before 1 July 2029.",
+            "(c) Minimum one year from grant: 1 July 2027."
+          ],
+          "answer": "Within limits; director locked in until 1 July 2029; options vest no earlier than 1 July 2027."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lock-in (sweat equity)",
+            "definition": "Three years from allotment, fixed by rule 8."
+          },
+          "b": {
+            "term": "Vesting period (ESOP)",
+            "definition": "At least one year from grant, before the option can be exercised."
+          },
+          "difference": "Lock-in restricts sale of shares; vesting restricts exercise of the option.",
+          "test": "'Three years' is sweat equity; 'one year' is ESOP vesting.",
+          "common_error": "Stating a three-year statutory lock-in for ESOP shares."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can an independent director receive sweat equity or ESOPs?",
+              "a": "Section 149(9) bars stock options for an independent director, and rule 12 excludes independent directors from ESOPs. They may receive only sitting fees, reimbursement of expenses and profit-related commission approved by members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Sweat equity shares are issued to directors or employees: s.54."
+            },
+            {
+              "angle": "Lock-in for sweat equity shares: three years from allotment."
+            },
+            {
+              "angle": "Sweat equity limit: 15% of paid-up equity capital in a year or ₹5 crore, whichever is higher."
+            },
+            {
+              "angle": "Minimum period between grant and vesting of ESOP: one year."
+            },
+            {
+              "angle": "ESOP is issued under s.62(1)(b) by special resolution."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

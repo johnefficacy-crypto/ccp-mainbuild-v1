@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-adjournment-when-quorum-is-absent",
+  "title": "Adjournment when quorum is absent",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "General Meetings",
+    "topic_id": "76a1c409-cfbe-4022-9a05-38829b8b3ee5",
+    "microtopic_id": "50662a87-d194-4c34-abb3-955d30386c0a",
+    "microtopic_name": "Adjournment when quorum is absent"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 100, 103",
+    "Secretarial Standard on General Meetings (SS-2), ICSI"
+  ],
+  "one_line": "If quorum is absent within half an hour, a general meeting stands adjourned to the same day next week, or cancelled if requisitioned; at the adjourned meeting those present form the quorum.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "half",
+      "prompt": "How long must one wait for quorum?",
+      "answer": "Half an hour from the time appointed for holding the meeting.",
+      "section_key": "absent"
+    },
+    {
+      "key": "adjourn",
+      "prompt": "To when does the meeting stand adjourned?",
+      "answer": "The same day in the next week, at the same time and place, or such other date, time and place as the Board determines.",
+      "section_key": "absent"
+    },
+    {
+      "key": "req",
+      "prompt": "What happens to a meeting called by requisitionists?",
+      "answer": "It stands cancelled.",
+      "section_key": "absent"
+    },
+    {
+      "key": "again",
+      "prompt": "What if quorum is absent at the adjourned meeting too?",
+      "answer": "After half an hour, the members present shall be the quorum.",
+      "section_key": "absent"
+    },
+    {
+      "key": "notice",
+      "prompt": "What notice is needed of the adjourned meeting or changed details?",
+      "answer": "Not less than three days' notice, individually or by newspaper advertisement.",
+      "section_key": "absent"
+    },
+    {
+      "key": "public",
+      "prompt": "State the quorum for a public company's general meeting.",
+      "answer": "5 members personally present if members are up to 1,000; 15 if 1,001 to 5,000; 30 if more than 5,000.",
+      "section_key": "quorum"
+    },
+    {
+      "key": "private",
+      "prompt": "State the quorum for a private company.",
+      "answer": "Two members personally present.",
+      "section_key": "quorum"
+    }
+  ],
+  "sections": [
+    {
+      "key": "quorum",
+      "title": "Quorum (s.103(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Unless the articles provide for a **larger number**:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Number of members on the date of the meeting",
+            "Quorum: members personally present"
+          ],
+          "rows": [
+            [
+              "Public company",
+              "Not more than 1,000",
+              "**5**"
+            ],
+            [
+              "Public company",
+              "More than 1,000 but up to 5,000",
+              "**15**"
+            ],
+            [
+              "Public company",
+              "More than 5,000",
+              "**30**"
+            ],
+            [
+              "Private company",
+              "Any",
+              "**2**"
+            ],
+            [
+              "One Person Company",
+              "—",
+              "Section 103 does not apply"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'**Personally present**': **proxies are not counted**. An authorised representative of a body corporate (s.113), or of the President or a Governor (s.112), counts as a member personally present."
+            },
+            {
+              "text": "Members attending through **video conferencing**, where permitted, are counted."
+            },
+            {
+              "text": "SS-2 requires quorum to be present **throughout the meeting**, not only at its start."
+            },
+            {
+              "text": "The 1956 Act had a flat quorum of five for public companies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "absent",
+      "title": "When quorum is absent (s.103(2), (3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'If the quorum is **not present within half-an-hour** from the time appointed for holding a meeting of the company':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "The meeting shall **stand adjourned to the same day in the next week at the same time and place**, or to **such other date and such other time and place as the Board may determine**"
+            ],
+            [
+              "(b)",
+              "The meeting, **if called by requisitionists under s.100**, shall **stand cancelled**"
+            ],
+            [
+              "Proviso",
+              "In case of an adjourned meeting or of a change of day, time or place under clause (a), the company shall give **not less than three days' notice** to the members, either **individually** or by publishing an **advertisement in the newspapers** (one in English and one in the vernacular language) circulating at the place of the registered office"
+            ],
+            [
+              "103(3)",
+              "If at the **adjourned meeting also** a quorum is not present within half-an-hour from the time appointed, **the members present shall be the quorum**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "SS-2: if the adjourned day is a **national holiday**, the meeting stands adjourned to the next succeeding day that is not one."
+            },
+            {
+              "text": "At the adjourned meeting only the **unfinished business** of the original meeting is transacted."
+            },
+            {
+              "text": "'Members present' at the adjourned meeting means members **personally present**; courts and SS-2 read it as requiring **at least two**, since one person cannot ordinarily constitute a meeting."
+            },
+            {
+              "text": "A **requisitioned** meeting is cancelled, not adjourned, because the members who demanded it did not turn up in sufficient number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "K Ltd, a public company with 3,200 members, calls its annual general meeting for Friday, 18 September, at 11.00 a.m. at its registered office. At 11.30 a.m. there are 12 members present in person and 40 proxies. (a) Is there a quorum? (b) What follows? (c) On the adjourned date, 6 members attend in person. (d) How would (b) differ if this had been an extraordinary general meeting requisitioned by members under s.100?",
+          "steps": [
+            "(a) 3,200 members: quorum is 15 personally present. Proxies do not count; 12 is short.",
+            "(b) The meeting stands adjourned to Friday, 25 September, 11.00 a.m., same place, unless the Board fixes another date, time or place. Where a change is made or the meeting is adjourned, not less than three days' notice is given individually or by newspaper advertisement.",
+            "(c) At the adjourned meeting, after half an hour, the members present are the quorum: 6 suffice.",
+            "(d) A requisitioned meeting stands cancelled; the requisitionists would have to start afresh."
+          ],
+          "answer": "No quorum on 18 September; adjourned to 25 September, when six members form the quorum. A requisitioned meeting would be cancelled."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "General meeting: s.103",
+            "Board meeting: s.174"
+          ],
+          "rows": [
+            [
+              "Quorum",
+              "5, 15 or 30 members personally present (public); 2 (private)",
+              "One-third of total strength or two directors, whichever is higher"
+            ],
+            [
+              "Waiting time",
+              "Half an hour",
+              "Not specified in the Act"
+            ],
+            [
+              "If absent",
+              "Adjourned to the same day next week, same time and place, or as the Board decides",
+              "Adjourned to the same day next week, same time and place; next working day if a national holiday"
+            ],
+            [
+              "Requisitioned meeting",
+              "Cancelled",
+              "Not applicable"
+            ],
+            [
+              "At the adjourned meeting",
+              "Members present are the quorum",
+              "Under SS-1, the meeting stands cancelled if quorum is again absent"
+            ],
+            [
+              "Notice of adjournment",
+              "Three days",
+              "As per SS-1"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adjourned",
+            "definition": "Postponed to another day; the same meeting continues."
+          },
+          "b": {
+            "term": "Cancelled",
+            "definition": "Brought to an end; a new meeting needs fresh convening."
+          },
+          "difference": "Company-called meetings adjourn; requisitioned meetings are cancelled.",
+          "test": "The test is who called the meeting.",
+          "common_error": "Saying every meeting without quorum is adjourned."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Quorum at the original meeting",
+            "definition": "Fixed numbers: 5, 15, 30 or 2."
+          },
+          "b": {
+            "term": "Quorum at the adjourned meeting",
+            "definition": "Whoever is present, after half an hour."
+          },
+          "difference": "The statutory number applies only the first time.",
+          "test": "This prevents deadlock from repeated absence.",
+          "common_error": "Requiring the full quorum again at the adjourned meeting."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the chairman adjourn a meeting that has a quorum?",
+              "a": "Only with the consent of the meeting, or where disorder makes business impossible. Section 103 deals with automatic adjournment for want of quorum; adjournment for other reasons is governed by the articles (Table F, regulation 49) and SS-2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "If quorum is absent within half an hour, the meeting stands adjourned to the same day next week."
+            },
+            {
+              "angle": "A meeting called by requisitionists stands cancelled."
+            },
+            {
+              "angle": "At the adjourned meeting, members present shall be the quorum."
+            },
+            {
+              "angle": "Notice of the adjourned meeting: not less than three days."
+            },
+            {
+              "angle": "Quorum for a public company: 5, 15 or 30 depending on the number of members."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

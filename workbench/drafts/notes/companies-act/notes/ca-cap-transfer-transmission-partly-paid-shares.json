@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-transfer-transmission-partly-paid-shares",
+  "title": "Transfer and transmission; partly paid shares",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "4f190aeb-0d39-4b1d-af55-f36b309ed039",
+    "microtopic_name": "Transfer and transmission; partly paid shares"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 56, 57, 58, 59",
+    "Companies (Share Capital and Debentures) Rules, 2014, rule 11"
+  ],
+  "one_line": "A transfer is registered only on a stamped instrument delivered within 60 days of execution; transmission occurs by operation of law; partly paid shares need notice to the transferee.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "instrument",
+      "prompt": "What must be delivered to register a transfer?",
+      "answer": "A proper instrument of transfer (Form SH-4), duly stamped, dated and executed by transferor and transferee, with the certificate or letter of allotment.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "sixty",
+      "prompt": "Within what time must the instrument be delivered to the company?",
+      "answer": "Sixty days from the date of execution.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "lost",
+      "prompt": "What if the instrument is lost or delivered late?",
+      "answer": "The company may register the transfer on such terms as to indemnity as the Board thinks fit.",
+      "section_key": "transfer"
+    },
+    {
+      "key": "partly",
+      "prompt": "What is the rule for partly paid shares transferred on the transferor's application?",
+      "answer": "Not registered unless the company notifies the transferee (Form SH-5) and he gives no objection within two weeks of receipt.",
+      "section_key": "partly"
+    },
+    {
+      "key": "transmission",
+      "prompt": "What is transmission?",
+      "answer": "Passing of title by operation of law, as on death, insolvency or lunacy; no instrument of transfer is needed.",
+      "section_key": "transmission"
+    },
+    {
+      "key": "refuse",
+      "prompt": "Within what time must a company communicate refusal to register?",
+      "answer": "Thirty days from delivery of the instrument or intimation of transmission.",
+      "section_key": "refusal"
+    },
+    {
+      "key": "personation",
+      "prompt": "What is the punishment for personation of a shareholder?",
+      "answer": "Imprisonment of one to three years and fine of ₹1 lakh to ₹5 lakh: s.57.",
+      "section_key": "refusal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "transfer",
+      "title": "Transfer (s.56(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A company shall **not register a transfer** of securities (other than between persons whose names are entered as **beneficial owners in a depository**) unless a **proper instrument of transfer**, in the prescribed form, **duly stamped, dated and executed by or on behalf of the transferor and the transferee**, specifying the name, address and occupation of the transferee, has been **delivered to the company** by either of them **within sixty days from the date of execution**, along with the **certificate** relating to the securities, or if none exists, the **letter of allotment**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Form",
+              "text": "**SH-4**, securities transfer form."
+            },
+            {
+              "label": "Lost instrument or late delivery",
+              "text": "The company may register the transfer **on such terms as to indemnity as the Board may think fit**."
+            },
+            {
+              "label": "Demat securities",
+              "text": "No instrument; transfer by delivery instruction through depository participants."
+            },
+            {
+              "label": "Stamp duty",
+              "text": "On the consideration, at the rate in the Indian Stamp Act."
+            },
+            {
+              "label": "Legal representative",
+              "text": "A transfer by the legal representative of a deceased holder is valid as if he had been the holder, though he is not himself registered (s.56(5))."
+            },
+            {
+              "label": "Listed physical shares",
+              "text": "SEBI permits transfers only in demat form since 1 April 2019; transmission and transposition remain possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "partly",
+      "title": "Partly paid shares (s.56(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where an application for registration is made by the **transferor alone** and relates to **partly paid shares**, the transfer shall **not be registered** unless the company gives **notice of the application** to the **transferee** in **Form SH-5**, and the transferee gives **no objection** to the transfer **within two weeks from the receipt of the notice**."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reason is liability: whoever is on the register must pay future **calls**. A transferor should not be able to shed that burden onto someone who has not agreed to take it."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A holds 1,000 shares of ₹10, ₹6 paid. On 1 March he executes a transfer to B. (a) A alone lodges the form on 20 March. (b) Alternatively, A and B lodge it together on 5 May. (c) A call of ₹2 is made on 1 April. Advise the company.",
+          "steps": [
+            "(a) Partly paid shares, application by transferor alone: send notice in SH-5 to B. If B does not object within two weeks of receipt, register; if he objects, do not.",
+            "(b) Delivered 65 days after execution: beyond the 60-day limit. The company may still register on such indemnity as the Board thinks fit.",
+            "(c) The call falls on whoever is the registered holder on 1 April. Until B is registered, A remains liable for ₹2,000.",
+            "After registration, B is liable for the remaining ₹2 per share when called."
+          ],
+          "answer": "Notice to the transferee is the safeguard for partly paid shares; late lodgment is curable by indemnity; calls follow the register."
+        }
+      ]
+    },
+    {
+      "key": "transmission",
+      "title": "Transmission (s.56(2))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nothing in s.56(1) prejudices the power of the company to register, on receipt of an **intimation of transmission** of any right to securities **by operation of law**, the person to whom the right has been transmitted."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Transfer",
+            "Transmission"
+          ],
+          "rows": [
+            [
+              "Cause",
+              "Voluntary act of the holder",
+              "Operation of law: death, insolvency, lunacy, merger"
+            ],
+            [
+              "Instrument",
+              "SH-4 required",
+              "No transfer deed; intimation with evidence such as succession certificate, probate, letters of administration"
+            ],
+            [
+              "Consideration",
+              "Usually",
+              "None"
+            ],
+            [
+              "Stamp duty",
+              "Payable",
+              "Not payable"
+            ],
+            [
+              "Liability of transferor",
+              "Ends on registration",
+              "The estate remains liable for unpaid calls until the successor is registered"
+            ],
+            [
+              "Nomination (s.72)",
+              "—",
+              "Securities vest in the nominee on death"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "refusal",
+      "title": "Refusal, appeal and related provisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Refusal (s.58)",
+            "Appeal to the Tribunal"
+          ],
+          "rows": [
+            [
+              "Private company limited by shares",
+              "May refuse under its articles; must send **notice of refusal with reasons within 30 days** of delivery of the instrument or intimation",
+              "Within **30 days** of the notice; or, if no notice was sent, within **60 days** of delivery of the instrument"
+            ],
+            [
+              "Public company",
+              "Securities **freely transferable**; refusal only for **sufficient cause**",
+              "Within **60 days** of refusal; or, if no intimation, within **90 days** of delivery of the instrument"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tribunal's order",
+              "text": "It may dismiss the appeal, or direct registration within **10 days** of the order, or direct rectification of the register and damages."
+            },
+            {
+              "label": "Rectification of register (s.59)",
+              "text": "If a name is entered or omitted without sufficient cause, or there is default or unnecessary delay, the aggrieved person, any member or the company may apply to the Tribunal."
+            },
+            {
+              "label": "Delivery of certificates (s.56(4))",
+              "text": "Within **one month** of receipt of the instrument of transfer or intimation of transmission."
+            },
+            {
+              "label": "Default under s.56",
+              "text": "Penalty of **₹50,000** on the company and every officer in default."
+            },
+            {
+              "label": "Personation (s.57)",
+              "text": "Deceitfully personating an owner of a security and obtaining it, money due, or voting: imprisonment **one to three years** and fine **₹1 lakh to ₹5 lakh**."
+            },
+            {
+              "label": "Forged transfer",
+              "text": "A nullity; the true owner can have his name restored. The company can claim indemnity from the person who lodged it."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transfer",
+            "definition": "Requires an executed, stamped instrument delivered within 60 days."
+          },
+          "b": {
+            "term": "Transmission",
+            "definition": "Requires only intimation and proof of title by operation of law."
+          },
+          "difference": "Act of parties versus operation of law.",
+          "test": "On a member's death, heirs do not execute SH-4 for themselves.",
+          "common_error": "Insisting on stamp duty for transmission."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Blank transfer",
+            "definition": "Transfer form signed by the transferor with the transferee's name left blank."
+          },
+          "b": {
+            "term": "Forged transfer",
+            "definition": "Transfer form bearing a forged signature of the transferor."
+          },
+          "difference": "A blank transfer can pass title when completed; a forged one passes none.",
+          "test": "Blank transfers were used to pledge shares.",
+          "common_error": "Treating registration of a forged transfer as giving good title."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a transfer complete between the parties before registration?",
+              "a": "As between transferor and transferee, the transferee has the beneficial interest once the deed and certificate are handed over, and the transferor holds as trustee. Against the company, the transferee becomes a member only on registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Instrument of transfer to be delivered within 60 days of execution."
+            },
+            {
+              "angle": "Transfer form: SH-4; notice for partly paid shares: SH-5."
+            },
+            {
+              "angle": "Transferee of partly paid shares must give no objection within two weeks."
+            },
+            {
+              "angle": "Transmission takes place by operation of law."
+            },
+            {
+              "angle": "Notice of refusal to register must be sent within 30 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

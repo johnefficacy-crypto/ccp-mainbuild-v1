@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-cag-appointment-of-auditors-window",
+  "title": "CAG appointment of auditors and the appointment window",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "db11308c-3372-41e3-a584-d32523710c31",
+    "microtopic_name": "CAG appointment of auditors and the appointment window"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(45), 139(5), (7), (8), 143(5), (6), (7)",
+    "Companies (Audit and Auditors) Rules, 2014"
+  ],
+  "one_line": "For a government company the Comptroller and Auditor-General appoints the auditor: within 180 days of the start of the financial year for subsequent auditors, and within 60 days of registration for the first auditor.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who appoints the auditor of a government company?",
+      "answer": "The Comptroller and Auditor-General of India.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "window",
+      "prompt": "Within what time must the CAG appoint the subsequent auditor?",
+      "answer": "Within 180 days from the commencement of the financial year.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "term",
+      "prompt": "Until when does that auditor hold office?",
+      "answer": "Till the conclusion of the annual general meeting.",
+      "section_key": "appoint"
+    },
+    {
+      "key": "first",
+      "prompt": "Within what time does the CAG appoint the first auditor?",
+      "answer": "Within 60 days from the date of registration of the company.",
+      "section_key": "first"
+    },
+    {
+      "key": "fallback",
+      "prompt": "What if the CAG does not appoint the first auditor?",
+      "answer": "The Board appoints within the next 30 days; failing that, members appoint within 60 days at an extraordinary general meeting.",
+      "section_key": "first"
+    },
+    {
+      "key": "casual",
+      "prompt": "Who fills a casual vacancy in a government company?",
+      "answer": "The CAG within 30 days; failing which the Board within the next 30 days.",
+      "section_key": "first"
+    },
+    {
+      "key": "supp",
+      "prompt": "Within what time may the CAG conduct a supplementary audit?",
+      "answer": "Within 60 days from receipt of the audit report.",
+      "section_key": "audit"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scope",
+      "title": "Which companies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 139(5) and (7) apply to a **government company** (s.2(45): not less than **51% of the paid-up share capital** held by the Central Government, any State Government or Governments, or partly by each, and includes its subsidiary) and to **any other company owned or controlled, directly or indirectly**, by the Central Government, a State Government or Governments, or partly by each."
+        }
+      ]
+    },
+    {
+      "key": "appoint",
+      "title": "Subsequent auditor (s.139(5))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'In the case of a Government company or any other company owned or controlled, directly or indirectly, by the Central Government, or by any State Government or Governments, or partly by the Central Government and partly by one or more State Governments, the **Comptroller and Auditor-General of India shall**, in respect of a financial year, **appoint an auditor** duly qualified to be appointed as an auditor of companies under this Act, **within a period of one hundred and eighty days from the commencement of the financial year**, who shall **hold office till the conclusion of the annual general meeting**.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "For a financial year beginning 1 April, the window closes around **27 September**."
+            },
+            {
+              "text": "The appointment is **annual**; the five-year term and firm rotation in s.139(1) and (2) do not apply."
+            },
+            {
+              "text": "The auditor must be a chartered accountant eligible under s.141."
+            },
+            {
+              "text": "**Remuneration** is fixed by the company in general meeting or as it determines (s.142)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "first",
+      "title": "First auditor and casual vacancy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Who appoints",
+            "Time"
+          ],
+          "rows": [
+            [
+              "First auditor: s.139(7)",
+              "CAG",
+              "Within **60 days** from the date of **registration**"
+            ],
+            [
+              "If the CAG does not",
+              "Board of Directors",
+              "Within the **next 30 days**"
+            ],
+            [
+              "If the Board fails",
+              "It informs the members, who appoint at an **extraordinary general meeting**",
+              "Within **60 days**"
+            ],
+            [
+              "Term of first auditor",
+              "—",
+              "Till the conclusion of the **first annual general meeting**"
+            ],
+            [
+              "Casual vacancy: s.139(8)(ii)",
+              "CAG",
+              "Within **30 days**"
+            ],
+            [
+              "If the CAG does not",
+              "Board of Directors",
+              "Within the **next 30 days**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Non-government company",
+            "Government company"
+          ],
+          "rows": [
+            [
+              "First auditor",
+              "Board within 30 days of registration; else members within 90 days at an extraordinary general meeting",
+              "CAG within 60 days; else Board in 30 days; else members in 60 days"
+            ],
+            [
+              "Subsequent auditor",
+              "Members at the annual general meeting, for five years",
+              "CAG within 180 days of the start of each financial year"
+            ],
+            [
+              "Casual vacancy",
+              "Board within 30 days; if by resignation, approved by members within three months",
+              "CAG within 30 days; else Board in next 30 days"
+            ],
+            [
+              "Removal before term",
+              "Special resolution with Central Government approval",
+              "Same; the appointing authority is the CAG"
+            ],
+            [
+              "Resignation statement (ADT-3)",
+              "To the company and Registrar",
+              "Also to the CAG"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "G Ltd, in which a State Government holds 62% of the paid-up capital, is registered on 1 July 2026. (a) By when should its first auditor be appointed and by whom? (b) If no one acts until 5 October 2026, who may appoint? (c) For 2027-28, by when must the auditor be appointed?",
+          "steps": [
+            "(a) CAG within 60 days of registration: by 30 August 2026.",
+            "If not, the Board within the next 30 days: by 29 September 2026.",
+            "(b) After that, the Board informs the members, who appoint within 60 days at an extraordinary general meeting: by about 28 November 2026.",
+            "(c) CAG within 180 days from 1 April 2027: by 27 September 2027; the auditor holds office till the conclusion of the annual general meeting."
+          ],
+          "answer": "CAG by 30 August; Board by 29 September; then members by late November. For 2027-28, CAG by 27 September 2027."
+        }
+      ]
+    },
+    {
+      "key": "audit",
+      "title": "CAG's further powers (s.143(5) to (7))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directions",
+              "text": "The CAG **directs the manner** in which the accounts are to be audited; the auditor submits the report to the CAG, covering action taken on those directions and their impact on the accounts."
+            },
+            {
+              "label": "Supplementary audit",
+              "text": "The CAG may, **within 60 days from receipt of the audit report**, conduct a supplementary audit of the financial statements and **comment upon or supplement** the audit report."
+            },
+            {
+              "label": "Comments",
+              "text": "Sent by the company to every person entitled to the financial statements and **placed before the annual general meeting** along with the audit report."
+            },
+            {
+              "label": "Test audit",
+              "text": "The CAG may by order cause a test audit; s.19A of the CAG (Duties, Powers and Conditions of Service) Act, 1971 applies to the report."
+            },
+            {
+              "label": "Annual reports",
+              "text": "The Central or State Government lays the annual report with the audit report and CAG's comments before Parliament or the State Legislature (ss.394, 395)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "180 days",
+            "definition": "Window for the CAG to appoint the auditor for each financial year."
+          },
+          "b": {
+            "term": "60 days",
+            "definition": "Window for the CAG to appoint the first auditor, and to conduct a supplementary audit."
+          },
+          "difference": "180 from the start of the year; 60 from registration or from receipt of the report.",
+          "test": "The fallback after the first-auditor window is the Board's 30 days.",
+          "common_error": "Stating 180 days from the annual general meeting."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the CAG himself audit government companies?",
+              "a": "No. He appoints a practising chartered accountant as statutory auditor, issues directions, and may supplement the audit. The statutory audit opinion is the appointed auditor's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Auditor of a government company is appointed by the CAG."
+            },
+            {
+              "angle": "Subsequent auditor: within 180 days from commencement of the financial year."
+            },
+            {
+              "angle": "First auditor: by the CAG within 60 days of registration."
+            },
+            {
+              "angle": "Casual vacancy in a government company: CAG within 30 days."
+            },
+            {
+              "angle": "CAG may conduct a supplementary audit within 60 days of receiving the audit report."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

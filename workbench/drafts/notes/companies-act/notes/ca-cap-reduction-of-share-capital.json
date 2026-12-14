@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-reduction-of-share-capital",
+  "title": "Reduction of share capital",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "de324eb9-23fb-4116-aa88-264bcbeed1cb",
+    "microtopic_name": "Reduction of share capital"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 61, 66, 68",
+    "National Company Law Tribunal (Procedure for Reduction of Share Capital of Company) Rules, 2016"
+  ],
+  "one_line": "Under s.66 a company may reduce its share capital by special resolution, subject to confirmation by the Tribunal, which first hears creditors, the Central Government, the Registrar and SEBI.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "how",
+      "prompt": "How is share capital reduced under s.66?",
+      "answer": "By special resolution, subject to confirmation by the Tribunal on an application by the company.",
+      "section_key": "rule"
+    },
+    {
+      "key": "modes",
+      "prompt": "Name the three modes in s.66(1).",
+      "answer": "Extinguish or reduce liability on unpaid capital; cancel paid-up capital that is lost or unrepresented by assets; pay off paid-up capital in excess of wants.",
+      "section_key": "modes"
+    },
+    {
+      "key": "bar",
+      "prompt": "When is reduction barred?",
+      "answer": "If the company is in arrears in repayment of deposits accepted, or interest on them.",
+      "section_key": "rule"
+    },
+    {
+      "key": "notice",
+      "prompt": "To whom does the Tribunal give notice?",
+      "answer": "The Central Government, the Registrar, SEBI for listed companies, and the creditors.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "three",
+      "prompt": "Within what time must representations be made?",
+      "answer": "Three months from receipt of the notice; otherwise it is presumed there is no objection.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "file",
+      "prompt": "When must the Tribunal's order be delivered to the Registrar?",
+      "answer": "Within 30 days of receipt of the copy of the order, with the approved minute.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "buyback",
+      "prompt": "Does s.66 apply to buy-back?",
+      "answer": "No: s.66(6) excludes buy-back under s.68.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 66",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Share capital is the fund to which creditors look. It can therefore be reduced only under a supervised procedure. **Section 66(1)**: subject to **confirmation by the Tribunal** on an application by the company, a company **limited by shares or limited by guarantee and having a share capital** may, by a **special resolution**, reduce the share capital **in any manner**. The articles need not authorise it (unlike the 1956 Act). **No reduction** shall be made if the company is **in arrears in the repayment of any deposits** accepted by it, or the interest payable on them."
+        }
+      ]
+    },
+    {
+      "key": "modes",
+      "title": "Modes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode in s.66(1)",
+            "Example",
+            "Cash leaves the company?"
+          ],
+          "rows": [
+            [
+              "(a) **Extinguish or reduce the liability** on any shares in respect of share capital **not paid-up**",
+              "₹10 shares with ₹6 paid made into ₹6 fully paid shares",
+              "No, but uncalled liability is lost to creditors"
+            ],
+            [
+              "(b)(i) **Cancel** any paid-up share capital which is **lost or is unrepresented by available assets**",
+              "₹10 fully paid shares written down to ₹4 to wipe out accumulated losses",
+              "No"
+            ],
+            [
+              "(b)(ii) **Pay off** any paid-up share capital which is **in excess of the wants** of the company",
+              "₹10 fully paid shares reduced to ₹7 by returning ₹3 per share",
+              "Yes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The company may **alter its memorandum** by reducing the amount of its share capital and shares accordingly. Modes (a) and (b)(ii) directly affect creditors, since assets or callable capital diminish."
+        }
+      ]
+    },
+    {
+      "key": "procedure",
+      "title": "Procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "1",
+              "Special resolution; application to the Tribunal (Form RSC-1) with list of creditors, auditor's certificate and declaration of no arrears on deposits"
+            ],
+            [
+              "2",
+              "Tribunal gives **notice** to the **Central Government, Registrar, SEBI** (listed companies) and the **creditors**"
+            ],
+            [
+              "3",
+              "Representations within **three months** from receipt of notice; if none, it is **presumed they have no objection**"
+            ],
+            [
+              "4",
+              "Tribunal confirms if satisfied that the **debt or claim of every creditor has been discharged, determined or secured, or his consent obtained**, on such terms as it thinks fit"
+            ],
+            [
+              "5",
+              "The **accounting treatment** must conform to the accounting standards under s.133; a **certificate by the company's auditor** to that effect is filed with the Tribunal"
+            ],
+            [
+              "6",
+              "Company **publishes** the order as the Tribunal directs"
+            ],
+            [
+              "7",
+              "Certified copy of the order and the approved **minute** (showing amount of share capital, number of shares, amount of each share and amount deemed paid-up) delivered to the **Registrar within 30 days** of receipt; the Registrar registers it and issues a certificate"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liability of members after reduction",
+              "text": "No member, past or present, is liable to any call exceeding the difference between the amount paid (or reduced amount deemed paid) and the amount of the share as fixed by the order."
+            },
+            {
+              "label": "Creditor left out",
+              "text": "If a creditor entitled to object was not on the list because of ignorance of the proceedings, and the company later cannot pay him, **members at the date of registration** are liable to contribute up to the amount they would have had to pay had the company been wound up the day before."
+            },
+            {
+              "label": "Concealment",
+              "text": "An officer who knowingly conceals a creditor's name or misrepresents the debt is liable under **s.447**."
+            },
+            {
+              "label": "Failure to publish the order",
+              "text": "Company: penalty of **₹5 lakh** (after the 2020 amendment)."
+            },
+            {
+              "label": "'And reduced'",
+              "text": "Under the 1956 Act the court could direct these words to be added to the name; the 2013 Act dropped this."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Z Ltd has 10,00,000 equity shares of ₹10 fully paid (₹1 crore), accumulated losses of ₹55 lakh and goodwill of ₹5 lakh that has no value. It proposes to write off both against share capital. Frame the scheme and state the approvals.",
+          "steps": [
+            "Capital lost or unrepresented by assets = 55 + 5 = ₹60 lakh: mode (b)(i).",
+            "Reduction per share = ₹60,00,000 ÷ 10,00,000 = ₹6; each share becomes ₹4 fully paid.",
+            "Paid-up capital after reduction = ₹40 lakh; losses and goodwill disappear from the balance sheet.",
+            "Approvals: special resolution; Tribunal's confirmation after notice to the Central Government, Registrar, SEBI if listed, and creditors; auditor's certificate on accounting treatment; no arrears on deposits.",
+            "Order and minute filed with the Registrar within 30 days."
+          ],
+          "answer": "Shares reduced from ₹10 to ₹4; no cash leaves the company, so creditors are rarely prejudiced, but the Tribunal route is still mandatory."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "What is not a reduction under s.66",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Transaction",
+            "Provision",
+            "Tribunal confirmation"
+          ],
+          "rows": [
+            [
+              "Buy-back of own securities",
+              "s.68; expressly excluded by s.66(6)",
+              "No"
+            ],
+            [
+              "Redemption of redeemable preference shares",
+              "s.55",
+              "No"
+            ],
+            [
+              "Cancellation of shares not taken or agreed to be taken (diminution)",
+              "s.61(1)(e): 'shall not be deemed to be a reduction'",
+              "No; ordinary resolution"
+            ],
+            [
+              "Forfeiture of shares for non-payment of calls; surrender",
+              "Articles",
+              "No"
+            ],
+            [
+              "Reduction as part of a compromise or arrangement",
+              "ss.230 to 232",
+              "Sanctioned within the scheme"
+            ],
+            [
+              "Using securities premium or capital redemption reserve outside permitted uses",
+              "ss.52, 55",
+              "Yes: treated as reduction"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reduction of capital",
+            "definition": "Diminishes issued, subscribed or paid-up capital; special resolution and Tribunal."
+          },
+          "b": {
+            "term": "Diminution of capital",
+            "definition": "Cancels unissued shares, lowering authorised capital; ordinary resolution."
+          },
+          "difference": "Reduction touches capital that exists; diminution touches capital never issued.",
+          "test": "Creditors are concerned only with the first.",
+          "common_error": "Requiring Tribunal sanction to cancel unissued shares."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reduction under s.66",
+            "definition": "Any manner; Tribunal confirms; creditors heard."
+          },
+          "b": {
+            "term": "Buy-back under s.68",
+            "definition": "Purchase from holders within limits of 25% and 2:1 debt-equity; no Tribunal."
+          },
+          "difference": "Court-supervised versus rule-bound self-certification.",
+          "test": "Buy-back needs a declaration of solvency instead.",
+          "common_error": "Applying s.66 procedure to a buy-back."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a reduction treat shareholders of the same class differently?",
+              "a": "Yes, selective reduction has been upheld where it is fair, approved by the requisite majority and offers fair value, since s.66 allows reduction 'in any manner'. The Tribunal examines whether minority shareholders are treated fairly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Reduction of share capital requires a special resolution and Tribunal confirmation: s.66."
+            },
+            {
+              "angle": "No reduction if the company is in arrears in repayment of deposits or interest."
+            },
+            {
+              "angle": "Tribunal gives notice to the Central Government, Registrar, SEBI and creditors."
+            },
+            {
+              "angle": "Representations within three months of notice."
+            },
+            {
+              "angle": "Buy-back under s.68 is outside s.66."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

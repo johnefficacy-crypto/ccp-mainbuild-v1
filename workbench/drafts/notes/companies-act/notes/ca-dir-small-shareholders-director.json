@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-small-shareholders-director",
+  "title": "Small shareholders' director",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "a8f6c87c-c917-4f9a-a5f6-521077772353",
+    "microtopic_name": "Small shareholders' director"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 151",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014, rule 7"
+  ],
+  "one_line": "Under s.151 a listed company may have one director elected by small shareholders, those holding shares of nominal value up to ₹20,000, for a single term of not more than three years.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "which",
+      "prompt": "Which companies may have a small shareholders' director?",
+      "answer": "A listed company.",
+      "section_key": "rule"
+    },
+    {
+      "key": "who",
+      "prompt": "Who is a small shareholder?",
+      "answer": "A shareholder holding shares of nominal value of not more than ₹20,000 or such other sum as prescribed.",
+      "section_key": "rule"
+    },
+    {
+      "key": "notice",
+      "prompt": "How many small shareholders must give notice?",
+      "answer": "Not less than 1,000, or one-tenth of the total number of small shareholders, whichever is lower.",
+      "section_key": "election"
+    },
+    {
+      "key": "days",
+      "prompt": "How long before the meeting must the notice be given?",
+      "answer": "At least 14 days.",
+      "section_key": "election"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the tenure?",
+      "answer": "Not exceeding three consecutive years; not eligible for reappointment after it.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "two",
+      "prompt": "In how many companies may a person be a small shareholders' director?",
+      "answer": "Not more than two at the same time, and the second must not be in a competing or conflicting business.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "status",
+      "prompt": "What is his status?",
+      "answer": "Treated as an independent director if he meets s.149(6) and gives the declaration; not liable to retire by rotation.",
+      "section_key": "tenure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 151",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'A **listed company may have one director elected by such small shareholders** in such manner and with such terms and conditions as may be prescribed.' **Explanation**: 'small shareholders' means a shareholder **holding shares of nominal value of not more than twenty thousand rupees** or such other sum as may be prescribed."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "'May'",
+              "Optional for the company acting on its own; but on a valid notice from small shareholders the company **shall** hold the election (rule 7)"
+            ],
+            [
+              "'One director'",
+              "A single seat"
+            ],
+            [
+              "Nominal value",
+              "Face value, not market value"
+            ],
+            [
+              "Purpose",
+              "To give retail investors a voice on the Board"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "election",
+      "title": "Election (rule 7)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Trigger",
+              "A listed company may act **suo motu**, or upon **notice of not less than 1,000 small shareholders or one-tenth of the total number of small shareholders, whichever is lower**"
+            ],
+            [
+              "Notice",
+              "Signed by the proposing small shareholders; given to the company **at least 14 days before the meeting**; states the name, address, shares held and folio number of the **nominee** and of the proposers"
+            ],
+            [
+              "Without notice",
+              "No notice needed if the proposed person does not hold any shares in the company"
+            ],
+            [
+              "Statement by the nominee",
+              "His DIN; that he is **not disqualified**; and his **consent** to act"
+            ],
+            [
+              "Mode",
+              "Elected by small shareholders through **postal ballot**, on a majority of votes"
+            ],
+            [
+              "Disqualifications and vacation",
+              "Sections 164 and 167 apply as to any director"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "L Ltd, a listed company, has 60,000 shareholders, of whom 42,000 hold shares of nominal value up to ₹20,000. A group wants to nominate Mr N. (a) How many small shareholders must sign the notice? (b) The meeting is on 30 September: what is the last date for notice? (c) Mr N holds shares of face value ₹18,000 with a market value of ₹9 lakh: is he a small shareholder?",
+          "steps": [
+            "(a) Lower of 1,000 and one-tenth of 42,000 (4,200) = 1,000.",
+            "(b) At least 14 days before 30 September: by 16 September.",
+            "(c) Yes: the test is nominal value not exceeding ₹20,000; market value is irrelevant.",
+            "The election is then conducted by postal ballot among small shareholders."
+          ],
+          "answer": "1,000 signatories; notice by 16 September; Mr N qualifies as a small shareholder."
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Tenure and conditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Status",
+              "Considered an **independent director** subject to his being eligible under **s.149(6)** and giving the **declaration of independence** under s.149(7)"
+            ],
+            [
+              "Tenure",
+              "**Not exceeding three consecutive years**"
+            ],
+            [
+              "Rotation",
+              "**Not liable to retire by rotation**"
+            ],
+            [
+              "Reappointment",
+              "**Not eligible** for reappointment after the expiry of his tenure"
+            ],
+            [
+              "Vacation of office",
+              "If he ceases to be a small shareholder (from the date of ceasing), incurs a s.164 disqualification, vacates under s.167, or ceases to meet the independence criteria"
+            ],
+            [
+              "Multiple offices",
+              "Shall not hold the office of small shareholders' director in **more than two companies** at the same time; the second company shall **not be in a business competing or in conflict** with the first"
+            ],
+            [
+              "After the term",
+              "For **three years** from ceasing, he shall **not be appointed in or associated with the company in any other capacity**, directly or indirectly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Small shareholders' director",
+            "Independent director"
+          ],
+          "rows": [
+            [
+              "Section",
+              "151",
+              "149"
+            ],
+            [
+              "Companies",
+              "Listed company; optional",
+              "Listed public companies and prescribed public companies; mandatory"
+            ],
+            [
+              "Elected by",
+              "Small shareholders, by postal ballot",
+              "All members in general meeting"
+            ],
+            [
+              "Term",
+              "Up to three years",
+              "Up to five years"
+            ],
+            [
+              "Reappointment",
+              "Not allowed",
+              "One more term by special resolution"
+            ],
+            [
+              "Cooling-off",
+              "Three years, no association",
+              "Three years, no association"
+            ],
+            [
+              "Number held",
+              "Two companies",
+              "Seven listed entities (LODR)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Small shareholder: s.151",
+            "definition": "Holds shares of nominal value up to ₹20,000."
+          },
+          "b": {
+            "term": "Small company: s.2(85)",
+            "definition": "Paid-up capital up to ₹4 crore and turnover up to ₹40 crore."
+          },
+          "difference": "A category of investor versus a category of company.",
+          "test": "Section 151 applies only in listed companies, which are never small companies.",
+          "common_error": "Using the small company thresholds for small shareholders."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "1,000 or one-tenth",
+            "definition": "Number of small shareholders needed to trigger the election."
+          },
+          "b": {
+            "term": "₹20,000",
+            "definition": "Maximum nominal holding of each small shareholder."
+          },
+          "difference": "A head-count test and a value test.",
+          "test": "Take the lower of 1,000 and one-tenth.",
+          "common_error": "Reading the threshold as one-tenth of all shareholders."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Must the director himself be a small shareholder?",
+              "a": "Rule 7 contemplates that the nominee is ordinarily a small shareholder and provides that he vacates office on ceasing to be one. It also dispenses with the notice where the proposed person holds no shares, so a non-shareholder can be proposed by the company acting on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A listed company may have one director elected by small shareholders: s.151."
+            },
+            {
+              "angle": "Small shareholder: nominal value of shares not more than ₹20,000."
+            },
+            {
+              "angle": "Notice by at least 1,000 small shareholders or one-tenth of them, whichever is lower."
+            },
+            {
+              "angle": "Tenure: not exceeding three consecutive years; no reappointment."
+            },
+            {
+              "angle": "Not more than two companies at a time."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

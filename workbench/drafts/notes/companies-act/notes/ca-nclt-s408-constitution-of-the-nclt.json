@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-s408-constitution-of-the-nclt",
+  "title": "s.408 constitution of the NCLT",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "cb41b075-5454-49e4-aa25-66cc0beaf8f3",
+    "microtopic_name": "s.408 constitution of the NCLT"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 408, 410, 419, 424, 430, 434",
+    "National Company Law Tribunal Rules, 2016",
+    "Insolvency and Bankruptcy Code, 2016, s. 60",
+    "Union of India v. R. Gandhi, President, Madras Bar Association (Supreme Court, 2010)"
+  ],
+  "one_line": "Section 408 has the Central Government constitute the National Company Law Tribunal, consisting of a President and as many Judicial and Technical Members as it considers necessary.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who constitutes the NCLT?",
+      "answer": "The Central Government, by notification.",
+      "section_key": "rule"
+    },
+    {
+      "key": "consists",
+      "prompt": "Of whom does the NCLT consist?",
+      "answer": "A President and such number of Judicial and Technical Members as the Central Government may deem necessary.",
+      "section_key": "rule"
+    },
+    {
+      "key": "when",
+      "prompt": "When were the NCLT and NCLAT constituted?",
+      "answer": "With effect from 1 June 2016.",
+      "section_key": "rule"
+    },
+    {
+      "key": "bench",
+      "prompt": "How is a Bench of the NCLT ordinarily composed?",
+      "answer": "Two Members, one Judicial and one Technical.",
+      "section_key": "benches"
+    },
+    {
+      "key": "principal",
+      "prompt": "Where is the Principal Bench?",
+      "answer": "New Delhi, presided over by the President.",
+      "section_key": "benches"
+    },
+    {
+      "key": "replaced",
+      "prompt": "Which bodies did the NCLT replace?",
+      "answer": "The Company Law Board and the Board for Industrial and Financial Reconstruction, and the High Courts' company jurisdiction.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "nclat",
+      "prompt": "How many members may the NCLAT have besides its Chairperson?",
+      "answer": "Judicial and Technical Members not exceeding eleven.",
+      "section_key": "rule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Sections 408 and 410",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 408**: 'The **Central Government shall, by notification, constitute**, with effect from such date as may be specified therein, a Tribunal to be known as the **National Company Law Tribunal** consisting of a **President and such number of Judicial and Technical members, as the Central Government may deem necessary**, to be appointed by it by notification, to exercise and discharge such powers and functions as are, or may be, conferred on it by or under this Act or any other law for the time being in force.'"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 410**: the Central Government shall constitute the **National Company Law Appellate Tribunal**, consisting of a **Chairperson and such number of Judicial and Technical Members, not exceeding eleven**, for hearing appeals against orders of the Tribunal, of the National Financial Reporting Authority, and (since 2017) of the Competition Commission of India."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1999",
+              "Justice V. Balakrishna Eradi Committee recommends a single tribunal for company matters"
+            ],
+            [
+              "2002",
+              "Companies (Second Amendment) Act provides for the NCLT and NCLAT under the 1956 Act; not implemented because of litigation"
+            ],
+            [
+              "2010",
+              "*Union of India v. R. Gandhi*: Supreme Court upholds the concept, subject to changes in composition and qualifications"
+            ],
+            [
+              "2013",
+              "Companies Act, 2013, Chapter XXVII"
+            ],
+            [
+              "2015",
+              "*Madras Bar Association v. Union of India*: constitution upheld; some provisions on technical members and the selection committee struck down"
+            ],
+            [
+              "1 June 2016",
+              "**NCLT and NCLAT constituted**; Company Law Board dissolved"
+            ],
+            [
+              "1 December 2016",
+              "IBC corporate insolvency provisions in force; SICA repealed, BIFR and AAIFR dissolved"
+            ],
+            [
+              "15 December 2016",
+              "Winding-up and amalgamation matters transferred from High Courts"
+            ],
+            [
+              "26 May 2017",
+              "NCLAT becomes the appellate forum for Competition Commission orders, replacing the Competition Appellate Tribunal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "benches",
+      "title": "Benches (s.419)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "There shall be such number of Benches as the Central Government may notify."
+            },
+            {
+              "text": "The **Principal Bench** is at **New Delhi**, presided over by the **President**."
+            },
+            {
+              "text": "Powers are exercised by Benches of **two Members: one Judicial and one Technical**."
+            },
+            {
+              "text": "A **single Judicial Member** may sit for such classes of cases as the President specifies by general or special order."
+            },
+            {
+              "text": "The President may constitute **special Benches of three or more Members, the majority being Judicial Members**, for cases on rehabilitation, restructuring, revival or winding up."
+            },
+            {
+              "text": "If Members of a Bench **differ**, and there is no majority, the points of difference are referred to the President, who has them heard by one or more other Members; the case is decided by the majority of all who heard it."
+            },
+            {
+              "text": "Benches sit at New Delhi and in cities including Ahmedabad, Allahabad, Amaravati, Bengaluru, Chandigarh, Chennai, Cuttack, Guwahati, Hyderabad, Indore, Jaipur, Kochi, Kolkata and Mumbai. The NCLAT sits at New Delhi, with a Bench at Chennai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jurisdiction",
+      "title": "Jurisdiction and powers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Companies Act",
+              "Oppression and mismanagement (ss.241, 242); class actions (s.245); compromises and amalgamations (ss.230 to 232); reduction of capital (s.66); rectification of register (s.59); refusal of transfer (s.58); revival of struck-off companies (s.252); winding up; investigation (s.213); change of auditors for fraud (s.140(5))"
+            ],
+            [
+              "Insolvency and Bankruptcy Code",
+              "**Adjudicating Authority** for corporate persons: insolvency resolution and liquidation of companies and LLPs, and personal guarantors to corporate debtors (s.60)"
+            ],
+            [
+              "Limited Liability Partnership Act",
+              "Compromise, arrangement and winding up of LLPs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "424(1)",
+              "Not bound by the Code of Civil Procedure; **guided by the principles of natural justice**; power to regulate its own procedure"
+            ],
+            [
+              "424(2)",
+              "Powers of a **civil court** for summoning witnesses, discovery, evidence on affidavits, requisitioning records, issuing commissions, dismissing for default or deciding ex parte, and setting aside such orders"
+            ],
+            [
+              "424(3)",
+              "Orders enforced as a **decree of a court**"
+            ],
+            [
+              "425",
+              "Power to punish for **contempt**, as a High Court"
+            ],
+            [
+              "430",
+              "**No civil court** has jurisdiction over matters the Tribunal is empowered to determine; no injunction against action under the Act"
+            ],
+            [
+              "432",
+              "A party may appear in person or authorise a **chartered accountant, company secretary, cost accountant, legal practitioner** or any other person"
+            ],
+            [
+              "433",
+              "The **Limitation Act, 1963** applies"
+            ],
+            [
+              "434",
+              "Transfer of pending proceedings from the Company Law Board, BIFR and High Courts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "NCLT",
+            "NCLAT"
+          ],
+          "rows": [
+            [
+              "Section",
+              "408",
+              "410"
+            ],
+            [
+              "Head",
+              "President",
+              "Chairperson"
+            ],
+            [
+              "Members",
+              "As many as the Central Government deems necessary",
+              "Not exceeding eleven"
+            ],
+            [
+              "Role",
+              "Original jurisdiction",
+              "Appeals from the NCLT, NFRA, CCI and IBBI"
+            ],
+            [
+              "Appeal from",
+              "To the NCLAT within 45 days",
+              "To the Supreme Court within 60 days, on a question of law"
+            ],
+            [
+              "Head's maximum age",
+              "67",
+              "70"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Identify the forum: (a) a petition by minority shareholders alleging oppression; (b) an application by a bank to start insolvency resolution against a company; (c) an appeal against a penalty imposed by the Competition Commission; (d) a civil suit in a district court to restrain a merger scheme pending before the Tribunal; (e) an appeal against the NCLAT's order on a point of law.",
+          "steps": [
+            "(a) NCLT, under ss.241 and 242.",
+            "(b) NCLT, as Adjudicating Authority under the IBC.",
+            "(c) NCLAT, under s.410 read with the Competition Act.",
+            "(d) Not maintainable: s.430 bars civil court jurisdiction.",
+            "(e) Supreme Court, under s.423."
+          ],
+          "answer": "NCLT; NCLT; NCLAT; barred; Supreme Court."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "President",
+            "definition": "Head of the NCLT; a High Court judge of five years' standing."
+          },
+          "b": {
+            "term": "Chairperson",
+            "definition": "Head of the NCLAT; a Supreme Court judge or Chief Justice of a High Court."
+          },
+          "difference": "The titles are not interchangeable.",
+          "test": "'President' goes with the Tribunal; 'Chairperson' with the Appellate Tribunal.",
+          "common_error": "Calling the NCLT's head its Chairperson."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the number of NCLT members fixed by the Act?",
+              "a": "No. Section 408 leaves it to the Central Government. Only the NCLAT has a statutory ceiling of eleven members besides the Chairperson."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The NCLT is constituted by the Central Government under s.408."
+            },
+            {
+              "angle": "It consists of a President and Judicial and Technical Members."
+            },
+            {
+              "angle": "NCLT and NCLAT came into being on 1 June 2016."
+            },
+            {
+              "angle": "A Bench ordinarily has one Judicial and one Technical Member."
+            },
+            {
+              "angle": "The Principal Bench of the NCLT is at New Delhi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

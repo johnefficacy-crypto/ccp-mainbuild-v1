@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-appeal-to-the-supreme-court",
+  "title": "Appeal to the Supreme Court",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "edb4d0d6-9e7b-48f0-b6e2-959f5e3d0d27",
+    "microtopic_name": "Appeal to the Supreme Court"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 423, 430",
+    "Insolvency and Bankruptcy Code, 2016, s. 62",
+    "Competition Act, 2002, s. 53T",
+    "Constitution of India, Articles 136, 226 and 227"
+  ],
+  "one_line": "An order of the NCLAT can be appealed to the Supreme Court within 60 days of receipt, only on a question of law; 60 more days for sufficient cause.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who may appeal under s.423?",
+      "answer": "Any person aggrieved by any order of the Appellate Tribunal.",
+      "section_key": "rule"
+    },
+    {
+      "key": "days",
+      "prompt": "Within what time?",
+      "answer": "Sixty days from the date of receipt of the order of the Appellate Tribunal.",
+      "section_key": "rule"
+    },
+    {
+      "key": "ground",
+      "prompt": "On what ground?",
+      "answer": "On any question of law arising out of such order.",
+      "section_key": "rule"
+    },
+    {
+      "key": "extend",
+      "prompt": "What further period may the Supreme Court allow?",
+      "answer": "Not exceeding sixty days, if the appellant was prevented by sufficient cause.",
+      "section_key": "rule"
+    },
+    {
+      "key": "ibc",
+      "prompt": "What is the period for appeal to the Supreme Court under the IBC?",
+      "answer": "Forty-five days, extendable by not more than 15 days, on a question of law.",
+      "section_key": "others"
+    },
+    {
+      "key": "chain",
+      "prompt": "State the chain of appeals under the Companies Act.",
+      "answer": "NCLT to NCLAT within 45 days; NCLAT to the Supreme Court within 60 days.",
+      "section_key": "chain"
+    },
+    {
+      "key": "hc",
+      "prompt": "Does an appeal lie to the High Court?",
+      "answer": "No. The appeal goes directly to the Supreme Court.",
+      "section_key": "chain"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 423",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'**Any person aggrieved by any order of the Appellate Tribunal** may file an appeal to the **Supreme Court within sixty days from the date of receipt of the order** of the Appellate Tribunal to him **on any question of law arising out of such order**: Provided that the Supreme Court may, if it is satisfied that the appellant was **prevented by sufficient cause** from filing the appeal within the said period, allow it to be filed within a **further period not exceeding sixty days**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Forum",
+              "**Supreme Court**, directly; the High Court is bypassed"
+            ],
+            [
+              "Who",
+              "Any person aggrieved"
+            ],
+            [
+              "Period",
+              "**60 days** from the **date of receipt** of the NCLAT's order"
+            ],
+            [
+              "Extension",
+              "**Not exceeding 60 days**, for sufficient cause"
+            ],
+            [
+              "Ground",
+              "A **question of law** arising out of the order"
+            ],
+            [
+              "Nature",
+              "Statutory second appeal; findings of fact by the NCLAT are final"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chain",
+      "title": "The chain of remedies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Forum",
+            "Period",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Original",
+              "NCLT",
+              "—",
+              "Facts and law"
+            ],
+            [
+              "Rectification",
+              "NCLT: s.420(2)",
+              "2 years",
+              "Mistake apparent from the record"
+            ],
+            [
+              "First appeal",
+              "NCLAT: s.421",
+              "45 days + up to 45",
+              "Facts and law"
+            ],
+            [
+              "Second appeal",
+              "Supreme Court: s.423",
+              "60 days + up to 60",
+              "Question of law only"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Civil courts excluded: s.430",
+              "text": "No civil court has jurisdiction over any matter the Tribunal or Appellate Tribunal is empowered to determine, and no injunction shall be granted against action taken under the Act."
+            },
+            {
+              "label": "Why directly to the Supreme Court",
+              "text": "The Tribunals took over jurisdiction formerly exercised by High Courts, and the NCLAT is headed by a former Supreme Court judge or High Court Chief Justice; a further appeal to a High Court would defeat the aim of speed."
+            },
+            {
+              "label": "Writ jurisdiction",
+              "text": "The High Courts' powers under Articles 226 and 227 are part of the basic structure and survive (*L. Chandra Kumar*, 1997), but courts decline to exercise them where the statutory appeal is an effective remedy."
+            },
+            {
+              "label": "Article 136",
+              "text": "Special leave to appeal remains available at the Supreme Court's discretion, apart from s.423."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "What is a question of law",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Question of law",
+            "Question of fact"
+          ],
+          "rows": [
+            [
+              "Interpretation of a section, rule or the articles",
+              "Whether a meeting was actually held"
+            ],
+            [
+              "Whether the Tribunal had jurisdiction",
+              "Whether notice was received"
+            ],
+            [
+              "Whether a finding is based on no evidence or is perverse",
+              "Which witness or document is more credible"
+            ],
+            [
+              "Whether the correct legal test was applied to found facts",
+              "The fair value of shares on the evidence"
+            ],
+            [
+              "Whether principles of natural justice were breached",
+              "Whether funds were in fact diverted"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The NCLAT, on 5 March, upholds an NCLT order finding oppression and directing a buy-out at a valuation of ₹210 per share. The majority receives the order on 12 March. It wishes to argue (i) that the NCLAT misread s.242 on the power to order a buy-out, and (ii) that the value should be ₹160. It files on 30 June with an application explaining a 50-day delay. Advise.",
+          "steps": [
+            "Sixty days from receipt on 12 March end on 11 May.",
+            "A further period not exceeding 60 days runs to 10 July; filing on 30 June is within it, so the Supreme Court may admit the appeal if satisfied of sufficient cause.",
+            "Ground (i) is a question of law: maintainable under s.423.",
+            "Ground (ii) is a question of fact: not open, unless the valuation is shown to be perverse or based on a wrong principle."
+          ],
+          "answer": "The appeal can be entertained on ground (i) if the delay is explained; ground (ii) is not a question of law."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Parallel provisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Statute",
+            "From",
+            "Period",
+            "Extension",
+            "Ground"
+          ],
+          "rows": [
+            [
+              "Companies Act, s.423",
+              "NCLAT",
+              "**60 days** from receipt",
+              "Up to **60 days**",
+              "Question of law"
+            ],
+            [
+              "IBC, s.62",
+              "NCLAT",
+              "**45 days** from receipt",
+              "Up to **15 days**",
+              "Question of law"
+            ],
+            [
+              "Competition Act, s.53T",
+              "NCLAT",
+              "**60 days** from communication",
+              "On sufficient cause",
+              "Any order"
+            ],
+            [
+              "SEBI Act, s.15Z",
+              "Securities Appellate Tribunal",
+              "60 days from communication",
+              "Up to 60 days",
+              "Question of law"
+            ],
+            [
+              "Code of Civil Procedure, s.100",
+              "First appellate court, to the High Court",
+              "90 days",
+              "—",
+              "Substantial question of law"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Appeal to the NCLAT",
+            "definition": "First appeal; 45 days; on facts and law."
+          },
+          "b": {
+            "term": "Appeal to the Supreme Court",
+            "definition": "Second appeal; 60 days; on a question of law only."
+          },
+          "difference": "The period lengthens and the scope narrows.",
+          "test": "45 + 45 at the first stage; 60 + 60 at the second.",
+          "common_error": "Stating that the Supreme Court appeal lies within 45 days under the Companies Act."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Question of law",
+            "definition": "Required by s.423 of the Companies Act and s.62 of the IBC."
+          },
+          "b": {
+            "term": "Substantial question of law",
+            "definition": "Required for a second appeal under s.100 of the Code of Civil Procedure."
+          },
+          "difference": "Section 423 does not use the word 'substantial'.",
+          "test": "The threshold under s.423 is therefore somewhat lower.",
+          "common_error": "Importing 'substantial' into s.423."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the 60 days run from pronouncement or from receipt?",
+              "a": "Section 423 says 'from the date of receipt of the order of the Appellate Tribunal to him', so time runs from the date the appellant receives the order."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Appeal from the NCLAT lies to the Supreme Court: s.423."
+            },
+            {
+              "angle": "Period: 60 days from the date of receipt of the order."
+            },
+            {
+              "angle": "Only on a question of law arising out of the order."
+            },
+            {
+              "angle": "Further period for sufficient cause: not exceeding 60 days."
+            },
+            {
+              "angle": "Under the IBC, the corresponding period is 45 days plus 15."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

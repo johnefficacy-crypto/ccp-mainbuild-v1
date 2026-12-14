@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-s409-qualification-of-president-and-members",
+  "title": "s.409 qualification of president and members",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "ae25495d-0911-4ab0-b861-d78303b08aef",
+    "microtopic_name": "s.409 qualification of president and members"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 409, 411, 413",
+    "Companies (Amendment) Act, 2017",
+    "Madras Bar Association v. Union of India (Supreme Court, 2015)"
+  ],
+  "one_line": "The NCLT's President must be a High Court judge of five years' standing; Judicial Members come from bench or bar; Technical Members need fifteen years in specified services or professions.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "president",
+      "prompt": "Who is qualified to be President of the NCLT?",
+      "answer": "A person who is or has been a Judge of a High Court for five years.",
+      "section_key": "nclt"
+    },
+    {
+      "key": "judicial",
+      "prompt": "Who may be a Judicial Member of the NCLT?",
+      "answer": "A High Court judge, or a District Judge of at least five years, or an advocate of a court for at least ten years.",
+      "section_key": "nclt"
+    },
+    {
+      "key": "advocate",
+      "prompt": "How is an advocate's ten years computed?",
+      "answer": "Periods as a judicial officer or member of a tribunal, or in a post requiring special knowledge of law after becoming an advocate, are included.",
+      "section_key": "nclt"
+    },
+    {
+      "key": "tech",
+      "prompt": "For how many years must professionals have practised to be Technical Members?",
+      "answer": "At least fifteen years, as a chartered accountant, cost accountant or company secretary.",
+      "section_key": "nclt"
+    },
+    {
+      "key": "service",
+      "prompt": "Which service officers qualify as Technical Members?",
+      "answer": "Members of the Indian Corporate Law Service or Indian Legal Service for fifteen years, holding the rank of Secretary or Additional Secretary.",
+      "section_key": "nclt"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who is qualified to be Chairperson of the NCLAT?",
+      "answer": "A person who is or has been a Judge of the Supreme Court or the Chief Justice of a High Court.",
+      "section_key": "nclat"
+    },
+    {
+      "key": "nclattech",
+      "prompt": "What experience does a Technical Member of the NCLAT need?",
+      "answer": "Not less than twenty-five years in specified fields, with proven ability, integrity and standing.",
+      "section_key": "nclat"
+    }
+  ],
+  "sections": [
+    {
+      "key": "nclt",
+      "title": "NCLT (s.409)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Qualification"
+          ],
+          "rows": [
+            [
+              "**President**: s.409(1)",
+              "A person who **is or has been a Judge of a High Court for five years**"
+            ],
+            [
+              "**Judicial Member**: s.409(2)",
+              "(a) Is or has been a **Judge of a High Court**; or (b) is or has been a **District Judge for at least five years**; or (c) has, **for at least ten years, been an advocate of a court**"
+            ],
+            [
+              "Explanation",
+              "In computing the period as an advocate, any period during which the person has held **judicial office** or the office of a **member of a tribunal**, or any post under the Union or a State **requiring special knowledge of law**, after he became an advocate, is included"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Technical Member: s.409(3)",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "For at least **fifteen years** a member of the **Indian Corporate Law Service or Indian Legal Service**, and holding the rank of **Secretary or Additional Secretary** to the Government of India (as substituted in 2017; earlier, three years in the pay scale of Joint Secretary sufficed)"
+            ],
+            [
+              "(b)",
+              "Is, or has been, in practice as a **chartered accountant** for at least **fifteen years**"
+            ],
+            [
+              "(c)",
+              "Is, or has been, in practice as a **cost accountant** for at least **fifteen years**"
+            ],
+            [
+              "(d)",
+              "Is, or has been, in practice as a **company secretary** for at least **fifteen years**"
+            ],
+            [
+              "(e)",
+              "A person of **proven ability, integrity and standing** having special knowledge and **professional experience of not less than fifteen years** in industrial finance, industrial management, industrial reconstruction, investment and accountancy (as substituted in 2017)"
+            ],
+            [
+              "(f)",
+              "Is, or has been, for at least **five years**, a **presiding officer of a Labour Court, Tribunal or National Tribunal** constituted under the Industrial Disputes Act, 1947"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nclat",
+      "title": "NCLAT (s.411)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Qualification"
+          ],
+          "rows": [
+            [
+              "**Chairperson**: s.411(1)",
+              "A person who **is or has been a Judge of the Supreme Court or the Chief Justice of a High Court**"
+            ],
+            [
+              "**Judicial Member**: s.411(2)",
+              "Is or has been a **Judge of a High Court**, or is a **Judicial Member of the Tribunal for five years**"
+            ],
+            [
+              "**Technical Member**: s.411(3)",
+              "A person of **proven ability, integrity and standing** having special knowledge and **professional experience of not less than twenty-five years** in industrial finance, industrial management, industrial reconstruction, investment and accountancy (as substituted in 2017)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Term (s.413)",
+            "Upper age"
+          ],
+          "rows": [
+            [
+              "President, NCLT",
+              "Five years; eligible for reappointment for another five",
+              "**67**"
+            ],
+            [
+              "Member, NCLT",
+              "Five years; eligible for reappointment for another five",
+              "**65**"
+            ],
+            [
+              "Chairperson, NCLAT",
+              "Five years; eligible for reappointment for another five",
+              "**70**"
+            ],
+            [
+              "Member, NCLAT",
+              "Five years; eligible for reappointment for another five",
+              "**67**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A person who has **not completed fifty years of age** is not eligible for appointment as a Member (s.413(2), proviso). A Member may retain his **lien** with his parent cadre, Ministry or Department for a period **not exceeding one year**."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the section",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess eligibility under s.409: (a) Justice P, who served as a High Court judge for four years, for President; (b) Mr Q, a District Judge for six years, for Judicial Member; (c) Ms R, an advocate for seven years who then served three years as a member of a tax tribunal, for Judicial Member; (d) Mr S, a chartered accountant in practice for twelve years, for Technical Member; (e) Ms T, an Indian Corporate Law Service officer of twenty years, now Joint Secretary, for Technical Member; (f) Mr U, a company secretary in practice for sixteen years, aged 48.",
+          "steps": [
+            "(a) Not eligible: five years as High Court judge needed.",
+            "(b) Eligible: District Judge for at least five years.",
+            "(c) Eligible: seven years plus three years as tribunal member after becoming an advocate count towards ten.",
+            "(d) Not eligible: fifteen years needed.",
+            "(e) Not eligible after the 2017 amendment: rank of Secretary or Additional Secretary required.",
+            "(f) Qualified by practice, but below fifty years: not eligible for appointment yet."
+          ],
+          "answer": "Eligible: (b) and (c). Not eligible: (a), (d), (e), and (f) until fifty."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "NCLT",
+            "NCLAT"
+          ],
+          "rows": [
+            [
+              "Head",
+              "High Court judge for five years",
+              "Supreme Court judge or Chief Justice of a High Court"
+            ],
+            [
+              "Judicial Member",
+              "High Court judge; District Judge five years; advocate ten years",
+              "High Court judge; NCLT Judicial Member five years"
+            ],
+            [
+              "Technical Member's experience",
+              "Fifteen years",
+              "Twenty-five years"
+            ],
+            [
+              "Professionals named",
+              "Chartered accountant, cost accountant, company secretary",
+              "None named; general fields of expertise"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Judicial Member",
+            "definition": "Drawn from judges and advocates; brings legal adjudication."
+          },
+          "b": {
+            "term": "Technical Member",
+            "definition": "Drawn from civil servants, professionals and experts; brings domain knowledge."
+          },
+          "difference": "Each Bench pairs one of each.",
+          "test": "Special Benches need a majority of Judicial Members.",
+          "common_error": "Saying a chartered accountant can be a Judicial Member."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifteen years",
+            "definition": "Experience for a Technical Member of the NCLT."
+          },
+          "b": {
+            "term": "Twenty-five years",
+            "definition": "Experience for a Technical Member of the NCLAT."
+          },
+          "difference": "The appellate body asks for ten years more.",
+          "test": "District Judge: five years; advocate: ten years.",
+          "common_error": "Giving ten years for a chartered accountant."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the 2017 changes",
+              "text": "In *Madras Bar Association v. Union of India* (2015) the Supreme Court held that technical members must be of the rank of Secretary or Additional Secretary and struck down wider expertise clauses; Parliament amended ss.409, 411 and 412 accordingly."
+            },
+            {
+              "label": "Tribunals Reforms Act, 2021",
+              "text": "Lays down common rules on appointment, a four-year tenure and age limits for many tribunals, including these two; its provisions have been contested before the Supreme Court. For questions framed on the Companies Act, the figures in ss.409 to 413 are the ones asked."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a sitting High Court judge be President?",
+              "a": "Yes: 'is or has been'. In practice retired judges are appointed, since the office is full-time and the age limit of 67 is above the High Court retirement age of 62."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "President of the NCLT: is or has been a High Court judge for five years."
+            },
+            {
+              "angle": "Judicial Member: District Judge for five years or advocate for ten years."
+            },
+            {
+              "angle": "Technical Member: chartered accountant, cost accountant or company secretary in practice for fifteen years."
+            },
+            {
+              "angle": "Chairperson of the NCLAT: Supreme Court judge or Chief Justice of a High Court."
+            },
+            {
+              "angle": "Minimum age for appointment as Member: fifty years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

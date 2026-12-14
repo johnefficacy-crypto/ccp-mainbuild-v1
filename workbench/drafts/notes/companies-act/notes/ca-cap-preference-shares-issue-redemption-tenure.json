@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-preference-shares-issue-redemption-tenure",
+  "title": "Preference shares: issue, redemption and maximum tenure",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "7df7e466-6207-4f14-a7e1-69914aa5cc11",
+    "microtopic_name": "Preference shares — issue, redemption and maximum tenure"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 55, 43, 47; Schedule VI",
+    "Companies (Share Capital and Debentures) Rules, 2014, rules 9 and 10"
+  ],
+  "one_line": "Section 55 bars irredeemable preference shares; they must be redeemed within 20 years, or 30 for infrastructure projects, out of profits or a fresh issue of shares.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bar",
+      "prompt": "Can a company issue irredeemable preference shares?",
+      "answer": "No: s.55(1).",
+      "section_key": "issue"
+    },
+    {
+      "key": "twenty",
+      "prompt": "What is the maximum redemption period?",
+      "answer": "Twenty years from the date of issue.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "thirty",
+      "prompt": "What is the exception for infrastructure projects?",
+      "answer": "Up to 30 years, with at least 10% redeemed each year from the 21st year, proportionately, at the holders' option.",
+      "section_key": "tenure"
+    },
+    {
+      "key": "sources",
+      "prompt": "Out of what may preference shares be redeemed?",
+      "answer": "Profits available for dividend, or proceeds of a fresh issue of shares made for the redemption.",
+      "section_key": "redeem"
+    },
+    {
+      "key": "crr",
+      "prompt": "When is a capital redemption reserve created?",
+      "answer": "When redemption is out of profits: a sum equal to the nominal amount redeemed is transferred.",
+      "section_key": "redeem"
+    },
+    {
+      "key": "paid",
+      "prompt": "Must the shares be fully paid before redemption?",
+      "answer": "Yes.",
+      "section_key": "redeem"
+    },
+    {
+      "key": "unable",
+      "prompt": "What if the company cannot redeem or pay dividend?",
+      "answer": "With consent of holders of three-fourths in value and the Tribunal's approval, it may issue further redeemable preference shares for the amount due.",
+      "section_key": "default"
+    }
+  ],
+  "sections": [
+    {
+      "key": "issue",
+      "title": "Issue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "55(1)",
+              "No company limited by shares shall issue any preference shares which are **irredeemable**"
+            ],
+            [
+              "55(2)",
+              "A company limited by shares may, **if so authorised by its articles**, issue preference shares liable to be redeemed within **twenty years** from the date of issue, subject to prescribed conditions"
+            ],
+            [
+              "Rule 9",
+              "Issue authorised by a **special resolution** in general meeting; **no subsisting default** in redemption of preference shares or payment of dividend on them; the resolution states priority, participation in surplus, cumulative or not, convertibility, voting rights and redemption terms"
+            ],
+            [
+              "Register",
+              "Particulars entered in the register of members"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tenure",
+      "title": "Maximum tenure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Maximum period",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "General",
+              "**20 years** from the date of issue",
+              "—"
+            ],
+            [
+              "Infrastructure projects (as specified in Schedule VI)",
+              "Exceeding 20 years but **not exceeding 30 years**",
+              "Redemption of a **minimum 10% of such preference shares per year from the twenty-first year onwards or earlier**, on a **proportionate basis**, **at the option of the preference shareholders**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Schedule VI lists infrastructure projects and facilities: transportation (roads, railways, ports, airports), agriculture and irrigation, water management, telecommunication, industrial and commercial infrastructure, power, oil and gas, housing and others."
+        }
+      ]
+    },
+    {
+      "key": "redeem",
+      "title": "Redemption (s.55(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "(a) Sources",
+              "Only out of **profits which would otherwise be available for dividend**, or out of the **proceeds of a fresh issue of shares** made for the purpose of the redemption"
+            ],
+            [
+              "(b) Fully paid",
+              "No shares shall be redeemed unless **fully paid**"
+            ],
+            [
+              "(c) Capital redemption reserve",
+              "Where redeemed out of profits, a sum **equal to the nominal amount** of the shares redeemed is transferred out of such profits to the **Capital Redemption Reserve Account**; reduction-of-capital provisions apply to it as if it were paid-up capital"
+            ],
+            [
+              "(d) Premium on redemption",
+              "Prescribed (Ind AS) companies: out of **profits only**, before redemption. Other companies: out of **profits or the securities premium account**"
+            ],
+            [
+              "Use of the reserve: s.55(4)",
+              "Only for paying up unissued shares to be issued as **fully paid bonus shares**"
+            ],
+            [
+              "Effect on capital",
+              "Redemption is **not a reduction** of authorised share capital; issue of further redeemable preference shares in lieu is not an increase or reduction"
+            ],
+            [
+              "Notice",
+              "To the Registrar under s.64 within **30 days** of redemption"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Capital redemption reserve",
+          "latex": "\\text{CRR} = \\text{Nominal value redeemed} - \\text{Nominal value of fresh issue}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company (not Ind AS) is to redeem 2,00,000 preference shares of ₹100 at a premium of 5%. It issues 1,20,000 equity shares of ₹100 at par for the purpose. It has a profit and loss balance of ₹1.5 crore and securities premium of ₹20 lakh. Show the capital redemption reserve and how the premium is met.",
+          "steps": [
+            "Nominal value redeemed = 2,00,000 × 100 = ₹2,00,00,000.",
+            "Proceeds of fresh issue (nominal) = 1,20,000 × 100 = ₹1,20,00,000.",
+            "Redeemed out of profits = 2,00,00,000 − 1,20,00,000 = ₹80,00,000: transfer this to capital redemption reserve from profit and loss.",
+            "Premium on redemption = 5% × 2,00,00,000 = ₹10,00,000: met from securities premium (or profits).",
+            "Profit and loss balance after transfer = 1,50,00,000 − 80,00,000 = ₹70,00,000; securities premium left ₹10,00,000."
+          ],
+          "answer": "Capital redemption reserve ₹80 lakh; premium of ₹10 lakh from securities premium. Capital is preserved: ₹1.2 crore new shares plus ₹80 lakh reserve replace ₹2 crore redeemed."
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Inability to redeem (s.55(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a company is **not in a position to redeem** any preference shares or to **pay dividend** on them in accordance with the terms of issue ('unredeemed preference shares'), it may, with the **consent of the holders of three-fourths in value** of such preference shares and with the **approval of the Tribunal** on a petition, **issue further redeemable preference shares** equal to the amount due, including the dividend. On such issue the unredeemed shares are **deemed to have been redeemed**. The Tribunal shall, while approving, order **redemption forthwith** of shares held by holders who have **not consented**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Voting on unpaid dividend",
+              "If dividend is unpaid for two years or more, preference shareholders vote on all resolutions (s.47)"
+            ],
+            [
+              "Dividend",
+              "Fixed rate, payable only out of profits; cumulative arrears are a contingent liability until declared"
+            ],
+            [
+              "Not a debt",
+              "A preference shareholder cannot sue for redemption money as a creditor if the s.55 sources are absent"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Redemption of preference shares",
+            "definition": "Return of preference capital under s.55, from profits or a fresh issue."
+          },
+          "b": {
+            "term": "Buy-back of shares",
+            "definition": "Purchase of own shares under s.68, from free reserves, securities premium or proceeds of another kind of issue."
+          },
+          "difference": "Redemption is by terms of issue; buy-back is a voluntary offer.",
+          "test": "Both create a capital redemption reserve when funded from profits.",
+          "common_error": "Saying redemption needs the Tribunal's confirmation as a reduction of capital."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Capital redemption reserve",
+            "definition": "Created from profits on redemption; only for fully paid bonus shares."
+          },
+          "b": {
+            "term": "Debenture redemption reserve",
+            "definition": "Created from profits available for dividend, for redemption of debentures."
+          },
+          "difference": "One preserves share capital; the other protects debenture-holders.",
+          "test": "Fresh-issue proceeds reduce the first, not the second.",
+          "common_error": "Using capital redemption reserve to pay the redemption premium."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can preference shares be redeemed out of the proceeds of a fresh issue of debentures?",
+              "a": "No. The section allows only profits available for dividend or the proceeds of a fresh issue of shares. Borrowed money would replace capital with debt and weaken creditors' protection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Irredeemable preference shares cannot be issued."
+            },
+            {
+              "angle": "Maximum redemption period: 20 years; 30 years for infrastructure projects."
+            },
+            {
+              "angle": "Redemption only out of profits available for dividend or proceeds of a fresh issue."
+            },
+            {
+              "angle": "Capital redemption reserve is used only for fully paid bonus shares."
+            },
+            {
+              "angle": "Only fully paid preference shares can be redeemed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
