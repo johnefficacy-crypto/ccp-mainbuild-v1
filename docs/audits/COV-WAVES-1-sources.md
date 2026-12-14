@@ -61,7 +61,7 @@ Status values:
 |---|---|---|---|---|---|
 | 1 | RRB NTPC | — | — | — | BLOCKED-SOURCE |
 | 2 | RRB Group D | — | — | — | BLOCKED-SOURCE |
-| 3 | SBI PO | — | mains ✓; prelims BLOCKED (section marks absent; official handout not reachable, FIX1 F5) | — | BLOCKED-SOURCE (syllabus) |
+| 3 | SBI PO | — | mains ✓; prelims ✓ (D9: 1 mark per question, 40/30/30) | — | BLOCKED-SOURCE (syllabus) |
 | 4 | IBPS Clerk | — | prelims ✓ mains ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 5 | IBPS PO | — | prelims ✓ mains ✓ | — | BLOCKED-SOURCE (syllabus) |
 | 6 | IBPS RRB Officer Scale I + OA | — | 4 ✓ | — | BLOCKED-SOURCE (syllabus) |
@@ -89,7 +89,7 @@ Banking (3–8): each notice defers its syllabus to an Information Handout or an
 | RRB NTPC | RRB CEN NTPC (Graduate) and CEN NTPC (Under Graduate) detailed notices, latest year (rrbcdg.gov.in / RRB regional sites) | syllabus, pack, cycle (`rrb-ntpc` has no cycle) |
 | RRB Group D | RRB CEN Level-1 (Group D) detailed notice, latest year | syllabus, pack for the 2025 cycle |
 | RRB JE / ALP | RRB CEN JE and CEN ALP detailed notices, 2026 | syllabus, pack; see the registry gap below |
-| SBI PO | SBI PO 2026 (CRPD/PO/2026-27/09) Information Handout for the Preliminary and Main Examination | syllabus; Prelims per-section marks |
+| SBI PO | SBI PO 2026 (CRPD/PO/2026-27/09) Information Handout for the Preliminary and Main Examination | syllabus (Prelims per-section marks settled by D9; the handout would confirm them) |
 | IBPS PO / Clerk / RRB | IBPS Information Handouts for CRP PO/MT-XVI, CRP CSA-XVI and CRP RRBs-XV | syllabus |
 | SBI Clerk | SBI Junior Associates 2026 (CRPD/CR/2026-27/17) Information Handout | syllabus |
 | RBI Assistant | RBI Assistant 2025 Information Handout | syllabus |
@@ -156,6 +156,7 @@ Worked in the brief's order and under the F3 rule. RBI Grade B, RRB and the stat
 | D6 | Loose mappings accepted: CDS statistics → statistics topics; CTET arithmetic → Number System; current-events lines left to the current-affairs module | coverage lists unchanged |
 | D7 | UGC NET pack held until `teaching-research-aptitude` exists (needs the UGC Paper-I syllabus PDF) | PATTERN-DATA-5: pack moved to `workbench/pattern/held/` |
 | D8 | The combined RRB JE/ALP slug and the duplicate state-PSC slugs go to an investigation, **INV-REG-DUP-01**, before any state or RRB work | recorded here; INV-REG-DUP-01 is a separate ticket. No state or RRB work proceeds until it closes |
+| D9 | SBI PO 2026 prelims section marks: 1 mark per question (English 40, Quantitative Aptitude 30, Reasoning Ability 30). The notice (p.7) gives the counts and "Total Maximum Marks 100" but no marks per section | PATTERN-DATA-5: `sbi-po/2026-prelims.json` written; each marks entry quotes its section row |
 
 Pattern details that follow from D4/D5:
 
