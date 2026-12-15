@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-international-maritime-and-polar-governance",
+  "title": "International maritime and polar governance: UNCLOS zones, seabed, the Antarctic Treaty and the Arctic Council",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "e336caf3-60a3-41b4-b9fc-bb480e2ff2cc",
+    "microtopic_name": "International maritime and polar governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Convention on the Law of the Sea (1982)",
+    "Antarctic Treaty (1959) and Protocol on Environmental Protection (Madrid, 1991)",
+    "Ministry of Earth Sciences, India's Arctic Policy (2022); Indian Antarctic Act, 2022",
+    "Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976"
+  ],
+  "one_line": "UNCLOS (1982) gives a coastal State a 12-nautical-mile territorial sea, 24-mile contiguous zone and 200-mile exclusive economic zone; the 1959 Antarctic Treaty governs Antarctica.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "zones",
+      "prompt": "State the breadths of the territorial sea, contiguous zone and EEZ.",
+      "answer": "12, 24 and 200 nautical miles from the baseline.",
+      "section_key": "zones"
+    },
+    {
+      "key": "isa",
+      "prompt": "Where is the International Seabed Authority, and what does it govern?",
+      "answer": "Kingston, Jamaica; mineral resources of 'the Area', the seabed beyond national jurisdiction.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "itlos",
+      "prompt": "Where does the International Tribunal for the Law of the Sea sit?",
+      "answer": "Hamburg, Germany.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "at",
+      "prompt": "When was the Antarctic Treaty signed, and what area does it cover?",
+      "answer": "1 December 1959, in force 1961; the area south of 60° South latitude.",
+      "section_key": "antarctic"
+    },
+    {
+      "key": "stations",
+      "prompt": "Name India's Antarctic stations in operation.",
+      "answer": "Maitri (1989, Schirmacher Oasis) and Bharati (2012, Larsemann Hills); Dakshin Gangotri (1983) is decommissioned.",
+      "section_key": "antarctic"
+    },
+    {
+      "key": "arctic",
+      "prompt": "Who are the eight members of the Arctic Council?",
+      "answer": "Canada, Denmark, Finland, Iceland, Norway, Russia, Sweden and the United States; India has been an observer since 2013.",
+      "section_key": "arctic"
+    },
+    {
+      "key": "himadri",
+      "prompt": "Where is India's Arctic research station?",
+      "answer": "Himadri (2008), at Ny-Ålesund, Svalbard, Norway.",
+      "section_key": "arctic"
+    }
+  ],
+  "sections": [
+    {
+      "key": "zones",
+      "title": "Maritime zones under UNCLOS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "UNCLOS was adopted at Montego Bay in 1982 and entered into force on 16 November 1994; India ratified it in 1995. The United States has not ratified it. One nautical mile is 1.852 km."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Zone",
+            "Limit from baseline",
+            "Coastal State's rights"
+          ],
+          "rows": [
+            [
+              "Internal waters",
+              "Landward of the baseline",
+              "Full sovereignty"
+            ],
+            [
+              "Territorial sea",
+              "12 nm",
+              "Sovereignty, subject to innocent passage of foreign ships"
+            ],
+            [
+              "Contiguous zone",
+              "24 nm",
+              "Enforcement of customs, fiscal, immigration and sanitary laws"
+            ],
+            [
+              "Exclusive economic zone",
+              "200 nm",
+              "Sovereign rights over living and non-living resources; others keep freedom of navigation and overflight"
+            ],
+            [
+              "Continental shelf",
+              "200 nm, extendable to 350 nm",
+              "Seabed and subsoil resources; extension claims go to the Commission on the Limits of the Continental Shelf"
+            ],
+            [
+              "High seas",
+              "Beyond the EEZ",
+              "Open to all States"
+            ],
+            [
+              "The Area",
+              "Seabed beyond national jurisdiction",
+              "'Common heritage of mankind'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Innocent passage** applies in the territorial sea; **transit passage**, which cannot be suspended, applies in straits used for international navigation."
+            },
+            {
+              "text": "An island generates all zones; a rock that cannot sustain habitation gets only a territorial sea; a low-tide elevation gets none."
+            },
+            {
+              "text": "Landlocked States have a right of access to the sea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Institutions and newer rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or instrument",
+            "Seat or year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "International Seabed Authority",
+              "Kingston",
+              "Licenses exploration for polymetallic nodules, sulphides and cobalt crusts"
+            ],
+            [
+              "ITLOS",
+              "Hamburg",
+              "Judicial body; 21 judges"
+            ],
+            [
+              "Commission on the Limits of the Continental Shelf",
+              "New York",
+              "Reviews extended shelf claims"
+            ],
+            [
+              "International Maritime Organization",
+              "London",
+              "Shipping safety and pollution: SOLAS (1974), MARPOL (1973/78), STCW; 2023 strategy seeks net-zero shipping emissions by or around 2050"
+            ],
+            [
+              "BBNJ Agreement",
+              "2023",
+              "Marine protected areas, environmental impact assessment and sharing of marine genetic resources on the high seas"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India was the first 'pioneer investor' (1987) and holds ISA exploration contracts for polymetallic nodules in the Central Indian Ocean Basin and for sulphides on the Indian Ocean ridges."
+            },
+            {
+              "text": "India's **Maritime Anti-Piracy Act, 2022** gives effect to UNCLOS provisions on piracy on the high seas."
+            },
+            {
+              "text": "**SAGAR** (Security and Growth for All in the Region, 2015) was broadened to **MAHASAGAR**, announced in Mauritius in March 2025. The Information Fusion Centre-Indian Ocean Region is at Gurugram (2018)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isa-code",
+              "claim": "Deep-sea mining code",
+              "value": "Not adopted; ISA's 2026 session ended without exploitation regulations and no commercial mining is approved",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Seabed Authority"
+            },
+            {
+              "key": "imo-nzf",
+              "claim": "IMO Net-Zero Framework",
+              "value": "Adoption vote postponed in October 2025; not adopted in 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Maritime Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "antarctic",
+      "title": "Antarctica",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Antarctic Treaty",
+              "1959",
+              "12 original signatories; peaceful use only; freedom of science; territorial claims frozen (Article IV); no nuclear explosions or waste"
+            ],
+            [
+              "CCAMLR",
+              "1980",
+              "Conservation of marine living resources, including krill"
+            ],
+            [
+              "Madrid Protocol",
+              "1991; in force 1998",
+              "Antarctica a 'natural reserve'; mining prohibited"
+            ],
+            [
+              "Indian Antarctic Act",
+              "2022",
+              "Permits for Indian expeditions; applies Indian law at Indian stations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India acceded to the Treaty in **1983** and became a consultative (voting) party the same year; the first Indian expedition sailed in 1981."
+            },
+            {
+              "text": "Seven States maintain territorial claims: Argentina, Australia, Chile, France, New Zealand, Norway and the United Kingdom."
+            },
+            {
+              "text": "The National Centre for Polar and Ocean Research, Goa, runs India's polar programme."
+            },
+            {
+              "text": "India hosted the 46th Antarctic Treaty Consultative Meeting at Kochi in May 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "arctic",
+      "title": "The Arctic",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "There is no Arctic treaty comparable to the Antarctic one: the Arctic is an ocean bordered by States, so UNCLOS and national jurisdiction apply."
+            },
+            {
+              "text": "The **Arctic Council** was set up by the Ottawa Declaration of 1996; it does not deal with military security. Six indigenous peoples' organisations are permanent participants."
+            },
+            {
+              "text": "Observers admitted in 2013 include India, China, Japan, South Korea, Singapore and Italy."
+            },
+            {
+              "text": "The **Svalbard Treaty** (1920) recognises Norwegian sovereignty and gives parties equal access for commercial activity; India is a party."
+            },
+            {
+              "text": "India's stations and instruments: Himadri (2008); IndARC, an underwater observatory in Kongsfjorden (2014); the Himalayan station Himansh (2016) studies the 'Third Pole'."
+            },
+            {
+              "text": "India's **Arctic Policy** (March 2022) has six pillars: science, climate and environment, economic development, connectivity, governance, and capacity building."
+            },
+            {
+              "text": "Melting ice is opening the Northern Sea Route along Russia's coast."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "arctic-chair",
+              "claim": "Arctic Council chair",
+              "value": "Kingdom of Denmark, 2025–27, after Norway",
+              "as_of": "2025-05-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Arctic Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Foreign ships enjoy freedom of navigation in a coastal State's EEZ. (2) The Antarctic Treaty permits mining under licence. (3) India is a member of the Arctic Council. How many are correct?",
+          "steps": [
+            "Statement 1: the EEZ gives resource rights only; navigation and overflight remain free. Correct.",
+            "Statement 2: the Madrid Protocol prohibits mineral resource activity. Wrong.",
+            "Statement 3: India is an observer, not a member. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Territorial sea",
+            "definition": "12 nautical miles; full sovereignty over water, seabed and airspace, with innocent passage."
+          },
+          "b": {
+            "term": "Exclusive economic zone",
+            "definition": "200 nautical miles; sovereign rights over resources only; not sovereign territory."
+          },
+          "difference": "Sovereignty versus resource rights.",
+          "test": "Foreign warships may sail through an EEZ freely; in the territorial sea only innocent passage is allowed.",
+          "common_error": "Describing the EEZ as national territory."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on UNCLOS zones; breadths are swapped (12 and 24) or sovereignty is claimed over the EEZ."
+            },
+            {
+              "angle": "Pair-matching of body and seat: ISA-Kingston, ITLOS-Hamburg, IMO-London; the trap puts the ISA in Hamburg."
+            },
+            {
+              "angle": "Map question: India's polar stations: Maitri and Bharati (Antarctica), Himadri (Svalbard); the trap places Himadri in Antarctica."
+            },
+            {
+              "angle": "Statement on the Arctic Council: India's status (observer) and the member list (eight Arctic States; China is not one)."
+            },
+            {
+              "angle": "Assertion-reason: Antarctica has no mining (A) because the Madrid Protocol designates it a natural reserve (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

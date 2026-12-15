@@ -1,0 +1,429 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-regional-groupings-and-economic-blocs",
+  "title": "Regional groupings and economic blocs: SAARC, BIMSTEC, ASEAN, EU, SCO and trade pacts",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "1af4be87-f327-4d7e-831d-98b4571d5858",
+    "microtopic_name": "Regional groupings and economic blocs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, annual report and briefs (briefs on regional organisations)",
+    "Charters and official websites of SAARC, BIMSTEC, ASEAN, SCO and the African Union",
+    "Department of Commerce, trade agreements",
+    "WTO, Regional Trade Agreements database"
+  ],
+  "one_line": "Regional groupings are asked by members, headquarters and whether India belongs: India is in SAARC, BIMSTEC, SCO and IORA; it is not in ASEAN, APEC, RCEP or CPTPP.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "saarc",
+      "prompt": "When was SAARC founded, and where is its secretariat?",
+      "answer": "8 December 1985 at Dhaka; secretariat at Kathmandu; eight members.",
+      "section_key": "southasia"
+    },
+    {
+      "key": "bimstec",
+      "prompt": "Who are the members of BIMSTEC?",
+      "answer": "Bangladesh, Bhutan, India, Nepal, Sri Lanka, Myanmar and Thailand; secretariat at Dhaka.",
+      "section_key": "southasia"
+    },
+    {
+      "key": "asean",
+      "prompt": "When was ASEAN formed, and where is its secretariat?",
+      "answer": "8 August 1967, by the Bangkok Declaration; Jakarta.",
+      "section_key": "asia"
+    },
+    {
+      "key": "rcep",
+      "prompt": "Is India a member of RCEP?",
+      "answer": "No. India withdrew from the negotiations in November 2019; the pact took effect on 1 January 2022 with 15 members.",
+      "section_key": "trade"
+    },
+    {
+      "key": "sco",
+      "prompt": "Where are the SCO secretariat and its anti-terror structure?",
+      "answer": "Secretariat in Beijing; Regional Anti-Terrorist Structure in Tashkent.",
+      "section_key": "asia"
+    },
+    {
+      "key": "eu",
+      "prompt": "Which treaty created the European Union?",
+      "answer": "The Maastricht Treaty, in force 1 November 1993; the EU has 27 members after the United Kingdom left in 2020.",
+      "section_key": "world"
+    },
+    {
+      "key": "stages",
+      "prompt": "Order the stages of economic integration.",
+      "answer": "Preferential trade area, free trade area, customs union, common market, economic union.",
+      "section_key": "trade"
+    }
+  ],
+  "sections": [
+    {
+      "key": "southasia",
+      "title": "India's neighbourhood groupings",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Founded",
+            "Secretariat",
+            "Members and notes"
+          ],
+          "rows": [
+            [
+              "SAARC",
+              "1985",
+              "Kathmandu",
+              "India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan (2007); SAFTA in force 2006; last summit Kathmandu, 2014"
+            ],
+            [
+              "BIMSTEC",
+              "1997 (Bangkok Declaration)",
+              "Dhaka",
+              "Five South Asian and two South-East Asian States; charter in force 2024; sixth summit Bangkok, April 2025"
+            ],
+            [
+              "IORA",
+              "1997",
+              "Ebène, Mauritius",
+              "23 Indian Ocean rim States"
+            ],
+            [
+              "Mekong-Ganga Cooperation",
+              "2000",
+              "—",
+              "India, Cambodia, Laos, Myanmar, Thailand, Vietnam"
+            ],
+            [
+              "BBIN",
+              "—",
+              "—",
+              "Bangladesh, Bhutan, India, Nepal; motor vehicles agreement 2015"
+            ],
+            [
+              "Colombo Security Conclave",
+              "2020 (revived)",
+              "Colombo",
+              "India, Sri Lanka, Maldives, Mauritius, Bangladesh; maritime security"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pakistan is in SAARC but not in BIMSTEC; Myanmar and Thailand are in BIMSTEC but not in SAARC. Afghanistan and the Maldives are in SAARC only."
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Asia and Eurasia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Founded",
+            "Seat",
+            "Members and notes"
+          ],
+          "rows": [
+            [
+              "ASEAN",
+              "1967",
+              "Jakarta",
+              "Founders Indonesia, Malaysia, Philippines, Singapore, Thailand; later Brunei, Vietnam, Laos, Myanmar, Cambodia; Timor-Leste admitted October 2025 as the eleventh"
+            ],
+            [
+              "East Asia Summit",
+              "2005",
+              "—",
+              "ASEAN plus eight, including India, the United States and Russia"
+            ],
+            [
+              "SCO",
+              "2001 (from the 'Shanghai Five', 1996)",
+              "Beijing",
+              "China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India and Pakistan (2017), Iran (2023), Belarus (2024)"
+            ],
+            [
+              "Gulf Cooperation Council",
+              "1981",
+              "Riyadh",
+              "Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman"
+            ],
+            [
+              "Eurasian Economic Union",
+              "2015",
+              "Moscow",
+              "Russia, Belarus, Kazakhstan, Armenia, Kyrgyzstan"
+            ],
+            [
+              "APEC",
+              "1989",
+              "Singapore",
+              "21 Pacific-rim 'economies'; India is not a member"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India became an ASEAN sectoral dialogue partner in 1992, a summit-level partner in 2002 and a comprehensive strategic partner in 2022; the ASEAN-India trade in goods agreement took effect in 2010."
+            },
+            {
+              "text": "Turkmenistan is the only Central Asian republic outside the SCO."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Other regions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Founded",
+            "Seat",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "European Union",
+              "1993",
+              "Brussels",
+              "27 members; euro area smaller than the Union; Schengen area includes some non-EU States"
+            ],
+            [
+              "African Union",
+              "2002 (successor to the OAU, 1963)",
+              "Addis Ababa",
+              "55 members; African Continental Free Trade Area trading since 2021; G20 member since 2023"
+            ],
+            [
+              "Arab League",
+              "1945",
+              "Cairo",
+              "22 members"
+            ],
+            [
+              "Organisation of Islamic Cooperation",
+              "1969",
+              "Jeddah",
+              "57 members"
+            ],
+            [
+              "OPEC",
+              "1960, Baghdad",
+              "Vienna",
+              "OPEC+ adds Russia and others since 2016"
+            ],
+            [
+              "Mercosur",
+              "1991",
+              "Montevideo",
+              "Argentina, Brazil, Paraguay, Uruguay; Bolivia acceded in 2024"
+            ],
+            [
+              "USMCA",
+              "2020",
+              "—",
+              "Replaced NAFTA"
+            ],
+            [
+              "ECOWAS",
+              "1975",
+              "Abuja",
+              "Mali, Burkina Faso and Niger left in January 2025"
+            ],
+            [
+              "EFTA",
+              "1960",
+              "Geneva",
+              "Iceland, Liechtenstein, Norway, Switzerland"
+            ],
+            [
+              "Commonwealth",
+              "1949 (London Declaration)",
+              "London",
+              "56 members"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trade",
+      "title": "Trade blocs and India's agreements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Free trade area",
+              "Tariffs removed among members; each keeps its own external tariff",
+              "ASEAN FTA; USMCA"
+            ],
+            [
+              "Customs union",
+              "Adds a common external tariff",
+              "Mercosur"
+            ],
+            [
+              "Common market",
+              "Adds free movement of labour and capital",
+              "EU single market"
+            ],
+            [
+              "Economic union",
+              "Adds common policies, perhaps a common currency",
+              "Euro area"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RCEP",
+              "text": "ASEAN ten plus China, Japan, South Korea, Australia, New Zealand."
+            },
+            {
+              "label": "CPTPP",
+              "text": "Eleven Pacific States plus the United Kingdom (2024); neither the United States nor China is a member."
+            },
+            {
+              "label": "India's recent agreements",
+              "text": "Mauritius CECPA (2021), UAE CEPA (2022), Australia ECTA (2022), EFTA TEPA (signed March 2024)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "efta-tepa",
+              "claim": "India-EFTA Trade and Economic Partnership Agreement",
+              "value": "In force from 1 October 2025; carries a commitment of USD 100 billion investment over 15 years",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "uk-ceta",
+              "claim": "India-UK Comprehensive Economic and Trade Agreement",
+              "value": "Signed 24 July 2025; reported in force from July 2026",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "eu-fta",
+              "claim": "India-EU Free Trade Agreement",
+              "value": "Negotiations concluded 27 January 2026; signature and entry into force to be confirmed",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce; European Commission"
+            },
+            {
+              "key": "oman-nz",
+              "claim": "Other recent pacts",
+              "value": "Oman CEPA signed 18 December 2025; New Zealand FTA signed 27 April 2026; entry into force to be confirmed",
+              "as_of": "2026-04-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "iora-chair",
+              "claim": "IORA chair",
+              "value": "India, 2025–27",
+              "as_of": "2025-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Ocean Rim Association"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India is a member of which of the following? (1) APEC (2) BIMSTEC (3) RCEP (4) Shanghai Cooperation Organisation (5) East Asia Summit.",
+          "steps": [
+            "APEC: never admitted. No.",
+            "BIMSTEC: founding member. Yes.",
+            "RCEP: withdrew in 2019. No.",
+            "SCO: full member since 2017. Yes.",
+            "East Asia Summit: founding participant in 2005. Yes."
+          ],
+          "answer": "2, 4 and 5 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SAARC",
+            "definition": "All of South Asia including Pakistan and Afghanistan; secretariat Kathmandu; summits stalled since 2014."
+          },
+          "b": {
+            "term": "BIMSTEC",
+            "definition": "Bay of Bengal States including Myanmar and Thailand, without Pakistan; secretariat Dhaka."
+          },
+          "difference": "Five members are common; Pakistan, Afghanistan and the Maldives are only in SAARC.",
+          "test": "If Thailand or Myanmar is listed, it is BIMSTEC.",
+          "common_error": "Placing the BIMSTEC secretariat at Kathmandu or Bangkok."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'India is a member of which of the following?' with APEC, RCEP or ASEAN planted."
+            },
+            {
+              "angle": "Pair-matching of grouping and headquarters: SAARC-Kathmandu, BIMSTEC-Dhaka, ASEAN-Jakarta, SCO-Beijing, IORA-Mauritius."
+            },
+            {
+              "angle": "Statement set on ASEAN membership: Timor-Leste is the eleventh member; Papua New Guinea and India are not members."
+            },
+            {
+              "angle": "Map question: which BIMSTEC members are landlocked (Nepal, Bhutan), or which GCC members border Saudi Arabia."
+            },
+            {
+              "angle": "Assertion-reason: a customs union is deeper than a free trade area (A) because members adopt a common external tariff (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

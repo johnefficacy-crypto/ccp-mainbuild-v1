@@ -13,7 +13,7 @@ def build():
     # ------------------------------------------------------------------ armed forces structure
     notes.append(note("pre-sci-armed-forces-structure-and-ranks", "Armed forces structure and ranks: higher defence organisation, commands and equivalent ranks",
         "fca7b5dd-2ae8-4169-99e6-12d6961699b1",
-        "The President is Supreme Commander under Article 53(2); the Chief of Defence Staff (post created December 2019) heads the Department of Military Affairs; the Army and Air Force have seven commands each, the Navy three.",
+        "The President is Supreme Commander under Article 53(2); the Chief of Defence Staff heads the Department of Military Affairs; the Army and Air Force have seven commands each, the Navy three.",
         ["Constitution of India, Article 53(2) and Union List entries 1 and 2", MOD, "Inter-Services Organisations (Command, Control and Discipline) Act, 2023", "Army Act, 1950; Air Force Act, 1950; Navy Act, 1957"],
         [("supreme", "Who is the Supreme Commander of the defence forces?", "The President of India, under Article 53(2); the exercise of command is regulated by law.", "higher"),
          ("cds", "When was the post of Chief of Defence Staff created, and who was the first?", "Approved 24 December 2019; General Bipin Rawat took office on 1 January 2020.", "higher"),
@@ -262,7 +262,7 @@ def build():
     # ------------------------------------------------------------------ missiles
     notes.append(note("pre-sci-missile-systems-and-strategic-weapons", "Missile systems and strategic weapons: Agni, Prithvi, BrahMos, air defence and nuclear doctrine",
         "47eba1b6-51b8-46c4-a5e5-727343167cce",
-        "A ballistic missile follows a high arc and is powered only at launch; a cruise missile flies within the atmosphere under power throughout; Agni-V ranges beyond 5,000 km and BrahMos is a supersonic cruise missile built with Russia.",
+        "A ballistic missile is powered only at launch and follows a high arc; a cruise missile flies under power throughout. Agni-V ranges beyond 5,000 km; BrahMos is a supersonic cruise missile.",
         [DRDO, MOD, "Cabinet Committee on Security press release on India's nuclear doctrine, 4 January 2003", "Missile Technology Control Regime, Equipment, Software and Technology Annex"],
         [("igmdp", "Which five missiles came from the Integrated Guided Missile Development Programme?", "Prithvi, Agni, Trishul, Akash and Nag; the programme ran from 1983 to 2008 under A. P. J. Abdul Kalam.", "family"),
          ("agni5", "What is the range of Agni-V?", "Over 5,000 km; three-stage, solid-fuelled, canister-launched; tested with MIRV on 11 March 2024 (Mission Divyastra).", "ballistic"),
