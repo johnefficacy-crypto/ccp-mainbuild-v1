@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-delhi-sultanate-administration-and-revenue",
+  "title": "Delhi Sultanate: departments, iqta system and revenue",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "586d5666-e394-4e7f-ad73-d7fff0d6bf28",
+    "microtopic_name": "Delhi Sultanate — administration and revenue"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Satish Chandra, History of Medieval India",
+    "NCERT Class VII, Our Pasts II (The Delhi Sultans)",
+    "Ziauddin Barani, Tarikh-i-Firoz Shahi; Shams Siraj Afif, Tarikh-i-Firoz Shahi",
+    "Irfan Habib in The Cambridge Economic History of India, Vol. I"
+  ],
+  "one_line": "The Sultanate ran through diwans (Wizarat, Arz, Insha, Risalat) and the iqta system; Alauddin Khalji took half the produce by measurement and Firoz Tughlaq levied four Quranic taxes plus an irrigation cess.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "arz",
+      "prompt": "Who created the Diwan-i-Arz and what did it do?",
+      "answer": "Balban; the military department under the ariz-i-mamalik, for recruitment, pay and inspection.",
+      "section_key": "depts"
+    },
+    {
+      "key": "kohi",
+      "prompt": "Which sultan created the Diwan-i-Kohi?",
+      "answer": "Muhammad bin Tughlaq, to extend cultivation with state loans (sondhar or taccavi).",
+      "section_key": "depts"
+    },
+    {
+      "key": "iqta",
+      "prompt": "What was an iqta?",
+      "answer": "A transferable revenue assignment to a muqti in lieu of salary, who kept troops and sent the surplus (fawazil) to the centre.",
+      "section_key": "iqta"
+    },
+    {
+      "key": "half",
+      "prompt": "What land revenue did Alauddin Khalji demand in the Doab?",
+      "answer": "Half the produce, assessed by measurement (masahat), collected with house (ghari) and grazing (charai) taxes.",
+      "section_key": "revenue"
+    },
+    {
+      "key": "four",
+      "prompt": "Which four taxes did Firoz Tughlaq recognise?",
+      "answer": "Kharaj (land), khams (one-fifth of booty), jizya and zakat; he added haq-i-sharb, an irrigation tax of one-tenth.",
+      "section_key": "revenue"
+    },
+    {
+      "key": "riyasat",
+      "prompt": "What was the Diwan-i-Riyasat?",
+      "answer": "Alauddin Khalji's market-control department; the shahna-i-mandi supervised each market.",
+      "section_key": "depts"
+    },
+    {
+      "key": "coins",
+      "prompt": "Name the standard Sultanate coins.",
+      "answer": "The silver tanka and the copper jital, standardised by Iltutmish.",
+      "section_key": "revenue"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The sultan was in theory the Caliph's deputy; in practice power rested on the army and the nobility. Persian was the language of administration. The sibling note on rulers and campaigns gives the chronology; this note covers the machinery."
+        }
+      ]
+    },
+    {
+      "key": "depts",
+      "title": "Central departments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Department",
+            "Function",
+            "Head or creator"
+          ],
+          "rows": [
+            [
+              "Diwan-i-Wizarat",
+              "Finance and general administration",
+              "Wazir"
+            ],
+            [
+              "Diwan-i-Arz",
+              "Army: muster, pay, horses",
+              "Ariz-i-mamalik; set up by Balban"
+            ],
+            [
+              "Diwan-i-Insha",
+              "Royal correspondence",
+              "Dabir-i-khas"
+            ],
+            [
+              "Diwan-i-Risalat",
+              "Religious affairs and endowments (some authorities: foreign affairs)",
+              "Sadr-us-sudur"
+            ],
+            [
+              "Diwan-i-Mustakhraj",
+              "Recovery of revenue arrears",
+              "Alauddin Khalji"
+            ],
+            [
+              "Diwan-i-Riyasat",
+              "Market regulation",
+              "Alauddin Khalji"
+            ],
+            [
+              "Diwan-i-Kohi",
+              "Agriculture",
+              "Muhammad bin Tughlaq"
+            ],
+            [
+              "Diwan-i-Bandagan",
+              "Slaves",
+              "Firoz Tughlaq"
+            ],
+            [
+              "Diwan-i-Khairat",
+              "Charity; marriage aid for poor girls",
+              "Firoz Tughlaq"
+            ],
+            [
+              "Diwan-i-Istihqaq",
+              "Pensions",
+              "Firoz Tughlaq"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other officers",
+              "text": "Barid-i-mamalik (intelligence), qazi-ul-quzat (chief judge), amir-i-hajib (court ceremonies), wakil-i-dar (household), naib (deputy sultan, powerful under weak rulers)."
+            },
+            {
+              "label": "Local units",
+              "text": "Province or iqta (muqti or wali), shiq (shiqdar), pargana (amil), village (muqaddam, khut, chaudhuri, patwari)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "iqta",
+      "title": "The iqta system",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Borrowed from West Asia; organised in India by **Iltutmish**."
+            },
+            {
+              "label": "Working",
+              "text": "The **muqti** collected revenue, maintained a fixed contingent and remitted the balance, **fawazil**. Iqtas were transferable and not hereditary."
+            },
+            {
+              "label": "Balban and Alauddin",
+              "text": "Tightened audit; Alauddin paid soldiers in cash and enlarged **khalisa** (crown land)."
+            },
+            {
+              "label": "Muhammad bin Tughlaq",
+              "text": "Separated revenue collection from troop payment."
+            },
+            {
+              "label": "Firoz Tughlaq",
+              "text": "Made iqtas and army posts **hereditary** and paid soldiers by assignments (wajh); weakened central control."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "revenue",
+      "title": "Revenue, army and markets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sultan",
+            "Measure"
+          ],
+          "rows": [
+            [
+              "Alauddin Khalji",
+              "Half the produce by measurement; ghari and charai; curtailed the perquisites of khuts, muqaddams and chaudhuris; revenue partly in kind for royal granaries"
+            ],
+            [
+              "Alauddin Khalji",
+              "Dagh (branding horses) and chehra (descriptive roll of soldiers)"
+            ],
+            [
+              "Alauddin Khalji",
+              "Fixed prices; separate markets for grain, cloth, horses, slaves and cattle; registered merchants; spies (munhiyan)"
+            ],
+            [
+              "Ghiyasuddin Tughlaq",
+              "Moderated demand; revived sharing (batai) to spread the risk"
+            ],
+            [
+              "Muhammad bin Tughlaq",
+              "Raised taxes in the Doab during famine; later gave sondhar loans"
+            ],
+            [
+              "Firoz Tughlaq",
+              "Six-year revenue survey by Khwaja Hisamuddin; abolished many cesses (abwabs); haq-i-sharb; canals from the Yamuna and Sutlej"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Barani says the market regulations aimed to keep a large army on low pay; they applied mainly to Delhi and its region. Coins: **tanka (silver)** and **jital (copper)**; Muhammad bin Tughlaq's bronze token was withdrawn after widespread forgery."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Iqtas under Iltutmish were hereditary. 2. Diwan-i-Kohi was a department of agriculture. 3. Haq-i-sharb was a tax on irrigation levied by Firoz Tughlaq. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: early iqtas were transferable; they became hereditary under Firoz Tughlaq. Wrong.",
+            "Statement 2: created by Muhammad bin Tughlaq for agriculture. Correct.",
+            "Statement 3: one-tenth of produce on land watered by state canals. Correct.",
+            "Two are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Iqta",
+            "definition": "Sultanate revenue assignment to a muqti who also governed and kept troops; transferable."
+          },
+          "b": {
+            "term": "Khalisa",
+            "definition": "Crown land whose revenue went directly to the central treasury through royal collectors."
+          },
+          "difference": "Iqta revenue is assigned away; khalisa revenue is the sultan's own.",
+          "test": "Alauddin enlarged khalisa to pay cash salaries.",
+          "common_error": "Equating iqta with ownership of land; it was a right to revenue only."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of department and sultan: Arz-Balban, Riyasat and Mustakhraj-Alauddin, Kohi-Muhammad bin Tughlaq, Bandagan and Khairat-Firoz."
+            },
+            {
+              "angle": "Statement set on the iqta: transferable, revenue only, fawazil; the trap makes it hereditary from the start."
+            },
+            {
+              "angle": "Assertion-reason: Alauddin controlled prices because he wanted to maintain a large standing army cheaply (Barani)."
+            },
+            {
+              "angle": "Chronological ordering of dagh, Diwan-i-Kohi, haq-i-sharb and gaz-i-Sikandari."
+            },
+            {
+              "angle": "Term-meaning: khut and muqaddam (village headmen), fawazil (surplus), shahna (superintendent), barid (news-writer)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-human-evolution-and-prehistory",
+  "title": "Human evolution and prehistory: stone ages and key Indian sites",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "7a4dac12-2c5f-4bb5-97d1-b7527fa22460",
+    "microtopic_name": "Human evolution and prehistory"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Themes in World History (From the Beginning of Time)",
+    "NCERT Class VI, Our Pasts I",
+    "R.S. Sharma, India's Ancient Past",
+    "Upinder Singh, A History of Ancient and Early Medieval India"
+  ],
+  "one_line": "Indian prehistory runs from Palaeolithic handaxes through Mesolithic microliths and Neolithic farming at Mehrgarh and Burzahom to Chalcolithic villages such as Daimabad; each phase is fixed by its tool type and sites.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "foote",
+      "prompt": "Who found the first Palaeolithic tool in India, where and when?",
+      "answer": "Robert Bruce Foote, at Pallavaram near Chennai, in 1863.",
+      "section_key": "context"
+    },
+    {
+      "key": "narmada",
+      "prompt": "Where was the only archaic hominin skull-cap of India found?",
+      "answer": "Hathnora in the Narmada valley, Madhya Pradesh, found by Arun Sonakia in 1982.",
+      "section_key": "context"
+    },
+    {
+      "key": "micro",
+      "prompt": "Which tool type defines the Mesolithic?",
+      "answer": "Microliths: tiny blades, points and crescents hafted on wood or bone to make composite tools.",
+      "section_key": "ages"
+    },
+    {
+      "key": "mehrgarh",
+      "prompt": "Which is the earliest known farming settlement of the subcontinent?",
+      "answer": "Mehrgarh in Balochistan, at the foot of the Bolan Pass, from about 7000 BCE; wheat, barley, later cotton.",
+      "section_key": "sites"
+    },
+    {
+      "key": "burzahom",
+      "prompt": "What marks the Neolithic site of Burzahom?",
+      "answer": "Pit dwellings and dogs buried with their masters, in the Kashmir valley.",
+      "section_key": "sites"
+    },
+    {
+      "key": "bhimbetka",
+      "prompt": "Who discovered the Bhimbetka rock shelters and when were they inscribed by UNESCO?",
+      "answer": "V.S. Wakankar in 1957; World Heritage Site in 2003; Raisen district, Madhya Pradesh.",
+      "section_key": "sites"
+    },
+    {
+      "key": "daimabad",
+      "prompt": "Which Chalcolithic culture and find is Daimabad known for?",
+      "answer": "Jorwe culture; a hoard of bronze figures including a chariot; on the Pravara river, Maharashtra.",
+      "section_key": "chalco"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Prehistory is the period with no written records; it is known from tools, bones and rock art. Hominin evolution happened mainly in Africa; India's record is of stone tools more than fossils. **Robert Bruce Foote** found the first Indian palaeolith at **Pallavaram in 1863**. The only archaic hominin fossil is the **Narmada skull-cap from Hathnora (1982)**. Attirampakkam in Tamil Nadu has Acheulian tools dated to about 1.5 million years ago."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Hominin",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Australopithecus",
+              "Bipedal; 'Lucy' found at Hadar, Ethiopia, 1974"
+            ],
+            [
+              "Homo habilis",
+              "'Tool maker'; Olduvai Gorge, Tanzania"
+            ],
+            [
+              "Homo erectus",
+              "'Upright man'; first to leave Africa; associated with use of fire"
+            ],
+            [
+              "Homo neanderthalensis",
+              "Europe and West Asia; burials; extinct about 40,000 years ago"
+            ],
+            [
+              "Homo sapiens",
+              "Anatomically modern humans; origin in Africa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ages",
+      "title": "The stone ages",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Tools",
+            "Life",
+            "Indian sites"
+          ],
+          "rows": [
+            [
+              "Lower Palaeolithic",
+              "Handaxes, cleavers, choppers (Acheulian, Sohan)",
+              "Hunting and gathering",
+              "Attirampakkam, Hunsgi, Soan valley, Didwana, Belan valley"
+            ],
+            [
+              "Middle Palaeolithic",
+              "Flake tools: scrapers, borers, points",
+              "Hunting and gathering",
+              "Nevasa, Narmada valley, Bhimbetka"
+            ],
+            [
+              "Upper Palaeolithic",
+              "Blades and burins; bone tools",
+              "Homo sapiens; earliest art",
+              "Kurnool caves (bone tools), Patne (ostrich eggshell beads), Belan valley"
+            ],
+            [
+              "Mesolithic",
+              "**Microliths**",
+              "Hunting, fishing, first animal domestication; rock paintings",
+              "Bagor, Adamgarh, Langhnaj, Sarai Nahar Rai, Mahadaha, Damdama"
+            ],
+            [
+              "Neolithic",
+              "Polished stone axes (celts); pottery",
+              "Farming, herding, settled villages",
+              "Mehrgarh, Burzahom, Chirand, Koldihwa, Daojali Hading, Piklihal"
+            ],
+            [
+              "Chalcolithic",
+              "Copper with stone; painted pottery",
+              "Village farming",
+              "Ahar, Gilund, Kayatha, Navdatoli, Jorwe, Inamgaon, Daimabad"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sites",
+      "title": "Sites and their one fact",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "State or country",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "Bhimbetka",
+              "Madhya Pradesh",
+              "Vindhyan rock shelters; paintings from Mesolithic to historic times; UNESCO 2003"
+            ],
+            [
+              "Bagor",
+              "Rajasthan",
+              "On the Kothari river; Mesolithic; early animal domestication"
+            ],
+            [
+              "Adamgarh",
+              "Madhya Pradesh",
+              "Mesolithic; early animal domestication"
+            ],
+            [
+              "Sarai Nahar Rai, Mahadaha",
+              "Uttar Pradesh",
+              "Ganga plain Mesolithic burials"
+            ],
+            [
+              "Mehrgarh",
+              "Balochistan, Pakistan",
+              "Bolan Pass; earliest farming, about 7000 BCE"
+            ],
+            [
+              "Burzahom, Gufkral",
+              "Jammu and Kashmir",
+              "Pit dwellings; dog burials at Burzahom"
+            ],
+            [
+              "Chirand",
+              "Bihar",
+              "Neolithic bone and antler tools"
+            ],
+            [
+              "Koldihwa, Mahagara",
+              "Uttar Pradesh",
+              "Belan valley; early rice"
+            ],
+            [
+              "Daojali Hading",
+              "Assam",
+              "Neolithic of the north-east; shouldered axes"
+            ],
+            [
+              "Piklihal, Maski, Utnur, Sanganakallu",
+              "Karnataka, Telangana",
+              "Southern Neolithic; ash mounds from burnt cattle dung"
+            ],
+            [
+              "Paiyampalli",
+              "Tamil Nadu",
+              "Southern Neolithic"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chalco",
+      "title": "Chalcolithic cultures and megaliths",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ahar-Banas",
+              "text": "South-east Rajasthan: Ahar, Gilund, Balathal. Black-and-red ware; copper smelting from Khetri-belt ores."
+            },
+            {
+              "label": "Kayatha and Malwa",
+              "text": "Madhya Pradesh: Kayatha, Navdatoli, Eran. Malwa ware is the richest Chalcolithic pottery."
+            },
+            {
+              "label": "Jorwe",
+              "text": "Maharashtra: Jorwe, Nevasa, Inamgaon, **Daimabad** (largest; bronze chariot hoard). Burial under house floors, north to south."
+            },
+            {
+              "label": "Ochre Coloured Pottery and copper hoards",
+              "text": "Ganga-Yamuna doab; harpoons and anthropomorphs."
+            },
+            {
+              "label": "Megaliths",
+              "text": "Iron Age burials of peninsular India: dolmens, cists, menhirs, urn burials. Brahmagiri, Maski, Adichanallur. Black-and-red ware."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Microliths are characteristic of the Neolithic age. 2. Burzahom is known for pit dwellings. 3. Mehrgarh lies in the Kashmir valley. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: microliths define the **Mesolithic**; the Neolithic marker is the polished stone axe. Wrong.",
+            "Statement 2: Burzahom in Kashmir has pit dwellings and dog burials. Correct.",
+            "Statement 3: Mehrgarh is in Balochistan near the Bolan Pass; the examiner has swapped it with Burzahom. Wrong.",
+            "Count the correct statements: only statement 2."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Neolithic",
+            "definition": "Polished stone tools, farming and pottery; no metal. Mehrgarh, Burzahom, Chirand."
+          },
+          "b": {
+            "term": "Chalcolithic",
+            "definition": "Copper used alongside stone; painted pottery; village cultures such as Ahar, Malwa, Jorwe."
+          },
+          "difference": "Chalcolithic adds copper; neither knows iron.",
+          "test": "If the option mentions copper objects or Jorwe ware, it is Chalcolithic.",
+          "common_error": "Treating Chalcolithic villages as urban like Harappa; they were rural and, in the Deccan, largely later than Harappa."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on tool types (handaxe, microlith, celt) against ages; the usual trap pairs microliths with the Neolithic."
+            },
+            {
+              "angle": "Pair-matching of site and State: Burzahom-Kashmir, Chirand-Bihar, Daojali Hading-Assam, Inamgaon-Maharashtra; one pair is swapped, often Chirand or Koldihwa."
+            },
+            {
+              "angle": "Assertion-reason: southern Neolithic ash mounds exist because cattle-keepers burnt accumulated dung; both true and the reason explains the assertion."
+            },
+            {
+              "angle": "Chronological ordering of Bhimbetka's earliest occupation, Mehrgarh farming, Jorwe culture and megaliths; megaliths come last (Iron Age)."
+            },
+            {
+              "angle": "Map or location: which site lies in the Belan valley, or which is outside present-day India (Mehrgarh, Soan valley)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

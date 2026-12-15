@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-jainism",
+  "title": "Jainism: tirthankaras, doctrine, councils and sects",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "88219a6b-fff2-49a9-9336-092e31533444",
+    "microtopic_name": "Jainism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Thinkers, Beliefs and Buildings)",
+    "R.S. Sharma, India's Ancient Past",
+    "Acharanga Sutra and Kalpasutra (Jain canon)",
+    "Upinder Singh, A History of Ancient and Early Medieval India"
+  ],
+  "one_line": "Jainism, shaped by Mahavira, the twenty-fourth tirthankara, teaches five vows, the three jewels and anekantavada; it split into Digambaras and Shvetambaras, and its canon was finally compiled at Valabhi.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tirth",
+      "prompt": "Who were the first, twenty-third and twenty-fourth tirthankaras, with their emblems?",
+      "answer": "Rishabhanatha (bull), Parshvanatha (serpent) and Mahavira (lion).",
+      "section_key": "life"
+    },
+    {
+      "key": "birth",
+      "prompt": "Where was Mahavira born and where did he die?",
+      "answer": "Born at Kundagrama near Vaishali; died at Pavapuri near Rajagriha, aged 72.",
+      "section_key": "life"
+    },
+    {
+      "key": "vows",
+      "prompt": "Which vow did Mahavira add to Parshvanatha's four?",
+      "answer": "Brahmacharya (celibacy), added to ahimsa, satya, asteya and aparigraha.",
+      "section_key": "doctrine"
+    },
+    {
+      "key": "triratna",
+      "prompt": "What are the three jewels of Jainism?",
+      "answer": "Right faith (samyak darshana), right knowledge (samyak jnana) and right conduct (samyak charitra).",
+      "section_key": "doctrine"
+    },
+    {
+      "key": "valabhi",
+      "prompt": "Where was the Jain canon finally compiled?",
+      "answer": "At the second council at Valabhi, Gujarat, under Devardhi Kshamashramana, in the fifth to sixth century CE.",
+      "section_key": "sects"
+    },
+    {
+      "key": "split",
+      "prompt": "What caused the Digambara-Shvetambara division?",
+      "answer": "A Magadha famine: Bhadrabahu led monks south to Karnataka; those who stayed under Sthulabhadra adopted white clothes.",
+      "section_key": "sects"
+    },
+    {
+      "key": "gommata",
+      "prompt": "Who installed the Gommateshwara statue at Shravanabelagola?",
+      "answer": "Chamundaraya, minister of the Western Ganga dynasty, about 981 CE.",
+      "section_key": "patrons"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jain tradition counts **24 tirthankaras** ('ford-makers'); the historical figures are **Parshvanatha** (23rd) and **Vardhamana Mahavira** (24th), an elder contemporary of the Buddha. Like Buddhism, Jainism rejected Vedic authority and animal sacrifice, used Prakrit and drew support from traders. Unlike Buddhism, it accepts a soul (**jiva**) in every living and many non-living things and demands strict asceticism."
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "title": "Mahavira and the tirthankaras",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fact",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Birth",
+              "Kundagrama near Vaishali; traditionally 540 BCE; Jnatrika clan"
+            ],
+            [
+              "Parents",
+              "Siddhartha and Trishala, sister of the Lichchhavi chief Chetaka"
+            ],
+            [
+              "Renunciation",
+              "At 30"
+            ],
+            [
+              "Kaivalya (omniscience)",
+              "At 42, at Jrimbhikagrama on the Rijupalika, under a sal tree"
+            ],
+            [
+              "Titles",
+              "Jina (conqueror), Nirgrantha (free of bonds), Kevalin, Mahavira"
+            ],
+            [
+              "Death",
+              "Pavapuri, at 72; traditionally 468 BCE"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tirthankara",
+            "Number",
+            "Emblem"
+          ],
+          "rows": [
+            [
+              "Rishabhanatha (Adinatha)",
+              "1",
+              "Bull"
+            ],
+            [
+              "Ajitanatha",
+              "2",
+              "Elephant"
+            ],
+            [
+              "Neminatha",
+              "22",
+              "Conch"
+            ],
+            [
+              "Parshvanatha",
+              "23",
+              "Serpent"
+            ],
+            [
+              "Mahavira",
+              "24",
+              "Lion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "doctrine",
+      "title": "Doctrine",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Five vows",
+              "text": "**Ahimsa** (non-injury), **satya** (truth), **asteya** (non-stealing), **aparigraha** (non-possession), **brahmacharya** (celibacy). Monks keep them as mahavratas; lay followers as lighter anuvratas."
+            },
+            {
+              "label": "Three jewels",
+              "text": "Right faith, right knowledge, right conduct; together they free the soul from karma."
+            },
+            {
+              "label": "Anekantavada",
+              "text": "Reality has many aspects; no single statement captures it."
+            },
+            {
+              "label": "Syadvada",
+              "text": "Every judgement is conditional ('maybe'); expressed in seven forms (saptabhangi)."
+            },
+            {
+              "label": "God and the world",
+              "text": "The universe is eternal and has no creator; liberated souls (siddhas) are above the gods. Karma is a subtle matter that clings to the soul."
+            },
+            {
+              "label": "Sallekhana",
+              "text": "Ritual fasting to death, permitted to the old or terminally ill ascetic or lay follower."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sects",
+      "title": "Councils and sects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Council",
+            "Place and date",
+            "Leader",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "First",
+              "Pataliputra, about 300 BCE",
+              "Sthulabhadra",
+              "12 Angas compiled; not accepted by Bhadrabahu's followers"
+            ],
+            [
+              "Second",
+              "Valabhi, fifth to sixth century CE",
+              "Devardhi Kshamashramana",
+              "Final compilation of the 12 Angas and 12 Upangas in Ardhamagadhi"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Digambara",
+            "Shvetambara"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "'Sky-clad'",
+              "'White-clad'"
+            ],
+            [
+              "Leader in tradition",
+              "Bhadrabahu",
+              "Sthulabhadra"
+            ],
+            [
+              "Clothing",
+              "Monks go unclothed",
+              "White robes"
+            ],
+            [
+              "Women",
+              "Cannot attain liberation in a female birth",
+              "Can; hold the 19th tirthankara, Malli, to be a woman"
+            ],
+            [
+              "Canon",
+              "Reject the Valabhi canon",
+              "Accept it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "patrons",
+      "title": "Patrons, texts and monuments",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kings",
+              "text": "Chandragupta Maurya (said to have died by sallekhana at Shravanabelagola), **Kharavela** of Kalinga (Hathigumpha inscription), the Western Gangas, Rashtrakuta Amoghavarsha, Kumarapala of Gujarat (teacher Hemachandra)."
+            },
+            {
+              "label": "Texts",
+              "text": "Kalpasutra (attributed to Bhadrabahu), Acharanga Sutra, Parishishtaparvan (Hemachandra); early Kannada and Tamil literature owes much to Jain authors."
+            },
+            {
+              "label": "Monuments",
+              "text": "Udayagiri-Khandagiri caves (Odisha), Gommateshwara monolith (Shravanabelagola), Dilwara temples at Mount Abu (Vimala Vasahi, 1031; Luna Vasahi, 1230), Ellora caves 30 to 34, Ranakpur, Sittanavasal paintings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "With reference to Jainism, consider the following statements: 1. It holds that the world was created by a supreme being. 2. Syadvada is its doctrine of conditional judgement. 3. Its canon was finally compiled at Pataliputra. Which of the statements is/are correct?",
+          "steps": [
+            "Statement 1: Jainism holds the universe to be eternal and uncreated. Wrong.",
+            "Statement 2: Syadvada, with its seven-fold predication, is correct.",
+            "Statement 3: the final compilation was at Valabhi; Pataliputra was the first, partial effort. Wrong.",
+            "Only an option with 2 alone stands."
+          ],
+          "answer": "2 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Anekantavada",
+            "definition": "Doctrine about reality: things have many aspects and no single view is complete."
+          },
+          "b": {
+            "term": "Syadvada",
+            "definition": "Doctrine about statements: every assertion is true only conditionally, in seven possible forms."
+          },
+          "difference": "One concerns the nature of reality, the other how to speak of it.",
+          "test": "'Many-sidedness' is anekantavada; 'maybe' or 'seven-fold' is syadvada.",
+          "common_error": "Attributing these doctrines to Buddhism, whose parallel term is the Middle Path."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set comparing Jainism and Buddhism; the trap says both deny the soul (only Buddhism does)."
+            },
+            {
+              "angle": "Pair-matching of tirthankaras and emblems: Rishabha-bull, Parshva-serpent, Mahavira-lion, Neminatha-conch."
+            },
+            {
+              "angle": "Assertion-reason: Jainism spread to Karnataka because of the migration led by Bhadrabahu during the Magadha famine."
+            },
+            {
+              "angle": "Chronological ordering of Parshvanatha, Mahavira, the Pataliputra council and the Valabhi council."
+            },
+            {
+              "angle": "Map or location: Pavapuri (Bihar), Shravanabelagola (Karnataka), Dilwara (Rajasthan), Udayagiri-Khandagiri (Odisha), Valabhi (Gujarat)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

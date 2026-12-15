@@ -1,0 +1,379 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-colonial-education-and-social-reform",
+  "title": "Colonial education and social reform: despatches, commissions, reformers and laws",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "31cf0e35-2872-42be-81da-39e73517a6cb",
+    "microtopic_name": "Colonial education and social reform"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III (Civilising the Native, Educating the Nation; Women, Caste and Reform)",
+    "Bipan Chandra, History of Modern India",
+    "Wood's Education Despatch, 1854; Report of the Indian Education Commission, 1882-83",
+    "Bengal Sati Regulation XVII of 1829; Hindu Widows' Remarriage Act, 1856; Child Marriage Restraint Act, 1929"
+  ],
+  "one_line": "Education policy runs from the Charter Act of 1813 through Macaulay's Minute (1835) and Wood's Despatch (1854) to the Sargent Plan (1944); reform runs from the Brahmo Samaj (1828) to the Sharda Act (1929).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lakh",
+      "prompt": "Which Act first set aside money for education in India?",
+      "answer": "The Charter Act of 1813: one lakh rupees a year.",
+      "section_key": "edu"
+    },
+    {
+      "key": "macaulay",
+      "prompt": "What did Macaulay's Minute of 1835 decide?",
+      "answer": "Government funds would support Western learning through English; it favoured the 'downward filtration' approach.",
+      "section_key": "edu"
+    },
+    {
+      "key": "wood",
+      "prompt": "What did Wood's Despatch recommend?",
+      "answer": "A graded system from primary school to university, grants-in-aid, vernacular primary teaching and universities at Calcutta, Bombay and Madras (1857).",
+      "section_key": "edu"
+    },
+    {
+      "key": "hunter",
+      "prompt": "What was the focus of the Hunter Commission, 1882?",
+      "answer": "Primary and secondary education; it proposed handing primary schools to local boards.",
+      "section_key": "edu"
+    },
+    {
+      "key": "sati",
+      "prompt": "Who abolished sati and by which regulation?",
+      "answer": "Lord William Bentinck, by Regulation XVII of 1829; Rammohan Roy campaigned for it.",
+      "section_key": "laws"
+    },
+    {
+      "key": "arya",
+      "prompt": "When and where was the Arya Samaj founded?",
+      "answer": "1875 at Bombay, by Dayananda Saraswati; its slogan was 'Back to the Vedas'.",
+      "section_key": "reform"
+    },
+    {
+      "key": "sharda",
+      "prompt": "What ages did the Sharda Act of 1929 fix for marriage?",
+      "answer": "Fourteen for girls and eighteen for boys.",
+      "section_key": "laws"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Company at first patronised Oriental learning (**Calcutta Madrasa, 1781**, Warren Hastings; **Sanskrit College, Banaras, 1791**, Jonathan Duncan; **Fort William College, 1800**, Wellesley). The **Orientalist-Anglicist controversy** in the General Committee of Public Instruction was settled in 1835 for English. Reform movements among Indians grew alongside; the sibling Mains note assesses their limits and legacy."
+        }
+      ]
+    },
+    {
+      "key": "edu",
+      "title": "Education policy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Measure",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1813",
+              "Charter Act",
+              "One lakh rupees; missionaries admitted"
+            ],
+            [
+              "1835",
+              "Macaulay's Minute; Bentinck's resolution",
+              "English medium; Western sciences and literature"
+            ],
+            [
+              "1844",
+              "Hardinge's resolution",
+              "Preference in government jobs to the English-educated"
+            ],
+            [
+              "1854",
+              "Wood's Despatch",
+              "'Magna Carta of English education'; Departments of Public Instruction; teacher training; female education"
+            ],
+            [
+              "1882-83",
+              "Hunter Commission",
+              "Primary education to district and municipal boards; two streams in secondary schools"
+            ],
+            [
+              "1902-04",
+              "Raleigh Commission; Indian Universities Act",
+              "Curzon tightened official control over universities"
+            ],
+            [
+              "1913",
+              "Government resolution",
+              "Refused compulsory primary education (Gokhale's bill of 1911 had failed) but accepted the aim of removing illiteracy"
+            ],
+            [
+              "1917-19",
+              "Sadler Commission",
+              "Calcutta University; 12-year school course, three-year degree"
+            ],
+            [
+              "1929",
+              "Hartog Committee",
+              "Consolidation over expansion; wastage in primary schools"
+            ],
+            [
+              "1937",
+              "Wardha Scheme (Zakir Husain Committee)",
+              "Basic education (Nai Talim) through a craft, in the mother tongue"
+            ],
+            [
+              "1944",
+              "Sargent Plan",
+              "Universal free education for ages 6 to 14 within 40 years"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Reform movements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Organisation",
+            "Year",
+            "Founder",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Atmiya Sabha; Brahmo Sabha",
+              "1814-15; 1828",
+              "Rammohan Roy",
+              "Monotheism; against idolatry and sati"
+            ],
+            [
+              "Young Bengal",
+              "1820s",
+              "Henry Vivian Derozio",
+              "Hindu College radicals"
+            ],
+            [
+              "Tattvabodhini Sabha",
+              "1839",
+              "Debendranath Tagore",
+              "Joined the Brahmo Samaj in 1843"
+            ],
+            [
+              "Brahmo Samaj of India; Sadharan Brahmo Samaj",
+              "1866; 1878",
+              "Keshab Chandra Sen; Anandamohan Bose and others",
+              "Two splits"
+            ],
+            [
+              "Prarthana Samaj",
+              "1867",
+              "Atmaram Pandurang",
+              "Bombay; M.G. Ranade, R.G. Bhandarkar"
+            ],
+            [
+              "Satyashodhak Samaj",
+              "1873",
+              "Jyotiba Phule",
+              "Against caste domination; Gulamgiri"
+            ],
+            [
+              "Arya Samaj",
+              "1875",
+              "Dayananda Saraswati",
+              "Satyarth Prakash; shuddhi; DAV schools"
+            ],
+            [
+              "Theosophical Society",
+              "1875 (New York); Adyar 1882",
+              "Blavatsky and Olcott",
+              "Annie Besant; Central Hindu College, Banaras (1898)"
+            ],
+            [
+              "Aligarh movement",
+              "1875",
+              "Syed Ahmad Khan",
+              "Muhammadan Anglo-Oriental College"
+            ],
+            [
+              "Deoband school",
+              "1866",
+              "Nanautavi and Gangohi",
+              "Darul Uloom; orthodox revival"
+            ],
+            [
+              "Ramakrishna Mission",
+              "1897",
+              "Vivekananda",
+              "Belur; service as worship"
+            ],
+            [
+              "Singh Sabha",
+              "1873",
+              "Amritsar",
+              "Sikh reform; Khalsa College"
+            ],
+            [
+              "Rahnumai Mazdayasnan Sabha",
+              "1851",
+              "Naoroji Furdunji, Dadabhai Naoroji",
+              "Parsi reform; Rast Goftar"
+            ],
+            [
+              "SNDP Yogam",
+              "1903",
+              "Sree Narayana Guru",
+              "Ezhava uplift in Kerala"
+            ],
+            [
+              "Self-Respect Movement",
+              "1925",
+              "E.V. Ramasamy 'Periyar'",
+              "Tamil Nadu"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "laws",
+      "title": "Social legislation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Law",
+            "Person linked"
+          ],
+          "rows": [
+            [
+              "1795, 1804",
+              "Bengal regulations against female infanticide",
+              "—"
+            ],
+            [
+              "1829",
+              "Abolition of sati",
+              "Bentinck; Rammohan Roy"
+            ],
+            [
+              "1843",
+              "Act V: slavery lost legal status",
+              "Ellenborough"
+            ],
+            [
+              "1856",
+              "Hindu Widows' Remarriage Act",
+              "Ishwar Chandra Vidyasagar; passed under Canning"
+            ],
+            [
+              "1872",
+              "Native Marriage Act (civil marriage)",
+              "Keshab Chandra Sen"
+            ],
+            [
+              "1891",
+              "Age of Consent Act: 12 years",
+              "B.M. Malabari; opposed by Tilak as state interference"
+            ],
+            [
+              "1929",
+              "Child Marriage Restraint (Sharda) Act",
+              "Harbilas Sarda"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Women pioneers",
+              "text": "Pandita Ramabai (Arya Mahila Samaj, Sharada Sadan), Savitribai Phule (girls' school at Poona, 1848), Begum Rokeya, D.K. Karve (widows' home, 1899; women's university, 1916)."
+            },
+            {
+              "label": "South",
+              "text": "Kandukuri Veeresalingam in Andhra promoted widow remarriage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Wood's Despatch recommended the establishment of universities. 2. The Hunter Commission dealt mainly with university education. 3. The Sadler Commission was appointed to study Calcutta University. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: universities on the London model followed in 1857. Correct.",
+            "Statement 2: Hunter covered primary and secondary education; universities were outside its brief. Wrong.",
+            "Statement 3: the Sadler (Calcutta University) Commission, 1917-19. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Brahmo Samaj",
+            "definition": "Rammohan Roy's movement, 1828; reason and monotheism; did not treat the Vedas as infallible."
+          },
+          "b": {
+            "term": "Arya Samaj",
+            "definition": "Dayananda's movement, 1875; held the Vedas infallible; shuddhi and social reform."
+          },
+          "difference": "Brahmos relied on reason over scripture; Aryas on Vedic authority.",
+          "test": "'Back to the Vedas' is Arya; 'Brahmo Sabha' and Bengal is Brahmo.",
+          "common_error": "Calling both revivalist; the Brahmo Samaj is classed as reformist."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering of Macaulay's Minute, Wood's Despatch, Hunter, Sadler and Sargent."
+            },
+            {
+              "angle": "Pair-matching of organisation and founder; Prarthana Samaj (Atmaram Pandurang, not Ranade) and Satyashodhak Samaj are the traps."
+            },
+            {
+              "angle": "Statement set on Wood's Despatch; the trap says it favoured downward filtration (it repudiated it and stressed mass education)."
+            },
+            {
+              "angle": "Assertion-reason: the Age of Consent Act was opposed by some nationalists because they objected to a foreign government legislating on social custom."
+            },
+            {
+              "angle": "Law and year matching: 1829, 1856, 1891, 1929."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

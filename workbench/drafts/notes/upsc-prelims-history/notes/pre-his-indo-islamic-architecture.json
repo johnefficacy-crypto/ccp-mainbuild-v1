@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-indo-islamic-architecture",
+  "title": "Indo-Islamic architecture: Sultanate, provincial and Mughal buildings",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "cbb792cd-0c5b-4164-acf9-b6ae7df3aea6",
+    "microtopic_name": "Indo-Islamic architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I (Some Aspects of Indo-Islamic Architecture)",
+    "UNESCO World Heritage List: Qutb Minar (1993), Humayun's Tomb (1993), Agra Fort and Taj Mahal (1983), Fatehpur Sikri (1986), Red Fort (2007)",
+    "Percy Brown, Indian Architecture (Islamic Period)",
+    "Archaeological Survey of India site notes"
+  ],
+  "one_line": "Indo-Islamic architecture joined the arch, dome and lime mortar to Indian craftsmanship: the Qutb complex and Alai Darwaza, regional styles at Jaunpur, Mandu and Bijapur, and Mughal garden tombs up to the Taj Mahal.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "arcuate",
+      "prompt": "What is the difference between trabeate and arcuate construction?",
+      "answer": "Trabeate spans openings with horizontal beams and lintels; arcuate uses true arches and domes with voussoirs and a keystone.",
+      "section_key": "features"
+    },
+    {
+      "key": "qutb",
+      "prompt": "Who began and who completed the Qutb Minar?",
+      "answer": "Qutbuddin Aibak began it; Iltutmish completed it; Firoz Tughlaq rebuilt the top storeys.",
+      "section_key": "sultanate"
+    },
+    {
+      "key": "alai",
+      "prompt": "Why is the Alai Darwaza important?",
+      "answer": "Built by Alauddin Khalji in 1311, it has the first true dome in India and horseshoe arches.",
+      "section_key": "sultanate"
+    },
+    {
+      "key": "gol",
+      "prompt": "Who is buried in the Gol Gumbaz?",
+      "answer": "Muhammad Adil Shah of Bijapur; it has one of the largest domes in the world and a whispering gallery.",
+      "section_key": "provincial"
+    },
+    {
+      "key": "humayun",
+      "prompt": "Who built Humayun's tomb and why does it matter?",
+      "answer": "His widow Haji Begum; designed by Mirak Mirza Ghiyas; first great charbagh garden tomb, with a double dome.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "itimad",
+      "prompt": "Which was the first Mughal building wholly in white marble with pietra dura?",
+      "answer": "The tomb of Itimad-ud-daula at Agra, built by Nur Jahan for her father.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "bibi",
+      "prompt": "What is the Bibi ka Maqbara?",
+      "answer": "The tomb of Aurangzeb's wife Dilras Banu at Aurangabad, modelled on the Taj Mahal.",
+      "section_key": "mughal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Turkish rulers brought West Asian building forms; Indian masons executed them, so early mosques reuse temple pillars and corbelled 'arches'. The style matured as true arches, domes and lime mortar spread. Four types of building dominate: **mosque, tomb, fort-palace and garden**. Temple styles are in a separate note."
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Features and terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "True arch and dome",
+              "definition": "Built of wedge-shaped voussoirs locked by a keystone; allowed wide, pillar-free halls."
+            },
+            {
+              "term": "Mihrab and qibla",
+              "definition": "Niche in the mosque wall marking the direction of Mecca."
+            },
+            {
+              "term": "Minar",
+              "definition": "Tower for the call to prayer or as a victory monument."
+            },
+            {
+              "term": "Arabesque and calligraphy",
+              "definition": "Geometric and vegetal ornament and Quranic inscriptions; human and animal figures avoided in religious buildings."
+            },
+            {
+              "term": "Jali",
+              "definition": "Pierced stone screen."
+            },
+            {
+              "term": "Pietra dura",
+              "definition": "Inlay of semi-precious stones in marble."
+            },
+            {
+              "term": "Charbagh",
+              "definition": "Garden divided into four by water channels."
+            },
+            {
+              "term": "Double dome",
+              "definition": "Two shells, giving a lofty exterior and a proportionate interior ceiling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sultanate",
+      "title": "Delhi Sultanate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Features",
+            "Buildings"
+          ],
+          "rows": [
+            [
+              "Mamluk",
+              "Reused temple material; corbelled arches at first",
+              "Quwwat-ul-Islam mosque and Qutb Minar, Delhi; Adhai Din ka Jhonpra, Ajmer; tomb of Iltutmish; Balban's tomb (first true arch)"
+            ],
+            [
+              "Khalji",
+              "True arch and dome; red sandstone with marble bands",
+              "Alai Darwaza; Siri fort; Jamaat Khana mosque"
+            ],
+            [
+              "Tughlaq",
+              "Sloping walls (batter); grey stone; austere",
+              "Tughlaqabad; tomb of Ghiyasuddin; Firoz Shah Kotla; Hauz Khas madrasa"
+            ],
+            [
+              "Sayyid and Lodi",
+              "Octagonal and square tombs in gardens; double dome",
+              "Tombs in Lodi Gardens; tomb of Sikandar Lodi; Moth ki Masjid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "provincial",
+      "title": "Provincial styles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Region",
+            "Features",
+            "Buildings"
+          ],
+          "rows": [
+            [
+              "Jaunpur (Sharqi)",
+              "Huge propylon screens; no minarets",
+              "Atala Masjid, Jama Masjid"
+            ],
+            [
+              "Bengal",
+              "Brick; curved bangla roofs; terracotta",
+              "Adina Masjid, Pandua; Dakhil Darwaza, Gaur"
+            ],
+            [
+              "Gujarat",
+              "Fine stone carving from the temple tradition; jalis",
+              "Jama Masjid and Sidi Saiyyed mosque, Ahmedabad; Champaner"
+            ],
+            [
+              "Malwa",
+              "Bold arches, coloured tiles; no minarets",
+              "Jahaz Mahal, Hindola Mahal and Hoshang Shah's marble tomb, Mandu"
+            ],
+            [
+              "Bijapur (Adil Shahi)",
+              "Bulbous domes on lotus petals; slender minars",
+              "Gol Gumbaz; Ibrahim Rauza"
+            ],
+            [
+              "Golconda and Hyderabad",
+              "Stucco ornament",
+              "Charminar (1591, Muhammad Quli Qutb Shah); Qutb Shahi tombs"
+            ],
+            [
+              "Bidar",
+              "Persian glazed tiles",
+              "Madrasa of Mahmud Gawan"
+            ],
+            [
+              "Kashmir",
+              "Timber with pyramidal roofs",
+              "Shah Hamadan mosque, Srinagar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mughal",
+      "title": "Mughal architecture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Buildings",
+            "Character"
+          ],
+          "rows": [
+            [
+              "Babur; Humayun",
+              "Gardens (Aram Bagh, Agra); Dinpanah",
+              "Persian charbagh introduced"
+            ],
+            [
+              "Sher Shah",
+              "Tomb at Sasaram; Qila-i-Kuhna mosque in the Purana Qila",
+              "Transition from Lodi to Mughal"
+            ],
+            [
+              "Akbar",
+              "Humayun's tomb (built early in his reign); Agra Fort; Fatehpur Sikri: Buland Darwaza, Panch Mahal, Diwan-i-Khas, tomb of Salim Chishti",
+              "Red sandstone; mix of arcuate and trabeate; Gujarati and Rajput motifs"
+            ],
+            [
+              "Jahangir",
+              "Akbar's tomb at Sikandra (no dome); Itimad-ud-daula's tomb; Shalimar Bagh, Srinagar",
+              "Marble and inlay begin"
+            ],
+            [
+              "Shah Jahan",
+              "Taj Mahal (1632-53; Ustad Ahmad Lahauri); Red Fort and Jama Masjid, Delhi; Moti Masjid, Agra",
+              "White marble, pietra dura, bulbous double domes, foliated arches"
+            ],
+            [
+              "Aurangzeb",
+              "Bibi ka Maqbara; Badshahi mosque, Lahore; Moti Masjid in the Red Fort",
+              "Decline in scale and finish"
+            ],
+            [
+              "Later",
+              "Safdarjung's tomb, Delhi (1754)",
+              "Last garden tomb of the tradition"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Akbar's tomb at Sikandra and the Panch Mahal show the trabeate idiom most clearly; the Buland Darwaza commemorates the Gujarat campaign."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Alai Darwaza - Iltutmish. 2. Gol Gumbaz - Bijapur. 3. Itimad-ud-daula's tomb - Nur Jahan. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the Alai Darwaza is Alauddin Khalji's gateway of 1311. Wrong.",
+            "Pair 2: Gol Gumbaz is the Adil Shahi mausoleum at Bijapur (Vijayapura). Correct.",
+            "Pair 3: Nur Jahan built it for her father Mirza Ghiyas Beg. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Humayun's tomb",
+            "definition": "Delhi, 1560s; red sandstone with marble; first monumental charbagh tomb with a double dome."
+          },
+          "b": {
+            "term": "Taj Mahal",
+            "definition": "Agra, 1632-53; white Makrana marble with pietra dura; tomb at the end, not the centre, of the charbagh."
+          },
+          "difference": "Sandstone prototype versus marble culmination.",
+          "test": "A tomb sited at the garden's centre points to Humayun's tomb.",
+          "common_error": "Crediting Humayun's tomb to Humayun himself."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of building and builder across Sultanate and Mughal periods; Alai Darwaza, Buland Darwaza and Bibi ka Maqbara are the usual traps."
+            },
+            {
+              "angle": "Statement set on features: true arch, double dome, pietra dura, batter; the trap gives pietra dura to Akbar's buildings generally."
+            },
+            {
+              "angle": "Assertion-reason: early Sultanate arches were corbelled because Indian masons were not yet practised in the true arch."
+            },
+            {
+              "angle": "Chronological ordering of Qutb Minar, Alai Darwaza, Humayun's tomb, Fatehpur Sikri and the Taj Mahal."
+            },
+            {
+              "angle": "Map or location: Mandu (Madhya Pradesh), Pandua (West Bengal), Sasaram (Bihar), Champaner (Gujarat), Bidar (Karnataka)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

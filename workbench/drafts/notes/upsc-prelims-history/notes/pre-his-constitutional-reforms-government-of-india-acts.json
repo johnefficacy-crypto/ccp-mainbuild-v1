@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-constitutional-reforms-government-of-india-acts",
+  "title": "Constitutional reforms: Regulating Act 1773 to the Indian Independence Act 1947",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "8c060e1c-e55a-481b-9676-6d0d49874acb",
+    "microtopic_name": "Constitutional reforms and Government of India Acts"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Regulating Act 1773; Pitt's India Act 1784; Charter Acts 1813, 1833, 1853",
+    "Government of India Acts 1858, 1919, 1935; Indian Councils Acts 1861, 1892, 1909",
+    "Indian Independence Act 1947",
+    "NCERT Class XI, Indian Constitution at Work; Bipan Chandra, History of Modern India"
+  ],
+  "one_line": "Each constitutional Act has one signature change: 1773 Governor-General of Bengal, 1833 Governor-General of India, 1858 Crown rule, 1909 separate electorates, 1919 dyarchy, 1935 provincial autonomy and federation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "reg",
+      "prompt": "What did the Regulating Act 1773 create?",
+      "answer": "A Governor-General of Bengal with a council of four, and a Supreme Court at Calcutta (1774).",
+      "section_key": "company"
+    },
+    {
+      "key": "c1833",
+      "prompt": "Which Act made the Governor-General of Bengal the Governor-General of India?",
+      "answer": "The Charter Act of 1833; Lord William Bentinck was the first.",
+      "section_key": "company"
+    },
+    {
+      "key": "c1853",
+      "prompt": "Which Act introduced open competition for the civil service?",
+      "answer": "The Charter Act of 1853.",
+      "section_key": "company"
+    },
+    {
+      "key": "a1861",
+      "prompt": "What did the Indian Councils Act 1861 introduce?",
+      "answer": "Indian non-official members in the legislative council, the portfolio system and the Viceroy's power to issue ordinances.",
+      "section_key": "crown"
+    },
+    {
+      "key": "a1909",
+      "prompt": "Who was the first Indian in the Viceroy's Executive Council?",
+      "answer": "Satyendra Prasad Sinha, as Law Member, in 1909.",
+      "section_key": "crown"
+    },
+    {
+      "key": "a1919",
+      "prompt": "What was dyarchy?",
+      "answer": "Division of provincial subjects into reserved (Governor and councillors) and transferred (ministers responsible to the legislature) under the 1919 Act.",
+      "section_key": "crown"
+    },
+    {
+      "key": "a1935",
+      "prompt": "Where did residuary powers lie under the 1935 Act?",
+      "answer": "With the Governor-General, who could assign a subject to the federal or provincial list.",
+      "section_key": "a1935"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "British constitutional law for India falls into **Company rule (1773-1858)** and **Crown rule (1858-1947)**. Parliament first regulated the Company, then replaced it, then admitted Indians to councils by slow steps. The Polity notes cover how the Constitution of 1950 borrowed from the 1935 Act; this note is the historical ladder."
+        }
+      ]
+    },
+    {
+      "key": "company",
+      "title": "Company rule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Act",
+            "Signature provisions"
+          ],
+          "rows": [
+            [
+              "Regulating Act 1773",
+              "Governor-General of Bengal (Warren Hastings) and council of four; Bombay and Madras subordinated; Supreme Court at Calcutta; servants barred from private trade and gifts"
+            ],
+            [
+              "Pitt's India Act 1784",
+              "Board of Control for political affairs, Court of Directors for commerce: 'double government'; territories called 'British possessions in India'"
+            ],
+            [
+              "Charter Act 1793",
+              "Extended the monopoly for 20 years; Board members paid from Indian revenue"
+            ],
+            [
+              "Charter Act 1813",
+              "Ended the trade monopoly except tea and trade with China; missionaries allowed; one lakh rupees for education"
+            ],
+            [
+              "Charter Act 1833",
+              "Governor-General of India with all legislative power; Company ceased to be a commercial body; Law Member (Macaulay) and Law Commission; no bar on Indians holding office (s. 87)"
+            ],
+            [
+              "Charter Act 1853",
+              "Legislative and executive functions of the council separated; six legislative members; open competition for the covenanted service (Macaulay Committee, 1854); no fixed term for the charter"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crown",
+      "title": "Crown rule to 1919",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Act",
+            "Signature provisions"
+          ],
+          "rows": [
+            [
+              "Government of India Act 1858",
+              "Crown takes over; Governor-General styled Viceroy (Canning); Secretary of State for India with a 15-member Council of India; Board of Control and Court of Directors abolished"
+            ],
+            [
+              "Indian Councils Act 1861",
+              "Indians nominated as non-officials (Raja of Benares, Maharaja of Patiala, Dinkar Rao in 1862); legislative powers restored to Bombay and Madras; portfolio system; ordinances"
+            ],
+            [
+              "Indian Councils Act 1892",
+              "More non-official members; indirect election in practice, though the word was not used; budget could be discussed and questions asked"
+            ],
+            [
+              "Indian Councils Act 1909 (Morley-Minto)",
+              "Central council raised from 16 to 60; non-official majority in provinces only; **separate electorates for Muslims**; supplementary questions and resolutions; Indian in the executive council"
+            ],
+            [
+              "Government of India Act 1919 (Montagu-Chelmsford)",
+              "**Dyarchy** in provinces; central and provincial subjects separated; bicameral central legislature; direct elections on a limited franchise; separate electorates extended to Sikhs, Indian Christians, Anglo-Indians and Europeans; Public Service Commission (set up 1926); High Commissioner for India in London; statutory commission after ten years"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 1919 Act followed **Montagu's declaration of 20 August 1917** promising 'responsible government' as the goal."
+        }
+      ]
+    },
+    {
+      "key": "a1935",
+      "title": "From 1927 to 1947",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1927-30",
+              "Simon Commission, with no Indian member; report 1930"
+            ],
+            [
+              "1928",
+              "Nehru Report: dominion status, joint electorates"
+            ],
+            [
+              "1930-32",
+              "Three Round Table Conferences"
+            ],
+            [
+              "1932",
+              "Communal Award (August); Poona Pact (September)"
+            ],
+            [
+              "1935",
+              "Government of India Act"
+            ],
+            [
+              "1947",
+              "Indian Independence Act: royal assent 18 July"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Federation",
+              "text": "An **All-India Federation** of provinces and princely states; it never came into being because the princes did not accede."
+            },
+            {
+              "label": "Lists",
+              "text": "**Federal (59), Provincial (54), Concurrent (36)**; residuary powers with the Governor-General."
+            },
+            {
+              "label": "Provinces",
+              "text": "Dyarchy abolished; **provincial autonomy** with responsible ministries (from 1937); bicameral legislatures in six of eleven provinces."
+            },
+            {
+              "label": "Centre",
+              "text": "Dyarchy proposed at the centre; not implemented."
+            },
+            {
+              "label": "Institutions",
+              "text": "**Federal Court (1937)**, Reserve Bank of India, Federal and Provincial Public Service Commissions."
+            },
+            {
+              "label": "Other",
+              "text": "Council of India abolished; Burma separated; Sind and Orissa made provinces; franchise widened to about 10 per cent; separate electorates continued and special representation given to women and labour, with reserved seats for the depressed classes under the Poona Pact."
+            },
+            {
+              "label": "1947 Act",
+              "text": "Two dominions from 15 August 1947; British paramountcy over the princely states lapsed; the office of Secretary of State for India abolished; each Constituent Assembly made sovereign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Government of India Act 1919: 1. It introduced dyarchy at the centre. 2. It provided for a bicameral legislature at the centre. 3. It introduced separate electorates for the first time. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: dyarchy under the 1919 Act was provincial; dyarchy at the centre was only proposed in 1935. Wrong.",
+            "Statement 2: Council of State and Legislative Assembly. Correct.",
+            "Statement 3: separate electorates began in 1909; 1919 extended them. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dyarchy (1919)",
+            "definition": "Provincial executive split into reserved subjects under the Governor and transferred subjects under ministers."
+          },
+          "b": {
+            "term": "Provincial autonomy (1935)",
+            "definition": "All provincial subjects under ministers responsible to the legislature; Governor kept special responsibilities."
+          },
+          "difference": "Partial responsibility versus full responsibility in the provinces.",
+          "test": "Reserved and transferred belong to 1919; three lists and federation to 1935.",
+          "common_error": "Saying the federation of 1935 actually functioned."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on one Act containing a provision of another; 1909 versus 1919 on separate electorates and 1919 versus 1935 on dyarchy are the classic traps."
+            },
+            {
+              "angle": "Pair-matching of Act and feature: 1773-Supreme Court, 1813-end of trade monopoly, 1853-open competition, 1861-portfolio system."
+            },
+            {
+              "angle": "Chronological ordering of the Simon Commission, Nehru Report, Communal Award, Poona Pact and the 1935 Act."
+            },
+            {
+              "angle": "Assertion-reason: the 1858 Act is called the Act for the Better Government of India because it ended the double government of 1784."
+            },
+            {
+              "angle": "'First' questions: first Governor-General of Bengal, of India, first Viceroy, first Indian Law Member."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

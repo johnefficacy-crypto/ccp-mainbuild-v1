@@ -1,0 +1,392 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-bhakti-movement",
+  "title": "Bhakti movement: Alvars and Nayanars, acharyas and the sants",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "11f635d2-5609-4ad9-8a5e-213a185b9254",
+    "microtopic_name": "Bhakti movement"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II (Bhakti-Sufi Traditions)",
+    "NCERT Class VII, Our Pasts II (Devotional Paths to the Divine)",
+    "Satish Chandra, History of Medieval India",
+    "Guru Granth Sahib; Kabir's Bijak"
+  ],
+  "one_line": "Bhakti began with the Tamil Alvars and Nayanars, gained a philosophy from Ramanuja and later acharyas, and spread north through nirguna sants such as Kabir and Nanak and saguna poets such as Tulsidas.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "alvar",
+      "prompt": "How many Alvars and Nayanars were there?",
+      "answer": "Twelve Alvars (Vaishnava) and sixty-three Nayanars (Shaiva).",
+      "section_key": "south"
+    },
+    {
+      "key": "prabandham",
+      "prompt": "What is the Nalayira Divya Prabandham?",
+      "answer": "The 4,000 hymns of the Alvars, compiled by Nathamuni; called the Tamil Veda.",
+      "section_key": "south"
+    },
+    {
+      "key": "philosophy",
+      "prompt": "Match Shankara, Ramanuja and Madhva with their schools.",
+      "answer": "Advaita, Vishishtadvaita and Dvaita respectively.",
+      "section_key": "acharya"
+    },
+    {
+      "key": "basava",
+      "prompt": "Who founded the Virashaiva (Lingayat) movement?",
+      "answer": "Basavanna, minister of the Kalachuri king Bijjala in twelfth-century Karnataka; its sayings are vachanas.",
+      "section_key": "acharya"
+    },
+    {
+      "key": "nirguna",
+      "prompt": "Which sants worshipped a formless God?",
+      "answer": "Kabir, Guru Nanak, Ravidas and Dadu Dayal, the nirguna stream.",
+      "section_key": "north"
+    },
+    {
+      "key": "shankar",
+      "prompt": "What did Shankaradeva found in Assam?",
+      "answer": "Ekasarana Dharma, with sattras (monasteries) and namghars (prayer halls); he composed Borgeets and Ankiya Nat.",
+      "section_key": "north"
+    },
+    {
+      "key": "granth",
+      "prompt": "Who compiled the Adi Granth and when?",
+      "answer": "Guru Arjan, the fifth Sikh Guru, in 1604.",
+      "section_key": "sikh"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bhakti means loving devotion to a personal God as the path to salvation, open to all regardless of caste or gender, expressed in the people's languages. The sibling Mains note examines its social impact; the Sufi note covers the parallel Islamic tradition."
+        }
+      ]
+    },
+    {
+      "key": "south",
+      "title": "Alvars and Nayanars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Alvars",
+            "Nayanars"
+          ],
+          "rows": [
+            [
+              "Deity",
+              "Vishnu",
+              "Shiva"
+            ],
+            [
+              "Number",
+              "12",
+              "63"
+            ],
+            [
+              "Hymns",
+              "Nalayira Divya Prabandham",
+              "Tevaram (Appar, Sambandar, Sundarar) within the Tirumurai"
+            ],
+            [
+              "Compiler",
+              "Nathamuni",
+              "Nambi Andar Nambi"
+            ],
+            [
+              "Women saints",
+              "Andal (Tiruppavai)",
+              "Karaikkal Ammaiyar"
+            ],
+            [
+              "Other names",
+              "Nammalvar (Tiruvaymoli), Periyalvar, Tiruppan Alvar",
+              "Manikkavachakar (Tiruvachakam)"
+            ],
+            [
+              "Hagiography",
+              "Guruparampara",
+              "Sekkilar's Periyapuranam"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "They came from all castes, including untouchable groups, and were patronised by Pallava and Chola kings, who built temples at the sites they sang about."
+        }
+      ]
+    },
+    {
+      "key": "acharya",
+      "title": "Philosophers and southern sects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Teacher",
+            "Century",
+            "Doctrine",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Shankara",
+              "8th",
+              "Advaita (non-dualism)",
+              "Born at Kaladi; four mathas"
+            ],
+            [
+              "Ramanuja",
+              "11th-12th",
+              "Vishishtadvaita (qualified non-dualism)",
+              "Sri Bhashya; Srirangam"
+            ],
+            [
+              "Nimbarka",
+              "12th-13th",
+              "Dvaitadvaita",
+              "Radha-Krishna devotion"
+            ],
+            [
+              "Madhva",
+              "13th",
+              "Dvaita (dualism)",
+              "Udupi"
+            ],
+            [
+              "Vallabha",
+              "15th-16th",
+              "Shuddhadvaita",
+              "Pushti Marg; Krishna as Shrinathji"
+            ],
+            [
+              "Chaitanya",
+              "15th-16th",
+              "Achintya Bhedabheda",
+              "Bengal; sankirtan; Gaudiya Vaishnavism"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Virashaivas",
+              "text": "**Basavanna**, Allama Prabhu and Akka Mahadevi; rejected caste, ritual and the theory of rebirth; **vachanas** in Kannada; the Anubhava Mantapa as a hall of discussion; burial instead of cremation."
+            },
+            {
+              "label": "Varkaris of Maharashtra",
+              "text": "Devotees of **Vithoba of Pandharpur**: Jnaneshwar (Jnaneshwari), Namdev, Eknath, Tukaram (abhangas). Ramdas (Dasbodh) was Shivaji's contemporary."
+            },
+            {
+              "label": "Haridasas of Karnataka",
+              "text": "Purandaradasa and Kanakadasa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "north",
+      "title": "Sants and poets of the north and east",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Saint",
+            "Region and language",
+            "Stream",
+            "Work or fact"
+          ],
+          "rows": [
+            [
+              "Ramananda",
+              "Varanasi",
+              "Rama bhakti",
+              "Disciples of many castes"
+            ],
+            [
+              "Kabir",
+              "Varanasi; Sant Bhasha",
+              "Nirguna",
+              "Bijak; dohas; weaver; verses in the Guru Granth Sahib"
+            ],
+            [
+              "Ravidas",
+              "Varanasi",
+              "Nirguna",
+              "Leather-worker; 'Begumpura'"
+            ],
+            [
+              "Guru Nanak",
+              "Punjab",
+              "Nirguna",
+              "Born 1469 at Talwandi; settled at Kartarpur; Japji"
+            ],
+            [
+              "Dadu Dayal",
+              "Rajasthan",
+              "Nirguna",
+              "Dadu Panth"
+            ],
+            [
+              "Surdas",
+              "Braj",
+              "Saguna: Krishna",
+              "Sursagar; one of the Ashtachhap"
+            ],
+            [
+              "Tulsidas",
+              "Awadhi",
+              "Saguna: Rama",
+              "Ramcharitmanas (begun 1574)"
+            ],
+            [
+              "Mirabai",
+              "Mewar; Rajasthani and Braj",
+              "Saguna: Krishna",
+              "Bhajans; guru said to be Ravidas"
+            ],
+            [
+              "Narsinh Mehta",
+              "Gujarat",
+              "Saguna: Krishna",
+              "'Vaishnava Jana To'"
+            ],
+            [
+              "Shankaradeva",
+              "Assam",
+              "Vishnu-Krishna",
+              "Kirtana-ghosha; Sattriya dance grew in his sattras"
+            ],
+            [
+              "Lal Ded",
+              "Kashmir",
+              "Shaiva",
+              "Vakhs in Kashmiri"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sikh",
+      "title": "The Sikh Gurus",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Guru",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Nanak (1)",
+              "Founder; langar and sangat"
+            ],
+            [
+              "Angad (2)",
+              "Gurmukhi script"
+            ],
+            [
+              "Amar Das (3)",
+              "Manji system"
+            ],
+            [
+              "Ram Das (4)",
+              "Founded Amritsar"
+            ],
+            [
+              "Arjan (5)",
+              "Adi Granth, Harmandir Sahib; executed 1606"
+            ],
+            [
+              "Hargobind (6)",
+              "Akal Takht; miri and piri"
+            ],
+            [
+              "Tegh Bahadur (9)",
+              "Executed in Delhi, 1675"
+            ],
+            [
+              "Gobind Singh (10)",
+              "Khalsa at Anandpur, 1699; ended the line of human Gurus"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Kabir and Tulsidas both belonged to the nirguna stream. 2. The Tevaram is a collection of Vaishnava hymns. 3. Vallabhacharya propounded Shuddhadvaita. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Tulsidas worshipped Rama with attributes (saguna). Wrong.",
+            "Statement 2: the Tevaram is Shaiva; the Vaishnava corpus is the Divya Prabandham. Wrong.",
+            "Statement 3: Vallabha's school is Shuddhadvaita. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nirguna bhakti",
+            "definition": "Devotion to a formless God without attributes; rejects idols and avatars. Kabir, Nanak, Ravidas."
+          },
+          "b": {
+            "term": "Saguna bhakti",
+            "definition": "Devotion to God with form, as Rama or Krishna. Tulsidas, Surdas, Mirabai, Chaitanya."
+          },
+          "difference": "Formless Absolute versus God with form and incarnations.",
+          "test": "Mention of idol or avatar worship rules out the nirguna sants.",
+          "common_error": "Classing Ramananda's disciple Kabir as a Rama devotee in the saguna sense."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of saint and region: Shankaradeva-Assam, Narsinh Mehta-Gujarat, Tukaram-Maharashtra, Lal Ded-Kashmir, Chaitanya-Bengal."
+            },
+            {
+              "angle": "Statement set on the Lingayats: rejected caste and rebirth, bury the dead; the trap says they upheld Vedic ritual."
+            },
+            {
+              "angle": "Assertion-reason: bhakti poets used regional languages because they addressed people outside the Sanskrit-educated elite."
+            },
+            {
+              "angle": "Chronological ordering of Shankara, Ramanuja, Kabir and Tulsidas, or of the Sikh Gurus."
+            },
+            {
+              "angle": "Doctrine matching: Advaita, Vishishtadvaita, Dvaita, Dvaitadvaita, Shuddhadvaita with their teachers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

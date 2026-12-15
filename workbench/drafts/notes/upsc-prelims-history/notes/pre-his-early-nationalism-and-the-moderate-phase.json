@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-early-nationalism-and-the-moderate-phase",
+  "title": "Early nationalism: associations, Congress sessions, Moderates, Swadeshi and Home Rule",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "3e240607-c748-46ee-8239-85cecb1a0d39",
+    "microtopic_name": "Early nationalism and the moderate phase"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bipan Chandra and others, India's Struggle for Independence",
+    "NCERT Class VIII, Our Pasts III (The Making of the National Movement)",
+    "Dadabhai Naoroji, Poverty and Un-British Rule in India (1901)",
+    "Sumit Sarkar, Modern India 1885-1947"
+  ],
+  "one_line": "The Indian National Congress first met at Bombay in December 1885 with 72 delegates under W.C. Bonnerjee; Moderate petitioning gave way after Bengal's partition in 1905 to Swadeshi and the Surat split of 1907.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Where and when was the first Congress session held?",
+      "answer": "Gokuldas Tejpal Sanskrit College, Bombay, 28-31 December 1885; 72 delegates; president W.C. Bonnerjee.",
+      "section_key": "congress"
+    },
+    {
+      "key": "ia",
+      "prompt": "Who founded the Indian Association and when?",
+      "answer": "Surendranath Banerjea and Ananda Mohan Bose, at Calcutta in 1876.",
+      "section_key": "before"
+    },
+    {
+      "key": "drain",
+      "prompt": "Who put forward the drain of wealth theory?",
+      "answer": "Dadabhai Naoroji; developed in 'Poverty and Un-British Rule in India'.",
+      "section_key": "moderate"
+    },
+    {
+      "key": "partition",
+      "prompt": "When did the partition of Bengal take effect?",
+      "answer": "16 October 1905, under Curzon; annulled in 1911.",
+      "section_key": "swadeshi"
+    },
+    {
+      "key": "surat",
+      "prompt": "When and under whose presidency did Congress split?",
+      "answer": "At Surat in 1907; Rash Behari Ghosh presided.",
+      "section_key": "swadeshi"
+    },
+    {
+      "key": "league",
+      "prompt": "When and where was the Muslim League founded?",
+      "answer": "30 December 1906 at Dacca; Aga Khan, Nawab Salimullah and Mohsin-ul-Mulk were its founders.",
+      "section_key": "swadeshi"
+    },
+    {
+      "key": "homerule",
+      "prompt": "Who started the Home Rule Leagues?",
+      "answer": "Tilak in April 1916 and Annie Besant in September 1916.",
+      "section_key": "swadeshi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nationalism grew from colonial economic policy, Western education, the press, railways and reaction to measures such as the **Vernacular Press Act and Arms Act (1878, Lytton)** and the **Ilbert Bill controversy (1883, Ripon)**. The 'safety valve' view, that A.O. Hume founded the Congress to forestall unrest, was popularised by Lala Lajpat Rai; Bipan Chandra argues the Indian leaders used Hume as a 'lightning conductor'."
+        }
+      ]
+    },
+    {
+      "key": "before",
+      "title": "Associations before the Congress",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Association",
+            "Year",
+            "Place",
+            "Leaders"
+          ],
+          "rows": [
+            [
+              "Landholders' Society",
+              "1838",
+              "Calcutta",
+              "Dwarkanath Tagore"
+            ],
+            [
+              "British Indian Association",
+              "1851",
+              "Calcutta",
+              "Radhakanta Deb, Debendranath Tagore"
+            ],
+            [
+              "East India Association",
+              "1866",
+              "London",
+              "Dadabhai Naoroji"
+            ],
+            [
+              "Poona Sarvajanik Sabha",
+              "1870",
+              "Poona",
+              "M.G. Ranade, G.V. Joshi"
+            ],
+            [
+              "Indian Association",
+              "1876",
+              "Calcutta",
+              "Surendranath Banerjea, Ananda Mohan Bose"
+            ],
+            [
+              "Madras Mahajana Sabha",
+              "1884",
+              "Madras",
+              "M. Viraraghavachari, G. Subramania Iyer, P. Ananda Charlu"
+            ],
+            [
+              "Bombay Presidency Association",
+              "1885",
+              "Bombay",
+              "Pherozeshah Mehta, K.T. Telang, Badruddin Tyabji"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "congress",
+      "title": "Congress sessions to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Place",
+            "President",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "1885",
+              "Bombay",
+              "W.C. Bonnerjee",
+              "First session; Dufferin was Viceroy"
+            ],
+            [
+              "1886",
+              "Calcutta",
+              "Dadabhai Naoroji",
+              "—"
+            ],
+            [
+              "1887",
+              "Madras",
+              "Badruddin Tyabji",
+              "First Muslim president"
+            ],
+            [
+              "1888",
+              "Allahabad",
+              "George Yule",
+              "First English president"
+            ],
+            [
+              "1896",
+              "Calcutta",
+              "Rahimtulla Sayani",
+              "Vande Mataram first sung"
+            ],
+            [
+              "1905",
+              "Banaras",
+              "G.K. Gokhale",
+              "Supported Swadeshi in Bengal"
+            ],
+            [
+              "1906",
+              "Calcutta",
+              "Dadabhai Naoroji",
+              "Swaraj declared the goal; resolutions on Swadeshi, boycott, national education"
+            ],
+            [
+              "1907",
+              "Surat",
+              "Rash Behari Ghosh",
+              "Split"
+            ],
+            [
+              "1911",
+              "Calcutta",
+              "B.N. Dar",
+              "Jana Gana Mana first sung"
+            ],
+            [
+              "1916",
+              "Lucknow",
+              "A.C. Mazumdar",
+              "Reunion; Lucknow Pact with the League"
+            ],
+            [
+              "1917",
+              "Calcutta",
+              "Annie Besant",
+              "First woman president"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "moderate",
+      "title": "The Moderates, 1885-1905",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Leaders",
+              "text": "Naoroji, Pherozeshah Mehta, Gokhale, Surendranath Banerjea, Ranade, R.C. Dutt, Dinshaw Wacha."
+            },
+            {
+              "label": "Method",
+              "text": "Constitutional agitation: petitions, resolutions, delegations to Britain; faith in British justice."
+            },
+            {
+              "label": "Demands",
+              "text": "Larger, elected councils with budget powers; simultaneous ICS examinations in India and England; separation of judiciary and executive; lower military spending and salt tax; repeal of the Arms Act."
+            },
+            {
+              "label": "Economic critique",
+              "text": "Drain theory; **R.C. Dutt's Economic History of India**; Naoroji was the first Indian in the House of Commons (1892)."
+            },
+            {
+              "label": "Gains",
+              "text": "Indian Councils Act 1892; Welby Commission on expenditure (1895); a national platform and political education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "swadeshi",
+      "title": "From Swadeshi to Home Rule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1905",
+              "Partition announced in July; boycott resolution at Calcutta Town Hall, 7 August; partition in force 16 October, observed as a day of mourning and rakhi-tying"
+            ],
+            [
+              "1905-08",
+              "Swadeshi and boycott; national education (National Council of Education, 1906); Bengal Chemicals (P.C. Ray); Tilak, Lajpat Rai, Bipin Chandra Pal and Aurobindo lead the Extremists"
+            ],
+            [
+              "1906",
+              "Muslim League; Simla deputation to Minto"
+            ],
+            [
+              "1907",
+              "Surat split"
+            ],
+            [
+              "1908",
+              "Tilak sentenced to six years at Mandalay"
+            ],
+            [
+              "1911",
+              "Partition annulled; capital shifted from Calcutta to Delhi"
+            ],
+            [
+              "1916",
+              "Home Rule Leagues; Lucknow Pact accepts separate electorates"
+            ],
+            [
+              "1917",
+              "Montagu's August declaration"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tilak's League worked in Maharashtra (excluding Bombay city), Karnataka, the Central Provinces and Berar; Besant's covered the rest of India."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. The first session of the Congress was presided over by Dadabhai Naoroji. 2. The Surat split took place before the foundation of the Muslim League. 3. Annie Besant was the first woman president of the Congress. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: W.C. Bonnerjee presided in 1885; Naoroji in 1886. Wrong.",
+            "Statement 2: League, December 1906; Surat, December 1907. Wrong.",
+            "Statement 3: Calcutta, 1917. Correct; Sarojini Naidu (1925) was the first Indian woman.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Moderates",
+            "definition": "Early Congress leaders who sought reform within British rule by petition and persuasion."
+          },
+          "b": {
+            "term": "Extremists",
+            "definition": "Tilak, Pal, Lajpat Rai, Aurobindo: swaraj through boycott, passive resistance and mass action."
+          },
+          "difference": "Difference of method and pace more than of ultimate aim.",
+          "test": "Both backed Swadeshi in Bengal; they differed on extending boycott to all India.",
+          "common_error": "Describing Extremists as advocates of armed revolution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of associations with founders or cities; East India Association (London) is the usual trap."
+            },
+            {
+              "angle": "Statement set on Moderate demands; the trap includes complete independence or universal franchise."
+            },
+            {
+              "angle": "Chronological ordering of the Ilbert Bill, the first Congress, the partition of Bengal, the Muslim League and the Surat split."
+            },
+            {
+              "angle": "Assertion-reason: Curzon partitioned Bengal on the stated ground of administrative convenience, while nationalists saw an attempt to divide."
+            },
+            {
+              "angle": "'First' questions on Congress sessions: first Muslim, English and woman presidents; first singing of the two songs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

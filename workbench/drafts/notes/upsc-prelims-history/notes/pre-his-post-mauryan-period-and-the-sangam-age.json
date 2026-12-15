@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-post-mauryan-period-and-the-sangam-age",
+  "title": "Post-Mauryan period and the Sangam age: dynasties, art schools and Tamil kingdoms",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "64bfe1f1-083a-4c78-8227-a8f5f89deef4",
+    "microtopic_name": "Post-Mauryan period and the Sangam age"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Kings, Farmers and Towns)",
+    "R.S. Sharma, India's Ancient Past",
+    "Periplus of the Erythraean Sea; Sangam anthologies (Ettutogai, Pattuppattu)",
+    "NCERT Class XI, An Introduction to Indian Art"
+  ],
+  "one_line": "Between about 200 BCE and 300 CE, Shungas, Satavahanas, Indo-Greeks, Shakas and Kushanas ruled the north and Deccan, while Chera, Chola and Pandya chiefs of the Sangam age traded with Rome.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gold",
+      "prompt": "Who issued the first gold coins in India, and who issued them on a large scale?",
+      "answer": "The Indo-Greeks issued the first; the Kushanas, from Vima Kadphises, issued gold in large numbers.",
+      "section_key": "north"
+    },
+    {
+      "key": "shaka",
+      "prompt": "Which era is linked with Kanishka?",
+      "answer": "The Shaka era of 78 CE, the basis of India's national calendar.",
+      "section_key": "north"
+    },
+    {
+      "key": "junagadh",
+      "prompt": "What does Rudradaman's Junagadh inscription record?",
+      "answer": "Repair of the Sudarshana lake, about 150 CE; it is the first long inscription in chaste Sanskrit.",
+      "section_key": "north"
+    },
+    {
+      "key": "nasik",
+      "prompt": "Which inscription describes Gautamiputra Satakarni's achievements?",
+      "answer": "The Nasik inscription of his mother Gautami Balashri.",
+      "section_key": "north"
+    },
+    {
+      "key": "emblems",
+      "prompt": "Give the emblems of the three Sangam kingdoms.",
+      "answer": "Chera: bow; Chola: tiger; Pandya: fish (carp).",
+      "section_key": "sangam"
+    },
+    {
+      "key": "tinai",
+      "prompt": "Name the five tinais of Sangam poetry.",
+      "answer": "Kurinji (hills), mullai (pasture), marutam (farmland), neytal (coast) and palai (dry land).",
+      "section_key": "sangam"
+    },
+    {
+      "key": "epics",
+      "prompt": "Who wrote Silappadikaram and Manimekalai?",
+      "answer": "Ilango Adigal and Sattanar respectively.",
+      "section_key": "sangam"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After the Mauryas, no single power held the subcontinent. Native dynasties (Shungas, Kanvas, Satavahanas, Kharavela's Chedis) and Central Asian entrants (Indo-Greeks, Shakas, Parthians, Kushanas) ruled side by side. The period is marked by booming trade along the Silk Route and with Rome, the spread of coinage, Mahayana Buddhism and three schools of sculpture. In the far south, Sangam poetry records the three crowned kings (muvendar)."
+        }
+      ]
+    },
+    {
+      "key": "north",
+      "title": "Dynasties of the north and Deccan",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Key rulers",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Shunga",
+              "Pushyamitra, Agnimitra",
+              "Capital Pataliputra, later Vidisha; Patanjali's Mahabhashya; Bharhut stupa railings; Heliodorus' Garuda pillar at Besnagar"
+            ],
+            [
+              "Kanva",
+              "Vasudeva",
+              "Short-lived successors of the Shungas"
+            ],
+            [
+              "Chedi of Kalinga",
+              "Kharavela",
+              "Hathigumpha inscription, Udayagiri; Jain patron"
+            ],
+            [
+              "Satavahana",
+              "Simuka, Gautamiputra Satakarni, Vasishthiputra Pulumavi, Yajna Sri Satakarni, Hala",
+              "Pratishthana (Paithan); earliest royal land grants to brahmanas and monks; lead and potin coins; metronymics; Hala's Gathasaptashati in Prakrit"
+            ],
+            [
+              "Indo-Greek",
+              "Demetrius, Menander (Milinda)",
+              "First coins bearing rulers' names and portraits; Sakala (Sialkot)"
+            ],
+            [
+              "Shaka (Western Kshatrapas)",
+              "Nahapana, Rudradaman I",
+              "Ujjain; Junagadh inscription"
+            ],
+            [
+              "Parthian",
+              "Gondophernes",
+              "St Thomas said to have visited his court"
+            ],
+            [
+              "Kushana",
+              "Kujula and Vima Kadphises, Kanishka, Huvishka, Vasudeva",
+              "Purushapura (Peshawar) and Mathura; Fourth Buddhist Council; Ashvaghosha, Nagarjuna, Charaka at Kanishka's court; Rabatak inscription"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art",
+      "title": "Three schools of sculpture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Gandhara",
+            "Mathura",
+            "Amaravati"
+          ],
+          "rows": [
+            [
+              "Region",
+              "North-west (Taxila, Peshawar)",
+              "Mathura",
+              "Krishna-Godavari delta"
+            ],
+            [
+              "Stone",
+              "Grey-blue schist; later stucco",
+              "Spotted red sandstone",
+              "White limestone ('marble')"
+            ],
+            [
+              "Influence",
+              "Greco-Roman",
+              "Indigenous",
+              "Indigenous"
+            ],
+            [
+              "Patrons",
+              "Kushanas",
+              "Kushanas",
+              "Satavahanas, Ikshvakus"
+            ],
+            [
+              "Themes",
+              "Buddhist only; wavy hair, muscular body, heavy drapery",
+              "Buddhist, Jain and Brahmanical; fleshy, smiling Buddha",
+              "Narrative panels of the Buddha's life and Jatakas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sangam",
+      "title": "The Sangam age",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Kingdom",
+            "Capital",
+            "Port",
+            "Emblem",
+            "Famous ruler"
+          ],
+          "rows": [
+            [
+              "Chera",
+              "Vanji (Karur)",
+              "Muziris, Tondi",
+              "Bow",
+              "Senguttuvan, who began the Pattini (Kannagi) cult"
+            ],
+            [
+              "Chola",
+              "Uraiyur; later Puhar",
+              "Puhar (Kaveripattinam)",
+              "Tiger",
+              "Karikala: battle of Venni; Kallanai on the Kaveri"
+            ],
+            [
+              "Pandya",
+              "Madurai",
+              "Korkai (pearls)",
+              "Fish",
+              "Nedunjeliyan: battle of Talaiyalanganam"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Literature",
+              "text": "**Tolkappiyam** (grammar), Ettutogai (eight anthologies), Pattuppattu (ten idylls), Patinenkilkanakku (eighteen minor works, including the **Tirukkural** of Tiruvalluvar). Poems are **akam** (love) or **puram** (war and public life)."
+            },
+            {
+              "label": "Tinai deities",
+              "text": "Kurinji: Murugan; mullai: Mayon (Vishnu); marutam: Indra; neytal: Varuna; palai: Korravai."
+            },
+            {
+              "label": "Tradition of three Sangams",
+              "text": "Held at Then-Madurai, Kapatapuram and Madurai under Pandya patronage; only works of the third survive."
+            },
+            {
+              "label": "Trade",
+              "text": "Yavana (Roman) ships used the monsoon; pepper, pearls, muslin and beryl went out; gold and wine came in. **Arikamedu** near Puducherry was an Indo-Roman trading station; Roman coin hoards cluster around Coimbatore."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Gandhara school - spotted red sandstone. 2. Korkai - Pandya port. 3. Hathigumpha inscription - Rudradaman. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Gandhara used grey schist; spotted red sandstone is Mathura. Wrong.",
+            "Pair 2: Korkai, the pearl-fishery port, was Pandya. Correct.",
+            "Pair 3: Hathigumpha is Kharavela's; Rudradaman's is Junagadh. Wrong.",
+            "Count: one."
+          ],
+          "answer": "Only one pair."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gandhara school",
+            "definition": "North-western school in grey schist; Greco-Roman style; Buddhist subjects only."
+          },
+          "b": {
+            "term": "Mathura school",
+            "definition": "School of the Yamuna region in spotted red sandstone; indigenous style; Buddhist, Jain and Hindu images."
+          },
+          "difference": "Foreign influence and schist versus indigenous style and red sandstone.",
+          "test": "Both flourished under the Kushanas, so the patron does not separate them; the stone does.",
+          "common_error": "Saying Mathura borrowed its Buddha image from Gandhara; the two developed independently."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Satavahanas: land grants, lead coins, Prakrit, metronymics; the trap says they issued mainly gold coins."
+            },
+            {
+              "angle": "Pair-matching of inscriptions and rulers: Junagadh-Rudradaman, Hathigumpha-Kharavela, Nasik-Gautami Balashri, Besnagar-Heliodorus."
+            },
+            {
+              "angle": "Assertion-reason: Roman gold reached south India because the balance of trade favoured India (Pliny's complaint)."
+            },
+            {
+              "angle": "Chronological ordering of Pushyamitra Shunga, Menander, Kanishka and Rudradaman."
+            },
+            {
+              "angle": "Map or location: Muziris (Kerala coast), Arikamedu (Puducherry), Puhar (Kaveri mouth), Korkai (Tamraparni), Pratishthana (Godavari)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

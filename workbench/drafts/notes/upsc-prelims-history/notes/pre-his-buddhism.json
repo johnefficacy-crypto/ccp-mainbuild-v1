@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-buddhism",
+  "title": "Buddhism: life of the Buddha, doctrine, councils and schools",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "5cd4d5a6-5d34-47e7-8f8d-f465541a446f",
+    "microtopic_name": "Buddhism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Thinkers, Beliefs and Buildings)",
+    "R.S. Sharma, India's Ancient Past",
+    "Pali Tipitaka: Vinaya, Sutta and Abhidhamma Pitakas",
+    "NCERT Class XI, An Introduction to Indian Art"
+  ],
+  "one_line": "Buddhism rests on the Four Noble Truths and the Eightfold Path; four councils from Rajagriha to Kashmir fixed its canon and split it into Theravada and Mahayana, with Vajrayana arising later.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "places",
+      "prompt": "Name the four places tied to the Buddha's birth, enlightenment, first sermon and death.",
+      "answer": "Lumbini, Bodh Gaya, Sarnath and Kushinagar.",
+      "section_key": "life"
+    },
+    {
+      "key": "first",
+      "prompt": "Who presided over the First Buddhist Council and what was compiled?",
+      "answer": "Mahakassapa, at Rajagriha under Ajatashatru; Ananda recited the Sutta Pitaka and Upali the Vinaya Pitaka.",
+      "section_key": "councils"
+    },
+    {
+      "key": "third",
+      "prompt": "Which council was held under Ashoka?",
+      "answer": "The Third, at Pataliputra, presided over by Moggaliputta Tissa; the Abhidhamma Pitaka was completed.",
+      "section_key": "councils"
+    },
+    {
+      "key": "fourth",
+      "prompt": "Where and under whom was the Fourth Council held?",
+      "answer": "Kundalavana, Kashmir, under Kanishka; president Vasumitra, vice-president Ashvaghosha.",
+      "section_key": "councils"
+    },
+    {
+      "key": "milinda",
+      "prompt": "What is the Milindapanha?",
+      "answer": "A Pali dialogue between the Indo-Greek king Menander (Milinda) and the monk Nagasena.",
+      "section_key": "schools"
+    },
+    {
+      "key": "bhumi",
+      "prompt": "Which mudra marks the Buddha's enlightenment?",
+      "answer": "Bhumisparsha, the right hand touching the earth to call it to witness.",
+      "section_key": "life"
+    },
+    {
+      "key": "maitreya",
+      "prompt": "Who is the future Buddha?",
+      "answer": "Maitreya; Avalokiteshvara is the bodhisattva of compassion and Manjushri of wisdom.",
+      "section_key": "schools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Buddhism arose in the sixth to fifth century BCE in the middle Ganga plain, alongside Jainism and the Ajivikas, when iron-based agriculture, towns, trade and new kingdoms unsettled the Vedic ritual order. The Buddha taught in **Pali-like Prakrit**, admitted all varnas and, after Ananda's pleading, women into the sangha; **Mahaprajapati Gautami** was the first nun."
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "title": "Life of the Buddha",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Place",
+            "Symbol in early art"
+          ],
+          "rows": [
+            [
+              "Birth (traditionally 563 BCE)",
+              "Lumbini, Nepal; Shakya clan of Kapilavastu",
+              "Lotus and bull"
+            ],
+            [
+              "Great Departure (Mahabhinishkramana)",
+              "Left Kapilavastu at 29",
+              "Horse"
+            ],
+            [
+              "Enlightenment (Nirvana)",
+              "Bodh Gaya, on the Niranjana, at 35",
+              "Bodhi tree"
+            ],
+            [
+              "First sermon (Dhammachakkapavattana)",
+              "Deer Park, Sarnath",
+              "Wheel"
+            ],
+            [
+              "Death (Mahaparinirvana)",
+              "Kushinagar, at 80",
+              "Stupa"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mudra",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Bhumisparsha",
+              "Earth-touching; enlightenment"
+            ],
+            [
+              "Dharmachakra",
+              "Turning the wheel; first sermon"
+            ],
+            [
+              "Abhaya",
+              "Fearlessness, protection"
+            ],
+            [
+              "Dhyana",
+              "Meditation"
+            ],
+            [
+              "Varada",
+              "Giving of boons"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "doctrine",
+      "title": "Doctrine",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Four Noble Truths",
+              "text": "There is suffering (dukkha); it has a cause (desire, tanha); it can cease (nirvana); the way is the Eightfold Path."
+            },
+            {
+              "label": "Eightfold Path",
+              "text": "Right view, resolve, speech, action, livelihood, effort, mindfulness and concentration. It is the **Middle Path** between indulgence and extreme asceticism."
+            },
+            {
+              "label": "Key ideas",
+              "text": "**Anatta** (no permanent soul), **anicca** (impermanence), **pratityasamutpada** (dependent origination). The Buddha stayed silent on metaphysical questions about God and the soul."
+            },
+            {
+              "label": "Three Jewels",
+              "text": "Buddha, Dhamma, Sangha."
+            },
+            {
+              "label": "Canon",
+              "text": "The **Tipitaka** in Pali: Vinaya (monastic rules), Sutta (discourses; includes the Jatakas and Dhammapada), Abhidhamma (philosophy)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "councils",
+      "title": "The four councils",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Council",
+            "Place",
+            "King",
+            "President",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "First, about 483 BCE",
+              "Rajagriha (Saptaparni cave)",
+              "Ajatashatru",
+              "Mahakassapa",
+              "Sutta and Vinaya Pitakas recited"
+            ],
+            [
+              "Second, about 383 BCE",
+              "Vaishali",
+              "Kalashoka",
+              "Sabakami",
+              "Split: Sthaviravadins and Mahasanghikas"
+            ],
+            [
+              "Third, about 250 BCE",
+              "Pataliputra",
+              "Ashoka",
+              "Moggaliputta Tissa",
+              "Abhidhamma Pitaka; missions sent abroad"
+            ],
+            [
+              "Fourth, first century CE",
+              "Kundalavana, Kashmir",
+              "Kanishka",
+              "Vasumitra",
+              "Mahavibhasha commentaries; Mahayana-Hinayana division clear"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schools",
+      "title": "Schools, texts and centres",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Ideal",
+            "Language",
+            "Spread"
+          ],
+          "rows": [
+            [
+              "Theravada (Hinayana)",
+              "Arhat; the Buddha as teacher",
+              "Pali",
+              "Sri Lanka, Myanmar, Thailand"
+            ],
+            [
+              "Mahayana",
+              "Bodhisattva; image worship",
+              "Sanskrit",
+              "China, Korea, Japan"
+            ],
+            [
+              "Vajrayana",
+              "Tantric practice; Taras",
+              "Sanskrit, Tibetan",
+              "Eastern India, Tibet, Bhutan"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Philosophers",
+              "text": "Nagarjuna founded **Madhyamika (Shunyavada)**; Asanga and Vasubandhu developed **Yogachara (Vijnanavada)**."
+            },
+            {
+              "label": "Texts",
+              "text": "Buddhacharita (Ashvaghosha), Milindapanha, Dipavamsa and Mahavamsa (Sri Lankan chronicles), Lalitavistara."
+            },
+            {
+              "label": "Monastic universities",
+              "text": "Nalanda (Kumaragupta I), Vikramashila and Somapura (Dharmapala), Odantapuri (Gopala), Valabhi (Maitrakas)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. First Council - Vaishali. 2. Third Council - Ashoka. 3. Fourth Council - Harsha. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the First Council met at Rajagriha; Vaishali hosted the Second. Wrong.",
+            "Pair 2: the Third Council met at Pataliputra under Ashoka. Correct.",
+            "Pair 3: the Fourth was under Kanishka in Kashmir; Harsha held an assembly at Kanauj, not a council. Wrong.",
+            "Count: one pair."
+          ],
+          "answer": "Only one pair."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Theravada",
+            "definition": "'Doctrine of the elders'; individual liberation as an arhat; Pali canon; no deification of the Buddha."
+          },
+          "b": {
+            "term": "Mahayana",
+            "definition": "'Great vehicle'; bodhisattvas delay nirvana to help all beings; Sanskrit texts; images worshipped."
+          },
+          "difference": "Arhat ideal versus bodhisattva ideal.",
+          "test": "Bodhisattva, Sanskrit or image worship in an option signals Mahayana.",
+          "common_error": "Dating Mahayana's origin to the Third Council; the division is linked with the Fourth."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on doctrine; the trap says the Buddha affirmed an eternal soul or rejected rebirth and karma."
+            },
+            {
+              "angle": "Pair-matching of councils with place, king and president; Vaishali and Rajagriha are swapped most often."
+            },
+            {
+              "angle": "Assertion-reason: early stupas show the Buddha through symbols because the first phase of Buddhist art avoided his human image."
+            },
+            {
+              "angle": "Chronological ordering of the four councils or of Ashvaghosha, Nagarjuna and Vasubandhu."
+            },
+            {
+              "angle": "Map or location: Lumbini is in Nepal; Kushinagar and Sarnath are in Uttar Pradesh; Bodh Gaya in Bihar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

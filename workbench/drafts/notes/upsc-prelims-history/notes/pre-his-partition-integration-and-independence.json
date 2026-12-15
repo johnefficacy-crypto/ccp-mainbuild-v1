@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-partition-integration-and-independence",
+  "title": "Partition, integration and independence: 1940 to 1956",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "8713e217-9921-44f4-a1d7-b99bbc4178cf",
+    "microtopic_name": "Partition, integration and independence"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part III (Understanding Partition; Framing the Constitution)",
+    "NCERT Class XII, Politics in India since Independence (Challenges of Nation Building)",
+    "Indian Independence Act 1947; States Reorganisation Act 1956; Constitution (Seventh Amendment) Act 1956",
+    "V.P. Menon, The Story of the Integration of the Indian States"
+  ],
+  "one_line": "The Cabinet Mission (1946) proposed a three-tier union without Pakistan; the Mountbatten Plan of 3 June 1947 partitioned India; Patel and V.P. Menon integrated the princely states; the 1956 Act reorganised States.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lahore",
+      "prompt": "When was the Lahore Resolution passed?",
+      "answer": "23 March 1940, by the Muslim League; moved by A.K. Fazlul Huq.",
+      "section_key": "road"
+    },
+    {
+      "key": "cabinet",
+      "prompt": "Who were the members of the Cabinet Mission?",
+      "answer": "Lord Pethick-Lawrence, Sir Stafford Cripps and A.V. Alexander; they arrived in March 1946.",
+      "section_key": "road"
+    },
+    {
+      "key": "interim",
+      "prompt": "When was the Interim Government formed?",
+      "answer": "2 September 1946, headed by Jawaharlal Nehru as Vice-President of the Executive Council.",
+      "section_key": "road"
+    },
+    {
+      "key": "june3",
+      "prompt": "What was announced on 3 June 1947?",
+      "answer": "The Mountbatten Plan: partition, with Bengal and Punjab assemblies voting, and referendums in the NWFP and Sylhet.",
+      "section_key": "road"
+    },
+    {
+      "key": "ioa",
+      "prompt": "Which subjects did the Instrument of Accession cover?",
+      "answer": "Defence, external affairs and communications.",
+      "section_key": "integ"
+    },
+    {
+      "key": "polo",
+      "prompt": "What was Operation Polo?",
+      "answer": "The police action of September 1948 that brought Hyderabad into India.",
+      "section_key": "integ"
+    },
+    {
+      "key": "sra",
+      "prompt": "What did the States Reorganisation Act 1956 create?",
+      "answer": "Fourteen States and six Union Territories, on the Fazl Ali Commission's report.",
+      "section_key": "reorg"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This note runs from the demand for Pakistan to the linguistic reorganisation of States. Partition remains debated: historians variously stress British policy, the League's demand, Congress decisions and communal violence; Prelims asks only for the sequence, plans and provisions given here."
+        }
+      ]
+    },
+    {
+      "key": "road",
+      "title": "The road to 15 August 1947",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Event",
+            "Point"
+          ],
+          "rows": [
+            [
+              "March 1940",
+              "Lahore Resolution",
+              "'Independent states' in Muslim-majority areas"
+            ],
+            [
+              "August 1940",
+              "August Offer",
+              "Linlithgow"
+            ],
+            [
+              "March 1942",
+              "Cripps Mission",
+              "Dominion status after the war; right of provinces to stay out"
+            ],
+            [
+              "1944",
+              "C. Rajagopalachari formula; Gandhi-Jinnah talks",
+              "Plebiscite in Muslim-majority districts after independence; talks failed"
+            ],
+            [
+              "June 1945",
+              "Wavell Plan; Simla Conference",
+              "Failed over the League's claim to nominate all Muslim members"
+            ],
+            [
+              "1945-46",
+              "Elections",
+              "Congress won general seats; League won Muslim seats"
+            ],
+            [
+              "16 May 1946",
+              "Cabinet Mission Plan",
+              "Rejected Pakistan; weak centre (defence, foreign affairs, communications); provinces in groups A, B, C; Constituent Assembly of 389"
+            ],
+            [
+              "16 August 1946",
+              "Direct Action Day",
+              "Calcutta killings"
+            ],
+            [
+              "2 September 1946",
+              "Interim Government",
+              "League joined in October"
+            ],
+            [
+              "9 December 1946",
+              "Constituent Assembly meets",
+              "League boycotts"
+            ],
+            [
+              "20 February 1947",
+              "Attlee's statement",
+              "Power to be transferred by June 1948"
+            ],
+            [
+              "3 June 1947",
+              "Mountbatten Plan",
+              "Date advanced to 15 August 1947"
+            ],
+            [
+              "18 July 1947",
+              "Indian Independence Act",
+              "Two dominions; paramountcy lapses"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two boundary commissions for Punjab and Bengal were chaired by **Cyril Radcliffe**; the award was published on 17 August 1947. **Mountbatten** stayed as first Governor-General of India; **C. Rajagopalachari** was the last and only Indian one."
+        }
+      ]
+    },
+    {
+      "key": "integ",
+      "title": "Integration of the princely states",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "About 565 states covering roughly two-fifths of the area."
+            },
+            {
+              "label": "Machinery",
+              "text": "**States Department** set up 5 July 1947 under **Vallabhbhai Patel**, with **V.P. Menon** as secretary. Rulers signed an **Instrument of Accession** and a **Standstill Agreement**."
+            },
+            {
+              "label": "By 15 August 1947",
+              "text": "All but Junagadh, Hyderabad and Jammu and Kashmir had acceded."
+            },
+            {
+              "label": "Junagadh",
+              "text": "Nawab acceded to Pakistan; after popular protest, a **plebiscite in February 1948** favoured India."
+            },
+            {
+              "label": "Hyderabad",
+              "text": "Standstill agreement November 1947; Razakar violence; **Operation Polo, 13-17 September 1948**."
+            },
+            {
+              "label": "Jammu and Kashmir",
+              "text": "Maharaja Hari Singh signed the Instrument on **26 October 1947** after the tribal invasion."
+            },
+            {
+              "label": "Manipur",
+              "text": "Merger agreement signed September 1949."
+            },
+            {
+              "label": "Later",
+              "text": "Privy purses and privileges ended by the **26th Amendment, 1971**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reorg",
+      "title": "Foreign enclaves and reorganisation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Territory",
+            "How and when"
+          ],
+          "rows": [
+            [
+              "Pondicherry, Karaikal, Mahe, Yanam",
+              "De facto transfer by France 1 November 1954; treaty ratified 1962 (14th Amendment)"
+            ],
+            [
+              "Dadra and Nagar Haveli",
+              "Freed 1954; integrated 1961 (10th Amendment)"
+            ],
+            [
+              "Goa, Daman and Diu",
+              "Operation Vijay, 19 December 1961 (12th Amendment)"
+            ],
+            [
+              "Sikkim",
+              "Associate State 1974 (35th); full State 1975 (36th Amendment)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Body or event",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "1948",
+              "Dhar Commission",
+              "Reorganise for administrative convenience, not language"
+            ],
+            [
+              "1948-49",
+              "JVP Committee (Nehru, Patel, Pattabhi Sitaramayya)",
+              "Rejected language as the basis for the present"
+            ],
+            [
+              "1953",
+              "Andhra State formed on 1 October",
+              "After the death of Potti Sriramulu following a fast"
+            ],
+            [
+              "1953-55",
+              "States Reorganisation Commission: Fazl Ali, K.M. Panikkar, H.N. Kunzru",
+              "Accepted language as a major factor; rejected 'one language, one state'"
+            ],
+            [
+              "1956",
+              "States Reorganisation Act; Seventh Amendment",
+              "Part A, B, C, D classification abolished"
+            ],
+            [
+              "1960",
+              "Bombay divided",
+              "Maharashtra and Gujarat"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Cabinet Mission Plan: 1. It accepted the demand for a sovereign Pakistan. 2. It proposed grouping of provinces. 3. It proposed that the Constituent Assembly be elected by the provincial assemblies. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Mission rejected Pakistan as unworkable. Wrong.",
+            "Statement 2: three sections, A, B and C. Correct.",
+            "Statement 3: indirect election by provincial assemblies, with seats by population. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cabinet Mission Plan",
+            "definition": "May 1946: united India, three-tier structure, grouped provinces, Constituent Assembly; no partition."
+          },
+          "b": {
+            "term": "Mountbatten Plan",
+            "definition": "3 June 1947: partition into two dominions with votes in Punjab, Bengal, Sylhet and the NWFP."
+          },
+          "difference": "The first tried to preserve unity; the second arranged partition.",
+          "test": "'Grouping' means the Cabinet Mission; 'referendum' and 'boundary commission' mean Mountbatten.",
+          "common_error": "Dating the Interim Government after the Mountbatten Plan."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering of the August Offer, Cripps Mission, Wavell Plan, Cabinet Mission and Mountbatten Plan."
+            },
+            {
+              "angle": "Statement set on the Indian Independence Act; the trap says paramountcy was transferred to the dominions (it lapsed)."
+            },
+            {
+              "angle": "Pair-matching of commissions and members or findings: Dhar, JVP, Fazl Ali."
+            },
+            {
+              "angle": "Assertion-reason: Andhra was formed in 1953 because of the agitation that followed Potti Sriramulu's death."
+            },
+            {
+              "angle": "Map or location: the four French enclaves on a map; Sylhet and the Chittagong Hill Tracts in the Radcliffe award."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

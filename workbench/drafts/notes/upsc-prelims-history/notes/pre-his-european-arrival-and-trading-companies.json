@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-european-arrival-and-trading-companies",
+  "title": "European arrival and trading companies: Portuguese, Dutch, English, Danes and French",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "be28bc4d-75ae-4092-b74d-b51b580d0d8c",
+    "microtopic_name": "European arrival and trading companies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III (From Trade to Territory)",
+    "Bipan Chandra, History of Modern India",
+    "Charter of the East India Company, 31 December 1600",
+    "Sumit Sarkar, Modern India 1885-1947"
+  ],
+  "one_line": "Europeans came by sea in the order Portuguese (1498), Dutch, English, Danes and French; the English East India Company, chartered in 1600, outlasted its rivals after the three Carnatic Wars ended at Wandiwash in 1760.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gama",
+      "prompt": "When and where did Vasco da Gama land?",
+      "answer": "At Calicut on 20 May 1498, in the realm of the Zamorin.",
+      "section_key": "port"
+    },
+    {
+      "key": "goa",
+      "prompt": "Who captured Goa for Portugal and when?",
+      "answer": "Afonso de Albuquerque, in 1510, from the Sultan of Bijapur.",
+      "section_key": "port"
+    },
+    {
+      "key": "order",
+      "prompt": "In what order did the European companies arrive?",
+      "answer": "Portuguese, Dutch, English, Danes, French.",
+      "section_key": "context"
+    },
+    {
+      "key": "surat",
+      "prompt": "Where was the first English factory in India?",
+      "answer": "A temporary factory at Surat in 1608; Masulipatnam in 1611; a permanent Surat factory by Jahangir's farman in 1613.",
+      "section_key": "english"
+    },
+    {
+      "key": "farman",
+      "prompt": "What did Farrukhsiyar's farman of 1717 grant?",
+      "answer": "Duty-free trade in Bengal for a yearly payment of 3,000 rupees, and the right to issue dastaks.",
+      "section_key": "english"
+    },
+    {
+      "key": "wandiwash",
+      "prompt": "Which battle ended French hopes in India?",
+      "answer": "Wandiwash, 22 January 1760: Eyre Coote defeated Count de Lally in the Third Carnatic War.",
+      "section_key": "carnatic"
+    },
+    {
+      "key": "bedara",
+      "prompt": "Which battle ended Dutch ambitions in India?",
+      "answer": "Bedara (Chinsura), 1759, lost to the English.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The fall of Constantinople (1453) and Ottoman control of the land routes pushed Europeans to seek a sea route to the spice trade. Order of arrival: **Portuguese 1498, Dutch 1602-05, English 1600-08, Danes 1616-20, French 1664-68**. The Portuguese came first and left last (Goa, 1961). 'Factory' meant a trading post with warehouses, not a manufacturing unit."
+        }
+      ]
+    },
+    {
+      "key": "port",
+      "title": "The Portuguese",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1498",
+              "Vasco da Gama reaches Calicut"
+            ],
+            [
+              "1500",
+              "Pedro Alvares Cabral; factory at Calicut"
+            ],
+            [
+              "1505",
+              "Francisco de Almeida, first Viceroy; 'Blue Water Policy' of naval supremacy"
+            ],
+            [
+              "1510",
+              "Albuquerque takes Goa; encouraged marriages with Indian women"
+            ],
+            [
+              "1530",
+              "Capital moved from Cochin to Goa under Nuno da Cunha"
+            ],
+            [
+              "1534-35",
+              "Bassein and Diu acquired from Bahadur Shah of Gujarat"
+            ],
+            [
+              "1632",
+              "Shah Jahan expels them from Hugli"
+            ],
+            [
+              "1661",
+              "Bombay given to Charles II as dowry of Catherine of Braganza"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cartaz",
+              "text": "A pass that every Asian ship had to buy from the Portuguese; ships without it were seized."
+            },
+            {
+              "label": "Legacy",
+              "text": "Tobacco, potato, chilli, cashew, pineapple; the printing press (Goa, 1556); Gothic church architecture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Dutch, Danes and French",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Founded",
+            "First factory",
+            "Centres",
+            "End"
+          ],
+          "rows": [
+            [
+              "Dutch (VOC)",
+              "1602",
+              "Masulipatnam, 1605",
+              "Pulicat, Nagapattinam, Chinsura, Cochin",
+              "Bedara 1759; focus on Indonesia"
+            ],
+            [
+              "Danish",
+              "1616",
+              "Tranquebar, 1620",
+              "Serampore",
+              "Sold to the British in 1845"
+            ],
+            [
+              "French",
+              "1664 (Colbert)",
+              "Surat, 1668 (Francois Caron)",
+              "Pondicherry (1674, Francois Martin), Chandernagore, Mahe, Karaikal, Yanam",
+              "Wandiwash 1760; enclaves kept until 1954"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Dutch lost to **Martanda Varma at Colachel (1741)**. The Danes are remembered for the Serampore missionaries (Carey, Marshman, Ward)."
+        }
+      ]
+    },
+    {
+      "key": "english",
+      "title": "The English company",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1600",
+              "Charter from Elizabeth I: monopoly of eastern trade for 15 years"
+            ],
+            [
+              "1608",
+              "William Hawkins at Jahangir's court"
+            ],
+            [
+              "1612",
+              "Thomas Best defeats the Portuguese at Swally"
+            ],
+            [
+              "1613",
+              "Farman for a permanent factory at Surat"
+            ],
+            [
+              "1615-19",
+              "Sir Thomas Roe, ambassador of James I"
+            ],
+            [
+              "1639",
+              "Francis Day obtains Madras; Fort St George"
+            ],
+            [
+              "1668",
+              "Bombay leased to the Company by Charles II for 10 pounds a year"
+            ],
+            [
+              "1690",
+              "Job Charnock at Sutanuti; Fort William (1700)"
+            ],
+            [
+              "1717",
+              "Farrukhsiyar's farman, won by the Surman embassy"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Dastaks** were passes exempting Company goods from duty; their misuse by servants for private trade was a cause of conflict with the Bengal nawabs."
+        }
+      ]
+    },
+    {
+      "key": "carnatic",
+      "title": "The Carnatic Wars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "War",
+            "Years",
+            "Cause",
+            "Key events",
+            "Treaty"
+          ],
+          "rows": [
+            [
+              "First",
+              "1746-48",
+              "War of the Austrian Succession",
+              "French take Madras; battle of St Thome (Adyar) shows a small disciplined force can beat a large Indian army",
+              "Aix-la-Chapelle, 1748"
+            ],
+            [
+              "Second",
+              "1749-54",
+              "Succession disputes in Hyderabad and the Carnatic",
+              "Ambur (1749); Clive's capture and defence of Arcot (1751); Dupleix recalled",
+              "Pondicherry, 1754"
+            ],
+            [
+              "Third",
+              "1758-63",
+              "Seven Years' War",
+              "Wandiwash (1760); Pondicherry falls (1761)",
+              "Paris, 1763"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "English success owed to naval strength, a private company free of state control, Bengal's resources after 1757 and steadier finance."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. The Dutch were the first Europeans to set up a factory in India. 2. The battle of Wandiwash was fought during the Third Carnatic War. 3. The cartaz system was introduced by the English. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Portuguese came first, a century before the Dutch. Wrong.",
+            "Statement 2: Wandiwash, 1760, is in the Third Carnatic War. Correct.",
+            "Statement 3: the cartaz was a Portuguese naval pass. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cartaz",
+            "definition": "Portuguese sea-pass which Asian ships had to buy to sail the Indian Ocean."
+          },
+          "b": {
+            "term": "Dastak",
+            "definition": "English Company's pass exempting its goods from inland duties in Bengal after 1717."
+          },
+          "difference": "Cartaz is a naval licence sold to others; dastak is a duty exemption for the Company's own goods.",
+          "test": "Sea and sixteenth century: cartaz. Bengal and eighteenth century: dastak.",
+          "common_error": "Saying dastaks legally covered the private trade of Company servants."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering of the arrival of the five European powers; the trap puts the French before the Danes."
+            },
+            {
+              "angle": "Pair-matching of settlement and power: Tranquebar-Danes, Pulicat-Dutch, Mahe-French, Diu-Portuguese."
+            },
+            {
+              "angle": "Statement set on the Carnatic Wars and their European parallels; the trap links the Second war with a European war (it had none)."
+            },
+            {
+              "angle": "Assertion-reason: the Dutch withdrew from India because their priority was the spice islands of Indonesia."
+            },
+            {
+              "angle": "Map or location: arrange Pulicat, Pondicherry, Karaikal, Nagapattinam north to south on the Coromandel coast."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

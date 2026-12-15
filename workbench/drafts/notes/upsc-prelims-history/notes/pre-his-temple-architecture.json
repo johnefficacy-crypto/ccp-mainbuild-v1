@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-temple-architecture",
+  "title": "Temple architecture: Nagara, Dravida and Vesara styles",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "8b8d195d-6b48-48c4-9621-ebaa3c8d83cb",
+    "microtopic_name": "Temple architecture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I (Temple Architecture and Sculpture)",
+    "UNESCO World Heritage List: Great Living Chola Temples; Khajuraho; Pattadakal; Sacred Ensembles of the Hoysalas; Ramappa",
+    "Percy Brown, Indian Architecture (Buddhist and Hindu Periods)",
+    "Archaeological Survey of India site notes"
+  ],
+  "one_line": "Indian temples follow three orders: Nagara in the north with a curvilinear shikhara, Dravida in the south with a pyramidal vimana and gopurams, and the hybrid Vesara of the Chalukya and Hoysala Deccan.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "parts",
+      "prompt": "Name the basic parts of a Hindu temple.",
+      "answer": "Garbhagriha (sanctum), mandapa (hall), antarala (vestibule), shikhara or vimana (tower) and the vahana facing the deity.",
+      "section_key": "context"
+    },
+    {
+      "key": "shikhara",
+      "prompt": "What does 'shikhara' mean in a Dravida temple?",
+      "answer": "Only the crowning cap (octagonal or domed) of the vimana; in Nagara it is the whole tower.",
+      "section_key": "styles"
+    },
+    {
+      "key": "deogarh",
+      "prompt": "Which Gupta temple is an early example of the panchayatana plan?",
+      "answer": "The Dashavatara temple at Deogarh, Uttar Pradesh, of the early sixth century.",
+      "section_key": "context"
+    },
+    {
+      "key": "odisha",
+      "prompt": "What are the rekha deul and the jagamohana?",
+      "answer": "In Odisha temples, the sanctum tower and the assembly hall (pidha deul) in front of it.",
+      "section_key": "nagara"
+    },
+    {
+      "key": "pallava",
+      "prompt": "Name the four stages of Pallava architecture.",
+      "answer": "Mahendra (rock-cut mandapas), Mamalla (monolithic rathas), Rajasimha (structural temples) and Nandivarman (smaller structural temples).",
+      "section_key": "dravida"
+    },
+    {
+      "key": "hoysala",
+      "prompt": "What distinguishes Hoysala temples?",
+      "answer": "Star-shaped (stellate) plans on a raised platform, soft chloritic schist (soapstone) and dense carving; Belur, Halebidu, Somanathapura.",
+      "section_key": "vesara"
+    },
+    {
+      "key": "brihad",
+      "prompt": "Who built the Brihadishvara temple at Thanjavur?",
+      "answer": "Rajaraja I Chola, completed about 1010 CE.",
+      "section_key": "dravida"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Structural temples begin in the **Gupta age**: flat-roofed shrines (Temple 17 at Sanchi, Tigawa), then the first shikharas at **Deogarh** and the brick temple at **Bhitargaon**. By the seventh century the Shilpa Shastras distinguish **Nagara**, **Dravida** and **Vesara**. Rock-cut work is treated in the note on Buddhist and Jain rock-cut architecture."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Garbhagriha",
+              "definition": "'Womb-house'; the small dark sanctum with the main image."
+            },
+            {
+              "term": "Mandapa",
+              "definition": "Pillared hall for worshippers; ardhamandapa, mahamandapa in larger temples."
+            },
+            {
+              "term": "Antarala",
+              "definition": "Vestibule joining sanctum and hall."
+            },
+            {
+              "term": "Amalaka and kalasha",
+              "definition": "Ribbed stone disc and finial crowning a Nagara shikhara."
+            },
+            {
+              "term": "Jagati",
+              "definition": "Raised platform on which many northern temples stand."
+            },
+            {
+              "term": "Panchayatana",
+              "definition": "Main shrine with four subsidiary shrines at the corners."
+            },
+            {
+              "term": "Gopuram",
+              "definition": "Towered gateway of a southern temple enclosure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "styles",
+      "title": "The three styles compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Nagara",
+            "Dravida",
+            "Vesara"
+          ],
+          "rows": [
+            [
+              "Region",
+              "Himalaya to the Vindhyas",
+              "Krishna to Kanyakumari",
+              "Deccan, between the two"
+            ],
+            [
+              "Tower",
+              "Curvilinear shikhara",
+              "Stepped pyramidal vimana",
+              "Mixed; lower and more ornate"
+            ],
+            [
+              "Gateway",
+              "Modest",
+              "Tall gopurams",
+              "Modest"
+            ],
+            [
+              "Compound",
+              "Usually no boundary wall",
+              "Walled enclosures, often concentric",
+              "Varies"
+            ],
+            [
+              "Tank",
+              "Not essential",
+              "Temple tank usual",
+              "Sometimes"
+            ],
+            [
+              "Door guardians",
+              "Ganga and Yamuna figures",
+              "Dvarapalas",
+              "Either"
+            ],
+            [
+              "Plan",
+              "Square with projections (rathas)",
+              "Square sanctum; halls added",
+              "Often stellate"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nagara shikharas are of three kinds: **latina or rekha-prasada** (simple curved), **phamsana** (broader, sloping roofs, used for mandapas) and **valabhi** (rectangular with a barrel-vault roof)."
+        }
+      ]
+    },
+    {
+      "key": "nagara",
+      "title": "Nagara schools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Features",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Odisha (Kalinga)",
+              "Rekha deul, pidha deul (jagamohana), khakhara; plain interior, rich exterior; boundary walls present",
+              "Lingaraja and Mukteshvara (Bhubaneswar), Jagannath (Puri), Sun temple (Konark, Narasimhadeva I)"
+            ],
+            [
+              "Khajuraho (Chandella)",
+              "High jagati; clustered subsidiary spires; no enclosure wall",
+              "Kandariya Mahadeva, Lakshmana, Vishvanatha"
+            ],
+            [
+              "Solanki (Maru-Gurjara)",
+              "Carved ceilings and torana arches; stepped tanks",
+              "Sun temple, Modhera; Dilwara temples, Mount Abu"
+            ],
+            [
+              "Kashmir",
+              "Pyramidal roofs, trefoil arches, colonnaded courts",
+              "Martand; Pandrethan"
+            ],
+            [
+              "Bengal",
+              "Brick and terracotta; curved 'chala' roofs",
+              "Bishnupur temples"
+            ],
+            [
+              "Assam",
+              "Ahom influence",
+              "Kamakhya, Guwahati"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dravida",
+      "title": "Dravida schools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Contribution",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Pallava",
+              "Rock-cut mandapas, then monoliths, then the first structural temples",
+              "Pancha Rathas and Shore temple, Mamallapuram; Kailasanatha and Vaikuntha Perumal, Kanchipuram"
+            ],
+            [
+              "Chola",
+              "Soaring vimana; huge Nandi; bronze icons",
+              "Brihadishvara, Thanjavur; Gangaikondacholapuram; Airavateshvara, Darasuram"
+            ],
+            [
+              "Pandya",
+              "Gopurams begin to dominate",
+              "Early gateways at Chidambaram and Srirangam"
+            ],
+            [
+              "Vijayanagara",
+              "Raya gopurams, kalyana mandapas, pillared halls",
+              "Vitthala and Virupaksha, Hampi"
+            ],
+            [
+              "Nayaka",
+              "Long corridors, giant gopurams",
+              "Meenakshi, Madurai; Ramanathaswamy, Rameswaram"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vesara",
+      "title": "Vesara and Deccan traditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Sites",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Chalukyas of Badami",
+              "Aihole, Badami, Pattadakal",
+              "Aihole's Durga temple is apsidal; Pattadakal has Nagara (Papanatha) and Dravida (Virupaksha, built by queen Lokamahadevi) side by side"
+            ],
+            [
+              "Rashtrakuta",
+              "Ellora",
+              "Kailasa, a Dravida temple cut from rock"
+            ],
+            [
+              "Hoysala",
+              "Belur, Halebidu, Somanathapura",
+              "Chennakeshava; Hoysaleshvara; Keshava"
+            ],
+            [
+              "Kakatiya",
+              "Palampet, Telangana",
+              "Ramappa (Rudreshvara) temple; light 'floating' bricks in the tower"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "World Heritage inscriptions of temple groups: Konark and Mahabalipuram (1984), Khajuraho and Hampi (1986), Pattadakal and the Chola temples (1987; extended 2004), Ramappa (2021), Hoysala ensembles (2023). The UNESCO note carries the dated count."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. In the Dravida style, the gateway is called a gopuram. 2. The Kandariya Mahadeva temple is an example of the Dravida style. 3. Hoysala temples commonly have a stellate plan. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: correct by definition.",
+            "Statement 2: Khajuraho is Nagara, under the Chandellas. Wrong.",
+            "Statement 3: star-shaped plans on a platform are the Hoysala hallmark. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shikhara (Nagara)",
+            "definition": "The entire curvilinear tower rising over the sanctum of a northern temple."
+          },
+          "b": {
+            "term": "Vimana (Dravida)",
+            "definition": "The stepped pyramidal tower over the sanctum of a southern temple; its cap alone is called shikhara."
+          },
+          "difference": "Curved single tower versus storeyed pyramid.",
+          "test": "In the south the tallest structure is often the gopuram, not the vimana; at Thanjavur the vimana still dominates.",
+          "common_error": "Calling the Thanjavur tower a gopuram."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set contrasting Nagara and Dravida on boundary walls, tanks, gopurams and door guardians; one feature is swapped."
+            },
+            {
+              "angle": "Pair-matching of temple and dynasty: Konark-Eastern Ganga, Modhera-Solanki, Ramappa-Kakatiya, Virupaksha at Pattadakal-Chalukya, Shore temple-Pallava."
+            },
+            {
+              "angle": "Assertion-reason: Pattadakal is called a laboratory of temple styles because Nagara and Dravida shrines stand together."
+            },
+            {
+              "angle": "Chronological ordering of Deogarh, the Shore temple, Brihadishvara and Konark."
+            },
+            {
+              "angle": "Map or location: Somanathapura (Karnataka), Darasuram (Tamil Nadu), Palampet (Telangana), Martand (Kashmir), Bishnupur (West Bengal)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

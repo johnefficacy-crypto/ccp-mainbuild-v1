@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-harappan-civilisation",
+  "title": "Harappan civilisation: sites, town planning, economy and decline",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "512e8c00-e3c4-4351-b04b-05f26ba8140e",
+    "microtopic_name": "Harappan civilisation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Bricks, Beads and Bones)",
+    "NCERT Class VI, Our Pasts I",
+    "R.S. Sharma, India's Ancient Past",
+    "UNESCO World Heritage List: Dholavira, a Harappan City (2021)"
+  ],
+  "one_line": "The mature Harappan civilisation (about 2600-1900 BCE) was a Bronze Age urban culture of planned cities, standard bricks and weights, long-distance trade and an undeciphered script; each site carries one signature find.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "discovery",
+      "prompt": "Who excavated Harappa and Mohenjo-daro first, and when?",
+      "answer": "Daya Ram Sahni at Harappa in 1921; R.D. Banerji at Mohenjo-daro in 1922; John Marshall headed the ASI.",
+      "section_key": "context"
+    },
+    {
+      "key": "bricks",
+      "prompt": "What is the standard Harappan brick ratio?",
+      "answer": "1:2:4 (thickness to width to length), for both baked and mud bricks.",
+      "section_key": "features"
+    },
+    {
+      "key": "lothal",
+      "prompt": "Which site has a dockyard?",
+      "answer": "Lothal in Gujarat, near the Bhogava-Sabarmati; also a bead factory and evidence of rice.",
+      "section_key": "sites"
+    },
+    {
+      "key": "kalibangan",
+      "prompt": "Which site has a ploughed field and fire altars?",
+      "answer": "Kalibangan in Rajasthan, on the dry Ghaggar.",
+      "section_key": "sites"
+    },
+    {
+      "key": "dholavira",
+      "prompt": "What is distinctive about Dholavira?",
+      "answer": "Three-part layout, stone water reservoirs and a ten-sign signboard; Khadir Bet, Kutch; World Heritage Site in 2021.",
+      "section_key": "sites"
+    },
+    {
+      "key": "meluhha",
+      "prompt": "What did Mesopotamian texts call the Indus region?",
+      "answer": "Meluhha; Dilmun was Bahrain and Magan was Oman.",
+      "section_key": "economy"
+    },
+    {
+      "key": "script",
+      "prompt": "How was the Harappan script written?",
+      "answer": "Generally right to left, sometimes boustrophedon; about 375 to 400 signs; undeciphered.",
+      "section_key": "features"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The civilisation is named after **Harappa** (Ravi, Punjab, Pakistan), excavated by **Daya Ram Sahni in 1921**; **R.D. Banerji** dug **Mohenjo-daro** (Indus, Sindh) in **1922**, and **John Marshall** announced the discovery in 1924. It is a Bronze Age culture: copper and bronze were known, **iron was not**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Dates (BCE)",
+            "Mark"
+          ],
+          "rows": [
+            [
+              "Early Harappan",
+              "about 3300-2600",
+              "Regional cultures: Kot Diji, Amri, Sothi"
+            ],
+            [
+              "Mature Harappan",
+              "about 2600-1900",
+              "Cities, script, seals, standard weights"
+            ],
+            [
+              "Late Harappan",
+              "about 1900-1300",
+              "De-urbanisation; Cemetery H, Jhukar, Rangpur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sites",
+      "title": "Sites and signature finds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "River or location",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Harappa",
+              "Ravi; Punjab, Pakistan",
+              "Granaries in two rows of six, working platforms, cemeteries R-37 and H"
+            ],
+            [
+              "Mohenjo-daro",
+              "Indus; Sindh",
+              "Great Bath, granary, bronze dancing girl, 'priest-king', Pashupati seal"
+            ],
+            [
+              "Chanhudaro",
+              "Indus; Sindh",
+              "No citadel; bead and seal making"
+            ],
+            [
+              "Lothal",
+              "Bhogava; Gujarat",
+              "Dockyard, bead factory, rice husk, joint burial"
+            ],
+            [
+              "Kalibangan",
+              "Ghaggar; Rajasthan",
+              "Ploughed field (pre-Harappan), fire altars"
+            ],
+            [
+              "Dholavira",
+              "Khadir Bet, Rann of Kutch",
+              "Citadel, middle and lower town; reservoirs; signboard"
+            ],
+            [
+              "Banawali",
+              "Haryana",
+              "Barley, terracotta plough model"
+            ],
+            [
+              "Rakhigarhi",
+              "Hisar, Haryana",
+              "Largest Harappan site in India"
+            ],
+            [
+              "Surkotada",
+              "Kutch, Gujarat",
+              "Bones claimed to be of horse"
+            ],
+            [
+              "Ropar",
+              "Sutlej; Punjab",
+              "Dog buried with a human"
+            ],
+            [
+              "Shortughai",
+              "Oxus; Afghanistan",
+              "Trading outpost near lapis lazuli sources"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Limit",
+            "Site"
+          ],
+          "rows": [
+            [
+              "Northernmost",
+              "Manda (Chenab, Jammu)"
+            ],
+            [
+              "Southernmost",
+              "Daimabad (Pravara, Maharashtra)"
+            ],
+            [
+              "Easternmost",
+              "Alamgirpur (Hindon, Uttar Pradesh)"
+            ],
+            [
+              "Westernmost",
+              "Sutkagendor (Dasht, Makran coast)"
+            ]
+          ],
+          "caption": "Extent of the civilisation"
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Town planning, script and belief",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Layout",
+              "text": "A raised **citadel** to the west and a lower town; streets on a grid; Chanhudaro lacks a citadel; Dholavira has three parts."
+            },
+            {
+              "label": "Bricks and drains",
+              "text": "Standard **1:2:4** bricks; covered street drains with inspection holes; private wells and bathrooms."
+            },
+            {
+              "label": "Weights",
+              "text": "Cubical chert weights; lower denominations binary (1, 2, 4, 8, 16, 32), higher ones decimal."
+            },
+            {
+              "label": "Seals and script",
+              "text": "Square steatite seals; the commonest animal is the **'unicorn'**; script undeciphered."
+            },
+            {
+              "label": "Craft",
+              "text": "Bronze by the lost-wax method; faience; long carnelian beads; cotton textiles; wheel-made red pottery painted in black."
+            },
+            {
+              "label": "Belief",
+              "text": "Mother-goddess figurines, the 'proto-Shiva' seal, pipal and humped bull; **no structure clearly identified as a temple**; fire altars reported at Kalibangan and Lothal."
+            },
+            {
+              "label": "Burial",
+              "text": "Extended burial with pottery is the norm; no royal tombs or palaces identified."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Economy and decline",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Material",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Copper",
+              "Khetri (Rajasthan) and Oman"
+            ],
+            [
+              "Lapis lazuli",
+              "Badakhshan (Shortughai)"
+            ],
+            [
+              "Carnelian",
+              "Gujarat (Bharuch area)"
+            ],
+            [
+              "Shell",
+              "Nageshwar and Balakot"
+            ],
+            [
+              "Gold",
+              "South India (Karnataka)"
+            ],
+            [
+              "Tin",
+              "Afghanistan and Central Asia"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Crops were wheat, barley, peas, sesame, mustard and millets (Gujarat); rice is rare (Lothal, Rangpur). Mesopotamian texts record trade with **Meluhha** through **Dilmun** and **Magan**; Harappan seals occur in Mesopotamia. Explanations offered for the decline about 1900 BCE include climate change and weaker monsoon, drying of the Ghaggar-Hakra, floods, tectonic shifts and falling trade; the old 'Aryan invasion' theory of Mortimer Wheeler is not supported by the evidence."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Harappans: 1. They knew the use of iron. 2. Their weights followed a binary system in the lower denominations. 3. Dholavira is located on the Ghaggar. Which of the statements is/are correct?",
+          "steps": [
+            "Statement 1: a Bronze Age culture; iron appears in India only after about 1200-1000 BCE. Wrong.",
+            "Statement 2: weights double from 1 to 32, then go decimal. Correct.",
+            "Statement 3: Dholavira is on Khadir Bet in Kutch; Kalibangan is the Ghaggar site. Wrong.",
+            "Eliminate every option containing 1 or 3."
+          ],
+          "answer": "2 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lothal",
+            "definition": "Gujarat port town with a brick dockyard, bead factory and rice husk."
+          },
+          "b": {
+            "term": "Kalibangan",
+            "definition": "Rajasthan site on the Ghaggar with a ploughed field and fire altars."
+          },
+          "difference": "Lothal is the dockyard; Kalibangan is the ploughed field.",
+          "test": "Dock, port or Gujarat points to Lothal; plough or 'black bangles' points to Kalibangan.",
+          "common_error": "Assigning fire altars to Kalibangan alone; Lothal also has them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on features (iron, horse, temples, script); the trap is 'they built large temples' or 'they used iron'."
+            },
+            {
+              "angle": "Pair-matching of site and find: Lothal-dockyard, Kalibangan-ploughed field, Mohenjo-daro-Great Bath, Banawali-terracotta plough; one pair is swapped."
+            },
+            {
+              "angle": "Assertion-reason: Harappan trade with Mesopotamia is accepted because Indus seals and the name Meluhha appear in Mesopotamian records."
+            },
+            {
+              "angle": "Chronological ordering of Mehrgarh, Kot Diji, mature Harappan cities and Painted Grey Ware."
+            },
+            {
+              "angle": "Map or location: site on Khadir Bet (Dholavira), site in Afghanistan (Shortughai), site in Haryana (Rakhigarhi, Banawali)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
