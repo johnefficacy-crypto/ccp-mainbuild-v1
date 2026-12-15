@@ -15,7 +15,7 @@
   "provenance": "ai_drafted_reviewed",
   "source_refs": [
     "United Nations Framework Convention on Climate Change, 1992; Kyoto Protocol, 1997; Paris Agreement, 2015",
-    "UNFCCC decisions of COP26 to COP30",
+    "UNFCCC decisions of COP26 to COP31",
     "Government of India, National Action Plan on Climate Change (2008) and updated Nationally Determined Contribution (2022)",
     "Intergovernmental Panel on Climate Change, principles and procedures"
   ],
@@ -183,6 +183,11 @@
               "COP30",
               "Belem, 2025",
               "Held in the Amazon; decisions on adaptation finance and implementation"
+            ],
+            [
+              "COP31",
+              "Antalya, 2026",
+              "Hosted by Turkiye, with Australia leading the negotiations; closed without an agreed cover decision"
             ]
           ]
         },
@@ -192,7 +197,7 @@
             {
               "key": "cop31",
               "claim": "COP31, Antalya, Turkiye, November 2026",
-              "value": "Reported to have closed without consensus on a cover decision; from secondary sources, to be verified",
+              "value": "Ran 9 to 22 November, two days over; the cover decision was not adopted for want of consensus",
               "as_of": "2026-11-22",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
@@ -201,7 +206,7 @@
             {
               "key": "us-paris",
               "claim": "United States and the Paris Agreement",
-              "value": "Second withdrawal notified in January 2025, taking effect one year later",
+              "value": "Second withdrawal notified in January 2025; it took effect on 27 January 2026, leaving 194 Parties",
               "as_of": "2026-01-27",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",

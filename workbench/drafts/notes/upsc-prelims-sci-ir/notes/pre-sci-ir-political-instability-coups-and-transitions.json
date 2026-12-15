@@ -20,7 +20,7 @@
     "Official election commission results of the countries named"
   ],
   "one_line": "A coup is an unconstitutional seizure of power, usually by the military; since 2020 Mali, Guinea, Burkina Faso, Niger and Gabon have had coups, while protests toppled governments in Sri Lanka, Bangladesh and Nepal.",
-  "est_minutes": 7,
+  "est_minutes": 8,
   "remember": [
     {
       "key": "niger",
@@ -250,7 +250,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "As reported during 2026; verify each against official results."
+          "text": "Each entry carries its date."
         },
         {
           "type": "figures",
@@ -258,7 +258,7 @@
             {
               "key": "ven-2026",
               "claim": "Venezuela",
-              "value": "US military operation of 3 January 2026 removed Nicolás Maduro; Delcy Rodríguez sworn in as interim president",
+              "value": "US forces captured Nicolás Maduro on 3 January 2026; Delcy Rodríguez sworn in as interim president on 5 January",
               "as_of": "2026-01-05",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -267,7 +267,7 @@
             {
               "key": "bd-2026",
               "claim": "Bangladesh",
-              "value": "Election of 12 February 2026 won by the BNP; Tarique Rahman Prime Minister",
+              "value": "Election of 12 February 2026: BNP alliance won over two-thirds of seats; Tarique Rahman sworn in on 17 February",
               "as_of": "2026-02-17",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -276,7 +276,7 @@
             {
               "key": "np-2026",
               "claim": "Nepal",
-              "value": "Election of 5 March 2026; Balendra Shah Prime Minister from 27 March",
+              "value": "Election of 5 March 2026: Rastriya Swatantra Party won 182 of 275 seats; Balendra Shah Prime Minister from 27 March",
               "as_of": "2026-03-27",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -285,7 +285,7 @@
             {
               "key": "hu-2026",
               "claim": "Hungary",
-              "value": "Election of 12 April 2026 won by the Tisza party; Péter Magyar Prime Minister, ending Viktor Orbán's tenure since 2010",
+              "value": "Péter Magyar's Tisza won 141 of 199 seats on 12 April 2026, ending Viktor Orbán's 16 years in office",
               "as_of": "2026-04-12",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -294,7 +294,7 @@
             {
               "key": "iran-leader",
               "claim": "Iran",
-              "value": "Mojtaba Khamenei named Supreme Leader in March 2026 after the death of Ali Khamenei",
+              "value": "Mojtaba Khamenei named Supreme Leader on 8 March 2026, after Ali Khamenei was killed on 28 February",
               "as_of": "2026-03-09",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -303,7 +303,7 @@
             {
               "key": "latam-2026",
               "claim": "Latin American presidential elections",
-              "value": "Peru: Keiko Fujimori (June); Colombia: Abelardo de la Espriella (June); Brazil: Lula re-elected (October)",
+              "value": "Peru: Keiko Fujimori (run-off 7 June); Colombia: Abelardo de la Espriella (June); Brazil: Lula re-elected (25 October)",
               "as_of": "2026-10-25",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -312,7 +312,7 @@
             {
               "key": "us-midterm",
               "claim": "United States mid-term elections",
-              "value": "3 November 2026; Democrats reported to have won both chambers of Congress",
+              "value": "3 November 2026: Democrats won both the House and the Senate, ending Republican control of Congress",
               "as_of": "2026-11-04",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -321,8 +321,8 @@
             {
               "key": "asia-2026",
               "claim": "Japan and Thailand",
-              "value": "February 2026 elections: LDP majority under Takaichi; Bhumjaithai first, Anutin Charnvirakul Prime Minister",
-              "as_of": "2026-03-19",
+              "value": "Both voted on 8 February 2026: LDP won two-thirds of seats under Takaichi; Anutin's Bhumjaithai came first in Thailand",
+              "as_of": "2026-02-10",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "National electoral authorities"

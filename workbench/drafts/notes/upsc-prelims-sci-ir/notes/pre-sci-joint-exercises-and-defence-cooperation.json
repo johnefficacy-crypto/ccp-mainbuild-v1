@@ -351,7 +351,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Editions and venues change every year; the entries below are from press reports and compilations and should be checked against Ministry of Defence releases."
+          "text": "Editions and venues change every year; these are the 2026 editions as announced by the services."
         },
         {
           "type": "figures",
@@ -359,7 +359,7 @@
             {
               "key": "milan-2026",
               "claim": "MILAN 2026 and International Fleet Review",
-              "value": "Visakhapatnam, 15–25 February 2026; fleet review on 18 February",
+              "value": "Visakhapatnam, 15–25 February 2026; the President reviewed the fleet on 18 February",
               "as_of": "2026-02-25",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -368,16 +368,16 @@
             {
               "key": "malabar-2026",
               "claim": "Malabar 2026",
-              "value": "Off Yokosuka, Japan, 4–12 November 2026",
+              "value": "Hosted by Japan off Yokosuka, 5–12 November 2026; INS Sahyadri took part",
               "as_of": "2026-11-12",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
-              "institution": "Indian Navy; US Navy"
+              "institution": "Indian Navy; Japan Maritime Self-Defense Force"
             },
             {
               "key": "yudh-2026",
               "claim": "Yudh Abhyas 2026 (22nd edition)",
-              "value": "Held in India from 15 September 2026, at Auli and Mahajan",
+              "value": "Opened 15 September 2026 at Auli (Uttarakhand), with Mahajan (Rajasthan) as the second venue",
               "as_of": "2026-09-15",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -395,8 +395,8 @@
             {
               "key": "varuna-2026",
               "claim": "Varuna 2026 (24th edition)",
-              "value": "Off Toulon, France, from 22 September 2026",
-              "as_of": "2026-09-22",
+              "value": "Off Toulon, France, 22–28 September 2026; INS Trishul took part",
+              "as_of": "2026-09-28",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Indian Navy"

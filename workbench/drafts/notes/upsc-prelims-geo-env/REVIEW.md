@@ -193,3 +193,15 @@ None. All 66 units returned by `units('upsc-cse-prelims-gs', topics=['Geography'
 
 Close behind: `pre-geo-ports-and-inland-waterways` (inconsistent sources on new ports) and `pre-geo-env-carbon-markets-and-climate-metrics` (Carbon Credit Trading Scheme rollout).
 
+
+## Held notes: verification pass (2026-12-15)
+
+The three notes held back at activation were checked against web sources and corrected. This section supersedes their rows in the tables above.
+
+| note | what was checked | result |
+|---|---|---|
+| `pre-geo-world-political-geography-regions-in-news` | Gaza and Ukraine status | Gaza: stabilisation force under UNSC Resolution 2803, pilot entry cleared by Israel on 29 November 2026. Ukraine: no ceasefire or peace agreement by December 2026. Both figures rewritten; the other seven figures predate 2026 and were left as drafted. |
+| `pre-geo-env-climate-treaties-institutions-initiatives` | COP31 outcome; US withdrawal | COP31 (Antalya, 9 to 22 November 2026) closed without an adopted cover decision; row added to the COP table. US withdrawal took effect 27 January 2026, leaving 194 Parties. |
+| `pre-geo-env-solid-wastes-and-e-waste` | Solid Waste Management Rules, 2026 | Confirmed: notified January 2026, in force 1 April 2026, replacing the 2016 Rules; four streams; central portal; environmental compensation. One paragraph added. The bullets above it still describe the 2016 Rules, which the remember-prompts name explicitly. |
+
+Still for the reviewer: BRICS is given as 11 full members including Saudi Arabia, which follows the presidency's list; Saudi Arabia's own position has been ambiguous. E-waste figures are from the Global E-waste Monitor 2024 and were not re-searched.

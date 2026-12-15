@@ -310,14 +310,14 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "Ranks change yearly and several below come from press reports of 2026 releases; check each against the publisher before use."
+          "text": "Ranks change yearly; each entry names the edition it comes from."
         },
         {
           "type": "figures",
           "items": [
             {
               "key": "hdi-2026",
-              "claim": "Human Development Index (HDR 2026, as reported)",
+              "claim": "Human Development Index (HDR 2026)",
               "value": "Rank 127 of 193, value 0.700, entering the 'high' category; HDR 2025 gave rank 130, value 0.685",
               "as_of": "2026-12-01",
               "revised_at": "2026-12-13T10:00:00+05:30",
@@ -326,9 +326,9 @@
             },
             {
               "key": "ghi-2026",
-              "claim": "Global Hunger Index 2026 (as reported)",
+              "claim": "Global Hunger Index 2026",
               "value": "Rank 100 of 122, score 24.1 ('serious'); 2025: 102 of 123",
-              "as_of": "2026-10-15",
+              "as_of": "2026-10-14",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Concern Worldwide; Welthungerhilfe"
@@ -336,8 +336,8 @@
             {
               "key": "gii-2026",
               "claim": "Global Innovation Index 2026",
-              "value": "Rank 38 of 139",
-              "as_of": "2026-09-30",
+              "value": "Rank 38 of 139, unchanged from 2025; first among lower-middle-income economies",
+              "as_of": "2026-09-29",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "WIPO",
@@ -345,18 +345,18 @@
             },
             {
               "key": "ggg-2026",
-              "claim": "Global Gender Gap Index 2026 (as reported)",
-              "value": "Rank 131",
-              "as_of": "2026-06-15",
+              "claim": "Global Gender Gap Index 2026",
+              "value": "Rank 131 of 145, with 64.5% of the gap closed; 2025: 131 of 148",
+              "as_of": "2026-09-16",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Economic Forum"
             },
             {
               "key": "rsf-2026",
-              "claim": "World Press Freedom Index 2026 (as reported)",
+              "claim": "World Press Freedom Index 2026",
               "value": "Rank 157 of 180; 2025: 151",
-              "as_of": "2026-05-03",
+              "as_of": "2026-04-30",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reporters Without Borders"
@@ -372,8 +372,8 @@
             },
             {
               "key": "ccpi-2027",
-              "claim": "Climate Change Performance Index 2027 (as reported)",
-              "value": "Rank 28",
+              "claim": "Climate Change Performance Index 2027",
+              "value": "Rank 28 (score 60.85), down from 23; the first three ranks were left vacant",
               "as_of": "2026-11-11",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -381,8 +381,8 @@
             },
             {
               "key": "gdp-rank",
-              "claim": "India's rank by nominal GDP (IMF, October 2026, as reported)",
-              "value": "Fifth in 2026; projected to pass Japan in 2027",
+              "claim": "India's rank by nominal GDP (IMF, October 2026)",
+              "value": "Sixth in 2026, behind Japan and the United Kingdom; projected fourth in 2027",
               "as_of": "2026-10-15",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-04-30",

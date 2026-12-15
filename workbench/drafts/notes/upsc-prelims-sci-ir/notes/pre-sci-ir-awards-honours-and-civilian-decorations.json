@@ -244,8 +244,8 @@
             },
             {
               "key": "nobel-2026",
-              "claim": "Nobel Prizes 2026 (as reported): Peace; Literature",
-              "value": "Navi Pillay; Anne Carson; verify against nobelprize.org, with the economics prize",
+              "claim": "Nobel Prizes 2026: Peace; Literature",
+              "value": "Navi Pillay (South Africa), for promoting peace and international law; Anne Carson (Canada)",
               "as_of": "2026-10-12",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -361,10 +361,6 @@
           ]
         },
         {
-          "type": "paragraph",
-          "text": "The general-knowledge notes on awards and on civilian honours overlap with this unit; this note adds the constitutional position and the international prizes."
-        },
-        {
           "type": "figures",
           "items": [
             {
@@ -379,8 +375,8 @@
             },
             {
               "key": "booker-2026",
-              "claim": "Booker Prize 2026; International Booker Prize 2026 (as reported)",
-              "value": "M. John Harrison; 'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King",
+              "claim": "Booker Prize 2026; International Booker Prize 2026",
+              "value": "M. John Harrison, 'The End of Everything'; 'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King",
               "as_of": "2026-11-09",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
@@ -389,7 +385,7 @@
             {
               "key": "jnanpith-60",
               "claim": "Jnanpith Award",
-              "value": "59th to Vinod Kumar Shukla (Hindi); 60th reported for Tamil poet Vairamuthu, March 2026",
+              "value": "59th to Vinod Kumar Shukla (Hindi); 60th, for 2025, to Tamil poet Vairamuthu, announced 14 March 2026",
               "as_of": "2026-03-14",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -398,8 +394,8 @@
             {
               "key": "phalke",
               "claim": "Dadasaheb Phalke Award",
-              "value": "For 2023 to Mohanlal; for 2024 reported for Anant Nag",
-              "as_of": "2026-09-16",
+              "value": "For 2023 to Mohanlal; for 2024 to Kannada actor Anant Nag, presented 22 September 2026",
+              "as_of": "2026-09-22",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Information and Broadcasting"
@@ -407,8 +403,8 @@
             {
               "key": "br-count",
               "claim": "Bharat Ratna recipients",
-              "value": "53 in all; last announced in 2024",
-              "as_of": "2024-03-30",
+              "value": "53 in all; the five of 2024 are the latest, with none announced in 2025",
+              "as_of": "2025-12-31",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-01-31",
               "institution": "Ministry of Home Affairs"

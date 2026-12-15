@@ -110,9 +110,9 @@
           "items": [
             {
               "key": "iran-2026",
-              "claim": "Iran conflict of 2026 (as reported)",
-              "value": "US and Israeli strikes from 28 February 2026; Ali Khamenei killed; ceasefire 8 April 2026; tension persists",
-              "as_of": "2026-12-09",
+              "claim": "Iran war of 2026",
+              "value": "US-Israeli strikes from 28 February killed Ali Khamenei; 8 April ceasefire and 17 June memorandum; no final settlement",
+              "as_of": "2026-12-13",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Press reports; United Nations briefings"
@@ -120,8 +120,8 @@
             {
               "key": "gaza-2026",
               "claim": "Gaza stabilisation force",
-              "value": "Agreed in principle in late November 2026; deployment not confirmed",
-              "as_of": "2026-11-30",
+              "value": "Israel cleared a pilot deployment on 29 November 2026; up to 500 troops due within 60 days, first at Rafah",
+              "as_of": "2026-12-03",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Press reports; United Nations briefings"
@@ -190,8 +190,8 @@
             {
               "key": "sudan-2026",
               "claim": "Sudan",
-              "value": "No ceasefire as of December 2026",
-              "as_of": "2026-12-10",
+              "value": "No ceasefire by early December 2026; the RSF has held El Fasher since October 2025",
+              "as_of": "2026-12-03",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Press reports; United Nations briefings"
@@ -231,8 +231,8 @@
             {
               "key": "ukraine-2026",
               "claim": "Russia-Ukraine war",
-              "value": "No peace agreement as of mid-December 2026; short holiday truces and prisoner exchanges agreed",
-              "as_of": "2026-12-12",
+              "value": "No peace agreement by mid-December 2026; talks at Abu Dhabi in November yielded a prisoner exchange",
+              "as_of": "2026-12-10",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Press reports; United Nations briefings"
@@ -290,9 +290,9 @@
           "items": [
             {
               "key": "pak-afg-2026",
-              "claim": "Pakistan and Afghanistan (as reported)",
-              "value": "Clashes in October 2025; open hostilities reported from late February 2026; current position to be checked",
-              "as_of": "2026-04-30",
+              "claim": "Pakistan and Afghanistan",
+              "value": "Clashes in October 2025; open fighting from late February 2026, with air strikes on Kabul in March; truces short-lived",
+              "as_of": "2026-05-03",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Press reports; United Nations briefings"

@@ -14,7 +14,7 @@
   ],
   "provenance": "ai_drafted_reviewed",
   "source_refs": [
-    "Solid Waste Management Rules, 2016; Bio-Medical Waste Management Rules, 2016; Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016",
+    "Solid Waste Management Rules, 2016 and 2026; Bio-Medical Waste Management Rules, 2016; Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016",
     "E-Waste (Management) Rules, 2022; Battery Waste Management Rules, 2022",
     "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal, 1989",
     "UNITAR and ITU, Global E-waste Monitor 2024"
@@ -104,13 +104,17 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "The **Solid Waste Management Rules, 2026** superseded the 2016 Rules from 1 April 2026. They keep segregation at source and the duties of bulk generators, and add a central online portal and environmental compensation on the polluter-pays principle."
+        },
+        {
           "type": "figures",
           "items": [
             {
               "key": "swm-2026",
-              "claim": "Revised Solid Waste Management Rules",
-              "value": "Notified 2026 to replace the 2016 Rules; four streams (wet, dry, sanitary, special care); details need checking",
-              "as_of": "2026-01-31",
+              "claim": "Solid Waste Management Rules, 2026",
+              "value": "Notified January 2026, in force 1 April 2026, replacing the 2016 Rules; four streams: wet, dry, sanitary, special care",
+              "as_of": "2026-04-01",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
               "institution": "Ministry of Environment, Forest and Climate Change"

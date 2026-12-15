@@ -234,7 +234,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "These are current affairs. Each item below is dated; verify it against a current source before relying on it."
+          "text": "These are current affairs. Each item below carries its date; later events may overtake it."
         },
         {
           "type": "figures",
@@ -305,8 +305,8 @@
             {
               "key": "gaza-truce",
               "claim": "Gaza",
-              "value": "Ceasefire and hostage-release arrangement took effect in October 2025; later status needs checking",
-              "as_of": "2025-10-10",
+              "value": "Ceasefire from October 2025; UNSC Resolution 2803 backed a stabilisation force; pilot entry cleared in November 2026",
+              "as_of": "2026-12-03",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
               "institution": "United Nations"
@@ -314,8 +314,8 @@
             {
               "key": "ukraine-war",
               "claim": "Russia-Ukraine war",
-              "value": "Began 24 February 2022; status at the date of reading needs checking",
-              "as_of": "2025-12-31",
+              "value": "Began 24 February 2022; no ceasefire or peace agreement by December 2026, though US-brokered talks continue",
+              "as_of": "2026-12-10",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
               "institution": "United Nations"
