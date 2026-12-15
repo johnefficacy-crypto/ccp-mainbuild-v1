@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-money-market-instruments",
+  "title": "Money market instruments: T-bills, CP, CD, call money, repo",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "26c18d07-ca5a-4a33-96bc-66b027666f50",
+    "microtopic_name": "Money market instruments"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Master Direction: Money Market Instruments (Call/Notice Money, Commercial Paper, Certificates of Deposit) Directions",
+    "RBI, FAQs on Government Securities Market",
+    "Reserve Bank of India Act, 1934, Chapter IIID (section 45W)",
+    "Report of the Working Group on the Money Market (Vaghul, 1987)"
+  ],
+  "one_line": "The money market deals in funds of up to one year: call and notice money, Treasury bills of 91, 182 and 364 days, commercial paper, certificates of deposit and repos, regulated by the RBI.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tenor",
+      "prompt": "What maturity defines the money market?",
+      "answer": "Up to one year; longer funds belong to the capital market.",
+      "section_key": "context"
+    },
+    {
+      "key": "tbill",
+      "prompt": "What are the T-bill tenors and who issues them?",
+      "answer": "91, 182 and 364 days; issued only by the Central Government, at a discount, redeemed at par.",
+      "section_key": "govt"
+    },
+    {
+      "key": "cmb",
+      "prompt": "What are Cash Management Bills?",
+      "answer": "Short bills of under 91 days issued since 2010 to meet temporary cash mismatches of the Central Government.",
+      "section_key": "govt"
+    },
+    {
+      "key": "cp",
+      "prompt": "Who issues commercial paper, and for how long?",
+      "answer": "Companies, NBFCs, primary dealers and financial institutions; unsecured; 7 days to one year; minimum ₹5 lakh.",
+      "section_key": "private"
+    },
+    {
+      "key": "cd",
+      "prompt": "Who issues certificates of deposit?",
+      "answer": "Banks (7 days to one year) and select all-India financial institutions (one to three years); minimum ₹5 lakh.",
+      "section_key": "private"
+    },
+    {
+      "key": "call",
+      "prompt": "Distinguish call, notice and term money.",
+      "answer": "Call: overnight. Notice: 2 to 14 days. Term: 15 days to one year. All are uncollateralised.",
+      "section_key": "interbank"
+    },
+    {
+      "key": "treps",
+      "prompt": "What is TREPS?",
+      "answer": "Tri-party repo run by CCIL since November 2018, replacing CBLO; a third party handles collateral.",
+      "section_key": "interbank"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the money market is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **money market** is the wholesale market for funds of **up to one year**. It lets banks, the Government and large firms manage short-term surpluses and deficits, and it is where monetary policy first takes effect. The **Chakravarty Committee (1985)** and the **Vaghul Working Group (1987)** shaped it; commercial paper and certificates of deposit followed in 1989-90. The **RBI** regulates it under Chapter IIID of the RBI Act."
+        }
+      ]
+    },
+    {
+      "key": "govt",
+      "title": "Government instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Tenor",
+            "Features"
+          ],
+          "rows": [
+            [
+              "**Treasury bills**",
+              "91, 182, 364 days",
+              "Zero-coupon: issued at a discount, redeemed at face value; weekly auctions, usually on Wednesdays; Central Government only"
+            ],
+            [
+              "**Cash Management Bills**",
+              "Under 91 days",
+              "Since 2010; same features as T-bills; issued as needed"
+            ],
+            [
+              "Ways and Means Advances",
+              "Up to 90 days",
+              "Temporary RBI advance to the Centre and States (since 1997, replacing ad hoc T-bills); not a tradable instrument"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**State Governments do not issue T-bills**; they borrow through dated State Development Loans."
+            },
+            {
+              "text": "The return on a T-bill is the discount: a 91-day bill bought at ₹98.50 pays ₹100."
+            },
+            {
+              "text": "T-bills count for **SLR** and can be used as repo collateral."
+            },
+            {
+              "text": "Individuals can buy them through non-competitive bidding and the **RBI Retail Direct** portal (November 2021)."
+            },
+            {
+              "text": "The 14-day intermediate T-bill is not sold to the public; State Governments and foreign central banks invest surplus cash in it."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tbill-min",
+              "claim": "Minimum investment in Treasury bills",
+              "value": "₹10,000 and multiples of ₹10,000",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "private",
+      "title": "Bank and corporate instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Issuer",
+            "Tenor",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Commercial paper** (1990)",
+              "Companies, NBFCs, primary dealers, all-India financial institutions",
+              "7 days to 1 year",
+              "Unsecured promissory note; issued at a discount; needs a credit rating; minimum ₹5 lakh"
+            ],
+            [
+              "**Certificate of deposit** (1989)",
+              "Scheduled commercial banks, small finance banks, RRBs; select financial institutions",
+              "Banks 7 days to 1 year; institutions 1 to 3 years",
+              "Negotiable, dematerialised; minimum ₹5 lakh; no premature withdrawal"
+            ],
+            [
+              "Commercial bill",
+              "Seller draws on buyer; bank discounts",
+              "Usually up to 90 days",
+              "Trade bill; can be rediscounted"
+            ],
+            [
+              "Money market mutual funds",
+              "Mutual funds",
+              "Invest in instruments up to 1 year",
+              "Regulated by SEBI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "interbank",
+      "title": "Call money and repo",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Tenor",
+            "Collateral",
+            "Participants"
+          ],
+          "rows": [
+            [
+              "Call money",
+              "Overnight",
+              "None",
+              "Banks and primary dealers"
+            ],
+            [
+              "Notice money",
+              "2 to 14 days",
+              "None",
+              "Banks and primary dealers"
+            ],
+            [
+              "Term money",
+              "15 days to 1 year",
+              "None",
+              "Banks and primary dealers"
+            ],
+            [
+              "Market repo",
+              "Overnight to 1 year",
+              "Government securities, corporate bonds",
+              "Banks, primary dealers, mutual funds, insurers, corporates"
+            ],
+            [
+              "**TREPS**",
+              "Overnight to 1 year",
+              "Government securities held with CCIL",
+              "Wide; CCIL is central counterparty"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **weighted average call rate** is the operating target of monetary policy."
+            },
+            {
+              "text": "**MIBOR** (Mumbai Interbank Outright Rate), published by FBIL, is the benchmark overnight rate."
+            },
+            {
+              "text": "Most overnight volume is now in TREPS and market repo; the call market is a small share."
+            },
+            {
+              "text": "**Primary dealers** underwrite government auctions and make markets; the Discount and Finance House of India (1988) was the first money-market institution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Treasury bills are issued by both the Central and State Governments. (2) Commercial paper is a secured instrument. (3) Certificates of deposit are issued by banks. How many are correct?",
+          "steps": [
+            "Statement 1: only the Centre issues T-bills. Incorrect.",
+            "Statement 2: CP is an unsecured promissory note; investors rely on the rating. Incorrect.",
+            "Statement 3: CDs are negotiable term deposits issued by banks and select institutions. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commercial paper",
+            "definition": "Unsecured short-term note issued by a company to raise working funds."
+          },
+          "b": {
+            "term": "Certificate of deposit",
+            "definition": "Negotiable receipt for a deposit, issued by a bank to raise funds."
+          },
+          "difference": "CP is corporate borrowing; CD is bank borrowing.",
+          "test": "Look at the issuer: a company issues CP, a bank issues CDs.",
+          "common_error": "Stating that banks issue commercial paper to raise deposits."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on T-bills: zero-coupon, Centre only, three tenors, eligible for SLR. Trap: 'T-bills carry a fixed coupon' or 'States issue them'."
+            },
+            {
+              "angle": "'Which of the following are money market instruments?' CP, CD, T-bills and call money are; debentures, equity shares and dated securities are capital market."
+            },
+            {
+              "angle": "Pair-matching instrument to issuer: CP with corporates, CD with banks, CMB with the Central Government, SDL with States."
+            },
+            {
+              "angle": "Statement set on call money: uncollateralised, overnight, banks and primary dealers only. Trap: 'mutual funds lend in the call market'."
+            },
+            {
+              "angle": "Assertion-reason: T-bills are considered risk-free because the sovereign issues them in its own currency; the discount is still a market-determined yield."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

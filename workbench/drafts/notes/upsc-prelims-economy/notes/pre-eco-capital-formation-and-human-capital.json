@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-capital-formation-and-human-capital",
+  "title": "Capital formation, saving, ICOR and human capital",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "a8939b7e-951c-4784-bdcd-598340f7d32c",
+    "microtopic_name": "Capital formation and human capital"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Indian Economic Development, chapter 'Human Capital Formation in India'",
+    "NCERT Class XII, Introductory Macroeconomics",
+    "Ministry of Statistics and Programme Implementation (NSO) press notes: National Accounts Statistics",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Gross capital formation is fixed investment plus change in stocks plus valuables, financed by domestic and foreign saving; human capital is the stock of skill and health embodied in people.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gcf",
+      "prompt": "What are the three parts of gross capital formation?",
+      "answer": "Gross fixed capital formation, change in stocks (inventories) and net acquisition of valuables.",
+      "section_key": "physical"
+    },
+    {
+      "key": "icor",
+      "prompt": "Define ICOR.",
+      "answer": "Incremental capital-output ratio: extra capital needed for one extra unit of output; investment rate divided by growth rate. Lower is more efficient.",
+      "section_key": "physical"
+    },
+    {
+      "key": "hd",
+      "prompt": "State the Harrod-Domar growth relation.",
+      "answer": "Growth rate = saving rate ÷ capital-output ratio.",
+      "section_key": "physical"
+    },
+    {
+      "key": "sav",
+      "prompt": "Which sector saves the most in India?",
+      "answer": "Households, through financial and physical saving; followed by private corporates, then the public sector.",
+      "section_key": "physical"
+    },
+    {
+      "key": "sources",
+      "prompt": "List NCERT's five sources of human capital.",
+      "answer": "Education, health, on-the-job training, migration and information.",
+      "section_key": "human"
+    },
+    {
+      "key": "six",
+      "prompt": "What public spending on education did the Kothari Commission recommend?",
+      "answer": "6% of GDP (1964-66), repeated by the National Education Policy 2020.",
+      "section_key": "human"
+    },
+    {
+      "key": "diff",
+      "prompt": "One key difference between physical and human capital?",
+      "answer": "Physical capital can be separated from its owner and sold; human capital cannot, only its services are sold.",
+      "section_key": "human"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Output grows when an economy adds **capital** (machines, roads, buildings), adds **labour**, or uses both better. Saving is the domestic source of investment; when investment exceeds domestic saving the gap is met by **foreign saving**, which equals the **current account deficit**. Economists since **Theodore Schultz** and **Gary Becker** treat education and health as investment too: **human capital**."
+        }
+      ]
+    },
+    {
+      "key": "physical",
+      "title": "Physical capital formation",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross fixed capital formation (GFCF)",
+              "definition": "Spending on dwellings, other buildings and structures, machinery and equipment, cultivated biological resources and intellectual property products."
+            },
+            {
+              "term": "Gross capital formation (GCF)",
+              "definition": "GFCF + change in stocks + valuables. Also called gross domestic investment."
+            },
+            {
+              "term": "Net capital formation",
+              "definition": "GCF minus consumption of fixed capital."
+            },
+            {
+              "term": "Gross domestic saving",
+              "definition": "Household saving (financial + physical + gold and silver ornaments) + private corporate saving + public sector saving."
+            },
+            {
+              "term": "ICOR",
+              "definition": "ΔK ÷ ΔY, in practice investment rate ÷ real growth rate. An investment rate of 32% with 8% growth gives an ICOR of 4."
+            },
+            {
+              "term": "Harrod-Domar model",
+              "definition": "g = s ÷ v, where s is the saving rate and v the capital-output ratio. The First Five Year Plan used it."
+            },
+            {
+              "term": "Paradox of thrift",
+              "definition": "If everyone tries to save more, demand and income fall and total saving may not rise (Keynes)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Saving-investment identity: **Investment = domestic saving + net capital inflow (current account deficit)**."
+            },
+            {
+              "text": "Household saving is the largest part of gross saving; **net** household **financial** saving is the part available to fund government and corporate borrowing."
+            },
+            {
+              "text": "The public sector's saving can be negative (dissaving) when revenue deficits are large."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gfcf-share",
+              "claim": "Gross fixed capital formation as a share of GDP",
+              "value": "About 30% of GDP at current prices in recent years (2011-12 series); check the level in the 2022-23 series",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            },
+            {
+              "key": "saving-rate",
+              "claim": "Gross saving rate",
+              "value": "About 30-31% of gross national disposable income (2023-24, First Revised Estimates)",
+              "as_of": "2025-02-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "human",
+      "title": "Human capital",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Physical capital",
+            "Human capital"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Tangible; sold in the market",
+              "Intangible; only its services are sold"
+            ],
+            [
+              "Owner",
+              "Separable from owner",
+              "Inseparable from owner"
+            ],
+            [
+              "Mobility",
+              "Mobile across countries, subject to trade barriers",
+              "Restricted by nationality and culture"
+            ],
+            [
+              "Depreciation",
+              "Wears out with use",
+              "Depreciates with age, but can be renewed by health and education spending"
+            ],
+            [
+              "Benefits",
+              "Private only",
+              "Private and social (externalities)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sources (NCERT)",
+              "text": "Education, health, on-the-job training, migration, information."
+            },
+            {
+              "label": "Human capital vs human development",
+              "text": "Human capital treats education and health as a means to productivity; human development treats them as ends in themselves."
+            },
+            {
+              "label": "Targets",
+              "text": "Education: **6% of GDP** (Kothari Commission, 1964-66; NEP 2020). Health: public spending of **2.5% of GDP** (National Health Policy 2017)."
+            },
+            {
+              "label": "Demographic dividend",
+              "text": "A rising share of working-age people raises potential saving and growth only if they are healthy, skilled and employed."
+            },
+            {
+              "label": "Human Capital Index",
+              "text": "World Bank measure, 0 to 1, of the productivity of a child born today relative to full health and complete education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A fall in ICOR means capital is being used less efficiently. (2) Purchase of gold ornaments by households is counted in capital formation as valuables. (3) Expenditure on migration is a source of human capital formation. How many are correct?",
+          "steps": [
+            "Statement 1: ICOR is capital per unit of extra output; a fall means less capital is needed, so efficiency has improved. Incorrect.",
+            "Statement 2: 'valuables' is the third component of GCF and includes gold and jewellery. Correct.",
+            "Statement 3: NCERT lists migration among five sources, because people move in search of higher earnings. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Human capital",
+            "definition": "Skills and health seen as inputs that raise labour productivity and income."
+          },
+          "b": {
+            "term": "Human development",
+            "definition": "Education and health seen as integral to well-being, valuable even without higher productivity."
+          },
+          "difference": "Means to an end versus the end itself.",
+          "test": "If the statement stresses productivity or returns, it is human capital; if it stresses well-being or choices, human development.",
+          "common_error": "Treating the two terms as interchangeable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on ICOR: 'a higher ICOR indicates higher efficiency' is the standing trap; lower is better."
+            },
+            {
+              "angle": "'Which of the following is/are sources of human capital formation?' with 'purchase of machinery' as the odd one out."
+            },
+            {
+              "angle": "Assertion-reason: a current account deficit means investment exceeds domestic saving. Both true; the reason is the identity itself."
+            },
+            {
+              "angle": "Pair-matching: Harrod-Domar with First Plan, Mahalanobis with Second Plan, Schultz with human capital. Trap: swapping the two plan models."
+            },
+            {
+              "angle": "Statement set on saving: households are the largest savers; public sector saving can be negative. Trap: 'the corporate sector is the largest saver'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

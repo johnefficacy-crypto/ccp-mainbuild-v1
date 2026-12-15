@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-agricultural-marketing-msp-and-procurement",
+  "title": "Agricultural marketing: MSP, CACP, procurement and mandis",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "8e834bd5-5d64-4d60-b105-14b2a0dce8cc",
+    "microtopic_name": "Agricultural marketing, MSP and procurement"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Commission for Agricultural Costs and Prices, Price Policy Reports (Kharif and Rabi)",
+    "Cabinet Committee on Economic Affairs decisions on MSP, 13 May 2026 and 30 September 2026",
+    "Report of the High Level Committee on Restructuring of FCI (Shanta Kumar, 2015)",
+    "Food Corporations Act, 1964; Sugarcane (Control) Order, 1966"
+  ],
+  "one_line": "The Centre announces minimum support prices for 22 crops on CACP's recommendation, at no less than 1.5 times the A2+FL cost; only sugarcane's fair and remunerative price has statutory backing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "For how many crops is MSP announced?",
+      "answer": "22 mandated crops: 14 kharif, 6 rabi and 2 commercial (jute, copra); sugarcane has a separate fair and remunerative price.",
+      "section_key": "msp"
+    },
+    {
+      "key": "cacp",
+      "prompt": "What is the CACP?",
+      "answer": "An attached office of the Agriculture Ministry, set up in 1965 as the Agricultural Prices Commission; it recommends, the CCEA decides. It is not statutory.",
+      "section_key": "msp"
+    },
+    {
+      "key": "cost",
+      "prompt": "Which cost is MSP pegged to?",
+      "answer": "At least 1.5 times A2+FL (paid-out cost plus imputed family labour), since the 2018-19 Budget.",
+      "section_key": "costs"
+    },
+    {
+      "key": "c2",
+      "prompt": "What does C2 add to A2+FL?",
+      "answer": "Imputed rent on owned land and interest on owned capital; the Swaminathan Commission asked for C2 plus 50%.",
+      "section_key": "costs"
+    },
+    {
+      "key": "frp",
+      "prompt": "Under what law is sugarcane's FRP fixed?",
+      "answer": "The Sugarcane (Control) Order, 1966 under the Essential Commodities Act; mills must pay it.",
+      "section_key": "msp"
+    },
+    {
+      "key": "fci",
+      "prompt": "Which body procures wheat and rice for the central pool?",
+      "answer": "The Food Corporation of India (set up 1965) with State agencies; NAFED handles pulses and oilseeds.",
+      "section_key": "procure"
+    },
+    {
+      "key": "enam",
+      "prompt": "What is e-NAM?",
+      "answer": "An online trading portal linking regulated mandis, launched 14 April 2016 and run by the Small Farmers' Agribusiness Consortium.",
+      "section_key": "markets"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why prices are supported",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farm prices fall at harvest, when most small farmers must sell. A **minimum support price (MSP)** is a floor at which government agencies offer to buy, announced before sowing. It dates from the mid-1960s, with the Green Revolution, the **Agricultural Prices Commission (1965)** and the **Food Corporation of India (1965)**. MSP is an administrative decision; **no law** obliges the Government to buy, a point at the centre of farm groups' demand for a legal guarantee. The Mains GS3 note on farm subsidies and MSP discusses that debate."
+        }
+      ]
+    },
+    {
+      "key": "msp",
+      "title": "MSP: who, what, how",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Season",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Kharif (14)",
+              "Paddy, jowar, bajra, maize, ragi, arhar (tur), moong, urad, groundnut, soyabean, sunflower seed, sesamum, nigerseed, cotton"
+            ],
+            [
+              "Rabi (6)",
+              "Wheat, barley, gram, masur (lentil), rapeseed and mustard, safflower"
+            ],
+            [
+              "Commercial (2)",
+              "Jute, copra"
+            ],
+            [
+              "Separate",
+              "Sugarcane: **fair and remunerative price**; toria and de-husked coconut are fixed from related crops"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**CACP** weighs cost of production, demand and supply, domestic and world prices, inter-crop parity, terms of trade and the effect on consumers."
+            },
+            {
+              "text": "The **Cabinet Committee on Economic Affairs** approves the prices."
+            },
+            {
+              "text": "States may announce a higher **State Advised Price** for sugarcane, and bonuses over MSP for grains."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msp-paddy",
+              "claim": "MSP for paddy (common), kharif marketing season 2026-27",
+              "value": "₹2,441 a quintal (₹2,369 in 2025-26); Grade A ₹2,461",
+              "as_of": "2026-05-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Cabinet Committee on Economic Affairs"
+            },
+            {
+              "key": "msp-wheat",
+              "claim": "MSP for wheat, rabi marketing season 2027-28",
+              "value": "₹2,610 a quintal (₹2,585 for 2026-27)",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-10-15",
+              "institution": "Cabinet Committee on Economic Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "costs",
+      "title": "Cost concepts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cost",
+            "Includes"
+          ],
+          "rows": [
+            [
+              "**A2**",
+              "All paid-out costs: seed, fertiliser, hired labour, fuel, irrigation, leased-in land rent"
+            ],
+            [
+              "**A2+FL**",
+              "A2 plus imputed value of unpaid family labour"
+            ],
+            [
+              "**C2**",
+              "A2+FL plus imputed rent on owned land and interest on owned fixed capital"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **National Commission on Farmers** (M.S. Swaminathan, 2006) recommended MSP of at least **50% above the weighted average cost**, read by farm groups as C2. Since 2018-19 the Government fixes MSP at **1.5 × (A2+FL)** or more."
+        }
+      ]
+    },
+    {
+      "key": "procure",
+      "title": "Procurement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commodity",
+            "Agency or scheme"
+          ],
+          "rows": [
+            [
+              "Wheat and rice",
+              "FCI and State agencies; **decentralised procurement** (1997-98) lets States buy, store and distribute"
+            ],
+            [
+              "Pulses, oilseeds, copra",
+              "NAFED and NCCF under the Price Support Scheme of **PM-AASHA** (2018)"
+            ],
+            [
+              "Cotton; jute",
+              "Cotton Corporation of India; Jute Corporation of India"
+            ],
+            [
+              "Perishables",
+              "Market Intervention Scheme, on a State's request; no MSP"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "PM-AASHA components: Price Support Scheme; **Price Deficiency Payment** (the gap between MSP and market price is paid, without purchase); a Private Procurement and Stockist pilot."
+            },
+            {
+              "text": "Procurement is **open-ended** for wheat and rice, so stocks often exceed buffer norms; surplus is sold under the Open Market Sale Scheme."
+            },
+            {
+              "text": "The **Shanta Kumar Committee (2015)** estimated that only about 6% of farm households sold to procurement agencies."
+            },
+            {
+              "text": "At the WTO, MSP purchases count as **amber box** support; the Bali peace clause shields them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "markets",
+      "title": "Markets and reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "State APMC Acts",
+              "1960s on",
+              "Sale in regulated mandis through licensed commission agents; marketing is a State subject"
+            ],
+            [
+              "AGMARK",
+              "1937 Act",
+              "Voluntary quality grading by the Directorate of Marketing and Inspection"
+            ],
+            [
+              "Model APMC Act",
+              "2003",
+              "Private markets, direct purchase, contract farming"
+            ],
+            [
+              "**e-NAM**",
+              "2016",
+              "Pan-India electronic trading across mandis"
+            ],
+            [
+              "Model APLM Act",
+              "2017",
+              "Single licence; whole State as one market"
+            ],
+            [
+              "Gramin Agricultural Markets",
+              "2018",
+              "Upgrading rural haats"
+            ],
+            [
+              "Three farm laws",
+              "2020",
+              "On trade outside mandis, contract farming and stock limits; **repealed in December 2021**"
+            ],
+            [
+              "Agriculture Infrastructure Fund",
+              "2020",
+              "₹1 lakh crore of loans for post-harvest infrastructure with 3% interest subvention"
+            ],
+            [
+              "10,000 FPOs scheme",
+              "2020",
+              "Farmer producer organisations for collective selling"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Essential Commodities Act, 1955** allows stock limits; negotiable warehouse receipts are regulated by the **WDRA** (2010)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The CACP's recommendations on MSP are binding on the Government. (2) The fair and remunerative price of sugarcane has statutory backing. (3) MSP is announced for niger seed. How many are correct?",
+          "steps": [
+            "Statement 1: CACP advises; the CCEA decides and may differ. Incorrect.",
+            "Statement 2: fixed under the Sugarcane (Control) Order, 1966. Correct.",
+            "Statement 3: nigerseed is one of the 14 kharif crops. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minimum support price",
+            "definition": "Floor price at which government agencies offer to buy from farmers."
+          },
+          "b": {
+            "term": "Issue price",
+            "definition": "Price at which foodgrain is released from the central pool for distribution."
+          },
+          "difference": "MSP is a buying price; issue price is a selling price.",
+          "test": "The gap between economic cost and issue price is the food subsidy.",
+          "common_error": "Saying MSP is the price consumers pay at ration shops."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Consider the following crops: for which is MSP announced?' Options mix mandated crops (ragi, safflower, copra) with non-MSP crops (turmeric, potato, tea)."
+            },
+            {
+              "angle": "Statement set on who does what: CACP recommends, CCEA approves, FCI procures. Trap: 'CACP fixes and announces MSP'."
+            },
+            {
+              "angle": "Statement set on FRP: approved by the CCEA on CACP's advice, linked to recovery rate, paid by mills. Trap: 'paid by the Government to farmers'."
+            },
+            {
+              "angle": "Pair-matching cost to content: A2 with paid-out cost, FL with family labour, C2 with rent on owned land."
+            },
+            {
+              "angle": "Assertion-reason: procurement is concentrated in wheat and rice, because only these have assured open-ended purchase and distribution through the PDS."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

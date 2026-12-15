@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-population-and-demography",
+  "title": "Population: Census facts, vital rates and demographic transition",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "d824c6e9-cf89-4e2a-90be-48ede7da25b2",
+    "microtopic_name": "Population and demography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Office of the Registrar General and Census Commissioner: Census of India 2011, Primary Census Abstract",
+    "Sample Registration System Statistical Report 2023",
+    "National Population Policy, 2000",
+    "Census Act, 1948"
+  ],
+  "one_line": "Census 2011 counted 121.08 crore people with a sex ratio of 943 and literacy of 73.0%; the next count, Census 2027, has 1 March 2027 as its reference date.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pop",
+      "prompt": "What was India's population in Census 2011?",
+      "answer": "121.08 crore; decadal growth 17.7%, the first fall in absolute decadal addition since 1911-21.",
+      "section_key": "c2011"
+    },
+    {
+      "key": "sex",
+      "prompt": "What were the sex ratio and child sex ratio in 2011?",
+      "answer": "943 females per 1,000 males overall; 919 for ages 0-6.",
+      "section_key": "c2011"
+    },
+    {
+      "key": "divide",
+      "prompt": "Which is the 'Year of the Great Divide'?",
+      "answer": "1921: the only census (1911-21) to record a fall in population; steady growth followed.",
+      "section_key": "transition"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is replacement-level fertility?",
+      "answer": "A total fertility rate of about 2.1 children per woman.",
+      "section_key": "rates"
+    },
+    {
+      "key": "first",
+      "prompt": "When were the first and the first synchronous censuses held?",
+      "answer": "1872 under Lord Mayo (non-synchronous); 1881 under Lord Ripon (synchronous).",
+      "section_key": "context"
+    },
+    {
+      "key": "npp",
+      "prompt": "What long-term goal did the National Population Policy 2000 set?",
+      "answer": "A stable population by 2045, with replacement-level fertility as the medium-term goal.",
+      "section_key": "rates"
+    },
+    {
+      "key": "c2027",
+      "prompt": "What is new in Census 2027?",
+      "answer": "It is the first digital census, allows self-enumeration and records caste for all communities.",
+      "section_key": "next"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The census",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The census is a **Union List** subject (entry 69) conducted under the **Census Act, 1948** by the **Registrar General and Census Commissioner**, Ministry of Home Affairs. The first count was in **1872** (Lord Mayo, not synchronous); the first synchronous census was in **1881** (Lord Ripon), and it was held every ten years until 2011. Census 2021 was postponed; the next is **Census 2027**, the 16th overall and the 8th since independence."
+        }
+      ]
+    },
+    {
+      "key": "c2011",
+      "title": "Census 2011 at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "India",
+            "Highest",
+            "Lowest"
+          ],
+          "rows": [
+            [
+              "Population",
+              "121.08 crore",
+              "Uttar Pradesh",
+              "Sikkim (State); Lakshadweep (UT)"
+            ],
+            [
+              "Decadal growth 2001-11",
+              "17.7%",
+              "Meghalaya among States; Dadra and Nagar Haveli overall",
+              "Nagaland (negative)"
+            ],
+            [
+              "Density (persons per sq km)",
+              "382",
+              "Bihar 1,106 (State); Delhi (overall)",
+              "Arunachal Pradesh 17"
+            ],
+            [
+              "Sex ratio",
+              "943",
+              "Kerala 1,084",
+              "Haryana 879 (State); Daman and Diu (overall)"
+            ],
+            [
+              "Child sex ratio (0-6)",
+              "919",
+              "Arunachal Pradesh among States",
+              "Haryana"
+            ],
+            [
+              "Literacy (age 7+)",
+              "73.0%: male 80.9%, female 64.6%",
+              "Kerala 94.0%",
+              "Bihar 61.8%"
+            ],
+            [
+              "Urban population",
+              "31.2%",
+              "Goa among States",
+              "Himachal Pradesh"
+            ],
+            [
+              "Scheduled Castes; Scheduled Tribes",
+              "16.6%; 8.6%",
+              "Punjab (SC share); Mizoram (ST share among States)",
+              "No SC list in Nagaland; no ST list in Punjab and Haryana"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "States and Union Territories are named as they stood in 2011."
+        }
+      ]
+    },
+    {
+      "key": "transition",
+      "title": "Demographic history and transition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Years",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Stagnant population",
+              "1901-1921",
+              "High birth and death rates; 1911-21 shows a fall (influenza, famine)"
+            ],
+            [
+              "Steady growth",
+              "1921-1951",
+              "Death rate begins to fall; 1921 is the **Year of the Great Divide**"
+            ],
+            [
+              "Rapid high growth",
+              "1951-1981",
+              "Population explosion; death rate falls fast, birth rate stays high"
+            ],
+            [
+              "High growth with slowing",
+              "1981 onward",
+              "Birth rate declines; growth rate falls each decade"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Demographic transition theory**: stage 1 high birth and death rates; stage 2 falling death rate, high birth rate (explosion); stage 3 falling birth rate; stage 4 low and stable."
+            },
+            {
+              "text": "**Demographic dividend**: growth potential when the working-age share (15-59 or 15-64) rises and the **dependency ratio** falls."
+            },
+            {
+              "text": "The UN estimated that India overtook China as the most populous country in April 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rates",
+      "title": "Vital rates",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Crude birth rate / death rate",
+              "definition": "Live births or deaths per 1,000 population in a year."
+            },
+            {
+              "term": "Total fertility rate (TFR)",
+              "definition": "Average children a woman would bear over her reproductive life; **2.1** is replacement level."
+            },
+            {
+              "term": "Infant mortality rate (IMR)",
+              "definition": "Deaths under one year per 1,000 live births."
+            },
+            {
+              "term": "Maternal mortality ratio (MMR)",
+              "definition": "Maternal deaths per **1,00,000** live births."
+            },
+            {
+              "term": "Sex ratio at birth",
+              "definition": "Girls born per 1,000 boys."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Sources: the **Sample Registration System** (Registrar General, annual), the **National Family Health Survey** (Health Ministry) and the Civil Registration System."
+            },
+            {
+              "text": "**National Population Policy 2000**: immediate goal, unmet contraceptive needs; medium-term, TFR at replacement level by 2010; long-term, **stable population by 2045**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "srs-2023",
+              "claim": "Sample Registration System 2023",
+              "value": "TFR 1.9; crude birth rate 18.4; crude death rate 6.4; infant mortality rate 25",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General of India"
+            },
+            {
+              "key": "mmr",
+              "claim": "Maternal mortality ratio, 2021-23",
+              "value": "88 per lakh live births",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General of India"
+            },
+            {
+              "key": "nfhs5-tfr",
+              "claim": "TFR in NFHS-5 (2019-21)",
+              "value": "2.0, below replacement for the first time; NFHS-6 (2023-24) fact sheets were released on 29 May 2026",
+              "as_of": "2021-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "next",
+      "title": "Census 2027",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "c2027-dates",
+              "claim": "Census 2027 schedule",
+              "value": "Houselisting April-September 2026; enumeration February 2027; reference date 1 March 2027",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Registrar General and Census Commissioner"
+            },
+            {
+              "key": "c2027-mode",
+              "claim": "Census 2027 features",
+              "value": "First digital census; self-enumeration option; caste enumeration in the population phase",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The last caste-wise count of the whole population was in **1931**; censuses from 1951 recorded only Scheduled Castes and Scheduled Tribes."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following about Census 2011: (1) Kerala had the highest sex ratio. (2) Bihar had the highest population density among States. (3) The child sex ratio was higher than the overall sex ratio. How many are correct?",
+          "steps": [
+            "Statement 1: Kerala, 1,084. Correct.",
+            "Statement 2: Bihar, 1,106 per sq km, ahead of West Bengal. Correct.",
+            "Statement 3: child sex ratio 919 against overall 943; it was lower, and had fallen from 927 in 2001. Incorrect.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Infant mortality rate",
+            "definition": "Infant deaths per 1,000 live births."
+          },
+          "b": {
+            "term": "Maternal mortality ratio",
+            "definition": "Maternal deaths per 1,00,000 live births."
+          },
+          "difference": "Different numerators and a hundredfold difference in the base.",
+          "test": "Check the base: per thousand is IMR, per lakh is MMR.",
+          "common_error": "Quoting MMR 'per 1,000 live births'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching State to superlative: Kerala (sex ratio, literacy), Bihar (density, lowest literacy), Haryana (lowest sex ratio), Arunachal Pradesh (lowest density)."
+            },
+            {
+              "angle": "Statement set on trends: overall sex ratio rose from 933 to 943 while child sex ratio fell from 927 to 919. Trap: 'both improved'."
+            },
+            {
+              "angle": "Chronological ordering: 1872 first census, 1881 first synchronous census, 1921 Great Divide, 1951 first census after independence."
+            },
+            {
+              "angle": "Statement set on definitions: TFR per woman, IMR per 1,000 live births, MMR per lakh live births. One base is usually altered."
+            },
+            {
+              "angle": "Assertion-reason: India's population keeps growing though TFR is below 2.1, because of population momentum from a young age structure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-digital-payments-and-payment-systems",
+  "title": "Digital payments: RTGS, NEFT, UPI and the NPCI family",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "f21ab90d-a213-49d9-a5d5-208eef7255b6",
+    "microtopic_name": "Digital payments and payment systems"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007",
+    "RBI, Payment Systems Report and Payments Vision 2025",
+    "National Payments Corporation of India, product circulars and statistics",
+    "Reserve Bank of India, Annual Report 2025-26"
+  ],
+  "one_line": "The RBI regulates payment systems under the 2007 Act and itself runs RTGS and NEFT; NPCI, a not-for-profit company, runs UPI, IMPS, RuPay, AePS, NACH and FASTag.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "Which law governs payment systems and who is the regulator?",
+      "answer": "The Payment and Settlement Systems Act, 2007; the RBI authorises and supervises all payment systems.",
+      "section_key": "context"
+    },
+    {
+      "key": "rtgs",
+      "prompt": "What is RTGS and its minimum amount?",
+      "answer": "Real Time Gross Settlement: each transfer settled individually and at once; minimum ₹2 lakh, no ceiling; round the clock since December 2020.",
+      "section_key": "rbi-run"
+    },
+    {
+      "key": "neft",
+      "prompt": "How does NEFT settle?",
+      "answer": "In half-hourly batches on a deferred net basis; no minimum; round the clock since December 2019.",
+      "section_key": "rbi-run"
+    },
+    {
+      "key": "npci",
+      "prompt": "What is NPCI?",
+      "answer": "A not-for-profit company (2008) promoted by the RBI and the Indian Banks' Association to run retail payment systems.",
+      "section_key": "npci"
+    },
+    {
+      "key": "upi",
+      "prompt": "When was UPI launched and what does it do?",
+      "answer": "2016; instant bank-to-bank transfer on a mobile using a virtual payment address, around the clock.",
+      "section_key": "npci"
+    },
+    {
+      "key": "mdr",
+      "prompt": "What is the merchant discount rate on UPI and RuPay debit cards?",
+      "answer": "Zero since 1 January 2020.",
+      "section_key": "npci"
+    },
+    {
+      "key": "erupi",
+      "prompt": "What is e-RUPI?",
+      "answer": "A prepaid, person- and purpose-specific electronic voucher delivered by SMS or QR code (2021); not a currency.",
+      "section_key": "npci"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Law and regulator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Payment and Settlement Systems Act, 2007** makes the **RBI** the authority for payment systems; no one may operate one without its authorisation. A board inside the RBI directs this work: the Board for Regulation and Supervision of Payment and Settlement Systems, replaced in 2025 by the **Payments Regulatory Board** chaired by the Governor. **CCIL** (2001) clears government securities, money market and forex trades."
+        }
+      ]
+    },
+    {
+      "key": "rbi-run",
+      "title": "Systems run by the RBI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Start",
+            "Settlement",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "**RTGS**",
+              "2004",
+              "Real time, gross: transaction by transaction",
+              "Minimum ₹2 lakh; no maximum; 24×7 since 14 December 2020"
+            ],
+            [
+              "**NEFT**",
+              "2005",
+              "Deferred net, in half-hourly batches",
+              "No minimum or maximum; 24×7 since 16 December 2019"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The RBI does not levy processing charges on banks for RTGS and NEFT; online NEFT from savings accounts is free."
+            },
+            {
+              "text": "Selected non-bank payment system operators have been allowed direct access to RTGS and NEFT since 2021."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "npci",
+      "title": "The NPCI family",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "**IMPS**",
+              "2010",
+              "Instant 24×7 transfer up to ₹5 lakh using account number and IFSC or mobile number and MMID"
+            ],
+            [
+              "**RuPay**",
+              "2012",
+              "Domestic card network; debit, credit and prepaid; credit cards can be linked to UPI"
+            ],
+            [
+              "**AePS**",
+              "2010s",
+              "Aadhaar-enabled cash withdrawal, deposit and transfer at a business correspondent's micro-ATM using biometrics"
+            ],
+            [
+              "**NACH**",
+              "2012-13",
+              "Bulk, repetitive credits and debits: salaries, subsidies, EMIs"
+            ],
+            [
+              "**UPI**",
+              "2016",
+              "Instant mobile payments by virtual payment address or QR code; UPI Lite for small PIN-less payments; UPI 123PAY for feature phones; UPI Circle for delegated payments"
+            ],
+            [
+              "**BHIM**",
+              "2016",
+              "NPCI's own UPI app"
+            ],
+            [
+              "**Bharat Connect** (BBPS)",
+              "2017",
+              "Interoperable bill payments"
+            ],
+            [
+              "**NETC FASTag**",
+              "2016",
+              "Electronic toll collection by RFID"
+            ],
+            [
+              "*99#",
+              "2012",
+              "USSD banking without internet"
+            ],
+            [
+              "**e-RUPI**",
+              "2021",
+              "Purpose-specific prepaid voucher"
+            ],
+            [
+              "Cheque Truncation System",
+              "2008 on",
+              "Cheque images cleared instead of paper"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Abroad",
+              "text": "NPCI International Payments Ltd takes UPI and RuPay overseas; UPI-PayNow (Singapore) link since February 2023; acceptance in several countries including Bhutan, the UAE, Mauritius, Sri Lanka, Nepal and France."
+            },
+            {
+              "label": "Costs",
+              "text": "Zero MDR on UPI and RuPay debit since January 2020; the Government runs an incentive scheme for small-value UPI merchant payments."
+            },
+            {
+              "label": "Safety",
+              "text": "Card **tokenisation** (2022) replaces card numbers with tokens; payment data must be stored in India (April 2018 direction); two-factor authentication."
+            },
+            {
+              "label": "Other terms",
+              "text": "Prepaid payment instruments (wallets); payment aggregators need RBI authorisation; **Digital Payments Index** (RBI, base March 2018 = 100)."
+            },
+            {
+              "label": "Digital public infrastructure",
+              "text": "India Stack: Aadhaar (identity), UPI (payments), DigiLocker and account aggregators (data)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "upi-fy26",
+              "claim": "UPI volume, 2025-26",
+              "value": "About 218.6 billion transactions in the year; monthly volumes above 24 billion by August 2026",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NPCI"
+            },
+            {
+              "key": "upi-limit",
+              "claim": "UPI per-transaction limit",
+              "value": "₹1 lakh in general; ₹5 lakh for specified categories; up to ₹10 lakh for some verified merchants (September 2025)",
+              "as_of": "2025-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NPCI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) UPI is operated by the Reserve Bank of India. (2) RTGS settles transactions in batches. (3) e-RUPI is a central bank digital currency. How many are correct?",
+          "steps": [
+            "Statement 1: UPI is an NPCI product; the RBI only regulates it. Incorrect.",
+            "Statement 2: RTGS is gross and real time; NEFT is the batch system. Incorrect.",
+            "Statement 3: e-RUPI is a prepaid voucher backed by a bank; the digital rupee (e₹) is the CBDC. Incorrect.",
+            "Count: none."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RTGS",
+            "definition": "Each payment settled singly and immediately; minimum ₹2 lakh."
+          },
+          "b": {
+            "term": "NEFT",
+            "definition": "Payments netted and settled in half-hourly batches; any amount."
+          },
+          "difference": "Gross and instant versus net and batched.",
+          "test": "A minimum of ₹2 lakh or the word 'gross' points to RTGS.",
+          "common_error": "Saying NEFT has a minimum of ₹2 lakh."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching system to operator: RTGS and NEFT with the RBI; UPI, IMPS, RuPay, AePS with NPCI; securities clearing with CCIL."
+            },
+            {
+              "angle": "Statement set on e-RUPI: prepaid, purpose-specific, no bank account or app needed by the beneficiary. Trap: 'it is a digital currency issued by the RBI'."
+            },
+            {
+              "angle": "'With reference to UPI, which statement is correct?' It works 24×7 across banks using a virtual address; trap: 'it needs the payee's account number and IFSC'."
+            },
+            {
+              "angle": "Statement set on NPCI: not-for-profit company owned by banks; not a statutory body and not a subsidiary of the RBI."
+            },
+            {
+              "angle": "Chronological ordering: RTGS (2004), NEFT (2005), IMPS (2010), RuPay (2012), UPI (2016)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

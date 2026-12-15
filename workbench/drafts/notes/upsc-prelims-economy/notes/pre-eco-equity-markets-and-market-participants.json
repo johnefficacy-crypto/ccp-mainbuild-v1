@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-equity-markets-and-market-participants",
+  "title": "Equity markets: exchanges, indices, issues and participants",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "598d7ce8-2a57-4f7f-a16a-e65c4b40d0bb",
+    "microtopic_name": "Equity markets and market participants"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities and Exchange Board of India Act, 1992",
+    "Securities Contracts (Regulation) Act, 1956",
+    "Depositories Act, 1996",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018"
+  ],
+  "one_line": "Shares are issued in the primary market through IPOs and traded on BSE and NSE, with SEBI as statutory regulator since 30 January 1992 and settlement on a T+1 cycle.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sebi",
+      "prompt": "When did SEBI become a statutory body?",
+      "answer": "30 January 1992, under the SEBI Act; it was first set up by resolution in 1988.",
+      "section_key": "context"
+    },
+    {
+      "key": "sensex",
+      "prompt": "What is the Sensex?",
+      "answer": "BSE's index of 30 stocks, base 1978-79 = 100, weighted by free-float market capitalisation.",
+      "section_key": "exchanges"
+    },
+    {
+      "key": "nifty",
+      "prompt": "What is the Nifty 50?",
+      "answer": "NSE's index of 50 stocks, base 3 November 1995 = 1,000.",
+      "section_key": "exchanges"
+    },
+    {
+      "key": "depos",
+      "prompt": "Name India's two depositories.",
+      "answer": "NSDL (1996) and CDSL (1999); they hold securities in dematerialised form.",
+      "section_key": "exchanges"
+    },
+    {
+      "key": "t1",
+      "prompt": "What is India's settlement cycle?",
+      "answer": "T+1 for all stocks since January 2023; an optional same-day (T+0) cycle exists for some stocks.",
+      "section_key": "exchanges"
+    },
+    {
+      "key": "pnote",
+      "prompt": "What are participatory notes?",
+      "answer": "Offshore derivative instruments issued by registered FPIs to overseas investors who want Indian exposure without registering.",
+      "section_key": "players"
+    },
+    {
+      "key": "ofs",
+      "prompt": "How does an offer for sale differ from a fresh issue?",
+      "answer": "In an OFS existing shareholders sell and receive the money; a fresh issue brings new capital to the company.",
+      "section_key": "primary"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Regulator and law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**SEBI** was constituted in **1988** and given statutory powers by the **SEBI Act, 1992** (30 January 1992), after the Capital Issues (Control) Act, 1947 was repealed. Its mandate is to protect investors and to develop and regulate the securities market. Appeals lie to the **Securities Appellate Tribunal** and then the Supreme Court. The **Forward Markets Commission** merged with SEBI on 28 September 2015, bringing commodity derivatives under it."
+        }
+      ]
+    },
+    {
+      "key": "exchanges",
+      "title": "Exchanges, indices and plumbing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**BSE**",
+              "1875; Asia's oldest exchange; Dalal Street, Mumbai"
+            ],
+            [
+              "**Sensex**",
+              "30 stocks; base 1978-79 = 100; free-float market capitalisation"
+            ],
+            [
+              "**NSE**",
+              "Incorporated 1992, trading from 1994; first fully screen-based exchange"
+            ],
+            [
+              "**Nifty 50**",
+              "50 stocks; base 3 November 1995 = 1,000"
+            ],
+            [
+              "Depositories",
+              "**NSDL** (1996) and **CDSL** (1999)"
+            ],
+            [
+              "Settlement",
+              "**T+1**; optional T+0 introduced in 2024"
+            ],
+            [
+              "Circuit breakers",
+              "Market-wide halts when the index moves 10%, 15% or 20%"
+            ],
+            [
+              "SME platforms",
+              "BSE SME and NSE Emerge"
+            ],
+            [
+              "Social Stock Exchange",
+              "Segment for non-profits and social enterprises; zero coupon zero principal instruments"
+            ],
+            [
+              "GIFT City",
+              "India INX and NSE IX, under the IFSCA"
+            ],
+            [
+              "Commodity exchanges",
+              "MCX and NCDEX"
+            ],
+            [
+              "India VIX",
+              "NSE's volatility index, from Nifty option prices"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Market-capitalisation classes: **large cap** = top 100 companies; **mid cap** = 101st to 250th; **small cap** = 251st onward."
+            },
+            {
+              "text": "**Securities Transaction Tax** has applied to exchange trades since 2004."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "primary",
+      "title": "Primary market terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "IPO / FPO",
+              "definition": "First sale of shares to the public; a further sale by an already listed company."
+            },
+            {
+              "term": "Offer for sale (OFS)",
+              "definition": "Promoters or investors sell existing shares; no new money for the company."
+            },
+            {
+              "term": "Rights issue",
+              "definition": "New shares offered to existing shareholders in proportion to their holding."
+            },
+            {
+              "term": "Bonus issue",
+              "definition": "Free shares from reserves; share price adjusts, shareholder wealth unchanged."
+            },
+            {
+              "term": "Buyback",
+              "definition": "Company repurchases its own shares."
+            },
+            {
+              "term": "Book building",
+              "definition": "Price discovered from bids within a price band; the **red herring prospectus** carries no final price."
+            },
+            {
+              "term": "ASBA",
+              "definition": "Application Supported by Blocked Amount: money stays in the investor's account until allotment."
+            },
+            {
+              "term": "Anchor investor",
+              "definition": "Institutional buyer allotted shares a day before the IPO opens."
+            },
+            {
+              "term": "Green shoe option",
+              "definition": "Over-allotment facility used to stabilise the price after listing."
+            },
+            {
+              "term": "QIP",
+              "definition": "Qualified institutional placement: quick sale to institutional buyers by a listed company."
+            },
+            {
+              "term": "Sweat equity; ESOP",
+              "definition": "Shares to employees for know-how; options to buy shares later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "players",
+      "title": "Participants and trading terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Participant",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Retail investors; high net-worth individuals",
+              "Individuals; retail IPO bids are up to ₹2 lakh"
+            ],
+            [
+              "Qualified institutional buyers",
+              "Mutual funds, insurers, banks, pension funds, FPIs"
+            ],
+            [
+              "**Foreign portfolio investors**",
+              "Registered overseas investors; a single FPI must hold below 10% of a company"
+            ],
+            [
+              "Domestic institutional investors",
+              "Mutual funds, insurers, pension funds"
+            ],
+            [
+              "Stockbrokers; depository participants",
+              "Trade execution; demat account service"
+            ],
+            [
+              "Clearing corporations",
+              "Guarantee settlement as central counterparty"
+            ],
+            [
+              "Merchant bankers; registrars",
+              "Manage issues; process applications"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Derivatives",
+              "text": "**Futures** oblige both sides to trade later at a set price; **options** give the buyer a right (call to buy, put to sell) for a premium."
+            },
+            {
+              "label": "Bull and bear",
+              "text": "A bull expects prices to rise; a bear expects a fall. **Short selling** is selling borrowed shares."
+            },
+            {
+              "label": "Offences",
+              "text": "**Insider trading** uses unpublished price-sensitive information; **front-running** trades ahead of a client's large order."
+            },
+            {
+              "label": "Participatory notes",
+              "text": "Issued by FPIs abroad; SEBI requires disclosure of the end holder."
+            },
+            {
+              "label": "Blue chip",
+              "text": "Large, well-established, financially sound company."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The Sensex is an index of 50 stocks. (2) In an offer for sale, the proceeds go to the company. (3) A bonus issue does not bring fresh capital into the company. How many are correct?",
+          "steps": [
+            "Statement 1: Sensex has 30; the Nifty has 50. Incorrect.",
+            "Statement 2: the selling shareholders receive the money. Incorrect.",
+            "Statement 3: bonus shares are created out of reserves. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rights issue",
+            "definition": "New shares sold to existing shareholders, usually at a discount; raises capital."
+          },
+          "b": {
+            "term": "Bonus issue",
+            "definition": "Free shares to existing shareholders from reserves; raises no capital."
+          },
+          "difference": "Shareholders pay in a rights issue, not in a bonus issue.",
+          "test": "Ask whether cash enters the company.",
+          "common_error": "Calling a bonus issue a way of raising funds."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching index to exchange and size: Sensex with BSE and 30, Nifty with NSE and 50. Trap: swapping the counts."
+            },
+            {
+              "angle": "Statement set on SEBI: statutory since 1992, regulates commodity derivatives since 2015, appeals to SAT. Trap: 'SEBI regulates the government securities market'."
+            },
+            {
+              "angle": "'Which of the following is issued by registered FPIs to overseas investors?' Participatory notes (asked directly in the past)."
+            },
+            {
+              "angle": "Chronological ordering: BSE (1875), SEBI set up (1988), SEBI Act (1992), NSE trading (1994), NSDL (1996)."
+            },
+            {
+              "angle": "Statement set on IPO terms: ASBA blocks money rather than debiting it; a red herring prospectus has no final price. One definition is usually reversed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-demand-supply-and-market-equilibrium",
+  "title": "Demand, supply, elasticity and market equilibrium",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "2707150a-38fa-4972-9585-30195bfb6e9f",
+    "microtopic_name": "Demand, supply and market equilibrium"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Introductory Microeconomics, chapters 2, 4 and 5",
+    "NCERT Class XI, Statistics for Economics (index numbers)"
+  ],
+  "one_line": "Price settles where quantity demanded equals quantity supplied; a ceiling below that price causes shortage, a floor above it causes surplus, and elasticity decides who bears a tax.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "State the law of demand.",
+      "answer": "Other things equal, quantity demanded falls as price rises; the demand curve slopes downward.",
+      "section_key": "demand"
+    },
+    {
+      "key": "giffen",
+      "prompt": "What is a Giffen good?",
+      "answer": "A strongly inferior good whose demand rises when its price rises, because the income effect outweighs the substitution effect.",
+      "section_key": "demand"
+    },
+    {
+      "key": "veblen",
+      "prompt": "What is a Veblen good?",
+      "answer": "A status good demanded more at a higher price because the price itself signals prestige.",
+      "section_key": "demand"
+    },
+    {
+      "key": "ceiling",
+      "prompt": "What does a binding price ceiling cause?",
+      "answer": "Excess demand (shortage), since it is set below the equilibrium price; rationing and black markets may follow.",
+      "section_key": "control"
+    },
+    {
+      "key": "floor",
+      "prompt": "What does a binding price floor cause?",
+      "answer": "Excess supply (surplus), since it is set above equilibrium; minimum support price and minimum wage are examples.",
+      "section_key": "control"
+    },
+    {
+      "key": "cross",
+      "prompt": "Sign of cross-price elasticity for substitutes and complements?",
+      "answer": "Positive for substitutes (tea and coffee); negative for complements (car and petrol).",
+      "section_key": "elastic"
+    },
+    {
+      "key": "incidence",
+      "prompt": "Who bears more of a tax?",
+      "answer": "The side of the market that is less elastic.",
+      "section_key": "elastic"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Microeconomics starts from scarcity: resources have alternative uses, so every choice has an **opportunity cost** (the next best alternative given up). The **production possibility curve** shows the combinations an economy can produce; it is concave because opportunity cost rises. In a market, the plans of buyers (demand) and sellers (supply) are reconciled by price."
+        }
+      ]
+    },
+    {
+      "key": "demand",
+      "title": "Demand",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law of demand",
+              "text": "Price up, quantity demanded down, other things equal. It works through the **substitution effect** and the **income effect**."
+            },
+            {
+              "label": "Movement along the curve",
+              "text": "Caused only by a change in the good's own price: extension or contraction of demand."
+            },
+            {
+              "label": "Shift of the curve",
+              "text": "Caused by income, prices of related goods, tastes, expectations, number of buyers: increase or decrease in demand."
+            },
+            {
+              "label": "Normal and inferior goods",
+              "text": "Demand for a normal good rises with income; for an inferior good (coarse cereals) it falls."
+            },
+            {
+              "label": "Exceptions",
+              "text": "**Giffen goods** (inferior, income effect dominates), **Veblen goods** (status), speculative buying when prices are expected to rise further."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Supply** slopes upward: a higher price makes more production profitable. Supply shifts with input prices, technology, taxes and subsidies, and the number of sellers. Where the two curves cross is the **equilibrium price**; there is no shortage or surplus."
+        }
+      ]
+    },
+    {
+      "key": "elastic",
+      "title": "Elasticity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Formula",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "Price elasticity of demand",
+              "% change in quantity ÷ % change in price",
+              ">1 elastic; <1 inelastic; =1 unitary; 0 perfectly inelastic (vertical curve)"
+            ],
+            [
+              "Income elasticity",
+              "% change in quantity ÷ % change in income",
+              "Positive: normal; above 1: luxury; negative: inferior"
+            ],
+            [
+              "Cross-price elasticity",
+              "% change in quantity of X ÷ % change in price of Y",
+              "Positive: substitutes; negative: complements; zero: unrelated"
+            ],
+            [
+              "Price elasticity of supply",
+              "% change in quantity supplied ÷ % change in price",
+              "Higher in the long run than the short run"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Demand is more elastic when close substitutes exist, the good is a luxury, it takes a large share of the budget, or the time period is long."
+            },
+            {
+              "text": "**Total revenue test**: if demand is elastic, a price cut raises total spending; if inelastic, a price cut lowers it."
+            },
+            {
+              "text": "**Tax incidence**: the burden falls more on the less elastic side. Salt or fuel taxes fall mainly on buyers."
+            },
+            {
+              "text": "**Engel's law**: the share of income spent on food falls as income rises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Price controls and market forms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Intervention",
+            "Set where",
+            "Result",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Price ceiling",
+              "Below equilibrium",
+              "Shortage; rationing; black market",
+              "Rent control; ration-shop prices; price caps on medicines"
+            ],
+            [
+              "Price floor",
+              "Above equilibrium",
+              "Surplus; government purchase",
+              "Minimum support price; minimum wage"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Market form",
+            "Sellers",
+            "Key feature"
+          ],
+          "rows": [
+            [
+              "Perfect competition",
+              "Very many",
+              "Homogeneous product; firms are price takers"
+            ],
+            [
+              "Monopolistic competition",
+              "Many",
+              "Differentiated products; selling costs"
+            ],
+            [
+              "Oligopoly",
+              "Few",
+              "Interdependence; cartels; kinked demand"
+            ],
+            [
+              "Monopoly",
+              "One",
+              "No close substitute; price maker"
+            ],
+            [
+              "Monopsony",
+              "One buyer",
+              "Buyer sets the price, for example a single employer in a town"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A rise in the price of coffee shifts the demand curve for tea to the right. (2) A price ceiling fixed above the equilibrium price creates a shortage. (3) If demand is perfectly inelastic, a tax on sellers is borne entirely by buyers. How many are correct?",
+          "steps": [
+            "Statement 1: tea and coffee are substitutes; dearer coffee raises tea demand at every price, a rightward shift. Correct.",
+            "Statement 2: a ceiling above equilibrium does not bind; the market clears at the lower equilibrium price. Incorrect.",
+            "Statement 3: with a vertical demand curve buyers cannot cut purchases, so price rises by the full tax. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Change in quantity demanded",
+            "definition": "Movement along the same demand curve caused by the good's own price."
+          },
+          "b": {
+            "term": "Change in demand",
+            "definition": "Shift of the whole curve caused by income, tastes or related prices."
+          },
+          "difference": "Own price moves you along the curve; everything else shifts it.",
+          "test": "Ask what changed. If it is the good's own price, the curve stays put.",
+          "common_error": "Saying 'demand falls' when price rises; only quantity demanded falls."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on price controls: the trap is the position of the ceiling or floor. A ceiling binds only below equilibrium, a floor only above it."
+            },
+            {
+              "angle": "Pair-matching goods to concepts: Giffen with inferior staple, Veblen with status good, complement with negative cross elasticity."
+            },
+            {
+              "angle": "Assertion-reason: 'A bumper crop can lower farmers' total income' because demand for foodgrains is price-inelastic. Both true; reason explains."
+            },
+            {
+              "angle": "'Which of the following shifts the supply curve to the right?' Options mix a fall in input prices (yes) with a rise in the good's own price (no, that is a movement)."
+            },
+            {
+              "angle": "Statement set on market forms: 'under monopolistic competition products are homogeneous' is the usual false statement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-liquidity-instruments-and-omo",
+  "title": "Liquidity management: LAF corridor, OMO, MSS and sterilisation",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "3860384c-12b3-48de-9185-9a559938f36d",
+    "microtopic_name": "Liquidity instruments and open market operations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Revised Liquidity Management Framework (February 2020; reviewed September 2025)",
+    "Reserve Bank of India Act, 1934, section 17",
+    "RBI, Monetary Policy Statement, 8 April 2022 (introduction of the SDF)",
+    "Reserve Bank of India, Annual Report 2025-26"
+  ],
+  "one_line": "The RBI manages day-to-day liquidity through a corridor with the SDF as floor and the MSF as ceiling, and durable liquidity through open market operations, forex swaps and the CRR.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "corridor",
+      "prompt": "What bounds the LAF corridor?",
+      "answer": "SDF rate at the bottom, MSF rate at the top, repo rate in the middle; the corridor is 50 basis points wide.",
+      "section_key": "laf"
+    },
+    {
+      "key": "sdf",
+      "prompt": "How does the SDF differ from reverse repo?",
+      "answer": "The RBI absorbs funds without giving government securities as collateral; introduced in April 2022.",
+      "section_key": "laf"
+    },
+    {
+      "key": "msf",
+      "prompt": "What can banks do under the MSF?",
+      "answer": "Borrow overnight at 25 basis points above repo, using securities from within their SLR holdings up to a set limit.",
+      "section_key": "laf"
+    },
+    {
+      "key": "omo",
+      "prompt": "What does an OMO purchase do?",
+      "answer": "The RBI buys government securities and pays banks, injecting durable liquidity.",
+      "section_key": "durable"
+    },
+    {
+      "key": "twist",
+      "prompt": "What is Operation Twist?",
+      "answer": "Simultaneous purchase of long-dated and sale of short-dated government securities, to lower long-term yields without changing net liquidity.",
+      "section_key": "durable"
+    },
+    {
+      "key": "mss",
+      "prompt": "What is the Market Stabilisation Scheme?",
+      "answer": "Special government securities issued since 2004 to absorb surplus liquidity from forex inflows; proceeds stay in a separate account.",
+      "section_key": "durable"
+    },
+    {
+      "key": "steril",
+      "prompt": "Define sterilisation.",
+      "answer": "Offsetting the liquidity created by the RBI's foreign-currency purchases, usually by selling securities.",
+      "section_key": "durable"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why liquidity is managed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Liquidity** here means the reserves that banks hold with the RBI. Government tax flows, currency demand and the RBI's foreign-exchange operations change it every day. If reserves are short, overnight rates rise above the repo rate; if plentiful, they fall. The RBI therefore adds or drains reserves so that the **weighted average call rate** stays near the policy repo rate. **Frictional** liquidity gaps last days; **durable** changes last months."
+        }
+      ]
+    },
+    {
+      "key": "laf",
+      "title": "The liquidity adjustment facility",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Window",
+            "Introduced",
+            "Rate relative to repo",
+            "Collateral"
+          ],
+          "rows": [
+            [
+              "Fixed-rate repo",
+              "LAF since 2000 (Narasimham Committee II)",
+              "Policy rate",
+              "Government securities"
+            ],
+            [
+              "**Standing Deposit Facility**",
+              "April 2022; enabled by the 2018 amendment adding section 17(1A)",
+              "Repo − 0.25",
+              "None"
+            ],
+            [
+              "**Marginal Standing Facility**",
+              "May 2011",
+              "Repo + 0.25",
+              "Government securities, including from the SLR portfolio"
+            ],
+            [
+              "Variable rate repo (VRR)",
+              "Auctions",
+              "Market-determined, at or above repo",
+              "Government securities"
+            ],
+            [
+              "Variable rate reverse repo (VRRR)",
+              "Auctions",
+              "Market-determined, at or below repo",
+              "Government securities given by the RBI"
+            ],
+            [
+              "Fixed-rate reverse repo",
+              "Retained in the toolkit",
+              "3.35%, delinked from the corridor",
+              "Government securities"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Standing facilities** (SDF, MSF) are open every day at the bank's initiative; **auctions** (VRR, VRRR) are at the RBI's discretion."
+            },
+            {
+              "text": "The SDF is the **floor**, the MSF the **ceiling**: a symmetric corridor of ± 25 basis points."
+            },
+            {
+              "text": "Only scheduled commercial banks with current and SGL accounts at the RBI, and primary dealers, take part in the LAF."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "corridor-now",
+              "claim": "LAF corridor after the December 2026 policy",
+              "value": "SDF 5.75%; repo 6.00%; MSF 6.25%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "main-op",
+              "claim": "Main liquidity operation",
+              "value": "Since the September 2025 review the 14-day auction is no longer the main operation; 7-day auctions are used instead",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "durable",
+      "title": "Durable liquidity tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Mechanism",
+            "Liquidity effect"
+          ],
+          "rows": [
+            [
+              "OMO purchase / sale",
+              "Outright buying or selling of dated government securities, by auction or on the NDS-OM screen",
+              "Purchase injects; sale absorbs"
+            ],
+            [
+              "**Operation Twist**",
+              "Buy long, sell short at the same time (first used December 2019)",
+              "Neutral; flattens the yield curve"
+            ],
+            [
+              "G-SAP",
+              "Government Securities Acquisition Programme, 2021: purchase amount committed in advance",
+              "Injects"
+            ],
+            [
+              "USD/INR buy-sell swap",
+              "RBI buys dollars now and agrees to sell them back later",
+              "Injects rupees for the swap period"
+            ],
+            [
+              "USD/INR sell-buy swap",
+              "RBI sells dollars now and buys back later",
+              "Absorbs rupees"
+            ],
+            [
+              "**Market Stabilisation Scheme**",
+              "Treasury bills and dated securities issued by the Government on the RBI's advice; money held in a separate MSS account",
+              "Absorbs; cost borne by the Government"
+            ],
+            [
+              "CRR change",
+              "Cut releases, rise impounds primary liquidity",
+              "Permanent until reversed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sterilisation",
+              "text": "When the RBI buys dollars to stop the rupee rising, it creates rupees; selling securities (OMO or MSS) mops them up."
+            },
+            {
+              "label": "Liquidity coverage ratio",
+              "text": "A Basel III prudential rule, not a monetary tool: high-quality liquid assets must cover 100% of net cash outflows over 30 days."
+            },
+            {
+              "label": "Who gains",
+              "text": "OMO purchases raise bond prices and lower yields; sales do the opposite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Under the SDF the RBI must provide government securities as collateral to banks. (2) Sale of government securities by the RBI reduces liquidity in the banking system. (3) The MSF rate is lower than the repo rate. How many are correct?",
+          "steps": [
+            "Statement 1: the defining feature of the SDF is absence of collateral; that is what distinguishes it from reverse repo. Incorrect.",
+            "Statement 2: banks pay the RBI for the securities, so their reserves fall. Correct.",
+            "Statement 3: MSF is a penal window at repo plus 25 basis points. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reverse repo",
+            "definition": "RBI absorbs funds and gives government securities as collateral."
+          },
+          "b": {
+            "term": "Standing Deposit Facility",
+            "definition": "RBI absorbs funds without collateral; the floor of the corridor since 2022."
+          },
+          "difference": "Collateral is given under reverse repo, not under the SDF.",
+          "test": "If the question mentions the corridor floor today, the answer is SDF.",
+          "common_error": "Stating that the reverse repo rate is still the floor of the LAF corridor."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the corridor: floor SDF, ceiling MSF, width 50 basis points. Trap: 'reverse repo is the floor'."
+            },
+            {
+              "angle": "'Which of the following measures would result in an increase in money supply?' OMO purchase and CRR cut qualify; MSS issuance and OMO sale do not."
+            },
+            {
+              "angle": "Assertion-reason: RBI dollar purchases increase rupee liquidity, which is why they are often paired with OMO sales (sterilisation)."
+            },
+            {
+              "angle": "Pair-matching scheme to purpose: MSS with absorbing forex-driven liquidity, Operation Twist with the yield curve, MSF with emergency overnight funds."
+            },
+            {
+              "angle": "Chronological ordering: LAF (2000), MSS (2004), MSF (2011), SDF (2022)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

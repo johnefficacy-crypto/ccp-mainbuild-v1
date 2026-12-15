@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-poverty-and-its-estimation",
+  "title": "Poverty estimation: committees, poverty lines and the MPI",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "3ea83231-4fbc-4785-9513-c4b004cca118",
+    "microtopic_name": "Poverty and its estimation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Planning Commission, Report of the Expert Group (Tendulkar, 2009) and Report of the Expert Group (Rangarajan, 2014)",
+    "NITI Aayog, National Multidimensional Poverty Index: A Progress Review 2023",
+    "Ministry of Statistics and Programme Implementation (NSO) press notes: Household Consumption Expenditure Survey 2023-24",
+    "World Bank, Poverty and Equity Brief: India"
+  ],
+  "one_line": "India's last official consumption poverty estimate is the Tendulkar figure of 21.9% for 2011-12; since then NITI Aayog's National MPI and World Bank lines are the working measures.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tendulkar",
+      "prompt": "What poverty ratio did the Tendulkar method give for 2011-12?",
+      "answer": "21.9% (rural 25.7%, urban 13.7%), with lines of ₹816 rural and ₹1,000 urban per person a month.",
+      "section_key": "committees"
+    },
+    {
+      "key": "alagh",
+      "prompt": "Which calorie norms did the Alagh task force use?",
+      "answer": "2,400 kcal a day in rural and 2,100 kcal in urban areas (1979).",
+      "section_key": "committees"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "What did the Rangarajan group estimate for 2011-12?",
+      "answer": "29.5%, with lines of ₹972 rural and ₹1,407 urban per person a month.",
+      "section_key": "committees"
+    },
+    {
+      "key": "nmpi",
+      "prompt": "How many indicators does the National MPI use?",
+      "answer": "Twelve, in three equally weighted dimensions; it adds maternal health and bank account to the global ten.",
+      "section_key": "mpi"
+    },
+    {
+      "key": "nmpi-num",
+      "prompt": "What headcount did the National MPI report for 2019-21?",
+      "answer": "14.96%, down from 24.85% in 2015-16; about 13.5 crore people moved out.",
+      "section_key": "mpi"
+    },
+    {
+      "key": "ipl",
+      "prompt": "What is the World Bank's international poverty line?",
+      "answer": "$3.00 a day at 2021 PPP, from June 2025; earlier $2.15 at 2017 PPP.",
+      "section_key": "world"
+    },
+    {
+      "key": "recall",
+      "prompt": "What is the MMRP?",
+      "answer": "Modified Mixed Reference Period: 7 days for perishables, 365 days for five infrequent items, 30 days for the rest.",
+      "section_key": "committees"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Kinds of poverty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Absolute poverty** is consumption below a fixed minimum (a poverty line); **relative poverty** compares a person with the rest of society. The **headcount ratio** is the share of people below the line; the **poverty gap** measures how far below they are. Indian estimates rest on household **consumption** surveys by the NSO, not on income. **Dadabhai Naoroji** attempted the first poverty line ('jail cost of living') in *Poverty and Un-British Rule in India*."
+        }
+      ]
+    },
+    {
+      "key": "committees",
+      "title": "Committees and their lines",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Group",
+            "Basis",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1962",
+              "Planning Commission Working Group",
+              "Minimum consumption",
+              "₹20 rural, ₹25 urban a month at 1960-61 prices"
+            ],
+            [
+              "1971",
+              "Dandekar and Rath",
+              "2,250 kcal a day",
+              "First calorie-based national estimate"
+            ],
+            [
+              "1979",
+              "Y.K. Alagh Task Force",
+              "2,400 kcal rural, 2,100 kcal urban",
+              "Official line until the 1990s"
+            ],
+            [
+              "1993",
+              "D.T. Lakdawala Expert Group",
+              "State-specific lines; CPI-AL and CPI-IW for updating",
+              "Ended adjustment to national accounts"
+            ],
+            [
+              "2009",
+              "Suresh Tendulkar Expert Group",
+              "Dropped the calorie anchor; added private health and education spending; mixed reference period",
+              "37.2% (2004-05); **21.9% (2011-12)**"
+            ],
+            [
+              "2014",
+              "C. Rangarajan Expert Group",
+              "Calories, protein, fat plus non-food norms; MMRP",
+              "**29.5% (2011-12)**; not adopted"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reference periods",
+              "text": "URP: 30 days for all items. MRP: 365 days for five infrequent items (clothing, footwear, durables, education, institutional medical). MMRP: adds 7 days for perishables."
+            },
+            {
+              "label": "After 2011-12",
+              "text": "No official consumption poverty line has been notified. The 2017-18 survey was not released; HCES 2022-23 and 2023-24 give spending but no official headcount."
+            },
+            {
+              "label": "SECC 2011",
+              "text": "Socio-Economic and Caste Census; identifies beneficiaries by deprivation criteria, used for schemes such as PMAY-G and Ayushman Bharat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mpi",
+      "title": "Multidimensional poverty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension (weight 1/3 each)",
+            "National MPI indicators"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Nutrition; child and adolescent mortality; **maternal health**"
+            ],
+            [
+              "Education",
+              "Years of schooling; school attendance"
+            ],
+            [
+              "Standard of living",
+              "Cooking fuel; sanitation; drinking water; electricity; housing; assets; **bank account**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Built by **NITI Aayog** with UNDP and OPHI on the Alkire-Foster method from **NFHS** data; a person deprived in one-third or more of the weighted indicators is poor."
+            },
+            {
+              "text": "MPI = headcount ratio × intensity of poverty."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmpi-2019-21",
+              "claim": "National MPI headcount ratio",
+              "value": "14.96% in 2019-21 (NFHS-5) against 24.85% in 2015-16 (NFHS-4)",
+              "as_of": "2023-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "nmpi-2022-23",
+              "claim": "NITI Aayog discussion-paper projection",
+              "value": "11.28% in 2022-23 against 29.17% in 2013-14; 24.82 crore people out of multidimensional poverty",
+              "as_of": "2024-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World Bank lines and recent survey numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-ipl",
+              "claim": "International (extreme) poverty line",
+              "value": "$3.00 a person a day at 2021 PPP; lower-middle-income line $4.20",
+              "as_of": "2025-06-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "World Bank"
+            },
+            {
+              "key": "wb-india",
+              "claim": "India below the World Bank lines",
+              "value": "Extreme poverty 2.6% in 2023 (27.1% in 2011); 16.1% below the $4.20 line. An earlier 2025 brief gave 5.3% for 2022-23",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank"
+            },
+            {
+              "key": "hces-mpce",
+              "claim": "Average monthly per capita consumption expenditure, 2023-24",
+              "value": "₹4,122 rural and ₹6,996 urban (without imputing free items)",
+              "as_of": "2024-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These World Bank numbers are estimates by an outside agency from Indian survey data; economists differ on how comparable the newer surveys are with 2011-12. The Mains GS3 note on inclusive growth takes up that debate."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The Tendulkar group retained the calorie norm of 2,400 kcal for rural areas. (2) The National MPI has twelve indicators. (3) The Rangarajan group's poverty ratio for 2011-12 was lower than Tendulkar's. How many are correct?",
+          "steps": [
+            "Statement 1: Tendulkar moved away from calorie anchoring; 2,400 kcal belongs to Alagh (1979). Incorrect.",
+            "Statement 2: ten global indicators plus maternal health and bank account. Correct.",
+            "Statement 3: Rangarajan gave 29.5%, higher than Tendulkar's 21.9%. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Global MPI",
+            "definition": "UNDP-OPHI index with 10 indicators, published for over 100 countries."
+          },
+          "b": {
+            "term": "National MPI",
+            "definition": "NITI Aayog index with 12 indicators, adding maternal health and bank account."
+          },
+          "difference": "Two extra indicators and a different publisher.",
+          "test": "If the item mentions bank account or maternal health, it is the national index.",
+          "common_error": "Saying both have ten indicators."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching committee to method: Alagh with calorie norms, Lakdawala with State-specific lines, Tendulkar with MRP, Rangarajan with MMRP."
+            },
+            {
+              "angle": "Statement set on the National MPI: three dimensions, twelve indicators, NFHS data, NITI Aayog. Trap: 'income is one of the indicators'."
+            },
+            {
+              "angle": "Chronological ordering: Dandekar-Rath (1971), Alagh (1979), Lakdawala (1993), Tendulkar (2009), Rangarajan (2014)."
+            },
+            {
+              "angle": "Statement set on numbers: 21.9% and 29.5% both refer to 2011-12. Trap: attaching 21.9% to Rangarajan."
+            },
+            {
+              "angle": "Assertion-reason: Indian poverty lines are consumption-based because reliable income data are hard to collect in a largely informal economy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

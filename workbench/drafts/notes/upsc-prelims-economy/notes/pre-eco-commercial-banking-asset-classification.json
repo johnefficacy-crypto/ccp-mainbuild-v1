@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-commercial-banking-asset-classification",
+  "title": "Commercial banking: NPAs, provisioning, Basel III and priority sector",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "4ae1a175-886d-4559-b1e2-a201b7207b33",
+    "microtopic_name": "Commercial banking and asset classification"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Master Circular: Prudential Norms on Income Recognition, Asset Classification and Provisioning",
+    "RBI, Master Direction: Priority Sector Lending (2025)",
+    "RBI, Basel III Capital Regulations",
+    "Banking Regulation Act, 1949"
+  ],
+  "one_line": "A loan becomes a non-performing asset when interest or principal is overdue for more than 90 days; it then moves through substandard, doubtful and loss categories with rising provisions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "npa",
+      "prompt": "When does a term loan become an NPA?",
+      "answer": "When interest or an instalment of principal stays overdue for more than 90 days.",
+      "section_key": "irac"
+    },
+    {
+      "key": "sma",
+      "prompt": "What are SMA-0, SMA-1 and SMA-2?",
+      "answer": "Special mention accounts overdue 1-30 days, 31-60 days and 61-90 days.",
+      "section_key": "irac"
+    },
+    {
+      "key": "doubtful",
+      "prompt": "When does an asset become 'doubtful'?",
+      "answer": "After it has remained substandard for 12 months.",
+      "section_key": "irac"
+    },
+    {
+      "key": "crar",
+      "prompt": "What minimum capital ratio does the RBI require?",
+      "answer": "CRAR of 9% (Basel says 8%), plus a 2.5% capital conservation buffer: 11.5% in all.",
+      "section_key": "capital"
+    },
+    {
+      "key": "psl",
+      "prompt": "What is the priority sector target for domestic banks?",
+      "answer": "40% of adjusted net bank credit: agriculture 18%, micro enterprises 7.5%, weaker sections 12%.",
+      "section_key": "psl"
+    },
+    {
+      "key": "dsib",
+      "prompt": "Which banks are domestic systemically important banks?",
+      "answer": "State Bank of India, HDFC Bank and ICICI Bank.",
+      "section_key": "capital"
+    },
+    {
+      "key": "agri-npa",
+      "prompt": "How is an NPA defined for crop loans?",
+      "answer": "Overdue for two crop seasons for short-duration crops and one crop season for long-duration crops.",
+      "section_key": "irac"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Banks and their classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **scheduled bank** is listed in the **Second Schedule of the RBI Act**; it must have paid-up capital and reserves of at least ₹5 lakh and keeps CRR with the RBI. Scheduled commercial banks comprise public sector, private sector, foreign, regional rural, small finance and payments banks. Banks earn the spread between loan and deposit rates (**net interest margin**), so the quality of loans decides their health. The **Narasimham Committee (1991)** brought in income recognition and asset classification norms."
+        }
+      ]
+    },
+    {
+      "key": "irac",
+      "title": "Asset classification and provisioning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Condition",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Standard",
+              "Not overdue beyond 90 days",
+              "0.40% generally; 0.25% for farm and SME loans; 1% for commercial real estate"
+            ],
+            [
+              "SMA-0 / SMA-1 / SMA-2",
+              "Overdue 1-30 / 31-60 / 61-90 days",
+              "Standard-asset rate; early-warning reporting"
+            ],
+            [
+              "**Substandard**",
+              "NPA for up to 12 months",
+              "15% (25% if unsecured)"
+            ],
+            [
+              "**Doubtful**",
+              "Substandard for more than 12 months",
+              "Secured part: 25% up to one year, 40% for one to three years, 100% beyond; unsecured part 100%"
+            ],
+            [
+              "**Loss**",
+              "Identified as uncollectible but not written off",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overdraft and cash credit",
+              "text": "NPA if 'out of order' for more than 90 days."
+            },
+            {
+              "label": "Ratios",
+              "text": "**Gross NPA** ratio = gross NPAs ÷ gross advances. **Net NPA** = gross NPAs minus provisions. **Provision coverage ratio** = provisions ÷ gross NPAs."
+            },
+            {
+              "label": "Write-off",
+              "text": "Removes the loan from the balance sheet; the borrower's liability and recovery efforts continue."
+            },
+            {
+              "label": "Recovery routes",
+              "text": "Lok Adalats; Debts Recovery Tribunals (1993 Act); **SARFAESI Act, 2002**; **Insolvency and Bankruptcy Code, 2016**; asset reconstruction companies including NARCL (2021)."
+            },
+            {
+              "label": "Prompt corrective action",
+              "text": "RBI restrictions triggered by capital, net NPA and leverage thresholds."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gnpa",
+              "claim": "Gross NPA ratio of scheduled commercial banks",
+              "value": "About 2.2% in September 2025, a multi-decade low; check the December 2026 Financial Stability Report",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ecl",
+              "claim": "Expected credit loss framework",
+              "value": "RBI directions provide for ECL-based provisioning from 1 April 2027 with a transition path; confirm final dates",
+              "as_of": "2025-10-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "capital",
+      "title": "Capital adequacy (Basel III)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "India",
+            "Basel minimum"
+          ],
+          "rows": [
+            [
+              "Common Equity Tier 1",
+              "5.5%",
+              "4.5%"
+            ],
+            [
+              "Tier 1 capital",
+              "7%",
+              "6%"
+            ],
+            [
+              "Total capital (CRAR)",
+              "**9%**",
+              "8%"
+            ],
+            [
+              "Capital conservation buffer",
+              "2.5% (in CET1)",
+              "2.5%"
+            ],
+            [
+              "Leverage ratio",
+              "3.5%; 4% for D-SIBs",
+              "3%"
+            ],
+            [
+              "Liquidity coverage ratio",
+              "100%",
+              "100%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "CRAR = (Tier 1 + Tier 2 capital) ÷ risk-weighted assets."
+            },
+            {
+              "text": "**Basel norms** come from the Basel Committee on Banking Supervision at the BIS, Basel, Switzerland: Basel I (1988), II (2004), III (2010)."
+            },
+            {
+              "text": "**D-SIBs** hold extra CET1 according to their bucket: SBI, HDFC Bank and ICICI Bank."
+            },
+            {
+              "text": "Additional Tier 1 bonds are perpetual and can be written down, as with Yes Bank in 2020."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "psl",
+      "title": "Priority sector lending",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lender",
+            "Overall target",
+            "Sub-targets"
+          ],
+          "rows": [
+            [
+              "Domestic commercial banks; foreign banks with 20 or more branches",
+              "40% of ANBC",
+              "Agriculture 18% (small and marginal farmers 10%); micro enterprises 7.5%; weaker sections 12%"
+            ],
+            [
+              "Foreign banks with fewer than 20 branches",
+              "40%",
+              "Up to 32% may be export credit"
+            ],
+            [
+              "Regional rural banks",
+              "75%",
+              "Same sub-targets, on a higher base"
+            ],
+            [
+              "Small finance banks",
+              "60% (75% earlier)",
+              "40% as for banks; balance in any priority category"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Categories: agriculture, MSME, export credit, education, housing, social infrastructure, renewable energy, others."
+            },
+            {
+              "text": "Shortfall is deposited in **RIDF** with NABARD and similar funds; banks can trade **Priority Sector Lending Certificates**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A loan overdue for 75 days is classified as SMA-2. (2) A write-off extinguishes the borrower's liability. (3) India's minimum CRAR is higher than the Basel III minimum. How many are correct?",
+          "steps": [
+            "Statement 1: 61-90 days is SMA-2; the account is still standard. Correct.",
+            "Statement 2: a write-off is an accounting step; the bank keeps its right to recover. Incorrect.",
+            "Statement 3: 9% against 8%. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Write-off",
+            "definition": "Bank removes a fully provided bad loan from its books; recovery continues."
+          },
+          "b": {
+            "term": "Loan waiver",
+            "definition": "Lender or Government cancels the borrower's obligation to repay."
+          },
+          "difference": "The debt survives a write-off; a waiver ends it.",
+          "test": "Ask whether the borrower still owes the money.",
+          "common_error": "Reporting bank write-offs as loans 'forgiven'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on NPA norms: 90 days, SMA buckets, 12 months to doubtful. Trap: 'SMA-2 accounts are NPAs'."
+            },
+            {
+              "angle": "Pair-matching ratio to meaning: CRAR with capital against risk-weighted assets, LCR with 30-day outflows, PCR with provisions against gross NPAs."
+            },
+            {
+              "angle": "Statement set on priority sector: 40% of ANBC; RRBs 75%; micro enterprises 7.5%. Trap: 'there is a sub-target for MSMEs as a whole'."
+            },
+            {
+              "angle": "'Which of the following helps in recovery of bad loans without court intervention?' SARFAESI Act (secured creditors enforce security)."
+            },
+            {
+              "angle": "Assertion-reason: a higher provision coverage ratio lowers net NPAs, because provisions are subtracted from gross NPAs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

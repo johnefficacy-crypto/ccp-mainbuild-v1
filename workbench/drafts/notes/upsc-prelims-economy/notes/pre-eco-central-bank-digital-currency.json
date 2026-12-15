@@ -1,0 +1,370 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-central-bank-digital-currency",
+  "title": "Central bank digital currency: the digital rupee (e₹)",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "3b0a64fd-7626-420a-9d4e-5a4c3ead2aff",
+    "microtopic_name": "Central bank digital currency"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, sections 2(aiv) and 22A, inserted by the Finance Act, 2022",
+    "RBI, Concept Note on Central Bank Digital Currency (October 2022)",
+    "Reserve Bank of India, Annual Report 2025-26",
+    "Bank for International Settlements, CBDC surveys"
+  ],
+  "one_line": "The digital rupee is legal tender issued by the RBI in electronic form and is the RBI's own liability; the wholesale pilot began on 1 November 2022 and the retail pilot on 1 December 2022.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is a CBDC?",
+      "answer": "Sovereign currency issued by the central bank in digital form; legal tender and a direct liability of the central bank.",
+      "section_key": "what"
+    },
+    {
+      "key": "law",
+      "prompt": "Which law enabled the digital rupee?",
+      "answer": "The Finance Act, 2022, which widened 'bank note' in the RBI Act to cover digital form.",
+      "section_key": "what"
+    },
+    {
+      "key": "whole",
+      "prompt": "When did the wholesale pilot start and for what?",
+      "answer": "1 November 2022, for settling secondary-market trades in government securities.",
+      "section_key": "pilots"
+    },
+    {
+      "key": "retail",
+      "prompt": "When did the retail pilot start?",
+      "answer": "1 December 2022, in a closed user group in four cities with four banks.",
+      "section_key": "pilots"
+    },
+    {
+      "key": "model",
+      "prompt": "What distribution model does the e₹ use?",
+      "answer": "Two-tier: the RBI issues to banks, which distribute to users through wallets.",
+      "section_key": "design"
+    },
+    {
+      "key": "interest",
+      "prompt": "Does the digital rupee earn interest?",
+      "answer": "No. Like cash it is non-interest-bearing, to avoid pulling deposits out of banks.",
+      "section_key": "design"
+    },
+    {
+      "key": "first",
+      "prompt": "Which country launched the first nationwide CBDC?",
+      "answer": "The Bahamas, with the Sand Dollar, in October 2020.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **central bank digital currency** is the digital form of a country's fiat currency. The **digital rupee (e₹)** is exchangeable one-to-one with paper currency, is **legal tender**, and appears as a **liability on the RBI's balance sheet**. The **Finance Act, 2022** amended the RBI Act so that 'bank note' includes a note in digital form (section 2(aiv)) and added section **22A**. The Finance Minister announced it in the Budget for 2022-23; the RBI's **Concept Note** followed in October 2022."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design choices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Choice",
+            "Options",
+            "India's approach"
+          ],
+          "rows": [
+            [
+              "Users",
+              "Wholesale (banks, institutions) or retail (everyone)",
+              "Both: **e₹-W** and **e₹-R**"
+            ],
+            [
+              "Form",
+              "Token-based (like a banknote) or account-based",
+              "Token-based for retail; account-based for wholesale"
+            ],
+            [
+              "Distribution",
+              "Direct (central bank serves users) or two-tier",
+              "**Two-tier**: RBI issues, banks distribute"
+            ],
+            [
+              "Return",
+              "Interest-bearing or not",
+              "Non-interest-bearing"
+            ],
+            [
+              "Denominations",
+              "Any",
+              "Same as paper currency and coins"
+            ],
+            [
+              "Technology",
+              "Distributed ledger or conventional",
+              "Mix; technology-neutral"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Offline** payments and **programmability** (money usable only for a stated purpose or period) are being tested."
+            },
+            {
+              "text": "e₹-R wallets can scan **UPI QR codes**, so merchants need no new set-up."
+            },
+            {
+              "text": "Small-value transactions can be kept near-anonymous, like cash."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pilots",
+      "title": "The pilots",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pilot",
+            "Start",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "**e₹-Wholesale**",
+              "1 November 2022",
+              "Settlement of secondary-market government securities trades; nine banks; later the inter-bank call market"
+            ],
+            [
+              "**e₹-Retail**",
+              "1 December 2022",
+              "Closed user group of customers and merchants; first in Mumbai, New Delhi, Bengaluru and Bhubaneswar; SBI, ICICI Bank, Yes Bank and IDFC First Bank; widened in phases"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "erupee-circulation",
+              "claim": "Digital rupee in circulation, 31 March 2026",
+              "value": "e₹-Retail ₹771.66 crore (₹1,016.46 crore a year earlier); e₹-Wholesale nil",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "erupee-reach",
+              "claim": "Retail pilot reach",
+              "value": "17 banks and about 60 lakh users at end-March 2025; later figures to be confirmed",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "erupee-plan",
+              "claim": "RBI plans for 2026-27",
+              "value": "More direct-benefit-transfer and business use cases; cross-border CBDC pilots with select use cases",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "How it differs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Digital rupee",
+            "UPI",
+            "Crypto-asset"
+          ],
+          "rows": [
+            [
+              "What it is",
+              "Money itself",
+              "A system for moving bank deposits",
+              "Private digital token"
+            ],
+            [
+              "Issuer",
+              "RBI",
+              "None; banks hold the money",
+              "No central issuer"
+            ],
+            [
+              "Liability of",
+              "RBI",
+              "Commercial bank",
+              "No one"
+            ],
+            [
+              "Legal tender",
+              "Yes",
+              "Not applicable",
+              "No"
+            ],
+            [
+              "Bank account needed",
+              "Not in principle",
+              "Yes",
+              "No"
+            ],
+            [
+              "Settlement",
+              "Final on transfer",
+              "Needs inter-bank settlement",
+              "On its own ledger"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why",
+              "text": "Lower cost of printing and handling cash; faster cross-border payments; settlement finality; a public alternative to private virtual currencies."
+            },
+            {
+              "label": "Risks",
+              "text": "Bank disintermediation if deposits shift to CBDC; cyber security; privacy."
+            },
+            {
+              "label": "Virtual digital assets",
+              "text": "Not legal tender in India; income from transfer taxed at 30% (section 115BBH) with 1% TDS (section 194S) since 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Elsewhere",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "CBDC",
+            "Status"
+          ],
+          "rows": [
+            [
+              "The Bahamas",
+              "Sand Dollar",
+              "Launched October 2020: first nationwide CBDC"
+            ],
+            [
+              "Nigeria",
+              "eNaira",
+              "Launched October 2021: first in Africa"
+            ],
+            [
+              "Jamaica",
+              "JAM-DEX",
+              "Launched 2022"
+            ],
+            [
+              "China",
+              "e-CNY",
+              "Large pilot since 2020"
+            ],
+            [
+              "Eastern Caribbean",
+              "DCash",
+              "Currency-union CBDC"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**mBridge** is a multi-CBDC platform for cross-border payments developed with the BIS Innovation Hub and several central banks."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following about the digital rupee: (1) It is a liability of commercial banks. (2) It can be converted one-to-one into cash. (3) Holders earn interest on it. How many are correct?",
+          "steps": [
+            "Statement 1: it is the RBI's liability, like a banknote; a bank deposit is the bank's liability. Incorrect.",
+            "Statement 2: parity with paper currency is a design principle. Correct.",
+            "Statement 3: it is non-remunerated to protect bank deposits. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Digital rupee (e₹)",
+            "definition": "RBI-issued legal tender in digital form; general purpose."
+          },
+          "b": {
+            "term": "e-RUPI",
+            "definition": "Bank-issued prepaid voucher for a named person and purpose."
+          },
+          "difference": "Currency versus a one-time voucher.",
+          "test": "If it can be spent only on one stated purpose by one person, it is e-RUPI.",
+          "common_error": "Using the names interchangeably."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on nature: legal tender, RBI liability, no interest. Trap: 'issued by commercial banks under RBI licence'."
+            },
+            {
+              "angle": "Pair-matching CBDC to country: Sand Dollar with the Bahamas, eNaira with Nigeria, e-CNY with China, JAM-DEX with Jamaica."
+            },
+            {
+              "angle": "Statement set on pilots: wholesale first (November 2022), retail second (December 2022). Trap: reversing the order."
+            },
+            {
+              "angle": "'Which of the following distinguishes a CBDC from UPI?' CBDC is a claim on the central bank and settles finally without inter-bank settlement."
+            },
+            {
+              "angle": "Assertion-reason: the e₹ pays no interest, because an interest-bearing CBDC could drain bank deposits and weaken credit creation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-capital-market-instruments-and-bonds",
+  "title": "Capital market instruments: bonds, G-secs and named bonds",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "64bfd004-4a03-4e2c-832f-e2277f58cede",
+    "microtopic_name": "Capital market instruments and bonds"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer",
+    "Government Securities Act, 2006",
+    "SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "Bond prices and yields move in opposite directions; government dated securities carry a fixed half-yearly coupon, and a masala bond is a rupee bond sold abroad whose currency risk falls on the investor.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "inverse",
+      "prompt": "How are bond prices and yields related?",
+      "answer": "Inversely: when market interest rates rise, prices of existing bonds fall and their yields rise.",
+      "section_key": "basics"
+    },
+    {
+      "key": "gsec",
+      "prompt": "What is a dated government security?",
+      "answer": "A Central or State Government bond of one year or more, usually with a fixed coupon paid half-yearly; sold by RBI auction.",
+      "section_key": "gsec"
+    },
+    {
+      "key": "masala",
+      "prompt": "What is a masala bond?",
+      "answer": "A rupee-denominated bond issued outside India; the foreign investor bears the exchange-rate risk. IFC issued the first in 2014.",
+      "section_key": "named"
+    },
+    {
+      "key": "sgb",
+      "prompt": "What did Sovereign Gold Bonds offer?",
+      "answer": "Gold-linked value plus 2.5% annual interest, eight-year tenor with exit from the fifth year; launched November 2015.",
+      "section_key": "gsec"
+    },
+    {
+      "key": "sgrb",
+      "prompt": "When did India first issue sovereign green bonds?",
+      "answer": "January 2023, in two tranches of ₹8,000 crore each.",
+      "section_key": "gsec"
+    },
+    {
+      "key": "inverted",
+      "prompt": "What does an inverted yield curve signal?",
+      "answer": "Short-term yields above long-term yields; markets expect slower growth or rate cuts, often read as a recession warning.",
+      "section_key": "basics"
+    },
+    {
+      "key": "far",
+      "prompt": "What is the Fully Accessible Route?",
+      "answer": "A window opened in April 2020 letting non-residents invest in specified government securities without any ceiling.",
+      "section_key": "gsec"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The capital market",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **capital market** deals in funds for **more than one year**: shares, debentures, bonds and government dated securities. New securities are sold in the **primary market**; existing ones change hands in the **secondary market**. The **RBI** regulates the government securities market; **SEBI** regulates corporate bonds and equity. The equity-markets note covers shares and exchanges; this note covers debt."
+        }
+      ]
+    },
+    {
+      "key": "basics",
+      "title": "Bond basics",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Face value and coupon",
+              "definition": "The amount repaid at maturity, and the fixed interest paid on it."
+            },
+            {
+              "term": "Yield",
+              "definition": "Return at the current market price. **Current yield** = annual coupon ÷ price. **Yield to maturity** also counts the gain or loss to redemption."
+            },
+            {
+              "term": "Price-yield relation",
+              "definition": "Inverse. A ₹100 bond with a 7% coupon falls below ₹100 when new bonds offer 8%."
+            },
+            {
+              "term": "Yield curve",
+              "definition": "Plot of yields against maturity. Normally upward-sloping; **inverted** when short yields exceed long yields."
+            },
+            {
+              "term": "Duration",
+              "definition": "Sensitivity of a bond's price to interest-rate changes; longer bonds move more."
+            },
+            {
+              "term": "Zero-coupon bond",
+              "definition": "Pays no interest; issued at a discount and redeemed at par."
+            },
+            {
+              "term": "Debenture",
+              "definition": "Company debt instrument; may be secured or unsecured, convertible into shares or non-convertible."
+            },
+            {
+              "term": "Perpetual bond",
+              "definition": "No maturity date; banks' Additional Tier 1 bonds are an example."
+            },
+            {
+              "term": "Junk bond",
+              "definition": "Rated below investment grade; high yield, high default risk. A 'fallen angel' was downgraded into that zone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Crowding out**: heavy government borrowing raises yields and leaves less for private borrowers."
+        }
+      ]
+    },
+    {
+      "key": "gsec",
+      "title": "Government securities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Issuer",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Treasury bills",
+              "Centre",
+              "Up to 364 days; money market"
+            ],
+            [
+              "**Dated securities**",
+              "Centre",
+              "1 to 50 years; fixed or floating coupon, half-yearly; auctions on the RBI's e-Kuber platform"
+            ],
+            [
+              "State Development Loans",
+              "States",
+              "Dated securities of State Governments; auctioned by the RBI"
+            ],
+            [
+              "Floating rate bonds",
+              "Centre",
+              "Coupon reset against a T-bill yield"
+            ],
+            [
+              "Inflation-indexed bonds",
+              "Centre",
+              "Principal or interest linked to inflation; 2013 issues linked to WPI, then CPI for retail"
+            ],
+            [
+              "STRIPS",
+              "From existing bonds",
+              "Coupon and principal traded separately as zero-coupon pieces"
+            ],
+            [
+              "**Sovereign Gold Bonds**",
+              "Centre, through RBI",
+              "Denominated in grams of gold; 2.5% interest; no fresh tranches after February 2024"
+            ],
+            [
+              "**Sovereign Green Bonds**",
+              "Centre",
+              "Proceeds earmarked for green public projects under a 2022 framework"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Government securities are called **gilt-edged**: practically no default risk, though market (price) risk remains."
+            },
+            {
+              "text": "They count for banks' **SLR** and are held in demat form in SGL accounts; secondary trading is on **NDS-OM**, settled by CCIL."
+            },
+            {
+              "text": "Retail investors can buy through **RBI Retail Direct** (2021)."
+            },
+            {
+              "text": "Indian bonds under the **Fully Accessible Route** entered the JP Morgan emerging-market index from **28 June 2024**, and later Bloomberg and FTSE Russell indices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "named",
+      "title": "Named bonds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bond",
+            "Currency and place"
+          ],
+          "rows": [
+            [
+              "**Masala**",
+              "Rupee bond issued outside India"
+            ],
+            [
+              "Maharaja",
+              "Rupee bond issued in India by the IFC"
+            ],
+            [
+              "Samurai",
+              "Yen bond issued in Japan by a foreign entity"
+            ],
+            [
+              "Yankee",
+              "Dollar bond issued in the United States by a foreign entity"
+            ],
+            [
+              "Bulldog",
+              "Sterling bond issued in the United Kingdom by a foreign entity"
+            ],
+            [
+              "Panda",
+              "Renminbi bond issued in mainland China by a foreign entity"
+            ],
+            [
+              "Dim sum",
+              "Renminbi bond issued outside mainland China, mainly Hong Kong"
+            ],
+            [
+              "Kangaroo; Maple",
+              "Australian-dollar bond in Australia; Canadian-dollar bond in Canada"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Municipal bonds",
+              "text": "Issued by urban local bodies; Bengaluru (1997) was the first issuer and Ahmedabad (1998) the first without a State guarantee."
+            },
+            {
+              "label": "Green, social, blue bonds",
+              "text": "Labelled by use of proceeds: climate and environment, social projects, ocean and water."
+            },
+            {
+              "label": "Depository receipts",
+              "text": "ADR and GDR let Indian companies list abroad; an **IDR** lets a foreign company list in India."
+            },
+            {
+              "label": "Foreign currency debt",
+              "text": "External commercial borrowings and foreign currency convertible bonds: borrower bears currency risk, unlike masala bonds."
+            },
+            {
+              "label": "Electoral bonds",
+              "text": "A bearer instrument for political donations (2018); struck down by the Supreme Court on 15 February 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) When interest rates in the economy fall, prices of existing fixed-coupon bonds rise. (2) In a masala bond the Indian issuer bears the exchange-rate risk. (3) State Governments issue dated securities called State Development Loans. How many are correct?",
+          "steps": [
+            "Statement 1: older bonds with higher coupons become more valuable. Correct.",
+            "Statement 2: the bond is in rupees, so the issuer owes rupees; the foreign investor bears the risk. Incorrect.",
+            "Statement 3: States borrow through SDL auctions run by the RBI. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coupon rate",
+            "definition": "Fixed interest on face value, set at issue; does not change."
+          },
+          "b": {
+            "term": "Yield",
+            "definition": "Return at the current market price; changes daily."
+          },
+          "difference": "Coupon is fixed on face value; yield moves with price.",
+          "test": "If the bond trades at par, the two are equal.",
+          "common_error": "Saying a bond's coupon rises when market rates rise."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assertion-reason: bond prices fall when the RBI raises rates, because new bonds offer higher coupons. Both true; reason explains."
+            },
+            {
+              "angle": "Pair-matching bond to market: Samurai with Japan, Yankee with the United States, Bulldog with the United Kingdom, Panda with China. Trap: swapping Panda and Dim sum."
+            },
+            {
+              "angle": "Statement set on masala bonds: rupee-denominated, issued overseas, investor bears currency risk. Trap: 'issued in India in foreign currency'."
+            },
+            {
+              "angle": "'Which of the following are government securities?' Dated securities, T-bills and SDLs are; commercial paper and certificates of deposit are not."
+            },
+            {
+              "angle": "Statement set on Sovereign Gold Bonds: issued by the RBI for the Government, interest 2.5%, eight years. Trap: 'issued by commercial banks' or 'backed by physical delivery'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

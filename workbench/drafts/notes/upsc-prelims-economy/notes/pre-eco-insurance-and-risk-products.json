@@ -1,0 +1,389 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-insurance-and-risk-products",
+  "title": "Insurance: principles, sector history and government schemes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "b5f613b2-fd92-4764-9f63-055d4432ec55",
+    "microtopic_name": "Insurance and risk products"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938; Life Insurance Corporation Act, 1956; General Insurance Business (Nationalisation) Act, 1972",
+    "Insurance Regulatory and Development Authority Act, 1999",
+    "Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025",
+    "IRDAI Annual Report"
+  ],
+  "one_line": "Insurance pools risk against a premium on the principle of utmost good faith; life insurance was nationalised in 1956, general in 1972, and the FDI limit has risen from 26% to 100%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lic",
+      "prompt": "When was life insurance nationalised?",
+      "answer": "1956: 245 insurers were merged into the Life Insurance Corporation of India, which began on 1 September 1956.",
+      "section_key": "history"
+    },
+    {
+      "key": "gic",
+      "prompt": "When was general insurance nationalised?",
+      "answer": "By the 1972 Act, effective 1 January 1973: GIC with four subsidiaries.",
+      "section_key": "history"
+    },
+    {
+      "key": "fdi",
+      "prompt": "How has the insurance FDI cap moved?",
+      "answer": "26% (2000), 49% (2015), 74% (2021) and 100% under the 2025 amendment Act.",
+      "section_key": "history"
+    },
+    {
+      "key": "ubf",
+      "prompt": "What does 'utmost good faith' require?",
+      "answer": "Both parties must disclose all material facts; concealment can void the policy.",
+      "section_key": "principles"
+    },
+    {
+      "key": "indemnity",
+      "prompt": "To which insurance does indemnity not apply?",
+      "answer": "Life insurance: a life cannot be valued, so a fixed sum assured is paid.",
+      "section_key": "principles"
+    },
+    {
+      "key": "pen-den",
+      "prompt": "Define insurance penetration and density.",
+      "answer": "Penetration: premium as a percentage of GDP. Density: premium per person.",
+      "section_key": "terms"
+    },
+    {
+      "key": "pmfby",
+      "prompt": "What premium does a farmer pay under PMFBY?",
+      "answer": "2% of sum insured for kharif, 1.5% for rabi and 5% for commercial and horticultural crops.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What insurance does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Insurance transfers the financial cost of an uncertain loss from one person to a pool: many pay a small **premium** so that the few who suffer the loss are compensated. It works on the **law of large numbers**. Insurance is on the **Union List** (entry 47). The **Malhotra Committee (1994)** recommended opening the sector to private companies and an independent regulator, which led to the **IRDA Act, 1999**."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Utmost good faith** (uberrimae fidei)",
+              "Full disclosure of material facts by both sides"
+            ],
+            [
+              "**Insurable interest**",
+              "The insured must stand to lose financially from the event"
+            ],
+            [
+              "**Indemnity**",
+              "Compensation only up to the actual loss; no profit from a claim. Not for life insurance"
+            ],
+            [
+              "**Subrogation**",
+              "After paying, the insurer steps into the insured's rights against a third party"
+            ],
+            [
+              "**Contribution**",
+              "If several policies cover one loss, insurers share it proportionately"
+            ],
+            [
+              "**Proximate cause**",
+              "The nearest effective cause decides whether the loss is covered"
+            ],
+            [
+              "Loss minimisation",
+              "The insured must act to limit the loss"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Moral hazard**: the insured takes less care once covered. **Adverse selection**: those most at risk are the keenest to buy."
+            },
+            {
+              "text": "**Reinsurance**: insurers insure their own risk; **GIC Re** is the national reinsurer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Sector history",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1818",
+              "Oriental Life Insurance Company, Calcutta: first life insurer in India"
+            ],
+            [
+              "1938",
+              "Insurance Act consolidates the law"
+            ],
+            [
+              "1956",
+              "Life insurance nationalised; **LIC** set up (1 September)"
+            ],
+            [
+              "1972-73",
+              "General insurance nationalised: **GIC** and four subsidiaries (National, New India, Oriental, United India)"
+            ],
+            [
+              "1994",
+              "R.N. Malhotra Committee report"
+            ],
+            [
+              "1999-2000",
+              "IRDA Act; regulator at Hyderabad; private entry with FDI up to 26%"
+            ],
+            [
+              "2002",
+              "GIC subsidiaries delinked; GIC becomes sole national reinsurer"
+            ],
+            [
+              "2015; 2021",
+              "FDI cap raised to 49%, then 74%"
+            ],
+            [
+              "2022",
+              "LIC listed after an IPO of 3.5% of Government's shares (May)"
+            ],
+            [
+              "2025",
+              "Amendment Act permits **100% FDI**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ins-fdi",
+              "claim": "FDI limit in Indian insurance companies",
+              "value": "100% (automatic route) under the 2025 Act, in force from February 2026; LIC's limit stays 20%",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance; DPIIT"
+            },
+            {
+              "key": "ins-gst",
+              "claim": "GST on individual life and health insurance premiums",
+              "value": "Exempt from 22 September 2025 (18% earlier)",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "GST Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Sum assured",
+              "definition": "Amount payable on the insured event in life insurance."
+            },
+            {
+              "term": "Term plan",
+              "definition": "Pure life cover; nothing payable on survival."
+            },
+            {
+              "term": "Endowment; ULIP",
+              "definition": "Cover plus savings; unit-linked plan investing in market funds."
+            },
+            {
+              "term": "Annuity",
+              "definition": "Regular payments for life in return for a lump sum."
+            },
+            {
+              "term": "Third-party motor cover",
+              "definition": "Compulsory under the Motor Vehicles Act."
+            },
+            {
+              "term": "Bancassurance",
+              "definition": "Sale of insurance through bank branches."
+            },
+            {
+              "term": "Micro-insurance",
+              "definition": "Low-premium, low-cover products for low-income households."
+            },
+            {
+              "term": "Parametric insurance",
+              "definition": "Pays on a trigger such as rainfall or wind speed, not on assessed loss."
+            },
+            {
+              "term": "Surrender value",
+              "definition": "Amount paid if a policy is ended early."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ins-penetration",
+              "claim": "Insurance penetration and density",
+              "value": "Penetration 3.7% of GDP (life 2.8%, non-life 1.0%) and density about US$95 in 2023-24; check the latest IRDAI report",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IRDAI's stated goal is **'Insurance for All by 2047'**, with **Bima Sugam** (digital marketplace), **Bima Vistaar** (basic composite cover) and **Bima Vahak** (women-led field force)."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Government-backed cover",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Cover"
+          ],
+          "rows": [
+            [
+              "**PM Fasal Bima Yojana**",
+              "2016",
+              "Crop loss; farmer pays 2% kharif, 1.5% rabi, 5% commercial and horticultural; voluntary since kharif 2020"
+            ],
+            [
+              "PM Jeevan Jyoti Bima Yojana",
+              "2015",
+              "₹2 lakh life cover; ₹436 a year"
+            ],
+            [
+              "PM Suraksha Bima Yojana",
+              "2015",
+              "₹2 lakh accident cover; ₹20 a year"
+            ],
+            [
+              "**Ayushman Bharat PM-JAY**",
+              "2018",
+              "₹5 lakh a family a year for hospital care; all citizens aged 70 and above included from 2024"
+            ],
+            [
+              "Employees' State Insurance",
+              "1948 Act",
+              "Sickness, maternity and injury benefits for insured workers"
+            ],
+            [
+              "ECGC",
+              "1957",
+              "Export credit risk"
+            ],
+            [
+              "DICGC",
+              "1961 Act",
+              "Bank deposits up to ₹5 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The financial-inclusion note gives the eligibility ages for the two 2015 schemes."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The principle of indemnity applies to life insurance. (2) Insurance penetration is premium per capita. (3) General insurance business was nationalised before life insurance. How many are correct?",
+          "steps": [
+            "Statement 1: life policies pay a fixed sum; indemnity is for property and liability cover. Incorrect.",
+            "Statement 2: that is density; penetration is premium to GDP. Incorrect.",
+            "Statement 3: life in 1956, general in 1972. Incorrect.",
+            "Count: none."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Insurance penetration",
+            "definition": "Total premium as a percentage of GDP."
+          },
+          "b": {
+            "term": "Insurance density",
+            "definition": "Total premium divided by population, usually in US dollars."
+          },
+          "difference": "One is relative to output, the other to population.",
+          "test": "A percentage is penetration; a dollar figure is density.",
+          "common_error": "Swapping the two definitions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on principles: subrogation, contribution and indemnity do not apply to life insurance; utmost good faith and insurable interest do."
+            },
+            {
+              "angle": "Chronological ordering: Insurance Act (1938), LIC (1956), GIC (1972), Malhotra Committee (1994), IRDA Act (1999)."
+            },
+            {
+              "angle": "Statement set on FDI: 26, 49, 74, 100. Trap: quoting 74% as the present cap."
+            },
+            {
+              "angle": "Pair-matching scheme to premium: PMFBY kharif 2%, rabi 1.5%, horticulture 5%; PMSBY ₹20; PMJJBY ₹436."
+            },
+            {
+              "angle": "Assertion-reason: compulsory third-party motor insurance exists because accident victims need compensation regardless of the owner's means."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

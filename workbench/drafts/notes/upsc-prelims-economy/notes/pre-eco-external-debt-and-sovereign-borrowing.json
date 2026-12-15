@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-external-debt-and-sovereign-borrowing",
+  "title": "External debt: components, indicators and India's position",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "9831ee26-c1b7-42d5-b4d7-7d62cc0cbd0d",
+    "microtopic_name": "External debt and sovereign borrowing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, press releases on India's External Debt (quarterly)",
+    "Ministry of Finance, India's External Debt: A Status Report",
+    "Foreign Exchange Management Act, 1999 and the ECB framework",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "External debt is what residents, public and private, owe to non-residents; in India most of it is non-government, commercial borrowings are the largest component, and the RBI reports it every quarter.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is a country's external debt?",
+      "answer": "Outstanding liabilities of residents (government, firms, banks) to non-residents that require repayment of principal or interest.",
+      "section_key": "context"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which is the largest component of India's external debt?",
+      "answer": "Commercial borrowings, followed by NRI deposits and short-term trade credit.",
+      "section_key": "parts"
+    },
+    {
+      "key": "short",
+      "prompt": "What is short-term external debt?",
+      "answer": "Debt with original maturity of up to one year, mainly trade credit.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "dsr",
+      "prompt": "Define the debt service ratio.",
+      "answer": "Principal and interest paid on external debt as a percentage of current receipts.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "sovereign",
+      "prompt": "Is most of India's external debt owed by the Government?",
+      "answer": "No. Non-government debt is roughly three-quarters or more; sovereign debt is the smaller part.",
+      "section_key": "parts"
+    },
+    {
+      "key": "who",
+      "prompt": "Who publishes external debt statistics?",
+      "answer": "The RBI for quarters ending March and June; the Finance Ministry for September and December, plus an annual status report.",
+      "section_key": "context"
+    },
+    {
+      "key": "gold91",
+      "prompt": "What did India do with gold in 1991?",
+      "answer": "Pledged about 67 tonnes with the Bank of England and others to raise foreign exchange during the balance-of-payments crisis.",
+      "section_key": "history"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Definition and sources",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**External debt** is the stock of liabilities that residents owe to non-residents. It covers both the Government (**sovereign**) and companies, banks and NBFCs (**non-sovereign**), in any currency including rupees. It differs from **public debt**, which is what the Government owes to anyone. Statistics follow the IMF's External Debt Statistics guide and are published quarterly by the **RBI** and the **Department of Economic Affairs**."
+        }
+      ]
+    },
+    {
+      "key": "parts",
+      "title": "Components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "What it is",
+            "Who owes"
+          ],
+          "rows": [
+            [
+              "Multilateral",
+              "Loans from the World Bank group, ADB, AIIB, NDB and others",
+              "Mostly Government"
+            ],
+            [
+              "Bilateral",
+              "Loans from foreign governments, such as Japan's JICA",
+              "Mostly Government"
+            ],
+            [
+              "IMF",
+              "SDR allocations",
+              "Government"
+            ],
+            [
+              "Trade credit (long-term)",
+              "Buyers' and suppliers' credit over one year",
+              "Importers"
+            ],
+            [
+              "**Commercial borrowings**",
+              "ECB loans, foreign-currency bonds, FPI holdings of corporate and government bonds",
+              "Companies; partly Government"
+            ],
+            [
+              "**NRI deposits**",
+              "FCNR(B), NRE and NRO accounts with banks",
+              "Banks"
+            ],
+            [
+              "Rupee debt",
+              "Old defence-related debt to Russia, repaid through exports",
+              "Government"
+            ],
+            [
+              "**Short-term debt**",
+              "Trade credit up to one year; FPI holdings of Treasury bills",
+              "Importers; Government"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The US dollar is the main currency of denomination, followed by the rupee, yen, SDR and euro."
+            },
+            {
+              "text": "A weaker dollar raises the dollar value of debt in other currencies: a **valuation effect**, separate from fresh borrowing."
+            },
+            {
+              "text": "Foreign investors' holdings of rupee government securities count as **sovereign external debt**, though the Government bears no currency risk on them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indicators",
+      "title": "Sustainability indicators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "Meaning",
+            "Better when"
+          ],
+          "rows": [
+            [
+              "External debt to GDP",
+              "Size of debt relative to the economy",
+              "Lower"
+            ],
+            [
+              "Debt service ratio",
+              "Repayments ÷ current receipts",
+              "Lower"
+            ],
+            [
+              "Short-term debt to total debt",
+              "Rollover pressure",
+              "Lower"
+            ],
+            [
+              "Short-term debt to reserves",
+              "Ability to meet near-term dues",
+              "Lower"
+            ],
+            [
+              "Reserves to total debt",
+              "Cushion",
+              "Higher"
+            ],
+            [
+              "Concessional debt share",
+              "Cheap long-term loans in the total",
+              "Higher"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ext-debt-mar26",
+              "claim": "India's external debt, end-March 2026",
+              "value": "US$762.8 billion; 20.8% of GDP (19.8% a year earlier)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ext-debt-ratios",
+              "claim": "Vulnerability ratios, end-March 2026",
+              "value": "Short-term debt (original maturity) 21.6% of reserves; debt service ratio 5.8%; US dollar share 55.5%",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "fx-reserves",
+              "claim": "Foreign exchange reserves",
+              "value": "About US$698.6 billion in the week ended 4 December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Borrowing abroad",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "External commercial borrowings",
+              "text": "Loans by eligible Indian entities from recognised non-resident lenders under FEMA: automatic route up to a limit, approval route beyond; rules on minimum average maturity and all-in cost."
+            },
+            {
+              "label": "Masala bonds",
+              "text": "Rupee-denominated bonds issued overseas; currency risk with the investor."
+            },
+            {
+              "label": "Sovereign borrowing",
+              "text": "The Government borrows abroad only from multilateral and bilateral lenders. It has **not issued a foreign-currency sovereign bond**; sovereign green bonds are rupee securities sold at home."
+            },
+            {
+              "label": "States",
+              "text": "Cannot borrow abroad directly (Article 293); externally aided projects are routed through the Centre."
+            },
+            {
+              "label": "Original sin",
+              "text": "A country's inability to borrow abroad in its own currency."
+            },
+            {
+              "label": "Creditor clubs",
+              "text": "**Paris Club**: official bilateral creditors. **London Club**: commercial banks. The **G20 Common Framework** (2020) handles low-income countries' debt treatments; India co-chaired Sri Lanka's official creditor committee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Episodes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1981",
+              "India takes an IMF Extended Fund Facility of SDR 5 billion"
+            ],
+            [
+              "1991",
+              "Reserves cover about three weeks of imports; gold pledged; IMF stand-by loan; rupee devalued in two steps in July"
+            ],
+            [
+              "1993",
+              "Rangarajan panel's approach adopted: limit short-term debt, prefer equity over debt flows, cap commercial borrowing"
+            ],
+            [
+              "2000",
+              "IMF loans fully repaid; India later becomes a creditor to the IMF"
+            ],
+            [
+              "2013",
+              "'Taper tantrum': RBI offers concessional swaps for FCNR(B) deposits and raises about US$34 billion"
+            ],
+            [
+              "2020",
+              "Fully Accessible Route opens specified government securities to non-residents without limits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) India's external debt consists only of what the Government owes to foreign lenders. (2) NRI deposits are part of external debt. (3) A lower debt service ratio indicates a more comfortable position. How many are correct?",
+          "steps": [
+            "Statement 1: companies' and banks' liabilities to non-residents are included and form the larger part. Incorrect.",
+            "Statement 2: they are bank liabilities to non-residents. Correct.",
+            "Statement 3: less of current receipts goes to repayments. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "External debt",
+            "definition": "Owed by residents, public or private, to non-residents."
+          },
+          "b": {
+            "term": "Public debt",
+            "definition": "Owed by the Government to residents and non-residents."
+          },
+          "difference": "One is defined by the creditor's residence; the other by the debtor being the State.",
+          "test": "A company's foreign loan is external debt but not public debt.",
+          "common_error": "Reading the external debt-to-GDP ratio as the Government's debt ratio."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following are included in India's external debt?' ECBs, NRI deposits and trade credit are; FDI equity and portfolio equity are not, since they create no repayment obligation."
+            },
+            {
+              "angle": "Statement set on composition: commercial borrowings largest; sovereign share smaller than non-sovereign. Trap: 'bulk is owed by the Government to the IMF'."
+            },
+            {
+              "angle": "Assertion-reason: FDI is preferred to external debt because it is non-debt-creating and carries no fixed servicing."
+            },
+            {
+              "angle": "Chronological ordering: IMF loan (1981), gold pledge and devaluation (1991), IMF repaid (2000), FCNR(B) swap window (2013)."
+            },
+            {
+              "angle": "Statement set on indicators: short-term debt to reserves and debt service ratio should be low; reserves to debt should be high. One direction is usually reversed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

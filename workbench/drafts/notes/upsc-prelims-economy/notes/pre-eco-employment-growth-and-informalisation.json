@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-employment-growth-and-informalisation",
+  "title": "Employment: PLFS measures, types of unemployment, informality",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "8f635c62-dfa4-4dbd-b21d-cb6502cc68c9",
+    "microtopic_name": "Employment: growth and informalisation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Statistics and Programme Implementation (NSO) press notes: Periodic Labour Force Survey, Annual Report 2025",
+    "NCERT Class XI, Indian Economic Development, chapter 'Employment: Growth, Informalisation and Other Issues'",
+    "Code on Social Security, 2020",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "The Periodic Labour Force Survey gives LFPR, WPR and the unemployment rate; unemployment is measured against the labour force, not the population, and most Indian workers are informal.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ur",
+      "prompt": "How is the unemployment rate defined?",
+      "answer": "Unemployed persons as a percentage of the labour force (employed plus unemployed), not of the population.",
+      "section_key": "measures"
+    },
+    {
+      "key": "lfpr",
+      "prompt": "What is LFPR?",
+      "answer": "Labour Force Participation Rate: share of the population that is working or seeking work.",
+      "section_key": "measures"
+    },
+    {
+      "key": "wpr",
+      "prompt": "What is WPR?",
+      "answer": "Worker Population Ratio: employed persons as a percentage of the population.",
+      "section_key": "measures"
+    },
+    {
+      "key": "cws",
+      "prompt": "What reference period does Current Weekly Status use?",
+      "answer": "The seven days before the survey; a person who worked at least one hour on any day counts as employed.",
+      "section_key": "measures"
+    },
+    {
+      "key": "disguised",
+      "prompt": "What is disguised unemployment?",
+      "answer": "More people work than needed; marginal product of the extra workers is zero. Typical of family farms.",
+      "section_key": "types"
+    },
+    {
+      "key": "codes",
+      "prompt": "Name the four labour codes and when they took effect.",
+      "answer": "Wages (2019), Industrial Relations, Social Security, and Occupational Safety, Health and Working Conditions (2020); in force from 21 November 2025.",
+      "section_key": "informal"
+    },
+    {
+      "key": "gram-g",
+      "prompt": "Which law replaced MGNREGA?",
+      "answer": "The VB-G RAM G Act, 2025: 125 days of guaranteed wage work per rural household, in force from 1 July 2026.",
+      "section_key": "informal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who is a worker",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **worker** is anyone engaged in economic activity, including the self-employed and unpaid helpers in a family enterprise. The **labour force** is the employed plus those seeking or available for work. Since 2017-18 the NSO's **Periodic Labour Force Survey (PLFS)** has replaced the five-yearly Employment-Unemployment Surveys. From **January 2025** it gives monthly all-India estimates and an annual report by **calendar year**."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "The three ratios and the reference periods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "**LFPR**",
+              "(Employed + unemployed) ÷ population × 100"
+            ],
+            [
+              "**WPR**",
+              "Employed ÷ population × 100"
+            ],
+            [
+              "**Unemployment rate**",
+              "Unemployed ÷ labour force × 100"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Reference period",
+            "Captures"
+          ],
+          "rows": [
+            [
+              "Usual status (principal + subsidiary)",
+              "365 days",
+              "Chronic, open unemployment; gives the lowest rate"
+            ],
+            [
+              "Current Weekly Status (CWS)",
+              "7 days",
+              "Seasonal and short-spell unemployment; used for monthly and quarterly bulletins"
+            ],
+            [
+              "Current Daily Status",
+              "Each day of the week",
+              "Person-days of unemployment; used in older NSS rounds"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "plfs-2025",
+              "claim": "PLFS 2025 (calendar year), age 15 and above, usual status",
+              "value": "LFPR 59.3%; WPR 57.4%; unemployment rate 3.1%; female LFPR 40.0%",
+              "as_of": "2026-03-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of unemployment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Cause"
+          ],
+          "rows": [
+            [
+              "Disguised",
+              "Too many workers on the same task; removing some leaves output unchanged"
+            ],
+            [
+              "Seasonal",
+              "Work available only in part of the year: farming, sugar mills, tourism"
+            ],
+            [
+              "Structural",
+              "Skills or location do not match the jobs on offer; long-lasting"
+            ],
+            [
+              "Frictional",
+              "Time taken to move between jobs; exists even at full employment"
+            ],
+            [
+              "Cyclical",
+              "Fall in aggregate demand during a downturn"
+            ],
+            [
+              "Technological",
+              "Machines or software replace labour"
+            ],
+            [
+              "Underemployment",
+              "Working fewer hours or below one's skill"
+            ],
+            [
+              "Educated",
+              "Graduates without suitable work"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Jobless growth**: output rises with little rise in employment; **employment elasticity** is the percentage change in employment for a 1% change in output."
+            },
+            {
+              "text": "**Casualisation**: shift from regular or self-employment to casual wage work."
+            },
+            {
+              "text": "**Okun's law**: unemployment rises when output falls below potential."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "informal",
+      "title": "Informality and recent law",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three kinds of worker",
+              "text": "Self-employed (own-account workers, employers, unpaid family helpers), regular wage or salaried, and casual labour. The self-employed are the largest group, above half of all workers."
+            },
+            {
+              "label": "Informal sector",
+              "text": "Unincorporated household enterprises, usually with fewer than ten workers."
+            },
+            {
+              "label": "Informal employment",
+              "text": "Jobs without a written contract, paid leave or social security, even inside formal firms. Around nine in ten workers."
+            },
+            {
+              "label": "Sector shares",
+              "text": "Agriculture still employs the largest share, a little under half, far above its share in output."
+            },
+            {
+              "label": "Labour codes",
+              "text": "Twenty-nine central laws were merged into four codes, brought into force on **21 November 2025**; final central rules were notified on 8 May 2026. The Social Security Code defines **gig** and **platform** workers for the first time."
+            },
+            {
+              "label": "Databases",
+              "text": "**e-Shram** portal (26 August 2021) for unorganised workers; EPFO payroll data; the Labour Bureau's Quarterly Employment Survey; ASUSE for unincorporated enterprises."
+            },
+            {
+              "label": "Rural wage guarantee",
+              "text": "MGNREGA, 2005 promised 100 days; the **Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025** replaces it with **125 days**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gramg-force",
+              "claim": "VB-G RAM G Act, 2025: commencement",
+              "value": "In force across India from 1 July 2026; guarantee of 125 days a rural household a year",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "codes-rules",
+              "claim": "Central rules under the four labour codes",
+              "value": "Final rules notified 8 May 2026; several States' rules still pending",
+              "as_of": "2026-05-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The unemployment rate is the number of unemployed as a percentage of the total population. (2) A person helping without pay on the family farm is counted as employed. (3) Usual status generally gives a lower unemployment rate than current weekly status. How many are correct?",
+          "steps": [
+            "Statement 1: the denominator is the labour force. Incorrect.",
+            "Statement 2: unpaid family helpers are self-employed workers in PLFS. Correct.",
+            "Statement 3: over 365 days most people find some work, so usual status shows the least unemployment. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Informal sector",
+            "definition": "Small unincorporated enterprises: an enterprise-based idea."
+          },
+          "b": {
+            "term": "Informal employment",
+            "definition": "Jobs lacking contract and social security, wherever located: a job-based idea."
+          },
+          "difference": "One describes the enterprise; the other describes the job.",
+          "test": "A contract worker without benefits in a large factory is informal employment in the formal sector.",
+          "common_error": "Assuming every worker in a registered company is a formal worker."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on definitions: the trap is the denominator. LFPR and WPR use population; the unemployment rate uses the labour force."
+            },
+            {
+              "angle": "Pair-matching type to example: disguised with a family farm, seasonal with a sugar mill, frictional with job switching, structural with skill mismatch."
+            },
+            {
+              "angle": "'Disguised unemployment generally means' marginal productivity of labour is zero (a repeated UPSC item). Trap: 'large number of people remain unemployed'."
+            },
+            {
+              "angle": "Statement set on PLFS: conducted by the NSO, not the Labour Bureau; annual report now by calendar year. Trap: wrong agency."
+            },
+            {
+              "angle": "Assertion-reason: female LFPR rose after 2017-18, largely through rural self-employment. Check both parts against the latest PLFS."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

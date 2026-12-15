@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-mutual-funds-etfs-and-investment-trusts",
+  "title": "Mutual funds, ETFs, REITs, InvITs and AIFs",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "c06dd0e0-b36c-4c67-8348-91ff8b833eb8",
+    "microtopic_name": "Mutual funds, ETFs and investment trusts"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Mutual Funds) Regulations (1996, recast 2026)",
+    "SEBI (Real Estate Investment Trusts) Regulations, 2014 and SEBI (Infrastructure Investment Trusts) Regulations, 2014",
+    "SEBI (Alternative Investment Funds) Regulations, 2012",
+    "Association of Mutual Funds in India, monthly data"
+  ],
+  "one_line": "A mutual fund pools money in a trust run by an AMC and is priced at day-end NAV; an ETF trades on the exchange; REITs and InvITs must distribute 90% of cash flows.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Which was India's first mutual fund?",
+      "answer": "Unit Trust of India, set up in 1963 under the UTI Act; its first scheme was US-64 (1964).",
+      "section_key": "context"
+    },
+    {
+      "key": "structure",
+      "prompt": "What is the three-tier structure of a mutual fund?",
+      "answer": "Sponsor, trust (trustees) and asset management company, with an independent custodian.",
+      "section_key": "mf"
+    },
+    {
+      "key": "nav",
+      "prompt": "Define NAV.",
+      "answer": "Net asset value: market value of the scheme's assets minus liabilities, divided by units outstanding.",
+      "section_key": "mf"
+    },
+    {
+      "key": "etf",
+      "prompt": "How does an ETF differ from an index fund?",
+      "answer": "Both track an index, but an ETF trades on the exchange at market price through the day; an index fund is bought at day-end NAV.",
+      "section_key": "etf"
+    },
+    {
+      "key": "reit",
+      "prompt": "What must a REIT hold and distribute?",
+      "answer": "At least 80% in completed, income-generating property; at least 90% of net distributable cash flows to unit holders.",
+      "section_key": "trusts"
+    },
+    {
+      "key": "aif",
+      "prompt": "What are the three AIF categories?",
+      "answer": "Category I: venture, SME, social, infrastructure funds. Category II: private equity and debt funds. Category III: hedge funds.",
+      "section_key": "aif"
+    },
+    {
+      "key": "elss",
+      "prompt": "What is special about ELSS?",
+      "answer": "Equity-linked saving scheme: three-year lock-in and deduction under section 80C in the old tax regime.",
+      "section_key": "mf"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Origins",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Unit Trust of India** began in **1963** under an Act of Parliament. Public sector banks and insurers entered from **1987** (SBI Mutual Fund first), private funds from **1993**, and SEBI framed its mutual fund regulations in 1993 and **1996**. UTI was split in 2003. The **Association of Mutual Funds in India (AMFI)**, 1995, is the industry body, not a regulator. SEBI regulates mutual funds, ETFs, REITs, InvITs and AIFs."
+        }
+      ]
+    },
+    {
+      "key": "mf",
+      "title": "How a mutual fund works",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Sponsor",
+              "Sets up the fund; like a promoter"
+            ],
+            [
+              "Trust and trustees",
+              "Hold the assets for unit holders; supervise the AMC"
+            ],
+            [
+              "Asset management company",
+              "Invests the money; charges a fee within the expense limit"
+            ],
+            [
+              "Custodian; registrar and transfer agent",
+              "Safekeeping of securities; investor records"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "NAV",
+              "definition": "(Assets − liabilities) ÷ units; declared every business day."
+            },
+            {
+              "term": "Open-ended / close-ended",
+              "definition": "Units bought and redeemed any day at NAV / fixed tenure, listed on the exchange."
+            },
+            {
+              "term": "Equity, debt, hybrid",
+              "definition": "Broad classes; SEBI's 2017 scheme categorisation fixed definitions such as large-cap fund (at least 80% in the top 100 companies)."
+            },
+            {
+              "term": "Liquid fund",
+              "definition": "Debt fund holding paper of up to 91 days."
+            },
+            {
+              "term": "ELSS",
+              "definition": "Tax-saving equity fund with a three-year lock-in."
+            },
+            {
+              "term": "SIP / SWP / STP",
+              "definition": "Systematic investment, withdrawal and transfer plans."
+            },
+            {
+              "term": "Direct and regular plans",
+              "definition": "Direct has no distributor commission, so a lower expense ratio."
+            },
+            {
+              "term": "Expense ratio; exit load",
+              "definition": "Annual cost charged to the scheme; fee on early redemption. Entry load was abolished in 2009."
+            },
+            {
+              "term": "Side-pocketing",
+              "definition": "Separating a defaulted or illiquid security from the main portfolio."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mf-aum",
+              "claim": "Mutual fund industry assets under management",
+              "value": "About ₹88.9 lakh crore at end-November 2026; monthly SIP inflow about ₹31,965 crore",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "AMFI"
+            },
+            {
+              "key": "mf-regs",
+              "claim": "Recast of mutual fund regulations",
+              "value": "SEBI approved new Mutual Funds Regulations in December 2025 to replace the 1996 set from 1 April 2026; confirm",
+              "as_of": "2025-12-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "etf",
+      "title": "ETFs and index funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Index fund",
+            "ETF"
+          ],
+          "rows": [
+            [
+              "Tracks",
+              "An index, passively",
+              "An index, a commodity or a basket"
+            ],
+            [
+              "Bought from",
+              "The fund house, at day-end NAV",
+              "The stock exchange, at the live price"
+            ],
+            [
+              "Needs demat account",
+              "No",
+              "Yes"
+            ],
+            [
+              "Cost",
+              "Low",
+              "Usually lower still"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Nifty BeES** (2001) was India's first ETF."
+            },
+            {
+              "text": "Government ETFs: **CPSE ETF** (2014) and **Bharat 22 ETF** (2017) for disinvestment; **Bharat Bond ETF** (2019), the first corporate bond ETF."
+            },
+            {
+              "text": "**Gold ETFs** hold physical gold; silver ETFs were allowed in 2021."
+            },
+            {
+              "text": "A **fund of funds** invests in other funds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trusts",
+      "title": "REITs and InvITs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "REIT",
+            "InvIT"
+          ],
+          "rows": [
+            [
+              "Assets",
+              "Offices, malls and other rent-yielding property",
+              "Roads, power lines, pipelines, towers"
+            ],
+            [
+              "Completed, revenue-generating assets",
+              "At least 80%",
+              "At least 80%"
+            ],
+            [
+              "Distribution",
+              "At least 90% of net distributable cash flows",
+              "At least 90%"
+            ],
+            [
+              "First listing",
+              "Embassy Office Parks REIT, 2019",
+              "IRB InvIT Fund, 2017"
+            ],
+            [
+              "Structure",
+              "Trust with sponsor, manager, trustee",
+              "Same"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Units are listed and traded like shares; they let small investors own a slice of large assets and let developers recycle capital."
+            },
+            {
+              "text": "Public sector InvITs (NHAI, PowerGrid) are tools of the **National Monetisation Pipeline**."
+            },
+            {
+              "text": "**Small and medium REITs** (2024) allow assets from ₹50 crore."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "reit-equity",
+              "claim": "Classification of REIT units for mutual fund investment",
+              "value": "Treated as equity from 1 January 2026; InvITs remain hybrid instruments",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aif",
+      "title": "AIFs and other pooled vehicles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Vehicle",
+            "Minimum ticket",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Mutual fund",
+              "As low as ₹100-500",
+              "Retail product"
+            ],
+            [
+              "Specialised Investment Fund",
+              "₹10 lakh",
+              "From April 2025; strategies between mutual funds and PMS"
+            ],
+            [
+              "Portfolio management service",
+              "₹50 lakh",
+              "Individually managed portfolio"
+            ],
+            [
+              "**Alternative investment fund**",
+              "₹1 crore",
+              "Privately pooled; Categories I, II, III"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Venture capital** funds back start-ups; **angel funds** are a sub-class of Category I; **hedge funds** (Category III) may use leverage and derivatives."
+            },
+            {
+              "text": "**National Investment and Infrastructure Fund** (2015): Government holds 49%; a quasi-sovereign wealth fund registered as an AIF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) AMFI is the statutory regulator of mutual funds. (2) Units of an ETF can be bought and sold on a stock exchange during trading hours. (3) An InvIT must distribute at least 90% of its net distributable cash flows. How many are correct?",
+          "steps": [
+            "Statement 1: SEBI regulates; AMFI is an industry association. Incorrect.",
+            "Statement 2: that is the defining feature of an ETF. Correct.",
+            "Statement 3: same 90% rule as REITs. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "REIT",
+            "definition": "Trust owning rent-earning real estate such as offices and malls."
+          },
+          "b": {
+            "term": "InvIT",
+            "definition": "Trust owning revenue-earning infrastructure such as highways and transmission lines."
+          },
+          "difference": "Property rentals versus infrastructure user charges.",
+          "test": "Look at the asset: a toll road points to an InvIT.",
+          "common_error": "Saying REITs build and sell flats; they mainly hold completed, leased assets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on structure: sponsor, trustees, AMC, custodian. Trap: 'the AMC owns the assets'; the trust does."
+            },
+            {
+              "angle": "Pair-matching vehicle to asset: REIT with offices, InvIT with highways, gold ETF with bullion, Category III AIF with hedge strategies."
+            },
+            {
+              "angle": "Statement set on thresholds: 80% completed assets, 90% distribution. One figure is usually altered."
+            },
+            {
+              "angle": "Chronological ordering: UTI (1963), public sector funds (1987), private funds (1993), SEBI regulations (1996), first ETF (2001)."
+            },
+            {
+              "angle": "'Which of the following is true of an ETF?' Trades on the exchange; price can differ from NAV. Trap: 'only at day-end NAV'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

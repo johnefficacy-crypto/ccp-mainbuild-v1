@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-government-borrowing-and-public-debt",
+  "title": "Government borrowing and public debt: articles, instruments, managers",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "48f9772e-159d-4733-afb6-436f5db3af10",
+    "microtopic_name": "Government borrowing and public debt"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 292 and 293",
+    "Government Securities Act, 2006; Reserve Bank of India Act, 1934, sections 20, 21 and 21A",
+    "Ministry of Finance, Status Paper on Government Debt",
+    "Union Budget 2026-27 documents (Budget at a Glance; Medium-term Fiscal Policy Statement): Receipt Budget"
+  ],
+  "one_line": "The Union borrows on the security of the Consolidated Fund under Article 292 and States under Article 293; public debt is mostly internal, rupee-denominated and managed by the RBI.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "a292",
+      "prompt": "What does Article 292 allow?",
+      "answer": "The Union to borrow on the security of the Consolidated Fund of India, within limits Parliament may fix by law.",
+      "section_key": "law"
+    },
+    {
+      "key": "a293",
+      "prompt": "When does a State need the Centre's consent to borrow?",
+      "answer": "When it still owes a loan to the Centre or one guaranteed by the Centre: Article 293(3). States cannot borrow abroad directly.",
+      "section_key": "law"
+    },
+    {
+      "key": "manager",
+      "prompt": "Who manages the Central Government's market debt?",
+      "answer": "The RBI, as banker and debt manager under sections 20 and 21 of the RBI Act.",
+      "section_key": "manage"
+    },
+    {
+      "key": "wma",
+      "prompt": "What are Ways and Means Advances?",
+      "answer": "Temporary RBI advances, repayable in 90 days, to bridge mismatches between receipts and payments; introduced in 1997.",
+      "section_key": "manage"
+    },
+    {
+      "key": "nssf",
+      "prompt": "What is the NSSF?",
+      "answer": "National Small Savings Fund (1999) in the Public Account: small-savings collections are credited to it and invested in government securities.",
+      "section_key": "parts"
+    },
+    {
+      "key": "pub-debt",
+      "prompt": "What does 'public debt' cover in the Budget?",
+      "answer": "Internal and external debt contracted against the Consolidated Fund; Public Account liabilities are counted separately.",
+      "section_key": "parts"
+    },
+    {
+      "key": "gross-net",
+      "prompt": "Gross versus net market borrowing?",
+      "answer": "Gross is all dated securities issued in the year; net subtracts repayments of maturing securities.",
+      "section_key": "manage"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Debt and deficit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **fiscal deficit** is a flow: borrowing in one year. **Public debt** is the stock built up by past deficits. Debt is sustainable when it does not grow faster than the capacity to service it; a rule of thumb is that the **growth rate of nominal GDP should exceed the interest rate** on debt. The deficit note explains the FRBM targets; this note covers how the Government borrows."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitutional provisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "292",
+              "Union's executive power to borrow on the security of the Consolidated Fund of India, and to give guarantees, within limits fixed by Parliament"
+            ],
+            [
+              "293(1)",
+              "A State may borrow **within the territory of India** on the security of its Consolidated Fund"
+            ],
+            [
+              "293(2)",
+              "The Union may lend to States or guarantee their loans"
+            ],
+            [
+              "293(3), (4)",
+              "A State indebted to the Union needs its **consent** to raise a loan; consent may carry conditions"
+            ],
+            [
+              "Seventh Schedule",
+              "Public debt of the Union: Union List entry 35; public debt of the State: State List entry 43"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In practice every State owes the Centre something, so all State market borrowing needs consent, and the Centre uses this to fix annual ceilings. Kerala's suit on these ceilings was referred to a Constitution Bench in 2024."
+        }
+      ]
+    },
+    {
+      "key": "parts",
+      "title": "What the liabilities consist of",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Components"
+          ],
+          "rows": [
+            [
+              "**Internal debt**: marketable",
+              "Dated securities; Treasury bills; cash management bills"
+            ],
+            [
+              "**Internal debt**: non-marketable",
+              "14-day intermediate Treasury bills; special securities issued to the NSSF; securities issued to international financial institutions; compensation and other bonds"
+            ],
+            [
+              "**External debt**",
+              "Loans from multilateral agencies (World Bank, ADB) and foreign governments; shown at historical exchange rates in the Budget"
+            ],
+            [
+              "**Public Account liabilities**",
+              "National Small Savings Fund; State provident funds; reserve funds and deposits"
+            ],
+            [
+              "Off-budget liabilities",
+              "Borrowing by public bodies serviced from the Budget; shown in a statement since 2019-20 and largely brought on budget"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Total liabilities of the Centre** = public debt + Public Account liabilities."
+            },
+            {
+              "text": "**General government debt** = Centre + States, netting out loans between them."
+            },
+            {
+              "text": "Most central debt is **internal**, at **fixed rates**, with long maturities, which limits exchange-rate and rollover risk."
+            },
+            {
+              "text": "India has not issued a foreign-currency sovereign bond; a 2019-20 Budget proposal was not pursued."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "centre-debt",
+              "claim": "Central Government debt",
+              "value": "55.6% of GDP in Budget Estimates 2026-27 (56.1% in Revised Estimates 2025-26)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "combined-debt",
+              "claim": "Combined debt of Centre and States",
+              "value": "Projected at 77.3% of GDP in 2026-27, falling to 73.1% by 2030-31 on the Sixteenth Finance Commission's path",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Sixteenth Finance Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "manage",
+      "title": "How borrowing is done",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Debt manager",
+              "text": "The **RBI** issues and services central and State securities under the Government Securities Act, 2006. A **Public Debt Management Cell** (2016) in the Finance Ministry is an interim step towards an independent agency."
+            },
+            {
+              "label": "Borrowing calendar",
+              "text": "Announced half-yearly (April-September, October-March) for dated securities; quarterly for Treasury bills."
+            },
+            {
+              "label": "Auctions",
+              "text": "On the RBI's e-Kuber platform; **primary dealers** underwrite; multiple-price or uniform-price; non-competitive bids for retail."
+            },
+            {
+              "label": "Switches and buybacks",
+              "text": "Replacing short-dated securities with long ones, or repurchasing before maturity, to smooth redemptions."
+            },
+            {
+              "label": "Ways and Means Advances",
+              "text": "Limit fixed by the RBI with the Government; if exceeded it becomes an **overdraft**, which cannot run beyond ten consecutive working days."
+            },
+            {
+              "label": "Small savings",
+              "text": "Post office deposits, PPF and savings certificates flow to the NSSF; rates are reset quarterly."
+            },
+            {
+              "label": "State borrowing",
+              "text": "State Development Loans auctioned by the RBI."
+            },
+            {
+              "label": "Monetisation",
+              "text": "Barred in the primary market since 2006; the RBI buys only in the secondary market through OMOs."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "borrowing-fy27",
+              "claim": "Market borrowing through dated securities, Budget 2026-27",
+              "value": "Gross about ₹17.2 lakh crore; net about ₹11.7 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms examiners like",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Debt trap",
+              "definition": "Borrowing to pay interest on earlier borrowing."
+            },
+            {
+              "term": "Ricardian equivalence",
+              "definition": "Households save more when the government borrows, expecting future taxes, so demand does not rise."
+            },
+            {
+              "term": "Deficit financing",
+              "definition": "In Indian usage, financing the deficit by borrowing from the RBI (printing money)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A State Government can raise loans from foreign markets on the security of its Consolidated Fund. (2) Public Account liabilities are part of 'public debt' as shown in the Budget. (3) The RBI manages the public debt of the Central Government. How many are correct?",
+          "steps": [
+            "Statement 1: Article 293(1) limits State borrowing to within India. Incorrect.",
+            "Statement 2: public debt is debt against the Consolidated Fund; Public Account items are 'other liabilities'. Incorrect.",
+            "Statement 3: by statute and agreement. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internal debt",
+            "definition": "Borrowed within India in rupees: dated securities, Treasury bills, special securities."
+          },
+          "b": {
+            "term": "External debt (of Government)",
+            "definition": "Borrowed from foreign governments and multilateral bodies in foreign currency."
+          },
+          "difference": "Creditor's residence and currency differ.",
+          "test": "World Bank or JICA loans are external; market loans are internal even if a foreign investor holds them in the Budget's classification.",
+          "common_error": "Equating 'public debt' with external debt."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Articles 292 and 293: Union limits by Parliament; States within India; consent if indebted. Trap: 'States may borrow abroad with the President's consent'."
+            },
+            {
+              "angle": "'Which of the following are part of the internal debt of the Government of India?' Dated securities and T-bills are; external commercial borrowings by companies are not."
+            },
+            {
+              "angle": "Assertion-reason: India's public debt carries low currency risk, because it is mostly rupee-denominated and domestically held."
+            },
+            {
+              "angle": "Pair-matching: WMA with the RBI, NSSF with the Public Account, SDL with States, PDMC with the Finance Ministry."
+            },
+            {
+              "angle": "Statement set on the 2006 change: RBI cannot subscribe to primary issues; it can still buy in the secondary market. Trap: 'RBI cannot hold government securities'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

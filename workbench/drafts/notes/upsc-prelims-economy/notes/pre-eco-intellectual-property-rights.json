@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-intellectual-property-rights",
+  "title": "Intellectual property rights: Indian laws, terms and treaties",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "26983991-4a86-4e37-9253-0fd49b0ca39b",
+    "microtopic_name": "Intellectual property rights"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Patents Act, 1970 (as amended in 2005)",
+    "Copyright Act, 1957; Trade Marks Act, 1999; Designs Act, 2000; Geographical Indications of Goods (Registration and Protection) Act, 1999",
+    "Protection of Plant Varieties and Farmers' Rights Act, 2001",
+    "WTO Agreement on Trade-Related Aspects of Intellectual Property Rights; National IPR Policy, 2016"
+  ],
+  "one_line": "Patents last 20 years, copyright for the author's life plus 60 years, trademarks and GIs 10 years renewable; section 3(d) of the Patents Act blocks evergreening.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "patent",
+      "prompt": "How long does a patent last in India?",
+      "answer": "20 years from the date of filing; product patents in all fields since 1 January 2005.",
+      "section_key": "table"
+    },
+    {
+      "key": "s3d",
+      "prompt": "What does section 3(d) do?",
+      "answer": "Denies a patent to a new form of a known substance unless it shows enhanced efficacy; upheld in Novartis v. Union of India (2013).",
+      "section_key": "patent"
+    },
+    {
+      "key": "cl",
+      "prompt": "When was India's first compulsory licence granted?",
+      "answer": "2012, to Natco for Bayer's cancer drug Nexavar (sorafenib), under section 84.",
+      "section_key": "patent"
+    },
+    {
+      "key": "copy",
+      "prompt": "What is the copyright term for a literary work?",
+      "answer": "The author's lifetime plus 60 years.",
+      "section_key": "table"
+    },
+    {
+      "key": "gi",
+      "prompt": "Which was India's first GI and how long does a GI last?",
+      "answer": "Darjeeling tea (2004-05); 10 years, renewable.",
+      "section_key": "table"
+    },
+    {
+      "key": "ppvfr",
+      "prompt": "What is special about the PPV&FR Act, 2001?",
+      "answer": "It is a sui generis law protecting breeders' and farmers' rights; farmers may save, use and sell seed of protected varieties, unbranded.",
+      "section_key": "others"
+    },
+    {
+      "key": "nodal",
+      "prompt": "Which department is nodal for IPR?",
+      "answer": "DPIIT, under the National IPR Policy 2016; the patent office is headed by the CGPDTM.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Framework",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Intellectual property** is a creation of the mind given legal protection for a limited time in return for disclosure or use. The WTO's **TRIPS Agreement** (1995) sets minimum standards; India amended its laws by 2005. The **National IPR Policy, 2016** ('Creative India; Innovative India') made **DPIIT** the nodal department for all IPRs, including copyright. The **Controller General of Patents, Designs and Trade Marks** (Mumbai) runs the registries; the patent office headquarters is at Kolkata and the GI Registry at Chennai."
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "Rights at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Right",
+            "Law",
+            "Term",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Patent**",
+              "Patents Act, 1970",
+              "20 years from filing",
+              "Needs novelty, inventive step, industrial use"
+            ],
+            [
+              "**Copyright**",
+              "Copyright Act, 1957",
+              "Life + 60 years; 60 years for films, sound recordings, photographs",
+              "Arises automatically; registration optional"
+            ],
+            [
+              "**Trademark**",
+              "Trade Marks Act, 1999",
+              "10 years, renewable without limit",
+              "Includes shape, sound and colour marks"
+            ],
+            [
+              "**Industrial design**",
+              "Designs Act, 2000",
+              "10 years + 5",
+              "Appearance, not function"
+            ],
+            [
+              "**Geographical indication**",
+              "GI Act, 1999 (in force 2003)",
+              "10 years, renewable",
+              "Held by a community of producers; cannot be assigned or licensed out"
+            ],
+            [
+              "**Plant variety**",
+              "PPV&FR Act, 2001",
+              "15 years for crops; 18 for trees and vines",
+              "Authority at New Delhi"
+            ],
+            [
+              "Semiconductor layout-design",
+              "2000 Act",
+              "10 years",
+              "Registry under MeitY"
+            ],
+            [
+              "Trade secret",
+              "No statute",
+              "As long as kept secret",
+              "Protected through contract and equity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "patent",
+      "title": "Patent law points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1970 to 2005",
+              "text": "The 1970 Act allowed only **process patents** for food, drugs and chemicals, which built the generic drug industry. The 2005 amendment restored **product patents** to comply with TRIPS."
+            },
+            {
+              "label": "Section 3",
+              "text": "Lists what is not an invention: discoveries, mathematical methods, business methods, computer programs per se, traditional knowledge, methods of agriculture, plants and animals other than micro-organisms."
+            },
+            {
+              "label": "Section 3(d)",
+              "text": "No patent for a new form of a known substance without significantly **enhanced efficacy**: a bar on **evergreening**. *Novartis* (2013) concerned the cancer drug Glivec."
+            },
+            {
+              "label": "Compulsory licence",
+              "text": "Section 84: after three years, if public needs are unmet, the price is not reasonably affordable, or the invention is not worked in India. Section 92: national emergency. Section 92A: export to countries lacking manufacturing capacity."
+            },
+            {
+              "label": "Opposition",
+              "text": "Both pre-grant and post-grant opposition are available."
+            },
+            {
+              "label": "Bolar exception",
+              "text": "Section 107A lets generic makers prepare for regulatory approval before the patent expires."
+            },
+            {
+              "label": "Appeals",
+              "text": "The Intellectual Property Appellate Board was abolished in 2021; High Courts hear appeals."
+            },
+            {
+              "label": "TRIPS flexibilities",
+              "text": "Affirmed by the **Doha Declaration on TRIPS and Public Health (2001)**. India does not grant data exclusivity or patent-term extension, which are 'TRIPS-plus' demands in trade talks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Farmers, traditional knowledge and biodiversity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**PPV&FR Act**: India chose a *sui generis* system instead of patents for plant varieties and is not a member of UPOV; it recognises the farmer as cultivator, conserver and breeder."
+            },
+            {
+              "text": "**Traditional Knowledge Digital Library** (2001; CSIR and the AYUSH ministry): database used by patent offices to reject claims on known remedies, after the turmeric and neem cases."
+            },
+            {
+              "text": "**Biological Diversity Act, 2002**: prior approval of the National Biodiversity Authority before seeking IPR on Indian biological resources."
+            },
+            {
+              "text": "**GI examples**: Darjeeling tea, Basmati, Kanchipuram silk, Mysore sandal soap, Pochampally ikat; a GI names a place-linked quality or reputation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treaties",
+      "title": "Treaties and WIPO",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Treaty",
+            "Subject",
+            "India"
+          ],
+          "rows": [
+            [
+              "Paris Convention, 1883",
+              "Industrial property: patents, marks, designs",
+              "Member (1998)"
+            ],
+            [
+              "Berne Convention, 1886",
+              "Copyright",
+              "Member"
+            ],
+            [
+              "Patent Cooperation Treaty",
+              "Single international patent application",
+              "Member (1998)"
+            ],
+            [
+              "Madrid Protocol",
+              "International registration of trademarks",
+              "Member (2013)"
+            ],
+            [
+              "Budapest Treaty",
+              "Deposit of micro-organisms",
+              "Member (2001)"
+            ],
+            [
+              "Marrakesh Treaty, 2013",
+              "Accessible-format books for the visually impaired",
+              "First country to ratify (2014)"
+            ],
+            [
+              "WIPO Treaty on IP, Genetic Resources and Associated Traditional Knowledge, 2024",
+              "Disclosure of origin in patent applications",
+              "Signatory"
+            ],
+            [
+              "Lisbon Agreement",
+              "Appellations of origin",
+              "Not a member"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**WIPO** (1967, Geneva) is a UN specialised agency; it publishes the **Global Innovation Index**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gii-2026",
+              "claim": "India in the Global Innovation Index 2026",
+              "value": "Rank 38 of 139, unchanged from 2025; first among lower-middle-income economies",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "WIPO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) In India a patent is granted for 20 years from the date of grant. (2) Copyright protection requires registration. (3) A geographical indication can be licensed to producers outside the region. How many are correct?",
+          "steps": [
+            "Statement 1: the 20 years run from the date of filing. Incorrect.",
+            "Statement 2: copyright exists from creation; registration is only evidence. Incorrect.",
+            "Statement 3: a GI is tied to the place and held collectively; it cannot be assigned or licensed away. Incorrect.",
+            "Count: none."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trademark",
+            "definition": "Sign that identifies the goods of one enterprise; owned privately; can be sold."
+          },
+          "b": {
+            "term": "Geographical indication",
+            "definition": "Sign that identifies goods from a place; held by the producer community; not transferable."
+          },
+          "difference": "Private brand versus collective place-name.",
+          "test": "If any producer in the region who meets the standard may use it, it is a GI.",
+          "common_error": "Saying a single company owns the Darjeeling GI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Patents Act: plants and seeds not patentable; no Intellectual Property Appellate Board now; compulsory licensing exists (asked on these lines in 2019)."
+            },
+            {
+              "angle": "Pair-matching right to term: patent 20 years, design 10+5, GI 10 renewable, copyright life plus 60. Trap: 'trademark 20 years'."
+            },
+            {
+              "angle": "Pair-matching treaty to subject: Berne with copyright, Madrid with trademarks, Budapest with micro-organisms, Marrakesh with the visually impaired."
+            },
+            {
+              "angle": "Statement set on the National IPR Policy: DPIIT nodal; reiterates commitment to the Doha Declaration and TRIPS (asked in 2017)."
+            },
+            {
+              "angle": "Assertion-reason: section 3(d) limits evergreening, because minor modifications without enhanced efficacy are not patentable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

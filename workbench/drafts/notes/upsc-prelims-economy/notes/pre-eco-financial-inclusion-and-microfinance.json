@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-financial-inclusion-and-microfinance",
+  "title": "Financial inclusion and microfinance: schemes and rules",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "9b05314d-2680-45b3-ac5b-c4b69a2a4f28",
+    "microtopic_name": "Financial inclusion and microfinance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Financial Services: PMJDY, PMJJBY, PMSBY, APY and PMMY scheme documents",
+    "RBI, Master Direction: Regulatory Framework for Microfinance Loans, 2022",
+    "Report of the Committee on Financial Inclusion (C. Rangarajan, 2008)",
+    "RBI, Financial Inclusion Index releases"
+  ],
+  "one_line": "Financial inclusion rests on Jan Dhan accounts, low-cost insurance and pension, MUDRA loans and the SHG-bank linkage; RBI defines a microfinance loan as collateral-free credit to a household earning up to ₹3 lakh.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pmjdy",
+      "prompt": "When was PMJDY launched and what does an account carry?",
+      "answer": "28 August 2014: zero-balance account, RuPay card with ₹2 lakh accident cover, overdraft up to ₹10,000.",
+      "section_key": "jan"
+    },
+    {
+      "key": "jjby",
+      "prompt": "What does PMJJBY give?",
+      "answer": "Life cover of ₹2 lakh for ages 18-50 at a premium of ₹436 a year.",
+      "section_key": "jan"
+    },
+    {
+      "key": "sby",
+      "prompt": "What does PMSBY give?",
+      "answer": "Accident cover of ₹2 lakh for ages 18-70 at ₹20 a year.",
+      "section_key": "jan"
+    },
+    {
+      "key": "apy",
+      "prompt": "Who can join the Atal Pension Yojana?",
+      "answer": "Bank account holders aged 18-40 who are not income-tax payers; guaranteed pension of ₹1,000 to ₹5,000 a month after 60.",
+      "section_key": "jan"
+    },
+    {
+      "key": "mudra",
+      "prompt": "What are the MUDRA loan categories?",
+      "answer": "Shishu up to ₹50,000; Kishor up to ₹5 lakh; Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh.",
+      "section_key": "credit"
+    },
+    {
+      "key": "mfi",
+      "prompt": "How does the RBI define a microfinance loan?",
+      "answer": "Collateral-free loan to a household with annual income up to ₹3 lakh; repayments capped at 50% of monthly income.",
+      "section_key": "mfi"
+    },
+    {
+      "key": "fi-index",
+      "prompt": "What are the sub-indices of the RBI's FI-Index?",
+      "answer": "Access (35%), usage (45%) and quality (20%).",
+      "section_key": "measure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Rangarajan Committee (2008)** defined financial inclusion as ensuring access to financial services and timely, adequate credit for vulnerable groups at an affordable cost. Earlier steps were bank nationalisation (1969), the **Lead Bank Scheme** (1969), RRBs (1975), the **SHG-Bank Linkage Programme** (NABARD, 1992), no-frills accounts (2005) and **business correspondents** (2006). The **JAM trinity** (Jan Dhan, Aadhaar, Mobile) is the base for direct benefit transfer."
+        }
+      ]
+    },
+    {
+      "key": "jan",
+      "title": "Accounts, insurance and pension",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Launched",
+            "Key terms"
+          ],
+          "rows": [
+            [
+              "**PM Jan Dhan Yojana**",
+              "28 August 2014",
+              "Basic savings account with no minimum balance; RuPay debit card; accident cover ₹2 lakh (₹1 lakh for accounts opened before 28 August 2018); overdraft up to ₹10,000"
+            ],
+            [
+              "**PM Jeevan Jyoti Bima Yojana**",
+              "9 May 2015",
+              "Life cover ₹2 lakh; age 18-50; ₹436 a year"
+            ],
+            [
+              "**PM Suraksha Bima Yojana**",
+              "9 May 2015",
+              "Accidental death or total disability ₹2 lakh, partial ₹1 lakh; age 18-70; ₹20 a year"
+            ],
+            [
+              "**Atal Pension Yojana**",
+              "9 May 2015",
+              "Age 18-40; pension ₹1,000-5,000 a month at 60; run by PFRDA; income-tax payers barred from joining since 1 October 2022"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjdy-count",
+              "claim": "PMJDY accounts",
+              "value": "Over 57 crore accounts, more than half held by women (2025-26)",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Credit schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "For whom, how much"
+          ],
+          "rows": [
+            [
+              "**PM MUDRA Yojana**",
+              "2015",
+              "Non-farm micro enterprises; collateral-free; Shishu ≤ ₹50,000, Kishor ₹50,000-5 lakh, Tarun ₹5-10 lakh, Tarun Plus up to ₹20 lakh for those who repaid a Tarun loan"
+            ],
+            [
+              "**Stand-Up India**",
+              "2016",
+              "₹10 lakh to ₹1 crore for a greenfield enterprise by an SC, ST or woman borrower, at least one each per bank branch"
+            ],
+            [
+              "**PM SVANidhi**",
+              "2020",
+              "Collateral-free working capital for street vendors in rising tranches; restructured in 2025 with higher first and second tranches"
+            ],
+            [
+              "Kisan Credit Card",
+              "1998",
+              "Short-term farm credit; extended to animal husbandry and fisheries"
+            ],
+            [
+              "PM Vishwakarma",
+              "2023",
+              "Artisans in 18 trades: toolkit, training and loans in two tranches at 5%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Differentiated banks: **small finance banks** and **payments banks** (Nachiket Mor Committee, 2013; guidelines 2014). Payments banks take deposits up to ₹2 lakh and cannot lend."
+            },
+            {
+              "text": "Credit guarantee: CGTMSE for micro and small enterprises; Credit Guarantee Fund for Micro Units for MUDRA loans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mfi",
+      "title": "Microfinance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "RBI framework, 2022"
+          ],
+          "rows": [
+            [
+              "Borrower",
+              "Household with annual income up to **₹3 lakh**"
+            ],
+            [
+              "Collateral",
+              "None"
+            ],
+            [
+              "Repayment cap",
+              "All loan repayments together within **50%** of monthly household income"
+            ],
+            [
+              "Interest",
+              "No ceiling; lender's board-approved pricing policy, with disclosure of all-in cost"
+            ],
+            [
+              "Applies to",
+              "Banks, small finance banks, NBFCs and NBFC-MFIs alike"
+            ],
+            [
+              "NBFC-MFI",
+              "At least 60% of assets must be microfinance loans (75% earlier)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Models: **self-help groups** of 10-20 members linked to banks; **joint liability groups** of 4-10; Grameen-style MFIs (Muhammad Yunus, Bangladesh)."
+            },
+            {
+              "text": "The **Malegam Committee (2011)** followed the Andhra Pradesh crisis of 2010 and created the NBFC-MFI category."
+            },
+            {
+              "text": "DAY-NRLM promotes women's SHGs; NABARD publishes *Status of Microfinance in India*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring inclusion",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**FI-Index** (RBI, first published 2021): 0 to 100, no base year, three sub-indices: **access 35%, usage 45%, quality 20%**; 97 indicators."
+            },
+            {
+              "text": "National Strategy for Financial Inclusion 2019-24, followed by a 2025-30 strategy; National Centre for Financial Education runs literacy drives."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fi-index",
+              "claim": "RBI Financial Inclusion Index",
+              "value": "67.0 for March 2025 (64.2 for March 2024); the March 2026 value is to be confirmed",
+              "as_of": "2025-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Under PMMY, 'Kishor' loans go up to ₹50,000. (2) The Atal Pension Yojana is administered by PFRDA. (3) RBI rules cap the interest rate on microfinance loans at 26%. How many are correct?",
+          "steps": [
+            "Statement 1: ₹50,000 is the Shishu ceiling; Kishor runs to ₹5 lakh. Incorrect.",
+            "Statement 2: APY sits within the National Pension System architecture under PFRDA. Correct.",
+            "Statement 3: the 2022 framework removed the interest cap that earlier applied to NBFC-MFIs. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Self-help group",
+            "definition": "10-20 members who save together first and then borrow as a group from a bank."
+          },
+          "b": {
+            "term": "Joint liability group",
+            "definition": "4-10 borrowers who guarantee one another's individual loans; no savings stage needed."
+          },
+          "difference": "SHGs are savings-led; JLGs are credit-led.",
+          "test": "If thrift and inter-lending come first, it is an SHG.",
+          "common_error": "Treating MFI joint liability groups as SHGs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching scheme to benefit: PMJJBY with life cover, PMSBY with accident cover, APY with pension, PMJDY with overdraft. Trap: swapping the two insurance schemes."
+            },
+            {
+              "angle": "Statement set on premiums and ages: ₹436 and 18-50; ₹20 and 18-70; APY entry 18-40. One number is usually altered."
+            },
+            {
+              "angle": "Statement set on MUDRA: non-farm, collateral-free, four categories. Trap: 'MUDRA lends directly to borrowers'; it refinances lenders."
+            },
+            {
+              "angle": "'Which of the following can lend?' Small finance banks can; payments banks cannot."
+            },
+            {
+              "angle": "Chronological ordering: Lead Bank Scheme (1969), SHG-Bank Linkage (1992), business correspondents (2006), PMJDY (2014), MUDRA (2015)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

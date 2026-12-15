@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-foreign-exchange-rate",
+  "title": "Exchange rate: regimes, NEER and REER, rupee history",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "d6152647-1846-42cf-9c2f-7c75de72ba33",
+    "microtopic_name": "Foreign exchange rate"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Handbook of Statistics on the Indian Economy (exchange rate and NEER/REER series)",
+    "Foreign Exchange Management Act, 1999",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 6",
+    "IMF, Annual Report on Exchange Arrangements and Exchange Restrictions"
+  ],
+  "one_line": "India has had a market-determined, managed-float exchange rate since March 1993; depreciation makes exports cheaper and imports dearer, and REER above 100 signals overvaluation against the base year.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "regime",
+      "prompt": "What exchange rate regime does India follow?",
+      "answer": "A managed float: the rate is market-determined, and the RBI intervenes to curb excessive volatility without a target level.",
+      "section_key": "regimes"
+    },
+    {
+      "key": "deval",
+      "prompt": "Devaluation versus depreciation?",
+      "answer": "Devaluation is an official cut in a fixed rate; depreciation is a market-driven fall under a floating rate.",
+      "section_key": "regimes"
+    },
+    {
+      "key": "years",
+      "prompt": "In which years was the rupee devalued?",
+      "answer": "1949, 1966 and 1991 (two steps, on 1 and 3 July).",
+      "section_key": "history"
+    },
+    {
+      "key": "neer",
+      "prompt": "What is NEER?",
+      "answer": "Nominal effective exchange rate: trade-weighted average of the rupee's bilateral rates against a basket of currencies.",
+      "section_key": "indices"
+    },
+    {
+      "key": "reer",
+      "prompt": "What is REER?",
+      "answer": "NEER adjusted for relative price levels; a value above 100 suggests overvaluation relative to the base year.",
+      "section_key": "indices"
+    },
+    {
+      "key": "trinity",
+      "prompt": "State the impossible trinity.",
+      "answer": "A country cannot have a fixed exchange rate, free capital movement and an independent monetary policy all at once.",
+      "section_key": "terms"
+    },
+    {
+      "key": "sdr",
+      "prompt": "Which currencies are in the SDR basket?",
+      "answer": "US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The price of a currency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **exchange rate** is the price of one currency in terms of another. Demand for foreign exchange comes from imports, foreign travel, repayments and outward investment; supply comes from exports, remittances and capital inflows. The **spot rate** is for immediate delivery, the **forward rate** for a future date. In India inter-bank trading sets the rate; **FBIL** publishes the daily reference rate."
+        }
+      ]
+    },
+    {
+      "key": "regimes",
+      "title": "Regimes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regime",
+            "How the rate is set",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Fixed (pegged)",
+              "Authorities fix the rate and defend it with reserves",
+              "Bretton Woods par values; Gulf currencies pegged to the dollar"
+            ],
+            [
+              "Floating (flexible)",
+              "Demand and supply alone",
+              "US dollar, euro, yen"
+            ],
+            [
+              "**Managed float**",
+              "Market-determined with central bank intervention",
+              "India since March 1993"
+            ],
+            [
+              "Crawling peg",
+              "Peg adjusted in small steps",
+              "Used by several developing countries"
+            ],
+            [
+              "Currency board",
+              "Domestic currency fully backed by a foreign currency",
+              "Hong Kong"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Under a fixed rate",
+              "text": "An official reduction is **devaluation**; an increase is **revaluation**."
+            },
+            {
+              "label": "Under a floating rate",
+              "text": "A fall is **depreciation**; a rise is **appreciation**."
+            },
+            {
+              "label": "Effects of depreciation",
+              "text": "Exports become cheaper abroad and imports dearer at home; imported inflation rises; foreign-currency debt costs more to service; remittance receivers gain."
+            },
+            {
+              "label": "RBI intervention",
+              "text": "Selling dollars supports the rupee and drains rupee liquidity; buying dollars does the reverse and adds to reserves."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imf-class",
+              "claim": "IMF's de facto classification of India's regime",
+              "value": "'Crawl-like arrangement' in the 2025 Article IV report (earlier 'stabilised'); the RBI calls it a managed float",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "inr-level",
+              "claim": "Rupee against the US dollar",
+              "value": "Crossed ₹90 per dollar for the first time in December 2025; check the current FBIL reference rate",
+              "as_of": "2025-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "FBIL; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "The rupee's journey",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1947-71",
+              "Par value system under the IMF; rupee linked to sterling"
+            ],
+            [
+              "1949",
+              "Devaluation along with sterling"
+            ],
+            [
+              "1966",
+              "Devaluation of 36.5% (6 June), from ₹4.76 to ₹7.50 a dollar"
+            ],
+            [
+              "1971",
+              "Bretton Woods system ends; rupee pegged to the dollar, then to sterling"
+            ],
+            [
+              "1975",
+              "Pegged to a basket of currencies"
+            ],
+            [
+              "1991",
+              "Two-step devaluation of about 18% in July"
+            ],
+            [
+              "1992",
+              "LERMS: dual exchange rate (Rangarajan Committee on BoP)"
+            ],
+            [
+              "1993",
+              "Unified market-determined rate (March)"
+            ],
+            [
+              "1994",
+              "Current account convertibility"
+            ],
+            [
+              "2008",
+              "Exchange-traded currency futures begin"
+            ],
+            [
+              "2022",
+              "Special Rupee Vostro Accounts allowed for settling trade in rupees (July)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Effective exchange rates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Meaning",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "**NEER**",
+              "Weighted average of bilateral nominal rates; RBI publishes a 40-currency trade-weighted index, base 2015-16",
+              "A rise means the rupee has appreciated against the basket"
+            ],
+            [
+              "**REER**",
+              "NEER multiplied by the ratio of domestic to foreign prices",
+              "Above 100: overvalued, exports less competitive; below 100: undervalued"
+            ],
+            [
+              "Purchasing power parity",
+              "Rate at which a basket costs the same in two countries",
+              "Used to compare GDP and living standards"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rupee can **depreciate in nominal terms yet appreciate in real terms** if Indian inflation is higher than that of its trading partners."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Impossible trinity",
+              "definition": "Fixed rate, open capital account, independent monetary policy: pick two (Mundell-Fleming)."
+            },
+            {
+              "term": "Hard and soft currency",
+              "definition": "Widely accepted and stable; or not."
+            },
+            {
+              "term": "Hedging",
+              "definition": "Covering exchange-rate risk through forwards, futures, options or swaps."
+            },
+            {
+              "term": "Currency swap",
+              "definition": "Two parties exchange currencies now and reverse later; central banks sign bilateral swap lines."
+            },
+            {
+              "term": "Dutch disease",
+              "definition": "A resource boom strengthens the currency and hurts other exports."
+            },
+            {
+              "term": "SDR",
+              "definition": "IMF reserve asset (1969); basket: dollar, euro, renminbi, yen, pound; weights reviewed every five years."
+            },
+            {
+              "term": "Vostro and Nostro",
+              "definition": "A foreign bank's rupee account with an Indian bank; an Indian bank's foreign-currency account abroad."
+            },
+            {
+              "term": "Non-deliverable forward",
+              "definition": "Offshore rupee derivative settled in dollars."
+            },
+            {
+              "term": "Currency manipulator",
+              "definition": "A label used by the US Treasury, based on trade surplus, current account surplus and one-sided intervention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following effects of a depreciation of the rupee: (1) Indian exports become more competitive. (2) The rupee cost of servicing dollar loans falls. (3) Imported crude becomes costlier in rupees. How many are correct?",
+          "steps": [
+            "Statement 1: foreign buyers pay fewer dollars for the same rupee price. Correct.",
+            "Statement 2: more rupees are needed per dollar of repayment, so the cost rises. Incorrect.",
+            "Statement 3: the dollar price converts into more rupees. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NEER",
+            "definition": "Trade-weighted average of nominal exchange rates."
+          },
+          "b": {
+            "term": "REER",
+            "definition": "NEER adjusted for inflation differences with trading partners."
+          },
+          "difference": "REER corrects for relative prices; NEER does not.",
+          "test": "A question about export competitiveness is about REER.",
+          "common_error": "Reading a rise in REER as a gain in competitiveness; it is a loss."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following would help prevent a slide of the rupee?' Curbing non-essential imports, encouraging exports and masala bonds help; an expansionary monetary policy does not (asked in this form)."
+            },
+            {
+              "angle": "Statement set on REER: rise means appreciation in real terms and loss of competitiveness. Trap: 'an increase in REER improves export competitiveness'."
+            },
+            {
+              "angle": "Chronological ordering: devaluation (1966), basket peg (1975), devaluation (1991), LERMS (1992), market-determined rate (1993)."
+            },
+            {
+              "angle": "Assertion-reason: RBI dollar sales tighten rupee liquidity, because banks pay rupees to the RBI for the dollars."
+            },
+            {
+              "angle": "Statement set on the SDR: five currencies, an IMF reserve asset, not a currency in circulation. Trap: including the Swiss franc or rupee."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

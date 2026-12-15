@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-non-banking-financial-companies",
+  "title": "NBFCs: definition, types and scale-based regulation",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "624b9c56-25d9-492d-af2e-2465d7d48a62",
+    "microtopic_name": "Non-banking financial companies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, Chapter IIIB (sections 45-I, 45-IA)",
+    "RBI, Master Direction: Non-Banking Financial Company (Scale Based Regulation) Directions, 2023",
+    "RBI, FAQs on NBFCs",
+    "Reserve Bank of India, Annual Report 2025-26"
+  ],
+  "one_line": "An NBFC is a company whose principal business is financial; it cannot take demand deposits or issue cheques, and since October 2022 the RBI regulates it in four layers by size and risk.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "test",
+      "prompt": "What is the 50-50 test?",
+      "answer": "Financial assets exceed 50% of total assets and income from them exceeds 50% of gross income: then financial business is the principal business.",
+      "section_key": "what"
+    },
+    {
+      "key": "reg",
+      "prompt": "Under which provision are NBFCs registered?",
+      "answer": "Section 45-IA of the RBI Act, 1934; a certificate of registration and minimum net owned fund are required.",
+      "section_key": "what"
+    },
+    {
+      "key": "bank-diff",
+      "prompt": "Give three differences between an NBFC and a bank.",
+      "answer": "No demand deposits; not part of the payment system, so no cheques; deposits not insured by DICGC.",
+      "section_key": "what"
+    },
+    {
+      "key": "layers",
+      "prompt": "Name the four layers of scale-based regulation.",
+      "answer": "Base, Middle, Upper and Top; the Top layer is meant to stay empty.",
+      "section_key": "sbr"
+    },
+    {
+      "key": "hfc",
+      "prompt": "Who regulates housing finance companies?",
+      "answer": "The RBI since August 2019; the National Housing Bank supervises and refinances them.",
+      "section_key": "who"
+    },
+    {
+      "key": "deposit",
+      "prompt": "For what tenure can deposit-taking NBFCs accept public deposits?",
+      "answer": "12 to 60 months; no deposits repayable on demand.",
+      "section_key": "what"
+    },
+    {
+      "key": "cic",
+      "prompt": "What is a core investment company?",
+      "answer": "An NBFC holding at least 90% of its assets as investment in group companies, of which 60% in equity.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What an NBFC is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **non-banking financial company** is a company registered under the Companies Act whose **principal business** is lending, investment in securities, leasing, hire-purchase or similar financial activity. It must register with the RBI under **section 45-IA** of the RBI Act."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Bank",
+            "NBFC"
+          ],
+          "rows": [
+            [
+              "Demand deposits",
+              "Yes",
+              "No; only some may take term deposits of 12-60 months"
+            ],
+            [
+              "Payment and settlement system",
+              "Member; issues cheques",
+              "Not a member; cannot issue cheques drawn on itself"
+            ],
+            [
+              "Deposit insurance",
+              "DICGC cover of ₹5 lakh",
+              "None"
+            ],
+            [
+              "CRR and SLR",
+              "Both",
+              "No CRR; deposit-takers hold liquid assets"
+            ],
+            [
+              "Licence",
+              "Banking Regulation Act, section 22",
+              "RBI Act, section 45-IA"
+            ],
+            [
+              "Priority sector targets",
+              "Yes",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nof",
+              "claim": "Minimum net owned fund for NBFCs",
+              "value": "₹10 crore by 31 March 2027 for investment and credit companies, MFIs and factors (glide path from ₹2 crore)",
+              "as_of": "2022-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Business"
+          ],
+          "rows": [
+            [
+              "Investment and credit company (ICC)",
+              "Loans and investments; merged form of asset finance, loan and investment companies (2019)"
+            ],
+            [
+              "Infrastructure finance company (IFC)",
+              "At least 75% of assets in infrastructure loans"
+            ],
+            [
+              "Infrastructure debt fund (IDF-NBFC)",
+              "Long-term debt for infrastructure projects"
+            ],
+            [
+              "NBFC-MFI",
+              "Collateral-free microfinance loans to low-income households"
+            ],
+            [
+              "NBFC-Factor",
+              "Buys receivables (Factoring Regulation Act, 2011)"
+            ],
+            [
+              "**Core investment company**",
+              "Holds shares and debt of group companies"
+            ],
+            [
+              "Account aggregator",
+              "Shares a customer's financial data with consent; holds no funds"
+            ],
+            [
+              "Peer-to-peer lending platform",
+              "Online marketplace matching lenders and borrowers"
+            ],
+            [
+              "Housing finance company",
+              "Housing loans form the principal business"
+            ],
+            [
+              "Mortgage guarantee company; NOFHC",
+              "Guarantees home loans; holding company for a new private bank"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who regulates what",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Entity",
+            "Regulator"
+          ],
+          "rows": [
+            [
+              "NBFCs, housing finance companies, account aggregators",
+              "RBI (NHB supervises housing finance)"
+            ],
+            [
+              "Mutual funds, stockbrokers, merchant bankers, venture capital funds",
+              "SEBI"
+            ],
+            [
+              "Insurance companies",
+              "IRDAI"
+            ],
+            [
+              "Pension funds",
+              "PFRDA"
+            ],
+            [
+              "Nidhi companies",
+              "Ministry of Corporate Affairs"
+            ],
+            [
+              "Chit funds",
+              "State Governments (Chit Funds Act, 1982)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These entities do financial business but are exempt from RBI registration because another regulator covers them."
+        }
+      ]
+    },
+    {
+      "key": "sbr",
+      "title": "Scale-based regulation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Who",
+            "Regulation"
+          ],
+          "rows": [
+            [
+              "Base",
+              "Non-deposit NBFCs below ₹1,000 crore of assets; P2P platforms; account aggregators",
+              "Lightest; 90-day NPA norm phased in"
+            ],
+            [
+              "Middle",
+              "All deposit-taking NBFCs; non-deposit NBFCs of ₹1,000 crore and above; housing finance companies; IFCs; core investment companies",
+              "Tighter governance and exposure limits"
+            ],
+            [
+              "Upper",
+              "Those the RBI names by size and a scoring method",
+              "Bank-like: CET1 capital, listing within three years of being named"
+            ],
+            [
+              "Top",
+              "Ideally empty",
+              "For an Upper-layer NBFC posing extreme risk"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Trigger: the **IL&FS** default (2018) and later failures showed how large NBFCs could threaten the system; they are often called **shadow banks**."
+            },
+            {
+              "text": "Large NBFCs can enforce security under **SARFAESI**; customers can approach the **RBI Integrated Ombudsman** (2021)."
+            },
+            {
+              "text": "A **prompt corrective action** framework applies to NBFCs since October 2022."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ul-list",
+              "claim": "NBFCs in the Upper Layer, 2026-27 list",
+              "value": "17 entities named on 6 August 2026 (15 earlier); REC, PFC, IRFC and HUDCO added; Tata Sons retained",
+              "as_of": "2026-08-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) NBFCs can accept demand deposits. (2) Deposits with NBFCs are insured by DICGC. (3) Chit funds are regulated by State Governments. How many are correct?",
+          "steps": [
+            "Statement 1: only term deposits, and only by NBFCs holding a deposit-taking registration. Incorrect.",
+            "Statement 2: DICGC cover is for banks alone. Incorrect.",
+            "Statement 3: under the Chit Funds Act, 1982, States administer them. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Account aggregator",
+            "definition": "NBFC that moves a customer's financial data between institutions with consent."
+          },
+          "b": {
+            "term": "Payment aggregator",
+            "definition": "Entity that collects payments for merchants and settles them; authorised under the payments law."
+          },
+          "difference": "One moves data, the other moves money.",
+          "test": "If funds are handled, it is not an account aggregator.",
+          "common_error": "Saying account aggregators store or lend money."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on NBFC versus bank: demand deposits, cheques, DICGC. Any one statement granting these to NBFCs is false (asked more than once)."
+            },
+            {
+              "angle": "Pair-matching entity to regulator: Nidhi with MCA, chit fund with States, housing finance with RBI, venture capital fund with SEBI."
+            },
+            {
+              "angle": "Statement set on layers: four layers, Top empty, all deposit-takers at least Middle. Trap: 'deposit-taking NBFCs are in the Base layer'."
+            },
+            {
+              "angle": "'Which of the following is not required of NBFCs?' Maintaining CRR."
+            },
+            {
+              "angle": "Assertion-reason: NBFCs are called shadow banks because they intermediate credit outside the regular banking safety net."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-public-sector-banks-and-governance",
+  "title": "Public sector banks: nationalisation, mergers and governance reform",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "3d5f609a-e595-44bf-9c51-1ee9272153b6",
+    "microtopic_name": "Public sector banks and governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Companies (Acquisition and Transfer of Undertakings) Acts, 1970 and 1980",
+    "State Bank of India Act, 1955",
+    "Report of the Committee to Review Governance of Boards of Banks in India (P.J. Nayak, 2014)",
+    "Banking Laws (Amendment) Act, 2025"
+  ],
+  "one_line": "Fourteen banks were nationalised on 19 July 1969 and six more in 1980; mergers between 2017 and 2020 left twelve public sector banks in which the Government must hold at least 51%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "y1969",
+      "prompt": "What happened on 19 July 1969?",
+      "answer": "Fourteen commercial banks with deposits of ₹50 crore or more were nationalised.",
+      "section_key": "history"
+    },
+    {
+      "key": "y1980",
+      "prompt": "What was the 1980 nationalisation?",
+      "answer": "Six banks with deposits above ₹200 crore, on 15 April 1980.",
+      "section_key": "history"
+    },
+    {
+      "key": "sbi",
+      "prompt": "How was SBI formed?",
+      "answer": "By nationalising the Imperial Bank of India on 1 July 1955 under the SBI Act, on the Gorwala Committee's advice.",
+      "section_key": "history"
+    },
+    {
+      "key": "count",
+      "prompt": "How many public sector banks remain after the 2020 mergers?",
+      "answer": "Twelve.",
+      "section_key": "mergers"
+    },
+    {
+      "key": "fsib",
+      "prompt": "What does the Financial Services Institutions Bureau do?",
+      "answer": "Recommends whole-time directors and chairpersons for public sector banks, insurers and financial institutions; replaced the Banks Board Bureau on 1 July 2022.",
+      "section_key": "governance"
+    },
+    {
+      "key": "nayak",
+      "prompt": "What did the P.J. Nayak Committee propose?",
+      "answer": "Move the Government's bank shares to a Bank Investment Company and cut its holding below 50%.",
+      "section_key": "governance"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What is the foreign investment limit in public sector banks?",
+      "answer": "20%, under the government route; private banks allow 74%.",
+      "section_key": "governance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the State owns banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 1969 credit went mainly to large industry and trade. '**Social control**' of banks (1967) and then **nationalisation** aimed to take banking to villages, farms and small firms. Public sector banks (PSBs) are 'corresponding new banks' under the **1970 and 1980 Acquisition Acts**; SBI has its own Act. The Central Government must hold at least **51%** of paid-up capital in each."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Milestones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1921",
+              "Three Presidency Banks merge into the Imperial Bank of India"
+            ],
+            [
+              "1949",
+              "RBI nationalised; Banking Regulation Act passed"
+            ],
+            [
+              "1955",
+              "Imperial Bank becomes **State Bank of India** (1 July), after the A.D. Gorwala Committee on rural credit"
+            ],
+            [
+              "1959",
+              "SBI (Subsidiary Banks) Act: seven State-associated banks become SBI subsidiaries"
+            ],
+            [
+              "1969",
+              "**14 banks** nationalised (19 July); deposits of ₹50 crore or more"
+            ],
+            [
+              "1975",
+              "Regional rural banks created"
+            ],
+            [
+              "1980",
+              "**6 banks** nationalised (15 April); deposits above ₹200 crore"
+            ],
+            [
+              "1991, 1998",
+              "Narasimham Committees I and II: prudential norms, lower CRR and SLR, entry of private banks, consolidation"
+            ],
+            [
+              "1993",
+              "New Bank of India merged with Punjab National Bank: the only merger between nationalised banks until 2019"
+            ],
+            [
+              "2019",
+              "IDBI Bank reclassified as a private sector bank after LIC took 51%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mergers",
+      "title": "Consolidation, 2017-2020",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Merger",
+            "Anchor bank"
+          ],
+          "rows": [
+            [
+              "1 April 2017",
+              "Five associate banks and Bharatiya Mahila Bank",
+              "State Bank of India"
+            ],
+            [
+              "1 April 2019",
+              "Vijaya Bank and Dena Bank",
+              "Bank of Baroda"
+            ],
+            [
+              "1 April 2020",
+              "Oriental Bank of Commerce and United Bank of India",
+              "Punjab National Bank"
+            ],
+            [
+              "1 April 2020",
+              "Syndicate Bank",
+              "Canara Bank"
+            ],
+            [
+              "1 April 2020",
+              "Andhra Bank and Corporation Bank",
+              "Union Bank of India"
+            ],
+            [
+              "1 April 2020",
+              "Allahabad Bank",
+              "Indian Bank"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Twenty-seven PSBs in 2017 became **twelve**: SBI, PNB, Bank of Baroda, Canara Bank, Union Bank of India, Bank of India, Indian Bank, Central Bank of India, Indian Overseas Bank, UCO Bank, Bank of Maharashtra and Punjab and Sind Bank."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "psb-count",
+              "claim": "Number of public sector banks",
+              "value": "12; the Finance Minister told Parliament in February 2026 that there was no roadmap for further mergers",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance, Department of Financial Services"
+            },
+            {
+              "key": "psb-fdi",
+              "claim": "Foreign investment cap in public sector banks",
+              "value": "20% (government route); proposals to raise it have been reported but not notified",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT; Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Governance reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Reform",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "P.J. Nayak Committee",
+              "2014",
+              "Bank Investment Company; Banks Board Bureau; fixed tenures; reduce Government stake below 50%"
+            ],
+            [
+              "Split of Chairman and Managing Director posts",
+              "2015",
+              "Non-executive Chairman; separate MD and CEO"
+            ],
+            [
+              "**Indradhanush**",
+              "2015",
+              "Seven points: Appointments, Bank Board Bureau, Capitalisation, De-stressing, Empowerment, Framework of accountability, Governance reforms"
+            ],
+            [
+              "Banks Board Bureau",
+              "2016",
+              "Recommended top appointments; first chair Vinod Rai"
+            ],
+            [
+              "Recapitalisation bonds",
+              "2017",
+              "₹2.11 lakh crore package announced; Government issued bonds to PSBs and reinvested as equity"
+            ],
+            [
+              "EASE reforms",
+              "2018",
+              "Enhanced Access and Service Excellence: yearly reform index run through the Indian Banks' Association"
+            ],
+            [
+              "**Financial Services Institutions Bureau**",
+              "2022",
+              "Replaced the Bureau; also covers public sector insurers and financial institutions"
+            ],
+            [
+              "Banking Laws (Amendment) Act",
+              "2025",
+              "Up to four nominees per account; 'substantial interest' limit raised from ₹5 lakh to ₹2 crore; reporting on the 15th and last day of the month; PSBs may fix auditors' pay"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "PSB boards include Government and RBI nominee directors; the Appointments Committee of the Cabinet approves whole-time directors."
+            },
+            {
+              "text": "A shareholder other than the Government cannot exercise more than **10%** of total voting rights in a nationalised bank."
+            },
+            {
+              "text": "PSBs are audited by statutory auditors approved by the RBI; the CAG does not audit them directly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The 1969 nationalisation covered banks with deposits of ₹200 crore or more. (2) The Financial Services Institutions Bureau replaced the Banks Board Bureau. (3) State Bank of India was created by the 1970 Acquisition Act. How many are correct?",
+          "steps": [
+            "Statement 1: ₹50 crore in 1969; ₹200 crore was the 1980 threshold. Incorrect.",
+            "Statement 2: from 1 July 2022, with a wider remit. Correct.",
+            "Statement 3: SBI has its own statute, the SBI Act, 1955. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nationalised bank",
+            "definition": "One of the banks taken over under the 1970 or 1980 Acquisition Acts."
+          },
+          "b": {
+            "term": "Public sector bank",
+            "definition": "Any bank with majority Government ownership: the nationalised banks plus State Bank of India."
+          },
+          "difference": "SBI is a public sector bank but not a 'nationalised bank' under the Acquisition Acts.",
+          "test": "Check the governing statute: SBI Act, 1955 for SBI.",
+          "common_error": "Counting regional rural banks among the twelve public sector banks."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering: SBI (1955), first nationalisation (1969), RRBs (1975), second nationalisation (1980), Narasimham I (1991)."
+            },
+            {
+              "angle": "Pair-matching merged bank to anchor: Syndicate with Canara, Allahabad with Indian Bank, Andhra and Corporation with Union Bank, OBC and United with PNB."
+            },
+            {
+              "angle": "Statement set on thresholds: 14 banks and ₹50 crore (1969); 6 banks and ₹200 crore (1980). The numbers are usually swapped."
+            },
+            {
+              "angle": "Pair-matching committee to subject: Nayak with bank boards, Narasimham with banking sector reform, Gorwala with rural credit."
+            },
+            {
+              "angle": "Assertion-reason: the Government must keep 51% in nationalised banks because the Acquisition Acts say so; lowering it needs an amendment by Parliament."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

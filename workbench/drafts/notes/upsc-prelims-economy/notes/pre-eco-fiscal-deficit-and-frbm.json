@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-fiscal-deficit-and-frbm",
+  "title": "Deficit measures and the FRBM Act",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "9f62ad97-ead4-45d1-9fd3-5da8f919ba63",
+    "microtopic_name": "Fiscal deficit and FRBM"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fiscal Responsibility and Budget Management Act, 2003 (amended 2012, 2018)",
+    "FRBM Review Committee Report (N.K. Singh, 2017)",
+    "Union Budget 2026-27 documents (Budget at a Glance; Medium-term Fiscal Policy Statement)",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 5"
+  ],
+  "one_line": "Fiscal deficit is total expenditure minus non-debt receipts, which equals the year's borrowing; subtract interest payments to get the primary deficit. The FRBM Act, 2003 sets the limits.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fd",
+      "prompt": "Define fiscal deficit.",
+      "answer": "Total expenditure minus (revenue receipts + non-debt capital receipts); it equals the Government's borrowing requirement.",
+      "section_key": "measures"
+    },
+    {
+      "key": "pd",
+      "prompt": "Define primary deficit.",
+      "answer": "Fiscal deficit minus interest payments; it shows borrowing for purposes other than servicing old debt.",
+      "section_key": "measures"
+    },
+    {
+      "key": "rd",
+      "prompt": "Define revenue deficit.",
+      "answer": "Revenue expenditure minus revenue receipts; borrowing used for consumption.",
+      "section_key": "measures"
+    },
+    {
+      "key": "erd",
+      "prompt": "What is effective revenue deficit?",
+      "answer": "Revenue deficit minus grants given for creation of capital assets; introduced in 2011-12.",
+      "section_key": "measures"
+    },
+    {
+      "key": "frbm-target",
+      "prompt": "What targets did the 2018 FRBM amendment set?",
+      "answer": "Fiscal deficit of 3% of GDP; general government debt 60% of GDP, with the Centre at 40%.",
+      "section_key": "frbm"
+    },
+    {
+      "key": "escape",
+      "prompt": "How much deviation does the escape clause allow?",
+      "answer": "Up to 0.5 percentage point of GDP from the fiscal deficit target in a year, on listed grounds.",
+      "section_key": "frbm"
+    },
+    {
+      "key": "rbi-primary",
+      "prompt": "Can the RBI buy government securities in the primary market?",
+      "answer": "Not since 1 April 2006, except when the escape clause conditions apply.",
+      "section_key": "frbm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why deficits are measured",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A government that spends more than it earns must borrow. Different deficit measures show how much is borrowed and for what. **Fiscal policy** uses taxes, spending and borrowing to steer demand: expansionary in a slowdown, contractionary when inflation is high. **Fiscal consolidation** means lowering deficits and debt over time."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "The deficit family",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Formula",
+            "Tells you"
+          ],
+          "rows": [
+            [
+              "**Revenue deficit**",
+              "Revenue expenditure − revenue receipts",
+              "Dissaving: borrowing to meet current expenses"
+            ],
+            [
+              "**Effective revenue deficit**",
+              "Revenue deficit − grants for creation of capital assets",
+              "Revenue deficit net of asset-creating grants to States and bodies"
+            ],
+            [
+              "**Fiscal deficit**",
+              "Total expenditure − revenue receipts − non-debt capital receipts",
+              "Total borrowing need of the year"
+            ],
+            [
+              "**Primary deficit**",
+              "Fiscal deficit − interest payments",
+              "Current fiscal stance, leaving out the legacy of past debt"
+            ],
+            [
+              "Monetised deficit",
+              "Net increase in RBI credit to the Government",
+              "Part of the deficit financed by money creation"
+            ],
+            [
+              "Budget deficit",
+              "Total expenditure − total receipts",
+              "Dropped in 1997 with the end of ad hoc Treasury bills"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Non-debt capital receipts** = recovery of loans + disinvestment and other receipts that create no liability."
+            },
+            {
+              "text": "A **zero primary deficit** means the Government borrows only to pay interest."
+            },
+            {
+              "text": "Financing: market loans (dated securities), Treasury bills, small savings (NSSF), provident funds, external loans, cash balances."
+            },
+            {
+              "text": "**Twin deficit**: fiscal deficit together with a current account deficit. **Crowding out**: public borrowing raising interest rates for private borrowers."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "deficits-fy27",
+              "claim": "Budget estimates 2026-27 (% of GDP)",
+              "value": "Fiscal deficit 4.3; revenue deficit 1.5; primary deficit 0.7; Central Government debt 55.6",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "fd-fy26",
+              "claim": "Fiscal deficit 2025-26",
+              "value": "4.4% of GDP in the Revised Estimates; check the provisional accounts",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frbm",
+      "title": "The FRBM Act",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "2000",
+              "E.A.S. Sarma Committee recommends a fiscal responsibility law"
+            ],
+            [
+              "2003",
+              "Act passed; in force **5 July 2004**. Targets: eliminate revenue deficit and bring fiscal deficit to 3% of GDP by 2008-09"
+            ],
+            [
+              "2006",
+              "From 1 April the RBI stops subscribing to primary issues of government securities"
+            ],
+            [
+              "2008-09",
+              "Targets suspended during the global financial crisis"
+            ],
+            [
+              "2012",
+              "Amendment adds **effective revenue deficit** and a Medium-term Expenditure Framework statement"
+            ],
+            [
+              "2017",
+              "**N.K. Singh Committee**: debt as the main anchor, a fiscal council, an escape clause"
+            ],
+            [
+              "2018",
+              "Amendment: fiscal deficit 3% by 2020-21; Centre's debt 40% and general government debt 60% of GDP by 2024-25; revenue deficit targets dropped"
+            ],
+            [
+              "2021",
+              "Budget sets a glide path to below 4.5% by 2025-26 after the pandemic spike (9.2% in 2020-21)"
+            ],
+            [
+              "2026-27 on",
+              "Debt-to-GDP becomes the operating anchor: Centre's debt to about 50% (± 1) by March 2031"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Escape clause (section 4(2))",
+              "text": "Deviation up to **0.5% of GDP** for national security, war, national calamity, collapse of agriculture, structural reforms with unanticipated fiscal effects, or a fall in real growth of at least 3 points below the average of the previous four quarters."
+            },
+            {
+              "label": "Buoyancy clause",
+              "text": "Deficit must be cut by at least 0.25% of GDP if growth exceeds its recent average by 3 points."
+            },
+            {
+              "label": "Statements laid with the Budget",
+              "text": "Macro-economic Framework Statement; Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement."
+            },
+            {
+              "label": "States",
+              "text": "Each State has its own fiscal responsibility law; the Centre regulates State borrowing through Article 293(3), normally 3% of GSDP."
+            },
+            {
+              "label": "Fiscal council",
+              "text": "Recommended by the N.K. Singh Committee and Finance Commissions; not set up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A government has revenue receipts 30, revenue expenditure 39, capital expenditure 11, recovery of loans 1, disinvestment 1, interest payments 12 and grants for capital assets 3 (all ₹ lakh crore). Find the revenue, effective revenue, fiscal and primary deficits. Then judge: 'the primary deficit can exceed the fiscal deficit'.",
+          "steps": [
+            "Revenue deficit = 39 − 30 = 9.",
+            "Effective revenue deficit = 9 − 3 = 6.",
+            "Fiscal deficit = (39 + 11) − 30 − (1 + 1) = 18.",
+            "Primary deficit = 18 − 12 = 6.",
+            "Since interest payments are never negative, primary deficit cannot exceed fiscal deficit; the statement is wrong."
+          ],
+          "answer": "Revenue deficit 9, effective revenue deficit 6, fiscal deficit 18, primary deficit 6; the statement is incorrect."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal deficit",
+            "definition": "Total borrowing of the year, including borrowing to pay interest."
+          },
+          "b": {
+            "term": "Primary deficit",
+            "definition": "Borrowing excluding interest payments on past debt."
+          },
+          "difference": "Interest payments are inside the fiscal deficit and outside the primary deficit.",
+          "test": "If the item speaks of 'current year's fiscal effort', it means primary deficit.",
+          "common_error": "Subtracting interest receipts instead of interest payments."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on definitions: 'fiscal deficit = total expenditure − total receipts' is false, because borrowings are receipts too. The phrase to look for is 'non-debt'."
+            },
+            {
+              "angle": "'Which of the following reduces the fiscal deficit?' Higher disinvestment receipts do; higher borrowing does not; rationalising subsidies does."
+            },
+            {
+              "angle": "Assertion-reason: a high revenue deficit is worse than a high fiscal deficit of the same size, because it means borrowing for consumption."
+            },
+            {
+              "angle": "Chronological ordering: FRBM Act (2003), RBI exits primary market (2006), effective revenue deficit (2012), N.K. Singh Committee (2017), debt anchor amendment (2018)."
+            },
+            {
+              "angle": "Statement set on FRBM: escape clause 0.5%, debt targets 40% and 60%. Trap: 'the Act requires a zero fiscal deficit'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-health-system-and-public-health-programmes",
+  "title": "Health system: tiers, National Health Policy 2017, missions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "07148e1a-a353-4179-9d0e-aafa3359fb1c",
+    "microtopic_name": "Health system and public health programmes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Policy, 2017",
+    "National Health Mission framework; Indian Public Health Standards",
+    "National Health Authority: Ayushman Bharat PM-JAY and Ayushman Bharat Digital Mission guidelines",
+    "National Health Accounts Estimates for India; National Family Health Survey"
+  ],
+  "one_line": "Public health is a State subject delivered through sub-centres, primary and community health centres; Ayushman Bharat adds health and wellness centres and PM-JAY cover of ₹5 lakh a family a year.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tiers",
+      "prompt": "What population does each rural health facility serve?",
+      "answer": "Sub-centre 5,000 (3,000 in hilly and tribal areas); PHC 30,000 (20,000); CHC 1,20,000 (80,000).",
+      "section_key": "tiers"
+    },
+    {
+      "key": "nhp",
+      "prompt": "What spending target did the National Health Policy 2017 set?",
+      "answer": "Government health expenditure of 2.5% of GDP by 2025.",
+      "section_key": "policy"
+    },
+    {
+      "key": "pmjay",
+      "prompt": "What does PM-JAY provide?",
+      "answer": "Cashless hospital cover of ₹5 lakh a family a year for secondary and tertiary care; launched 23 September 2018 at Ranchi.",
+      "section_key": "ayushman"
+    },
+    {
+      "key": "asha",
+      "prompt": "Who is an ASHA?",
+      "answer": "Accredited Social Health Activist: a woman community health volunteer, one per 1,000 population, created under the NRHM in 2005.",
+      "section_key": "missions"
+    },
+    {
+      "key": "abha",
+      "prompt": "What is ABHA?",
+      "answer": "A 14-digit Ayushman Bharat Health Account number under the Ayushman Bharat Digital Mission (2021).",
+      "section_key": "ayushman"
+    },
+    {
+      "key": "polio",
+      "prompt": "When was India certified polio-free?",
+      "answer": "27 March 2014, three years after the last case on 13 January 2011.",
+      "section_key": "disease"
+    },
+    {
+      "key": "nmc",
+      "prompt": "Which body replaced the Medical Council of India?",
+      "answer": "The National Medical Commission, under the NMC Act, 2019.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Constitution and structure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Public health and sanitation; hospitals and dispensaries** are in the **State List** (entry 6); medical education and drugs are Concurrent. **Article 47** directs the State to raise nutrition levels and improve public health, and courts read a right to health into **Article 21**. The **Bhore Committee (1946)** designed the three-tier, primary-care-led system. The Centre funds national programmes, chiefly through the **National Health Mission**."
+        }
+      ]
+    },
+    {
+      "key": "tiers",
+      "title": "The rural delivery pyramid",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Facility",
+            "Population norm (plain / hilly, tribal)",
+            "Staffing or service"
+          ],
+          "rows": [
+            [
+              "**Sub-centre**",
+              "5,000 / 3,000",
+              "Auxiliary nurse-midwife; first contact point"
+            ],
+            [
+              "**Primary health centre**",
+              "30,000 / 20,000",
+              "Medical officer; referral unit for about six sub-centres"
+            ],
+            [
+              "**Community health centre**",
+              "1,20,000 / 80,000",
+              "30 beds; surgeon, physician, gynaecologist, paediatrician"
+            ],
+            [
+              "Sub-district and district hospital",
+              "—",
+              "Secondary care"
+            ],
+            [
+              "Medical colleges; AIIMS",
+              "—",
+              "Tertiary care"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sub-centres and PHCs upgraded to give comprehensive primary care are **Ayushman Arogya Mandirs** (health and wellness centres, renamed in 2023)."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy and regulators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Milestone"
+          ],
+          "rows": [
+            [
+              "1946; 1962",
+              "Bhore Committee; Mudaliar Committee"
+            ],
+            [
+              "1978",
+              "Alma-Ata Declaration: 'Health for All' through primary care"
+            ],
+            [
+              "1983; 2002",
+              "First and second National Health Policies"
+            ],
+            [
+              "**2017**",
+              "National Health Policy: 2.5% of GDP by 2025; two-thirds of resources to primary care; life expectancy 70 by 2025; universal health coverage"
+            ],
+            [
+              "2019",
+              "National Medical Commission Act"
+            ],
+            [
+              "2021",
+              "National Commission for Allied and Healthcare Professions Act"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**CDSCO** (Drugs Controller General) approves drugs; **NPPA** fixes prices of scheduled medicines under the Drugs (Prices Control) Order, 2013; **Jan Aushadhi Kendras** sell generics."
+            },
+            {
+              "text": "**ICMR** leads medical research; the **NCDC** handles disease surveillance."
+            },
+            {
+              "text": "Laws: Epidemic Diseases Act, 1897; Clinical Establishments Act, 2010; Mental Healthcare Act, 2017, which decriminalised attempted suicide."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "oope",
+              "claim": "Out-of-pocket share of total health expenditure",
+              "value": "43.4% in 2022-23 (39.4% in 2021-22; 64.2% in 2013-14); check the NHA 2022-23 report",
+              "as_of": "2026-05-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Health Systems Resource Centre; Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "ghe-gdp",
+              "claim": "Government health expenditure",
+              "value": "1.84% of GDP in 2021-22 (National Health Accounts); check 2022-23",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "missions",
+      "title": "National Health Mission and maternal-child programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Universal Immunisation Programme",
+              "1985",
+              "Free vaccines against 12 diseases"
+            ],
+            [
+              "**NRHM**; NUHM",
+              "2005; 2013",
+              "Together the National Health Mission; ASHAs; untied funds; Rogi Kalyan Samitis"
+            ],
+            [
+              "**Janani Suraksha Yojana**",
+              "2005",
+              "Cash incentive for institutional delivery"
+            ],
+            [
+              "Janani Shishu Suraksha Karyakram",
+              "2011",
+              "Free delivery, drugs, diagnostics and transport"
+            ],
+            [
+              "Rashtriya Bal Swasthya Karyakram",
+              "2013",
+              "Child health screening for the '4 Ds'"
+            ],
+            [
+              "**Mission Indradhanush**",
+              "December 2014",
+              "Full immunisation of left-out children and pregnant women; later 'Intensified' rounds"
+            ],
+            [
+              "PM Surakshit Matritva Abhiyan",
+              "2016",
+              "Free antenatal check-up on the 9th of every month"
+            ],
+            [
+              "LaQshya; SUMAN",
+              "2017; 2019",
+              "Labour-room quality; assured, respectful maternity care"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ayushman",
+      "title": "Ayushman Bharat",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pillar",
+            "Year",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Health and wellness centres",
+              "2018",
+              "Comprehensive primary care, including non-communicable diseases"
+            ],
+            [
+              "**PM-JAY**",
+              "2018",
+              "₹5 lakh a family a year; no cap on family size; beneficiaries first drawn from SECC 2011; National Health Authority implements; portable across States"
+            ],
+            [
+              "**Ayushman Bharat Digital Mission**",
+              "27 September 2021",
+              "ABHA number; registries of facilities and professionals; consent-based health records"
+            ],
+            [
+              "PM-ABHIM",
+              "2021",
+              "Infrastructure: critical-care blocks, labs, surveillance"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjay-70",
+              "claim": "PM-JAY cover for senior citizens",
+              "value": "All citizens aged 70 and above covered, regardless of income, from 29 October 2024 (Ayushman Vay Vandana card)",
+              "as_of": "2024-10-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "National Health Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disease",
+      "title": "Disease control milestones and targets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Status or target"
+          ],
+          "rows": [
+            [
+              "Smallpox; guinea worm",
+              "Eradicated 1977 (India); certified free 2000"
+            ],
+            [
+              "**Polio**",
+              "Certified free 27 March 2014"
+            ],
+            [
+              "Maternal and neonatal tetanus; yaws",
+              "Eliminated 2015; 2016"
+            ],
+            [
+              "Trachoma",
+              "WHO validated elimination as a public health problem, October 2024"
+            ],
+            [
+              "**Tuberculosis**",
+              "National target: end TB by 2025, five years ahead of the SDG date; Ni-kshay portal and nutrition support"
+            ],
+            [
+              "Malaria",
+              "Zero indigenous cases by 2027; elimination by 2030"
+            ],
+            [
+              "Lymphatic filariasis; kala-azar; leprosy",
+              "National elimination drives with targets around 2027-30"
+            ],
+            [
+              "Sickle cell anaemia",
+              "Elimination mission (2023) with a 2047 goal"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nfhs6",
+              "claim": "NFHS-6 (2023-24) headline",
+              "value": "Institutional deliveries 90.6%; fact sheets released 29 May 2026",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare; IIPS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A primary health centre in a plain area serves about 30,000 people. (2) PM-JAY covers out-patient consultations at private clinics. (3) ASHAs were introduced under the National Rural Health Mission. How many are correct?",
+          "steps": [
+            "Statement 1: 30,000 in plains, 20,000 in hilly and tribal areas. Correct.",
+            "Statement 2: PM-JAY pays for hospitalisation (secondary and tertiary care); primary care is through health and wellness centres. Incorrect.",
+            "Statement 3: 2005. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Janani Suraksha Yojana",
+            "definition": "Conditional cash transfer to the mother for delivering in a health facility."
+          },
+          "b": {
+            "term": "Janani Shishu Suraksha Karyakram",
+            "definition": "Entitlement to free services: delivery, medicines, tests, diet, transport."
+          },
+          "difference": "Cash incentive versus zero-expense services.",
+          "test": "If money is paid to the mother, it is JSY.",
+          "common_error": "Treating JSSK as a cash scheme."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on population norms: 5,000; 30,000; 1,20,000. Trap: swapping PHC and CHC norms."
+            },
+            {
+              "angle": "Statement set on ASHA: community volunteer, accompanies women for delivery, provides basic care; not a salaried government employee (asked on these lines)."
+            },
+            {
+              "angle": "Pair-matching scheme to benefit: Mission Indradhanush with immunisation, JSY with institutional delivery, RBSK with child screening, PM-JAY with hospital cover."
+            },
+            {
+              "angle": "Statement set on NHP 2017: 2.5% of GDP; primary care first. Trap: '6% of GDP'; that is the education target."
+            },
+            {
+              "angle": "Chronological ordering: Bhore Committee (1946), Alma-Ata (1978), NRHM (2005), polio-free (2014), Ayushman Bharat (2018), ABDM (2021)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
