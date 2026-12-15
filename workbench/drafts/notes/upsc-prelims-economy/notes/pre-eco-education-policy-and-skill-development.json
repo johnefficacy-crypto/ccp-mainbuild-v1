@@ -1,0 +1,410 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-education-policy-and-skill-development",
+  "title": "Education policy and skilling: Article 21A, RTE, NEP 2020, skill bodies",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "228a5283-7058-45d7-8b3f-3eeea5d927fc",
+    "microtopic_name": "Education policy and skill development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 21A, 45, 51A(k); Seventh Schedule, List III entry 25",
+    "Right of Children to Free and Compulsory Education Act, 2009",
+    "National Education Policy 2020, Ministry of Education",
+    "National Policy for Skill Development and Entrepreneurship, 2015"
+  ],
+  "one_line": "Article 21A guarantees free and compulsory education for ages 6 to 14, given effect by the RTE Act, 2009; the National Education Policy 2020 replaces 10+2 with a 5+3+3+4 structure.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "a21a",
+      "prompt": "Which amendment inserted Article 21A?",
+      "answer": "The 86th Amendment, 2002; it also recast Article 45 and added the duty in Article 51A(k).",
+      "section_key": "law"
+    },
+    {
+      "key": "rte25",
+      "prompt": "What does section 12(1)(c) of the RTE Act require?",
+      "answer": "Private unaided schools must admit at least 25% children from weaker and disadvantaged groups at entry level, reimbursed by the State.",
+      "section_key": "law"
+    },
+    {
+      "key": "list",
+      "prompt": "In which List is education?",
+      "answer": "The Concurrent List, moved from the State List by the 42nd Amendment, 1976.",
+      "section_key": "law"
+    },
+    {
+      "key": "nep-struct",
+      "prompt": "What is NEP 2020's school structure?",
+      "answer": "5+3+3+4: foundational (ages 3-8), preparatory (8-11), middle (11-14) and secondary (14-18).",
+      "section_key": "nep"
+    },
+    {
+      "key": "ger",
+      "prompt": "What enrolment targets does NEP 2020 set?",
+      "answer": "100% gross enrolment ratio from pre-school to secondary by 2030; 50% in higher education by 2035.",
+      "section_key": "nep"
+    },
+    {
+      "key": "kothari",
+      "prompt": "Which commission first recommended spending 6% of GDP on education?",
+      "answer": "The Kothari Commission (1964-66).",
+      "section_key": "history"
+    },
+    {
+      "key": "ncvet",
+      "prompt": "Who regulates vocational education and training?",
+      "answer": "The National Council for Vocational Education and Training (NCVET), notified in 2018.",
+      "section_key": "skill"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Commissions and policies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Body or policy",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "1835; 1854",
+              "Macaulay's Minute; Wood's Despatch",
+              "English education; 'Magna Carta' of Indian education"
+            ],
+            [
+              "1882",
+              "Hunter Commission",
+              "Primary education"
+            ],
+            [
+              "1948-49",
+              "University Education Commission (S. Radhakrishnan)",
+              "Led to the UGC (Act of 1956)"
+            ],
+            [
+              "1952-53",
+              "Secondary Education Commission (A.L. Mudaliar)",
+              "Diversified secondary courses"
+            ],
+            [
+              "**1964-66**",
+              "Education Commission (D.S. Kothari)",
+              "6% of GDP; common school system; 10+2+3"
+            ],
+            [
+              "1968",
+              "First National Policy on Education",
+              "Three-language formula"
+            ],
+            [
+              "1986; 1992",
+              "Second National Policy; Programme of Action",
+              "Operation Blackboard; Navodaya Vidyalayas"
+            ],
+            [
+              "**2020**",
+              "National Education Policy (K. Kasturirangan Committee)",
+              "Approved 29 July 2020; ministry renamed Ministry of Education"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitution and the RTE Act",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 21A",
+              "text": "Free and compulsory education for all children of **6 to 14 years**, as the State may by law determine."
+            },
+            {
+              "label": "Article 45",
+              "text": "Directive: early childhood care and education for children **below six**."
+            },
+            {
+              "label": "Article 51A(k)",
+              "text": "Fundamental duty of a parent or guardian to provide opportunities for education to a child of 6 to 14."
+            },
+            {
+              "label": "Articles 29, 30",
+              "text": "Rights of minorities to conserve language and culture and to run educational institutions."
+            },
+            {
+              "label": "Earlier case law",
+              "text": "*Unni Krishnan* (1993) had read the right into Article 21."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "RTE Act, 2009 (in force 1 April 2010)",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Neighbourhood school",
+              "Every child of 6-14 has a right to admission in a school near home"
+            ],
+            [
+              "**25% seats**",
+              "In private unaided schools, for weaker and disadvantaged children"
+            ],
+            [
+              "Norms",
+              "Pupil-teacher ratio 30:1 (primary), 35:1 (upper primary); infrastructure and working-day norms"
+            ],
+            [
+              "Prohibitions",
+              "No capitation fee, screening test, corporal punishment or expulsion"
+            ],
+            [
+              "Detention",
+              "The 2019 amendment lets States hold back children in Classes 5 and 8 after a re-examination"
+            ],
+            [
+              "School Management Committee",
+              "Three-fourths parents; half of the members women"
+            ],
+            [
+              "Exempt",
+              "Minority institutions (*Pramati*, 2014), madrasas and Vedic pathshalas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nep",
+      "title": "National Education Policy 2020",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "**5+3+3+4**, bringing ages 3-6 into formal schooling"
+            ],
+            [
+              "Language",
+              "Home language or mother tongue as medium of instruction, wherever possible, at least till Grade 5"
+            ],
+            [
+              "Foundational learning",
+              "**NIPUN Bharat** mission for literacy and numeracy by Grade 3"
+            ],
+            [
+              "Assessment",
+              "Board exams made lower-stakes; **PARAKH** as national assessment centre"
+            ],
+            [
+              "Vocational exposure",
+              "From Grade 6, with internships"
+            ],
+            [
+              "Higher education",
+              "Four-year multidisciplinary degree with multiple entry and exit; **Academic Bank of Credits**; M.Phil. discontinued"
+            ],
+            [
+              "Regulation",
+              "A single Higher Education Commission of India with four verticals, excluding medical and legal education"
+            ],
+            [
+              "Research",
+              "National Research Foundation (Anusandhan NRF Act, 2023)"
+            ],
+            [
+              "Finance",
+              "Public spending of **6% of GDP**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Schemes: **Samagra Shiksha** (2018, merging Sarva Shiksha Abhiyan, RMSA and teacher education); **PM SHRI** model schools (2022); **PM POSHAN** school meals; ULLAS for adult literacy; PM-USHA for State universities."
+            },
+            {
+              "text": "Data: UDISE+ (schools), AISHE (higher education), the PARAKH Rashtriya Sarvekshan, and the citizen-led **ASER** survey by Pratham in rural areas."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "heci-bill",
+              "claim": "Single higher-education regulator",
+              "value": "Viksit Bharat Shiksha Adhishthan Bill, 2025 introduced December 2025 and sent to a joint committee; not enacted. Verify",
+              "as_of": "2025-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "he-ger",
+              "claim": "Gross enrolment ratio in higher education",
+              "value": "28.4% in AISHE 2021-22; check the latest AISHE",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skill",
+      "title": "Skill development",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or scheme",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Apprentices Act",
+              "1961",
+              "Statutory apprenticeship in industry"
+            ],
+            [
+              "**National Skill Development Corporation**",
+              "2008",
+              "Public-private company (Government 49%) funding training partners"
+            ],
+            [
+              "National Skills Qualifications Framework",
+              "2013",
+              "Levels of competency across general and vocational education"
+            ],
+            [
+              "Ministry of Skill Development and Entrepreneurship",
+              "2014",
+              "Nodal ministry"
+            ],
+            [
+              "**Skill India Mission**; National Policy",
+              "15 July 2015",
+              "Launched on World Youth Skills Day"
+            ],
+            [
+              "**PM Kaushal Vikas Yojana**",
+              "2015",
+              "Short-term training and recognition of prior learning; now in its fourth phase"
+            ],
+            [
+              "National Apprenticeship Promotion Scheme",
+              "2016",
+              "Shares stipend cost with employers"
+            ],
+            [
+              "**NCVET**",
+              "2018",
+              "Regulator, merging NCVT and the National Skill Development Agency"
+            ],
+            [
+              "PM Vishwakarma",
+              "2023",
+              "Artisans in 18 trades"
+            ],
+            [
+              "PM Internship Scheme",
+              "2024",
+              "Internships in top companies with a monthly stipend"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Industrial Training Institutes work under the Directorate General of Training; **DDU-GKY** (Rural Development Ministry) trains rural youth; SANKALP and STRIVE are World Bank-supported programmes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Article 21A covers children from birth to 14 years. (2) The RTE Act applies the 25% reservation to minority schools. (3) NEP 2020 aims at a gross enrolment ratio of 50% in higher education by 2035. How many are correct?",
+          "steps": [
+            "Statement 1: 6 to 14 years; the under-six group is in Article 45, a Directive Principle. Incorrect.",
+            "Statement 2: minority institutions are exempt after *Pramati* (2014). Incorrect.",
+            "Statement 3: stated target, including vocational education. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 21A",
+            "definition": "Fundamental right to education for ages 6-14; enforceable in court."
+          },
+          "b": {
+            "term": "Article 45",
+            "definition": "Directive to provide early childhood care and education below age six; not enforceable."
+          },
+          "difference": "Age group and enforceability differ.",
+          "test": "Any mention of 'below six' is Article 45.",
+          "common_error": "Citing Article 45 for free education up to 14; that was its pre-2002 text."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the 86th Amendment: inserted 21A, substituted 45, added 51A(k). Trap: 'added a new Directive Principle only'."
+            },
+            {
+              "angle": "'Which of the following provisions of the Constitution have a bearing on education?' Directive Principles, fundamental duties, the Fifth and Sixth Schedules and local-body schedules all do (asked in this form)."
+            },
+            {
+              "angle": "Statement set on NEP 2020: 5+3+3+4, mother tongue till Grade 5 where possible, 6% of GDP. Trap: 'three-language formula dropped'."
+            },
+            {
+              "angle": "Chronological ordering: Kothari Commission (1964-66), NPE 1968, NPE 1986, 86th Amendment (2002), RTE Act (2009), NEP 2020."
+            },
+            {
+              "angle": "Pair-matching body to function: NCVET with vocational regulation, NSDC with funding training, PARAKH with assessment, NCERT with curriculum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

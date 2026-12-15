@@ -1,0 +1,379 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-infrastructure-and-ppp",
+  "title": "Infrastructure and PPP: models, funds and pipelines",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "3c34cf1b-ee02-4ba1-b7c7-ab4bbf92ed60",
+    "microtopic_name": "Infrastructure and public-private partnership"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Economic Affairs: PPP guidelines, Viability Gap Funding scheme and Harmonised Master List of Infrastructure Sub-sectors",
+    "Report of the Committee on Revisiting and Revitalising the PPP Model (Kelkar, 2015)",
+    "NITI Aayog, National Monetisation Pipeline documents",
+    "National Bank for Financing Infrastructure and Development Act, 2021"
+  ],
+  "one_line": "In a PPP the private partner builds and operates a public asset under a concession; in the hybrid annuity model the authority pays 40% during construction and carries the traffic risk.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ham",
+      "prompt": "How is cost shared in the hybrid annuity model?",
+      "answer": "The authority pays 40% of project cost during construction; the developer funds 60% and recovers it through annuities.",
+      "section_key": "models"
+    },
+    {
+      "key": "bot-risk",
+      "prompt": "Who bears traffic risk in BOT (toll) and BOT (annuity)?",
+      "answer": "The concessionaire in BOT (toll); the public authority in BOT (annuity).",
+      "section_key": "models"
+    },
+    {
+      "key": "epc",
+      "prompt": "What is the EPC model?",
+      "answer": "Engineering, procurement and construction: the Government pays the full cost; the contractor only builds.",
+      "section_key": "models"
+    },
+    {
+      "key": "vgf",
+      "prompt": "How much viability gap funding is available?",
+      "answer": "Up to 40% of project cost for economic infrastructure (20% Centre, 20% sponsoring authority); more for social sectors.",
+      "section_key": "funds"
+    },
+    {
+      "key": "tot",
+      "prompt": "What is toll-operate-transfer?",
+      "answer": "Operating public roads are leased for a long period against an upfront payment; a monetisation tool.",
+      "section_key": "models"
+    },
+    {
+      "key": "nabfid",
+      "prompt": "What is NaBFID?",
+      "answer": "A development finance institution set up by a 2021 Act to provide long-term infrastructure finance.",
+      "section_key": "funds"
+    },
+    {
+      "key": "gati",
+      "prompt": "What is PM Gati Shakti?",
+      "answer": "A GIS-based National Master Plan (13 October 2021) for coordinated planning of multimodal connectivity across ministries.",
+      "section_key": "plans"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why private partners",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Infrastructure needs large, lumpy, long-gestation investment and yields returns slowly. Governments therefore invite private capital and management through **public-private partnerships (PPP)**: a long-term contract in which a private party delivers a public asset or service and bears significant risk, while ownership usually returns to the State. The **Department of Economic Affairs** keeps the **Harmonised Master List** that defines 'infrastructure' for lending and tax purposes."
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "PPP and contracting models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Who finances",
+            "Who bears revenue risk",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**BOT (toll)**",
+              "Private",
+              "Private: collects tolls",
+              "Classic concession; revived for highways"
+            ],
+            [
+              "**BOT (annuity)**",
+              "Private",
+              "Authority: pays fixed annuities",
+              "Developer bears construction and upkeep risk"
+            ],
+            [
+              "**Hybrid annuity (HAM)**",
+              "40% authority, 60% private",
+              "Authority: collects tolls",
+              "Introduced 2016 for highways"
+            ],
+            [
+              "**EPC**",
+              "Government",
+              "Government",
+              "Not a PPP in the strict sense"
+            ],
+            [
+              "**Toll-operate-transfer**",
+              "Private pays upfront",
+              "Private",
+              "For completed roads"
+            ],
+            [
+              "BOO / BOOT",
+              "Private",
+              "Private",
+              "Build-own-operate; with transfer at the end in BOOT"
+            ],
+            [
+              "DBFOT",
+              "Private",
+              "As per concession",
+              "Design-build-finance-operate-transfer"
+            ],
+            [
+              "Operate-maintain-transfer",
+              "Authority built it",
+              "Private collects fees",
+              "Maintenance concession"
+            ],
+            [
+              "Swiss challenge",
+              "—",
+              "—",
+              "An unsolicited proposal is opened to rival bids; the proposer may match the best"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Kelkar Committee (2015)** called for better risk allocation, independent regulators, a PPP institute and a framework to renegotiate stressed concessions."
+            },
+            {
+              "text": "Central PPP projects are appraised by the **PPP Appraisal Committee**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Financing institutions and tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**Viability Gap Funding**",
+              "2005-06; revamped 2020",
+              "Capital grant to make projects bankable; up to 60-80% for social sector pilots"
+            ],
+            [
+              "IIFCL",
+              "2006",
+              "Long-term loans to infrastructure projects"
+            ],
+            [
+              "**NIIF**",
+              "2015",
+              "Government-anchored investment platform; Government holds 49%"
+            ],
+            [
+              "Infrastructure debt funds; **InvITs**",
+              "2011; 2014",
+              "Refinance completed projects; pool operating assets for investors"
+            ],
+            [
+              "**NaBFID**",
+              "2021",
+              "Development finance institution with statutory backing"
+            ],
+            [
+              "India Infrastructure Project Development Fund",
+              "2007; revised 2022",
+              "Pays for project preparation"
+            ],
+            [
+              "Special assistance to States for capital investment",
+              "2020-21 on",
+              "50-year interest-free loans to States"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capex-fy27",
+              "claim": "Central capital expenditure, Budget 2026-27",
+              "value": "₹12.2 lakh crore, about 3.1% of GDP; 'effective' capital expenditure 4.4% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "plans",
+      "title": "Pipelines and programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Sagarmala",
+              "2015",
+              "Port-led development"
+            ],
+            [
+              "Smart Cities Mission; AMRUT",
+              "2015",
+              "Urban infrastructure"
+            ],
+            [
+              "UDAN",
+              "2016",
+              "Regional air connectivity with viability gap support"
+            ],
+            [
+              "Bharatmala Pariyojana",
+              "2017",
+              "Highway corridors"
+            ],
+            [
+              "**National Infrastructure Pipeline**",
+              "2019-20",
+              "Projects of about ₹111 lakh crore for 2020-25"
+            ],
+            [
+              "**National Monetisation Pipeline**",
+              "2021",
+              "Leasing brownfield public assets; ₹6 lakh crore target for 2021-22 to 2024-25"
+            ],
+            [
+              "**PM Gati Shakti**",
+              "2021",
+              "Digital master plan; seven 'engines': roads, railways, airports, ports, mass transport, waterways, logistics"
+            ],
+            [
+              "**National Logistics Policy**",
+              "2022",
+              "Lower logistics cost; Unified Logistics Interface Platform"
+            ],
+            [
+              "Dedicated freight corridors",
+              "2006 on",
+              "Eastern and Western corridors for goods trains"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Monetisation is not sale**: ownership stays with the Government, and the asset returns at the end of the lease."
+            },
+            {
+              "text": "**Greenfield** projects are new; **brownfield** projects are existing assets being upgraded or leased."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmp2",
+              "claim": "National Monetisation Pipeline 2.0",
+              "value": "Launched 23 February 2026 for 2025-26 to 2029-30; total potential about ₹16.72 lakh crore; highways the largest share",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog; Ministry of Finance"
+            },
+            {
+              "key": "nmp1",
+              "claim": "National Monetisation Pipeline 1.0 result",
+              "value": "About ₹5.3 lakh crore realised, roughly 89% of the ₹6 lakh crore target",
+              "as_of": "2026-02-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following about the hybrid annuity model for highways: (1) The Government bears 40% of the project cost during construction. (2) The developer collects the toll. (3) Traffic risk lies with the developer. How many are correct?",
+          "steps": [
+            "Statement 1: 40% is paid in milestone-linked instalments. Correct.",
+            "Statement 2: the authority (NHAI) collects tolls and pays annuities. Incorrect.",
+            "Statement 3: because the authority collects tolls, it carries the traffic risk. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Disinvestment",
+            "definition": "Sale of the Government's shares in a public enterprise; ownership changes."
+          },
+          "b": {
+            "term": "Asset monetisation",
+            "definition": "Long lease of a public asset's revenue rights; ownership stays public."
+          },
+          "difference": "Shares are sold in one; usage rights are leased in the other.",
+          "test": "If the asset returns to the State after the term, it is monetisation.",
+          "common_error": "Describing the National Monetisation Pipeline as privatisation of assets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on HAM: 40:60 split, authority collects toll, annuity over the concession. Trap: '60% paid by the Government'."
+            },
+            {
+              "angle": "Pair-matching model to risk: BOT (toll) with private traffic risk, BOT (annuity) with public traffic risk, EPC with full public funding."
+            },
+            {
+              "angle": "Statement set on NIIF and NaBFID: NIIF is an investment fund with 49% Government share; NaBFID is a statutory development finance institution. The two are swapped."
+            },
+            {
+              "angle": "'Which of the following is/are covered under the National Monetisation Pipeline?' Brownfield roads, power lines, pipelines; not greenfield projects or land sales."
+            },
+            {
+              "angle": "Chronological ordering: VGF (2005-06), NIIF (2015), HAM (2016), NIP (2019), NMP and Gati Shakti (2021), Logistics Policy (2022)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

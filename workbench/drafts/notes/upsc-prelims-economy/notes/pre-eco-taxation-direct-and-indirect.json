@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-taxation-direct-and-indirect",
+  "title": "Taxation: direct taxes, GST and core tax concepts",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "0e80d2a1-69d8-42b6-b305-8f6cbec1a798",
+    "microtopic_name": "Taxation — direct and indirect"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 246A, 265, 269A, 270, 271, 279A; Constitution (101st Amendment) Act, 2016",
+    "Central Goods and Services Tax Act, 2017",
+    "Income-tax Act, 2025",
+    "Union Budget 2026-27 documents (Budget at a Glance; Medium-term Fiscal Policy Statement): Receipt Budget"
+  ],
+  "one_line": "A direct tax is borne by the person it is levied on; an indirect tax is shifted to the buyer. GST, since 1 July 2017, is a destination-based tax steered by the GST Council.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "gst-date",
+      "prompt": "When did GST begin and under which amendment?",
+      "answer": "1 July 2017, under the Constitution (101st Amendment) Act, 2016.",
+      "section_key": "gst"
+    },
+    {
+      "key": "council",
+      "prompt": "How does the GST Council vote?",
+      "answer": "Decisions need three-fourths of weighted votes: the Centre has one-third and all States together two-thirds. Quorum is half the members.",
+      "section_key": "gst"
+    },
+    {
+      "key": "outside",
+      "prompt": "What is outside GST?",
+      "answer": "Alcoholic liquor for human consumption (constitutionally); five petroleum products for now; electricity.",
+      "section_key": "gst"
+    },
+    {
+      "key": "cess",
+      "prompt": "Are cesses and surcharges shared with States?",
+      "answer": "No. Articles 270 and 271 keep them out of the divisible pool.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "buoy",
+      "prompt": "Define tax buoyancy.",
+      "answer": "Percentage change in tax revenue for a one per cent change in GDP, including the effect of rate changes.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "it-act",
+      "prompt": "Which law replaced the Income-tax Act, 1961?",
+      "answer": "The Income-tax Act, 2025, from 1 April 2026; it uses a single 'tax year'.",
+      "section_key": "direct"
+    },
+    {
+      "key": "prog",
+      "prompt": "What is a progressive tax?",
+      "answer": "One whose rate rises as the tax base rises, such as income tax by slabs.",
+      "section_key": "concepts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The power to tax",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Article 265**: no tax shall be levied or collected except by authority of law. Taxing powers are divided by the Seventh Schedule; GST is levied concurrently under **Article 246A**. The **Department of Revenue** works through two statutory boards under the Central Boards of Revenue Act, 1963: **CBDT** for direct taxes and **CBIC** for GST, customs and excise."
+        }
+      ]
+    },
+    {
+      "key": "direct",
+      "title": "Direct taxes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tax",
+            "Status"
+          ],
+          "rows": [
+            [
+              "**Personal income tax**",
+              "Slab rates; new regime is the default; surcharge and 4% health and education cess on top"
+            ],
+            [
+              "**Corporation tax**",
+              "Base rate 22% for domestic companies not claiming exemptions (2019); Minimum Alternate Tax 15% of book profit"
+            ],
+            [
+              "Capital gains tax",
+              "Short-term and long-term rates by asset; revised in July 2024"
+            ],
+            [
+              "Securities Transaction Tax",
+              "2004; on exchange trades"
+            ],
+            [
+              "Wealth tax",
+              "Abolished 2015, replaced by a surcharge on the very rich"
+            ],
+            [
+              "Estate duty; gift tax",
+              "Abolished 1985; 1998 (gifts are now taxed as income of the recipient above ₹50,000)"
+            ],
+            [
+              "Dividend distribution tax",
+              "Abolished 2020; dividends taxed in shareholders' hands"
+            ],
+            [
+              "Angel tax; equalisation levy",
+              "Abolished in 2024; levy on digital services withdrawn in 2024-25"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "it-act-2025",
+              "claim": "Income-tax Act, 2025",
+              "value": "In force from 1 April 2026, replacing the 1961 Act; 'tax year' replaces previous year and assessment year",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Central Board of Direct Taxes"
+            },
+            {
+              "key": "it-rebate",
+              "claim": "Income-tax relief in the new regime",
+              "value": "No tax on income up to ₹12 lakh (₹12.75 lakh for salaried with standard deduction), from 2025-26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gst",
+      "title": "Goods and Services Tax",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Destination-based, multi-stage tax on supply with input tax credit; **dual**: CGST + SGST within a State, **IGST** on inter-State supply and imports (Article 269A)"
+            ],
+            [
+              "Subsumed",
+              "Central excise, service tax, additional customs duties, State VAT, central sales tax, entry tax and octroi, luxury tax, purchase tax, entertainment tax (except by local bodies)"
+            ],
+            [
+              "Not subsumed",
+              "Basic customs duty; stamp duty; State excise on liquor; electricity duty; property tax; road tax"
+            ],
+            [
+              "Petroleum",
+              "Crude, petrol, diesel, natural gas and aviation turbine fuel: in GST by the Constitution, to be taxed from a date the Council recommends"
+            ],
+            [
+              "**GST Council**",
+              "Article 279A; Union Finance Minister chairs; Union Minister of State for finance and State finance ministers are members; it recommends, and its recommendations are not binding (Mohit Minerals, 2022)"
+            ],
+            [
+              "Thresholds",
+              "Registration above ₹40 lakh turnover for goods, ₹20 lakh for services (lower in special category States); composition scheme up to ₹1.5 crore"
+            ],
+            [
+              "Administration",
+              "GSTN portal; e-way bill for consignments above ₹50,000; e-invoicing; GST Appellate Tribunal"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gst-slabs",
+              "claim": "GST rate structure",
+              "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025; 12% and 28% slabs removed",
+              "as_of": "2025-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "GST Council"
+            },
+            {
+              "key": "gst-cess",
+              "claim": "GST compensation cess",
+              "value": "Ended for most goods in September 2025; the levy on tobacco products was replaced by new central levies in 2026. Confirm",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "concepts",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Impact and incidence",
+              "definition": "Impact is on the person who pays the tax to the government; incidence is on the person who finally bears it."
+            },
+            {
+              "term": "Progressive, proportional, regressive",
+              "definition": "Rate rises with the base; stays constant; falls as the base rises. Indirect taxes are regressive in effect."
+            },
+            {
+              "term": "Tax buoyancy; tax elasticity",
+              "definition": "Response of revenue to GDP growth with, and without, changes in rates and coverage."
+            },
+            {
+              "term": "Laffer curve",
+              "definition": "Beyond a point, higher tax rates reduce revenue."
+            },
+            {
+              "term": "Cess; surcharge",
+              "definition": "Tax earmarked for a purpose; an additional tax on tax. Neither is shared with States."
+            },
+            {
+              "term": "Pigouvian tax",
+              "definition": "Tax on an activity that harms others, such as a carbon tax."
+            },
+            {
+              "term": "Tax expenditure",
+              "definition": "Revenue forgone through exemptions and deductions."
+            },
+            {
+              "term": "GAAR",
+              "definition": "General Anti-Avoidance Rule, effective 1 April 2017: denies tax benefit to arrangements made mainly to avoid tax."
+            },
+            {
+              "term": "BEPS; Pillar Two",
+              "definition": "OECD-G20 project against profit shifting; a 15% global minimum tax on large multinationals."
+            },
+            {
+              "term": "Tobin tax",
+              "definition": "Proposed small tax on currency transactions."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Customs duties: basic duty; **anti-dumping duty** (against exports priced below normal value, on DGTR's recommendation); **countervailing duty** (against foreign subsidies); **safeguard duty** (against import surges)."
+            },
+            {
+              "text": "Direct taxes now yield more than indirect taxes in the Centre's gross tax revenue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The GST Council is a statutory body created by the CGST Act. (2) Proceeds of a cess levied by the Union are shared with States. (3) GST is a destination-based tax. How many are correct?",
+          "steps": [
+            "Statement 1: it is a constitutional body under Article 279A. Incorrect.",
+            "Statement 2: cesses and surcharges are excluded from the divisible pool. Incorrect.",
+            "Statement 3: revenue accrues to the State where the goods or services are consumed. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Tax avoidance",
+            "definition": "Arranging affairs within the letter of the law to reduce tax; countered by GAAR."
+          },
+          "b": {
+            "term": "Tax evasion",
+            "definition": "Illegal concealment of income or falsifying accounts; a punishable offence."
+          },
+          "difference": "Avoidance is legal in form; evasion is illegal.",
+          "test": "If facts are hidden or falsified, it is evasion.",
+          "common_error": "Describing GAAR as a rule against evasion."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following taxes have been subsumed in GST?' Entry tax, luxury tax and central sales tax are; basic customs duty, stamp duty and liquor excise are not."
+            },
+            {
+              "angle": "Statement set on the GST Council: constitutional, Finance Minister chairs, Centre's weight one-third, three-fourths majority. Trap: 'decisions are by simple majority'."
+            },
+            {
+              "angle": "Pair-matching duty to purpose: anti-dumping with under-priced imports, countervailing with subsidies, safeguard with import surges."
+            },
+            {
+              "angle": "Assertion-reason: indirect taxes are regressive, because rich and poor pay the same rate on a product and the poor spend a larger share of income."
+            },
+            {
+              "angle": "Chronological ordering: estate duty abolished (1985), STT (2004), wealth tax abolished (2015), GST (2017), DDT abolished (2020), new Income-tax Act (2026)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

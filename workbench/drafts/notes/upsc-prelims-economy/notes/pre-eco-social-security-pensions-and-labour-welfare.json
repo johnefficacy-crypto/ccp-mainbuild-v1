@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-social-security-pensions-and-labour-welfare",
+  "title": "Social security: EPF, ESI, NPS, UPS, NSAP and the labour codes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "5d61a8fd-e008-4617-b000-3006e86061bc",
+    "microtopic_name": "Social security, pensions and labour welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Code on Social Security, 2020; Code on Wages, 2019",
+    "Employees' Provident Funds and Miscellaneous Provisions Act, 1952; Employees' State Insurance Act, 1948",
+    "PFRDA Act, 2013; Unified Pension Scheme notification, January 2025",
+    "National Social Assistance Programme guidelines, Ministry of Rural Development"
+  ],
+  "one_line": "Formal workers are covered by EPF and ESI, government staff by NPS or the Unified Pension Scheme, the poor by NSAP pensions; the Code on Social Security, 2020 took effect on 21 November 2025.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "Which code merged nine social security laws?",
+      "answer": "The Code on Social Security, 2020, in force from 21 November 2025 with the other three labour codes.",
+      "section_key": "codes"
+    },
+    {
+      "key": "epf",
+      "prompt": "What are the EPF contribution rates?",
+      "answer": "12% of wages each from employee and employer; 8.33% of the employer's share goes to the Employees' Pension Scheme.",
+      "section_key": "formal"
+    },
+    {
+      "key": "esi",
+      "prompt": "What does ESI provide and who pays?",
+      "answer": "Medical, sickness, maternity and injury benefits; employer 3.25% and employee 0.75% of wages.",
+      "section_key": "formal"
+    },
+    {
+      "key": "nps",
+      "prompt": "When did NPS begin and who regulates it?",
+      "answer": "1 January 2004 for central government recruits (except armed forces); open to all citizens from 2009; regulated by PFRDA.",
+      "section_key": "pension"
+    },
+    {
+      "key": "ups",
+      "prompt": "What does the Unified Pension Scheme assure?",
+      "answer": "50% of average basic pay of the last 12 months after 25 years' service; minimum ₹10,000 a month after 10 years.",
+      "section_key": "pension"
+    },
+    {
+      "key": "nsap",
+      "prompt": "What is NSAP and which ministry runs it?",
+      "answer": "National Social Assistance Programme (15 August 1995): pensions for the elderly, widows and disabled among the poor; Ministry of Rural Development.",
+      "section_key": "assist"
+    },
+    {
+      "key": "maternity",
+      "prompt": "How long is paid maternity leave?",
+      "answer": "26 weeks for the first two children, after the 2017 amendment.",
+      "section_key": "formal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Constitutional basis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Social security is a **Directive Principle**: **Article 41** (public assistance in old age, sickness, disablement and unemployment), **Article 42** (just and humane conditions of work, maternity relief) and **Article 43** (living wage). Labour welfare and social insurance are in the **Concurrent List** (entries 23 and 24). Protection comes in two forms: **contributory social insurance** for formal workers and **tax-funded social assistance** for the poor."
+        }
+      ]
+    },
+    {
+      "key": "codes",
+      "title": "The four labour codes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Year",
+            "Subsumes"
+          ],
+          "rows": [
+            [
+              "Code on Wages",
+              "2019",
+              "4 laws: minimum wages, payment of wages, bonus, equal remuneration; universal minimum wage and a national **floor wage**"
+            ],
+            [
+              "Industrial Relations Code",
+              "2020",
+              "3 laws: trade unions, standing orders, industrial disputes; prior permission for lay-off in units of 300 or more workers"
+            ],
+            [
+              "**Code on Social Security**",
+              "2020",
+              "9 laws: EPF, ESI, gratuity, maternity benefit, employees' compensation, unorganised workers' security and others; covers **gig and platform workers**"
+            ],
+            [
+              "Occupational Safety, Health and Working Conditions Code",
+              "2020",
+              "13 laws including the Factories Act and the Contract Labour Act"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "codes-effect",
+              "claim": "Commencement of the labour codes",
+              "value": "All four in force from 21 November 2025; central rules finalised 8 May 2026",
+              "as_of": "2025-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "formal",
+      "title": "Schemes for organised-sector workers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Coverage",
+            "Contribution and benefit"
+          ],
+          "rows": [
+            [
+              "**Employees' Provident Fund**",
+              "Establishments with 20 or more employees; run by EPFO",
+              "12% + 12%; lump sum at retirement; interest declared yearly"
+            ],
+            [
+              "Employees' Pension Scheme, 1995",
+              "EPF members",
+              "8.33% from the employer plus 1.16% from the Centre, on the wage ceiling; monthly pension after 10 years' service"
+            ],
+            [
+              "**Employees' State Insurance**",
+              "Units with 10 or more workers; wages up to ₹21,000 a month; run by ESIC",
+              "3.25% + 0.75%; medical care and cash benefits"
+            ],
+            [
+              "Gratuity",
+              "Five years' continuous service (one year for fixed-term staff under the Code)",
+              "15 days' wages for each year of service"
+            ],
+            [
+              "Maternity benefit",
+              "Establishments with 10 or more employees",
+              "26 weeks' paid leave; crèche in units of 50 or more"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "epf-ceiling",
+              "claim": "EPF wage ceiling for mandatory coverage",
+              "value": "₹25,000 a month from 17 September 2026 (₹15,000 since 2014)",
+              "as_of": "2026-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Labour and Employment"
+            },
+            {
+              "key": "epf-rate",
+              "claim": "EPF interest rate",
+              "value": "8.25% for 2024-25; check the rate declared for 2025-26",
+              "as_of": "2025-05-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "EPFO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pension",
+      "title": "Pensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Type",
+            "Key terms"
+          ],
+          "rows": [
+            [
+              "Old Pension Scheme",
+              "Defined benefit, unfunded",
+              "50% of last pay plus dearness relief; for those who joined before 2004"
+            ],
+            [
+              "**National Pension System**",
+              "Defined contribution",
+              "Employee 10%, Government 14%; market-linked; part of the corpus must buy an annuity; Tier I (pension) and Tier II (voluntary)"
+            ],
+            [
+              "**Unified Pension Scheme**",
+              "Assured payout within NPS, optional",
+              "From 1 April 2025; Government contribution 18.5%, employee 10%; family pension 60%; inflation-indexed"
+            ],
+            [
+              "**Atal Pension Yojana**",
+              "Guaranteed, for the unorganised",
+              "₹1,000-5,000 a month after 60"
+            ],
+            [
+              "PM Shram Yogi Maan-dhan",
+              "Voluntary, matched by the Centre",
+              "2019; unorganised workers earning up to ₹15,000; ₹3,000 a month after 60"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ups-uptake",
+              "claim": "Unified Pension Scheme enrolment",
+              "value": "About 1.18 lakh central employees had opted in by 19 July 2026",
+              "as_of": "2026-07-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assist",
+      "title": "Social assistance and the unorganised sector",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component of NSAP",
+            "Beneficiary",
+            "Central assistance"
+          ],
+          "rows": [
+            [
+              "Indira Gandhi National Old Age Pension",
+              "BPL persons aged 60 and above",
+              "₹200 a month (60-79); ₹500 (80 and above)"
+            ],
+            [
+              "Indira Gandhi National Widow Pension",
+              "BPL widows aged 40-79",
+              "₹300 a month"
+            ],
+            [
+              "Indira Gandhi National Disability Pension",
+              "BPL persons with severe disability, 18-79",
+              "₹300 a month"
+            ],
+            [
+              "National Family Benefit Scheme",
+              "BPL family on death of the breadwinner",
+              "₹20,000 lump sum"
+            ],
+            [
+              "Annapurna",
+              "Eligible elderly not receiving pension",
+              "10 kg of grain a month"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "States add their own top-ups to NSAP pensions."
+            },
+            {
+              "text": "**e-Shram** (26 August 2021): national database of unorganised workers with a 12-digit Universal Account Number."
+            },
+            {
+              "text": "Welfare boards for building and other construction workers are funded by a **cess of 1-2%** of construction cost."
+            },
+            {
+              "text": "Insurance: PMJJBY and PMSBY; health: PM-JAY, extended to registered gig workers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The National Pension System is a defined-benefit scheme. (2) NSAP is administered by the Ministry of Rural Development. (3) Under the Unified Pension Scheme the assured pension is 50% of the average basic pay of the last 12 months for 25 years of service. How many are correct?",
+          "steps": [
+            "Statement 1: NPS is defined-contribution; the pension depends on the corpus and annuity rates. Incorrect.",
+            "Statement 2: yes, though it covers urban areas too. Correct.",
+            "Statement 3: stated terms of the scheme. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Defined benefit",
+            "definition": "Pension is fixed by a formula on salary and service; the employer bears the risk."
+          },
+          "b": {
+            "term": "Defined contribution",
+            "definition": "Contributions are fixed; the pension depends on investment returns; the member bears the risk."
+          },
+          "difference": "Who carries investment and longevity risk.",
+          "test": "OPS is defined benefit; NPS is defined contribution; UPS adds an assured floor to a contributory scheme.",
+          "common_error": "Calling UPS a return to the non-contributory old pension scheme."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching scheme to regulator or ministry: NPS and APY with PFRDA, EPF with EPFO under the Labour Ministry, NSAP with Rural Development."
+            },
+            {
+              "angle": "Statement set on Atal Pension Yojana: age 18-40, guaranteed pension, spouse gets the pension after the subscriber's death (asked in 2016)."
+            },
+            {
+              "angle": "Statement set on EPF and ESI thresholds: 20 employees and 10 employees. Trap: swapping them."
+            },
+            {
+              "angle": "Pair-matching article to subject: 41 with public assistance, 42 with maternity relief, 43 with living wage."
+            },
+            {
+              "angle": "Statement set on the Code on Social Security: nine laws merged; first statutory definition of gig worker. Trap: 'it guarantees a minimum wage'; that is the Code on Wages."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-economic-planning-and-niti-aayog",
+  "title": "Economic planning: plan models, Five Year Plans and NITI Aayog",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "aff25979-b5ca-473d-9d53-92bfaf7c43b9",
+    "microtopic_name": "Economic planning and NITI Aayog"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Indian Economic Development, chapter 'Indian Economy 1950-1990'",
+    "Cabinet Secretariat Resolution of 1 January 2015 constituting NITI Aayog",
+    "Planning Commission, Five Year Plan documents",
+    "NITI Aayog annual reports"
+  ],
+  "one_line": "The Planning Commission (1950) ran twelve Five Year Plans until 2017; NITI Aayog replaced it on 1 January 2015 by Cabinet resolution, as a think tank without power to allocate funds.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pc",
+      "prompt": "When and how was the Planning Commission set up?",
+      "answer": "15 March 1950, by a Cabinet resolution; it was neither constitutional nor statutory.",
+      "section_key": "before"
+    },
+    {
+      "key": "niti",
+      "prompt": "When did NITI Aayog replace it?",
+      "answer": "1 January 2015, also by Cabinet resolution; the Prime Minister is Chairperson.",
+      "section_key": "niti"
+    },
+    {
+      "key": "second",
+      "prompt": "Which model guided the Second Plan?",
+      "answer": "The Mahalanobis model: heavy and basic industries, 1956-61.",
+      "section_key": "plans"
+    },
+    {
+      "key": "holiday",
+      "prompt": "When was the 'plan holiday'?",
+      "answer": "1966-69, three annual plans after the Third Plan was hit by wars and drought.",
+      "section_key": "plans"
+    },
+    {
+      "key": "bombay",
+      "prompt": "What was the Bombay Plan?",
+      "answer": "A 1944 plan by eight industrialists including J.R.D. Tata and G.D. Birla, calling for State-led investment.",
+      "section_key": "before"
+    },
+    {
+      "key": "gc",
+      "prompt": "Who sits on NITI Aayog's Governing Council?",
+      "answer": "Chief Ministers of all States and of UTs with legislatures, and Lieutenant Governors of other UTs.",
+      "section_key": "niti"
+    },
+    {
+      "key": "last",
+      "prompt": "Which was the last Five Year Plan?",
+      "answer": "The Twelfth (2012-17): 'faster, more inclusive and sustainable growth'.",
+      "section_key": "plans"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why India planned",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At independence India chose a **mixed economy**: private enterprise alongside a public sector that held the 'commanding heights', steered by five-year plans on the Soviet pattern but within a democracy. NCERT lists four plan goals: **growth, modernisation, self-reliance and equity**. Planning is a **Concurrent List** subject (entry 20, economic and social planning)."
+        }
+      ]
+    },
+    {
+      "key": "before",
+      "title": "Plans before the Plans",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Plan",
+            "By"
+          ],
+          "rows": [
+            [
+              "1934",
+              "*Planned Economy for India*",
+              "M. Visvesvaraya"
+            ],
+            [
+              "1938",
+              "National Planning Committee",
+              "Indian National Congress; chaired by Jawaharlal Nehru, set up under Subhas Chandra Bose as Congress President"
+            ],
+            [
+              "1944",
+              "Bombay Plan",
+              "Eight industrialists: J.R.D. Tata, G.D. Birla, Purshotamdas Thakurdas and others"
+            ],
+            [
+              "1944",
+              "Gandhian Plan",
+              "Shriman Narayan Agarwal"
+            ],
+            [
+              "1945",
+              "People's Plan",
+              "M.N. Roy"
+            ],
+            [
+              "1950",
+              "Sarvodaya Plan",
+              "Jayaprakash Narayan"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Planning Commission**: 15 March 1950, by Cabinet resolution; Prime Minister as Chairman; advisory, extra-constitutional."
+            },
+            {
+              "text": "**National Development Council**: 1952; Prime Minister, Union ministers, Chief Ministers; approved the plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "plans",
+      "title": "The Five Year Plans",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Plan",
+            "Period",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "First",
+              "1951-56",
+              "Harrod-Domar model; agriculture, irrigation; Community Development Programme 1952"
+            ],
+            [
+              "Second",
+              "1956-61",
+              "**Mahalanobis** model; heavy industry; steel plants at Bhilai, Rourkela, Durgapur"
+            ],
+            [
+              "Third",
+              "1961-66",
+              "Self-reliant economy; hit by 1962 and 1965 wars and drought"
+            ],
+            [
+              "Plan holiday",
+              "1966-69",
+              "Three annual plans; Green Revolution begins; rupee devalued 1966"
+            ],
+            [
+              "Fourth",
+              "1969-74",
+              "Growth with stability; bank nationalisation 1969"
+            ],
+            [
+              "Fifth",
+              "1974-78",
+              "Poverty removal (Garibi Hatao); ended a year early"
+            ],
+            [
+              "Rolling Plan",
+              "1978-80",
+              "Janata government's annual rolling plans"
+            ],
+            [
+              "Sixth",
+              "1980-85",
+              "Poverty alleviation programmes; NABARD 1982"
+            ],
+            [
+              "Seventh",
+              "1985-90",
+              "Food, work and productivity"
+            ],
+            [
+              "Annual plans",
+              "1990-92",
+              "Balance-of-payments crisis"
+            ],
+            [
+              "Eighth",
+              "1992-97",
+              "Indicative planning after the 1991 reforms; human development"
+            ],
+            [
+              "Ninth to Eleventh",
+              "1997-2012",
+              "Growth with social justice (9th); 8% target (10th); faster and more inclusive growth (11th)"
+            ],
+            [
+              "Twelfth",
+              "2012-17",
+              "Faster, more inclusive and sustainable growth; the last plan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "niti",
+      "title": "NITI Aayog",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Planning Commission",
+            "NITI Aayog"
+          ],
+          "rows": [
+            [
+              "Created",
+              "15 March 1950, Cabinet resolution",
+              "1 January 2015, Cabinet resolution"
+            ],
+            [
+              "Role",
+              "Drew up plans; allocated plan funds to States",
+              "Think tank; no power to allocate funds (the Finance Ministry does)"
+            ],
+            [
+              "States",
+              "Consulted through the NDC",
+              "Members of the Governing Council: cooperative federalism"
+            ],
+            [
+              "Approach",
+              "Top-down",
+              "Bottom-up; village-level plans aggregated upward"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Composition",
+              "text": "Prime Minister as Chairperson; Governing Council; Regional Councils for specific issues; Vice-Chairperson; full-time members; up to two part-time members; up to four Union ministers ex officio; a CEO of Secretary rank; special invitees."
+            },
+            {
+              "label": "Work",
+              "text": "Aspirational Districts Programme (2018, 112 districts); Aspirational Blocks Programme (2023, 500 blocks); Atal Innovation Mission; Development Monitoring and Evaluation Office."
+            },
+            {
+              "label": "Indices",
+              "text": "SDG India Index, State Health Index, Composite Water Management Index, Export Preparedness Index, India Innovation Index, Fiscal Health Index."
+            },
+            {
+              "label": "Documents",
+              "text": "Three Year Action Agenda (2017-20); Strategy for New India @75; work on a Viksit Bharat @2047 vision."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "niti-vc",
+              "claim": "Vice-Chairperson of NITI Aayog",
+              "value": "Suman Bery (since 1 May 2022); confirm the current holder",
+              "as_of": "2022-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following about NITI Aayog: (1) It was established by an Act of Parliament. (2) It allocates funds to States for development schemes. (3) Its Governing Council includes Chief Ministers of all States. How many are correct?",
+          "steps": [
+            "Statement 1: it was created by a Cabinet resolution, like the Planning Commission. Incorrect.",
+            "Statement 2: fund allocation moved to the Finance Ministry; NITI Aayog only advises. Incorrect.",
+            "Statement 3: Chief Ministers and Lieutenant Governors form the Governing Council. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Development Council",
+            "definition": "1952 body of the Prime Minister, Union ministers and Chief Ministers that approved Five Year Plans."
+          },
+          "b": {
+            "term": "NITI Governing Council",
+            "definition": "2015 body of the Prime Minister, Chief Ministers and Lieutenant Governors that shapes shared national priorities."
+          },
+          "difference": "The NDC approved plans; the Governing Council advises, with no plan to approve.",
+          "test": "A question about plan approval points to the NDC.",
+          "common_error": "Stating that the NDC was a constitutional body."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering of pre-independence plans: Visvesvaraya (1934), National Planning Committee (1938), Bombay and Gandhian Plans (1944), People's Plan (1945)."
+            },
+            {
+              "angle": "Pair-matching plan to model or theme: First with Harrod-Domar, Second with Mahalanobis, Fifth with poverty removal, Eighth with indicative planning."
+            },
+            {
+              "angle": "Statement set on status: both bodies are non-constitutional and non-statutory. Trap: 'NITI Aayog is a statutory body'."
+            },
+            {
+              "angle": "Pair-matching author to plan: M.N. Roy with People's Plan, Shriman Narayan with Gandhian Plan, Jayaprakash Narayan with Sarvodaya Plan."
+            },
+            {
+              "angle": "Assertion-reason: NITI Aayog promotes cooperative federalism because States are members of its Governing Council. Both true; reason explains."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

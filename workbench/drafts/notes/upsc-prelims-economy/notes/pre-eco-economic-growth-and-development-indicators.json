@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-economic-growth-and-development-indicators",
+  "title": "Growth and development indicators: HDI, MPI and the index family",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "7889a551-2986-465c-84ad-1ad29751858c",
+    "microtopic_name": "Economic growth and development indicators"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNDP, Human Development Report 2026 and technical notes",
+    "NCERT Class XI, Indian Economic Development, chapters on human capital and comparative development",
+    "NITI Aayog, SDG India Index reports",
+    "World Bank country classification by income"
+  ],
+  "one_line": "Growth is a rise in real output; development adds health, education and distribution. The HDI combines life expectancy, schooling and GNI per capita by a geometric mean.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hdi-dims",
+      "prompt": "Which indicators make up the HDI?",
+      "answer": "Life expectancy at birth; expected and mean years of schooling; GNI per capita in PPP dollars. Three dimensions, four indicators.",
+      "section_key": "hdi"
+    },
+    {
+      "key": "hdi-mean",
+      "prompt": "How are the three HDI dimension indices combined?",
+      "answer": "By geometric mean (since 2010); earlier an arithmetic mean was used.",
+      "section_key": "hdi"
+    },
+    {
+      "key": "hdi-bands",
+      "prompt": "What are the HDI category cut-offs?",
+      "answer": "Very high 0.800 and above; high 0.700-0.799; medium 0.550-0.699; low below 0.550.",
+      "section_key": "hdi"
+    },
+    {
+      "key": "gii",
+      "prompt": "What does the Gender Inequality Index measure?",
+      "answer": "Reproductive health, empowerment and labour-market participation; a higher value means more inequality.",
+      "section_key": "family"
+    },
+    {
+      "key": "pqli",
+      "prompt": "Who devised the PQLI and what does it use?",
+      "answer": "Morris D. Morris (1979): basic literacy, infant mortality and life expectancy at age one.",
+      "section_key": "family"
+    },
+    {
+      "key": "ghi",
+      "prompt": "Which four indicators feed the Global Hunger Index?",
+      "answer": "Undernourishment, child stunting, child wasting and child (under-five) mortality.",
+      "section_key": "family"
+    },
+    {
+      "key": "wb-class",
+      "prompt": "On what does the World Bank classify countries by income?",
+      "answer": "GNI per capita by the Atlas method; India is a lower-middle-income country.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Growth versus development",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Economic growth** is a sustained rise in real GDP or real per capita income. **Economic development** is wider: growth plus better health, education, lower poverty and inequality, and structural change. The **World Bank** classifies economies by **GNI per capita (Atlas method)** into low, lower-middle, upper-middle and high income, revised every 1 July; India is **lower-middle income**. The **Kuznets curve** suggests inequality first rises and then falls as income grows; the **Lorenz curve** and **Gini coefficient** (0 = perfect equality, 1 = perfect inequality) measure distribution."
+        }
+      ]
+    },
+    {
+      "key": "hdi",
+      "title": "Human Development Index",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Published by **UNDP** in the Human Development Report since **1990**; devised by **Mahbub ul Haq** with **Amartya Sen**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Indicator",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Long and healthy life",
+              "Life expectancy at birth",
+              "Goalposts 20 and 85 years"
+            ],
+            [
+              "Knowledge",
+              "Expected years of schooling; mean years of schooling",
+              "Two indicators, averaged"
+            ],
+            [
+              "Decent standard of living",
+              "GNI per capita (PPP $)",
+              "Logarithm used, so extra income counts less"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The three dimension indices are combined by **geometric mean**, so a poor score in one cannot be fully offset by another."
+            },
+            {
+              "text": "Bands: **very high ≥ 0.800; high 0.700-0.799; medium 0.550-0.699; low < 0.550**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdi-india",
+              "claim": "India in the Human Development Report 2026",
+              "value": "Rank 127 of 193; HDI 0.700, entering the 'high' category for the first time (2025 report: rank 130, 0.685)",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNDP"
+            },
+            {
+              "key": "ghi-india",
+              "claim": "India in the Global Hunger Index 2026",
+              "value": "Rank 100 of 122; score 24.1, 'serious' category. The Government of India disputes the method",
+              "as_of": "2026-10-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Concern Worldwide and Welthungerhilfe"
+            },
+            {
+              "key": "gii-rank",
+              "claim": "India in the Global Innovation Index 2026",
+              "value": "Rank 38 of 139 economies; first among lower-middle-income economies",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "WIPO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "title": "The family of indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Publisher",
+            "What it adds"
+          ],
+          "rows": [
+            [
+              "**IHDI** (inequality-adjusted HDI)",
+              "UNDP",
+              "Discounts each dimension for inequality; equals HDI only under perfect equality"
+            ],
+            [
+              "**GDI** (Gender Development Index)",
+              "UNDP",
+              "Ratio of female to male HDI"
+            ],
+            [
+              "**GII** (Gender Inequality Index)",
+              "UNDP",
+              "Maternal mortality, adolescent births, seats in parliament, secondary education, labour-force participation"
+            ],
+            [
+              "**Global MPI**",
+              "UNDP and OPHI, since 2010",
+              "3 dimensions, 10 indicators; a person deprived in one-third or more of weighted indicators is poor"
+            ],
+            [
+              "**PHDI** (planetary pressures-adjusted)",
+              "UNDP, since 2020",
+              "Adjusts HDI for CO₂ emissions and material footprint per capita"
+            ],
+            [
+              "**PQLI**",
+              "Morris D. Morris, 1979",
+              "Literacy, infant mortality, life expectancy at age one; no income"
+            ],
+            [
+              "**Global Hunger Index**",
+              "Concern Worldwide; Welthungerhilfe",
+              "Undernourishment, stunting, wasting, child mortality"
+            ],
+            [
+              "**Global Gender Gap Index**",
+              "World Economic Forum",
+              "Economic participation, education, health and survival, political empowerment"
+            ],
+            [
+              "**Human Capital Index**",
+              "World Bank",
+              "Productivity of a child born today relative to full health and education"
+            ],
+            [
+              "**Gross National Happiness**",
+              "Bhutan",
+              "Four pillars, nine domains"
+            ],
+            [
+              "**SDG India Index**",
+              "NITI Aayog",
+              "Ranks States and UTs on the 17 goals"
+            ],
+            [
+              "**World Happiness Report**",
+              "Wellbeing Research Centre (Oxford), Gallup, UN SDSN",
+              "Self-reported life evaluation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following about the HDI: (1) It uses per capita GDP at market exchange rates. (2) It is the arithmetic mean of three indices. (3) Mean years of schooling is one of its indicators. How many are correct?",
+          "steps": [
+            "Statement 1: the income indicator is **GNI** per capita in **PPP** dollars. Two errors. Incorrect.",
+            "Statement 2: geometric mean since 2010. Incorrect.",
+            "Statement 3: mean years (adults 25+) and expected years (children) are both used. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gender Development Index",
+            "definition": "Female HDI divided by male HDI; closer to 1 means parity in achievements."
+          },
+          "b": {
+            "term": "Gender Inequality Index",
+            "definition": "Loss in potential from gaps in reproductive health, empowerment and labour market; closer to 0 is better."
+          },
+          "difference": "GDI is a ratio of achievements; GII measures loss from inequality.",
+          "test": "If the question lists maternal mortality or parliamentary seats, it is GII.",
+          "common_error": "Saying a high GII value is good."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the national MPI the same as the global MPI?",
+              "a": "No. NITI Aayog's national MPI keeps the three dimensions but uses 12 indicators, adding maternal health and bank account. The poverty-estimation note covers its numbers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching index to publisher: GII with UNDP, Global Gender Gap with WEF, Global Hunger Index with Welthungerhilfe and Concern Worldwide. Trap: giving the Gender Gap Index to UNDP."
+            },
+            {
+              "angle": "Statement set on HDI construction: GNI not GDP, PPP not exchange rate, geometric not arithmetic mean. Each statement usually hides one swap."
+            },
+            {
+              "angle": "'How many of the following are HDI indicators?' with infant mortality or literacy rate slipped in. Those belong to the PQLI."
+            },
+            {
+              "angle": "Assertion-reason: IHDI is never higher than HDI, because the adjustment only discounts for inequality. Both true; reason explains."
+            },
+            {
+              "angle": "Statement set on the Global MPI: three dimensions (health, education, living standards), ten indicators, no income indicator. Trap: 'income is one of its dimensions'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

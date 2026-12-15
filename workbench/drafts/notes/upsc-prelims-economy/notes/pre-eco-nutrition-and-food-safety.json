@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-nutrition-and-food-safety",
+  "title": "Nutrition indicators, programmes and food safety marks",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "15624d65-072a-4e8f-9823-60b0f1f1ff2f",
+    "microtopic_name": "Nutrition and food safety"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Family Health Survey-5 (2019-21) and NFHS-6 (2023-24) fact sheets",
+    "Ministry of Women and Child Development: Mission Saksham Anganwadi and Poshan 2.0 guidelines",
+    "Food Safety and Standards Act, 2006",
+    "National Food Security Act, 2013, Schedule II (nutritional standards)"
+  ],
+  "one_line": "Stunting is low height for age, wasting is low weight for height and underweight is low weight for age; ICDS (1975) and POSHAN Abhiyaan (2018) are the main programmes, and FSSAI regulates food safety.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "stunt",
+      "prompt": "Define stunting, wasting and underweight.",
+      "answer": "Stunting: low height for age (chronic). Wasting: low weight for height (acute). Underweight: low weight for age (both).",
+      "section_key": "terms"
+    },
+    {
+      "key": "icds",
+      "prompt": "When did ICDS begin and what are its six services?",
+      "answer": "2 October 1975: supplementary nutrition, pre-school education, nutrition and health education, immunisation, health check-ups, referral.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "poshan",
+      "prompt": "When and where was POSHAN Abhiyaan launched?",
+      "answer": "8 March 2018 at Jhunjhunu, Rajasthan.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "pmmvy",
+      "prompt": "What does PM Matru Vandana Yojana pay?",
+      "answer": "₹5,000 for the first child in two instalments, and ₹6,000 for a second child if a girl.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "fssai",
+      "prompt": "Under which law and ministry does FSSAI work?",
+      "answer": "The Food Safety and Standards Act, 2006; Ministry of Health and Family Welfare. It was set up in 2008.",
+      "section_key": "safety"
+    },
+    {
+      "key": "fort",
+      "prompt": "With what is rice fortified in government schemes?",
+      "answer": "Iron, folic acid and vitamin B12.",
+      "section_key": "fort"
+    },
+    {
+      "key": "trans",
+      "prompt": "What is FSSAI's limit on industrial trans fat?",
+      "answer": "Not more than 2% by mass of total oils and fats, from January 2022.",
+      "section_key": "safety"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Indicators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Measure",
+            "Shows"
+          ],
+          "rows": [
+            [
+              "**Stunting**",
+              "Height-for-age below −2 SD",
+              "Chronic undernutrition; largely irreversible after age two"
+            ],
+            [
+              "**Wasting**",
+              "Weight-for-height below −2 SD",
+              "Acute undernutrition; recent illness or food shortage"
+            ],
+            [
+              "**Underweight**",
+              "Weight-for-age below −2 SD",
+              "Composite of the two"
+            ],
+            [
+              "Severe acute malnutrition",
+              "Weight-for-height below −3 SD, or mid-upper-arm circumference under 11.5 cm, or oedema",
+              "Needs treatment"
+            ],
+            [
+              "Anaemia",
+              "Low haemoglobin",
+              "Iron deficiency mostly"
+            ],
+            [
+              "Hidden hunger",
+              "Micronutrient deficiency despite enough calories",
+              "Iron, iodine, vitamin A, zinc"
+            ],
+            [
+              "Double burden",
+              "Undernutrition and overweight in the same population",
+              "Nutrition transition"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **first 1,000 days**, from conception to age two, are the window in which nutrition matters most."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nfhs5-nutri",
+              "claim": "NFHS-5 (2019-21), children under five",
+              "value": "Stunted 35.5%; wasted 19.3%; underweight 32.1%; anaemic (6-59 months) 67.1%; women 15-49 anaemic 57.0%",
+              "as_of": "2021-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "nfhs6-nutri",
+              "claim": "NFHS-6 (2023-24), children under five",
+              "value": "Stunted 29.3%; wasted 19.0%; severely wasted 5.2%. Anaemia is measured in a separate survey; confirm",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "**ICDS**",
+              "1975",
+              "Anganwadi services for children under six, pregnant women and lactating mothers; Ministry of Women and Child Development"
+            ],
+            [
+              "Mid-day meal → **PM POSHAN**",
+              "1995; renamed 2021",
+              "Hot cooked meal in Classes 1-8 and Balvatika; 450 kcal and 12 g protein (primary), 700 kcal and 20 g (upper primary)"
+            ],
+            [
+              "**PM Matru Vandana Yojana**",
+              "2017",
+              "Maternity benefit by direct transfer"
+            ],
+            [
+              "**POSHAN Abhiyaan**",
+              "2018",
+              "Convergence, technology and Jan Andolan; targets to cut stunting, undernutrition and low birth weight by 2 points a year and anaemia by 3"
+            ],
+            [
+              "Anaemia Mukt Bharat",
+              "2018",
+              "6 beneficiary groups × 6 interventions × 6 institutional mechanisms"
+            ],
+            [
+              "**Mission Saksham Anganwadi and Poshan 2.0**",
+              "2021",
+              "Merges ICDS nutrition, POSHAN Abhiyaan and the adolescent girls scheme; Poshan Tracker app"
+            ],
+            [
+              "National Iodine Deficiency Disorders Control Programme",
+              "1992",
+              "Universal iodised salt"
+            ],
+            [
+              "Vitamin A; weekly iron-folic acid supplementation",
+              "—",
+              "Biannual doses for children; tablets for adolescents"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Poshan Maah** is observed every September."
+            },
+            {
+              "text": "NFSA Schedule II fixes calories and protein for take-home rations and meals."
+            },
+            {
+              "text": "ICMR's National Institute of Nutrition (Hyderabad) issues the **Dietary Guidelines for Indians**, revised in 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fort",
+      "title": "Fortification and food-based approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Food",
+            "Fortified with"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Iron, folic acid, vitamin B12"
+            ],
+            [
+              "Wheat flour",
+              "Iron, folic acid, vitamin B12"
+            ],
+            [
+              "Edible oil; milk",
+              "Vitamins A and D"
+            ],
+            [
+              "Double fortified salt",
+              "Iodine and iron"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Fortified foods carry the **+F** logo under FSSAI's 2018 regulations."
+            },
+            {
+              "text": "**Biofortification** breeds nutrients into the crop itself, for example zinc wheat and iron pearl millet."
+            },
+            {
+              "text": "2023 was the UN **International Year of Millets**, on India's proposal; millets are promoted as 'Shree Anna'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "safety",
+      "title": "Food safety",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "The **Food Safety and Standards Act, 2006** merged older laws including the Prevention of Food Adulteration Act, 1954. **FSSAI**, New Delhi, sets standards and licenses food businesses; State food safety commissioners enforce."
+            },
+            {
+              "label": "Limits and labels",
+              "text": "Trans fat capped at 2%; total polar compounds in used cooking oil capped at 25% (RUCO collects it for biodiesel); front-of-pack nutrition labelling is under consideration."
+            },
+            {
+              "label": "Campaigns",
+              "text": "**Eat Right India** (2018); Clean Street Food Hubs; BHOG for places of worship; State Food Safety Index."
+            },
+            {
+              "label": "GM food",
+              "text": "FSSAI regulates genetically modified food; environmental release of GM crops needs the GEAC under the Environment Ministry."
+            },
+            {
+              "label": "Codex Alimentarius",
+              "text": "International food standards body of the FAO and WHO (1963); the WTO's SPS Agreement refers to it."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mark",
+            "Meaning",
+            "Authority"
+          ],
+          "rows": [
+            [
+              "FSSAI licence number and logo",
+              "Mandatory on packaged food",
+              "FSSAI"
+            ],
+            [
+              "Green dot / brown triangle",
+              "Vegetarian / non-vegetarian",
+              "FSSAI"
+            ],
+            [
+              "**AGMARK**",
+              "Voluntary grade for farm produce (1937 Act)",
+              "Directorate of Marketing and Inspection"
+            ],
+            [
+              "ISI mark",
+              "Mandatory for some items such as packaged drinking water",
+              "Bureau of Indian Standards"
+            ],
+            [
+              "Jaivik Bharat",
+              "Certified organic food",
+              "FSSAI with APEDA and PGS-India"
+            ],
+            [
+              "+F",
+              "Fortified",
+              "FSSAI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Wasting refers to low height for age. (2) ICDS is implemented by the Ministry of Health and Family Welfare. (3) FSSAI functions under the Ministry of Health and Family Welfare. How many are correct?",
+          "steps": [
+            "Statement 1: that is stunting; wasting is low weight for height. Incorrect.",
+            "Statement 2: the Ministry of Women and Child Development runs ICDS through anganwadis. Incorrect.",
+            "Statement 3: the 2006 Act places FSSAI under the Health Ministry. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fortification",
+            "definition": "Adding micronutrients to food during processing."
+          },
+          "b": {
+            "term": "Biofortification",
+            "definition": "Raising nutrient content through plant breeding or agronomy, before harvest."
+          },
+          "difference": "Factory step versus the crop itself.",
+          "test": "A new crop variety points to biofortification.",
+          "common_error": "Calling fortified rice kernels 'biofortified rice'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching term to measure: stunting with height-for-age, wasting with weight-for-height, underweight with weight-for-age. The first two are swapped."
+            },
+            {
+              "angle": "'Which of the following are the objectives of the National Nutrition Mission?' Awareness on malnutrition among mothers, reducing anaemia among children, women and adolescent girls (asked in 2017); promoting millets was the distractor."
+            },
+            {
+              "angle": "Statement set on FSSAI: replaced the PFA Act, 1954; under the Director General of Health Services? No: it is under the Health Ministry as an autonomous statutory body (asked in 2018)."
+            },
+            {
+              "angle": "Pair-matching mark to authority: AGMARK with DMI, ISI with BIS, +F and Jaivik Bharat with FSSAI."
+            },
+            {
+              "angle": "Chronological ordering: ICDS (1975), mid-day meal (1995), FSS Act (2006), NFSA (2013), POSHAN Abhiyaan (2018), Poshan 2.0 (2021)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

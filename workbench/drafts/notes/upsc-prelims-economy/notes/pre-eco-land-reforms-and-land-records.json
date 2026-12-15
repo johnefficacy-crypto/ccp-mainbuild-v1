@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-land-reforms-and-land-records",
+  "title": "Land reforms and land records: tenures, ceilings, DILRMP, SVAMITVA",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "035b028c-885a-4567-98ad-dc3df320acac",
+    "microtopic_name": "Land reforms and land records"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Indian Economic Development, chapter 'Indian Economy 1950-1990'",
+    "Constitution of India, Articles 31A, 31B, 300A and the Ninth Schedule",
+    "Department of Land Resources: DILRMP guidelines; Ministry of Panchayati Raj: SVAMITVA scheme",
+    "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013"
+  ],
+  "one_line": "Land is a State subject; post-1947 reform had four planks: abolition of intermediaries, tenancy reform, ceilings and consolidation. Titles in India are presumptive, which DILRMP and SVAMITVA try to firm up.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "systems",
+      "prompt": "Name the three colonial land revenue systems and their authors.",
+      "answer": "Zamindari or Permanent Settlement (Cornwallis, 1793); Ryotwari (Thomas Munro); Mahalwari (Holt Mackenzie, 1822).",
+      "section_key": "colonial"
+    },
+    {
+      "key": "a31",
+      "prompt": "Which amendment protected land reform laws from challenge?",
+      "answer": "The First Amendment, 1951: Articles 31A and 31B and the Ninth Schedule.",
+      "section_key": "law"
+    },
+    {
+      "key": "a300a",
+      "prompt": "Where does the right to property now sit?",
+      "answer": "Article 300A, a constitutional (not fundamental) right, after the 44th Amendment, 1978.",
+      "section_key": "law"
+    },
+    {
+      "key": "bhoodan",
+      "prompt": "Who began the Bhoodan movement and where?",
+      "answer": "Vinoba Bhave, at Pochampally (Telangana) on 18 April 1951.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "barga",
+      "prompt": "What was Operation Barga?",
+      "answer": "West Bengal's 1978 drive to record sharecroppers (bargadars) and give them security of tenure.",
+      "section_key": "reforms"
+    },
+    {
+      "key": "ulpin",
+      "prompt": "What is ULPIN?",
+      "answer": "Unique Land Parcel Identification Number or Bhu-Aadhaar: a 14-digit alphanumeric ID based on a parcel's coordinates.",
+      "section_key": "records"
+    },
+    {
+      "key": "svamitva",
+      "prompt": "What does SVAMITVA do?",
+      "answer": "Maps inhabited village (abadi) land by drone and issues property cards; launched 24 April 2020 by the Panchayati Raj Ministry.",
+      "section_key": "records"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why land reform",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At independence, land was held unequally and cultivated largely by tenants who paid high rents to intermediaries. The aim of reform was '**land to the tiller**': to raise output by giving cultivators a stake, and to reduce rural inequality. **Land** and **land revenue** are in the **State List** (entries 18 and 45), so each State passed its own laws, and results varied."
+        }
+      ]
+    },
+    {
+      "key": "colonial",
+      "title": "Colonial revenue systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Introduced",
+            "Region",
+            "Revenue settled with"
+          ],
+          "rows": [
+            [
+              "**Zamindari** (Permanent Settlement)",
+              "1793, Lord Cornwallis",
+              "Bengal, Bihar, Odisha, parts of Madras and Varanasi",
+              "Zamindars; fixed in perpetuity"
+            ],
+            [
+              "**Ryotwari**",
+              "1792 on; Alexander Read and Thomas Munro",
+              "Madras, Bombay, Assam",
+              "Individual cultivators (ryots); revised periodically"
+            ],
+            [
+              "**Mahalwari**",
+              "1822, Holt Mackenzie; revised by R.M. Bird",
+              "North-Western Provinces, Punjab, Central Provinces",
+              "Village or estate (mahal) collectively"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reforms",
+      "title": "Post-independence reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Plank",
+            "Content",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Abolition of intermediaries",
+              "Zamindari abolition Acts from 1950",
+              "Most successful: about two crore tenants came into direct contact with the State"
+            ],
+            [
+              "Tenancy reform",
+              "Regulation of rent, security of tenure, ownership to tenants",
+              "Strong in West Bengal and Kerala; evasion through 'personal cultivation' elsewhere"
+            ],
+            [
+              "**Ceilings**",
+              "Limit on holdings; surplus to the landless. National guidelines of 1972: 10-18 acres of the best land, up to 54 acres of dry land",
+              "Limited, because of benami transfers and exemptions"
+            ],
+            [
+              "**Consolidation**",
+              "Pooling scattered plots into compact blocks",
+              "Worked in Punjab, Haryana and western Uttar Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Bhoodan** (1951) and **Gramdan** (1952): voluntary gifts of land and of whole villages, led by Vinoba Bhave."
+            },
+            {
+              "text": "The **Kumarappa Committee** (Congress Agrarian Reforms Committee, 1949) set the agenda."
+            },
+            {
+              "text": "NITI Aayog's **Model Agricultural Land Leasing Act, 2016** (T. Haque panel) proposes to legalise leasing while protecting owners' title."
+            },
+            {
+              "text": "The **Forest Rights Act, 2006** recognises land rights of forest dwellers; the tribal-welfare note covers it."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "holding-size",
+              "claim": "Agriculture Census 2015-16",
+              "value": "Average holding 1.08 hectares; small and marginal holdings (below 2 hectares) are 86.1% of holdings and 47.3% of area",
+              "as_of": "2018-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitution and acquisition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "First Amendment, 1951",
+              "Article 31A (saves laws acquiring estates), Article 31B and the **Ninth Schedule**"
+            ],
+            [
+              "*Kesavananda Bharati* (1973); *I.R. Coelho* (2007)",
+              "Ninth Schedule laws added after 24 April 1973 can be tested against the basic structure"
+            ],
+            [
+              "44th Amendment, 1978",
+              "Deleted Articles 19(1)(f) and 31; inserted **Article 300A**"
+            ],
+            [
+              "Land Acquisition Act, 1894",
+              "Colonial law on compulsory acquisition; replaced in 2013"
+            ],
+            [
+              "**RFCTLARR Act, 2013**",
+              "In force 1 January 2014: consent of 80% of owners for private projects and 70% for PPP; social impact assessment; compensation up to four times market value in rural and twice in urban areas; rehabilitation and resettlement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "records",
+      "title": "Land records modernisation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "National Land Records Modernisation Programme",
+              "2008",
+              "Computerise records and registration"
+            ],
+            [
+              "**DILRMP**",
+              "2016 (Central Sector Scheme)",
+              "Digitise records of rights and maps, link registration with records, modern record rooms"
+            ],
+            [
+              "**ULPIN** / Bhu-Aadhaar",
+              "2021",
+              "14-digit ID for every land parcel"
+            ],
+            [
+              "NGDRS",
+              "—",
+              "Common software for registration of documents"
+            ],
+            [
+              "**SVAMITVA**",
+              "2020",
+              "Drone survey of village abadi; property cards usable as collateral; Survey of India is the technology partner"
+            ],
+            [
+              "NAKSHA",
+              "2025",
+              "Pilot survey of urban land in selected towns"
+            ],
+            [
+              "Digital crop survey; farmer registry",
+              "2023-25",
+              "Part of the Agri Stack digital infrastructure"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India follows **presumptive titling**: registration records a transaction, not ownership, so title can be disputed. A **conclusive (Torrens) title** would be guaranteed by the State."
+            },
+            {
+              "text": "Record of rights, mutation register and cadastral map are the three core records; they are kept by State revenue departments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Under the Ryotwari system, revenue was settled directly with the cultivator. (2) The right to property is a fundamental right under Article 300A. (3) SVAMITVA surveys agricultural fields to fix land ceilings. How many are correct?",
+          "steps": [
+            "Statement 1: that is the defining feature of Ryotwari. Correct.",
+            "Statement 2: Article 300A is outside Part III; it is a constitutional, legal right. Incorrect.",
+            "Statement 3: it maps inhabited (abadi) areas of villages for property cards. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Presumptive title",
+            "definition": "Records presume ownership from registered deeds; open to challenge."
+          },
+          "b": {
+            "term": "Conclusive title",
+            "definition": "State certifies and guarantees ownership; the register is final."
+          },
+          "difference": "Evidence of a transaction versus State-guaranteed ownership.",
+          "test": "India's Registration Act, 1908 registers deeds, not titles.",
+          "common_error": "Saying a registered sale deed is conclusive proof of ownership."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching system to region and person: Permanent Settlement with Cornwallis and Bengal, Ryotwari with Munro and Madras, Mahalwari with Holt Mackenzie and the north-west."
+            },
+            {
+              "angle": "Statement set on the four planks: abolition of intermediaries succeeded most; ceilings least. Trap: 'ceiling laws allowed no exemptions'; plantations and several other categories were exempt."
+            },
+            {
+              "angle": "Statement set on the 2013 Act: 80% and 70% consent; social impact assessment. Trap: swapping the two percentages."
+            },
+            {
+              "angle": "Chronological ordering: Permanent Settlement (1793), Mahalwari (1822), First Amendment (1951), Bhoodan (1951), 44th Amendment (1978)."
+            },
+            {
+              "angle": "Statement set on SVAMITVA: Panchayati Raj Ministry, drones, abadi areas, property cards. Trap: 'implemented by the Department of Land Resources'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

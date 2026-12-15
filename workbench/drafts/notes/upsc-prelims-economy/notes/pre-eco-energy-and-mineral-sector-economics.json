@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-energy-and-mineral-sector-economics",
+  "title": "Energy and minerals: laws, pricing, reserves and targets",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "61e36414-bbb9-44f8-895a-eba8665b29c4",
+    "microtopic_name": "Energy and mineral sector economics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mines and Minerals (Development and Regulation) Act, 1957 (amended 2015, 2021, 2023)",
+    "Electricity Act, 2003",
+    "Ministry of Petroleum and Natural Gas: HELP 2016; Ministry of Power and MNRE capacity statements",
+    "Economic Survey 2025-26, Ministry of Finance"
+  ],
+  "one_line": "India imports close to nine-tenths of its crude oil, has crossed 50% non-fossil share in installed power capacity, and auctions major minerals under the MMDR Act, 1957.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "non-fossil",
+      "prompt": "What is India's non-fossil capacity target for 2030?",
+      "answer": "500 GW of non-fossil electricity capacity, and about half of energy requirement from renewables; net zero by 2070.",
+      "section_key": "power"
+    },
+    {
+      "key": "help",
+      "prompt": "What replaced NELP in 2016?",
+      "answer": "The Hydrocarbon Exploration and Licensing Policy: single licence for all hydrocarbons, revenue sharing, open acreage licensing.",
+      "section_key": "oil"
+    },
+    {
+      "key": "spr",
+      "prompt": "Where are India's strategic petroleum reserves?",
+      "answer": "Visakhapatnam, Mangaluru and Padur: 5.33 million tonnes in underground rock caverns.",
+      "section_key": "oil"
+    },
+    {
+      "key": "minor",
+      "prompt": "Who makes rules for minor minerals?",
+      "answer": "State Governments, under section 15 of the MMDR Act; the Centre regulates major minerals.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "dmf",
+      "prompt": "What is a District Mineral Foundation?",
+      "answer": "A non-profit trust in each mining district, funded by a share of royalty, for the benefit of mining-affected people (2015 amendment).",
+      "section_key": "minerals"
+    },
+    {
+      "key": "critical",
+      "prompt": "What changed for critical minerals in 2023?",
+      "answer": "The Centre alone auctions 24 critical and strategic minerals; six minerals including lithium were removed from the atomic list.",
+      "section_key": "minerals"
+    },
+    {
+      "key": "coal",
+      "prompt": "When was commercial coal mining opened to private firms?",
+      "answer": "2020, ending the captive-use restriction; coal had been nationalised in 1973.",
+      "section_key": "coal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it is an economic issue",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Energy is India's largest import item and a driver of inflation, the current account and the fiscal position through subsidies. **Coal** is the main domestic fuel; **oil and gas** are largely imported; **renewables** are the growth area. Electricity is a **Concurrent** subject; regulation of mines and oilfields is on the **Union List** (entries 53, 54) to the extent Parliament declares, with States owning the minerals on land."
+        }
+      ]
+    },
+    {
+      "key": "power",
+      "title": "Electricity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Electricity Act, 2003",
+              "text": "Delicensed generation; open access; independent regulators (**CERC**, State commissions) and an Appellate Tribunal; unbundling of State electricity boards."
+            },
+            {
+              "label": "Distribution",
+              "text": "The weak link: aggregate technical and commercial (AT&C) losses and the gap between cost and revenue. Schemes: UDAY (2015), Revamped Distribution Sector Scheme (2021, smart meters)."
+            },
+            {
+              "label": "Commitments (updated NDC, 2022)",
+              "text": "Emissions intensity of GDP down 45% from 2005 by 2030; about **50% of installed capacity** from non-fossil sources by 2030; **net zero by 2070**."
+            },
+            {
+              "label": "Programmes",
+              "text": "National Solar Mission (2010); PM-KUSUM (2019); **National Green Hydrogen Mission** (2023, 5 million tonnes a year by 2030); PM Surya Ghar (2024, rooftop solar for one crore homes)."
+            },
+            {
+              "label": "Bodies",
+              "text": "International Solar Alliance (2015, Gurugram); Global Biofuels Alliance (2023)."
+            },
+            {
+              "label": "Nuclear",
+              "text": "A 2025 law replaced the Atomic Energy Act, 1962 and the 2010 liability law and opened the sector to private participation; target of 100 GW by 2047."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nonfossil-cap",
+              "claim": "Non-fossil installed capacity",
+              "value": "300.5 GW of about 552 GW total on 31 July 2026 (over 54%); 50% was crossed in June 2025",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of New and Renewable Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "oil",
+      "title": "Oil and gas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Topic",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Import dependence",
+              "Crude oil close to 88-89%; natural gas about half"
+            ],
+            [
+              "Exploration policy",
+              "NELP (1997-99): production sharing. **HELP (2016)**: revenue sharing, uniform licence, **Open Acreage Licensing**, pricing freedom"
+            ],
+            [
+              "Fuel pricing",
+              "Petrol deregulated June 2010; diesel October 2014; daily revision since 2017"
+            ],
+            [
+              "Gas pricing",
+              "Kirit Parikh panel (2023): domestic gas at 10% of the Indian crude basket price, with a floor and a ceiling"
+            ],
+            [
+              "**Strategic reserves**",
+              "ISPRL: Visakhapatnam 1.33, Mangaluru 1.5, Padur 2.5 million tonnes; phase II at Chandikhol and Padur"
+            ],
+            [
+              "Ethanol blending",
+              "20% blending (E20) target advanced to 2025-26; National Policy on Biofuels, 2018"
+            ],
+            [
+              "Law",
+              "Oilfields (Regulation and Development) Act, 1948, amended in 2025 to separate petroleum leases from mining leases"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A rise in crude prices widens the current account deficit, weakens the rupee and raises inflation and the fertiliser and LPG subsidy bill."
+        }
+      ]
+    },
+    {
+      "key": "coal",
+      "title": "Coal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1973",
+              "Coal Mines (Nationalisation) Act; Coal India Limited formed in 1975"
+            ],
+            [
+              "1993",
+              "Captive mining allowed for specified end-uses"
+            ],
+            [
+              "2014-15",
+              "Supreme Court cancels 204 block allocations; Coal Mines (Special Provisions) Act brings auctions"
+            ],
+            [
+              "**2020**",
+              "Commercial mining by private firms without end-use restriction; revenue-share auctions"
+            ],
+            [
+              "2024-25",
+              "Production crosses one billion tonnes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India is the world's second-largest producer and consumer of coal, yet imports **coking coal** for steel and some high-grade thermal coal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "minerals",
+      "title": "Minerals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Major minerals",
+              "Centre frames the law; States grant concessions, by **auction** since 2015"
+            ],
+            [
+              "Minor minerals",
+              "Building stone, gravel, ordinary sand, clay and others notified; States make rules (section 15)"
+            ],
+            [
+              "2015 amendment",
+              "Auctions; 50-year leases; **District Mineral Foundation**; National Mineral Exploration Trust"
+            ],
+            [
+              "2021 amendment",
+              "Ended the captive and merchant mine distinction"
+            ],
+            [
+              "**2023 amendment**",
+              "Exploration licence; Centre auctions 24 critical and strategic minerals; lithium, beryllium, niobium, titanium, tantalum and zirconium taken off the atomic minerals list"
+            ],
+            [
+              "Critical minerals list",
+              "30 minerals identified in June 2023, including lithium, cobalt, nickel, graphite and rare earths"
+            ],
+            [
+              "KABIL",
+              "2019 joint venture of NALCO, Hindustan Copper and MECL to acquire mineral assets abroad"
+            ],
+            [
+              "Institutions",
+              "Geological Survey of India (1851, Kolkata); Indian Bureau of Mines (Nagpur)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "In *Mineral Area Development Authority v. SAIL* (2024) a nine-judge bench held that **royalty is not a tax** and States can tax mineral rights."
+            },
+            {
+              "text": "India joined the **Minerals Security Partnership** in June 2023."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ncmm",
+              "claim": "National Critical Mineral Mission",
+              "value": "Approved January 2025 with an outlay of ₹16,300 crore over seven years, plus expected PSU investment",
+              "as_of": "2025-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Mines"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) State Governments have the power to frame rules for minor minerals. (2) Under HELP, contracts are based on production sharing. (3) District Mineral Foundations are funded by contributions from mining lease holders. How many are correct?",
+          "steps": [
+            "Statement 1: section 15 of the MMDR Act. Correct.",
+            "Statement 2: HELP moved to revenue sharing; production sharing was the NELP model. Incorrect.",
+            "Statement 3: lessees pay a percentage of royalty to the DMF. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Production sharing contract",
+            "definition": "Contractor first recovers costs; the remaining 'profit oil' is shared with the Government."
+          },
+          "b": {
+            "term": "Revenue sharing contract",
+            "definition": "Government takes a bid share of gross revenue from the start; costs are the contractor's concern."
+          },
+          "difference": "Cost recovery comes first in one, not in the other.",
+          "test": "NELP used production sharing; HELP uses revenue sharing.",
+          "common_error": "Attributing cost-recovery disputes to HELP."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on minor minerals: sand is a minor mineral; States make rules; the Centre can notify minor minerals (asked in 2019)."
+            },
+            {
+              "angle": "Pair-matching place to facility: Padur, Mangaluru and Visakhapatnam with strategic petroleum reserves; Chandikhol with the planned phase II."
+            },
+            {
+              "angle": "Statement set on DMF: created by the 2015 amendment, district-level trust, funds PM Khanij Kshetra Kalyan Yojana. Trap: 'funded by the Union Budget'."
+            },
+            {
+              "angle": "Chronological ordering: coal nationalisation (1973), NELP (1997), Electricity Act (2003), HELP (2016), commercial coal mining (2020)."
+            },
+            {
+              "angle": "Assertion-reason: higher crude prices pressure the rupee, because India imports most of its crude and pays in dollars."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

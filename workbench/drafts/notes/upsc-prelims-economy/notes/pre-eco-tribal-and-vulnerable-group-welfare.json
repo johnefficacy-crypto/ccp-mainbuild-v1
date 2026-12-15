@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-tribal-and-vulnerable-group-welfare",
+  "title": "Tribal and vulnerable groups: constitutional safeguards, PVTGs, schemes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "74a4adff-6ef9-415c-80eb-60a9173e8c47",
+    "microtopic_name": "Tribal and vulnerable group welfare"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 244, 275(1), 338A, 342; Fifth and Sixth Schedules",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996; Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "Ministry of Tribal Affairs: PM-JANMAN and Dharti Aaba Janjatiya Gram Utkarsh Abhiyan guidelines",
+    "Report of the High Level Committee on Tribal Communities (Virginius Xaxa, 2014)"
+  ],
+  "one_line": "Scheduled Tribes are 8.6% of the population (2011); the Fifth Schedule covers scheduled areas in ten States, the Sixth four north-eastern States, and 75 tribal groups are classed as PVTGs.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "a342",
+      "prompt": "Who specifies the Scheduled Tribes?",
+      "answer": "The President, by notification for each State after consulting the Governor (Article 342); only Parliament can amend the list.",
+      "section_key": "const"
+    },
+    {
+      "key": "fifth",
+      "prompt": "Which States have Fifth Schedule areas?",
+      "answer": "Ten: Andhra Pradesh, Telangana, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan.",
+      "section_key": "const"
+    },
+    {
+      "key": "sixth",
+      "prompt": "Which States does the Sixth Schedule cover?",
+      "answer": "Assam, Meghalaya, Tripura and Mizoram, through autonomous district councils.",
+      "section_key": "const"
+    },
+    {
+      "key": "pvtg",
+      "prompt": "How many PVTGs are there and what are the criteria?",
+      "answer": "75 groups: pre-agricultural technology, low literacy, stagnant or declining population, subsistence economy.",
+      "section_key": "pvtg"
+    },
+    {
+      "key": "fra",
+      "prompt": "What is the nodal ministry and cut-off date under the Forest Rights Act?",
+      "answer": "Ministry of Tribal Affairs; occupation before 13 December 2005, and three generations (75 years) for other traditional forest dwellers.",
+      "section_key": "laws"
+    },
+    {
+      "key": "janman",
+      "prompt": "What is PM-JANMAN?",
+      "answer": "A mission for PVTG habitations launched 15 November 2023 with about ₹24,104 crore: 11 interventions through nine ministries.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "ncst",
+      "prompt": "Which amendment created a separate National Commission for Scheduled Tribes?",
+      "answer": "The 89th Amendment, 2003, inserting Article 338A; the Commission came into being in 2004.",
+      "section_key": "const"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who and how many",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution does not define a Scheduled Tribe; **Article 366(25)** refers to communities notified under **Article 342**. The Lokur Committee (1965) criteria are primitive traits, distinctive culture, geographical isolation, shyness of contact and backwardness. Census 2011 counted **10.45 crore** Scheduled Tribe persons, **8.6%** of the population. Madhya Pradesh has the largest number; Mizoram and Lakshadweep the highest shares; Punjab, Haryana, Delhi, Chandigarh and Puducherry have no notified tribes."
+        }
+      ]
+    },
+    {
+      "key": "const",
+      "title": "Constitutional safeguards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "**244(1); Fifth Schedule**",
+              "Scheduled Areas in ten States: **Tribes Advisory Council**; Governor's annual report to the President; Governor may bar or modify laws and regulate land transfer"
+            ],
+            [
+              "**244(2); Sixth Schedule**",
+              "Tribal areas of Assam, Meghalaya, Tripura, Mizoram: **autonomous district and regional councils** with legislative, judicial and financial powers"
+            ],
+            [
+              "275(1)",
+              "Grants from the Consolidated Fund of India for tribal welfare and scheduled areas"
+            ],
+            [
+              "330, 332",
+              "Reserved seats in the Lok Sabha and State Assemblies"
+            ],
+            [
+              "**338A**",
+              "National Commission for Scheduled Tribes"
+            ],
+            [
+              "339",
+              "President may appoint a commission on scheduled areas: Dhebar (1960), Bhuria (2002)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The President declares Scheduled Areas; the Sixth Schedule can be amended by Parliament by ordinary law."
+        }
+      ]
+    },
+    {
+      "key": "laws",
+      "title": "Key laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Core content"
+          ],
+          "rows": [
+            [
+              "**PESA, 1996**",
+              "Extends Part IX to Fifth Schedule areas with changes; the **Gram Sabha** must be consulted on land acquisition and holds powers over minor forest produce, minor minerals, village markets, money-lending and prohibition; based on the Dileep Singh Bhuria Committee"
+            ],
+            [
+              "**Forest Rights Act, 2006**",
+              "Individual rights up to 4 hectares, community forest rights and habitat rights for PVTGs; the Gram Sabha starts the claims process"
+            ],
+            [
+              "Fifth Schedule regulations",
+              "State laws barring transfer of tribal land to non-tribals; *Samatha* (1997) applied this to mining leases"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Tribal Sub-Plan (1974-75)**, now the Development Action Plan for STs: ministries earmark funds in proportion to the ST population."
+            },
+            {
+              "text": "The **Xaxa Committee (2014)** reviewed the socio-economic, health and educational status of tribes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pvtg",
+      "title": "Particularly vulnerable tribal groups",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Dhebar Commission (1960-61) noted unequal development among tribes; **52** 'primitive tribal groups' were identified in 1975 and **23** added in 1993, making **75** across 18 States and the Andaman and Nicobar Islands. The name changed to PVTG in 2006."
+            },
+            {
+              "text": "**Odisha** has the most (13)."
+            },
+            {
+              "text": "Examples: Jarawa, Onge, Sentinelese and Shompen (Andaman and Nicobar); Baiga (Madhya Pradesh); Birhor (Jharkhand); Dongria Kondh (Odisha); Toda (Tamil Nadu); Cholanaikkan (Kerala); Raji (Uttarakhand)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme or body",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "TRIFED",
+              "1987",
+              "Marketing of tribal produce; Tribes India outlets"
+            ],
+            [
+              "**Eklavya Model Residential Schools**",
+              "1997-98; expanded 2018",
+              "Residential schools in blocks with over 50% ST population and at least 20,000 tribal persons"
+            ],
+            [
+              "**Van Dhan Vikas Kendras**",
+              "2018",
+              "Value addition to forest produce by tribal self-help groups"
+            ],
+            [
+              "National Sickle Cell Anaemia Elimination Mission",
+              "1 July 2023",
+              "Screening in tribal areas; elimination by 2047"
+            ],
+            [
+              "**PM-JANMAN**",
+              "15 November 2023",
+              "Housing, roads, water, health, education and livelihoods for PVTG habitations"
+            ],
+            [
+              "**Dharti Aaba Janjatiya Gram Utkarsh Abhiyan**",
+              "2 October 2024",
+              "Saturation of services in about 63,000 tribal-majority villages; 25 interventions by 17 ministries"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "janman-outlay",
+              "claim": "PM-JANMAN outlay and period",
+              "value": "₹24,104 crore (Centre ₹15,336 crore) for 2023-24 to 2025-26; check extension",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            },
+            {
+              "key": "dajgua-outlay",
+              "claim": "Dharti Aaba Abhiyan outlay",
+              "value": "₹79,156 crore over five years from 2024-25",
+              "as_of": "2024-09-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Tribal Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other vulnerable groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Law or body",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Scheduled Castes",
+              "Article 341; NCSC under Article 338",
+              "16.6% of population (2011)"
+            ],
+            [
+              "Denotified, nomadic and semi-nomadic tribes",
+              "Renke (2008) and Idate (2017) Commissions; SEED scheme (2022)",
+              "The Criminal Tribes Act, 1871 was repealed in 1952"
+            ],
+            [
+              "Persons with disabilities",
+              "Rights of Persons with Disabilities Act, 2016",
+              "21 disabilities; 4% reservation in government jobs; Accessible India Campaign"
+            ],
+            [
+              "Minorities",
+              "National Commission for Minorities Act, 1992",
+              "Six notified communities; Jains added in 2014"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The Governor of a State can declare a community to be a Scheduled Tribe. (2) Under PESA the Gram Sabha has ownership of minor forest produce. (3) The Sixth Schedule applies to Manipur. How many are correct?",
+          "steps": [
+            "Statement 1: the President notifies under Article 342, after consulting the Governor; changes need an Act of Parliament. Incorrect.",
+            "Statement 2: PESA endows Gram Sabhas and Panchayats with ownership of minor forest produce. Correct.",
+            "Statement 3: only Assam, Meghalaya, Tripura and Mizoram; Manipur's hill areas have district councils under a State law and Article 371C. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifth Schedule",
+            "definition": "Scheduled Areas in ten States; Governor-centred; Tribes Advisory Council advises."
+          },
+          "b": {
+            "term": "Sixth Schedule",
+            "definition": "Tribal areas in four north-eastern States; elected autonomous councils make laws."
+          },
+          "difference": "Executive protection through the Governor versus self-government through councils.",
+          "test": "Autonomous district councils mean the Sixth Schedule.",
+          "common_error": "Placing Nagaland or Arunachal Pradesh under the Sixth Schedule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on PVTGs: 75 groups, in 18 States and one UT, four criteria. Trap: 'declared under the Fifth Schedule' or 'Konda Reddi is not a PVTG' (asked in 2019)."
+            },
+            {
+              "angle": "'Under which Schedule can transfer of tribal land to private parties for mining be declared null and void?' Fifth Schedule (asked in 2019)."
+            },
+            {
+              "angle": "Statement set on the Forest Rights Act: nodal ministry Tribal Affairs, Gram Sabha initiates claims, habitat rights for PVTGs. Trap: 'Environment Ministry is nodal'."
+            },
+            {
+              "angle": "Pair-matching tribe to State: Baiga with Madhya Pradesh, Toda with Tamil Nadu, Dongria Kondh with Odisha, Jarawa with the Andamans, Raji with Uttarakhand."
+            },
+            {
+              "angle": "Chronological ordering: Fifth Schedule (1950), Tribal Sub-Plan (1974), PESA (1996), NCST (2004), Forest Rights Act (2006), PM-JANMAN (2023)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

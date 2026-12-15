@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-balance-of-payments",
+  "title": "Balance of payments: current and capital accounts, convertibility",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "71716840-b028-4707-bea4-2fd3ea3b8830",
+    "microtopic_name": "Balance of payments"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Balance of Payments Manual for India and quarterly BoP press releases",
+    "IMF, Balance of Payments and International Investment Position Manual (BPM6)",
+    "Foreign Exchange Management Act, 1999",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 6 (Open Economy Macroeconomics)"
+  ],
+  "one_line": "The balance of payments records all transactions between residents and the rest of the world; India typically runs a goods deficit offset partly by services and remittances, leaving a small current account deficit.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ca",
+      "prompt": "What does the current account contain?",
+      "answer": "Trade in goods, trade in services, primary income (investment income, wages) and secondary income (transfers such as remittances).",
+      "section_key": "structure"
+    },
+    {
+      "key": "invisibles",
+      "prompt": "What are 'invisibles'?",
+      "answer": "Services, income and transfers: every current account item other than merchandise.",
+      "section_key": "structure"
+    },
+    {
+      "key": "kacc",
+      "prompt": "Where are FDI, FPI and external loans recorded?",
+      "answer": "In the capital account (the financial account under BPM6).",
+      "section_key": "structure"
+    },
+    {
+      "key": "conv",
+      "prompt": "When did the rupee become convertible on the current account?",
+      "answer": "August 1994, when India accepted IMF Article VIII obligations.",
+      "section_key": "convert"
+    },
+    {
+      "key": "tarapore",
+      "prompt": "Which committee laid a road map for capital account convertibility?",
+      "answer": "The S.S. Tarapore Committees of 1997 and 2006.",
+      "section_key": "convert"
+    },
+    {
+      "key": "lrs",
+      "prompt": "What is the Liberalised Remittance Scheme limit?",
+      "answer": "US$250,000 per resident individual per financial year.",
+      "section_key": "convert"
+    },
+    {
+      "key": "fema",
+      "prompt": "Which law replaced FERA?",
+      "answer": "The Foreign Exchange Management Act, 1999, in force from 1 June 2000; violations became civil, not criminal, offences.",
+      "section_key": "convert"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What it is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **balance of payments (BoP)** is a systematic record of all economic transactions between residents of a country and the rest of the world in a period. It uses **double-entry** book-keeping, so in an accounting sense it always balances; 'deficit' or 'surplus' refers to a part of it. The **RBI** compiles India's BoP every quarter. **Autonomous** transactions are made for their own sake; **accommodating** ones (reserve changes) fill the gap."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Structure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Item",
+            "India's usual position"
+          ],
+          "rows": [
+            [
+              "**Current**",
+              "Merchandise (goods) trade",
+              "Deficit: crude oil, gold and electronics are large imports"
+            ],
+            [
+              "**Current**",
+              "Services",
+              "Surplus, led by software and business services"
+            ],
+            [
+              "**Current**",
+              "Primary income",
+              "Deficit: interest, dividends and profits paid abroad exceed receipts"
+            ],
+            [
+              "**Current**",
+              "Secondary income (transfers)",
+              "Surplus: India is the world's largest recipient of remittances"
+            ],
+            [
+              "**Capital**",
+              "Foreign investment: FDI and FPI",
+              "Net inflow in most years"
+            ],
+            [
+              "**Capital**",
+              "Loans: external assistance, commercial borrowings, trade credit",
+              "Net inflow"
+            ],
+            [
+              "**Capital**",
+              "Banking capital, including NRI deposits",
+              "Net inflow"
+            ],
+            [
+              "Errors and omissions",
+              "Statistical discrepancy",
+              "Small"
+            ],
+            [
+              "Overall balance",
+              "Current + capital + errors",
+              "Equals the change in foreign exchange reserves"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Balance of trade** = exports minus imports of goods only. **Current account balance** adds invisibles."
+            },
+            {
+              "text": "Current account deficit = investment minus domestic saving; it must be financed by capital inflows or by drawing down reserves."
+            },
+            {
+              "text": "Under the IMF's **BPM6** the old capital account is split into a narrow **capital account** (capital transfers) and a **financial account**; Indian textbooks still use the two-account form."
+            },
+            {
+              "text": "Gold imports are merchandise; software exports are services; a worker's remittance is a transfer; interest on an external loan is primary income; the loan itself is capital account."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cad-fy26",
+              "claim": "Current account deficit, 2025-26",
+              "value": "US$25.2 billion, 0.6% of GDP (US$22.9 billion, 0.6%, in 2024-25)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "remit",
+              "claim": "Remittances to India",
+              "value": "About US$135 billion of gross private transfers in 2024-25, the highest in the world",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "fx-res-bop",
+              "claim": "Foreign exchange reserves",
+              "value": "About US$698.6 billion (week ended 4 December 2026): foreign currency assets, gold, SDRs and IMF reserve position",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "convert",
+      "title": "Convertibility and exchange control",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1973",
+              "Foreign Exchange Regulation Act: strict control"
+            ],
+            [
+              "1991",
+              "BoP crisis: reserves cover about three weeks of imports; rupee devalued"
+            ],
+            [
+              "1992",
+              "LERMS: dual exchange rate, 40% of receipts surrendered at the official rate"
+            ],
+            [
+              "1993",
+              "Unified, market-determined exchange rate"
+            ],
+            [
+              "**1994**",
+              "**Current account convertibility** (August); IMF Article VIII"
+            ],
+            [
+              "1997, 2006",
+              "Tarapore Committees on capital account convertibility: preconditions on fiscal deficit, inflation, bank NPAs"
+            ],
+            [
+              "2000",
+              "**FEMA, 1999** in force (1 June); FERA repealed"
+            ],
+            [
+              "2004",
+              "Liberalised Remittance Scheme introduced at US$25,000"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The rupee is **fully convertible on the current account** and **partly convertible on the capital account**: FDI and FPI are largely free, while resident outflows and debt inflows have limits."
+            },
+            {
+              "text": "Under FEMA, the **RBI** regulates capital account transactions in debt instruments and the **Central Government** those in non-debt instruments (2019 change)."
+            },
+            {
+              "text": "**LRS**: resident individuals may remit up to **US$250,000** a year for permitted current or capital account purposes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Twin deficits",
+              "definition": "Fiscal deficit and current account deficit together."
+            },
+            {
+              "term": "J-curve",
+              "definition": "After a depreciation the trade balance worsens first and improves later, as volumes adjust."
+            },
+            {
+              "term": "Marshall-Lerner condition",
+              "definition": "Depreciation improves the trade balance only if export and import demand elasticities sum to more than one."
+            },
+            {
+              "term": "Import cover",
+              "definition": "Months of imports that reserves can pay for."
+            },
+            {
+              "term": "International investment position",
+              "definition": "Stock of external financial assets and liabilities; India is a net debtor."
+            },
+            {
+              "term": "Hot money",
+              "definition": "Short-term capital that moves quickly in search of returns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following items: (1) remittances from Indians working in the Gulf; (2) foreign portfolio investment in Indian shares; (3) export of software services; (4) external commercial borrowing by an Indian company. How many belong to the current account?",
+          "steps": [
+            "Item 1: unrequited private transfer, secondary income. Current account.",
+            "Item 2: purchase of a financial asset. Capital account.",
+            "Item 3: trade in services, an invisible. Current account.",
+            "Item 4: a loan, which creates a liability. Capital account.",
+            "Count: two."
+          ],
+          "answer": "Two items (1 and 3) belong to the current account."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Balance of trade",
+            "definition": "Exports minus imports of goods only."
+          },
+          "b": {
+            "term": "Current account balance",
+            "definition": "Goods balance plus services, income and transfers."
+          },
+          "difference": "The current account adds invisibles to the trade balance.",
+          "test": "A country can have a trade deficit and a current account surplus if invisibles are large.",
+          "common_error": "Treating a merchandise trade deficit as the current account deficit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following constitute the capital account?' Foreign loans, FDI and portfolio investment do; private remittances do not (asked in this form)."
+            },
+            {
+              "angle": "Statement set on convertibility: full on current account since 1994, partial on capital account. Trap: 'rupee is fully convertible'."
+            },
+            {
+              "angle": "Assertion-reason: India's current account deficit is smaller than its trade deficit, because of net invisibles (services and remittances)."
+            },
+            {
+              "angle": "Pair-matching committee or law to subject: Tarapore with capital account convertibility, FEMA with foreign exchange management, LERMS with the dual rate of 1992."
+            },
+            {
+              "angle": "Chronological ordering: FERA (1973), LERMS (1992), unified rate (1993), current account convertibility (1994), FEMA (2000)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

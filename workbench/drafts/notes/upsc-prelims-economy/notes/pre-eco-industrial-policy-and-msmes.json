@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-industrial-policy-and-msmes",
+  "title": "Industrial policy, IIP and core industries, MSME definitions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "e50a7e81-80f6-46ce-8d0a-e3ab7ed6ce81",
+    "microtopic_name": "Industrial policy and MSMEs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Industrial Policy Resolutions of 1948 and 1956; Statement on Industrial Policy, 24 July 1991",
+    "Micro, Small and Medium Enterprises Development Act, 2006 and the classification notification of 2025",
+    "MoSPI: Index of Industrial Production (base 2011-12); Office of the Economic Adviser: Index of Eight Core Industries",
+    "NCERT Class XI, Indian Economic Development, chapters on 1950-90 and on liberalisation"
+  ],
+  "one_line": "The 1991 policy ended licensing for most industries and opened the door to private and foreign investment; MSMEs are classified by both investment and turnover under limits revised from 1 April 2025.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "y1956",
+      "prompt": "What did the Industrial Policy Resolution of 1956 do?",
+      "answer": "Classified industries into three schedules, reserving 17 for the State; it gave the public sector the leading role.",
+      "section_key": "policies"
+    },
+    {
+      "key": "y1991",
+      "prompt": "Name three changes of the 1991 policy.",
+      "answer": "Industrial licensing abolished for most industries; public sector reservation cut; MRTP asset limits removed and foreign investment allowed automatically up to 51%.",
+      "section_key": "policies"
+    },
+    {
+      "key": "core",
+      "prompt": "Which are the eight core industries?",
+      "answer": "Coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity: 40.27% of the IIP.",
+      "section_key": "indices"
+    },
+    {
+      "key": "core-top",
+      "prompt": "Which core industry has the highest weight?",
+      "answer": "Refinery products (28.04%), followed by electricity and steel; fertilisers has the lowest.",
+      "section_key": "indices"
+    },
+    {
+      "key": "micro",
+      "prompt": "Define a micro enterprise (from April 2025).",
+      "answer": "Investment in plant and machinery up to ₹2.5 crore and turnover up to ₹10 crore.",
+      "section_key": "msme"
+    },
+    {
+      "key": "days",
+      "prompt": "Within how many days must a buyer pay a micro or small supplier?",
+      "answer": "45 days at most, under the MSMED Act; delayed payment attracts compound interest at three times the bank rate.",
+      "section_key": "msme"
+    },
+    {
+      "key": "pli",
+      "prompt": "What is the PLI scheme?",
+      "answer": "Production Linked Incentive (2020): payouts on incremental sales in 14 sectors, with an outlay of about ₹1.97 lakh crore.",
+      "section_key": "policies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From control to competition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Until 1991 India ran industry through licences, public sector reservation and import controls, the '**licence-permit raj**' built on the **Industries (Development and Regulation) Act, 1951**. The balance-of-payments crisis of 1991 led to **liberalisation, privatisation and globalisation**. Policy since then promotes manufacturing through incentives and ease of doing business instead of control."
+        }
+      ]
+    },
+    {
+      "key": "policies",
+      "title": "Policy milestones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Policy",
+            "Content"
+          ],
+          "rows": [
+            [
+              "1948",
+              "Industrial Policy Resolution",
+              "Mixed economy; four categories of industry"
+            ],
+            [
+              "1951",
+              "Industries (D&R) Act",
+              "Licensing of scheduled industries"
+            ],
+            [
+              "**1956**",
+              "Industrial Policy Resolution",
+              "Schedule A: 17 industries for the State; Schedule B: 12, State to lead; Schedule C: private. Called the 'economic constitution'"
+            ],
+            [
+              "1969; 1973",
+              "MRTP Act; FERA",
+              "Limits on large houses and foreign companies"
+            ],
+            [
+              "1977; 1980",
+              "Policy statements",
+              "Small-scale and cottage industry, District Industries Centres; then promotion of competition and modernisation"
+            ],
+            [
+              "**1991**",
+              "New Industrial Policy (24 July)",
+              "Delicensing; public sector reservation reduced from 17 to 8 and later fewer; disinvestment; automatic FDI; MRTP thresholds scrapped"
+            ],
+            [
+              "2002",
+              "Competition Act",
+              "Replaced the MRTP Act; Competition Commission of India"
+            ],
+            [
+              "2011",
+              "National Manufacturing Policy",
+              "Manufacturing to reach 25% of GDP; investment and manufacturing zones"
+            ],
+            [
+              "2014; 2016",
+              "Make in India; Startup India",
+              "25 September 2014; 16 January 2016"
+            ],
+            [
+              "2020",
+              "**PLI schemes**",
+              "14 sectors including mobile phones and electronics, pharmaceuticals, automobiles, solar modules"
+            ],
+            [
+              "2021",
+              "New Public Sector Enterprise Policy",
+              "Bare minimum State presence in four strategic sectors; privatise or close the rest"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Licence is still compulsory for a short list: tobacco products, defence equipment, industrial explosives and hazardous chemicals."
+            },
+            {
+              "text": "CPSEs are graded **Maharatna, Navratna and Miniratna** by size and autonomy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Measuring industry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Compiled by",
+            "Facts"
+          ],
+          "rows": [
+            [
+              "**Index of Industrial Production**",
+              "NSO, MoSPI; monthly",
+              "Base 2011-12; weights: manufacturing 77.63%, mining 14.37%, electricity 7.99%; also by use: primary, capital, intermediate, infrastructure, consumer durables and non-durables"
+            ],
+            [
+              "**Eight Core Industries**",
+              "Office of the Economic Adviser, DPIIT; monthly",
+              "Weights: refinery products 28.04, electricity 19.85, steel 17.92, coal 10.33, crude oil 8.98, natural gas 6.88, cement 5.37, fertilisers 2.63"
+            ],
+            [
+              "Purchasing Managers' Index",
+              "Private survey (S&P Global)",
+              "Above 50 means expansion"
+            ],
+            [
+              "Annual Survey of Industries",
+              "NSO",
+              "Organised manufacturing; factories under the Factories Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "msme",
+      "title": "MSMEs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Investment in plant and machinery",
+            "Annual turnover"
+          ],
+          "rows": [
+            [
+              "**Micro**",
+              "Up to ₹2.5 crore",
+              "Up to ₹10 crore"
+            ],
+            [
+              "**Small**",
+              "Up to ₹25 crore",
+              "Up to ₹100 crore"
+            ],
+            [
+              "**Medium**",
+              "Up to ₹125 crore",
+              "Up to ₹500 crore"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme-def",
+              "claim": "MSME classification limits",
+              "value": "Effective 1 April 2025 (Budget 2025-26); earlier limits were ₹1/10/50 crore investment and ₹5/50/250 crore turnover",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Ministry of MSME"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "MSMED Act, 2006; since 1 July 2020 the same composite test applies to manufacturing and services; exports are excluded from turnover."
+            },
+            {
+              "label": "Registration",
+              "text": "**Udyam** portal: free, paperless, self-declared; Udyam Assist for informal micro units."
+            },
+            {
+              "label": "Delayed payments",
+              "text": "45-day limit; MSME Samadhaan portal; Facilitation Councils; **TReDS** platforms discount receivables."
+            },
+            {
+              "label": "Credit",
+              "text": "CGTMSE guarantees collateral-free loans; MUDRA; PM Employment Generation Programme through KVIC; SIDBI (1990) is the principal financial institution."
+            },
+            {
+              "label": "Procurement",
+              "text": "Central ministries and CPSEs must buy 25% from micro and small enterprises, with sub-targets for SC/ST and women owners."
+            },
+            {
+              "label": "History",
+              "text": "Reservation of items for small-scale industry began in 1967 and ended in 2015; the Abid Hussain Committee (1997) had urged its removal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Fertilisers has the highest weight among the eight core industries. (2) An enterprise with investment of ₹20 crore and turnover of ₹90 crore is a small enterprise. (3) The Competition Act, 2002 replaced the MRTP Act. How many are correct?",
+          "steps": [
+            "Statement 1: fertilisers has the lowest weight (2.63%); refinery products the highest. Incorrect.",
+            "Statement 2: both figures are within the small limits of ₹25 crore and ₹100 crore. Correct.",
+            "Statement 3: the MRTP Act was repealed and the CCI set up. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IIP",
+            "definition": "Monthly index of output of mining, manufacturing and electricity; compiled by NSO."
+          },
+          "b": {
+            "term": "Core industries index",
+            "definition": "Monthly index of eight infrastructure industries; compiled by DPIIT's Economic Adviser."
+          },
+          "difference": "The core index is a 40.27% subset of the IIP, from a different agency.",
+          "test": "If the question lists coal, steel and cement, it is the core index.",
+          "common_error": "Saying the core index is compiled by the NSO."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'In the Index of Eight Core Industries, which one is given the highest weight?' Refinery products (asked in 2015 with electricity as the then answer; weights changed with the 2011-12 base)."
+            },
+            {
+              "angle": "Statement set on 1991: delicensing, automatic FDI, end of MRTP thresholds. Trap: 'abolished the public sector'."
+            },
+            {
+              "angle": "Statement set on MSME definition: both investment and turnover; same for services. Trap: 'defined by number of employees'."
+            },
+            {
+              "angle": "Chronological ordering: IPR 1948, IDR Act 1951, IPR 1956, MRTP 1969, New Industrial Policy 1991, Competition Act 2002."
+            },
+            {
+              "angle": "Pair-matching scheme to purpose: TReDS with receivables, CGTMSE with guarantees, Udyam with registration, PLI with incremental sales."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
