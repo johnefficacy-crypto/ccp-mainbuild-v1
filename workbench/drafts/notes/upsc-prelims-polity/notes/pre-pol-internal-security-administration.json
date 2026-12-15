@@ -1,0 +1,418 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-internal-security-administration",
+  "title": "Internal security administration: scheme, forces, agencies and laws",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "e1a5612a-0fdc-4789-8bb6-9b0962f1ac75",
+    "microtopic_name": "Internal security administration"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Article 355; Seventh Schedule (List I entries 1, 2, 2A, 8; List II entries 1, 2)",
+    "Unlawful Activities (Prevention) Act, 1967; National Investigation Agency Act, 2008",
+    "Armed Forces (Special Powers) Act, 1958",
+    "Ministry of Home Affairs, Annual Report"
+  ],
+  "one_line": "Public order and police are State subjects, but Article 355 obliges the Union to protect States; the Home Ministry controls seven Central Armed Police Forces and the National Investigation Agency.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "lists",
+      "prompt": "Where do police and public order sit in the Seventh Schedule?",
+      "answer": "State List, entries 2 and 1; deployment of Union armed forces in aid of civil power is Union List entry 2A.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "capf",
+      "prompt": "Name the seven Central Armed Police Forces.",
+      "answer": "Assam Rifles, Border Security Force, Central Industrial Security Force, Central Reserve Police Force, Indo-Tibetan Border Police, National Security Guard, Sashastra Seema Bal.",
+      "section_key": "forces"
+    },
+    {
+      "key": "assam-rifles",
+      "prompt": "Who controls the Assam Rifles?",
+      "answer": "Administrative control is with the Home Ministry; operational control with the Army under the Defence Ministry.",
+      "section_key": "forces"
+    },
+    {
+      "key": "nia",
+      "prompt": "When and why was the NIA set up?",
+      "answer": "By the National Investigation Agency Act, 2008, after the Mumbai attacks of November 2008; it can take up scheduled offences without State consent.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "afspa",
+      "prompt": "Who can declare an area 'disturbed' under AFSPA?",
+      "answer": "The Governor of the State, the Administrator of a Union Territory, or the Central Government (Section 3).",
+      "section_key": "laws"
+    },
+    {
+      "key": "uapa-2019",
+      "prompt": "What did the 2019 amendment to the UAPA allow?",
+      "answer": "Designation of individuals, not only organisations, as terrorists.",
+      "section_key": "laws"
+    },
+    {
+      "key": "ilp",
+      "prompt": "Which States have the Inner Line Permit system?",
+      "answer": "Arunachal Pradesh, Nagaland, Mizoram and, since December 2019, Manipur.",
+      "section_key": "laws"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scheme",
+      "title": "Constitutional and administrative scheme",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "State List, entries 1 and 2",
+              "Public order; police"
+            ],
+            [
+              "Union List, entries 1, 2, 2A",
+              "Defence of India; armed forces of the Union; their deployment in a State in aid of the civil power"
+            ],
+            [
+              "Union List, entry 8",
+              "Central Bureau of Intelligence and Investigation"
+            ],
+            [
+              "Concurrent List, entries 1 to 3",
+              "Criminal law, criminal procedure, preventive detention"
+            ],
+            [
+              "Article 355",
+              "Union's duty to protect every State against external aggression and internal disturbance"
+            ],
+            [
+              "Articles 352, 356",
+              "Emergency on armed rebellion; President's Rule"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Ministry of Home Affairs** handles internal security, border management, Centre-State relations and Union Territories."
+            },
+            {
+              "text": "The **National Security Council** (1998) is chaired by the Prime Minister; the **National Security Adviser** is its secretary and heads the Strategic Policy Group; the National Security Advisory Board gives outside advice."
+            },
+            {
+              "text": "The **Cabinet Committee on Security** is the apex decision-making body."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "forces",
+      "title": "Central forces",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Force",
+            "Raised",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Assam Rifles",
+              "1835",
+              "Oldest paramilitary force; Myanmar border; counter-insurgency in the north-east"
+            ],
+            [
+              "Central Reserve Police Force",
+              "1939; Act of 1949",
+              "Internal security and counter-insurgency; includes the Rapid Action Force and CoBRA"
+            ],
+            [
+              "Indo-Tibetan Border Police",
+              "1962",
+              "Border with China"
+            ],
+            [
+              "Sashastra Seema Bal",
+              "1963",
+              "Borders with Nepal and Bhutan"
+            ],
+            [
+              "Border Security Force",
+              "1965",
+              "Borders with Pakistan and Bangladesh"
+            ],
+            [
+              "Central Industrial Security Force",
+              "1969",
+              "Industrial units, airports, metro, critical installations"
+            ],
+            [
+              "National Security Guard",
+              "1984; Act of 1986",
+              "Counter-terrorism and hostage rescue"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Neighbour",
+            "Land border (km)",
+            "Guarding force"
+          ],
+          "rows": [
+            [
+              "Bangladesh",
+              "4,096.7",
+              "Border Security Force"
+            ],
+            [
+              "China",
+              "3,488",
+              "Indo-Tibetan Border Police"
+            ],
+            [
+              "Pakistan",
+              "3,323",
+              "Border Security Force"
+            ],
+            [
+              "Nepal",
+              "1,751",
+              "Sashastra Seema Bal"
+            ],
+            [
+              "Myanmar",
+              "1,643",
+              "Assam Rifles"
+            ],
+            [
+              "Bhutan",
+              "699",
+              "Sashastra Seema Bal"
+            ],
+            [
+              "Afghanistan",
+              "106",
+              "Notional; the area is under Pakistan's occupation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Indian Coast Guard** (1978) is under the **Defence Ministry**. The **Special Protection Group** (1988 Act) protects the Prime Minister. 'One border, one force' followed the Kargil Review Committee and Group of Ministers (2001)."
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "Intelligence and investigation agencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Under",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Intelligence Bureau",
+              "Home Ministry",
+              "Internal intelligence; traced to 1887; hosts the Multi Agency Centre"
+            ],
+            [
+              "Research and Analysis Wing",
+              "Cabinet Secretariat",
+              "External intelligence; formed 1968"
+            ],
+            [
+              "National Investigation Agency",
+              "Home Ministry",
+              "2008 Act; 2019 amendment added offences such as human trafficking, counterfeit currency and cyber-terrorism, and offences against Indians abroad"
+            ],
+            [
+              "Narcotics Control Bureau",
+              "Home Ministry",
+              "Set up in 1986 under the NDPS Act, 1985"
+            ],
+            [
+              "Enforcement Directorate",
+              "Department of Revenue",
+              "Prevention of Money Laundering Act, 2002 and foreign exchange law"
+            ],
+            [
+              "National Technical Research Organisation",
+              "National Security Adviser, Prime Minister's Office",
+              "Technical intelligence; 2004"
+            ],
+            [
+              "Indian Cyber Crime Coordination Centre",
+              "Home Ministry",
+              "Cyber-crime coordination; national helpline 1930"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "laws",
+      "title": "Laws and special regimes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Unlawful Activities (Prevention) Act, 1967",
+              "Bans unlawful associations and terrorist organisations; amended 2004, 2008, 2012 and 2019"
+            ],
+            [
+              "Armed Forces (Special Powers) Act, 1958",
+              "In a disturbed area an officer may use force after warning, arrest and search without warrant; prosecution needs Central sanction (Section 6); upheld in *Naga People's Movement of Human Rights* (1997)"
+            ],
+            [
+              "National Security Act, 1980",
+              "Preventive detention up to 12 months"
+            ],
+            [
+              "Terrorist and Disruptive Activities Act",
+              "1985; lapsed 1995"
+            ],
+            [
+              "Prevention of Terrorism Act",
+              "2002; repealed 2004"
+            ],
+            [
+              "Bengal Eastern Frontier Regulation, 1873",
+              "Source of the Inner Line Permit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Justice Jeevan Reddy Committee** (2005) recommended repeal of the 1958 Act."
+            },
+            {
+              "text": "*Extra Judicial Execution Victim Families Association* (2016): no blanket immunity for deaths in a disturbed area."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lwe-districts",
+              "claim": "Districts classified as affected by Left Wing Extremism",
+              "value": "None, according to the Home Ministry's review communicated to States in April 2026 (126 in 2014; 11 in October 2025)",
+              "as_of": "2026-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "afspa-area",
+              "claim": "Where the 1958 Act is in force in the north-east",
+              "value": "Parts of Assam, Manipur, Nagaland and Arunachal Pradesh; withdrawn from Tripura (2015) and Meghalaya (2018)",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "nsa",
+              "claim": "National Security Adviser",
+              "value": "Ajit Doval, in office since May 2014",
+              "as_of": "2024-06-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Prime Minister's Office"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS3 notes on internal security cover extremism, border management and cyber-security as issues; this note is the institutional map."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Sashastra Seema Bal: India-Nepal border. (2) Indo-Tibetan Border Police: India-Myanmar border. (3) Indian Coast Guard: Ministry of Home Affairs. (4) Research and Analysis Wing: Cabinet Secretariat. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Sashastra Seema Bal guards the Nepal and Bhutan borders. Correct.",
+            "Pair 2: the Myanmar border is with the Assam Rifles; the Indo-Tibetan Border Police guards the China border. Wrong.",
+            "Pair 3: the Coast Guard is under the Defence Ministry. Wrong.",
+            "Pair 4: correct.",
+            "Border forces are named for their borders; test the odd ones (Assam Rifles, Coast Guard) first."
+          ],
+          "answer": "Only two pairs are correctly matched."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Preventive detention law",
+            "definition": "Detains a person to prevent a future act, such as the National Security Act; Article 22(4) to (7) applies."
+          },
+          "b": {
+            "term": "Anti-terror law",
+            "definition": "Defines offences and procedure for trial, such as the UAPA; ordinary trial follows."
+          },
+          "difference": "Detention without trial versus prosecution with stricter bail.",
+          "test": "Is there a charge-sheet and trial?",
+          "common_error": "Calling the UAPA a preventive detention law."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of force and border, with the Assam Rifles and the Indo-Tibetan Border Police exchanged."
+            },
+            {
+              "angle": "Map question: order neighbours by length of land border: Bangladesh, China, Pakistan, Nepal, Myanmar, Bhutan, Afghanistan."
+            },
+            {
+              "angle": "Statement set on the 1958 Act: 'only the Centre can declare a disturbed area' and 'no sanction is needed to prosecute' are false."
+            },
+            {
+              "angle": "Pair-matching of agency and parent: R&AW (Cabinet Secretariat), Coast Guard (Defence), Enforcement Directorate (Finance), NIA (Home)."
+            },
+            {
+              "angle": "Assertion-reason: the NIA can investigate without a State's consent, unlike the CBI, because its Act gives it concurrent jurisdiction over scheduled offences."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

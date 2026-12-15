@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-national-symbols-honours-and-awards",
+  "title": "National symbols, honours and awards",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "03bdd74d-9a63-4d29-836b-51ab10a66f03",
+    "microtopic_name": "National symbols, honours and awards"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Flag Code of India, 2002; Prevention of Insults to National Honour Act, 1971",
+    "State Emblem of India (Prohibition of Improper Use) Act, 2005",
+    "Constitution of India (as amended), Articles 18 and 51A(a)",
+    "Ministry of Home Affairs, Padma Awards notifications; Balaji Raghavan v. Union of India (1996)"
+  ],
+  "one_line": "The National Flag was adopted on 22 July 1947 and the anthem, song and emblem in January 1950; Bharat Ratna and the Padma awards date from 1954 and are not titles under Article 18.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "flag-date",
+      "prompt": "When was the National Flag adopted and what is its ratio?",
+      "answer": "22 July 1947; length to height 3:2; the Ashoka Chakra has 24 spokes in navy blue.",
+      "section_key": "symbols"
+    },
+    {
+      "key": "anthem",
+      "prompt": "How long does the full National Anthem take?",
+      "answer": "About 52 seconds; the short version about 20 seconds. Adopted 24 January 1950.",
+      "section_key": "symbols"
+    },
+    {
+      "key": "emblem",
+      "prompt": "What is the State Emblem adapted from and what is its motto?",
+      "answer": "The Lion Capital of Ashoka at Sarnath; 'Satyameva Jayate' from the Mundaka Upanishad.",
+      "section_key": "symbols"
+    },
+    {
+      "key": "calendar",
+      "prompt": "Which calendar is the national calendar?",
+      "answer": "The Saka era calendar, with Chaitra as the first month; adopted 22 March 1957.",
+      "section_key": "symbols"
+    },
+    {
+      "key": "br-limit",
+      "prompt": "How many Bharat Ratna awards can be given in a year?",
+      "answer": "At most three.",
+      "section_key": "civilian"
+    },
+    {
+      "key": "padma-limit",
+      "prompt": "What is the annual ceiling on Padma awards?",
+      "answer": "120, not counting posthumous awards and those to non-resident Indians, foreigners and Overseas Citizens.",
+      "section_key": "civilian"
+    },
+    {
+      "key": "pvc",
+      "prompt": "Which is the highest wartime gallantry award and the highest in peacetime?",
+      "answer": "Param Vir Chakra in war; Ashoka Chakra in peace.",
+      "section_key": "gallantry"
+    }
+  ],
+  "sections": [
+    {
+      "key": "symbols",
+      "title": "National symbols",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Symbol",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Flag",
+              "Saffron, white and India green in equal bands; adopted by the Constituent Assembly on 22 July 1947; based on a design by Pingali Venkayya"
+            ],
+            [
+              "Emblem",
+              "Adopted 26 January 1950. Three lions visible, the fourth hidden; on the abacus a wheel at the centre with a bull on the right and a horse on the left; the bell-shaped lotus is omitted"
+            ],
+            [
+              "Anthem",
+              "*Jana Gana Mana*, composed in Bengali by Rabindranath Tagore; first sung 27 December 1911 at the Calcutta session of the Congress"
+            ],
+            [
+              "Song",
+              "*Vande Mataram*, in Sanskrit, by Bankim Chandra Chatterjee, from *Anandamath* (1882); first sung at the 1896 Congress session; equal status with the anthem"
+            ],
+            [
+              "Calendar",
+              "Saka era; 1 Chaitra falls on 22 March, or 21 March in a leap year"
+            ],
+            [
+              "Animal; heritage animal; aquatic animal",
+              "Tiger; elephant (2010); Ganges river dolphin (2009)"
+            ],
+            [
+              "Bird; flower; tree; fruit",
+              "Indian peacock; lotus; banyan; mango"
+            ],
+            [
+              "River",
+              "Ganga (2008)"
+            ],
+            [
+              "Currency symbol",
+              "₹, adopted in 2010; designed by D. Udaya Kumar"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Flag Code of India, 2002** took effect on 26 January 2002 and lets citizens fly the flag on all days. A 2021 change allowed machine-made and polyester flags; a 2022 change allowed flying by day and night on private premises."
+            },
+            {
+              "text": "*Union of India v. Naveen Jindal* (2004): flying the flag with respect is part of the freedom of expression in Article 19(1)(a)."
+            },
+            {
+              "text": "*Bijoe Emmanuel* (1986): standing respectfully without singing the anthem is not an offence."
+            },
+            {
+              "text": "Article **51A(a)** makes respect for the flag and anthem a Fundamental Duty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "civilian",
+      "title": "Civilian honours",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Bharat Ratna",
+              "Instituted 1954; for exceptional service in **any field of human endeavour** (widened in 2011); recommended by the Prime Minister to the President; no money grant; a peepal-leaf medallion and a sanad"
+            ],
+            [
+              "Padma Vibhushan",
+              "Exceptional and distinguished service"
+            ],
+            [
+              "Padma Bhushan",
+              "Distinguished service of a high order"
+            ],
+            [
+              "Padma Shri",
+              "Distinguished service"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "First Bharat Ratna awardees (1954): **C. Rajagopalachari, S. Radhakrishnan and C. V. Raman**."
+            },
+            {
+              "text": "First posthumous award: **Lal Bahadur Shastri** (1966). Non-Indians: **Khan Abdul Ghaffar Khan** (1987) and **Nelson Mandela** (1990)."
+            },
+            {
+              "text": "**Sachin Tendulkar** (2014) is the first sportsperson and the youngest recipient."
+            },
+            {
+              "text": "Padma awards are announced on the **eve of Republic Day**; the **Padma Awards Committee** is constituted each year by the Prime Minister and headed by the **Cabinet Secretary**."
+            },
+            {
+              "text": "Government servants, other than doctors and scientists, are not eligible while in service."
+            },
+            {
+              "text": "The awards were suspended in **1978 to 1979** and **1993 to 1997**."
+            },
+            {
+              "text": "*Balaji Raghavan* (1996): these awards are not 'titles' under Article 18, but must **not be used as a prefix or suffix** to the name."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bharat-ratna-total",
+              "claim": "Bharat Ratna recipients so far",
+              "value": "53, including the five announced in 2024",
+              "as_of": "2024-02-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "padma-2026",
+              "claim": "Padma awards announced for 2026",
+              "value": "131: 5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri",
+              "as_of": "2026-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gallantry",
+      "title": "Gallantry and other national awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tier",
+            "Wartime",
+            "Peacetime"
+          ],
+          "rows": [
+            [
+              "Highest",
+              "Param Vir Chakra",
+              "Ashoka Chakra"
+            ],
+            [
+              "Second",
+              "Maha Vir Chakra",
+              "Kirti Chakra"
+            ],
+            [
+              "Third",
+              "Vir Chakra",
+              "Shaurya Chakra"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The wartime series was instituted on **26 January 1950**, effective from 15 August 1947; the peacetime series in **1952** as Ashoka Chakra Class I, II and III, renamed in **1967**."
+            },
+            {
+              "text": "The Param Vir Chakra was designed by **Savitri Khanolkar**; the first recipient was **Major Somnath Sharma** (1947)."
+            },
+            {
+              "text": "Gallantry awards are announced twice a year, on Republic Day and Independence Day."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Award"
+          ],
+          "rows": [
+            [
+              "Science",
+              "Rashtriya Vigyan Puraskar (from 2024): Vigyan Ratna, Vigyan Shri, Vigyan Yuva-Shanti Swarup Bhatnagar, Vigyan Team"
+            ],
+            [
+              "Sport",
+              "Major Dhyan Chand Khel Ratna (renamed 2021); Arjuna (1961); Dronacharya (1985)"
+            ],
+            [
+              "Cinema",
+              "Dadasaheb Phalke Award (1969)"
+            ],
+            [
+              "Literature",
+              "Jnanpith (1961, by a private trust; first given 1965); Sahitya Akademi Award (1954)"
+            ],
+            [
+              "Peace and unity",
+              "Gandhi Peace Prize (1995); Sardar Patel National Unity Award (2019)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The general-knowledge note on civilian awards and the honours system lists recent winners; this note keeps to the rules and firsts UPSC asks about."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Bharat Ratna and Padma awards are titles under Article 18(1). (2) Bharat Ratna carries a cash award. (3) The number of Bharat Ratna awards is restricted to three in a year. (4) The Padma Awards Committee is headed by the Home Secretary. How many are correct?",
+          "steps": [
+            "Statement 1: *Balaji Raghavan* held they are not titles. Wrong.",
+            "Statement 2: no monetary grant accompanies it. Wrong.",
+            "Statement 3: correct.",
+            "Statement 4: the Cabinet Secretary heads it; the Home Secretary is a member. Wrong."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Anthem",
+            "definition": "*Jana Gana Mana*; Tagore; Bengali; first sung 1911."
+          },
+          "b": {
+            "term": "National Song",
+            "definition": "*Vande Mataram*; Bankim Chandra Chatterjee; Sanskrit; first sung 1896."
+          },
+          "difference": "Different authors, languages and first occasions; equal honour.",
+          "test": "*Anandamath* points to the song; 1911 Calcutta to the anthem.",
+          "common_error": "Saying Tagore wrote Vande Mataram; he sang it in 1896."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Bharat Ratna: 'titles under Article 18', 'cash prize', 'only for citizens' and 'no annual limit' are false."
+            },
+            {
+              "angle": "Pair-matching of symbol and source: emblem with Sarnath; motto with the Mundaka Upanishad; calendar with the Saka era; song with *Anandamath*."
+            },
+            {
+              "angle": "Chronological ordering: flag adopted (1947), anthem and song adopted (24 January 1950), Bharat Ratna instituted (1954), Saka calendar (1957), Flag Code (2002)."
+            },
+            {
+              "angle": "Pair-matching of gallantry awards into wartime and peacetime columns; Kirti Chakra placed in the wartime list is the trap."
+            },
+            {
+              "angle": "Statement set on the emblem: it shows the bull and the horse; the elephant and lion of the Sarnath abacus are not visible, and the lotus base is omitted."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

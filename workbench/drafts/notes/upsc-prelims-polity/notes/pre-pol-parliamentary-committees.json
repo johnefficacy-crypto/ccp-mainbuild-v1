@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-parliamentary-committees",
+  "title": "Parliamentary committees: financial, departmental and others",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "c04bfe17-b535-4178-b5c6-f40b4baf19e6",
+    "microtopic_name": "Parliamentary committees"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Rules of Procedure and Conduct of Business in Lok Sabha",
+    "Rules of Procedure and Conduct of Business in the Council of States",
+    "Constitution of India (as amended), Articles 105 and 118",
+    "Lok Sabha Secretariat, Parliamentary Committees (handbook)"
+  ],
+  "one_line": "The Public Accounts Committee (22 members), Estimates Committee (30, all Lok Sabha) and Committee on Public Undertakings (22) are the financial committees; 24 departmental committees of 31 members each scrutinise ministries.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pac",
+      "prompt": "What is the composition of the Public Accounts Committee?",
+      "answer": "22 members: 15 from the Lok Sabha and 7 from the Rajya Sabha, elected yearly by proportional representation; no minister can be a member.",
+      "section_key": "financial"
+    },
+    {
+      "key": "pac-chair",
+      "prompt": "Who chairs the Public Accounts Committee?",
+      "answer": "A Lok Sabha member appointed by the Speaker; by convention since 1967, from the Opposition.",
+      "section_key": "financial"
+    },
+    {
+      "key": "estimates",
+      "prompt": "What is distinctive about the Estimates Committee?",
+      "answer": "All 30 members are from the Lok Sabha; it is the largest committee and is called a continuous economy committee.",
+      "section_key": "financial"
+    },
+    {
+      "key": "copu",
+      "prompt": "When was the Committee on Public Undertakings set up?",
+      "answer": "1964, on the Krishna Menon Committee's recommendation; 22 members (15 + 7).",
+      "section_key": "financial"
+    },
+    {
+      "key": "drsc",
+      "prompt": "How many departmentally related standing committees are there?",
+      "answer": "24, each with 31 members (21 Lok Sabha, 10 Rajya Sabha); 16 work under the Speaker and 8 under the Chairman.",
+      "section_key": "drsc"
+    },
+    {
+      "key": "cag",
+      "prompt": "What is the CAG's relation to the Public Accounts Committee?",
+      "answer": "The CAG assists it and is described as its friend, philosopher and guide.",
+      "section_key": "financial"
+    },
+    {
+      "key": "select-joint",
+      "prompt": "How does a select committee differ from a joint committee?",
+      "answer": "A select committee has members of one House; a joint committee has members of both.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "financial",
+      "title": "The three financial committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Public Accounts",
+            "Estimates",
+            "Public Undertakings"
+          ],
+          "rows": [
+            [
+              "Set up",
+              "1921, under the 1919 Act",
+              "1950, on John Mathai's suggestion",
+              "1964"
+            ],
+            [
+              "Members",
+              "22 (15 + 7)",
+              "30 (Lok Sabha only)",
+              "22 (15 + 7)"
+            ],
+            [
+              "Term",
+              "One year",
+              "One year",
+              "One year"
+            ],
+            [
+              "Chairman",
+              "From the Opposition, by convention",
+              "From the ruling party, by convention",
+              "A Lok Sabha member"
+            ],
+            [
+              "Work",
+              "Examines the CAG's audit reports on appropriation and finance accounts",
+              "Suggests economies and alternative policies in the estimates",
+              "Examines reports and accounts of public undertakings and the CAG's reports on them"
+            ],
+            [
+              "Limit",
+              "Post-mortem: looks at money already spent",
+              "Cannot question policy laid down by Parliament; works after the estimates are voted",
+              "No day-to-day administration or major policy"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Members are elected by the Houses from among themselves by **proportional representation through the single transferable vote**, so all parties are represented."
+            },
+            {
+              "text": "**Ministers cannot be members** of any of the three."
+            },
+            {
+              "text": "Rajya Sabha members of the Public Accounts and Public Undertakings Committees are full members with voting rights."
+            },
+            {
+              "text": "Recommendations are **advisory**, not binding on the government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "drsc",
+      "title": "Departmentally related standing committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "17 committees set up in **1993**; raised to **24** in **2004**"
+            ],
+            [
+              "Size",
+              "31 members: 21 nominated by the Speaker, 10 by the Chairman"
+            ],
+            [
+              "Distribution",
+              "16 serviced by the Lok Sabha, 8 by the Rajya Sabha"
+            ],
+            [
+              "Term",
+              "One year"
+            ],
+            [
+              "Functions",
+              "Consider demands for grants of their ministries (no cut motions); examine Bills referred to them; consider annual reports and long-term policy documents"
+            ],
+            [
+              "Bar",
+              "Ministers are not eligible; committees do not look at day-to-day administration"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After the Budget is presented the Houses adjourn for a recess of three to four weeks, during which these committees examine the demands for grants."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other standing and ad hoc committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Business Advisory",
+              "Allots time for business; Lok Sabha 15 members with the Speaker as chairman; Rajya Sabha 11 with the Chairman"
+            ],
+            [
+              "Private Members' Bills and Resolutions",
+              "Lok Sabha; 15 members; chaired by the Deputy Speaker"
+            ],
+            [
+              "Rules",
+              "Speaker or Chairman presides ex officio"
+            ],
+            [
+              "Privileges",
+              "Semi-judicial; Lok Sabha 15, Rajya Sabha 10"
+            ],
+            [
+              "Government Assurances",
+              "Set up 1953; checks whether ministers' assurances on the floor are implemented"
+            ],
+            [
+              "Subordinate Legislation",
+              "Set up 1953; checks whether rule-making powers delegated to the executive are properly used"
+            ],
+            [
+              "Petitions",
+              "Examines petitions on Bills and matters of public importance"
+            ],
+            [
+              "Welfare of Scheduled Castes and Scheduled Tribes",
+              "30 members (20 + 10)"
+            ],
+            [
+              "Empowerment of Women",
+              "Set up 1997; 30 members (20 + 10)"
+            ],
+            [
+              "Joint Committee on Offices of Profit",
+              "15 members (10 + 5)"
+            ],
+            [
+              "Ethics",
+              "Rajya Sabha 1997; Lok Sabha 2000"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Standing committee",
+              "definition": "Permanent; constituted every year or periodically."
+            },
+            {
+              "term": "Ad hoc committee",
+              "definition": "Temporary; ends when its task is done. Select and joint committees on Bills and inquiry committees belong here."
+            },
+            {
+              "term": "Joint Parliamentary Committee",
+              "definition": "Ad hoc committee of both Houses set up by a motion, for a Bill or an inquiry, such as on the Bofors contract (1987) or the securities scam (1992)."
+            },
+            {
+              "term": "Consultative committee",
+              "definition": "Attached to ministries by the Ministry of Parliamentary Affairs; **not** a parliamentary committee."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A body is a parliamentary committee only if it is appointed or elected by the House or nominated by the presiding officer, works under his direction, reports to the House or him, and is serviced by the Lok Sabha or Rajya Sabha Secretariat."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Estimates Committee has members from both Houses. (2) The chairman of the Public Accounts Committee is elected by its members. (3) A minister can be a member of a departmentally related standing committee. (4) The Committee on Public Undertakings examines the CAG's reports on public undertakings. How many are correct?",
+          "steps": [
+            "Statement 1: all 30 are Lok Sabha members. Wrong.",
+            "Statement 2: the Speaker appoints the chairman from among the members. Wrong.",
+            "Statement 3: ministers are barred. Wrong.",
+            "Statement 4: this is one of its listed functions. Correct."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Public Accounts Committee",
+            "definition": "Checks whether money granted was spent as Parliament intended; works after spending."
+          },
+          "b": {
+            "term": "Estimates Committee",
+            "definition": "Examines the estimates for economy and efficiency; no Rajya Sabha members."
+          },
+          "difference": "Audit of past spending versus economy in planned spending.",
+          "test": "If the CAG's report is the input, it is Public Accounts.",
+          "common_error": "Saying the Estimates Committee examines the Budget before it is voted."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on composition: the numbers 22, 30, 22 and which committee has no Rajya Sabha members."
+            },
+            {
+              "angle": "Pair-matching of committee and year: Public Accounts (1921), Estimates (1950), Government Assurances (1953), Public Undertakings (1964), departmental committees (1993)."
+            },
+            {
+              "angle": "'Which committee scrutinises delegated legislation': Subordinate Legislation; Government Assurances is the distractor."
+            },
+            {
+              "angle": "Assertion-reason: the Public Accounts Committee's chairman is from the Opposition (convention, not rule) to ensure impartial scrutiny."
+            },
+            {
+              "angle": "Statement set on departmental committees: 'they can move cut motions' and 'their reports bind the government' are false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

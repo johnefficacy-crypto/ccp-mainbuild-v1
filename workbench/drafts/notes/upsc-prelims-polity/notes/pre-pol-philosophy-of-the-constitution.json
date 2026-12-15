@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-philosophy-of-the-constitution",
+  "title": "Philosophy of the Constitution: Preamble and salient features",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "b75efc14-0e32-4fc1-9fcb-bf313d91cb28",
+    "microtopic_name": "Philosophy of the Constitution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Preamble",
+    "Kesavananda Bharati v. State of Kerala (1973); S. R. Bommai v. Union of India (1994)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 10",
+    "Objectives Resolution, 22 January 1947"
+  ],
+  "one_line": "The Preamble declares India a sovereign socialist secular democratic republic securing justice, liberty, equality and fraternity; it is part of the Constitution but not enforceable in court.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "words-added",
+      "prompt": "Which three words did the 42nd Amendment add to the Preamble?",
+      "answer": "Socialist, secular and integrity, in 1976. The Preamble has been amended only this once.",
+      "section_key": "preamble"
+    },
+    {
+      "key": "part",
+      "prompt": "Is the Preamble part of the Constitution?",
+      "answer": "Yes. Kesavananda Bharati (1973) overruled the Berubari opinion (1960); LIC of India (1995) reaffirmed it.",
+      "section_key": "cases"
+    },
+    {
+      "key": "justice",
+      "prompt": "Which three kinds of justice does the Preamble name, and in what order?",
+      "answer": "Social, economic and political.",
+      "section_key": "preamble"
+    },
+    {
+      "key": "liberty",
+      "prompt": "Liberty of what, according to the Preamble?",
+      "answer": "Thought, expression, belief, faith and worship.",
+      "section_key": "preamble"
+    },
+    {
+      "key": "fraternity",
+      "prompt": "What does fraternity assure?",
+      "answer": "The dignity of the individual and the unity and integrity of the Nation.",
+      "section_key": "preamble"
+    },
+    {
+      "key": "source",
+      "prompt": "From whom does the Constitution derive authority?",
+      "answer": "'We, the people of India': the Preamble locates sovereignty in the people.",
+      "section_key": "preamble"
+    },
+    {
+      "key": "amendable",
+      "prompt": "Can the Preamble be amended?",
+      "answer": "Yes, under Article 368, provided the basic features are not damaged (Kesavananda Bharati, 1973).",
+      "section_key": "cases"
+    }
+  ],
+  "sections": [
+    {
+      "key": "preamble",
+      "title": "Reading the Preamble",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Preamble is based on the **Objectives Resolution** drafted and moved by Nehru. It was adopted by the Assembly **last**, after the rest of the text, so that it conformed to the Constitution."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Words",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Source of authority",
+              "We, the people of India",
+              "Popular sovereignty; not the States, not the Crown"
+            ],
+            [
+              "Nature of the State",
+              "Sovereign, Socialist, Secular, Democratic, Republic",
+              "In this order; *socialist* and *secular* added in 1976"
+            ],
+            [
+              "Objectives",
+              "Justice, Liberty, Equality, Fraternity",
+              "Justice: social, economic, political. Liberty: thought, expression, belief, faith, worship. Equality: status and opportunity"
+            ],
+            [
+              "Date",
+              "26 November 1949",
+              "Adoption date, not commencement"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Sovereign",
+              "definition": "No external authority; membership of the Commonwealth (1949) does not limit it."
+            },
+            {
+              "term": "Socialist",
+              "definition": "Democratic socialism with a mixed economy, not state socialism."
+            },
+            {
+              "term": "Secular",
+              "definition": "The State has no religion and treats all religions equally; held a basic feature in *S. R. Bommai* (1994)."
+            },
+            {
+              "term": "Democratic",
+              "definition": "Representative parliamentary democracy with universal adult franchise; political, social and economic democracy."
+            },
+            {
+              "term": "Republic",
+              "definition": "The head of State is elected, not hereditary; all public offices are open to every citizen."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Liberty, equality, fraternity**: the ideals of the French Revolution."
+            },
+            {
+              "text": "**Justice: social, economic, political**: drawn from the Russian Revolution."
+            },
+            {
+              "text": "The Preamble is **neither a source of power nor a limit on it**, and is **non-justiciable**; courts use it to interpret ambiguous provisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "title": "What the Supreme Court has said",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Holding"
+          ],
+          "rows": [
+            [
+              "*Re Berubari Union*",
+              "1960",
+              "Preamble is a key to the minds of the framers but **not part** of the Constitution"
+            ],
+            [
+              "*Kesavananda Bharati*",
+              "1973",
+              "Preamble **is part** of the Constitution and can be amended without destroying basic features"
+            ],
+            [
+              "*S. R. Bommai*",
+              "1994",
+              "Secularism is part of the basic structure"
+            ],
+            [
+              "*LIC of India*",
+              "1995",
+              "Preamble is an integral part of the Constitution"
+            ],
+            [
+              "*Dr Balram Singh v. Union of India*",
+              "2024",
+              "Challenge to the 1976 insertion of 'socialist' and 'secular' dismissed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Salient features",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Lengthiest written constitution",
+              "Single text for Union and States; detailed administrative provisions"
+            ],
+            [
+              "Drawn from many sources",
+              "The 1935 Act and several foreign constitutions; see the note on comparative government"
+            ],
+            [
+              "Rigid and flexible",
+              "Article 368 needs special majorities for some changes; others pass by simple majority"
+            ],
+            [
+              "Federal with unitary bias",
+              "Article 1 calls India a '**Union of States**'; the word 'federation' is not used"
+            ],
+            [
+              "Parliamentary government",
+              "Executive responsible to the lower House at both levels"
+            ],
+            [
+              "Parliamentary sovereignty and judicial supremacy",
+              "A synthesis: Parliament can amend; courts can review"
+            ],
+            [
+              "Integrated, independent judiciary",
+              "One hierarchy enforces both Union and State laws"
+            ],
+            [
+              "Single citizenship",
+              "No separate State citizenship"
+            ],
+            [
+              "Universal adult franchise",
+              "Article 326; voting age lowered from 21 to **18** by the **61st Amendment, 1988**"
+            ],
+            [
+              "Three-tier government",
+              "Added by the 73rd and 74th Amendments, 1992"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on the Preamble discusses the debates on secularism and socialism; this note keeps to the text and the cases."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Preamble: (1) It was adopted before the rest of the Constitution. (2) It can be enforced in a court of law. (3) It has been amended once. (4) It mentions economic liberty. How many are correct?",
+          "steps": [
+            "Statement 1: it was adopted at the end. Wrong.",
+            "Statement 2: it is non-justiciable. Wrong.",
+            "Statement 3: only by the 42nd Amendment, 1976. Correct.",
+            "Statement 4: liberty is of thought, expression, belief, faith and worship; 'economic' qualifies justice, not liberty. Wrong.",
+            "Only statement 3 survives."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Democratic",
+            "definition": "Power comes from the people, exercised through elected representatives."
+          },
+          "b": {
+            "term": "Republic",
+            "definition": "Head of State is elected for a fixed term, not hereditary."
+          },
+          "difference": "Britain is a democracy but not a republic.",
+          "test": "Ask who the head of State is and how the office is filled.",
+          "common_error": "Treating the two words as synonyms."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Preamble's wording: the trap attaches 'economic' to liberty or equality; it belongs only to justice. Equality is of status and opportunity."
+            },
+            {
+              "angle": "Sequence question: the order Sovereign, Socialist, Secular, Democratic, Republic, and Justice, Liberty, Equality, Fraternity; options scramble one pair."
+            },
+            {
+              "angle": "Assertion-reason: 'The Preamble is part of the Constitution' (true, Kesavananda) paired with 'it is enforceable' (false); the reason does not hold."
+            },
+            {
+              "angle": "Pair-matching of ideals and sources: liberty-equality-fraternity with France; social-economic-political justice with Russia; republic with France. Ireland is the usual distractor."
+            },
+            {
+              "angle": "Chronological ordering of cases: Berubari (1960), Kesavananda Bharati (1973), Bommai (1994), LIC of India (1995)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

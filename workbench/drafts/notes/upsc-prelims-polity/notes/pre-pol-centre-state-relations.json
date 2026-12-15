@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-centre-state-relations",
+  "title": "Centre-State relations: legislative, administrative and financial",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "7633e848-2d87-4cdd-b7d6-3d5b37bf3351",
+    "microtopic_name": "Centre-State relations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XI (Articles 245 to 263) and Part XII (Articles 264 to 293); Seventh Schedule",
+    "Report of the Sixteenth Finance Commission (2026 to 2031)",
+    "Sarkaria Commission report (1988); Punchhi Commission report (2010)",
+    "Constitution (One Hundred and First Amendment) Act, 2016"
+  ],
+  "one_line": "Article 246 and the Seventh Schedule divide legislative power into three lists with residuary power in the Union; Articles 268 to 293 divide revenues, with 41 per cent of the divisible pool going to States.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "lists",
+      "prompt": "How many subjects did the three lists have originally?",
+      "answer": "Union 97, State 66, Concurrent 47. The count has changed with later insertions and deletions.",
+      "section_key": "legislative"
+    },
+    {
+      "key": "residuary",
+      "prompt": "Where do residuary powers lie?",
+      "answer": "With Parliament, under Article 248 and entry 97 of the Union List.",
+      "section_key": "legislative"
+    },
+    {
+      "key": "art249",
+      "prompt": "What does Article 249 need and how long does it last?",
+      "answer": "A Rajya Sabha resolution by two-thirds of members present and voting; valid one year at a time.",
+      "section_key": "legislative"
+    },
+    {
+      "key": "art254",
+      "prompt": "When does a State law prevail over a Union law on a Concurrent subject?",
+      "answer": "When it was reserved for the President and received his assent; it prevails in that State only (Article 254(2)).",
+      "section_key": "legislative"
+    },
+    {
+      "key": "art293",
+      "prompt": "What limits a State's borrowing?",
+      "answer": "It may borrow only within India, and needs the Centre's consent if any Central loan to it is outstanding (Article 293).",
+      "section_key": "financial"
+    },
+    {
+      "key": "surcharge",
+      "prompt": "Are cesses and surcharges shared with States?",
+      "answer": "No. Article 270 excludes them from the divisible pool; Article 271 surcharges go to the Union.",
+      "section_key": "financial"
+    },
+    {
+      "key": "devolution",
+      "prompt": "What share of the divisible pool goes to States?",
+      "answer": "41 per cent, recommended by the Fifteenth Finance Commission and retained by the Sixteenth for 2026 to 2031.",
+      "section_key": "financial"
+    }
+  ],
+  "sections": [
+    {
+      "key": "legislative",
+      "title": "Legislative relations: Articles 245 to 255",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "245",
+              "Parliament legislates for the whole or part of India, and extra-territorially; a State for its own territory"
+            ],
+            [
+              "246",
+              "Union List exclusive to Parliament; State List to States; Concurrent to both. Order of predominance: Union, then Concurrent, then State"
+            ],
+            [
+              "246A",
+              "Both may make laws on goods and services tax; inter-State supply is for Parliament alone"
+            ],
+            [
+              "248",
+              "Residuary powers with Parliament"
+            ],
+            [
+              "249",
+              "Parliament legislates on a State subject in the national interest after a Rajya Sabha resolution"
+            ],
+            [
+              "250",
+              "Parliament legislates on State subjects during a national emergency"
+            ],
+            [
+              "252",
+              "Two or more States request by resolution; the law applies to them and to States adopting it later; only Parliament can amend it"
+            ],
+            [
+              "253",
+              "Parliament legislates on any subject to implement a treaty or international agreement"
+            ],
+            [
+              "254",
+              "Repugnancy: the Union law prevails, unless the State law had the President's assent"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pith and substance",
+              "definition": "A law is tested by its true nature; incidental encroachment on another list does not invalidate it."
+            },
+            {
+              "term": "Colourable legislation",
+              "definition": "What cannot be done directly cannot be done indirectly."
+            },
+            {
+              "term": "Territorial nexus",
+              "definition": "A State law can reach an object outside the State if there is a sufficient connection."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Laws under Articles 249 and 250 cease **six months** after the resolution or emergency ends. The 42nd Amendment moved education, forests, weights and measures, protection of wild animals and birds, and administration of justice to the Concurrent List."
+        }
+      ]
+    },
+    {
+      "key": "administrative",
+      "title": "Administrative relations: Articles 256 to 263",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "256, 257",
+              "States must comply with Union laws and not impede Union executive power; the Centre may give directions"
+            ],
+            [
+              "258, 258A",
+              "Union may entrust functions to a State with its consent; a State may entrust functions to the Union"
+            ],
+            [
+              "261",
+              "Full faith and credit to public acts, records and judicial proceedings throughout India"
+            ],
+            [
+              "262",
+              "Parliament may provide for adjudication of inter-State river water disputes and bar the courts' jurisdiction"
+            ],
+            [
+              "263",
+              "Inter-State Council"
+            ],
+            [
+              "312",
+              "All-India Services; a new one needs a Rajya Sabha resolution by two-thirds present and voting"
+            ],
+            [
+              "355, 365",
+              "Union's duty to protect States; failure to follow directions may attract Article 356"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under Article 262 Parliament passed the **Inter-State River Water Disputes Act, 1956** and the **River Boards Act, 1956**."
+        }
+      ]
+    },
+    {
+      "key": "financial",
+      "title": "Financial relations: Articles 268 to 293",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Tax or transfer",
+            "Who levies and keeps"
+          ],
+          "rows": [
+            [
+              "268",
+              "Stamp duties in the Union List",
+              "Levied by the Union; collected and kept by States"
+            ],
+            [
+              "269",
+              "Taxes on inter-State sale and consignment of goods",
+              "Levied and collected by the Union; assigned to States"
+            ],
+            [
+              "269A",
+              "Goods and services tax on inter-State supply",
+              "Levied and collected by the Union; apportioned on the GST Council's recommendation"
+            ],
+            [
+              "270",
+              "All other Union taxes, forming the divisible pool",
+              "Shared as the Finance Commission recommends"
+            ],
+            [
+              "271",
+              "Surcharges for Union purposes",
+              "Union only"
+            ],
+            [
+              "275",
+              "Statutory grants-in-aid",
+              "On the Finance Commission's recommendation; charged on the Consolidated Fund"
+            ],
+            [
+              "282",
+              "Discretionary grants for any public purpose",
+              "By the Union or a State"
+            ],
+            [
+              "280",
+              "Finance Commission",
+              "Chairman and four members; every fifth year or earlier"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "devolution-16fc",
+              "claim": "States' share in the divisible pool of Union taxes, 2026 to 2031",
+              "value": "41 per cent (Sixteenth Finance Commission, chaired by Arvind Panagariya; accepted by the Union)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Finance Commission of India; Ministry of Finance"
+            },
+            {
+              "key": "criteria-16fc",
+              "claim": "Sixteenth Finance Commission's horizontal sharing criteria",
+              "value": "Income distance 42.5%; population (2011) 17.5%; demographic performance, area, forest, contribution to GDP 10% each",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Finance Commission of India"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "*Mineral Area Development Authority v. SAIL* (2024, nine judges): royalty is not a tax, and States may tax mineral rights under the State List."
+            },
+            {
+              "text": "Commissions on Centre-State relations: Administrative Reforms Commission (1966), **Rajamannar** Committee of Tamil Nadu (1969), **Sarkaria** (appointed 1983, reported 1988), **Punchhi** (appointed 2007, reported 2010)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A resolution under Article 249 needs two-thirds of the total membership of the Rajya Sabha. (2) A law made under Article 252 can be amended by the legislature of a State that requested it. (3) Parliament can legislate on a State List subject to give effect to a treaty without the consent of any State. How many are correct?",
+          "steps": [
+            "Statement 1: the text says two-thirds of members present and voting. Wrong.",
+            "Statement 2: once Parliament legislates on request, only Parliament can amend or repeal. Wrong.",
+            "Statement 3: Article 253 opens with 'notwithstanding'; no consent is required. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 275 grants",
+            "definition": "Statutory; recommended by the Finance Commission; for States in need of assistance."
+          },
+          "b": {
+            "term": "Article 282 grants",
+            "definition": "Discretionary; given by the Union or a State for any public purpose."
+          },
+          "difference": "One follows the Finance Commission; the other is at the giver's discretion.",
+          "test": "If a centrally sponsored scheme is the vehicle, it is Article 282.",
+          "common_error": "Saying all Central grants flow on the Finance Commission's recommendation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of subject and list: police, public order, public health and agriculture (State); education, forests, criminal law, marriage (Concurrent); banking, census, railways (Union)."
+            },
+            {
+              "angle": "Statement set on Articles 249, 250, 252 and 253: which need a Rajya Sabha resolution, an emergency, a State request, or nothing."
+            },
+            {
+              "angle": "Pair-matching of Articles 268, 269 and 270 with who levies, collects and keeps the tax."
+            },
+            {
+              "angle": "Assertion-reason: cesses and surcharges reduce States' effective share because they lie outside the divisible pool."
+            },
+            {
+              "angle": "Statement set on the GST Council: weightage (one-third and two-thirds), three-fourths majority and the chair are altered."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

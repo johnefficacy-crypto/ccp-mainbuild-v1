@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-governor-and-the-state-executive",
+  "title": "Governor and the State executive: Articles 153 to 167, 200 and 213",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "89f9867d-8ca9-4782-9182-cb76d16c1eb3",
+    "microtopic_name": "Governor and the state executive"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part VI, Articles 153 to 167, 200, 201 and 213",
+    "Special Reference No. 1 of 2025 (Supreme Court advisory opinion, 20 November 2025)",
+    "B. P. Singhal v. Union of India (2010); Nabam Rebia v. Deputy Speaker (2016)",
+    "Sarkaria Commission report (1988); Punchhi Commission report (2010)"
+  ],
+  "one_line": "The Governor is appointed by the President, holds office during the President's pleasure, and on a Bill may assent, withhold, return it once or reserve it for the President under Article 200.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "appoint",
+      "prompt": "How is a Governor appointed and for how long?",
+      "answer": "By the President, by warrant under his hand and seal; five years, but at the President's pleasure (Articles 155, 156).",
+      "section_key": "office"
+    },
+    {
+      "key": "qualify",
+      "prompt": "What are the qualifications for a Governor?",
+      "answer": "Citizen of India and 35 years of age (Article 157). Nothing more is prescribed.",
+      "section_key": "office"
+    },
+    {
+      "key": "oath",
+      "prompt": "Who administers the Governor's oath?",
+      "answer": "The Chief Justice of the High Court, or in his absence the senior-most judge available (Article 159).",
+      "section_key": "office"
+    },
+    {
+      "key": "art200",
+      "prompt": "What can a Governor do with a Bill under Article 200?",
+      "answer": "Assent, withhold assent, return a non-Money Bill for reconsideration, or reserve it for the President.",
+      "section_key": "bills"
+    },
+    {
+      "key": "must-reserve",
+      "prompt": "When must a Governor reserve a Bill?",
+      "answer": "When it would derogate from the powers of the High Court so as to endanger its constitutional position.",
+      "section_key": "bills"
+    },
+    {
+      "key": "discretion",
+      "prompt": "Which Article gives the Governor discretion?",
+      "answer": "Article 163: the Council advises except where the Constitution requires him to act in his discretion; his decision on whether a matter is discretionary is final.",
+      "section_key": "powers"
+    },
+    {
+      "key": "two-states",
+      "prompt": "Can one person be Governor of two States?",
+      "answer": "Yes, since the 7th Amendment, 1956 (proviso to Article 153).",
+      "section_key": "office"
+    }
+  ],
+  "sections": [
+    {
+      "key": "office",
+      "title": "The office",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "153",
+              "A Governor for each State; the same person may serve two or more States"
+            ],
+            [
+              "154",
+              "Executive power of the State vests in the Governor"
+            ],
+            [
+              "155, 156",
+              "Appointed by the President; holds office during the President's pleasure; five-year term; resigns to the President"
+            ],
+            [
+              "157, 158",
+              "Citizen, 35 years; not a member of any legislature; no other office of profit"
+            ],
+            [
+              "159",
+              "Oath before the Chief Justice of the High Court"
+            ],
+            [
+              "161",
+              "Pardon for offences against State laws; cannot pardon a death sentence, though he may suspend, remit or commute it"
+            ],
+            [
+              "163, 164",
+              "Council of Ministers with the Chief Minister at the head; ministers appointed on the Chief Minister's advice"
+            ],
+            [
+              "165",
+              "Advocate General: qualified to be a High Court judge; holds office at the Governor's pleasure"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Constitution states **no grounds and no procedure** for removing a Governor."
+            },
+            {
+              "text": "*B. P. Singhal* (2010): removal cannot be arbitrary or merely because the Governor differs from the Union government's policies; reasons need not be given but must exist."
+            },
+            {
+              "text": "By convention the Governor is from **outside the State** and the **Chief Minister is consulted**; neither is in the text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "Powers and discretion",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Power"
+          ],
+          "rows": [
+            [
+              "Executive",
+              "Appoints the Chief Minister, ministers, Advocate General, State Election Commissioner, members of the State Public Service Commission (who are removed only by the President)"
+            ],
+            [
+              "Legislative",
+              "Summons, prorogues and dissolves the Assembly; addresses it; nominates one-sixth of the Legislative Council"
+            ],
+            [
+              "Ordinance (213)",
+              "Only when the legislature is not in session; needs the President's instructions where a Bill would have needed the President's previous sanction or reservation"
+            ],
+            [
+              "Financial",
+              "Money Bills need his recommendation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional discretion",
+              "text": "Reserving a Bill for the President; recommending President's Rule; acting as administrator of an adjoining Union Territory; fixing royalty payable to autonomous district councils in Sixth Schedule States; seeking information from the Chief Minister."
+            },
+            {
+              "label": "Situational discretion",
+              "text": "Appointing a Chief Minister when no party has a majority; dismissing a ministry that has lost it; dissolving the Assembly."
+            },
+            {
+              "label": "Case law",
+              "text": "*Shamsher Singh* (1974): the Governor acts on advice except in the exceptional areas. *Nabam Rebia* (2016): he cannot summon or advance a session on his own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bills",
+      "title": "Bills: Articles 200 and 201",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Governor's options",
+              "Assent; withhold; return (not a Money Bill) 'as soon as possible'; reserve for the President"
+            ],
+            [
+              "Bill passed again after return",
+              "The Governor **shall not withhold assent**"
+            ],
+            [
+              "President's options on a reserved Bill",
+              "Assent; withhold; direct the Governor to return it; if passed again, the President is **not bound** to assent"
+            ],
+            [
+              "*State of Tamil Nadu v. Governor* (April 2025)",
+              "Two-judge Bench set timelines and treated ten Bills as assented under Article 142"
+            ],
+            [
+              "Special Reference No. 1 of 2025 (20 November 2025)",
+              "Five-judge advisory opinion: courts cannot fix timelines for the Governor or President or declare 'deemed assent'; prolonged, unexplained inaction remains open to limited judicial review"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ref-2025",
+              "claim": "Supreme Court's latest position on timelines for assent under Articles 200 and 201",
+              "value": "No judicially fixed timelines and no deemed assent (advisory opinion, Special Reference No. 1 of 2025)",
+              "as_of": "2025-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "councils",
+              "claim": "States with a Legislative Council",
+              "value": "Six: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana, Uttar Pradesh",
+              "as_of": "2019-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India; Legislative Department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "legislature",
+      "title": "State legislature in brief",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Assembly:** 60 to 500 members; Sikkim (32), Goa (40) and Mizoram (40) are exceptions."
+            },
+            {
+              "text": "**Council (Article 169):** created or abolished by Parliament by simple majority after an Assembly resolution by special majority; at most one-third of the Assembly's size, at least 40."
+            },
+            {
+              "text": "**Composition:** one-third elected by MLAs, one-third by local bodies, one-twelfth each by graduates and teachers, one-sixth nominated by the Governor."
+            },
+            {
+              "text": "The Council can delay an ordinary Bill by at most **four months**; there is **no joint sitting** in a State."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on the Governor, Chief Minister and State legislature discusses the controversies; this note holds the provisions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Governor can be removed by a resolution of the State Assembly. (2) The Governor can return a Money Bill to the Assembly for reconsideration. (3) The Advocate General can vote in the Assembly. How many are correct?",
+          "steps": [
+            "Statement 1: only the President removes a Governor; the Assembly has no role. Wrong.",
+            "Statement 2: the first proviso to Article 200 allows return only 'if it is not a Money Bill'. Wrong.",
+            "Statement 3: Article 177 gives the right to speak, not to vote. Wrong.",
+            "Each statement gives the Governor's office a feature it lacks: accountability to the Assembly, a veto over Money Bills, a vote for the law officer."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "President's ordinance (123)",
+            "definition": "Issued on Union Cabinet advice; no outside instructions needed."
+          },
+          "b": {
+            "term": "Governor's ordinance (213)",
+            "definition": "Issued on State advice; needs the President's instructions in three classes of cases."
+          },
+          "difference": "Only the Governor may need prior instructions.",
+          "test": "Would the Bill have needed reservation or prior sanction? Then instructions are needed.",
+          "common_error": "Saying a Governor's ordinance always needs the President's approval."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the office: 'elected', 'removable by impeachment', 'fixed tenure of five years' and 'must belong to another State' are the false statements."
+            },
+            {
+              "angle": "Statement set comparing pardon under Articles 72 and 161: death sentence and courts martial are outside the Governor's pardon."
+            },
+            {
+              "angle": "'Which of these is a discretionary power': reserving a Bill and reporting under Article 356 are; summoning the Assembly is not."
+            },
+            {
+              "angle": "Assertion-reason: the Governor has more discretion than the President, because Article 163 expressly mentions discretion and Article 74 does not."
+            },
+            {
+              "angle": "Chronological ordering: Shamsher Singh (1974), B. P. Singhal (2010), Nabam Rebia (2016), the 2025 reference."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

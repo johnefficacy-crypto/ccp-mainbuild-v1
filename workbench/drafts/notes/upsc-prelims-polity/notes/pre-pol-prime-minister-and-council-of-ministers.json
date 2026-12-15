@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-prime-minister-and-council-of-ministers",
+  "title": "Prime Minister and Council of Ministers: Articles 74, 75 and 78",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "07d0f9f8-16f2-4982-be84-689c069d5ba0",
+    "microtopic_name": "Prime Minister and Council of Ministers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 74, 75, 77, 78 and 164",
+    "Constitution (Ninety-first Amendment) Act, 2003",
+    "Government of India (Transaction of Business) Rules, 1961",
+    "Rules of Procedure and Conduct of Business in Lok Sabha"
+  ],
+  "one_line": "The Council of Ministers, headed by the Prime Minister, is collectively responsible to the Lok Sabha and may not exceed 15 per cent of that House's strength.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cap",
+      "prompt": "What is the ceiling on the size of the Union Council of Ministers?",
+      "answer": "15 per cent of the total strength of the Lok Sabha, including the Prime Minister (Article 75(1A), 91st Amendment, 2003).",
+      "section_key": "articles"
+    },
+    {
+      "key": "collective",
+      "prompt": "To whom is the Council collectively responsible?",
+      "answer": "To the Lok Sabha alone, under Article 75(3).",
+      "section_key": "articles"
+    },
+    {
+      "key": "six-months",
+      "prompt": "How long can a non-member remain a minister?",
+      "answer": "Six consecutive months; after that he must be a member of either House (Article 75(5)).",
+      "section_key": "articles"
+    },
+    {
+      "key": "art78",
+      "prompt": "What duty does Article 78 place on the Prime Minister?",
+      "answer": "To communicate Cabinet decisions and proposals for legislation to the President and furnish information the President calls for.",
+      "section_key": "articles"
+    },
+    {
+      "key": "cabinet-word",
+      "prompt": "Where does the word 'Cabinet' appear in the Constitution?",
+      "answer": "Only in Article 352, inserted by the 44th Amendment, 1978.",
+      "section_key": "structure"
+    },
+    {
+      "key": "no-confidence",
+      "prompt": "How many members must support a no-confidence motion for it to be admitted?",
+      "answer": "Fifty, in the Lok Sabha; no reasons need be stated.",
+      "section_key": "responsibility"
+    },
+    {
+      "key": "state-min",
+      "prompt": "What is the minimum size of a State Council of Ministers?",
+      "answer": "Twelve, including the Chief Minister; the ceiling is 15 per cent of the Assembly's strength (Article 164(1A)).",
+      "section_key": "articles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "articles",
+      "title": "What the Constitution says",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "74(1)",
+              "There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the President, who acts on that advice"
+            ],
+            [
+              "74(2)",
+              "No court may inquire into what advice was tendered"
+            ],
+            [
+              "75(1)",
+              "The President appoints the Prime Minister, and other ministers on the Prime Minister's advice"
+            ],
+            [
+              "75(1A)",
+              "Total ministers not to exceed **15 per cent** of the Lok Sabha's strength"
+            ],
+            [
+              "75(1B)",
+              "A member disqualified for defection cannot be a minister"
+            ],
+            [
+              "75(2)",
+              "Ministers hold office during the pleasure of the President: **individual responsibility**"
+            ],
+            [
+              "75(3)",
+              "**Collective responsibility** to the House of the People"
+            ],
+            [
+              "75(4), (5), (6)",
+              "Oath by the President; six-month rule for non-members; salaries fixed by Parliament"
+            ],
+            [
+              "77",
+              "Business conducted in the President's name; rules for allocation of business"
+            ],
+            [
+              "78",
+              "Duties of the Prime Minister towards the President"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Constitution lays down **no procedure** for choosing the Prime Minister; by convention the President invites the leader of the majority party or coalition."
+            },
+            {
+              "text": "The Prime Minister may belong to **either House**."
+            },
+            {
+              "text": "There is **no legal responsibility**: orders of the President need no counter-signature by a minister."
+            },
+            {
+              "text": "**States (Articles 163, 164):** the same scheme, with a floor of **12** ministers; Chhattisgarh, Jharkhand, Madhya Pradesh and Odisha must have a minister for tribal welfare (94th Amendment, 2006)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Council, Cabinet and committees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "Council of Ministers",
+              "Constitutional body: Cabinet Ministers, Ministers of State (some with independent charge) and Deputy Ministers; rarely meets as a whole"
+            ],
+            [
+              "Cabinet",
+              "The inner body of Cabinet Ministers; the real decision-making authority; named in the Constitution only in Article 352"
+            ],
+            [
+              "Cabinet Committees",
+              "Extra-constitutional; set up by the Prime Minister under the Transaction of Business Rules; standing or ad hoc"
+            ],
+            [
+              "Cabinet Secretariat",
+              "Headed by the Cabinet Secretary, the senior-most civil servant; works directly under the Prime Minister"
+            ],
+            [
+              "Prime Minister's Office",
+              "Has the status of a department; headed by the Principal Secretary; no ministry is attached to it"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Committees usually named: Appointments; Economic Affairs; Political Affairs; Security; Parliamentary Affairs; Accommodation; Investment and Growth; Employment and Skill Development."
+            },
+            {
+              "text": "The Prime Minister chairs most of them; non-Cabinet ministers may be members or special invitees."
+            },
+            {
+              "text": "The Prime Minister also chairs NITI Aayog, the Inter-State Council, the National Integration Council and the Nuclear Command Authority's Political Council."
+            },
+            {
+              "text": "The office of **Deputy Prime Minister** is not mentioned in the Constitution."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cap-81",
+              "claim": "Maximum size of the Union Council of Ministers at the present Lok Sabha strength of 543",
+              "value": "81 (15 per cent of 543)",
+              "as_of": "2004-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Constitution, Article 75(1A)"
+            },
+            {
+              "key": "bill-130",
+              "claim": "Constitution (130th Amendment) Bill, 2025 (ministers held in custody for 30 days on serious charges to lose office)",
+              "value": "Before a Joint Parliamentary Committee; report deferred in July 2026; not passed",
+              "as_of": "2026-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "responsibility",
+      "title": "How responsibility is enforced",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "House",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "No-confidence motion",
+              "Lok Sabha only; leave of 50 members",
+              "If carried, the Council must resign"
+            ],
+            [
+              "Confidence motion",
+              "Lok Sabha",
+              "Moved by the government to prove majority"
+            ],
+            [
+              "Censure motion",
+              "Lok Sabha",
+              "States reasons; may target one minister or the Council; does not compel resignation"
+            ],
+            [
+              "Defeat of a Money Bill or of the Motion of Thanks",
+              "Lok Sabha",
+              "Treated as loss of confidence"
+            ],
+            [
+              "Cut motion carried",
+              "Lok Sabha",
+              "Treated as loss of confidence"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Rajya Sabha can question and criticise ministers but **cannot remove** the Council. When the Lok Sabha is dissolved the Council does not cease to hold office; Article 74 requires that there always be one."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A person who is not a member of either House can be appointed Prime Minister. (2) The Council of Ministers is collectively responsible to Parliament. (3) A minister who is a member of the Rajya Sabha can vote in the Lok Sabha. How many are correct?",
+          "steps": [
+            "Statement 1: Article 75(5) allows any minister, including the Prime Minister, six months to become a member. Correct.",
+            "Statement 2: Article 75(3) says 'House of the People', not Parliament. Wrong.",
+            "Statement 3: under Article 88 a minister may speak and take part in either House but votes only in the House of which he is a member. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Censure motion",
+            "definition": "Must state the grounds; may be moved against one minister or the Council."
+          },
+          "b": {
+            "term": "No-confidence motion",
+            "definition": "States no grounds; only against the whole Council."
+          },
+          "difference": "Censure does not force resignation; no-confidence does.",
+          "test": "If reasons are set out in the motion, it is censure.",
+          "common_error": "Saying a no-confidence motion can be moved in the Rajya Sabha."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Article 75: 'responsible to Parliament' or 'to both Houses' for 'Lok Sabha'; '10 per cent' for '15 per cent'."
+            },
+            {
+              "angle": "Assertion-reason: the Cabinet is an extra-constitutional body (false since 1978, as Article 352 names it), while Cabinet Committees are extra-constitutional (true)."
+            },
+            {
+              "angle": "Statement set on States: the floor of 12 ministers and the tribal welfare minister States; Bihar is the outdated inclusion removed in 2006."
+            },
+            {
+              "angle": "Pair-matching of responsibility: collective with Article 75(3), individual with 75(2), no legal responsibility with absence of counter-signature."
+            },
+            {
+              "angle": "Statement set on the Prime Minister's appointment: 'the Constitution requires the leader of the largest party' is false; the text is silent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

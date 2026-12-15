@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-local-governments",
+  "title": "Local governments: the 73rd and 74th Amendments",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "fdc986d4-cd5f-4d73-8d34-7f1d7f281131",
+    "microtopic_name": "Local governments"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part IX (Articles 243 to 243O), Part IXA (243P to 243ZG), Eleventh and Twelfth Schedules",
+    "Balwant Rai Mehta Committee report (1957); Ashok Mehta Committee report (1978)",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "NCERT Class XI, Indian Constitution at Work, chapter 8"
+  ],
+  "one_line": "The 73rd and 74th Amendments, 1992 added Parts IX and IXA: directly elected local bodies with five-year terms, one-third seats for women, a State Election Commission and a State Finance Commission.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When did the 73rd and 74th Amendments come into force?",
+      "answer": "24 April 1993 (Panchayats; observed as National Panchayati Raj Day) and 1 June 1993 (Municipalities).",
+      "section_key": "provisions"
+    },
+    {
+      "key": "first-state",
+      "prompt": "Which State first set up Panchayati Raj?",
+      "answer": "Rajasthan, at Nagaur on 2 October 1959; Andhra Pradesh followed.",
+      "section_key": "committees"
+    },
+    {
+      "key": "women",
+      "prompt": "What reservation for women do the amendments require?",
+      "answer": "Not less than one-third of seats and of chairperson posts, including within the seats reserved for Scheduled Castes and Tribes.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "sec",
+      "prompt": "Who conducts panchayat and municipal elections?",
+      "answer": "The State Election Commission (Article 243K); the Commissioner is removable only like a High Court judge.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "sfc",
+      "prompt": "How often is a State Finance Commission constituted?",
+      "answer": "Every five years, by the Governor (Article 243I).",
+      "section_key": "provisions"
+    },
+    {
+      "key": "dissolve",
+      "prompt": "If a panchayat is dissolved early, by when must elections be held?",
+      "answer": "Within six months; the new body serves only the remainder of the term.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "dpc",
+      "prompt": "Which planning committees does Part IXA require?",
+      "answer": "A District Planning Committee (243ZD) and a Metropolitan Planning Committee (243ZE).",
+      "section_key": "urban"
+    }
+  ],
+  "sections": [
+    {
+      "key": "committees",
+      "title": "The road to constitutional status",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Committee or event",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1957",
+              "Balwant Rai Mehta Committee",
+              "Three-tier system: gram panchayat, panchayat samiti, zila parishad; democratic decentralisation"
+            ],
+            [
+              "1959",
+              "Nagaur, Rajasthan",
+              "First Panchayati Raj institutions inaugurated by Nehru"
+            ],
+            [
+              "1978",
+              "Ashok Mehta Committee",
+              "Two-tier system: zila parishad and mandal panchayat; party participation in elections"
+            ],
+            [
+              "1985",
+              "G. V. K. Rao Committee",
+              "Zila parishad as the pivot of planning; 'grass without roots'"
+            ],
+            [
+              "1986",
+              "L. M. Singhvi Committee",
+              "Constitutional recognition; Nyaya Panchayats"
+            ],
+            [
+              "1989",
+              "64th and 65th Amendment Bills",
+              "Passed by the Lok Sabha, defeated in the Rajya Sabha"
+            ],
+            [
+              "1992",
+              "73rd and 74th Amendments",
+              "Passed under the P. V. Narasimha Rao government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Article 40**, a Directive Principle, asks the State to organise village panchayats. **Local government is a State List subject** (entry 5)."
+        }
+      ]
+    },
+    {
+      "key": "provisions",
+      "title": "Part IX: Panchayats",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "243A",
+              "Gram Sabha: all registered voters of a village",
+              "Compulsory; powers left to the State"
+            ],
+            [
+              "243B",
+              "Three tiers: village, intermediate, district; the intermediate tier may be skipped in States with population **under 20 lakh**",
+              "Compulsory"
+            ],
+            [
+              "243C",
+              "All members directly elected; chairpersons at intermediate and district levels indirectly elected; village chairperson as the State decides",
+              "Compulsory"
+            ],
+            [
+              "243D",
+              "Seats for Scheduled Castes and Tribes in proportion to population; one-third for women",
+              "Compulsory; reservation for backward classes is optional"
+            ],
+            [
+              "243E",
+              "Five-year term; election within six months of dissolution",
+              "Compulsory"
+            ],
+            [
+              "243F",
+              "Minimum age **21**",
+              "Compulsory"
+            ],
+            [
+              "243G",
+              "Powers and functions on the 29 Eleventh Schedule subjects",
+              "Optional: 'may'"
+            ],
+            [
+              "243H",
+              "Power to levy taxes, duties, tolls and fees",
+              "Optional"
+            ],
+            [
+              "243I",
+              "State Finance Commission",
+              "Compulsory"
+            ],
+            [
+              "243K",
+              "State Election Commission",
+              "Compulsory"
+            ],
+            [
+              "243O",
+              "Courts barred from interfering in electoral matters",
+              "Election petitions only"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Part IX does **not** apply to Nagaland, Meghalaya and Mizoram, to the hill areas of Manipur, or to Scheduled and tribal areas unless extended by Parliament; **PESA, 1996** extends it to Fifth Schedule areas."
+            },
+            {
+              "text": "Several States have raised women's reservation to **50 per cent** by State law; the Constitution's figure remains one-third."
+            },
+            {
+              "text": "The State Election Commissioner is appointed by the **Governor**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "urban",
+      "title": "Part IXA: Municipalities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Three types (243Q)",
+              "**Nagar Panchayat** for a transitional area; **Municipal Council** for a smaller urban area; **Municipal Corporation** for a larger urban area"
+            ],
+            [
+              "Wards Committees (243S)",
+              "In municipalities with population of three lakh or more"
+            ],
+            [
+              "Twelfth Schedule (243W)",
+              "18 functions, including urban planning, water supply, public health, fire services, slum improvement, urban poverty alleviation"
+            ],
+            [
+              "District Planning Committee (243ZD)",
+              "At least **four-fifths** of members elected by and from elected members of the district panchayat and municipalities"
+            ],
+            [
+              "Metropolitan Planning Committee (243ZE)",
+              "For areas with population of ten lakh or more; at least **two-thirds** elected"
+            ],
+            [
+              "Other urban bodies",
+              "Cantonment boards (Cantonments Act, 2006, under the Defence Ministry), port trusts, notified area committees, town area committees, special purpose agencies"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on local government discuss funds, functions and functionaries; this note holds the provisions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The chairperson of a gram panchayat must be directly elected. (2) A person aged 21 can contest a panchayat election. (3) Devolution of the 29 Eleventh Schedule subjects to panchayats is mandatory for every State. How many are correct?",
+          "steps": [
+            "Statement 1: Article 243C leaves the manner of electing the village chairperson to the State legislature. Wrong.",
+            "Statement 2: Article 243F sets 21 years for local bodies, against 25 for the Assembly. Correct.",
+            "Statement 3: Article 243G says the legislature 'may' endow powers. Wrong.",
+            "Sort each statement into compulsory or optional before marking."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "State Finance Commission",
+            "definition": "Article 243I; appointed by the Governor every five years; divides State revenues with local bodies."
+          },
+          "b": {
+            "term": "Finance Commission of India",
+            "definition": "Article 280; appointed by the President; also recommends measures to augment States' funds for local bodies."
+          },
+          "difference": "State-to-local versus Union-to-State transfers.",
+          "test": "Who appoints it: Governor or President.",
+          "common_error": "Saying the Union Finance Commission distributes State taxes to panchayats."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set sorting compulsory from voluntary provisions: reservation for backward classes and devolution of functions are voluntary; the rest listed above are compulsory."
+            },
+            {
+              "angle": "Pair-matching of committee and recommendation: Balwant Rai Mehta (three tiers), Ashok Mehta (two tiers), Singhvi (constitutional status), G. V. K. Rao (district planning)."
+            },
+            {
+              "angle": "Map question: States where Part IX does not apply; Nagaland, Meghalaya and Mizoram are correct, Assam and Tripura only in their tribal areas."
+            },
+            {
+              "angle": "Assertion-reason: a panchayat elected after premature dissolution does not get a full five years, because it serves the remainder only."
+            },
+            {
+              "angle": "Statement set on numbers: 29 and 18 subjects; 21 years; 20 lakh; four-fifths and two-thirds for the planning committees."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

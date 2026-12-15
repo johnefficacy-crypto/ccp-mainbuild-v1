@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-presiding-officers-privileges-office-of-profit",
+  "title": "Presiding officers, parliamentary privileges and office of profit",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "33a6cc51-e142-4304-bf79-757e88586701",
+    "microtopic_name": "Presiding officers, privileges and office of profit"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 89 to 98, 102, 103, 105, 191 and 194",
+    "Parliament (Prevention of Disqualification) Act, 1959",
+    "Sita Soren v. Union of India (2024)",
+    "Jaya Bachchan v. Union of India (2006)"
+  ],
+  "one_line": "The Speaker is removed by a majority of all the then members of the Lok Sabha; privileges rest on Articles 105 and 194 and remain uncodified; 'office of profit' is not defined in the Constitution.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "speaker-removal",
+      "prompt": "How is the Speaker removed?",
+      "answer": "By a resolution of the Lok Sabha passed by a majority of all the then members, after 14 days' notice (Article 94).",
+      "section_key": "officers"
+    },
+    {
+      "key": "speaker-vote",
+      "prompt": "When does the Speaker vote?",
+      "answer": "Only a casting vote on a tie; but during a resolution for his own removal he may vote in the first instance and has no casting vote.",
+      "section_key": "officers"
+    },
+    {
+      "key": "protem",
+      "prompt": "Who appoints the Speaker pro tem?",
+      "answer": "The President; usually the senior-most member, who administers the oath to new members.",
+      "section_key": "officers"
+    },
+    {
+      "key": "lop",
+      "prompt": "What gives the Leader of the Opposition statutory status?",
+      "answer": "The Salary and Allowances of Leaders of Opposition in Parliament Act, 1977; the leader ranks with a Cabinet Minister.",
+      "section_key": "officers"
+    },
+    {
+      "key": "privilege-source",
+      "prompt": "Which Articles are the source of legislative privileges?",
+      "answer": "Article 105 for Parliament and Article 194 for State legislatures; no codifying law has been passed.",
+      "section_key": "privileges"
+    },
+    {
+      "key": "sita-soren",
+      "prompt": "What did Sita Soren (2024) decide?",
+      "answer": "A legislator who takes a bribe to vote or speak has no immunity under Articles 105 or 194; it overruled P. V. Narasimha Rao (1998).",
+      "section_key": "privileges"
+    },
+    {
+      "key": "oop-decider",
+      "prompt": "Who decides whether an MP holds an office of profit?",
+      "answer": "The President, acting on the opinion of the Election Commission (Article 103); for an MLA, the Governor (Article 192).",
+      "section_key": "office"
+    }
+  ],
+  "sections": [
+    {
+      "key": "officers",
+      "title": "Presiding officers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Speaker",
+            "Deputy Speaker",
+            "Chairman, Rajya Sabha",
+            "Deputy Chairman"
+          ],
+          "rows": [
+            [
+              "Chosen",
+              "By the Lok Sabha from its members; date fixed by the President",
+              "By the Lok Sabha; date fixed by the Speaker",
+              "Vice-President, ex officio; not a member",
+              "By the Rajya Sabha from its members"
+            ],
+            [
+              "Resigns to",
+              "Deputy Speaker",
+              "Speaker",
+              "President (as Vice-President)",
+              "Chairman"
+            ],
+            [
+              "Removal",
+              "Majority of all the then members",
+              "Same",
+              "Only by removal as Vice-President",
+              "Majority of all the then members"
+            ],
+            [
+              "Vote",
+              "Casting vote only",
+              "Casting vote when presiding",
+              "Casting vote only",
+              "Casting vote when presiding"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Speaker **does not vacate office on dissolution**; he continues until just before the first meeting of the new House."
+            },
+            {
+              "text": "The Speaker certifies Money Bills, presides over joint sittings, decides defection cases under the Tenth Schedule (subject to judicial review, *Kihoto Hollohan*, 1992) and is ex officio chairman of the Business Advisory, Rules and General Purposes Committees."
+            },
+            {
+              "text": "The Deputy Speaker is **not subordinate** to the Speaker and is directly responsible to the House."
+            },
+            {
+              "text": "The **whip** is mentioned neither in the Constitution nor in the Rules nor in a statute; it rests on convention."
+            },
+            {
+              "text": "Recognition as Leader of the Opposition requires a party with at least **one-tenth** of the House's seats, under the Speaker's directions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "speaker",
+              "claim": "Speaker of the Lok Sabha",
+              "value": "Om Birla, re-elected on 26 June 2024 for the 18th Lok Sabha",
+              "as_of": "2024-06-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "deputy-speaker",
+              "claim": "Deputy Speaker of the Lok Sabha",
+              "value": "Office vacant since June 2019",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "deputy-chairman",
+              "claim": "Deputy Chairman of the Rajya Sabha",
+              "value": "Harivansh",
+              "as_of": "2026-06-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Rajya Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "privileges",
+      "title": "Parliamentary privileges",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Kind",
+            "Privileges"
+          ],
+          "rows": [
+            [
+              "Individual",
+              "Freedom of speech in the House; no liability in any court for anything said or any vote given; freedom from arrest in **civil** cases from 40 days before to 40 days after a session; exemption from jury service"
+            ],
+            [
+              "Collective",
+              "Publish its debates and bar others from doing so; exclude strangers and hold secret sittings; regulate its own procedure; punish members and outsiders for breach of privilege or contempt; be informed of a member's arrest; bar courts from inquiring into proceedings"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Freedom from arrest does **not** cover criminal charges or preventive detention."
+            },
+            {
+              "text": "Privileges extend to those entitled to speak in the House, such as the **Attorney General** and ministers; they do **not** extend to the **President**, though he is part of Parliament."
+            },
+            {
+              "text": "Other privileges are those the House had before the **44th Amendment** came into force; the earlier reference to the British House of Commons was removed."
+            },
+            {
+              "text": "*Raja Ram Pal* (2007): a House can expel a member, subject to limited judicial review."
+            },
+            {
+              "text": "Breach of privilege is disregard of a specific privilege; **contempt of the House** is wider and covers any obstruction of its work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "office",
+      "title": "Office of profit",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Text",
+              "Articles 102(1)(a) and 191(1)(a): a person is disqualified if he holds an office of profit under the Government of India or a State, other than an office exempted by law"
+            ],
+            [
+              "Definition",
+              "None in the Constitution or the Representation of the People Act, 1951"
+            ],
+            [
+              "Tests used by courts",
+              "Who appoints, who can remove, who pays, what the functions are, and how much control the government has"
+            ],
+            [
+              "*Jaya Bachchan* (2006)",
+              "What matters is whether the office is capable of yielding profit, not whether profit was in fact taken"
+            ],
+            [
+              "Exemptions",
+              "Ministers (by the Constitution itself); offices listed in the Parliament (Prevention of Disqualification) Act, 1959"
+            ],
+            [
+              "Scrutiny",
+              "Joint Committee on Offices of Profit: 10 Lok Sabha and 5 Rajya Sabha members"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The President and Vice-President must also hold no office of profit (Articles 58 and 66). The Mains GS2 note on Parliament discusses codification of privileges; this note holds the rules."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Speaker must resign when the Lok Sabha is dissolved. (2) A member can be arrested in a criminal case while Parliament is in session. (3) The question whether a member has become disqualified for holding an office of profit is decided by the Speaker. How many are correct?",
+          "steps": [
+            "Statement 1: the Speaker continues until just before the new House first meets. Wrong.",
+            "Statement 2: immunity from arrest is confined to civil cases. Correct.",
+            "Statement 3: Article 103 gives the decision to the President on the Election Commission's opinion; the Speaker decides only defection. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 103 disqualification",
+            "definition": "Office of profit, unsound mind, insolvency, citizenship or statute; decided by the President on the Election Commission's opinion."
+          },
+          "b": {
+            "term": "Tenth Schedule disqualification",
+            "definition": "Defection; decided by the Speaker or Chairman."
+          },
+          "difference": "Different grounds and different deciding authority.",
+          "test": "If the ground is leaving the party or defying a whip, it is the presiding officer.",
+          "common_error": "Saying the Election Commission decides defection cases."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Speaker: 'removed by a two-thirds majority', 'vacates office on dissolution' and 'votes in the first instance' are false."
+            },
+            {
+              "angle": "Statement set on privileges: 'codified by Parliament', 'cover criminal arrest' and 'available to the President' are false."
+            },
+            {
+              "angle": "Assertion-reason: ministers do not hold an office of profit because the Constitution's explanation to Article 102 excludes them."
+            },
+            {
+              "angle": "Pair-matching of 'resigns to': Speaker to Deputy Speaker, Deputy Chairman to Chairman, Vice-President to President."
+            },
+            {
+              "angle": "'Which of these is not mentioned in the Constitution': whip, Zero Hour and Cabinet Committees are not; the Leader of the Opposition is statutory, not constitutional."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

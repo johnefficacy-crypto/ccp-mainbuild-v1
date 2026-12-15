@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-right-to-life-and-personal-liberty",
+  "title": "Right to life and personal liberty: Articles 20, 21, 21A and 22",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "0ad674a9-0694-42e8-ac87-a79e85e9f5b1",
+    "microtopic_name": "Right to life and personal liberty"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 20, 21, 21A and 22",
+    "Maneka Gandhi v. Union of India (1978)",
+    "K. S. Puttaswamy v. Union of India (2017)",
+    "Right of Children to Free and Compulsory Education Act, 2009"
+  ],
+  "one_line": "Articles 20 and 21 protect every person and cannot be suspended even in an Emergency; since Maneka Gandhi (1978) the procedure depriving life or liberty must be just, fair and reasonable.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art20",
+      "prompt": "What three protections does Article 20 give?",
+      "answer": "No ex post facto criminal law; no double jeopardy; no compulsion to be a witness against oneself.",
+      "section_key": "art20"
+    },
+    {
+      "key": "maneka",
+      "prompt": "What did Maneka Gandhi (1978) decide?",
+      "answer": "Procedure under Article 21 must be just, fair and reasonable, and Articles 14, 19 and 21 are read together; it overruled the narrow view in A. K. Gopalan (1950).",
+      "section_key": "art21"
+    },
+    {
+      "key": "privacy",
+      "prompt": "Which case made privacy a Fundamental Right?",
+      "answer": "K. S. Puttaswamy (2017), nine judges, unanimous; it also overruled ADM Jabalpur (1976).",
+      "section_key": "art21"
+    },
+    {
+      "key": "twentyfour",
+      "prompt": "Within what time must an arrested person be produced before a magistrate?",
+      "answer": "Twenty-four hours, excluding journey time, under Article 22(2).",
+      "section_key": "art22"
+    },
+    {
+      "key": "three-months",
+      "prompt": "For how long can a person be preventively detained without an Advisory Board's report?",
+      "answer": "Three months, under Article 22(4).",
+      "section_key": "art22"
+    },
+    {
+      "key": "art21a",
+      "prompt": "Who gets the right to education under Article 21A?",
+      "answer": "Children aged 6 to 14; added by the 86th Amendment, 2002 and in force from 1 April 2010 with the 2009 Act.",
+      "section_key": "art21"
+    },
+    {
+      "key": "suspend",
+      "prompt": "Which Articles cannot be suspended under Article 359?",
+      "answer": "Articles 20 and 21, since the 44th Amendment, 1978.",
+      "section_key": "art20"
+    }
+  ],
+  "sections": [
+    {
+      "key": "art20",
+      "title": "Article 20: protection in respect of conviction",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Protection",
+            "Limits"
+          ],
+          "rows": [
+            [
+              "20(1)",
+              "No conviction under a law not in force when the act was done; no penalty greater than the one then applicable",
+              "Applies to **criminal** law only; not to civil or tax liability, nor to preventive detention; a later law reducing punishment can benefit the accused"
+            ],
+            [
+              "20(2)",
+              "No person prosecuted **and punished** for the same offence more than once",
+              "Bars a second punishment by a court; departmental proceedings are not barred"
+            ],
+            [
+              "20(3)",
+              "No accused compelled to be a witness against himself",
+              "Covers oral and documentary testimony; not physical evidence such as fingerprints or blood samples. *Selvi* (2010): involuntary narco-analysis is barred"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Article 20 protects **citizens, foreigners and legal persons**. Articles **20 and 21** survive a Proclamation of Emergency: the President's order under Article 359 cannot touch them."
+        }
+      ]
+    },
+    {
+      "key": "art21",
+      "title": "Article 21 and what the courts have read into it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Text: 'No person shall be deprived of his life or personal liberty except according to **procedure established by law**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "*A. K. Gopalan*",
+              "1950",
+              "Narrow reading: any enacted procedure suffices; Articles 19 and 21 are separate"
+            ],
+            [
+              "*Maneka Gandhi*",
+              "1978",
+              "Procedure must be fair, just and reasonable; right to travel abroad"
+            ],
+            [
+              "*Hussainara Khatoon*",
+              "1979",
+              "Speedy trial; free legal aid"
+            ],
+            [
+              "*Olga Tellis*",
+              "1985",
+              "Right to livelihood"
+            ],
+            [
+              "*Unni Krishnan*",
+              "1993",
+              "Right to education up to 14, later Article 21A"
+            ],
+            [
+              "*D. K. Basu*",
+              "1997",
+              "Guidelines on arrest and custody"
+            ],
+            [
+              "*Vishaka*",
+              "1997",
+              "Protection from sexual harassment at the workplace"
+            ],
+            [
+              "*Puttaswamy*",
+              "2017",
+              "Privacy is intrinsic to Article 21"
+            ],
+            [
+              "*Common Cause*",
+              "2018",
+              "Passive euthanasia and living wills; right to die with dignity"
+            ],
+            [
+              "*Navtej Singh Johar*",
+              "2018",
+              "Section 377 read down for consenting adults"
+            ],
+            [
+              "*M. K. Ranjitsinh*",
+              "2024",
+              "Right against the adverse effects of climate change"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Also read in: clean environment, health, shelter, dignity, sleep, protection from solitary confinement and handcuffing."
+            },
+            {
+              "text": "**Article 21A:** free and compulsory education for children of **6 to 14**. The same amendment changed Article 45 (care and education below six) and added the eleventh Fundamental Duty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art22",
+      "title": "Article 22: arrest and preventive detention",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ordinary arrest",
+            "Preventive detention"
+          ],
+          "rows": [
+            [
+              "Right to be told the grounds of arrest",
+              "Grounds must be communicated, but facts against public interest may be withheld"
+            ],
+            [
+              "Right to consult and be defended by a lawyer of choice",
+              "No right to a lawyer before the Advisory Board under the Article"
+            ],
+            [
+              "Production before the nearest magistrate within **24 hours**",
+              "Not applicable"
+            ],
+            [
+              "No detention beyond 24 hours without a magistrate's order",
+              "Up to **three months**; longer only if an **Advisory Board** of persons qualified to be High Court judges finds sufficient cause"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Clauses (1) and (2) do **not** apply to an **enemy alien** or to a person held under a preventive detention law."
+            },
+            {
+              "text": "**Parliament alone** legislates on preventive detention for defence, foreign affairs and security of India; **both** Parliament and States for security of a State, public order and essential supplies."
+            },
+            {
+              "text": "Laws in force include the National Security Act, 1980 and COFEPOSA, 1974."
+            },
+            {
+              "text": "The 44th Amendment's reduction of the period to two months was **never brought into force**."
+            },
+            {
+              "text": "*Pankaj Bansal* (2023) and *Prabir Purkayastha* (2024): grounds of arrest must be given in writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Article 20(1) bars a law that retrospectively raises a tax. (2) A government servant acquitted by a court cannot face a departmental inquiry on the same facts because of Article 20(2). (3) A person held under a preventive detention law must be produced before a magistrate within 24 hours. How many are correct?",
+          "steps": [
+            "Statement 1: Article 20(1) covers offences and penalties, not civil or tax liability. Wrong.",
+            "Statement 2: double jeopardy needs prosecution and punishment before a court; a departmental inquiry is neither. Wrong.",
+            "Statement 3: Article 22(3) excludes preventive detention from clauses (1) and (2). Wrong.",
+            "Each statement stretches a real protection one step too far."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Punitive detention",
+            "definition": "Detention after trial and conviction for an offence already committed."
+          },
+          "b": {
+            "term": "Preventive detention",
+            "definition": "Detention without trial to stop a person from committing a prejudicial act."
+          },
+          "difference": "One punishes a past act; the other anticipates a future one.",
+          "test": "Ask whether there was a trial and conviction.",
+          "common_error": "Applying the 24-hour production rule to preventive detention."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Article 20: 'applies to civil liability', 'bars departmental action' and 'covers fingerprints' are the three stock false statements."
+            },
+            {
+              "angle": "'Which of the following is part of Article 21': a list of judicially recognised rights with one that is a Directive Principle only, such as equal pay for equal work (Article 39(d))."
+            },
+            {
+              "angle": "Chronological ordering: Gopalan (1950), ADM Jabalpur (1976), Maneka Gandhi (1978), Puttaswamy (2017)."
+            },
+            {
+              "angle": "Assertion-reason: Articles 20 and 21 cannot be suspended in an Emergency because of the 44th Amendment, a response to ADM Jabalpur."
+            },
+            {
+              "angle": "Statement set on preventive detention: the trap gives two months (the unenforced 44th Amendment figure) for three, or says only Parliament can legislate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-president-and-union-executive",
+  "title": "The President and the Union Executive: Articles 52 to 78",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "758fb132-d14b-4c86-b117-eed7728d7d04",
+    "microtopic_name": "The President and the Union Executive"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part V, Chapter I (Articles 52 to 78), Articles 111 and 123",
+    "Presidential and Vice-Presidential Elections Act, 1952",
+    "Shamsher Singh v. State of Punjab (1974); D. C. Wadhwa v. State of Bihar (1987)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 4"
+  ],
+  "one_line": "The President is elected indirectly by elected MPs and MLAs for five years, acts on ministerial advice under Article 74, and can be removed only by impeachment for violation of the Constitution.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "college",
+      "prompt": "Who elects the President?",
+      "answer": "Elected members of both Houses of Parliament and of the Legislative Assemblies of States, Delhi and Puducherry. Nominated members and Legislative Council members do not vote.",
+      "section_key": "election"
+    },
+    {
+      "key": "vp-college",
+      "prompt": "Who elects the Vice-President?",
+      "answer": "All members of both Houses of Parliament, elected and nominated; State legislatures take no part.",
+      "section_key": "vp"
+    },
+    {
+      "key": "impeach",
+      "prompt": "What majority impeaches the President?",
+      "answer": "Two-thirds of the total membership of each House, after 14 days' notice signed by one-fourth of the members of the initiating House.",
+      "section_key": "election"
+    },
+    {
+      "key": "vacancy",
+      "prompt": "Within what time must a vacancy in the President's office be filled?",
+      "answer": "Six months, where it arises by death, resignation or removal; an election on expiry of term is held before the term ends.",
+      "section_key": "election"
+    },
+    {
+      "key": "ordinance",
+      "prompt": "How long can an ordinance last?",
+      "answer": "It lapses six weeks after Parliament reassembles, so at most six months and six weeks.",
+      "section_key": "powers"
+    },
+    {
+      "key": "pocket",
+      "prompt": "Which Bill is the standard example of the pocket veto?",
+      "answer": "The Indian Post Office (Amendment) Bill, 1986, on which President Zail Singh took no action.",
+      "section_key": "powers"
+    },
+    {
+      "key": "advice",
+      "prompt": "Can the President return ministerial advice?",
+      "answer": "Once, for reconsideration (44th Amendment, 1978); advice given after reconsideration is binding.",
+      "section_key": "powers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "election",
+      "title": "Election, term and removal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule",
+            "Article"
+          ],
+          "rows": [
+            [
+              "Electoral college",
+              "Elected MPs; elected MLAs of States and of **Delhi and Puducherry** (70th Amendment, 1992)",
+              "54"
+            ],
+            [
+              "System",
+              "Proportional representation by single transferable vote; secret ballot",
+              "55"
+            ],
+            [
+              "Value of an MLA's vote",
+              "State population (1971 Census) ÷ elected MLAs ÷ 1,000",
+              "55"
+            ],
+            [
+              "Value of an MP's vote",
+              "Total value of all MLAs' votes ÷ elected MPs",
+              "55"
+            ],
+            [
+              "Qualifications",
+              "Citizen; **35 years**; qualified for the Lok Sabha; no office of profit",
+              "58"
+            ],
+            [
+              "Nomination",
+              "50 proposers and 50 seconders; deposit of ₹15,000",
+              "1952 Act"
+            ],
+            [
+              "Term",
+              "Five years; eligible for re-election; resigns to the Vice-President",
+              "56, 57"
+            ],
+            [
+              "Oath",
+              "Administered by the Chief Justice of India",
+              "60"
+            ],
+            [
+              "Impeachment",
+              "For 'violation of the Constitution'; either House may begin; the other investigates; two-thirds of total membership in each",
+              "61"
+            ],
+            [
+              "Disputes",
+              "Decided by the Supreme Court; a vacancy in the electoral college is no ground of challenge",
+              "71"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Nominated members** do not vote in the election but **do take part in impeachment**. MLAs elect but have no role in impeachment. No President has been impeached."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "president",
+              "claim": "President of India",
+              "value": "Droupadi Murmu, 15th President, in office since 25 July 2022; term ends July 2027",
+              "as_of": "2022-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "President's Secretariat"
+            },
+            {
+              "key": "vice-president",
+              "claim": "Vice-President of India",
+              "value": "C. P. Radhakrishnan, in office since 12 September 2025",
+              "as_of": "2025-09-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Vice-President's Secretariat"
+            },
+            {
+              "key": "attorney-general",
+              "claim": "Attorney General for India",
+              "value": "R. Venkataramani",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Law and Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "powers",
+      "title": "Powers that are tested",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Power",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Executive (53, 77)",
+              "All executive action in the President's name; appoints the Prime Minister, Attorney General, CAG, Governors, Chief Election Commissioner, judges"
+            ],
+            [
+              "Legislative (85, 86, 87, 108)",
+              "Summons, prorogues, dissolves the Lok Sabha; addresses both Houses at the first session after each general election and each year; calls joint sittings; nominates 12 members to the Rajya Sabha"
+            ],
+            [
+              "Veto (111)",
+              "**Absolute** (withholds assent), **suspensive** (returns a non-Money Bill once), **pocket** (no action; no time limit). No veto over Constitution Amendment Bills; a Money Bill cannot be returned"
+            ],
+            [
+              "Ordinance (123)",
+              "Only when **both Houses are not in session, or either is not**; same force as an Act; must be laid before Parliament"
+            ],
+            [
+              "Pardon (72)",
+              "Pardon, reprieve, respite, remission, commutation; covers Union-law offences, **courts martial** and **death sentences**"
+            ],
+            [
+              "Advisory reference (143)",
+              "May seek the Supreme Court's opinion"
+            ],
+            [
+              "Emergency (352, 356, 360)",
+              "See the note on emergency provisions"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Article **74**: a Council of Ministers 'shall' aid and advise; the 42nd Amendment made the advice binding, the 44th allowed one reconsideration."
+            },
+            {
+              "text": "*D. C. Wadhwa* (1987) and *Krishna Kumar Singh* (2017): repeated re-promulgation of ordinances is a fraud on the Constitution."
+            },
+            {
+              "text": "*Maru Ram* (1980) and *Kehar Singh* (1988): pardon is exercised on ministerial advice, with limited judicial review."
+            },
+            {
+              "text": "A **Governor** under Article 161 cannot pardon a death sentence or a court-martial sentence, though he may suspend, remit or commute a death sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vp",
+      "title": "Vice-President and Attorney General",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Vice-President (63 to 71)",
+            "Attorney General (76)"
+          ],
+          "rows": [
+            [
+              "Choice",
+              "Elected by all MPs, by proportional representation and secret ballot",
+              "Appointed by the President"
+            ],
+            [
+              "Qualification",
+              "Citizen; 35 years; qualified for the **Rajya Sabha**",
+              "Qualified to be a Supreme Court judge"
+            ],
+            [
+              "Tenure",
+              "Five years; acts as President for at most six months",
+              "Pleasure of the President; no fixed term"
+            ],
+            [
+              "Removal",
+              "Resolution of the Rajya Sabha by a majority of all its then members, agreed to by the Lok Sabha; 14 days' notice; no ground stated",
+              "By the President at any time"
+            ],
+            [
+              "Role",
+              "Ex officio Chairman of the Rajya Sabha",
+              "First law officer; right of audience in all courts; may speak in Parliament but not vote (Article 88)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on the President and on the Vice-President and Prime Minister discuss discretion and conventions; this note holds the provisions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Nominated members of the Rajya Sabha vote in the election of the President. (2) Nominated members of the Rajya Sabha vote in the election of the Vice-President. (3) Members of State Legislative Councils vote in the election of the President. How many are correct?",
+          "steps": [
+            "Fix the two colleges first. President: elected MPs and elected MLAs. Vice-President: all MPs.",
+            "Statement 1: nominated members are outside the President's college. Wrong.",
+            "Statement 2: the Vice-President's college includes nominated members. Correct.",
+            "Statement 3: Councils have no role; only Assemblies. Wrong."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Impeachment of President",
+            "definition": "Article 61; ground stated; two-thirds of total membership in each House."
+          },
+          "b": {
+            "term": "Removal of Vice-President",
+            "definition": "Article 67; no ground stated; begins only in the Rajya Sabha; effective majority there, simple in the Lok Sabha."
+          },
+          "difference": "Different majorities, and only the President is 'impeached'.",
+          "test": "If the process must start in the Rajya Sabha, it is the Vice-President.",
+          "common_error": "Saying the Vice-President is impeached like the President."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the electoral college: nominated members, Legislative Councils and Union Territories without Assemblies are the false inclusions."
+            },
+            {
+              "angle": "Pair-matching of veto and example: pocket veto with the Post Office Bill; qualified veto (overridden by a special majority) is American and absent in India."
+            },
+            {
+              "angle": "Assertion-reason: an ordinance can be issued when only one House is in session, because a law needs both Houses."
+            },
+            {
+              "angle": "Statement set on pardon: 'the Governor can pardon a death sentence' and 'the President acts at personal discretion' are false."
+            },
+            {
+              "angle": "Statement set on the Vice-President: elected by an 'electoral college of both Houses and State Assemblies' is the trap; States have no role."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
