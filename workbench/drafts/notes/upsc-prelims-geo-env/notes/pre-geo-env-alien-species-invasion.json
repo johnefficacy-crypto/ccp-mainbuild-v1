@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-alien-species-invasion",
+  "title": "Invasive alien species: examples, pathways and control",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "04b86c54-f0ac-4c2b-aba9-b16993a2f6dd",
+    "microtopic_name": "Alien species invasion"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention on Biological Diversity, Article 8(h); Kunming-Montreal Framework, Target 6",
+    "IPBES Thematic Assessment Report on Invasive Alien Species and their Control, 2023",
+    "Wild Life (Protection) Amendment Act, 2022, section 62A",
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Biodiversity and Conservation"
+  ],
+  "one_line": "An alien species becomes invasive when it spreads and harms native life; lantana, parthenium, water hyacinth and Prosopis juliflora are India's standard examples, and the 2022 wildlife amendment lets the Union regulate such species.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What makes an alien species 'invasive'?",
+      "answer": "It is introduced outside its natural range, establishes and spreads, and threatens native biodiversity, ecosystems or livelihoods.",
+      "section_key": "basics"
+    },
+    {
+      "key": "lantana",
+      "prompt": "Where did Lantana camara come from?",
+      "answer": "Tropical America; it was brought to India as an ornamental hedge plant and now chokes forest undergrowth.",
+      "section_key": "plants"
+    },
+    {
+      "key": "parthenium",
+      "prompt": "How did Parthenium reach India?",
+      "answer": "As a contaminant in imported wheat in the 1950s; it is called congress grass or carrot grass and causes allergies.",
+      "section_key": "plants"
+    },
+    {
+      "key": "hyacinth",
+      "prompt": "Which weed is called the 'Terror of Bengal'?",
+      "answer": "Water hyacinth (Eichhornia crassipes), from South America, introduced for its flowers.",
+      "section_key": "plants"
+    },
+    {
+      "key": "catfish",
+      "prompt": "Which introduced fish threatens native catfishes in Indian rivers?",
+      "answer": "The African catfish, Clarias gariepinus, brought in illegally for aquaculture.",
+      "section_key": "animals"
+    },
+    {
+      "key": "s62a",
+      "prompt": "What does section 62A of the Wild Life (Protection) Act provide?",
+      "answer": "The Central Government may regulate or prohibit the import, trade, possession or proliferation of invasive alien species.",
+      "section_key": "control"
+    },
+    {
+      "key": "target6",
+      "prompt": "What does Target 6 of the Kunming-Montreal Framework require?",
+      "answer": "Reducing the rates of introduction and establishment of invasive alien species by at least 50% by 2030.",
+      "section_key": "control"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Terms and traits",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Alien (exotic, non-native) species",
+              "definition": "Any species occurring outside its natural past or present range through human agency. Most are harmless; many crops are alien."
+            },
+            {
+              "term": "Invasive alien species",
+              "definition": "An alien species whose establishment and spread threaten ecosystems, habitats or species."
+            },
+            {
+              "term": "Why they succeed",
+              "definition": "Fast growth and reproduction, wide tolerance, good dispersal and, above all, absence of the predators, parasites and diseases that controlled them at home."
+            },
+            {
+              "term": "Why islands suffer most",
+              "definition": "Island species evolved without such competitors or predators and have nowhere to retreat."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pathways are intentional (ornamental plants, aquaculture, the pet and aquarium trade, forestry, biological control gone wrong) or accidental (contaminated grain and timber, hull fouling and **ballast water** of ships)."
+        }
+      ]
+    },
+    {
+      "key": "plants",
+      "title": "Invasive plants in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Native to",
+            "Problem in India"
+          ],
+          "rows": [
+            [
+              "**Lantana camara**",
+              "Tropical America",
+              "Forms thickets in forests, including tiger reserves; suppresses native undergrowth and fodder"
+            ],
+            [
+              "**Parthenium hysterophorus**",
+              "Tropical America",
+              "Covers wasteland and cropland; skin allergy and asthma"
+            ],
+            [
+              "**Eichhornia crassipes** (water hyacinth)",
+              "Amazon basin",
+              "Mats on lakes and rivers cut light and oxygen; kills fish"
+            ],
+            [
+              "**Prosopis juliflora** (vilayati kikar)",
+              "Mexico, Central and South America",
+              "Planted in arid tracts; has overrun grasslands such as Banni in Kachchh"
+            ],
+            [
+              "**Mikania micrantha** (mile-a-minute)",
+              "Tropical America",
+              "Smothers plantations and forests in the north-east and Western Ghats"
+            ],
+            [
+              "**Chromolaena odorata** (Siam weed)",
+              "Tropical America",
+              "Forest edges and plantations"
+            ],
+            [
+              "**Senna spectabilis**",
+              "Tropical America",
+              "Spreading in the Nilgiri Biosphere Reserve: Wayanad, Mudumalai, Bandipur"
+            ],
+            [
+              "**Salvinia molesta**",
+              "Brazil",
+              "Aquatic fern clogging backwaters"
+            ],
+            [
+              "**Kappaphycus alvarezii**",
+              "Philippines region",
+              "Farmed red seaweed that overgrows corals in the Gulf of Mannar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "animals",
+      "title": "Invasive animals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Native to",
+            "Problem"
+          ],
+          "rows": [
+            [
+              "**African catfish**",
+              "Africa",
+              "Voracious predator of native fish"
+            ],
+            [
+              "**Tilapia**",
+              "Africa",
+              "Out-competes native fish in reservoirs"
+            ],
+            [
+              "**Suckermouth catfish**",
+              "South America",
+              "Aquarium escape; spreading in rivers and tanks"
+            ],
+            [
+              "**Giant African snail**",
+              "East Africa",
+              "Crop and garden pest"
+            ],
+            [
+              "**Red-eared slider**",
+              "United States",
+              "Pet turtle released into ponds; displaces native turtles"
+            ],
+            [
+              "**Fall armyworm**",
+              "The Americas",
+              "Reported in India in 2018; attacks maize"
+            ],
+            [
+              "**Papaya mealybug; rugose spiralling whitefly**",
+              "Central America",
+              "Pests of papaya and coconut"
+            ],
+            [
+              "**Chital in the Andamans**",
+              "Mainland India",
+              "Introduced deer over-browse island forests"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "World examples: **Nile perch** in Lake Victoria; **cane toad** and European rabbit in Australia; **brown tree snake** on Guam; **zebra mussel** in the Great Lakes; **kudzu** vine and Burmese python in the United States; lionfish in the Caribbean."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Law and control",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "International",
+              "text": "CBD Article 8(h) asks parties to prevent, control or eradicate alien species that threaten ecosystems. The IMO **Ballast Water Management Convention** (adopted 2004, in force 2017) requires ships to treat ballast water."
+            },
+            {
+              "label": "Wild Life (Protection) Amendment Act, 2022",
+              "text": "Defines invasive alien species as non-native species whose introduction or spread may threaten wildlife or its habitat, and adds **section 62A** empowering the Union to regulate them."
+            },
+            {
+              "label": "Quarantine",
+              "text": "The Plant Quarantine (Regulation of Import into India) Order, 2003 under the Destructive Insects and Pests Act, 1914 screens imported plant material."
+            },
+            {
+              "label": "Biological control",
+              "text": "A natural enemy from the invader's home is released: the Mexican beetle **Zygogramma** against Parthenium; **Neochetina** weevils against water hyacinth; the Cactoblastis moth against prickly pear in Australia."
+            },
+            {
+              "label": "Mechanical and chemical control",
+              "text": "Uprooting, cut-root-stock removal of lantana, and herbicides; costly and needing repetition."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ipbes-ias",
+              "claim": "Alien species recorded worldwide (IPBES, 2023)",
+              "value": "Over 37,000 established alien species, of which more than 3,500 are harmful invasive species",
+              "as_of": "2023-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPBES"
+            },
+            {
+              "key": "ipbes-cost",
+              "claim": "Global annual economic cost of biological invasions",
+              "value": "Over 423 billion US dollars in 2019, having quadrupled every decade since 1970",
+              "as_of": "2023-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPBES"
+            },
+            {
+              "key": "ipbes-ext",
+              "claim": "Role of invasive alien species in recorded extinctions",
+              "value": "A major factor in 60% of global animal and plant extinctions",
+              "as_of": "2023-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPBES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Every alien species is invasive. (2) Water hyacinth is native to India. (3) Zygogramma beetles have been used for biological control of Parthenium. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: most introduced species do not spread or cause harm; wheat-field weeds and crops such as potato are alien but not all invasive. Wrong.",
+            "Statement 2: it came from South America. Wrong.",
+            "Statement 3: the leaf-feeding beetle was introduced from Mexico for that purpose. Correct.",
+            "Count: one. The words 'every' and 'native to India' are the signals."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alien species",
+            "definition": "Any species living outside its natural range because of human action."
+          },
+          "b": {
+            "term": "Invasive alien species",
+            "definition": "An alien species that spreads and damages native biodiversity or livelihoods."
+          },
+          "difference": "All invasives discussed here are alien, but few aliens are invasive.",
+          "test": "Look for evidence of spread and harm, not merely foreign origin.",
+          "common_error": "Calling a native pest, such as the desert locust in its own range, an invasive alien species."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: which of the listed species are invasive in India (lantana, Prosopis juliflora, water hyacinth) with one native tree such as neem or khejri as the distractor."
+            },
+            {
+              "angle": "Pair-matching: invader with region of origin or with the ecosystem it damages."
+            },
+            {
+              "angle": "Assertion-reason: invasive species spread fast because their natural enemies are absent in the new habitat."
+            },
+            {
+              "angle": "Statement set on law: section 62A of the 2022 amendment and Target 6 of the global framework."
+            },
+            {
+              "angle": "Pair-matching of biological control agents with target weeds; Zygogramma and Neochetina are exchanged."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

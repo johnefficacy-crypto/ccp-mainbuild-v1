@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-plastic-waste-and-microplastics",
+  "title": "Plastic waste and microplastics",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "4bb3306d-a193-4967-8bdb-782a4e92e468",
+    "microtopic_name": "Plastic waste and microplastics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Plastic Waste Management Rules, 2016 and Amendment Rules of 2021, 2022 and 2024",
+    "Ministry of Environment, Forest and Climate Change, Guidelines on Extended Producer Responsibility for Plastic Packaging (February 2022)",
+    "UN Environment Assembly resolution 5/14 (2022), End plastic pollution: towards an international legally binding instrument",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (case study of polyblend roads)"
+  ],
+  "one_line": "Microplastics are plastic pieces under 5 mm; India banned identified single-use plastic items from 1 July 2022 and raised carry-bag thickness to 120 microns from 31 December 2022.",
+  "remember": [
+    {
+      "key": "micro",
+      "prompt": "What are microplastics?",
+      "answer": "Plastic particles smaller than 5 millimetres; primary ones are made small, secondary ones come from the breakdown of larger plastic.",
+      "section_key": "basics"
+    },
+    {
+      "key": "ban",
+      "prompt": "From when are identified single-use plastic items banned in India?",
+      "answer": "From 1 July 2022; the list includes straws, cutlery, earbud sticks, balloon sticks, thermocol decoration and thin wrapping films.",
+      "section_key": "rules"
+    },
+    {
+      "key": "thick",
+      "prompt": "What is the minimum thickness of a plastic carry bag?",
+      "answer": "120 microns from 31 December 2022; it was 75 microns from 30 September 2021 and 50 microns under the 2016 Rules.",
+      "section_key": "rules"
+    },
+    {
+      "key": "pibo",
+      "prompt": "On whom does plastic EPR fall?",
+      "answer": "Producers, importers and brand owners (PIBOs), and plastic waste processors must register on the CPCB portal.",
+      "section_key": "rules"
+    },
+    {
+      "key": "unea",
+      "prompt": "Which resolution began negotiations for a global plastics treaty?",
+      "answer": "UN Environment Assembly resolution 5/14 of March 2022.",
+      "section_key": "global"
+    },
+    {
+      "key": "patch",
+      "prompt": "Where is the Great Pacific Garbage Patch?",
+      "answer": "In the North Pacific subtropical gyre, between Hawaii and California.",
+      "section_key": "basics"
+    },
+    {
+      "key": "oxo",
+      "prompt": "Why are oxo-degradable plastics a problem?",
+      "answer": "They fragment into microplastics instead of fully biodegrading.",
+      "section_key": "basics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Plastics and microplastics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plastics are synthetic polymers made mostly from petrochemicals. They are light, cheap and durable, and durability is the problem: most do not biodegrade but break into ever smaller fragments."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Polymer",
+            "Common use"
+          ],
+          "rows": [
+            [
+              "1",
+              "PET (polyethylene terephthalate)",
+              "Drink bottles"
+            ],
+            [
+              "2",
+              "HDPE (high-density polyethylene)",
+              "Milk jugs, pipes"
+            ],
+            [
+              "3",
+              "PVC (polyvinyl chloride)",
+              "Pipes, cables; releases dioxins when burnt"
+            ],
+            [
+              "4",
+              "LDPE (low-density polyethylene)",
+              "Carry bags, films"
+            ],
+            [
+              "5",
+              "PP (polypropylene)",
+              "Containers, bottle caps"
+            ],
+            [
+              "6",
+              "PS (polystyrene)",
+              "Foam cups, thermocol"
+            ],
+            [
+              "7",
+              "Others",
+              "Multilayer and mixed plastics"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Primary microplastics",
+              "definition": "Manufactured small: microbeads in cosmetics, pre-production pellets (nurdles), fibres shed from synthetic clothes, tyre dust."
+            },
+            {
+              "term": "Secondary microplastics",
+              "definition": "Formed when sunlight and waves break up bags, bottles and fishing nets."
+            },
+            {
+              "term": "Nanoplastics",
+              "definition": "Particles smaller than one micrometre."
+            },
+            {
+              "term": "Where found",
+              "definition": "Sea salt, drinking water, fish, air, Arctic ice, and human blood and placenta."
+            },
+            {
+              "term": "Harm",
+              "definition": "Ingestion and entanglement of marine animals; carriers of adsorbed pollutants; additives such as bisphenol A and phthalates disrupt hormones."
+            },
+            {
+              "term": "Bioplastics",
+              "definition": "Made from biological feedstock such as starch (polylactic acid); not all are biodegradable, and **compostable** plastics need industrial composting conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Indian rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Date",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Plastic Waste Management Rules",
+              "2016",
+              "Applied to rural areas too; minimum carry-bag thickness 50 microns; introduced EPR"
+            ],
+            [
+              "Amendment",
+              "2021",
+              "Notified the ban on identified single-use items; carry bags 75 microns from 30 September 2021 and **120 microns from 31 December 2022**"
+            ],
+            [
+              "**Single-use plastic ban**",
+              "1 July 2022",
+              "Manufacture, import, stocking, distribution, sale and use of listed items prohibited"
+            ],
+            [
+              "EPR Guidelines",
+              "February 2022",
+              "Targets for recycling, reuse and use of recycled content for PIBOs"
+            ],
+            [
+              "Amendment",
+              "2024",
+              "Tightened definitions of biodegradable plastic and widened responsibility to makers of raw material"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Banned items",
+              "text": "Earbuds with plastic sticks, plastic sticks for balloons, plastic flags, candy and ice-cream sticks, thermocol for decoration; plates, cups, glasses, cutlery, straws, trays; wrapping films round sweet boxes, invitation cards and cigarette packets; stirrers; PVC banners under 100 microns."
+            },
+            {
+              "label": "EPR categories",
+              "text": "Rigid plastic packaging; flexible packaging of single or multiple layers; multilayered packaging with at least one non-plastic layer; compostable plastic sheets and bags."
+            },
+            {
+              "label": "Not banned",
+              "text": "Plastic bottles and multilayer packaging are regulated through EPR, not prohibited."
+            },
+            {
+              "label": "Uses for waste plastic",
+              "text": "Co-processing in cement kilns, road construction and waste-to-oil. **Polyblend**, a fine powder of recycled plastic developed by Ahmed Khan of Bengaluru, is mixed with bitumen to make longer-lasting roads."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "Global action",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Marine litter",
+              "text": "Most ocean plastic comes from land; gyres concentrate it into garbage patches. MARPOL Annex V prohibits ships from discharging plastic."
+            },
+            {
+              "label": "Basel amendments",
+              "text": "From 2021, most mixed and contaminated plastic waste needs prior informed consent of the importing country."
+            },
+            {
+              "label": "Plastics treaty",
+              "text": "Resolution 5/14 set up an Intergovernmental Negotiating Committee (INC) to draft a legally binding instrument covering the full life cycle of plastic."
+            },
+            {
+              "label": "Positions",
+              "text": "A group of countries seeks binding limits on primary plastic production and on chemicals of concern; several oil- and petrochemical-producing countries, and India in its stated position, favour focusing on waste management and national circumstances and oppose production caps."
+            },
+            {
+              "label": "Campaigns",
+              "text": "UNEP's Clean Seas campaign (2017); 'Beat Plastic Pollution' was the World Environment Day theme in 2018, hosted by India, and again in 2023 and 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "inc-status",
+              "claim": "Negotiations on the global plastics treaty",
+              "value": "INC-5 at Busan (late 2024) and its resumed session at Geneva (August 2025) ended without an agreed text; later status needs checking",
+              "as_of": "2025-08-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Environment Programme"
+            },
+            {
+              "key": "recycle-share",
+              "claim": "Share of plastic waste recycled worldwide",
+              "value": "About 9%",
+              "as_of": "2022-02-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "OECD Global Plastics Outlook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Plastic carry bags must now be at least 120 microns thick in India. (2) PET bottles are among the single-use plastic items banned from 1 July 2022. (3) Microbeads in cosmetics are an example of secondary microplastics. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the 120-micron rule applies from 31 December 2022. Correct.",
+            "Statement 2: bottles are not on the banned list; they fall under EPR. Wrong.",
+            "Statement 3: microbeads are manufactured small, so they are primary microplastics. Wrong.",
+            "Count: one. The banned list is specific; items with high litter potential and low utility were chosen, not all disposable plastic."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Biodegradable plastic",
+            "definition": "Broken down by microbes into natural substances in the ordinary environment."
+          },
+          "b": {
+            "term": "Compostable plastic",
+            "definition": "Breaks down only under controlled composting conditions to a set standard."
+          },
+          "difference": "Ordinary environment versus managed composting.",
+          "test": "A compostable bag in a drain or the sea behaves like ordinary plastic.",
+          "common_error": "Assuming every bioplastic is biodegradable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on which items are banned as single-use plastic; bottles, sachets and carry bags above 120 microns are the distractors."
+            },
+            {
+              "angle": "Chronological ordering of carry-bag thickness: 50, 75, 120 microns with dates."
+            },
+            {
+              "angle": "Statement set on microplastics: size limit, primary against secondary, sources such as synthetic textiles and tyres."
+            },
+            {
+              "angle": "Assertion-reason: oxo-degradable plastics are discouraged because they fragment into microplastics."
+            },
+            {
+              "angle": "Statement set on the global plastics treaty: the resolution, the committee and whether an agreement has been reached."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

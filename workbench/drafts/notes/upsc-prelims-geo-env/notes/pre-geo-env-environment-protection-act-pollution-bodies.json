@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-environment-protection-act-pollution-bodies",
+  "title": "Environment (Protection) Act, 1986, pollution control boards and the NGT",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "b9fd43a1-0e8c-48ca-907e-b20610c889ff",
+    "microtopic_name": "Environment Protection Act and pollution control bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Environment (Protection) Act, 1986 (sections 3, 5, 6, 15, 19)",
+    "Water (Prevention and Control of Pollution) Act, 1974; Air (Prevention and Control of Pollution) Act, 1981",
+    "National Green Tribunal Act, 2010 (sections 14 to 22 and Schedule I)",
+    "Jan Vishwas (Amendment of Provisions) Act, 2023; Vellore Citizens Welfare Forum v. Union of India (1996)"
+  ],
+  "one_line": "The 1986 Act is umbrella legislation passed after Bhopal under Article 253; the CPCB is a statutory body under the Water Act, 1974; the NGT (2010) hears civil cases under seven listed laws.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art253",
+      "prompt": "Under which Article was the Environment (Protection) Act enacted?",
+      "answer": "Article 253, to implement the decisions of the 1972 Stockholm Conference; it followed the Bhopal gas tragedy of 1984.",
+      "section_key": "epa"
+    },
+    {
+      "key": "cpcb",
+      "prompt": "Under which law was the Central Pollution Control Board constituted?",
+      "answer": "The Water (Prevention and Control of Pollution) Act, 1974; it also exercises functions under the Air Act, 1981.",
+      "section_key": "boards"
+    },
+    {
+      "key": "ngt-laws",
+      "prompt": "Which major laws are outside the NGT's jurisdiction?",
+      "answer": "The Wild Life (Protection) Act, 1972, the Indian Forest Act, 1927 and the Forest Rights Act, 2006.",
+      "section_key": "ngt"
+    },
+    {
+      "key": "ngt-time",
+      "prompt": "Within what time should the NGT dispose of a case?",
+      "answer": "It shall endeavour to dispose of applications and appeals within six months of filing.",
+      "section_key": "ngt"
+    },
+    {
+      "key": "eia",
+      "prompt": "Under which law is the EIA Notification issued?",
+      "answer": "The Environment (Protection) Act, 1986; the current notification dates from 2006.",
+      "section_key": "epa"
+    },
+    {
+      "key": "principles",
+      "prompt": "Which principles must the NGT apply?",
+      "answer": "Sustainable development, the precautionary principle and the polluter pays principle (section 20).",
+      "section_key": "ngt"
+    },
+    {
+      "key": "noise",
+      "prompt": "Under which Act is noise treated as an air pollutant?",
+      "answer": "The Air Act, 1981, after its 1987 amendment.",
+      "section_key": "boards"
+    }
+  ],
+  "sections": [
+    {
+      "key": "constitution",
+      "title": "Constitutional basis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directive Principle",
+              "text": "**Article 48A**: the State shall endeavour to protect and improve the environment and safeguard forests and wildlife."
+            },
+            {
+              "label": "Fundamental Duty",
+              "text": "**Article 51A(g)**: to protect and improve the natural environment and have compassion for living creatures. Both were added by the 42nd Amendment, 1976."
+            },
+            {
+              "label": "Article 21",
+              "text": "The Supreme Court has read the right to a wholesome environment into the right to life."
+            },
+            {
+              "label": "Legislative power",
+              "text": "The Water Act was passed under Article 252 on State resolutions; the Air Act and the Environment (Protection) Act under **Article 253**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "epa",
+      "title": "Environment (Protection) Act, 1986",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "3",
+              "Power of the Central Government to take all measures to protect the environment, including setting standards and constituting authorities"
+            ],
+            [
+              "5",
+              "Power to issue directions, including closure of an industry or stoppage of electricity and water supply"
+            ],
+            [
+              "6 and 25",
+              "Power to make rules"
+            ],
+            [
+              "15",
+              "Penalties; after the Jan Vishwas Act, 2023 most contraventions attract monetary penalties imposed by an adjudicating officer in place of imprisonment"
+            ],
+            [
+              "19",
+              "Courts take cognizance on a complaint by the government or by a person who has given 60 days' notice"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Being an umbrella law, it fills gaps left by the Water and Air Acts. Issued under it: the **Environment Impact Assessment Notification, 2006**; the **Coastal Regulation Zone Notification, 2019**; eco-sensitive zone notifications; the Ozone Depleting Substances Rules, 2000; the Noise Pollution Rules, 2000; the waste-management rules of 2016; the Wetlands Rules, 2017. The **Genetic Engineering Appraisal Committee** functions under its 1989 Rules."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "EIA categories",
+              "definition": "Category A projects are appraised by the Union Ministry through Expert Appraisal Committees; Category B by State Environment Impact Assessment Authorities."
+            },
+            {
+              "term": "EIA stages",
+              "definition": "Screening, scoping, public consultation and appraisal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boards",
+      "title": "Water Act, Air Act and the Boards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Year",
+            "Key points"
+          ],
+          "rows": [
+            [
+              "**Water Act**",
+              "1974",
+              "Created the **Central and State Pollution Control Boards**; consent to establish and operate for discharges; amended in 2024 to decriminalise several offences"
+            ],
+            [
+              "Water Cess Act",
+              "1977",
+              "Cess on water use by industries; repealed with the introduction of GST"
+            ],
+            [
+              "**Air Act**",
+              "1981",
+              "Air pollution control areas; emission standards; noise added in 1987"
+            ],
+            [
+              "Public Liability Insurance Act",
+              "1991",
+              "Immediate relief to victims of accidents involving hazardous substances"
+            ],
+            [
+              "Commission for Air Quality Management Act",
+              "2021",
+              "Statutory commission for the National Capital Region and adjoining areas"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **CPCB** advises the Union, coordinates State Boards, lays down standards and runs national monitoring programmes for air and water. It is a statutory body under the Environment Ministry, not a constitutional one."
+        }
+      ]
+    },
+    {
+      "key": "ngt",
+      "title": "National Green Tribunal",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Establishment",
+              "text": "Set up on 18 October 2010 under the NGT Act, 2010; India was among the first countries to create a specialised environmental tribunal. Principal Bench at **New Delhi**; zonal benches at Bhopal, Pune, Kolkata and Chennai."
+            },
+            {
+              "label": "Composition",
+              "text": "Chairperson (a retired Supreme Court judge or High Court Chief Justice), judicial members and expert members; term of up to five years, no reappointment."
+            },
+            {
+              "label": "Jurisdiction",
+              "text": "Civil cases raising a substantial question relating to environment under the laws in Schedule I: Water Act, Water Cess Act, Forest (Conservation) Act, Air Act, Environment (Protection) Act, Public Liability Insurance Act and Biological Diversity Act."
+            },
+            {
+              "label": "Procedure",
+              "text": "Not bound by the Code of Civil Procedure or the Evidence Act; guided by natural justice; may grant relief, compensation and restitution."
+            },
+            {
+              "label": "Appeal",
+              "text": "To the Supreme Court within 90 days."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Judicial principles to know: **precautionary** and **polluter pays** principles (Vellore Citizens, 1996); **absolute liability** for hazardous industry (M.C. Mehta v. Union of India, the Oleum gas leak case, 1987); the **public trust doctrine** (M.C. Mehta v. Kamal Nath, 1997)."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Central Pollution Control Board was constituted under the Environment (Protection) Act, 1986. (2) The National Green Tribunal can hear cases under the Wild Life (Protection) Act, 1972. (3) The EIA Notification is issued under the Environment (Protection) Act, 1986. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Board dates from 1974, under the Water Act. Wrong.",
+            "Statement 2: that Act is not in Schedule I of the NGT Act. Wrong.",
+            "Statement 3: the 2006 notification was issued under section 3 of the 1986 Act and its Rules. Correct.",
+            "Count: one. 'Which body was set up under which Act' is the commonest question on this unit."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CPCB",
+            "definition": "Statutory regulator and technical body under the Water Act, 1974."
+          },
+          "b": {
+            "term": "NGT",
+            "definition": "Statutory tribunal under the 2010 Act that adjudicates environmental disputes."
+          },
+          "difference": "One sets standards and monitors; the other decides cases and awards compensation.",
+          "test": "Consent, standards and monitoring mean the Board; orders, compensation and appeals mean the Tribunal.",
+          "common_error": "Calling either body constitutional; both are statutory."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: body with parent law (CPCB-Water Act 1974, GEAC-Environment (Protection) Act rules, NGT-2010 Act, NTCA-Wild Life (Protection) Act)."
+            },
+            {
+              "angle": "Statement set on the NGT: Schedule I laws, six-month target, natural justice, appeal to the Supreme Court. The trap adds the Wild Life (Protection) Act."
+            },
+            {
+              "angle": "Statement set on constitutional provisions: Articles 48A, 51A(g), 253 and the 42nd Amendment."
+            },
+            {
+              "angle": "Chronological ordering: Water Act (1974), Air Act (1981), Environment (Protection) Act (1986), NGT Act (2010)."
+            },
+            {
+              "angle": "Pair-matching of doctrines with cases: polluter pays-Vellore, absolute liability-Oleum gas leak, public trust-Kamal Nath."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-water-pollution-and-its-control",
+  "title": "Water pollution and its control",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "564b065b-0338-4ad3-ac93-839a6f7b882d",
+    "microtopic_name": "Water pollution and its control"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (water pollution and its control)",
+    "NCERT Class XII Biology, chapter on Microbes in Human Welfare (sewage treatment)",
+    "NCERT Class XI Chemistry Part II (pre-2023 edition), Chapter 14 (Environmental Chemistry)",
+    "Central Pollution Control Board, water quality criteria; Central Ground Water Board, ground water quality reports"
+  ],
+  "one_line": "High biochemical oxygen demand means more organic pollution; sewage treatment is physical first and biological second; arsenic and fluoride are India's main groundwater contaminants.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bod",
+      "prompt": "What does biochemical oxygen demand measure?",
+      "answer": "The oxygen that micro-organisms would use to decompose the organic matter in a litre of water; higher BOD means more pollution.",
+      "section_key": "measures"
+    },
+    {
+      "key": "cod",
+      "prompt": "How does chemical oxygen demand differ from BOD?",
+      "answer": "COD measures oxygen needed to oxidise all organic matter chemically, biodegradable or not; it is normally higher than BOD.",
+      "section_key": "measures"
+    },
+    {
+      "key": "primary",
+      "prompt": "What happens in primary treatment of sewage?",
+      "answer": "Physical removal of particles by filtration and sedimentation, giving primary sludge and effluent.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "secondary",
+      "prompt": "What happens in secondary treatment?",
+      "answer": "Aerobic microbes in aeration tanks form flocs and consume organic matter, greatly reducing BOD; the settled activated sludge goes to anaerobic digesters, yielding biogas.",
+      "section_key": "treatment"
+    },
+    {
+      "key": "arsenic",
+      "prompt": "Where is arsenic in groundwater a major problem?",
+      "answer": "In the Ganga-Brahmaputra plains: West Bengal, Bihar, Uttar Pradesh, Jharkhand and Assam.",
+      "section_key": "ground"
+    },
+    {
+      "key": "nitrate",
+      "prompt": "What disease does excess nitrate in drinking water cause?",
+      "answer": "Methaemoglobinaemia, or blue baby syndrome, in infants.",
+      "section_key": "ground"
+    },
+    {
+      "key": "minamata",
+      "prompt": "Which diseases are linked with mercury and cadmium?",
+      "answer": "Minamata disease with methyl mercury and itai-itai with cadmium, both first recorded in Japan.",
+      "section_key": "ground"
+    }
+  ],
+  "sections": [
+    {
+      "key": "measures",
+      "title": "Measuring pollution",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Dissolved oxygen (DO)",
+              "definition": "Oxygen held in water; healthy water has roughly 6 mg per litre or more, and fish are stressed well below that."
+            },
+            {
+              "term": "Biochemical oxygen demand (BOD)",
+              "definition": "Oxygen consumed by microbes in decomposing organic matter; clean water is below about 5 ppm, heavily polluted water 17 ppm or more."
+            },
+            {
+              "term": "Chemical oxygen demand (COD)",
+              "definition": "Oxygen equivalent of all oxidisable matter."
+            },
+            {
+              "term": "Coliform count",
+              "definition": "Number of faecal bacteria such as E. coli; the indicator of sewage contamination."
+            },
+            {
+              "term": "Point and non-point sources",
+              "definition": "A pipe or drain that can be identified, against diffuse run-off from fields and streets."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Downstream of a sewage outfall, BOD shoots up and DO sags; sensitive fish disappear, and tolerant organisms take over until the river recovers by natural re-aeration. Domestic sewage is over 99% water; the impurities that matter are suspended solids, colloids, dissolved nutrients and pathogens."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "CPCB class",
+            "Designated best use",
+            "Key criteria"
+          ],
+          "rows": [
+            [
+              "A",
+              "Drinking source without conventional treatment, after disinfection",
+              "DO 6 mg/l or more; BOD 2 or less; total coliform 50 or less per 100 ml"
+            ],
+            [
+              "B",
+              "Outdoor bathing",
+              "DO 5 or more; BOD 3 or less; coliform 500 or less"
+            ],
+            [
+              "C",
+              "Drinking source with conventional treatment",
+              "DO 4 or more; BOD 3 or less; coliform 5,000 or less"
+            ],
+            [
+              "D",
+              "Wildlife and fisheries",
+              "DO 4 or more"
+            ],
+            [
+              "E",
+              "Irrigation, industrial cooling",
+              "pH, conductivity and boron limits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment",
+      "title": "Sewage treatment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Nature",
+            "Process"
+          ],
+          "rows": [
+            [
+              "**Primary**",
+              "Physical",
+              "Sequential filtration removes floating debris; grit settles; solids form primary sludge"
+            ],
+            [
+              "**Secondary**",
+              "Biological",
+              "Effluent is aerated; flocs of bacteria and fungal filaments consume organic matter until BOD falls; **activated sludge** settles; part is returned as inoculum and the rest digested anaerobically, producing **biogas**"
+            ],
+            [
+              "**Tertiary**",
+              "Chemical and physical",
+              "Removal of nutrients; disinfection by chlorine, ultraviolet light or ozone"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Integrated wetland treatment",
+              "text": "At Arcata, California, conventional sedimentation is followed by a series of marshes whose plants, algae, fungi and bacteria neutralise and absorb pollutants."
+            },
+            {
+              "label": "Ecological sanitation",
+              "text": "Dry composting toilets that recycle human excreta into manure; used in parts of Kerala and Sri Lanka."
+            },
+            {
+              "label": "Oil spills",
+              "text": "Treated by booms, skimmers and bioremediation with oil-degrading bacteria such as the 'Oilzapper' consortium developed by TERI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ground",
+      "title": "Groundwater and toxic contaminants",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Contaminant",
+            "Where",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "**Arsenic**",
+              "Ganga-Brahmaputra alluvium",
+              "Arsenicosis: skin lesions, cancers"
+            ],
+            [
+              "**Fluoride**",
+              "Rajasthan, Gujarat, Andhra Pradesh, Telangana and others",
+              "Dental and skeletal fluorosis"
+            ],
+            [
+              "**Nitrate**",
+              "Intensively farmed areas",
+              "Blue baby syndrome"
+            ],
+            [
+              "**Uranium**",
+              "Parts of Punjab and Rajasthan",
+              "Kidney toxicity"
+            ],
+            [
+              "**Mercury**",
+              "Chlor-alkali and other industry",
+              "Minamata disease; biomagnifies in fish"
+            ],
+            [
+              "**Cadmium**",
+              "Smelting, batteries",
+              "Itai-itai; kidney damage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rivers",
+      "title": "River programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ganga Action Plan",
+              "text": "Launched in 1985; the National River Conservation Plan extended the approach to other rivers."
+            },
+            {
+              "label": "National river",
+              "text": "The Ganga was declared the national river in 2008; the National Ganga River Basin Authority followed in 2009."
+            },
+            {
+              "label": "Namami Gange",
+              "text": "Integrated mission from 2014, implemented by the National Mission for Clean Ganga; the **National Ganga Council**, chaired by the Prime Minister, replaced the Basin Authority in 2016."
+            },
+            {
+              "label": "Law",
+              "text": "Discharge requires consent of the State Pollution Control Board under the Water Act, 1974."
+            },
+            {
+              "label": "Marine pollution",
+              "text": "MARPOL (1973/78) covers pollution from ships; the London Convention (1972) covers dumping at sea."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "polluted-stretches",
+              "claim": "Polluted river stretches identified by CPCB",
+              "value": "311 stretches on 279 rivers (2022 assessment)",
+              "as_of": "2022-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Central Pollution Control Board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A higher BOD indicates cleaner water. (2) Secondary treatment of sewage is essentially a biological process. (3) Excess fluoride in drinking water causes blue baby syndrome. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: high BOD means much organic matter and so more pollution. Wrong.",
+            "Statement 2: aerobic microbes do the work in the aeration tank. Correct.",
+            "Statement 3: fluoride causes fluorosis; blue baby syndrome is due to nitrate. Wrong.",
+            "Count: one. BOD is an inverse indicator, and the paired contaminant-disease facts are swapped."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BOD",
+            "definition": "Oxygen used by microbes to break down biodegradable organic matter."
+          },
+          "b": {
+            "term": "COD",
+            "definition": "Oxygen needed to oxidise all organic matter chemically."
+          },
+          "difference": "Biological and partial versus chemical and total.",
+          "test": "COD is the larger number for the same sample.",
+          "common_error": "Confusing either with dissolved oxygen, which falls as they rise."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on BOD, COD and DO; the trap makes BOD a measure of oxygen present in water."
+            },
+            {
+              "angle": "Ordering the stages of sewage treatment and matching each with its nature: physical, biological, chemical."
+            },
+            {
+              "angle": "Pair-matching: contaminant with disease or region (arsenic-West Bengal, fluoride-fluorosis, nitrate-blue baby, cadmium-itai-itai)."
+            },
+            {
+              "angle": "Statement set on Ganga institutions: who chairs the National Ganga Council, which body implements Namami Gange."
+            },
+            {
+              "angle": "Assertion-reason: fish die downstream of a sewage outfall because decomposition of organic matter depletes dissolved oxygen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

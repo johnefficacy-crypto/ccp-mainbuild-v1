@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-indian-flora-and-forest-produce",
+  "title": "Indian flora and forest produce",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "2acb3c6d-cd9f-4426-bb07-28a61b9b0c4e",
+    "microtopic_name": "Indian flora and forest produce"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Botanical Survey of India, Plant Discoveries and Red Data Book of Indian Plants",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006, sections 2(i) and 3(1)(c)",
+    "Indian Forest (Amendment) Act, 2017",
+    "Ministry of Tribal Affairs, scheme of MSP for minor forest produce"
+  ],
+  "one_line": "Know the notable plants by region and use (red sanders, sandalwood, neelakurinji, pitcher plant), and that minor forest produce, including bamboo and tendu, belongs to forest dwellers under the Forest Rights Act.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "mfp",
+      "prompt": "What is minor forest produce under the Forest Rights Act?",
+      "answer": "All non-timber forest produce of plant origin, including bamboo, brushwood, cane, tussar, cocoons, honey, wax, lac, tendu leaves, medicinal plants, roots and tubers.",
+      "section_key": "mfp"
+    },
+    {
+      "key": "bamboo",
+      "prompt": "What did the 2017 amendment to the Indian Forest Act do for bamboo?",
+      "answer": "It removed bamboo grown outside forest areas from the definition of 'tree', so it can be felled and moved without a transit permit.",
+      "section_key": "mfp"
+    },
+    {
+      "key": "sanders",
+      "prompt": "Where does red sanders grow naturally?",
+      "answer": "Only in the southern Eastern Ghats, mainly the Seshachalam hills of Andhra Pradesh.",
+      "section_key": "plants"
+    },
+    {
+      "key": "kurinji",
+      "prompt": "What is special about neelakurinji?",
+      "answer": "The shrub Strobilanthes kunthiana of the Western Ghats shola grasslands flowers gregariously once in 12 years.",
+      "section_key": "plants"
+    },
+    {
+      "key": "pitcher",
+      "prompt": "Which insectivorous plant is endemic to Meghalaya?",
+      "answer": "Nepenthes khasiana, the pitcher plant.",
+      "section_key": "plants"
+    },
+    {
+      "key": "lac",
+      "prompt": "What is lac and where does it come from?",
+      "answer": "A resin secreted by the lac insect on host trees such as kusum, palas and ber; Jharkhand is the leading producer.",
+      "section_key": "mfp"
+    },
+    {
+      "key": "yew",
+      "prompt": "Which Himalayan tree yields the anti-cancer drug taxol?",
+      "answer": "The Himalayan yew, Taxus wallichiana.",
+      "section_key": "plants"
+    }
+  ],
+  "sections": [
+    {
+      "key": "overview",
+      "title": "India's plant wealth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has about **2.4%** of the world's land but about 7 to 8% of recorded species, and is one of 17 megadiverse countries. Plant endemism is concentrated in the **Western Ghats** and the **Eastern Himalaya and north-east**. The **Botanical Survey of India** (1890, Kolkata) surveys and documents the flora. The geography note on natural vegetation covers forest types and forest cover; this note covers notable species and produce."
+        }
+      ]
+    },
+    {
+      "key": "plants",
+      "title": "Plants to recognise",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Plant",
+            "Where",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Red sanders** (Pterocarpus santalinus)",
+              "Seshachalam and nearby hills, Andhra Pradesh",
+              "Endemic; red heartwood; heavily smuggled; listed in CITES Appendix II"
+            ],
+            [
+              "**Sandalwood** (Santalum album)",
+              "Karnataka, Tamil Nadu",
+              "Partial root parasite; fragrant heartwood and oil"
+            ],
+            [
+              "**Neelakurinji**",
+              "Nilgiris, Munnar, Palani hills",
+              "Blooms once in 12 years"
+            ],
+            [
+              "**Nepenthes khasiana**",
+              "Khasi, Jaintia and Garo hills, Meghalaya",
+              "India's only pitcher plant; endemic"
+            ],
+            [
+              "**Agarwood** (Aquilaria)",
+              "Assam and the north-east",
+              "Resinous wood for incense and perfume"
+            ],
+            [
+              "**Himalayan yew**",
+              "Temperate Himalaya",
+              "Source of taxol"
+            ],
+            [
+              "**Sea buckthorn**",
+              "Ladakh, Lahaul-Spiti",
+              "Cold-desert shrub; 'Leh berry'; binds soil"
+            ],
+            [
+              "**Sundari** (Heritiera fomes)",
+              "Sundarbans",
+              "Mangrove that gives the forest its name"
+            ],
+            [
+              "**Rhododendron**",
+              "Himalaya, especially Sikkim and Arunachal Pradesh",
+              "State tree or flower in several hill States"
+            ],
+            [
+              "**Sal; teak**",
+              "Central and eastern India; central and southern India",
+              "Principal timber trees of moist deciduous forest"
+            ],
+            [
+              "**Deodar; chir pine**",
+              "Western Himalaya",
+              "Timber; chir pine yields resin"
+            ],
+            [
+              "**Sarpagandha** (Rauvolfia serpentina)",
+              "Sub-Himalayan tracts, Western Ghats",
+              "Source of reserpine"
+            ],
+            [
+              "**Khejri** (Prosopis cineraria)",
+              "Thar Desert",
+              "State tree of Rajasthan; linked with the Bishnoi tradition"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Insectivorous plants",
+              "text": "Nepenthes (pitcher), Drosera (sundew), Utricularia (bladderwort)."
+            },
+            {
+              "label": "Orchids",
+              "text": "Richest in the north-east; Sikkim and Arunachal Pradesh lead."
+            },
+            {
+              "label": "National symbols",
+              "text": "Banyan is the national tree; lotus the national flower."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mfp",
+      "title": "Forest produce and the law",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Produce",
+            "Source and use"
+          ],
+          "rows": [
+            [
+              "**Tendu (kendu) leaves**",
+              "Diospyros melanoxylon; wrappers for bidis; Madhya Pradesh, Chhattisgarh, Odisha"
+            ],
+            [
+              "**Mahua**",
+              "Flowers eaten and fermented; seeds yield oil; central Indian tribal belt"
+            ],
+            [
+              "**Lac**",
+              "Resin of the lac insect; shellac"
+            ],
+            [
+              "**Tasar silk**",
+              "Wild silk from cocoons on arjun and asan trees; Jharkhand, Chhattisgarh"
+            ],
+            [
+              "**Sal seed; gum karaya; chironji; tamarind; honey**",
+              "Seasonal collection items sold through tribal cooperatives"
+            ],
+            [
+              "**Katha**",
+              "Extract of khair (Acacia catechu) wood"
+            ],
+            [
+              "**Resin**",
+              "Tapped from chir pine; turpentine and rosin"
+            ],
+            [
+              "**Bamboo and cane**",
+              "Bamboo is botanically a grass"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ownership",
+              "text": "The Forest Rights Act, 2006 recognises the right of forest dwellers to own, collect, use and dispose of minor forest produce traditionally collected (section 3(1)(c)). The **PESA Act, 1996** vests ownership of minor forest produce in panchayats and gram sabhas in Scheduled Areas."
+            },
+            {
+              "label": "Bamboo",
+              "text": "Classed as minor forest produce under the 2006 Act; the Indian Forest (Amendment) Act, 2017 freed bamboo grown on non-forest land from felling and transit rules."
+            },
+            {
+              "label": "Price support",
+              "text": "The scheme of minimum support price for minor forest produce began in 2013-14, with TRIFED as the nodal agency; **Van Dhan Vikas Kendras** (2018) add value locally."
+            },
+            {
+              "label": "Timber",
+              "text": "Timber is not minor forest produce; it stays with the forest department."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mfp-items",
+              "claim": "Items covered by MSP for minor forest produce",
+              "value": "87 items after the expansions of 2020-21",
+              "as_of": "2021-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Tribal Affairs; TRIFED"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Under the Forest Rights Act, 2006, bamboo is a minor forest produce. (2) Red sanders is found naturally across the Western Ghats. (3) Neelakurinji flowers once every twelve years. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: section 2(i) names bamboo among minor forest produce. Correct.",
+            "Statement 2: red sanders is confined to a small part of the Eastern Ghats in Andhra Pradesh. Wrong.",
+            "Statement 3: the mass flowering cycle is 12 years. Correct.",
+            "Count: two. The range statement is the trap: sandalwood, not red sanders, is the tree of the Karnataka-Tamil Nadu hills."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Red sanders",
+            "definition": "Pterocarpus santalinus; endemic to Andhra Pradesh hills; red, non-fragrant timber."
+          },
+          "b": {
+            "term": "Sandalwood",
+            "definition": "Santalum album; southern Deccan; fragrant heartwood and oil."
+          },
+          "difference": "Colour and timber versus fragrance and oil; different genera and ranges.",
+          "test": "Seshachalam and smuggling of red logs mean red sanders.",
+          "common_error": "Treating red sanders as a variety of sandalwood."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on minor forest produce: what it includes and who owns it. The trap says timber is included or that the forest department owns bamboo."
+            },
+            {
+              "angle": "Pair-matching: plant with region (Nepenthes-Meghalaya, sea buckthorn-Ladakh, red sanders-Andhra Pradesh, neelakurinji-Western Ghats)."
+            },
+            {
+              "angle": "Pair-matching: produce with source (lac-insect on kusum, katha-khair, taxol-yew, tasar-arjun)."
+            },
+            {
+              "angle": "Assertion-reason: bamboo can be cut on private land without a permit because the 2017 amendment excluded it from the definition of tree outside forests."
+            },
+            {
+              "angle": "Statement set on species in trade controls, such as red sanders and agarwood under CITES."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

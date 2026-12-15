@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-indian-fauna-and-endemic-species",
+  "title": "Indian fauna and endemic species",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "90933549-63ac-42c3-907b-4642292ebe14",
+    "microtopic_name": "Indian fauna and endemic species"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IUCN Red List of Threatened Species",
+    "Zoological Survey of India, Animal Discoveries and faunal checklists",
+    "National Tiger Conservation Authority, Status of Tigers in India 2022",
+    "Ministry of Environment, Forest and Climate Change, annual report (species recovery programme)"
+  ],
+  "one_line": "Match each flagship animal with its habitat, State and Red List status: lion-tailed macaque and Nilgiri tahr in the Western Ghats, sangai in Manipur, hangul in Kashmir, great Indian bustard in Rajasthan.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ltm",
+      "prompt": "Where is the lion-tailed macaque found?",
+      "answer": "Only in the rainforests of the Western Ghats in Kerala, Karnataka and Tamil Nadu; it is Endangered.",
+      "section_key": "species"
+    },
+    {
+      "key": "sangai",
+      "prompt": "Where does the sangai live?",
+      "answer": "On the floating phumdis of Keibul Lamjao National Park, Loktak Lake, Manipur.",
+      "section_key": "species"
+    },
+    {
+      "key": "hangul",
+      "prompt": "Which deer is confined mainly to Dachigam National Park?",
+      "answer": "The hangul or Kashmir stag; it is Critically Endangered.",
+      "section_key": "species"
+    },
+    {
+      "key": "gib",
+      "prompt": "What is the main threat to the great Indian bustard?",
+      "answer": "Collision with overhead power lines, along with loss of grassland; it survives mainly in Rajasthan's Desert National Park and is Critically Endangered.",
+      "section_key": "species"
+    },
+    {
+      "key": "dolphin",
+      "prompt": "Which is India's national aquatic animal?",
+      "answer": "The Ganges river dolphin, declared in 2009; it is Endangered and nearly blind.",
+      "section_key": "species"
+    },
+    {
+      "key": "gibbon",
+      "prompt": "Which is India's only ape?",
+      "answer": "The hoolock gibbon, found in the north-eastern States.",
+      "section_key": "species"
+    },
+    {
+      "key": "cheetah",
+      "prompt": "When did cheetahs return to India?",
+      "answer": "African cheetahs from Namibia were released in Kuno National Park, Madhya Pradesh, on 17 September 2022.",
+      "section_key": "projects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "status",
+      "title": "Red List categories",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The IUCN Red List places species in nine categories: Extinct, Extinct in the Wild, **Critically Endangered, Endangered, Vulnerable** (these three together are 'threatened'), Near Threatened, Least Concern, Data Deficient and Not Evaluated. Categories are revised, so every status below should be read with its date. India lies across four global biodiversity hotspots: the **Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland** (Nicobar Islands). The **Zoological Survey of India** (1916, Kolkata) documents the fauna."
+        }
+      ]
+    },
+    {
+      "key": "species",
+      "title": "Species and where they live",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Range in India",
+            "Status and fact"
+          ],
+          "rows": [
+            [
+              "**Lion-tailed macaque**",
+              "Western Ghats; Silent Valley, Anamalai",
+              "Endangered; canopy dweller"
+            ],
+            [
+              "**Nilgiri tahr**",
+              "Western Ghats; Eravikulam National Park",
+              "Endangered; State animal of Tamil Nadu"
+            ],
+            [
+              "**Asiatic lion**",
+              "Gir landscape, Gujarat",
+              "Only wild population"
+            ],
+            [
+              "**One-horned rhinoceros**",
+              "Kaziranga, Pobitora, Manas (Assam); Jaldapara (West Bengal); Dudhwa (Uttar Pradesh)",
+              "Vulnerable"
+            ],
+            [
+              "**Sangai**",
+              "Keibul Lamjao, Manipur",
+              "Endangered; 'dancing deer'"
+            ],
+            [
+              "**Hangul**",
+              "Dachigam, Kashmir",
+              "Critically Endangered"
+            ],
+            [
+              "**Snow leopard**",
+              "Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh",
+              "Vulnerable"
+            ],
+            [
+              "**Red panda**",
+              "Sikkim, Darjeeling, Arunachal Pradesh",
+              "Endangered; State animal of Sikkim"
+            ],
+            [
+              "**Hoolock gibbon**",
+              "North-east, south of the Brahmaputra",
+              "Endangered (western hoolock)"
+            ],
+            [
+              "**Pygmy hog**",
+              "Manas grasslands, Assam",
+              "Smallest wild pig"
+            ],
+            [
+              "**Indian wild ass**",
+              "Little Rann of Kachchh, Gujarat",
+              "Near Threatened"
+            ],
+            [
+              "**Great Indian bustard**",
+              "Rajasthan; a few in Gujarat",
+              "Critically Endangered; State bird of Rajasthan"
+            ],
+            [
+              "**Gharial**",
+              "Chambal, Girwa, Son, Gandak",
+              "Critically Endangered; long thin snout; eats fish"
+            ],
+            [
+              "**Ganges river dolphin**",
+              "Ganga-Brahmaputra system; Vikramshila sanctuary, Bihar",
+              "Endangered"
+            ],
+            [
+              "**Olive ridley turtle**",
+              "Gahirmatha, Rushikulya, Devi river mouth, Odisha",
+              "Vulnerable; mass nesting (arribada)"
+            ],
+            [
+              "**Dugong**",
+              "Palk Bay, Gulf of Mannar, Gulf of Kachchh, Andamans",
+              "Vulnerable; feeds on seagrass"
+            ],
+            [
+              "**Vultures** (white-rumped, long-billed, slender-billed)",
+              "Across India",
+              "Critically Endangered; killed by veterinary diclofenac, banned for animal use in 2006"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other endemics: Malabar civet and purple frog (Western Ghats), Jerdon's courser (Andhra Pradesh), Namdapha flying squirrel (Arunachal Pradesh), Narcondam hornbill (Narcondam Island), Nicobar megapode."
+        }
+      ]
+    },
+    {
+      "key": "projects",
+      "title": "Conservation programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Project Tiger",
+              "1973",
+              "Began with nine reserves; now under the National Tiger Conservation Authority"
+            ],
+            [
+              "Crocodile Conservation Project",
+              "1975",
+              "Gharial, mugger, saltwater crocodile"
+            ],
+            [
+              "Project Elephant",
+              "1992",
+              "Elephant reserves; the elephant is the National Heritage Animal (2010)"
+            ],
+            [
+              "Indian Rhino Vision",
+              "2005",
+              "Spread rhinos across Assam's protected areas"
+            ],
+            [
+              "Project Snow Leopard",
+              "2009",
+              "Landscape approach in five Himalayan States and UTs"
+            ],
+            [
+              "Project Dolphin",
+              "Announced 2020",
+              "River and marine dolphins"
+            ],
+            [
+              "Project Cheetah",
+              "2022",
+              "Kuno National Park; a second site at Gandhi Sagar, Madhya Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tiger-est",
+              "claim": "Tiger population of India (2022 estimate)",
+              "value": "3,682 (range 3,167 to 3,925); Madhya Pradesh has the most, then Karnataka and Uttarakhand",
+              "as_of": "2023-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Tiger Conservation Authority; Wildlife Institute of India"
+            },
+            {
+              "key": "lion-est",
+              "claim": "Asiatic lion population (2025 estimation)",
+              "value": "891, up from 674 in 2020",
+              "as_of": "2025-05-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Government of Gujarat"
+            },
+            {
+              "key": "snowleopard",
+              "claim": "Snow leopard population (first national assessment)",
+              "value": "718; Ladakh has the most",
+              "as_of": "2024-01-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change; Wildlife Institute of India"
+            },
+            {
+              "key": "dolphin-est",
+              "claim": "River dolphins in India (first comprehensive survey)",
+              "value": "6,327, almost all Ganges river dolphins; Uttar Pradesh recorded the most",
+              "as_of": "2025-03-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "elephant-est",
+              "claim": "Wild elephant population",
+              "value": "About 22,400 on the DNA-based estimate released in 2025; the 2017 count was 29,964 by a different method",
+              "as_of": "2025-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change; Wildlife Institute of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of species and natural habitat: (1) Sangai - Keibul Lamjao. (2) Hangul - Hemis. (3) Lion-tailed macaque - Western Ghats. (4) Indian wild ass - Little Rann of Kachchh. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the sangai lives on the floating meadows of Loktak. Correct.",
+            "Pair 2: the hangul is in Dachigam, Kashmir; Hemis in Ladakh is snow leopard country. Wrong.",
+            "Pair 3: the macaque is endemic to Western Ghats rainforest. Correct.",
+            "Pair 4: the wild ass sanctuary is in the Little Rann. Correct.",
+            "Count: three. Two national parks of the same region (Dachigam and Hemis) are exchanged."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gharial",
+            "definition": "Fish-eating crocodilian with a long, narrow snout; rivers such as the Chambal; Critically Endangered."
+          },
+          "b": {
+            "term": "Mugger",
+            "definition": "Broad-snouted marsh crocodile of lakes and rivers; Vulnerable."
+          },
+          "difference": "Snout shape, diet and threat level.",
+          "test": "A pot-like knob on the male's snout tip (the ghara) identifies the gharial.",
+          "common_error": "Assigning the saltwater crocodile of Bhitarkanika to the Chambal."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: species with protected area or State (sangai-Manipur, hangul-Dachigam, wild ass-Gujarat, Nilgiri tahr-Eravikulam)."
+            },
+            {
+              "angle": "Statement set on a single species: habitat, diet, threat and status. For the great Indian bustard the trap names poaching as the main current threat instead of power lines."
+            },
+            {
+              "angle": "Statement set on which animals are naturally found in India; cheetah (reintroduced), orangutan and giraffe are distractors."
+            },
+            {
+              "angle": "Chronological ordering of projects: Tiger (1973), Crocodile (1975), Elephant (1992), Snow Leopard (2009), Cheetah (2022)."
+            },
+            {
+              "angle": "Statement set on Red List categories; the trap counts Near Threatened among the 'threatened' categories."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

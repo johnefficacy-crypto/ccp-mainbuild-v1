@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-air-pollution-and-its-control",
+  "title": "Air pollution and its control",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "89b9d2cb-b90b-4cb3-9df9-16b8b47c3317",
+    "microtopic_name": "Air pollution and its control"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (air pollution and its control)",
+    "NCERT Class XI Chemistry Part II (pre-2023 edition), Chapter 14 (Environmental Chemistry)",
+    "Central Pollution Control Board, National Ambient Air Quality Standards (2009) and National Air Quality Index (2014)",
+    "World Health Organization, Global Air Quality Guidelines 2021"
+  ],
+  "one_line": "PM2.5 is the most harmful particulate; India's air quality standards cover 12 pollutants and its AQI eight; electrostatic precipitators remove particles, scrubbers remove sulphur dioxide.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "naaqs",
+      "prompt": "How many pollutants do the National Ambient Air Quality Standards cover?",
+      "answer": "Twelve: PM10, PM2.5, SO2, NO2, CO, ozone, ammonia, lead, benzene, benzo(a)pyrene, arsenic and nickel.",
+      "section_key": "standards"
+    },
+    {
+      "key": "aqi",
+      "prompt": "How many pollutants and categories does India's AQI use?",
+      "answer": "Eight pollutants and six categories, from Good to Severe.",
+      "section_key": "standards"
+    },
+    {
+      "key": "esp",
+      "prompt": "What does an electrostatic precipitator remove?",
+      "answer": "Over 99% of particulate matter from the exhaust of a thermal power plant.",
+      "section_key": "control"
+    },
+    {
+      "key": "converter",
+      "prompt": "What does a catalytic converter do?",
+      "answer": "Using platinum-palladium and rhodium, it converts unburnt hydrocarbons to carbon dioxide and water, and carbon monoxide and nitric oxide to carbon dioxide and nitrogen.",
+      "section_key": "control"
+    },
+    {
+      "key": "smog",
+      "prompt": "What are the two types of smog?",
+      "answer": "Classical (London) smog of smoke, fog and sulphur dioxide in cool humid weather; photochemical (Los Angeles) smog of ozone and PAN in warm, dry, sunny weather.",
+      "section_key": "pollutants"
+    },
+    {
+      "key": "acid",
+      "prompt": "Below what pH is rain called acid rain?",
+      "answer": "Below 5.6; oxides of sulphur and nitrogen are the cause.",
+      "section_key": "pollutants"
+    },
+    {
+      "key": "bs6",
+      "prompt": "When did India adopt Bharat Stage VI norms nationwide?",
+      "answer": "On 1 April 2020, moving directly from BS-IV; sulphur in fuel fell from 50 to 10 parts per million.",
+      "section_key": "control"
+    }
+  ],
+  "sections": [
+    {
+      "key": "pollutants",
+      "title": "Pollutants and their effects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pollutant",
+            "Main sources",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "**Particulate matter**",
+              "Combustion, dust, construction, stubble burning",
+              "PM2.5 (2.5 micrometres or less) lodges deep in the lungs; respiratory and heart disease"
+            ],
+            [
+              "**Sulphur dioxide**",
+              "Coal-fired power plants, smelters",
+              "Acid rain; irritates airways"
+            ],
+            [
+              "**Oxides of nitrogen**",
+              "Vehicles, power plants",
+              "Acid rain; photochemical smog; ozone formation"
+            ],
+            [
+              "**Carbon monoxide**",
+              "Incomplete combustion",
+              "Binds haemoglobin far more strongly than oxygen"
+            ],
+            [
+              "**Ground-level ozone**",
+              "Secondary: sunlight on nitrogen oxides and volatile organic compounds",
+              "Damages lungs and crops"
+            ],
+            [
+              "**Lead**",
+              "Formerly leaded petrol; smelters, batteries",
+              "Damages the nervous system"
+            ],
+            [
+              "**Fly ash**",
+              "Thermal power plants",
+              "Particulate; used in bricks and cement"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Primary pollutant",
+              "definition": "Emitted directly: carbon monoxide, sulphur dioxide, nitrogen oxides, particulates."
+            },
+            {
+              "term": "Secondary pollutant",
+              "definition": "Formed in the air: ozone, peroxyacetyl nitrate (PAN), sulphuric and nitric acid."
+            },
+            {
+              "term": "Classical smog",
+              "definition": "Chemically reducing; cool, humid climate."
+            },
+            {
+              "term": "Photochemical smog",
+              "definition": "Oxidising; ozone, PAN, formaldehyde and acrolein formed from vehicle exhaust in sunlight."
+            },
+            {
+              "term": "Acid rain",
+              "definition": "Wet and dry deposition of sulphuric and nitric acid; corrodes marble (the Taj Mahal), acidifies soils and lakes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "standards",
+      "title": "Standards and indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "PM2.5 annual",
+            "PM2.5 24-hour",
+            "PM10 annual",
+            "PM10 24-hour"
+          ],
+          "rows": [
+            [
+              "**India (NAAQS, 2009)**",
+              "40",
+              "60",
+              "60",
+              "100"
+            ],
+            [
+              "**WHO guideline (2021)**",
+              "5",
+              "15",
+              "15",
+              "45"
+            ]
+          ],
+          "caption": "Micrograms per cubic metre"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "AQI category",
+            "Range"
+          ],
+          "rows": [
+            [
+              "Good",
+              "0-50"
+            ],
+            [
+              "Satisfactory",
+              "51-100"
+            ],
+            [
+              "Moderate",
+              "101-200"
+            ],
+            [
+              "Poor",
+              "201-300"
+            ],
+            [
+              "Very Poor",
+              "301-400"
+            ],
+            [
+              "Severe",
+              "401-500"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The AQI (2014) uses PM10, PM2.5, NO2, SO2, CO, ozone, ammonia and lead; the worst sub-index decides the day's value. **SAFAR**, run by the Indian Institute of Tropical Meteorology, Pune, forecasts air quality in selected cities."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Control",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device or measure",
+            "Removes or does"
+          ],
+          "rows": [
+            [
+              "**Electrostatic precipitator**",
+              "Particles: a corona charges dust, which collects on plates"
+            ],
+            [
+              "**Scrubber**",
+              "Sulphur dioxide: exhaust passes through a spray of water or lime"
+            ],
+            [
+              "Flue-gas desulphurisation",
+              "Sulphur dioxide from power-plant stacks"
+            ],
+            [
+              "Bag filter; cyclone separator",
+              "Particles"
+            ],
+            [
+              "**Catalytic converter**",
+              "Vehicle exhaust; needs unleaded petrol, since lead inactivates the catalyst"
+            ],
+            [
+              "CNG",
+              "Burns more completely than petrol or diesel; made compulsory for Delhi's public transport by 2002"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Clean Air Programme",
+              "text": "Launched January 2019 for cities that do not meet the standards; the target was later raised to a reduction of up to 40% in PM10 by 2025-26 over 2017-18."
+            },
+            {
+              "label": "Graded Response Action Plan",
+              "text": "Emergency measures for Delhi-NCR triggered by AQI stage; enforced by the **Commission for Air Quality Management** (statutory since 2021)."
+            },
+            {
+              "label": "Stubble burning",
+              "text": "Managed through machines such as the Happy Seeder and a microbial decomposer developed at IARI, Pusa."
+            },
+            {
+              "label": "Household air",
+              "text": "The Pradhan Mantri Ujjwala Yojana (2016) replaces biomass chulhas with LPG."
+            },
+            {
+              "label": "Noise",
+              "text": "Daytime limits are 75 dB(A) for industrial, 65 for commercial, 55 for residential areas and 50 for silence zones, which extend 100 m around hospitals, schools and courts."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ncap-cities",
+              "claim": "Cities covered by the National Clean Air Programme",
+              "value": "131 non-attainment and million-plus cities",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "ncap-target",
+              "claim": "NCAP target",
+              "value": "Up to 40% reduction in PM10, or meeting the national standard, by 2025-26 (base year 2017-18)",
+              "as_of": "2022-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Carbon dioxide is one of the pollutants used to compute India's National Air Quality Index. (2) Photochemical smog forms in warm, dry and sunny conditions. (3) Electrostatic precipitators are used to remove sulphur dioxide from flue gases. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the eight AQI pollutants do not include carbon dioxide (or methane). Wrong.",
+            "Statement 2: sunlight drives the reactions that form ozone and PAN. Correct.",
+            "Statement 3: precipitators remove particles; scrubbers remove sulphur dioxide. Wrong.",
+            "Count: one. Carbon dioxide is a greenhouse gas but is not in the AQI or the NAAQS; this has been asked directly."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Classical smog",
+            "definition": "Smoke, fog and sulphur dioxide; cool, humid; reducing."
+          },
+          "b": {
+            "term": "Photochemical smog",
+            "definition": "Ozone, PAN and aldehydes from exhaust in sunlight; warm, dry; oxidising."
+          },
+          "difference": "Coal smoke in winter versus vehicle exhaust in sunshine.",
+          "test": "Ozone or PAN in the statement means photochemical smog.",
+          "common_error": "Saying photochemical smog needs fog."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: which gases are in the AQI or NAAQS; carbon dioxide and methane are the distractors."
+            },
+            {
+              "angle": "Pair-matching: control device with pollutant (precipitator-particles, scrubber-sulphur dioxide, catalytic converter-carbon monoxide and hydrocarbons)."
+            },
+            {
+              "angle": "Statement set comparing Indian standards with WHO guidelines; the trap says they are equal."
+            },
+            {
+              "angle": "Assertion-reason: vehicles with catalytic converters must use unleaded petrol because lead inactivates the catalyst."
+            },
+            {
+              "angle": "Statement set on NCAP, GRAP, CAQM and BS-VI: year, coverage and legal status."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

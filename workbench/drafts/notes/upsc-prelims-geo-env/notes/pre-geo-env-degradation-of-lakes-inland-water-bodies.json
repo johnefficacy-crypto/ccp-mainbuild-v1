@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-degradation-of-lakes-inland-water-bodies",
+  "title": "Degradation of lakes and inland water bodies",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "06a15ece-6f4d-4f95-a19d-e0a0a0251586",
+    "microtopic_name": "Degradation of lakes and inland water bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (eutrophication; algal bloom)",
+    "Ministry of Jal Shakti, First Census of Water Bodies (2023)",
+    "Ministry of Environment, Forest and Climate Change, annual report (National Plan for Conservation of Aquatic Ecosystems)",
+    "Central Pollution Control Board, guidelines and status reports"
+  ],
+  "one_line": "Nutrients from sewage and farm run-off cause cultural eutrophication: algal bloom, oxygen depletion and fish kill; lakes also die by siltation, encroachment and diversion of inflow.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "eutro",
+      "prompt": "What is eutrophication?",
+      "answer": "The natural ageing of a lake by nutrient enrichment of its water; pollution speeds it up, which is called cultural or accelerated eutrophication.",
+      "section_key": "process"
+    },
+    {
+      "key": "nutrients",
+      "prompt": "Which nutrients chiefly cause cultural eutrophication?",
+      "answer": "Nitrates and phosphates, from sewage, detergents and agricultural run-off.",
+      "section_key": "process"
+    },
+    {
+      "key": "bloom",
+      "prompt": "Why do fish die after an algal bloom?",
+      "answer": "Decomposition of the dead algae consumes dissolved oxygen, and some blooms release toxins.",
+      "section_key": "process"
+    },
+    {
+      "key": "loktak",
+      "prompt": "What degraded Loktak Lake?",
+      "answer": "The Ithai barrage (1983) keeps water levels high, so phumdis no longer sink and feed in the dry season; siltation and pollution add to it.",
+      "section_key": "cases"
+    },
+    {
+      "key": "aral",
+      "prompt": "Why did the Aral Sea shrink?",
+      "answer": "The Amu Darya and Syr Darya were diverted for cotton irrigation from the 1960s.",
+      "section_key": "cases"
+    },
+    {
+      "key": "npca",
+      "prompt": "Which scheme conserves lakes and wetlands in India?",
+      "answer": "The National Plan for Conservation of Aquatic Ecosystems (2013), which merged the National Lake Conservation Plan and the wetlands programme.",
+      "section_key": "response"
+    },
+    {
+      "key": "layers",
+      "prompt": "Name the thermal layers of a deep lake.",
+      "answer": "Epilimnion (warm, upper), metalimnion or thermocline (rapid change), and hypolimnion (cold, deep).",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "How a lake degrades",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A young lake is **oligotrophic**: clear, deep and poor in nutrients. Streams bring in silt and nutrients over centuries; plant life increases, organic remains pile up on the bottom, the lake grows shallower and warmer, marsh plants take root, and it finally becomes land. This natural ageing may take thousands of years. Human wastes compress it into decades."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage in cultural eutrophication",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Nutrient loading",
+              "Sewage, detergents, fertiliser run-off and industrial effluent add **nitrates and phosphates**"
+            ],
+            [
+              "Algal bloom",
+              "Planktonic algae multiply and colour the water; light is cut off below the surface"
+            ],
+            [
+              "Death and decay",
+              "Bacteria decomposing the algae use up **dissolved oxygen**; biochemical oxygen demand rises"
+            ],
+            [
+              "Fish kill",
+              "Fish and other animals die for lack of oxygen; anaerobic decay gives foul smell"
+            ],
+            [
+              "Infilling",
+              "Organic matter and silt accumulate; the lake turns to swamp"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Thermal stratification",
+              "definition": "In summer a warm epilimnion floats on a cold hypolimnion, separated by the thermocline; oxygen in the bottom layer is not renewed until the seasonal turnover."
+            },
+            {
+              "term": "Harmful algal bloom",
+              "definition": "Bloom of toxin-producing algae or cyanobacteria; marine 'red tides' are caused by dinoflagellates."
+            },
+            {
+              "term": "Thermal pollution",
+              "definition": "Heated water from power plants lowers dissolved oxygen and kills sensitive organisms."
+            },
+            {
+              "term": "Acidification",
+              "definition": "Acid rain lowers the pH of lakes on poorly buffered rock, as in Scandinavia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "title": "Lakes under stress",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Water body",
+            "Place",
+            "Main problem"
+          ],
+          "rows": [
+            [
+              "**Dal Lake**",
+              "Srinagar",
+              "Sewage, weeds, encroachment; shrinking open water"
+            ],
+            [
+              "**Wular Lake**",
+              "Kashmir",
+              "Siltation; willow plantations inside the lake"
+            ],
+            [
+              "**Loktak**",
+              "Manipur",
+              "Ithai barrage; thinning phumdis threaten the sangai's habitat"
+            ],
+            [
+              "**Bellandur and Varthur**",
+              "Bengaluru",
+              "Untreated sewage; toxic froth, and fires on the surface"
+            ],
+            [
+              "**Hussain Sagar**",
+              "Hyderabad",
+              "Industrial and domestic effluent"
+            ],
+            [
+              "**Chilika**",
+              "Odisha",
+              "Silt closed the sea mouth; restored by a new mouth in 2000"
+            ],
+            [
+              "**Kolleru**",
+              "Andhra Pradesh",
+              "Conversion to fish ponds and paddy"
+            ],
+            [
+              "**Vembanad**",
+              "Kerala",
+              "Reclamation; the Thanneermukkom bund altered salinity"
+            ],
+            [
+              "**Sambhar**",
+              "Rajasthan",
+              "Salt extraction and diversion of inflow; mass death of migratory birds in 2019"
+            ],
+            [
+              "**Deepor Beel**",
+              "Guwahati",
+              "Municipal waste dumping; railway line"
+            ],
+            [
+              "**Aral Sea**",
+              "Kazakhstan-Uzbekistan",
+              "River diversion for irrigation"
+            ],
+            [
+              "**Lake Chad; Lake Urmia**",
+              "Sahel; Iran",
+              "Drought and over-extraction"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Urban lakes and tanks are lost mainly to **encroachment**, dumping of solid waste and blocked feeder channels, which also worsens urban flooding."
+        }
+      ]
+    },
+    {
+      "key": "response",
+      "title": "Response",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Plan for Conservation of Aquatic Ecosystems",
+              "text": "Centrally sponsored scheme for lakes and wetlands: interception and treatment of sewage, desilting, catchment treatment, weed removal, shoreline protection."
+            },
+            {
+              "label": "Regulation",
+              "text": "Wetlands (Conservation and Management) Rules, 2017; consent under the Water Act, 1974 for any discharge."
+            },
+            {
+              "label": "Restoration methods",
+              "text": "Diverting and treating sewage before it enters; aeration; bioremediation with microbes; floating treatment wetlands; removal of weeds such as water hyacinth; desilting."
+            },
+            {
+              "label": "Mission Amrit Sarovar",
+              "text": "Launched in April 2022 to build or rejuvenate 75 water bodies in every district."
+            },
+            {
+              "label": "AMRUT 2.0",
+              "text": "Funds rejuvenation of urban water bodies."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-census",
+              "claim": "Water bodies counted in the first census",
+              "value": "About 24.24 lakh, of which about 97% are in rural areas; ponds are the largest class",
+              "as_of": "2023-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Jal Shakti"
+            },
+            {
+              "key": "wb-state",
+              "claim": "State with the most ponds and reservoirs in the census",
+              "value": "West Bengal",
+              "as_of": "2023-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Eutrophication can occur naturally without human activity. (2) An algal bloom increases the dissolved oxygen available to fish over time. (3) Phosphates from detergents contribute to cultural eutrophication. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: nutrient enrichment is part of the natural ageing of lakes. Correct.",
+            "Statement 2: algae release oxygen by day, but their death and decay strip oxygen from the water; the net result is depletion. Wrong.",
+            "Statement 3: phosphates are often the limiting nutrient in fresh water. Correct.",
+            "Count: two. The trap relies on the idea that more plants must mean more oxygen."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Oligotrophic lake",
+            "definition": "Nutrient-poor, clear, oxygen-rich; low productivity."
+          },
+          "b": {
+            "term": "Eutrophic lake",
+            "definition": "Nutrient-rich, turbid, oxygen-poor at depth; high productivity."
+          },
+          "difference": "Nutrient level and the oxygen that follows from it.",
+          "test": "Clear mountain lake: oligotrophic. Green urban pond: eutrophic.",
+          "common_error": "Equating high productivity with a healthy lake."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ordering the steps of eutrophication: nutrient enrichment, algal bloom, decomposition, oxygen depletion, fish death."
+            },
+            {
+              "angle": "Pair-matching: lake with its problem (Loktak-barrage, Bellandur-froth, Aral Sea-diversion, Chilika-siltation)."
+            },
+            {
+              "angle": "Assertion-reason: fish die in a eutrophic lake because decomposers consume the dissolved oxygen."
+            },
+            {
+              "angle": "Statement set on the first census of water bodies and on national schemes; the trap credits Amrit Sarovar with one lake per village."
+            },
+            {
+              "angle": "Statement set on oligotrophic and eutrophic lakes and on thermal layers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
