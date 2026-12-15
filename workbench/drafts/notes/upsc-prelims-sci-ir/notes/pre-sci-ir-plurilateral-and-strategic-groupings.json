@@ -1,0 +1,424 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-plurilateral-and-strategic-groupings",
+  "title": "Plurilateral and strategic groupings: Quad, BRICS, G20, G7, I2U2 and India-led alliances",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "bbf61f1e-1977-4182-8381-ff7d99aae278",
+    "microtopic_name": "Plurilateral and strategic groupings"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, annual report and country briefs (briefs on BRICS, G20, Quad)",
+    "G20 New Delhi Leaders' Declaration (September 2023)",
+    "BRICS summit declarations (Johannesburg 2023, Kazan 2024, Rio de Janeiro 2025)",
+    "Framework Agreement on the establishment of the International Solar Alliance (2015)"
+  ],
+  "one_line": "The Quad has four members, BRICS eleven, and the G20 nineteen countries plus the European Union and African Union; India is in all three but not in the G7 or AUKUS.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "quad",
+      "prompt": "Who are the Quad members, and when was it revived?",
+      "answer": "India, the United States, Japan and Australia; revived in November 2017; first leaders' summit (virtual) March 2021.",
+      "section_key": "indo"
+    },
+    {
+      "key": "brics",
+      "prompt": "Which countries joined BRICS after the original five?",
+      "answer": "Egypt, Ethiopia, Iran and the UAE from 1 January 2024, and Indonesia in January 2025.",
+      "section_key": "south"
+    },
+    {
+      "key": "ndb",
+      "prompt": "Where is the New Development Bank headquartered?",
+      "answer": "Shanghai; set up by the Fortaleza Declaration of 2014, operational 2015.",
+      "section_key": "south"
+    },
+    {
+      "key": "g20au",
+      "prompt": "When did the African Union join the G20?",
+      "answer": "September 2023, at the New Delhi summit under India's presidency.",
+      "section_key": "econ"
+    },
+    {
+      "key": "i2u2",
+      "prompt": "Who are the members of I2U2?",
+      "answer": "India, Israel, the United Arab Emirates and the United States.",
+      "section_key": "indo"
+    },
+    {
+      "key": "aukus",
+      "prompt": "What is AUKUS?",
+      "answer": "A 2021 security pact of Australia, the United Kingdom and the United States, centred on nuclear-powered submarines for Australia.",
+      "section_key": "indo"
+    },
+    {
+      "key": "isa",
+      "prompt": "Where is the International Solar Alliance headquartered?",
+      "answer": "Gurugram, Haryana; launched by India and France at Paris in November 2015.",
+      "section_key": "indialed"
+    }
+  ],
+  "sections": [
+    {
+      "key": "econ",
+      "title": "G20 and G7",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "G20",
+            "G7"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "1999, finance ministers after the Asian crisis; leaders' summits from 2008 (Washington)",
+              "1975, as the G6 at Rambouillet; Canada joined 1976"
+            ],
+            [
+              "Members",
+              "19 countries, the European Union and the African Union",
+              "United States, United Kingdom, France, Germany, Italy, Japan, Canada; the EU attends"
+            ],
+            [
+              "Secretariat",
+              "None; a troika of past, present and next presidencies",
+              "None"
+            ],
+            [
+              "Tracks",
+              "Sherpa track and finance track; engagement groups such as B20, T20, W20",
+              "—"
+            ],
+            [
+              "Russia",
+              "Member",
+              "Part of the G8 from 1998; suspended in 2014"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "G20 members: Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Mexico, Russia, Saudi Arabia, South Africa, South Korea, Türkiye, United Kingdom, United States."
+            },
+            {
+              "text": "Presidencies: Indonesia 2022, **India 2023** (theme 'Vasudhaiva Kutumbakam: One Earth, One Family, One Future'), Brazil 2024, South Africa 2025, United States 2026."
+            },
+            {
+              "text": "India is not a G7 member but has been invited to several outreach sessions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "g20-2026",
+              "claim": "G20 summit, 2026",
+              "value": "United States presidency; summit scheduled at Miami, 14–15 December 2026; outcome to be checked",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "G20"
+            },
+            {
+              "key": "g7-2026",
+              "claim": "G7 summit, 2026",
+              "value": "Evian-les-Bains, France, June 2026; India attended the outreach session",
+              "as_of": "2026-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "G7 presidency of France"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "south",
+      "title": "BRICS, IBSA and the Global South",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Founded",
+            "Members and notes"
+          ],
+          "rows": [
+            [
+              "BRICS",
+              "Term 'BRIC' coined 2001; first summit Yekaterinburg, 2009",
+              "Brazil, Russia, India, China; South Africa (2010); Egypt, Ethiopia, Iran, UAE (2024); Indonesia (2025). Saudi Arabia was invited in 2023. A 'partner country' tier was created at Kazan in 2024"
+            ],
+            [
+              "New Development Bank",
+              "2014–15",
+              "Equal founding shares; also the Contingent Reserve Arrangement of USD 100 billion"
+            ],
+            [
+              "IBSA",
+              "2003, Brasília Declaration",
+              "India, Brazil, South Africa; IBSA Fund for poverty alleviation"
+            ],
+            [
+              "G77",
+              "1964",
+              "Coalition of developing countries at the UN; over 130 members"
+            ],
+            [
+              "Non-Aligned Movement",
+              "1961, Belgrade; roots in Bandung, 1955",
+              "120 members; 19th summit at Kampala, January 2024"
+            ],
+            [
+              "Voice of Global South Summit",
+              "January 2023",
+              "Virtual summits convened by India"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "brics-2026",
+              "claim": "18th BRICS summit",
+              "value": "New Delhi, 12–13 September 2026, under India's chairship; New Delhi Declaration; no new members announced",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs",
+              "source_url": "https://www.pmindia.gov.in/en/news_updates/brics-new-delhi-declaration-building-for-resilience-innovation-cooperation-and-sustainability/"
+            },
+            {
+              "key": "brics-2027",
+              "claim": "BRICS chair for 2027",
+              "value": "China",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "BRICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indo",
+      "title": "Indo-Pacific and security groupings",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Year",
+            "Members",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "Quad",
+              "2007; revived 2017",
+              "India, United States, Japan, Australia",
+              "Maritime domain awareness, health, critical technology, infrastructure; not a military alliance"
+            ],
+            [
+              "AUKUS",
+              "2021",
+              "Australia, United Kingdom, United States",
+              "Nuclear-powered submarines; advanced capabilities"
+            ],
+            [
+              "Five Eyes",
+              "1946 onwards",
+              "United States, United Kingdom, Canada, Australia, New Zealand",
+              "Intelligence sharing"
+            ],
+            [
+              "I2U2",
+              "2021; leaders met July 2022",
+              "India, Israel, UAE, United States",
+              "Water, energy, transport, space, health, food security"
+            ],
+            [
+              "IPEF",
+              "May 2022",
+              "14 partners including India",
+              "Four pillars: trade, supply chains, clean economy, fair economy; India stayed out of the trade pillar"
+            ],
+            [
+              "Minerals Security Partnership",
+              "2022",
+              "India joined June 2023",
+              "Critical mineral supply chains"
+            ],
+            [
+              "SCO",
+              "2001",
+              "Ten members",
+              "Security and regional cooperation; covered in the regional groupings note"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Quad traces to the 2004 tsunami 'core group'; Shinzo Abe proposed the dialogue in 2007."
+            },
+            {
+              "text": "The **Malabar** naval exercise involves the same four countries but is not a Quad activity."
+            },
+            {
+              "text": "India takes part in the Quad while keeping what it calls strategic autonomy; China has described the grouping as an attempt at containment, which the members deny."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "quad-2026",
+              "claim": "Quad Leaders' Summit after Wilmington (September 2024)",
+              "value": "Reported held at Manila in November 2026; India had been due to host in 2025; verify venue and date",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "sco-2026",
+              "claim": "SCO summit, 2026",
+              "value": "Bishkek, Kyrgyzstan, 31 August–1 September 2026; Pakistan chairs next",
+              "as_of": "2026-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Shanghai Cooperation Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indialed",
+      "title": "India-led initiatives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Launched",
+            "Seat",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "International Solar Alliance",
+              "2015, with France; treaty in force December 2017",
+              "Gurugram",
+              "Solar deployment; open to all UN members since 2021"
+            ],
+            [
+              "Coalition for Disaster Resilient Infrastructure",
+              "2019, UN Climate Action Summit",
+              "New Delhi",
+              "Resilient infrastructure; IRIS for small island States"
+            ],
+            [
+              "Global Biofuels Alliance",
+              "2023, G20 summit",
+              "—",
+              "India, United States and Brazil led"
+            ],
+            [
+              "International Big Cat Alliance",
+              "2023",
+              "India",
+              "Seven big cats: tiger, lion, leopard, snow leopard, cheetah, jaguar, puma"
+            ],
+            [
+              "Mission LiFE",
+              "2022",
+              "—",
+              "Lifestyle for Environment"
+            ],
+            [
+              "India-Middle East-Europe Economic Corridor",
+              "2023, G20 summit",
+              "—",
+              "Ship-rail link; see the connectivity note"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The G20 has a permanent secretariat in New Delhi. (2) Indonesia is a member of BRICS. (3) The Quad is a treaty-based military alliance. How many are correct?",
+          "steps": [
+            "Statement 1: the G20 has no secretariat; the presidency rotates. Wrong.",
+            "Statement 2: joined in January 2025. Correct.",
+            "Statement 3: it has no treaty and no mutual defence clause. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Quad",
+            "definition": "India, United States, Japan, Australia; a diplomatic partnership with a broad civilian agenda."
+          },
+          "b": {
+            "term": "AUKUS",
+            "definition": "Australia, United Kingdom, United States; a defence technology pact on submarines."
+          },
+          "difference": "India and Japan are in the Quad only; the United Kingdom is in AUKUS only.",
+          "test": "Nuclear-powered submarines point to AUKUS; vaccines, cables and maritime awareness to the Quad.",
+          "common_error": "Listing India as an AUKUS member."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following are members of the G20?' with Spain, the Netherlands or Nigeria planted; they attend as invitees only."
+            },
+            {
+              "angle": "Statement set on BRICS: date of expansion, the new members and the seat of the New Development Bank (Shanghai, not Beijing)."
+            },
+            {
+              "angle": "Pair-matching of grouping and members: I2U2, AUKUS, IBSA, Quad; the trap puts Japan in AUKUS."
+            },
+            {
+              "angle": "Pair-matching of India-led body and headquarters: ISA-Gurugram, CDRI-New Delhi; the trap gives ISA to Paris."
+            },
+            {
+              "angle": "Chronological ordering of G20 presidencies: Indonesia, India, Brazil, South Africa, United States."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

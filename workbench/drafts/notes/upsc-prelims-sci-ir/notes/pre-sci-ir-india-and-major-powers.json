@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-india-and-major-powers",
+  "title": "India and major powers: partnerships with the United States, Russia, China, Japan, France, the UK and the EU",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "ffb14933-4689-4278-85f9-7d24f701f7eb",
+    "microtopic_name": "India and major powers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, annual report and country briefs (bilateral briefs and joint statements)",
+    "Indo-Soviet Treaty of Peace, Friendship and Cooperation (1971)",
+    "India-US Agreement for Cooperation concerning Peaceful Uses of Nuclear Energy (2008)",
+    "Department of Commerce, export-import data bank"
+  ],
+  "one_line": "India's partnership labels are examinable: 'Special and Privileged Strategic Partnership' with Russia (2010), 'Special Strategic and Global Partnership' with Japan (2014), and the first strategic partnership, with France, in 1998.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "france",
+      "prompt": "With which country did India sign its first strategic partnership?",
+      "answer": "France, in 1998.",
+      "section_key": "europe"
+    },
+    {
+      "key": "russia",
+      "prompt": "What is India's partnership with Russia called?",
+      "answer": "Special and Privileged Strategic Partnership, since 2010; the strategic partnership dates from 2000.",
+      "section_key": "russia"
+    },
+    {
+      "key": "treaty71",
+      "prompt": "Which treaty did India sign with the Soviet Union in August 1971?",
+      "answer": "The Treaty of Peace, Friendship and Cooperation, for 20 years.",
+      "section_key": "russia"
+    },
+    {
+      "key": "japan",
+      "prompt": "What is the India-Japan partnership called?",
+      "answer": "Special Strategic and Global Partnership, since 2014.",
+      "section_key": "asia"
+    },
+    {
+      "key": "icet",
+      "prompt": "What replaced the India-US iCET in February 2025?",
+      "answer": "The TRUST initiative: Transforming the Relationship Utilizing Strategic Technology.",
+      "section_key": "usa"
+    },
+    {
+      "key": "rd2026",
+      "prompt": "Who were the chief guests at Republic Day 2026?",
+      "answer": "European Council President António Costa and European Commission President Ursula von der Leyen.",
+      "section_key": "europe"
+    },
+    {
+      "key": "panch",
+      "prompt": "Which agreement first set out Panchsheel?",
+      "answer": "The India-China agreement on trade with Tibet, 29 April 1954.",
+      "section_key": "asia"
+    }
+  ],
+  "sections": [
+    {
+      "key": "usa",
+      "title": "United States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Milestone"
+          ],
+          "rows": [
+            [
+              "2005",
+              "New Framework for Defence Relationship; civil nuclear initiative announced"
+            ],
+            [
+              "2008",
+              "123 Agreement; NSG waiver"
+            ],
+            [
+              "2016",
+              "Major Defence Partner; LEMOA"
+            ],
+            [
+              "2018",
+              "First 2+2 dialogue; COMCASA; Strategic Trade Authorisation Tier 1"
+            ],
+            [
+              "2020",
+              "Comprehensive Global Strategic Partnership; BECA"
+            ],
+            [
+              "2023",
+              "iCET launched; GE F414 engine and MQ-9B understandings"
+            ],
+            [
+              "February 2025",
+              "COMPACT and TRUST initiatives; 'Mission 500' to raise trade to USD 500 billion by 2030"
+            ],
+            [
+              "August 2025",
+              "United States tariffs on Indian goods raised to 50%, half of it linked to purchases of Russian oil"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The United States has been India's largest trading partner in recent years, and India runs a surplus with it."
+            },
+            {
+              "text": "Standing irritants: tariffs, H-1B visas, agricultural market access, data rules and India's energy and defence ties with Russia."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "us-trade-2026",
+              "claim": "India-US trade arrangement",
+              "value": "Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked",
+              "as_of": "2026-02-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce; The White House"
+            },
+            {
+              "key": "top-partner",
+              "claim": "India's largest trading partners, 2024–25",
+              "value": "United States first (about USD 132 billion), China second (about USD 128 billion), UAE third",
+              "as_of": "2025-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "russia",
+      "title": "Russia",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Foundations",
+              "text": "1971 treaty; Declaration on Strategic Partnership (October 2000); annual summits since then."
+            },
+            {
+              "label": "Defence",
+              "text": "S-400, Su-30MKI, T-90, INS Vikramaditya; joint ventures for BrahMos and AK-203 rifles (Amethi)."
+            },
+            {
+              "label": "Energy",
+              "text": "Kudankulam nuclear plant; Russia became India's largest crude oil supplier after 2022."
+            },
+            {
+              "label": "Connectivity",
+              "text": "International North-South Transport Corridor; Chennai-Vladivostok maritime corridor."
+            },
+            {
+              "label": "Position on Ukraine",
+              "text": "India has abstained on most UN votes, called for dialogue and diplomacy, and has not joined Western sanctions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "russia-summit",
+              "claim": "India-Russia annual summit",
+              "value": "23rd summit held in New Delhi, 4–5 December 2025; trade target of USD 100 billion by 2030",
+              "as_of": "2025-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "China, Japan and Australia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Framework",
+            "Points"
+          ],
+          "rows": [
+            [
+              "China",
+              "Panchsheel (1954); 'Strategic and Cooperative Partnership for Peace and Prosperity' (2005)",
+              "Border question; large trade deficit; both in BRICS, SCO and the G20; informal summits at Wuhan (2018) and Mamallapuram (2019); leaders met at Kazan (October 2024) and Tianjin (August 2025)"
+            ],
+            [
+              "Japan",
+              "Global Partnership (2000); Special Strategic and Global Partnership (2014)",
+              "CEPA (2011); Mumbai-Ahmedabad high-speed rail; civil nuclear agreement (in force 2017); logistics pact (2020)"
+            ],
+            [
+              "Australia",
+              "Comprehensive Strategic Partnership (2020)",
+              "ECTA in force December 2022; 2+2 dialogue; critical minerals"
+            ],
+            [
+              "South Korea",
+              "Special Strategic Partnership (2015)",
+              "CEPA (2010)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Panchsheel's five principles: mutual respect for territorial integrity and sovereignty, non-aggression, non-interference, equality and mutual benefit, peaceful coexistence."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "china-2026",
+              "claim": "India-China leader-level contact in 2026",
+              "value": "President Xi Jinping attended the BRICS summit in New Delhi in September 2026 and met the Prime Minister",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "title": "France, the United Kingdom, Germany and the European Union",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Partner",
+            "Framework",
+            "Points"
+          ],
+          "rows": [
+            [
+              "France",
+              "Strategic Partnership (1998); 'Horizon 2047' roadmap (2023)",
+              "Rafale, Scorpene submarines, Jaitapur; co-founder of the International Solar Alliance"
+            ],
+            [
+              "United Kingdom",
+              "Comprehensive Strategic Partnership (2021); Roadmap 2030; Vision 2035",
+              "Trade agreement signed July 2025"
+            ],
+            [
+              "Germany",
+              "Strategic Partnership (2000)",
+              "Inter-governmental consultations; Green and Sustainable Development Partnership (2022)"
+            ],
+            [
+              "European Union",
+              "Strategic Partnership (2004)",
+              "Trade and Technology Council (2023); the EU is among India's largest trading partners in goods"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Among the permanent five, the United States, the United Kingdom, France and Russia have publicly backed a permanent Security Council seat for India; China has not given a clear endorsement."
+            },
+            {
+              "text": "Republic Day chief guests: Emmanuel Macron (2024), Prabowo Subianto of Indonesia (2025), the two EU presidents (2026)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "eu-2026",
+              "claim": "India-EU summit and trade pact",
+              "value": "Summit in New Delhi on 27 January 2026 announced conclusion of FTA negotiations; signature to be confirmed",
+              "as_of": "2026-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs; European Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Russia: Special and Privileged Strategic Partnership. (2) Japan: Comprehensive Global Strategic Partnership. (3) France: Horizon 2047. (4) United States: Special Strategic and Global Partnership. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: correct.",
+            "Pair 2: that label belongs to the United States; Japan's is Special Strategic and Global Partnership. Wrong.",
+            "Pair 3: correct.",
+            "Pair 4: wrong for the same reason as pair 2; the two labels are swapped.",
+            "Spotting the swap settles two pairs together."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "123 Agreement",
+            "definition": "India-US civil nuclear cooperation agreement of 2008, named after Section 123 of the US Atomic Energy Act."
+          },
+          "b": {
+            "term": "2+2 dialogue",
+            "definition": "Joint meeting of foreign and defence ministers; with the United States since 2018."
+          },
+          "difference": "One is a nuclear trade agreement; the other a meeting format.",
+          "test": "'Safeguards', 'reprocessing' and 'NSG' go with 123; 'ministers' with 2+2.",
+          "common_error": "Reading '123' as the number of articles in the agreement."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of country and partnership label; the labels for Japan, Russia and the United States are swapped."
+            },
+            {
+              "angle": "Chronological ordering: Indo-Soviet treaty (1971), France strategic partnership (1998), 123 Agreement (2008), Japan CEPA (2011), Australia ECTA (2022)."
+            },
+            {
+              "angle": "Statement set on Panchsheel: year (1954), partner (China), and the five principles; 'collective security' is planted as a principle."
+            },
+            {
+              "angle": "Statement on trade: largest trading partner, and with which partner India runs its largest deficit (China)."
+            },
+            {
+              "angle": "Assertion-reason: India abstained on UN votes on Ukraine (A) because it has a treaty alliance with Russia (R); A true, R false, as the 1971 treaty lapsed and was replaced by a non-military treaty in 1993."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

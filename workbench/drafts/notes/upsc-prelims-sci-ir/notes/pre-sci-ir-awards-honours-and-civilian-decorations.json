@@ -1,0 +1,478 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-awards-honours-and-civilian-decorations",
+  "title": "Awards, honours and civilian decorations: Bharat Ratna, Padma, gallantry, Nobel and other prizes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "b56a807c-ff2c-4fed-a65a-3b39dad23211",
+    "microtopic_name": "Awards, honours and civilian decorations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, Padma Awards portal and Bharat Ratna notifications",
+    "Balaji Raghavan v. Union of India (Supreme Court, 1995)",
+    "Nobel Prize outreach, nobelprize.org",
+    "Ministry of Defence, gallantry awards portal"
+  ],
+  "one_line": "The Bharat Ratna and Padma awards were instituted in 1954 and are not titles under Article 18; Nobel Prizes date from 1901, with the Peace Prize awarded in Oslo and the rest in Stockholm.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "br1954",
+      "prompt": "Who received the first Bharat Ratna awards?",
+      "answer": "C. Rajagopalachari, S. Radhakrishnan and C. V. Raman, in 1954.",
+      "section_key": "civil"
+    },
+    {
+      "key": "art18",
+      "prompt": "Are the national awards 'titles' under Article 18?",
+      "answer": "No. In Balaji Raghavan (1995) the Supreme Court upheld them but barred their use as prefixes or suffixes to names.",
+      "section_key": "civil"
+    },
+    {
+      "key": "pvc",
+      "prompt": "Which is India's highest wartime gallantry award?",
+      "answer": "The Param Vir Chakra; the Ashoka Chakra is the highest in peacetime.",
+      "section_key": "gallantry"
+    },
+    {
+      "key": "oslo",
+      "prompt": "Where is the Nobel Peace Prize awarded?",
+      "answer": "Oslo, by the Norwegian Nobel Committee; the other prizes are awarded in Stockholm.",
+      "section_key": "nobel"
+    },
+    {
+      "key": "tagore",
+      "prompt": "Who was the first Indian Nobel laureate?",
+      "answer": "Rabindranath Tagore, Literature, 1913, for Gitanjali.",
+      "section_key": "nobel"
+    },
+    {
+      "key": "magsaysay",
+      "prompt": "Who was the first Indian to win the Ramon Magsaysay Award?",
+      "answer": "Vinoba Bhave, 1958, the year the award began.",
+      "section_key": "world"
+    },
+    {
+      "key": "jnanpith",
+      "prompt": "Who won the first Jnanpith Award?",
+      "answer": "G. Sankara Kurup (Malayalam), in 1965.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "civil",
+      "title": "Civilian awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Instituted",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Bharat Ratna",
+              "1954",
+              "Highest civilian award; at most three a year; recommended by the Prime Minister to the President; no cash; open to any person since 2011, earlier limited to arts, literature, science and public service"
+            ],
+            [
+              "Padma Vibhushan",
+              "1954",
+              "Exceptional and distinguished service"
+            ],
+            [
+              "Padma Bhushan",
+              "1954",
+              "Distinguished service of a high order"
+            ],
+            [
+              "Padma Shri",
+              "1954",
+              "Distinguished service"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Padma awards are announced on the eve of Republic Day; the total is capped at 120 a year, excluding posthumous awards and those to foreigners and overseas Indians."
+            },
+            {
+              "text": "The awards were suspended from 1977 to 1980 and from 1992 to 1995."
+            },
+            {
+              "text": "Bharat Ratna to persons not born Indian citizens: Mother Teresa (1980, naturalised), Khan Abdul Ghaffar Khan (1987), Nelson Mandela (1990)."
+            },
+            {
+              "text": "The first posthumous Bharat Ratna went to Lal Bahadur Shastri (1966). Sachin Tendulkar (2014) is the first sportsperson and the youngest recipient."
+            },
+            {
+              "text": "Five awards were announced in 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Charan Singh and M. S. Swaminathan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gallantry",
+      "title": "Gallantry awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Order",
+            "Wartime",
+            "Peacetime"
+          ],
+          "rows": [
+            [
+              "Highest",
+              "Param Vir Chakra",
+              "Ashoka Chakra"
+            ],
+            [
+              "Second",
+              "Maha Vir Chakra",
+              "Kirti Chakra"
+            ],
+            [
+              "Third",
+              "Vir Chakra",
+              "Shaurya Chakra"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The wartime series was instituted on 26 January 1950 with effect from 15 August 1947; the peacetime series in 1952. Major Somnath Sharma received the first Param Vir Chakra, posthumously; 21 have been awarded. Gallantry awards are announced on Republic Day and Independence Day."
+        }
+      ]
+    },
+    {
+      "key": "nobel",
+      "title": "Nobel Prizes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Founded by the will of Alfred Nobel (1895); first awarded in **1901** in Physics, Chemistry, Physiology or Medicine, Literature and Peace. The economics prize was added by Sweden's central bank in 1968 and first given in 1969."
+            },
+            {
+              "text": "At most three persons share a prize; the Peace Prize may go to organisations; prizes are not awarded posthumously unless the laureate dies after the announcement."
+            },
+            {
+              "text": "Ceremonies are held on 10 December, the anniversary of Nobel's death."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Laureate",
+            "Year",
+            "Field"
+          ],
+          "rows": [
+            [
+              "Rabindranath Tagore",
+              "1913",
+              "Literature"
+            ],
+            [
+              "C. V. Raman",
+              "1930",
+              "Physics"
+            ],
+            [
+              "Har Gobind Khorana (US citizen)",
+              "1968",
+              "Medicine"
+            ],
+            [
+              "Mother Teresa",
+              "1979",
+              "Peace"
+            ],
+            [
+              "S. Chandrasekhar (US citizen)",
+              "1983",
+              "Physics"
+            ],
+            [
+              "Amartya Sen",
+              "1998",
+              "Economics"
+            ],
+            [
+              "Venkatraman Ramakrishnan (US and UK citizen)",
+              "2009",
+              "Chemistry"
+            ],
+            [
+              "Kailash Satyarthi",
+              "2014",
+              "Peace, shared with Malala Yousafzai"
+            ],
+            [
+              "Abhijit Banerjee (US citizen)",
+              "2019",
+              "Economics"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nobel-2025",
+              "claim": "Nobel Prizes 2025: Peace; Literature; Economics",
+              "value": "María Corina Machado; László Krasznahorkai; Joel Mokyr, Philippe Aghion and Peter Howitt",
+              "as_of": "2025-10-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Nobel Foundation"
+            },
+            {
+              "key": "nobel-2026",
+              "claim": "Nobel Prizes 2026 (as reported): Peace; Literature",
+              "value": "Navi Pillay; Anne Carson; verify against nobelprize.org, with the economics prize",
+              "as_of": "2026-10-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Nobel Foundation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Other international awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Field or giver",
+            "Indian link"
+          ],
+          "rows": [
+            [
+              "Ramon Magsaysay Award",
+              "Asia; Manila; since 1958",
+              "Vinoba Bhave first; many since"
+            ],
+            [
+              "Booker Prize",
+              "Novel in English published in the United Kingdom or Ireland",
+              "Arundhati Roy (1997), Kiran Desai (2006), Aravind Adiga (2008)"
+            ],
+            [
+              "International Booker Prize",
+              "Fiction translated into English",
+              "Geetanjali Shree, 'Tomb of Sand' (2022); Banu Mushtaq, 'Heart Lamp' (2025)"
+            ],
+            [
+              "Abel Prize",
+              "Mathematics; Norway",
+              "S. R. S. Varadhan (2007)"
+            ],
+            [
+              "Fields Medal",
+              "Mathematicians under 40; every four years",
+              "Manjul Bhargava (2014), Akshay Venkatesh (2018)"
+            ],
+            [
+              "Pritzker Prize",
+              "Architecture",
+              "B. V. Doshi (2018)"
+            ],
+            [
+              "World Food Prize",
+              "Founded by Norman Borlaug, 1986",
+              "M. S. Swaminathan first laureate (1987)"
+            ],
+            [
+              "Pulitzer Prize",
+              "Journalism and letters; Columbia University",
+              "—"
+            ],
+            [
+              "Sakharov Prize",
+              "Freedom of thought; European Parliament",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian literary, film, science and sports awards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Award",
+            "Since",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Jnanpith Award",
+              "First given 1965",
+              "Highest literary honour; Bharatiya Jnanpith trust; any Indian language and English"
+            ],
+            [
+              "Sahitya Akademi Award",
+              "1955",
+              "24 languages"
+            ],
+            [
+              "Dadasaheb Phalke Award",
+              "1969",
+              "Lifetime contribution to cinema; first to Devika Rani"
+            ],
+            [
+              "Gandhi Peace Prize",
+              "1995",
+              "₹1 crore; first to Julius Nyerere"
+            ],
+            [
+              "Major Dhyan Chand Khel Ratna",
+              "1991–92; renamed 2021",
+              "Highest sporting honour; Arjuna (1961) and Dronacharya (1985) follow"
+            ],
+            [
+              "Rashtriya Vigyan Puraskar",
+              "2023",
+              "Vigyan Ratna, Vigyan Shri, Vigyan Yuva-Shanti Swarup Bhatnagar, Vigyan Team"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The general-knowledge notes on awards and on civilian honours overlap with this unit; this note adds the constitutional position and the international prizes."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "padma-2026",
+              "claim": "Padma awards 2026",
+              "value": "131 in all: 5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri",
+              "as_of": "2026-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-25",
+              "institution": "Ministry of Home Affairs",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218547"
+            },
+            {
+              "key": "booker-2026",
+              "claim": "Booker Prize 2026; International Booker Prize 2026 (as reported)",
+              "value": "M. John Harrison; 'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King",
+              "as_of": "2026-11-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Booker Prize Foundation"
+            },
+            {
+              "key": "jnanpith-60",
+              "claim": "Jnanpith Award",
+              "value": "59th to Vinod Kumar Shukla (Hindi); 60th reported for Tamil poet Vairamuthu, March 2026",
+              "as_of": "2026-03-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Bharatiya Jnanpith"
+            },
+            {
+              "key": "phalke",
+              "claim": "Dadasaheb Phalke Award",
+              "value": "For 2023 to Mohanlal; for 2024 reported for Anant Nag",
+              "as_of": "2026-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Information and Broadcasting"
+            },
+            {
+              "key": "br-count",
+              "claim": "Bharat Ratna recipients",
+              "value": "53 in all; last announced in 2024",
+              "as_of": "2024-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Bharat Ratna carries a cash award. (2) Padma awards may be used as titles before a recipient's name. (3) The Nobel Prize in economics was first awarded in 1969. How many are correct?",
+          "steps": [
+            "Statement 1: recipients get a certificate (sanad) and a medallion only. Wrong.",
+            "Statement 2: barred by Balaji Raghavan; misuse can lead to forfeiture. Wrong.",
+            "Statement 3: correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Booker Prize",
+            "definition": "For a novel written in English and published in the United Kingdom or Ireland."
+          },
+          "b": {
+            "term": "International Booker Prize",
+            "definition": "For a work translated into English; prize money shared by author and translator."
+          },
+          "difference": "Original English versus translation.",
+          "test": "Geetanjali Shree and Banu Mushtaq won the International Booker; Arundhati Roy the Booker.",
+          "common_error": "Saying 'Tomb of Sand' won the Booker Prize."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Bharat Ratna: cash award, annual limit, eligibility of non-citizens; the cash award is the usual trap."
+            },
+            {
+              "angle": "Ordering gallantry awards within the wartime or peacetime series; the trap mixes Kirti Chakra into the wartime line."
+            },
+            {
+              "angle": "Pair-matching of award and field: Abel-mathematics, Pritzker-architecture, Pulitzer-journalism, Sakharov-freedom of thought."
+            },
+            {
+              "angle": "Pair-matching of Indian Nobel laureate and field; Amartya Sen with Peace or Raman with Chemistry is the wrong pair."
+            },
+            {
+              "angle": "Assertion-reason: national awards do not violate Article 18 (A) because they are not titles and cannot be used as prefixes (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

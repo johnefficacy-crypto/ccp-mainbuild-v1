@@ -1,0 +1,476 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-sporting-events-and-championships",
+  "title": "Sporting events and championships: Olympics, multi-sport games, world cups and trophies",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "69cb3017-786c-4b2f-81a0-5606fc936547",
+    "microtopic_name": "Sporting events and championships"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Olympic Committee, Olympic Charter and Games records",
+    "Ministry of Youth Affairs and Sports, annual report",
+    "Official records of FIFA, the International Cricket Council, FIDE and the Commonwealth Games Federation",
+    "National Sports Governance Act, 2025"
+  ],
+  "one_line": "The modern Olympics began at Athens in 1896; the next Summer Games are Los Angeles 2028 and Brisbane 2032; Ahmedabad hosts the 2030 Commonwealth Games; India's first individual Olympic gold was Abhinav Bindra's in 2008.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "athens",
+      "prompt": "When and where were the first modern Olympic Games held?",
+      "answer": "Athens, 1896; revived by Pierre de Coubertin, who founded the IOC in 1894.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "bindra",
+      "prompt": "Who won India's first individual Olympic gold medal?",
+      "answer": "Abhinav Bindra, 10 m air rifle, Beijing 2008; Neeraj Chopra won the second, javelin, Tokyo 2020.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "jadhav",
+      "prompt": "Who won independent India's first individual Olympic medal?",
+      "answer": "K. D. Jadhav, bronze in wrestling, Helsinki 1952.",
+      "section_key": "olympics"
+    },
+    {
+      "key": "asiad",
+      "prompt": "Where were the first Asian Games held?",
+      "answer": "New Delhi, 1951.",
+      "section_key": "multi"
+    },
+    {
+      "key": "cwg2030",
+      "prompt": "Which city will host the 2030 Commonwealth Games?",
+      "answer": "Ahmedabad; the centenary edition, the first Games having been at Hamilton, Canada, in 1930.",
+      "section_key": "multi"
+    },
+    {
+      "key": "slams",
+      "prompt": "On which surfaces are the four tennis Grand Slams played?",
+      "answer": "Australian Open and US Open on hard courts, French Open on clay, Wimbledon on grass.",
+      "section_key": "cups"
+    },
+    {
+      "key": "thomas",
+      "prompt": "Which sport has the Thomas and Uber Cups?",
+      "answer": "Badminton: men's and women's team championships; India won the Thomas Cup in 2022.",
+      "section_key": "cups"
+    }
+  ],
+  "sections": [
+    {
+      "key": "olympics",
+      "title": "Olympic Games",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The International Olympic Committee sits at **Lausanne**. The motto, amended in 2021, is 'Citius, Altius, Fortius – Communiter' (Faster, Higher, Stronger – Together). The five rings stand for the inhabited continents."
+            },
+            {
+              "text": "Winter Games began at Chamonix in 1924; Paralympics at Rome in 1960; Youth Olympics at Singapore in 2010."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Games",
+            "Summer",
+            "Winter"
+          ],
+          "rows": [
+            [
+              "Most recent",
+              "Paris 2024",
+              "Milano Cortina 2026"
+            ],
+            [
+              "Next",
+              "Los Angeles 2028",
+              "French Alps 2030"
+            ],
+            [
+              "Then",
+              "Brisbane 2032",
+              "Salt Lake City 2034"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "India at the Olympics",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "First participation",
+              "Paris 1900, Norman Pritchard; first team in 1920"
+            ],
+            [
+              "Hockey",
+              "Eight gold medals, 1928 to 1980; bronze at Tokyo 2020 and Paris 2024"
+            ],
+            [
+              "First woman medallist",
+              "Karnam Malleswari, weightlifting bronze, Sydney 2000"
+            ],
+            [
+              "Best tally",
+              "Seven medals at Tokyo 2020"
+            ],
+            [
+              "Paris 2024",
+              "Six medals: one silver (Neeraj Chopra) and five bronze; Manu Bhaker won two"
+            ],
+            [
+              "Paralympics, Paris 2024",
+              "29 medals, seven gold; India's best"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Los Angeles 2028 adds cricket (T20), flag football, lacrosse, squash and baseball-softball."
+            },
+            {
+              "text": "India has formally expressed interest in hosting the 2036 Games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "multi",
+      "title": "Multi-sport games",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Games",
+            "First edition",
+            "Recent and next"
+          ],
+          "rows": [
+            [
+              "Commonwealth Games",
+              "Hamilton, 1930",
+              "Birmingham 2022; Glasgow 2026; Ahmedabad 2030. India hosted at Delhi in 2010"
+            ],
+            [
+              "Asian Games",
+              "New Delhi, 1951",
+              "Hangzhou 2022 (held 2023; India 107 medals); Aichi-Nagoya 2026; Doha 2030. India also hosted in 1982"
+            ],
+            [
+              "National Games",
+              "—",
+              "38th in Uttarakhand, 2025"
+            ],
+            [
+              "Khelo India",
+              "2018",
+              "Youth, University, Winter and Para Games"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cwg-2026",
+              "claim": "Commonwealth Games, Glasgow 2026 (as reported)",
+              "value": "23 July–2 August 2026; India fourth with 39 medals",
+              "as_of": "2026-08-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Commonwealth Sport"
+            },
+            {
+              "key": "asiad-2026",
+              "claim": "Asian Games, Aichi-Nagoya 2026 (as reported)",
+              "value": "19 September–4 October 2026; India fourth with 85 medals (21 gold); China first",
+              "as_of": "2026-10-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Olympic Council of Asia"
+            },
+            {
+              "key": "winter-2026",
+              "claim": "Winter Olympics, Milano Cortina 2026",
+              "value": "6–22 February 2026; Norway topped the medal table",
+              "as_of": "2026-02-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Olympic Committee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cups",
+      "title": "World cups and trophies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Body",
+            "Points"
+          ],
+          "rows": [
+            [
+              "FIFA World Cup",
+              "FIFA, Zurich",
+              "First in Uruguay, 1930; Brazil has five titles; 2022 Argentina; 2026 in the United States, Canada and Mexico with 48 teams; 2030 Morocco, Spain, Portugal; 2034 Saudi Arabia"
+            ],
+            [
+              "Cricket World Cup (ODI)",
+              "ICC, Dubai",
+              "First in 1975; India won 1983 and 2011; Australia won 2023 at Ahmedabad"
+            ],
+            [
+              "T20 World Cup",
+              "ICC",
+              "India won 2007 and 2024"
+            ],
+            [
+              "Champions Trophy",
+              "ICC",
+              "India won 2025"
+            ],
+            [
+              "World Test Championship",
+              "ICC",
+              "South Africa won the 2025 final at Lord's"
+            ],
+            [
+              "Women's ODI World Cup",
+              "ICC",
+              "India won its first title on 2 November 2025 at Navi Mumbai"
+            ],
+            [
+              "Hockey World Cup",
+              "FIH, Lausanne",
+              "India won in 1975"
+            ],
+            [
+              "Chess",
+              "FIDE, Lausanne",
+              "D. Gukesh became the youngest world champion in December 2024; India won both golds at the 2024 Olympiad"
+            ],
+            [
+              "Tennis Grand Slams",
+              "—",
+              "Australian Open (January), French Open (May–June), Wimbledon (July), US Open (August–September)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Trophy",
+            "Sport"
+          ],
+          "rows": [
+            [
+              "Davis Cup; Billie Jean King Cup",
+              "Tennis, men; women"
+            ],
+            [
+              "Thomas Cup; Uber Cup; Sudirman Cup",
+              "Badminton, men; women; mixed"
+            ],
+            [
+              "Ranji, Duleep, Irani, Vijay Hazare Trophies",
+              "Cricket, domestic"
+            ],
+            [
+              "Santosh Trophy; Durand Cup",
+              "Football; Durand (1888) is Asia's oldest"
+            ],
+            [
+              "Ryder Cup",
+              "Golf, Europe against the United States"
+            ],
+            [
+              "Ashes",
+              "Test cricket, England and Australia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "y2026",
+      "title": "Results of 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "From press reports; verify against the governing bodies."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fifa-2026",
+              "claim": "FIFA World Cup 2026",
+              "value": "Spain beat Argentina 1–0 after extra time in the final, 19 July 2026, New Jersey",
+              "as_of": "2026-07-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "FIFA"
+            },
+            {
+              "key": "t20-2026",
+              "claim": "ICC Men's T20 World Cup 2026",
+              "value": "India beat New Zealand in the final at Ahmedabad, 8 March 2026; India's third title",
+              "as_of": "2026-03-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Cricket Council"
+            },
+            {
+              "key": "wt20-2026",
+              "claim": "ICC Women's T20 World Cup 2026",
+              "value": "Australia beat England in the final at Lord's, 5 July 2026",
+              "as_of": "2026-07-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Cricket Council"
+            },
+            {
+              "key": "chess-2026",
+              "claim": "World Chess Championship 2026",
+              "value": "Javokhir Sindarov (Uzbekistan) beat D. Gukesh, December 2026",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "FIDE",
+              "source_url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
+            },
+            {
+              "key": "hockey-2026",
+              "claim": "FIH Men's Hockey World Cup 2026",
+              "value": "Germany beat Spain 1–0 in the final, 30 August 2026",
+              "as_of": "2026-08-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Hockey Federation"
+            },
+            {
+              "key": "ipl-2026",
+              "claim": "IPL 2026; Ranji Trophy 2025–26",
+              "value": "Royal Challengers Bengaluru; Jammu and Kashmir (first title)",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Board of Control for Cricket in India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gov",
+      "title": "Sports governance in India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Sports Governance Act, 2025",
+              "text": "Provides for a National Sports Board to recognise federations and a National Sports Tribunal for disputes."
+            },
+            {
+              "label": "National Anti-Doping Act, 2022",
+              "text": "Statutory basis for the National Anti-Doping Agency; the World Anti-Doping Agency sits in Montreal."
+            },
+            {
+              "label": "TOPS",
+              "text": "Target Olympic Podium Scheme (2014) funds elite athletes."
+            },
+            {
+              "label": "National Sports Day",
+              "text": "29 August, birthday of Major Dhyan Chand."
+            },
+            {
+              "label": "Overlap",
+              "text": "The general-knowledge note on sports terminology covers terms and older records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Wimbledon is played on clay. (2) The first Asian Games were held in New Delhi. (3) Neeraj Chopra won India's first individual Olympic gold. How many are correct?",
+          "steps": [
+            "Statement 1: Wimbledon is on grass; the French Open is on clay. Wrong.",
+            "Statement 2: 1951. Correct.",
+            "Statement 3: Abhinav Bindra did, in 2008; Chopra's was the first in athletics. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Thomas Cup",
+            "definition": "World men's team badminton championship; India won in 2022."
+          },
+          "b": {
+            "term": "Uber Cup",
+            "definition": "World women's team badminton championship."
+          },
+          "difference": "Thomas is for men, Uber for women.",
+          "test": "The Sudirman Cup is the mixed team event.",
+          "common_error": "Linking the Thomas Cup with tennis or table tennis."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of trophy and sport: Davis-tennis, Thomas-badminton, Durand-football, Ryder-golf; the trap gives the Davis Cup to badminton."
+            },
+            {
+              "angle": "Pair-matching of Games and host city: 2028 Los Angeles, 2032 Brisbane, 2030 Commonwealth Games Ahmedabad; the trap swaps 2028 and 2032."
+            },
+            {
+              "angle": "Statement set on India's Olympic firsts: Jadhav (1952), Malleswari (2000), Bindra (2008), Chopra (2021)."
+            },
+            {
+              "angle": "Statement on new Olympic sports at Los Angeles 2028: cricket, squash, flag football are in; kabaddi or chess is planted."
+            },
+            {
+              "angle": "Chronological ordering of India's cricket titles: 1983, 2007, 2011, 2024, 2025 (Champions Trophy)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-conflict-zones-and-civil-wars",
+  "title": "Conflict zones and civil wars: parties, places and chokepoints",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "a6999dcd-82e2-4d29-8ed3-741e8f8aee22",
+    "microtopic_name": "Conflict zones and civil wars"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Security Council resolutions and reports of the Secretary-General",
+    "Geneva Conventions (1949) and Additional Protocols (1977)",
+    "Ministry of External Affairs, annual report, briefs and press releases",
+    "UN Department of Peace Operations, mission fact sheets"
+  ],
+  "one_line": "Conflicts are asked by location and parties: Sudan's war since April 2023 is between the army and the Rapid Support Forces; M23 operates in eastern Congo; the Houthis control north-west Yemen beside the Bab el-Mandeb.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sudan",
+      "prompt": "Who are the two sides in Sudan's war, and when did it begin?",
+      "answer": "The Sudanese Armed Forces (General Burhan) and the Rapid Support Forces (General Dagalo); 15 April 2023.",
+      "section_key": "africa"
+    },
+    {
+      "key": "m23",
+      "prompt": "Where does the M23 operate?",
+      "answer": "North and South Kivu, eastern Democratic Republic of the Congo; it took Goma in January 2025.",
+      "section_key": "africa"
+    },
+    {
+      "key": "houthi",
+      "prompt": "Which strait lies beside Houthi-held Yemen?",
+      "answer": "The Bab el-Mandeb, linking the Red Sea to the Gulf of Aden.",
+      "section_key": "west"
+    },
+    {
+      "key": "ukr",
+      "prompt": "When did Russia's full-scale invasion of Ukraine begin?",
+      "answer": "24 February 2022; Crimea had been annexed in 2014.",
+      "section_key": "europe"
+    },
+    {
+      "key": "oct7",
+      "prompt": "What began the Gaza war?",
+      "answer": "The Hamas-led attack on Israel of 7 October 2023; a ceasefire took effect in October 2025.",
+      "section_key": "west"
+    },
+    {
+      "key": "myan",
+      "prompt": "When did Myanmar's military seize power?",
+      "answer": "1 February 2021; an armed resistance and ethnic armies have fought it since.",
+      "section_key": "asia"
+    },
+    {
+      "key": "unpk",
+      "prompt": "Which was the first UN peacekeeping mission?",
+      "answer": "UNTSO, in the Middle East, 1948.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "west",
+      "title": "West Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Conflict",
+            "Parties",
+            "Places and facts"
+          ],
+          "rows": [
+            [
+              "Israel-Gaza",
+              "Israel; Hamas and other armed groups",
+              "Gaza Strip; Rafah crossing to Egypt; UNSC Resolution 2803 (November 2025) endorsed a transition plan and stabilisation force"
+            ],
+            [
+              "Israel-Hezbollah",
+              "Israel; Hezbollah",
+              "Southern Lebanon; Litani river; Blue Line; ceasefire November 2024"
+            ],
+            [
+              "Syria",
+              "Assad government fell on 8 December 2024",
+              "Transitional authority under Ahmed al-Sharaa; Kurdish-led forces in the north-east; Golan buffer zone"
+            ],
+            [
+              "Yemen",
+              "Houthis (Ansar Allah); internationally recognised government; Saudi-led coalition since 2015",
+              "Sana'a and Hodeidah Houthi-held; attacks on Red Sea shipping from November 2023"
+            ],
+            [
+              "Israel and Iran",
+              "Israel, United States; Iran",
+              "Twelve-day war of June 2025 with strikes on Natanz, Fordow and Isfahan"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "iran-2026",
+              "claim": "Iran conflict of 2026 (as reported)",
+              "value": "US and Israeli strikes from 28 February 2026; Ali Khamenei killed; ceasefire 8 April 2026; tension persists",
+              "as_of": "2026-12-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "gaza-2026",
+              "claim": "Gaza stabilisation force",
+              "value": "Agreed in principle in late November 2026; deployment not confirmed",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Conflict",
+            "Parties",
+            "Places and facts"
+          ],
+          "rows": [
+            [
+              "Sudan",
+              "Army; Rapid Support Forces",
+              "Khartoum, Darfur, Kordofan; El Fasher fell to the RSF in October 2025"
+            ],
+            [
+              "Eastern DR Congo",
+              "Government; M23 (AFC), which UN experts say Rwanda backs and Rwanda denies",
+              "Goma, Bukavu; cobalt, coltan, gold; Washington accord of June 2025"
+            ],
+            [
+              "Sahel",
+              "Mali, Burkina Faso, Niger; JNIM (al-Qaeda affiliate) and Islamic State Sahel",
+              "The three left ECOWAS and formed the Alliance of Sahel States"
+            ],
+            [
+              "Somalia",
+              "Federal government and African Union mission; al-Shabaab",
+              "—"
+            ],
+            [
+              "South Sudan",
+              "Government and opposition factions",
+              "Civil war 2013–2018; 2018 peace agreement under strain"
+            ],
+            [
+              "Ethiopia",
+              "Federal government; Tigray forces",
+              "War of 2020–2022 ended by the Pretoria agreement; unrest in Amhara"
+            ],
+            [
+              "Libya",
+              "Tripoli-based government; eastern administration with Khalifa Haftar",
+              "Divided since 2014"
+            ],
+            [
+              "Mozambique",
+              "Government; Islamic State-linked insurgents",
+              "Cabo Delgado; gas fields"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sudan-2026",
+              "claim": "Sudan",
+              "value": "No ceasefire as of December 2026",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "title": "Europe and the Caucasus",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ukraine",
+              "text": "Fighting is concentrated in Donetsk, Luhansk, Zaporizhzhia and Kherson. The Zaporizhzhia nuclear plant is Europe's largest. The Black Sea Grain Initiative ran from July 2022 to July 2023. The International Criminal Court issued a warrant for President Putin in March 2023."
+            },
+            {
+              "label": "Armenia and Azerbaijan",
+              "text": "Wars over Nagorno-Karabakh in the 1990s, 2020 and 2023. A peace text was initialled at Washington on 8 August 2025, with a transit route through Armenia's Syunik province (TRIPP)."
+            },
+            {
+              "label": "Georgia; Moldova",
+              "text": "Abkhazia and South Ossetia; Transnistria."
+            },
+            {
+              "label": "India's stand on Ukraine",
+              "text": "Calls for dialogue and respect for the UN Charter; has sent humanitarian aid; has not joined sanctions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ukraine-2026",
+              "claim": "Russia-Ukraine war",
+              "value": "No peace agreement as of mid-December 2026; short holiday truces and prisoner exchanges agreed",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Asia and the Americas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Conflict",
+            "Parties",
+            "Places and facts"
+          ],
+          "rows": [
+            [
+              "Myanmar",
+              "Military; People's Defence Forces; ethnic armies such as the Arakan Army",
+              "'Operation 1027' of October 2023 by the Three Brotherhood Alliance; Rakhine largely under the Arakan Army"
+            ],
+            [
+              "Afghanistan",
+              "Taliban administration since 15 August 2021; Islamic State-Khorasan",
+              "—"
+            ],
+            [
+              "Thailand and Cambodia",
+              "The two armies",
+              "Border clashes in 2025 near Preah Vihear and Ta Muen Thom"
+            ],
+            [
+              "Korean peninsula",
+              "North and South Korea",
+              "Armistice of 1953; no peace treaty; Demilitarised Zone along the 38th parallel"
+            ],
+            [
+              "Haiti",
+              "Government; armed gangs",
+              "Kenya-led mission from 2024; a UN-authorised Gang Suppression Force approved in 2025"
+            ],
+            [
+              "Colombia",
+              "Government; ELN and dissident FARC factions",
+              "Peace accord with the FARC in 2016"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pak-afg-2026",
+              "claim": "Pakistan and Afghanistan (as reported)",
+              "value": "Clashes in October 2025; open hostilities reported from late February 2026; current position to be checked",
+              "as_of": "2026-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Chokepoints, peacekeeping and law",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Chokepoint",
+            "Connects",
+            "Bordering"
+          ],
+          "rows": [
+            [
+              "Strait of Hormuz",
+              "Persian Gulf and Gulf of Oman",
+              "Iran; Oman"
+            ],
+            [
+              "Bab el-Mandeb",
+              "Red Sea and Gulf of Aden",
+              "Yemen; Djibouti, Eritrea"
+            ],
+            [
+              "Suez Canal",
+              "Mediterranean and Red Sea",
+              "Egypt"
+            ],
+            [
+              "Bosphorus and Dardanelles",
+              "Black Sea and Mediterranean",
+              "Türkiye; Montreux Convention, 1936"
+            ],
+            [
+              "Strait of Malacca",
+              "Andaman Sea and South China Sea",
+              "Malaysia, Indonesia, Singapore"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "UN peacekeeping rests on consent of the parties, impartiality and non-use of force except in self-defence and defence of the mandate. Missions include MONUSCO (DR Congo), UNMISS (South Sudan), UNIFIL (Lebanon), UNDOF (Golan) and UNFICYP (Cyprus). India has served in most."
+            },
+            {
+              "text": "International humanitarian law, in the four Geneva Conventions, protects civilians, the wounded and prisoners of war in armed conflict. The 'responsibility to protect' was endorsed by the 2005 World Summit."
+            },
+            {
+              "text": "The Prelims notes on refugee crises and on political instability cover displacement and changes of government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of armed group and country of operation: (1) M23: Sudan. (2) Rapid Support Forces: Sudan. (3) Arakan Army: Myanmar. (4) Al-Shabaab: Nigeria. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: M23 is in DR Congo. Wrong.",
+            "Pair 2: correct.",
+            "Pair 3: correct; Rakhine State.",
+            "Pair 4: al-Shabaab is in Somalia; Boko Haram is in Nigeria. Wrong."
+          ],
+          "answer": "Only two pairs (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Strait of Hormuz",
+            "definition": "Mouth of the Persian Gulf, between Iran and Oman; main route for Gulf oil and gas."
+          },
+          "b": {
+            "term": "Bab el-Mandeb",
+            "definition": "Southern mouth of the Red Sea, between Yemen and the Horn of Africa; gateway to Suez."
+          },
+          "difference": "Hormuz guards the Gulf; Bab el-Mandeb guards the Red Sea.",
+          "test": "Iran-related tension points to Hormuz; Houthi attacks to Bab el-Mandeb.",
+          "common_error": "Placing the Houthis on the Strait of Hormuz."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of armed group and country: M23, RSF, Houthis, al-Shabaab, Arakan Army; the trap moves M23 to Sudan."
+            },
+            {
+              "angle": "Map question: identify the chokepoint between two named seas, or the countries bordering it."
+            },
+            {
+              "angle": "Map question: regions in news by country: Darfur, Kivu, Donbas, Rakhine, Cabo Delgado, Idlib."
+            },
+            {
+              "angle": "Statement set on UN peacekeeping principles; 'peacekeepers may be deployed without consent of the host State' is the trap for ordinary missions."
+            },
+            {
+              "angle": "Chronological ordering: Syrian uprising (2011), Yemen war (2014–15), Myanmar coup (2021), Ukraine invasion (2022), Sudan war (2023)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
