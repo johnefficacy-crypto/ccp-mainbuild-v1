@@ -1,0 +1,374 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-atoms-and-nuclei",
+  "title": "Atoms and nuclei: models, isotopes, radioactivity, fission and fusion",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "4971ff36-79e1-4248-8865-190607f9b929",
+    "microtopic_name": "Atoms and nuclei"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class IX, chapters 3 and 4",
+    "NCERT Physics, Class XII (Parts I and II), chapters 12 and 13",
+    "Department of Atomic Energy, annual report",
+    "CERN, public pages on the Standard Model and the Higgs boson"
+  ],
+  "one_line": "Atomic number fixes the element and mass number the isotope; alpha, beta and gamma decay change the nucleus differently, and fission splits heavy nuclei while fusion joins light ones.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "neutron",
+      "prompt": "Who discovered the neutron, and when?",
+      "answer": "James Chadwick, 1932.",
+      "section_key": "models"
+    },
+    {
+      "key": "goldfoil",
+      "prompt": "What did Rutherford's gold-foil experiment (1911) establish?",
+      "answer": "A tiny, dense, positively charged nucleus; most of the atom is empty space.",
+      "section_key": "models"
+    },
+    {
+      "key": "isobar",
+      "prompt": "What are isobars?",
+      "answer": "Atoms of different elements with the same mass number, such as argon-40 and calcium-40.",
+      "section_key": "terms"
+    },
+    {
+      "key": "alpha",
+      "prompt": "What is an alpha particle?",
+      "answer": "A helium-4 nucleus: two protons and two neutrons, charge +2; least penetrating, most ionising.",
+      "section_key": "decay"
+    },
+    {
+      "key": "c14",
+      "prompt": "What is the half-life of carbon-14?",
+      "answer": "About 5,730 years; used to date organic remains up to roughly 50,000 years old.",
+      "section_key": "decay"
+    },
+    {
+      "key": "fusion",
+      "prompt": "Which reaction powers the Sun?",
+      "answer": "Fusion of hydrogen nuclei into helium, at about 15 million kelvin in the core.",
+      "section_key": "energy"
+    },
+    {
+      "key": "higgs",
+      "prompt": "When and where was the Higgs boson found?",
+      "answer": "Announced on 4 July 2012 at CERN's Large Hadron Collider, near Geneva.",
+      "section_key": "particles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "models",
+      "title": "Models of the atom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An atom has a nucleus of protons and neutrons (together, nucleons) with electrons around it. The **atomic number (Z)** is the number of protons; the **mass number (A)** is protons plus neutrons. The nucleus is about 10⁻¹⁵ m across, the atom about 10⁻¹⁰ m."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Scientist",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "1808",
+              "John Dalton",
+              "Atomic theory: matter is made of indivisible atoms"
+            ],
+            [
+              "1897",
+              "J. J. Thomson",
+              "Discovered the electron; plum-pudding model"
+            ],
+            [
+              "1911",
+              "Ernest Rutherford",
+              "Gold-foil (alpha-scattering) experiment; nuclear model"
+            ],
+            [
+              "1913",
+              "Niels Bohr",
+              "Electrons in fixed energy levels; explains the hydrogen spectrum"
+            ],
+            [
+              "1919",
+              "Rutherford",
+              "Identified the proton"
+            ],
+            [
+              "1926",
+              "Erwin Schrödinger",
+              "Quantum-mechanical model; orbitals"
+            ],
+            [
+              "1932",
+              "James Chadwick",
+              "Discovered the neutron"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Isotopes, isobars and isotones",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Isotopes",
+              "definition": "Same Z, different A: protium, deuterium and tritium; carbon-12 and carbon-14; uranium-235 and uranium-238. Same chemistry, different nuclear behaviour."
+            },
+            {
+              "term": "Isobars",
+              "definition": "Same A, different Z: argon-40, potassium-40 and calcium-40."
+            },
+            {
+              "term": "Isotones",
+              "definition": "Same number of neutrons: carbon-14 and oxygen-16 (eight each)."
+            },
+            {
+              "term": "Valency",
+              "definition": "Combining capacity, set by electrons in the outermost shell; shells fill as 2, 8, 18, 32 (2n²)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Isotope",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Cobalt-60",
+              "Cancer radiotherapy; food irradiation; sterilising medical goods"
+            ],
+            [
+              "Iodine-131",
+              "Thyroid disorders"
+            ],
+            [
+              "Technetium-99m",
+              "Most widely used medical imaging tracer"
+            ],
+            [
+              "Carbon-14",
+              "Dating organic remains"
+            ],
+            [
+              "Uranium-238 to lead-206",
+              "Dating rocks"
+            ],
+            [
+              "Uranium-235, plutonium-239",
+              "Reactor fuel; weapons"
+            ],
+            [
+              "Phosphorus-32",
+              "Tracer for fertiliser uptake in plants"
+            ],
+            [
+              "Americium-241",
+              "Smoke detectors"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decay",
+      "title": "Radioactivity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Henri Becquerel found radioactivity in **1896**; Marie and Pierre Curie isolated polonium and radium. Decay is spontaneous and unaffected by temperature, pressure or chemical state. The SI unit of activity is the **becquerel** (one decay a second); absorbed dose is in **gray**, biological dose in **sievert**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Radiation",
+            "Nature",
+            "Effect on nucleus",
+            "Stopped by"
+          ],
+          "rows": [
+            [
+              "Alpha",
+              "Helium-4 nucleus, +2",
+              "Z falls by 2, A by 4",
+              "Paper or skin"
+            ],
+            [
+              "Beta (minus)",
+              "Electron from the nucleus",
+              "Z rises by 1, A unchanged",
+              "A few millimetres of aluminium"
+            ],
+            [
+              "Gamma",
+              "Electromagnetic wave, no charge",
+              "Z and A unchanged",
+              "Thick lead or concrete"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Half-life",
+              "text": "Time for half the nuclei to decay: iodine-131 about 8 days; cobalt-60 5.27 years; tritium 12.3 years; carbon-14 5,730 years; uranium-238 4.47 billion years."
+            },
+            {
+              "label": "After n half-lives",
+              "text": "The fraction left is (1/2)ⁿ: one-eighth after three half-lives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "title": "Fission, fusion and binding energy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Fission",
+            "Fusion"
+          ],
+          "rows": [
+            [
+              "Process",
+              "A heavy nucleus splits into two medium ones",
+              "Light nuclei join into a heavier one"
+            ],
+            [
+              "Fuel",
+              "Uranium-235, plutonium-239, uranium-233",
+              "Deuterium and tritium"
+            ],
+            [
+              "Condition",
+              "Slow (thermal) neutron; chain reaction",
+              "Temperatures of millions of kelvin"
+            ],
+            [
+              "Example",
+              "Reactors; atom bomb",
+              "Sun and stars; hydrogen bomb; ITER"
+            ],
+            [
+              "Waste",
+              "Long-lived radioactive waste",
+              "Little long-lived waste"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both release energy because the products are more tightly bound: binding energy per nucleon peaks near **iron-56**. Mass lost reappears as energy by E = mc². In a reactor a **moderator** (heavy water, graphite) slows neutrons, **control rods** (boron, cadmium) absorb them, and a coolant carries the heat away. The Prelims note on nuclear energy technology covers reactors and India's three-stage programme."
+        }
+      ]
+    },
+    {
+      "key": "particles",
+      "title": "Fundamental particles",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Quarks",
+              "text": "Six flavours; protons (two up, one down) and neutrons (one up, two down) are made of them."
+            },
+            {
+              "label": "Leptons",
+              "text": "Electron, muon, tau and three neutrinos. Neutrinos have almost no mass and rarely interact."
+            },
+            {
+              "label": "Bosons",
+              "text": "Force carriers: photon (electromagnetic), gluon (strong), W and Z (weak). The **Higgs boson**, linked to how particles acquire mass, was announced at CERN on **4 July 2012**."
+            },
+            {
+              "label": "Four forces",
+              "text": "Gravity (weakest), weak, electromagnetic, strong (strongest, shortest range)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Isotopes of an element differ in the number of protons. (2) Emission of a beta particle raises the atomic number by one. (3) Gamma emission changes neither atomic number nor mass number. How many are correct?",
+          "steps": [
+            "Statement 1: isotopes have the same protons and different neutrons. Wrong; it describes different elements.",
+            "Statement 2: a neutron turns into a proton and an electron leaves, so Z rises by one and A is unchanged. Correct.",
+            "Statement 3: gamma rays carry energy only. Correct.",
+            "Eliminate 'all three' on statement 1; two statements stand."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nuclear fission",
+            "definition": "A heavy nucleus splits after absorbing a neutron; used in every power reactor today."
+          },
+          "b": {
+            "term": "Nuclear fusion",
+            "definition": "Light nuclei merge at extreme temperature; powers stars; not yet a commercial power source."
+          },
+          "difference": "Fission splits heavy nuclei; fusion joins light ones.",
+          "test": "Uranium or plutonium means fission; deuterium, tritium, the Sun or ITER means fusion.",
+          "common_error": "Calling the hydrogen bomb a fission weapon; it is a fusion weapon triggered by fission."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on decay: 'alpha emission lowers the mass number by four' (true) placed beside 'beta emission lowers the atomic number' (the trap; it raises it)."
+            },
+            {
+              "angle": "Pair-matching of isotope and use: cobalt-60 with radiotherapy, iodine-131 with thyroid, carbon-14 with dating; the usual wrong pair swaps cobalt and iodine."
+            },
+            {
+              "angle": "Assertion-reason: fusion needs very high temperature (A) because nuclei must overcome electrostatic repulsion (R); both true and R explains A."
+            },
+            {
+              "angle": "Chronological ordering: electron (1897), nucleus (1911), Bohr model (1913), neutron (1932); the trap puts the neutron before the Bohr model."
+            },
+            {
+              "angle": "Statement on forces: 'gravity is the strongest fundamental force' is the trap; it is the weakest, the strong force the strongest."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

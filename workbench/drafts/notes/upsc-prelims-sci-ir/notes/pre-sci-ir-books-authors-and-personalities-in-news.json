@@ -1,0 +1,461 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-books-authors-and-personalities-in-news",
+  "title": "Books, authors and personalities in news: standard books, office-holders and recent names",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "2d384e36-6a77-4fb9-b501-4b6ba66448c4",
+    "microtopic_name": "Books, authors and personalities in news"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Publications Division, India Year Book",
+    "Official websites of the United Nations, IMF, World Bank, WTO and WHO (leadership pages)",
+    "Booker Prize Foundation; Nobel Prize outreach",
+    "National Book Trust and Sahitya Akademi catalogues"
+  ],
+  "one_line": "The standing part of this unit is book-author pairs and heads of world bodies: 'Hind Swaraj' is Gandhi's (1909), 'The Discovery of India' Nehru's (1946); Ajay Banga heads the World Bank.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hind",
+      "prompt": "Who wrote 'Hind Swaraj', and when?",
+      "answer": "M. K. Gandhi, in 1909, on a voyage from London to South Africa.",
+      "section_key": "india"
+    },
+    {
+      "key": "disc",
+      "prompt": "Where did Nehru write 'The Discovery of India'?",
+      "answer": "In Ahmadnagar Fort prison, 1942–45; published 1946.",
+      "section_key": "india"
+    },
+    {
+      "key": "annih",
+      "prompt": "Who wrote 'Annihilation of Caste'?",
+      "answer": "B. R. Ambedkar, 1936; an undelivered speech prepared for the Jat-Pat Todak Mandal, Lahore.",
+      "section_key": "india"
+    },
+    {
+      "key": "silent",
+      "prompt": "Which book of 1962 exposed the harm done by pesticides such as DDT?",
+      "answer": "'Silent Spring' by Rachel Carson.",
+      "section_key": "world"
+    },
+    {
+      "key": "limits",
+      "prompt": "Which body published 'The Limits to Growth' in 1972?",
+      "answer": "The Club of Rome.",
+      "section_key": "world"
+    },
+    {
+      "key": "heart",
+      "prompt": "Which book won the International Booker Prize 2025?",
+      "answer": "'Heart Lamp' by Banu Mushtaq, translated from Kannada by Deepa Bhasthi.",
+      "section_key": "recent"
+    },
+    {
+      "key": "pope",
+      "prompt": "Who was elected Pope in May 2025?",
+      "answer": "Robert Prevost, as Leo XIV, on 8 May 2025; the first pope born in the United States.",
+      "section_key": "people"
+    }
+  ],
+  "sections": [
+    {
+      "key": "india",
+      "title": "Indian books and authors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Book",
+            "Author",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Arthashastra",
+              "Kautilya",
+              "Statecraft"
+            ],
+            [
+              "Anandamath",
+              "Bankim Chandra Chattopadhyay",
+              "1882; contains 'Vande Mataram'"
+            ],
+            [
+              "Poverty and Un-British Rule in India",
+              "Dadabhai Naoroji",
+              "1901; drain theory"
+            ],
+            [
+              "Hind Swaraj; My Experiments with Truth",
+              "M. K. Gandhi",
+              "1909; autobiography, 1927–29"
+            ],
+            [
+              "Gitanjali",
+              "Rabindranath Tagore",
+              "Nobel 1913"
+            ],
+            [
+              "Gita Rahasya",
+              "Bal Gangadhar Tilak",
+              "Written in Mandalay jail"
+            ],
+            [
+              "Unhappy India",
+              "Lala Lajpat Rai",
+              "1928"
+            ],
+            [
+              "The Indian Struggle",
+              "Subhas Chandra Bose",
+              "—"
+            ],
+            [
+              "Annihilation of Caste; The Problem of the Rupee",
+              "B. R. Ambedkar",
+              "1936; 1923"
+            ],
+            [
+              "Glimpses of World History; The Discovery of India",
+              "Jawaharlal Nehru",
+              "1934; 1946"
+            ],
+            [
+              "India Wins Freedom",
+              "Abul Kalam Azad",
+              "1959"
+            ],
+            [
+              "Wings of Fire; India 2020",
+              "A. P. J. Abdul Kalam",
+              "1999; 1998"
+            ],
+            [
+              "The Argumentative Indian; Development as Freedom",
+              "Amartya Sen",
+              "2005; 1999"
+            ],
+            [
+              "The India Way; Why Bharat Matters",
+              "S. Jaishankar",
+              "2020; 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World books",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Book",
+            "Author",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "The Wealth of Nations",
+              "Adam Smith",
+              "1776; free markets"
+            ],
+            [
+              "Das Kapital",
+              "Karl Marx",
+              "1867"
+            ],
+            [
+              "The General Theory of Employment, Interest and Money",
+              "J. M. Keynes",
+              "1936"
+            ],
+            [
+              "Silent Spring",
+              "Rachel Carson",
+              "1962; environment"
+            ],
+            [
+              "The Limits to Growth",
+              "Club of Rome (Meadows and others)",
+              "1972"
+            ],
+            [
+              "Small Is Beautiful",
+              "E. F. Schumacher",
+              "1973"
+            ],
+            [
+              "Our Common Future",
+              "Brundtland Commission",
+              "1987; sustainable development"
+            ],
+            [
+              "The End of History and the Last Man",
+              "Francis Fukuyama",
+              "1992"
+            ],
+            [
+              "The Clash of Civilizations",
+              "Samuel Huntington",
+              "1996"
+            ],
+            [
+              "Capital in the Twenty-First Century",
+              "Thomas Piketty",
+              "2013; inequality"
+            ],
+            [
+              "Poor Economics",
+              "Abhijit Banerjee and Esther Duflo",
+              "2011"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "people",
+      "title": "Heads of world bodies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Office-holders are the most frequently asked 'personality' item and the most perishable. Check every entry."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-imf",
+              "claim": "World Bank President; IMF Managing Director",
+              "value": "Ajay Banga (since June 2023); Kristalina Georgieva (second term from October 2024)",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank; International Monetary Fund"
+            },
+            {
+              "key": "wto-who",
+              "claim": "WTO Director-General; WHO Director-General",
+              "value": "Ngozi Okonjo-Iweala (second term from September 2025); Tedros Adhanom Ghebreyesus (term to August 2027)",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Trade Organization; World Health Organization"
+            },
+            {
+              "key": "unesco-iaea",
+              "claim": "UNESCO Director-General; IAEA Director General",
+              "value": "Khaled El-Enany of Egypt (from November 2025); Rafael Grossi of Argentina",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNESCO; International Atomic Energy Agency"
+            },
+            {
+              "key": "ioc-icc",
+              "claim": "IOC President; ICC Chair",
+              "value": "Kirsty Coventry of Zimbabwe (from June 2025; first woman and first African); Jay Shah (from December 2024)",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Olympic Committee; International Cricket Council"
+            },
+            {
+              "key": "nato-cw",
+              "claim": "NATO Secretary General; Commonwealth Secretary-General",
+              "value": "Mark Rutte (from October 2024); Shirley Botchwey of Ghana (from April 2025)",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NATO; Commonwealth Secretariat"
+            },
+            {
+              "key": "banks",
+              "claim": "Presidents of the ADB, AIIB and NDB",
+              "value": "Masato Kanda (from February 2025); Zou Jiayi (from January 2026); Dilma Rousseff",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Asian Development Bank; AIIB; New Development Bank"
+            },
+            {
+              "key": "fatf",
+              "claim": "FATF President (as reported)",
+              "value": "Giles Thomson of the United Kingdom, from 1 July 2026, after Elisa de Anda Madrazo of Mexico",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Financial Action Task Force"
+            },
+            {
+              "key": "un-sg-next",
+              "claim": "Next UN Secretary-General",
+              "value": "Not appointed as of early December 2026; António Guterres's term ends 31 December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "United Nations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recent",
+      "title": "Recent books and prizes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Prize",
+            "Winner"
+          ],
+          "rows": [
+            [
+              "2022",
+              "International Booker",
+              "Geetanjali Shree, 'Tomb of Sand' (Hindi 'Ret Samadhi'), translated by Daisy Rockwell"
+            ],
+            [
+              "2024",
+              "Booker",
+              "Samantha Harvey, 'Orbital'"
+            ],
+            [
+              "2024",
+              "Nobel, Literature",
+              "Han Kang (South Korea)"
+            ],
+            [
+              "2025",
+              "International Booker",
+              "Banu Mushtaq, 'Heart Lamp': first Kannada work and first short-story collection to win"
+            ],
+            [
+              "2025",
+              "Booker",
+              "David Szalay, 'Flesh'"
+            ],
+            [
+              "2025",
+              "Nobel, Literature",
+              "László Krasznahorkai (Hungary)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "booker-26",
+              "claim": "Booker Prize 2026 (as reported)",
+              "value": "M. John Harrison, 'The End of Everything'",
+              "as_of": "2026-11-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Booker Prize Foundation"
+            },
+            {
+              "key": "ibooker-26",
+              "claim": "International Booker Prize 2026 (as reported)",
+              "value": "'Taiwan Travelogue' by Yang Shuang-zi, translated by Lin King",
+              "as_of": "2026-05-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Booker Prize Foundation"
+            },
+            {
+              "key": "sahitya-25",
+              "claim": "Sahitya Akademi Awards 2025 (announced March 2026, as reported)",
+              "value": "Hindi: Mamta Kalia; English: Navtej Sarna, 'Crimson Spring'",
+              "as_of": "2026-03-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Sahitya Akademi"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Other names of 2025: Pope Francis died on 21 April 2025; the Dalai Lama, turning 90 in July 2025, said the institution would continue and that the Gaden Phodrang Trust alone would recognise his successor, which China disputes."
+            },
+            {
+              "text": "The Prelims note on awards and honours lists the prizes themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of book and author: (1) Unhappy India: Lala Lajpat Rai. (2) India Wins Freedom: Jawaharlal Nehru. (3) Silent Spring: Rachel Carson. (4) Poverty and Un-British Rule in India: R. C. Dutt. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: correct; a reply to Katherine Mayo's 'Mother India'.",
+            "Pair 2: Abul Kalam Azad wrote it. Wrong.",
+            "Pair 3: correct.",
+            "Pair 4: Dadabhai Naoroji wrote it; R. C. Dutt wrote 'The Economic History of India'. Wrong.",
+            "Both wrong pairs use an author from the same period, the standard design."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "The Discovery of India",
+            "definition": "Nehru, 1946; a history and interpretation of India, written in Ahmadnagar Fort."
+          },
+          "b": {
+            "term": "Glimpses of World History",
+            "definition": "Nehru, 1934; letters to his daughter Indira on world history, written from prison."
+          },
+          "difference": "One is on India; the other on the world, in letter form.",
+          "test": "'Letters from a Father to His Daughter' (1929) is a third, shorter work.",
+          "common_error": "Attributing 'India Wins Freedom' to Nehru."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of book and author, four pairs; an author of the same era is substituted."
+            },
+            {
+              "angle": "Pair-matching of organisation and head; the heads of the IMF and World Bank are swapped."
+            },
+            {
+              "angle": "Statement on a prize-winning book: language of the original, translator and prize (Booker against International Booker)."
+            },
+            {
+              "angle": "Pair-matching of report or book and idea: 'Our Common Future'-sustainable development, 'The Limits to Growth'-resource limits, 'Small Is Beautiful'-appropriate technology."
+            },
+            {
+              "angle": "Statement on firsts: first woman or first African to head a body (IOC, WTO), with the organisation changed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

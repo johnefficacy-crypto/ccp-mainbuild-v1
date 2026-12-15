@@ -1,0 +1,447 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-country-situations-in-news",
+  "title": "Country situations in news: where the places are, who borders them and what changed",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "93bda482-3640-4157-bbc5-0abf576df936",
+    "microtopic_name": "Country situations in news"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Survey of India and United Nations Geospatial maps",
+    "Ministry of External Affairs, annual report, briefs and press releases",
+    "United Nations Security Council reports on the situations named",
+    "NCERT, Contemporary World Politics, Class XII"
+  ],
+  "one_line": "Questions on countries in the news are mostly map questions: which countries border the place, which sea or river it lies on, and which resource or route makes it matter.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ukr-n",
+      "prompt": "Which countries border Ukraine?",
+      "answer": "Russia, Belarus, Poland, Slovakia, Hungary, Romania and Moldova.",
+      "section_key": "europe"
+    },
+    {
+      "key": "isr-n",
+      "prompt": "Which countries border Israel?",
+      "answer": "Lebanon, Syria, Jordan and Egypt.",
+      "section_key": "west"
+    },
+    {
+      "key": "afg-n",
+      "prompt": "Which countries border Afghanistan?",
+      "answer": "Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan and China (through the Wakhan corridor).",
+      "section_key": "asia"
+    },
+    {
+      "key": "khartoum",
+      "prompt": "Where is Khartoum?",
+      "answer": "At the confluence of the Blue Nile and the White Nile, in Sudan.",
+      "section_key": "africa"
+    },
+    {
+      "key": "caspian",
+      "prompt": "Which five countries border the Caspian Sea?",
+      "answer": "Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan.",
+      "section_key": "europe"
+    },
+    {
+      "key": "orinoco",
+      "prompt": "Which country has the world's largest proven oil reserves?",
+      "answer": "Venezuela, chiefly in the Orinoco Belt.",
+      "section_key": "americas"
+    },
+    {
+      "key": "goma",
+      "prompt": "On which lake is Goma?",
+      "answer": "Lake Kivu, on the border of DR Congo and Rwanda.",
+      "section_key": "africa"
+    }
+  ],
+  "sections": [
+    {
+      "key": "west",
+      "title": "West Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Neighbours or location",
+            "Why it is in news"
+          ],
+          "rows": [
+            [
+              "Gaza Strip",
+              "Mediterranean coast; borders Israel and Egypt (Rafah)",
+              "War since October 2023; ceasefire of October 2025"
+            ],
+            [
+              "West Bank",
+              "Between Israel and Jordan; Jordan river and Dead Sea",
+              "Settlements; Palestinian Authority at Ramallah"
+            ],
+            [
+              "Lebanon",
+              "Israel to the south, Syria to the east and north",
+              "Litani river; UNIFIL"
+            ],
+            [
+              "Syria",
+              "Türkiye, Iraq, Jordan, Israel, Lebanon",
+              "Transition since December 2024; Euphrates; Golan"
+            ],
+            [
+              "Yemen",
+              "Saudi Arabia, Oman; Red Sea and Gulf of Aden",
+              "Houthis; Socotra island; Hodeidah port"
+            ],
+            [
+              "Iran",
+              "Persian Gulf and Caspian; seven land neighbours including Pakistan, Afghanistan, Iraq, Türkiye",
+              "Nuclear sites at Natanz, Fordow, Isfahan; Strait of Hormuz; Chabahar"
+            ],
+            [
+              "Red Sea littoral",
+              "Egypt, Sudan, Eritrea, Djibouti; Saudi Arabia, Yemen",
+              "Shipping diverted round the Cape of Good Hope"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Neighbours or location",
+            "Why it is in news"
+          ],
+          "rows": [
+            [
+              "Sudan",
+              "Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia, Eritrea; Red Sea",
+              "Civil war; Darfur in the west; Port Sudan"
+            ],
+            [
+              "South Sudan",
+              "Landlocked; White Nile; capital Juba",
+              "World's newest State (2011)"
+            ],
+            [
+              "DR Congo (east)",
+              "Rwanda, Uganda, Burundi; Lakes Kivu and Tanganyika",
+              "M23; cobalt and coltan"
+            ],
+            [
+              "Ethiopia",
+              "Landlocked since Eritrea's independence (1993)",
+              "Grand Ethiopian Renaissance Dam on the Blue Nile, inaugurated 2025; seeks sea access"
+            ],
+            [
+              "Somaliland",
+              "Northern Somalia; Gulf of Aden; Berbera port",
+              "Recognition question"
+            ],
+            [
+              "Mali, Burkina Faso, Niger",
+              "Landlocked Sahel",
+              "Military governments; uranium in Niger, gold in Mali and Burkina Faso"
+            ],
+            [
+              "Horn of Africa",
+              "Somalia, Ethiopia, Eritrea, Djibouti",
+              "Djibouti hosts several foreign bases"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "title": "Europe, the Caucasus and the Arctic",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Neighbours or location",
+            "Why it is in news"
+          ],
+          "rows": [
+            [
+              "Ukraine",
+              "Seven neighbours; Black Sea and Sea of Azov; Dnipro river",
+              "War; Donbas; Crimea; grain exports"
+            ],
+            [
+              "Black Sea littoral",
+              "Türkiye, Bulgaria, Romania, Ukraine, Russia, Georgia",
+              "Grain corridor; Montreux Convention"
+            ],
+            [
+              "Armenia and Azerbaijan",
+              "South Caucasus; Nakhchivan is Azerbaijan's exclave",
+              "Peace process; transit route through Syunik"
+            ],
+            [
+              "Moldova",
+              "Between Romania and Ukraine",
+              "Transnistria; EU candidate"
+            ],
+            [
+              "Greenland",
+              "World's largest island; Arctic and North Atlantic; capital Nuuk",
+              "Autonomous territory of Denmark; rare earths; Pituffik base"
+            ],
+            [
+              "Baltic Sea",
+              "Sweden and Finland joined NATO in 2024 and 2023",
+              "Undersea cable incidents"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "South and East Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Neighbours or location",
+            "Why it is in news"
+          ],
+          "rows": [
+            [
+              "Afghanistan",
+              "Six neighbours; landlocked",
+              "Taliban rule; Wakhan corridor; Durand Line"
+            ],
+            [
+              "Myanmar",
+              "India, Bangladesh, China, Laos, Thailand",
+              "Civil war; Rakhine; Sittwe; capital Naypyidaw"
+            ],
+            [
+              "Bangladesh",
+              "India on three sides; Myanmar to the south-east",
+              "New government in 2026; Teesta and Ganga waters"
+            ],
+            [
+              "Nepal; Bhutan",
+              "Landlocked, between India and China",
+              "Change of government; Gelephu project"
+            ],
+            [
+              "Sri Lanka; Maldives",
+              "Indian Ocean; Palk Strait; Eight Degree Channel",
+              "Debt recovery; ports at Hambantota and Colombo"
+            ],
+            [
+              "Taiwan",
+              "Taiwan Strait; Luzon Strait to the south",
+              "Cross-strait tension; semiconductors"
+            ],
+            [
+              "Thailand and Cambodia",
+              "Dangrek mountains",
+              "Border clashes"
+            ],
+            [
+              "Korean peninsula",
+              "Divided near the 38th parallel",
+              "Missile tests"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "americas",
+      "title": "The Americas and the Pacific",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Place",
+            "Neighbours or location",
+            "Why it is in news"
+          ],
+          "rows": [
+            [
+              "Venezuela",
+              "Colombia, Brazil, Guyana; Caribbean coast; Lake Maracaibo",
+              "Change of government in January 2026; Essequibo claim"
+            ],
+            [
+              "Guyana",
+              "Venezuela, Brazil, Suriname",
+              "Offshore oil boom; only English-speaking State of South America"
+            ],
+            [
+              "Haiti",
+              "Shares Hispaniola with the Dominican Republic",
+              "Gang violence"
+            ],
+            [
+              "Panama Canal",
+              "Links the Atlantic and Pacific; opened 1914; handed to Panama in 1999",
+              "Drought limits; ownership rhetoric"
+            ],
+            [
+              "New Caledonia",
+              "French territory in the South Pacific",
+              "Nickel; independence question"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Prelims notes on conflict zones and on political instability carry the parties and dates; this note is the map layer."
+        }
+      ]
+    },
+    {
+      "key": "y2026",
+      "title": "Developments of 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each item is from 2026 press reports and must be re-checked."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "c-ven",
+              "claim": "Venezuela",
+              "value": "Nicolás Maduro removed by a US operation on 3 January 2026; interim president Delcy Rodríguez",
+              "as_of": "2026-01-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "c-iran",
+              "claim": "Iran and the Strait of Hormuz",
+              "value": "Strikes on Iran from 28 February 2026; ceasefire in April; shipping through Hormuz disrupted",
+              "as_of": "2026-12-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "c-syria",
+              "claim": "Syria",
+              "value": "Transitional parliament met for the first time on 12 July 2026",
+              "as_of": "2026-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "c-bd",
+              "claim": "Bangladesh",
+              "value": "Elected government took office in February 2026; Ganga Water Treaty term ended 12 December 2026",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "c-mm",
+              "claim": "Myanmar",
+              "value": "Min Aung Hlaing became President on 3 April 2026 after military-run elections",
+              "as_of": "2026-04-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "c-greenland",
+              "claim": "Greenland",
+              "value": "A US-Denmark 'framework' announced in January 2026; no signed agreement reported",
+              "as_of": "2026-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following countries share a land border with Ukraine? (1) Belarus (2) Bulgaria (3) Moldova (4) Slovakia (5) Georgia.",
+          "steps": [
+            "Belarus: to the north. Yes.",
+            "Bulgaria: on the Black Sea but separated from Ukraine by Romania. No.",
+            "Moldova: to the south-west. Yes.",
+            "Slovakia: a short western border. Yes.",
+            "Georgia: across the Black Sea. No.",
+            "Black Sea neighbours without a land border are the usual plants."
+          ],
+          "answer": "1, 3 and 4 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sudan",
+            "definition": "Capital Khartoum; Red Sea coast; war between the army and the Rapid Support Forces."
+          },
+          "b": {
+            "term": "South Sudan",
+            "definition": "Capital Juba; landlocked; independent since 9 July 2011."
+          },
+          "difference": "Sudan has a coast; South Sudan is landlocked.",
+          "test": "Darfur and Port Sudan are in Sudan; Abyei lies on the disputed border.",
+          "common_error": "Placing Darfur in South Sudan."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Map question: 'which of the following border X?' for Ukraine, Israel, Afghanistan, Syria or Sudan, with a near neighbour planted."
+            },
+            {
+              "angle": "Map question: littoral States of the Black Sea, Caspian Sea or Red Sea; the trap adds Armenia to the Caspian or Jordan to the Mediterranean."
+            },
+            {
+              "angle": "Pair-matching of place in news and country: Goma-DR Congo, Rafah-Gaza/Egypt, Hodeidah-Yemen, Sittwe-Myanmar, Berbera-Somaliland."
+            },
+            {
+              "angle": "Statement set: 'Ethiopia has a Red Sea coast' or 'South Sudan borders the Red Sea' are the traps; both are landlocked."
+            },
+            {
+              "angle": "Pair-matching of country and resource: DR Congo-cobalt, Niger-uranium, Venezuela-oil, New Caledonia-nickel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

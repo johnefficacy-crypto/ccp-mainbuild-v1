@@ -1,0 +1,414 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-states-of-matter-and-material-properties",
+  "title": "States of matter and material properties: changes of state, gas laws, mixtures and alloys",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "47dcedf5-5a6e-4d5c-9611-8faedbae02eb",
+    "microtopic_name": "States of matter and material properties"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class IX, chapters 1 and 2",
+    "NCERT Chemistry, Class XI, chapters on states of matter",
+    "NCERT Chemistry, Class XII, chapters on solutions and the solid state",
+    "NCERT Physics, Class XI (Parts I and II), chapters on mechanical and thermal properties of matter"
+  ],
+  "one_line": "Matter exists as solid, liquid, gas, plasma and Bose–Einstein condensate; changes of state involve latent heat at constant temperature, and mixtures divide into solutions, colloids and suspensions by particle size.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "plasma",
+      "prompt": "What is plasma?",
+      "answer": "An ionised gas of free electrons and ions; the commonest state of visible matter in the universe (stars, lightning, neon signs).",
+      "section_key": "states"
+    },
+    {
+      "key": "bec",
+      "prompt": "What is a Bose–Einstein condensate?",
+      "answer": "A state formed when a gas of bosons is cooled close to absolute zero; predicted in 1924–25, first made in 1995.",
+      "section_key": "states"
+    },
+    {
+      "key": "sublime",
+      "prompt": "Name three substances that sublime.",
+      "answer": "Camphor, naphthalene, dry ice (solid carbon dioxide), iodine and ammonium chloride.",
+      "section_key": "changes"
+    },
+    {
+      "key": "evap",
+      "prompt": "Why does evaporation cool?",
+      "answer": "The fastest molecules leave the surface, taking latent heat from the liquid and its surroundings.",
+      "section_key": "changes"
+    },
+    {
+      "key": "boyle",
+      "prompt": "State Boyle's law.",
+      "answer": "At constant temperature, the pressure of a fixed mass of gas is inversely proportional to its volume.",
+      "section_key": "gas"
+    },
+    {
+      "key": "colloid",
+      "prompt": "Give three examples of colloids.",
+      "answer": "Milk, fog, smoke, blood, butter and jelly; particles of 1–1,000 nm scatter light (Tyndall effect).",
+      "section_key": "mixtures"
+    },
+    {
+      "key": "alloy",
+      "prompt": "What are brass and bronze made of?",
+      "answer": "Brass: copper and zinc. Bronze: copper and tin.",
+      "section_key": "materials"
+    }
+  ],
+  "sections": [
+    {
+      "key": "states",
+      "title": "Five states of matter",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "State",
+            "Shape and volume",
+            "Particles"
+          ],
+          "rows": [
+            [
+              "Solid",
+              "Fixed shape and volume",
+              "Closely packed; vibrate about fixed positions; incompressible"
+            ],
+            [
+              "Liquid",
+              "Fixed volume, no fixed shape",
+              "Close but free to slide; flows"
+            ],
+            [
+              "Gas",
+              "Neither fixed",
+              "Far apart, fast, highly compressible; diffuses quickly"
+            ],
+            [
+              "Plasma",
+              "Neither fixed",
+              "Ionised gas; conducts electricity; stars, lightning, fluorescent tubes"
+            ],
+            [
+              "Bose–Einstein condensate",
+              "—",
+              "Atoms cooled near absolute zero occupy one quantum state"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Bose–Einstein condensate rests on the statistics worked out by **Satyendra Nath Bose** (1924) and extended by Einstein; Eric Cornell, Carl Wieman and Wolfgang Ketterle made it in 1995 and received the 2001 Physics Nobel. Solids are **crystalline** (sharp melting point: salt, diamond, quartz) or **amorphous** (soften over a range: glass, rubber, plastics). Glass is often called a supercooled liquid."
+        }
+      ]
+    },
+    {
+      "key": "changes",
+      "title": "Changes of state",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Name",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Solid to liquid",
+              "Melting (fusion)",
+              "Ice at 0 °C"
+            ],
+            [
+              "Liquid to gas",
+              "Vaporisation (boiling or evaporation)",
+              "Water at 100 °C at one atmosphere"
+            ],
+            [
+              "Gas to liquid",
+              "Condensation",
+              "Dew; clouds"
+            ],
+            [
+              "Liquid to solid",
+              "Freezing",
+              "—"
+            ],
+            [
+              "Solid to gas directly",
+              "Sublimation",
+              "Camphor, naphthalene, dry ice"
+            ],
+            [
+              "Gas to solid directly",
+              "Deposition",
+              "Frost"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Latent heat",
+              "text": "Temperature stays constant during a change of state. Fusion of ice: 334 kJ/kg; vaporisation of water: 2,260 kJ/kg."
+            },
+            {
+              "label": "Boiling against evaporation",
+              "text": "Boiling is a bulk process at a fixed temperature; evaporation happens at the surface at any temperature and causes cooling (earthen pots, sweating, desert coolers)."
+            },
+            {
+              "label": "Evaporation is faster with",
+              "text": "Larger surface, higher temperature, wind and lower humidity."
+            },
+            {
+              "label": "Pressure effects",
+              "text": "Higher pressure raises the boiling point (pressure cooker) and lowers the melting point of ice (regelation). Impurities lower the freezing point: salt is spread on icy roads."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gas",
+      "title": "Gas laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Relation",
+            "Held constant"
+          ],
+          "rows": [
+            [
+              "Boyle's",
+              "Pressure × volume is constant",
+              "Temperature"
+            ],
+            [
+              "Charles's",
+              "Volume is proportional to absolute temperature",
+              "Pressure"
+            ],
+            [
+              "Gay-Lussac's",
+              "Pressure is proportional to absolute temperature",
+              "Volume"
+            ],
+            [
+              "Avogadro's",
+              "Equal volumes hold equal numbers of molecules",
+              "Temperature and pressure"
+            ],
+            [
+              "Graham's",
+              "Rate of diffusion is inversely proportional to the square root of molar mass",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Ideal gas equation: PV = nRT. Avogadro's number is **6.022 × 10²³** particles per mole."
+            },
+            {
+              "text": "Gases are liquefied by cooling below the **critical temperature** and compressing: LPG (butane and propane) and CNG (methane, compressed but not liquefied) are everyday cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mixtures",
+      "title": "Solutions, colloids and suspensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Particle size",
+            "Tyndall effect",
+            "Settles?",
+            "Example"
+          ],
+          "rows": [
+            [
+              "True solution",
+              "Below 1 nm",
+              "No",
+              "No",
+              "Salt or sugar in water; air; alloys"
+            ],
+            [
+              "Colloid",
+              "1–1,000 nm",
+              "Yes",
+              "No",
+              "Milk, blood, fog, smoke, gel"
+            ],
+            [
+              "Suspension",
+              "Above 1,000 nm",
+              "May scatter",
+              "Yes",
+              "Muddy water; chalk in water"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Colloid types",
+              "text": "Aerosol (fog, smoke), emulsion (milk, butter), foam (shaving cream), gel (jelly, cheese), sol (paint, blood)."
+            },
+            {
+              "label": "Separation",
+              "text": "Distillation (different boiling points), fractional distillation (crude oil, liquid air), chromatography (dyes), centrifugation (cream from milk), sublimation, crystallisation."
+            },
+            {
+              "label": "Osmosis",
+              "text": "Solvent moves across a semi-permeable membrane towards the more concentrated side; **reverse osmosis** pushes it the other way under pressure to purify water."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "materials",
+      "title": "Material properties and alloys",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Elasticity",
+              "text": "Return to shape after stress; by definition steel is more elastic than rubber."
+            },
+            {
+              "label": "Malleable and ductile",
+              "text": "Gold and silver are the most malleable and ductile metals."
+            },
+            {
+              "label": "Viscosity",
+              "text": "Internal friction of a fluid; honey is more viscous than water; in liquids it falls on heating."
+            },
+            {
+              "label": "Allotropes of carbon",
+              "text": "Diamond (hardest natural substance, insulator), graphite (soft, conducts), fullerene, graphene, carbon nanotubes."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Alloy",
+            "Composition",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Brass",
+              "Copper + zinc",
+              "Utensils, fittings"
+            ],
+            [
+              "Bronze",
+              "Copper + tin",
+              "Statues, medals"
+            ],
+            [
+              "Stainless steel",
+              "Iron + chromium + nickel",
+              "Cutlery, surgical tools"
+            ],
+            [
+              "Solder",
+              "Lead + tin",
+              "Joining wires"
+            ],
+            [
+              "German silver",
+              "Copper + zinc + nickel; no silver",
+              "Utensils"
+            ],
+            [
+              "Amalgam",
+              "Mercury + another metal",
+              "Dental fillings"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Milk and fog are colloids. (2) A true solution shows the Tyndall effect. (3) Evaporation occurs only at the boiling point. How many are correct?",
+          "steps": [
+            "Statement 1: milk is an emulsion, fog an aerosol; both colloids. Correct.",
+            "Statement 2: particles below 1 nm are too small to scatter light. Wrong.",
+            "Statement 3: evaporation occurs at any temperature, from the surface. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Evaporation",
+            "definition": "Surface process at any temperature below boiling; slow; cools the liquid."
+          },
+          "b": {
+            "term": "Boiling",
+            "definition": "Bulk process at a fixed temperature for a given pressure; bubbles form throughout."
+          },
+          "difference": "Evaporation is a surface process; boiling occurs throughout.",
+          "test": "Cooling of water in an earthen pot is evaporation; bubbles in a kettle are boiling.",
+          "common_error": "Saying water must reach 100 °C before any of it turns to vapour."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on colloids and solutions; the trap attributes the Tyndall effect to a true solution."
+            },
+            {
+              "angle": "Pair-matching of alloy and constituents: brass, bronze, solder, German silver; the trap lists silver in German silver."
+            },
+            {
+              "angle": "Assertion-reason: food cooks faster in a pressure cooker (A) because higher pressure raises the boiling point (R); both true, R explains A."
+            },
+            {
+              "angle": "Pair-matching of substance and property: camphor with sublimation, dry ice with solid carbon dioxide, plasma with ionised gas."
+            },
+            {
+              "angle": "Statement on the fifth state: Bose–Einstein condensate links to S. N. Bose and near-absolute-zero temperatures; the trap calls it the hottest state."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

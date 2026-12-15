@@ -1,0 +1,452 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-armed-forces-structure-and-ranks",
+  "title": "Armed forces structure and ranks: higher defence organisation, commands and equivalent ranks",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "fca7b5dd-2ae8-4169-99e6-12d6961699b1",
+    "microtopic_name": "Armed forces structure and ranks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Article 53(2) and Union List entries 1 and 2",
+    "Ministry of Defence, annual report",
+    "Inter-Services Organisations (Command, Control and Discipline) Act, 2023",
+    "Army Act, 1950; Air Force Act, 1950; Navy Act, 1957"
+  ],
+  "one_line": "The President is Supreme Commander under Article 53(2); the Chief of Defence Staff heads the Department of Military Affairs; the Army and Air Force have seven commands each, the Navy three.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "supreme",
+      "prompt": "Who is the Supreme Commander of the defence forces?",
+      "answer": "The President of India, under Article 53(2); the exercise of command is regulated by law.",
+      "section_key": "higher"
+    },
+    {
+      "key": "cds",
+      "prompt": "When was the post of Chief of Defence Staff created, and who was the first?",
+      "answer": "Approved 24 December 2019; General Bipin Rawat took office on 1 January 2020.",
+      "section_key": "higher"
+    },
+    {
+      "key": "dma",
+      "prompt": "Which department does the CDS head?",
+      "answer": "The Department of Military Affairs in the Ministry of Defence, as its Secretary.",
+      "section_key": "higher"
+    },
+    {
+      "key": "fm",
+      "prompt": "Who have held the rank of Field Marshal?",
+      "answer": "Sam Manekshaw (1973) and K. M. Cariappa (1986).",
+      "section_key": "ranks"
+    },
+    {
+      "key": "maf",
+      "prompt": "Who is the only Marshal of the Indian Air Force?",
+      "answer": "Arjan Singh, promoted in 2002.",
+      "section_key": "ranks"
+    },
+    {
+      "key": "anc",
+      "prompt": "Which is India's first tri-service theatre command?",
+      "answer": "The Andaman and Nicobar Command, set up in 2001.",
+      "section_key": "commands"
+    },
+    {
+      "key": "navyday",
+      "prompt": "Why is Navy Day on 4 December?",
+      "answer": "It marks Operation Trident, the 1971 missile-boat attack on Karachi harbour.",
+      "section_key": "days"
+    }
+  ],
+  "sections": [
+    {
+      "key": "higher",
+      "title": "Higher defence organisation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Defence is a Union subject. Political control runs from the Cabinet Committee on Security through the Defence Minister. The Ministry of Defence has five departments: **Defence**, **Military Affairs**, **Defence Production**, **Defence Research and Development**, and **Ex-Servicemen Welfare**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chief of Defence Staff",
+              "text": "A four-star officer; Permanent Chairman of the Chiefs of Staff Committee; principal military adviser to the Defence Minister on tri-service matters; holds no operational command over the three chiefs."
+            },
+            {
+              "label": "Integrated Defence Staff",
+              "text": "Formed in 2001 after the Kargil Review Committee and the Group of Ministers report."
+            },
+            {
+              "label": "Nuclear Command Authority",
+              "text": "A Political Council chaired by the Prime Minister, which alone can authorise use, and an Executive Council chaired by the National Security Adviser; the Strategic Forces Command (2003) manages the arsenal."
+            },
+            {
+              "label": "Inter-Services Organisations Act, 2023",
+              "text": "Lets the head of a joint organisation exercise discipline over personnel of all three services."
+            },
+            {
+              "label": "Coast Guard",
+              "text": "An armed force under the Ministry of Defence, set up by the Coast Guard Act, 1978; not part of the Navy."
+            },
+            {
+              "label": "Agnipath",
+              "text": "Since June 2022, recruitment below officer rank is for four years (age 17½–21); up to 25% of each batch may be retained."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "commands",
+      "title": "Commands",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Command",
+            "Headquarters"
+          ],
+          "rows": [
+            [
+              "Army",
+              "Northern",
+              "Udhampur"
+            ],
+            [
+              "Army",
+              "Western",
+              "Chandimandir"
+            ],
+            [
+              "Army",
+              "South Western",
+              "Jaipur"
+            ],
+            [
+              "Army",
+              "Southern",
+              "Pune"
+            ],
+            [
+              "Army",
+              "Central",
+              "Lucknow"
+            ],
+            [
+              "Army",
+              "Eastern",
+              "Kolkata"
+            ],
+            [
+              "Army",
+              "Training (ARTRAC)",
+              "Shimla"
+            ],
+            [
+              "Navy",
+              "Western; Eastern; Southern (training)",
+              "Mumbai; Visakhapatnam; Kochi"
+            ],
+            [
+              "Air Force",
+              "Western; Eastern; Central",
+              "New Delhi; Shillong; Prayagraj"
+            ],
+            [
+              "Air Force",
+              "Southern; South Western",
+              "Thiruvananthapuram; Gandhinagar"
+            ],
+            [
+              "Air Force",
+              "Training; Maintenance",
+              "Bengaluru; Nagpur"
+            ],
+            [
+              "Tri-service",
+              "Andaman and Nicobar Command",
+              "Sri Vijaya Puram (Port Blair)"
+            ],
+            [
+              "Tri-service",
+              "Strategic Forces Command",
+              "New Delhi"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "theatre",
+              "claim": "Integrated theatre commands",
+              "value": "None created yet; proposal awaiting approval of the Cabinet Committee on Security",
+              "as_of": "2026-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ranks",
+      "title": "Equivalent commissioned ranks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Army",
+            "Navy",
+            "Air Force"
+          ],
+          "rows": [
+            [
+              "Field Marshal",
+              "Admiral of the Fleet",
+              "Marshal of the Air Force"
+            ],
+            [
+              "General",
+              "Admiral",
+              "Air Chief Marshal"
+            ],
+            [
+              "Lieutenant General",
+              "Vice Admiral",
+              "Air Marshal"
+            ],
+            [
+              "Major General",
+              "Rear Admiral",
+              "Air Vice Marshal"
+            ],
+            [
+              "Brigadier",
+              "Commodore",
+              "Air Commodore"
+            ],
+            [
+              "Colonel",
+              "Captain",
+              "Group Captain"
+            ],
+            [
+              "Lieutenant Colonel",
+              "Commander",
+              "Wing Commander"
+            ],
+            [
+              "Major",
+              "Lieutenant Commander",
+              "Squadron Leader"
+            ],
+            [
+              "Captain",
+              "Lieutenant",
+              "Flight Lieutenant"
+            ],
+            [
+              "Lieutenant",
+              "Sub Lieutenant",
+              "Flying Officer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The five-star ranks are honorary and held for life; no naval officer has been made Admiral of the Fleet. A Navy Captain equals an Army Colonel, not an Army Captain. Formation sizes in the Army rise from section and platoon to company, battalion, brigade, division, corps and command."
+        }
+      ]
+    },
+    {
+      "key": "days",
+      "title": "Days and institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Day",
+            "Date",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "Army Day",
+              "15 January",
+              "K. M. Cariappa became the first Indian Commander-in-Chief, 1949"
+            ],
+            [
+              "Coast Guard Day",
+              "1 February",
+              "Interim Coast Guard formed, 1977"
+            ],
+            [
+              "Kargil Vijay Diwas",
+              "26 July",
+              "End of the Kargil conflict, 1999"
+            ],
+            [
+              "Air Force Day",
+              "8 October",
+              "Founding of the Air Force, 1932"
+            ],
+            [
+              "Navy Day",
+              "4 December",
+              "Operation Trident, 1971"
+            ],
+            [
+              "Armed Forces Flag Day",
+              "7 December",
+              "Since 1949"
+            ],
+            [
+              "Vijay Diwas",
+              "16 December",
+              "Surrender at Dhaka, 1971"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Training",
+              "text": "National Defence Academy, Khadakwasla; Indian Military Academy, Dehradun; Officers Training Academy, Chennai and Gaya; Indian Naval Academy, Ezhimala; Air Force Academy, Dundigal; Defence Services Staff College, Wellington; National Defence College, New Delhi."
+            },
+            {
+              "label": "Mottos",
+              "text": "Army: Seva Paramo Dharma. Navy: Sham No Varunah. Air Force: Nabhah Sprisham Diptam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "holders",
+      "title": "Office-holders",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cds-now",
+              "claim": "Chief of Defence Staff",
+              "value": "General N. S. Raja Subramani, from 30 May 2026",
+              "as_of": "2026-05-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "coas-now",
+              "claim": "Chief of the Army Staff",
+              "value": "General Dhiraj Seth, from 30 June 2026",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279326"
+            },
+            {
+              "key": "cns-now",
+              "claim": "Chief of the Naval Staff",
+              "value": "Admiral Krishna Swaminathan, from 31 May 2026",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "cas-now",
+              "claim": "Chief of the Air Staff",
+              "value": "Air Chief Marshal Ashutosh Dixit, from 31 October 2026",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "agnipath-2026",
+              "claim": "Agnipath scheme change reported in November 2026",
+              "value": "Two-year extension option for Agniveers not retained; details to be confirmed from the notification",
+              "as_of": "2026-11-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Defence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Air Vice Marshal: Major General. (2) Commodore: Colonel. (3) Wing Commander: Lieutenant Colonel. (4) Captain (Navy): Captain (Army). How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: both two-star ranks. Correct.",
+            "Pair 2: a Commodore equals a Brigadier. Wrong.",
+            "Pair 3: correct.",
+            "Pair 4: a Navy Captain equals a Colonel. Wrong; the shared word is the trap."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chief of Defence Staff",
+            "definition": "Heads the Department of Military Affairs; adviser on tri-service matters; no command over service chiefs."
+          },
+          "b": {
+            "term": "Service chief",
+            "definition": "Heads one service (Army, Navy or Air Force) and commands it."
+          },
+          "difference": "The CDS coordinates the three services; a chief commands one.",
+          "test": "Joint planning, procurement priorities and theatre commands fall to the CDS.",
+          "common_error": "Describing the CDS as the Supreme Commander; that is the President."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of command and headquarters: Northern-Udhampur, Western-Chandimandir, South Western-Jaipur, Central-Lucknow; the trap puts Western Command in Chandigarh or Delhi."
+            },
+            {
+              "angle": "Pair-matching of equivalent ranks across the three services; Navy Captain and Commodore are the usual wrong pairs."
+            },
+            {
+              "angle": "Statement set on the CDS: 'exercises military command over the three chiefs' is the trap."
+            },
+            {
+              "angle": "Statement on departments: the Department of Military Affairs is in the Defence Ministry, not the Prime Minister's Office."
+            },
+            {
+              "angle": "Pair-matching of day and event: Navy Day-Operation Trident, Army Day-Cariappa, Vijay Diwas-1971 surrender."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

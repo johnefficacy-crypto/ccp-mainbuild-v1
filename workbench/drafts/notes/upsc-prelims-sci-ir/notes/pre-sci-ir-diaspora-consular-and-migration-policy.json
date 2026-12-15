@@ -1,0 +1,408 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-diaspora-consular-and-migration-policy",
+  "title": "Diaspora, consular and migration policy: NRI and OCI status, emigration law, remittances and evacuations",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "49b4790b-c8f2-44dc-a33e-ce1776fc0b8a",
+    "microtopic_name": "Diaspora, consular and migration policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Citizenship Act, 1955, Sections 7A to 7D; Constitution of India, Article 9",
+    "Emigration Act, 1983",
+    "Immigration and Foreigners Act, 2025",
+    "Ministry of External Affairs, annual report and country briefs (overseas Indian affairs; population of overseas Indians)"
+  ],
+  "one_line": "An NRI is an Indian citizen living abroad; an OCI cardholder is a foreign citizen of Indian origin with a lifelong visa and no political rights. Pravasi Bharatiya Divas is 9 January.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pbd",
+      "prompt": "Why is Pravasi Bharatiya Divas held on 9 January?",
+      "answer": "Mahatma Gandhi returned from South Africa to Bombay on 9 January 1915; observed since 2003, biennially since 2015.",
+      "section_key": "outreach"
+    },
+    {
+      "key": "oci",
+      "prompt": "Name three things an OCI cardholder cannot do.",
+      "answer": "Vote, hold constitutional or public office, or buy agricultural land.",
+      "section_key": "status"
+    },
+    {
+      "key": "art9",
+      "prompt": "Does India allow dual citizenship?",
+      "answer": "No. Under Article 9 a person who voluntarily acquires foreign citizenship ceases to be an Indian citizen.",
+      "section_key": "status"
+    },
+    {
+      "key": "ecr",
+      "prompt": "What is an ECR passport?",
+      "answer": "'Emigration Check Required': the holder needs clearance from the Protector of Emigrants to work in 18 notified countries.",
+      "section_key": "law"
+    },
+    {
+      "key": "remit",
+      "prompt": "Which country receives the most remittances?",
+      "answer": "India, the world's largest recipient for over a decade.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "ganga",
+      "prompt": "What was Operation Ganga?",
+      "answer": "Evacuation of Indian nationals, mostly students, from Ukraine in February–March 2022.",
+      "section_key": "evac"
+    },
+    {
+      "key": "vccr",
+      "prompt": "Which treaty guarantees consular access to a detained national?",
+      "answer": "The Vienna Convention on Consular Relations, 1963, Article 36.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "status",
+      "title": "Who is who",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Citizenship",
+            "Key features"
+          ],
+          "rows": [
+            [
+              "Non-Resident Indian (NRI)",
+              "Indian",
+              "Indian passport; may vote in person in the home constituency (Section 20A, Representation of the People Act, 1950, added 2010); taxed by residence tests"
+            ],
+            [
+              "Person of Indian Origin (PIO)",
+              "Foreign",
+              "Card scheme merged into OCI in January 2015"
+            ],
+            [
+              "Overseas Citizen of India (OCI)",
+              "Foreign",
+              "Section 7A, Citizenship Act (2005 amendment); lifelong multiple-entry visa; parity with NRIs in most economic and educational matters; not available to persons who are or were citizens of Pakistan or Bangladesh"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "OCI is not citizenship: the Constitution's bar on dual citizenship stands."
+            },
+            {
+              "text": "The Centre may cancel OCI registration under Section 7D, for fraud or for violating notified laws among other grounds."
+            },
+            {
+              "text": "The **girmitiya** countries received indentured labour in the nineteenth century: Mauritius, Fiji, Trinidad and Tobago, Guyana, Suriname, South Africa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Emigration and consular framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Emigration Act, 1983",
+              "text": "Regulates recruitment for overseas work; recruiting agents must register; Protector General of Emigrants in the External Affairs Ministry."
+            },
+            {
+              "label": "ECR countries",
+              "text": "Eighteen, chiefly in the Gulf and South-East Asia, including Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain and Malaysia."
+            },
+            {
+              "label": "eMigrate",
+              "text": "Online clearance and grievance system."
+            },
+            {
+              "label": "Welfare",
+              "text": "Indian Community Welfare Fund (2009) in missions; Pravasi Bharatiya Bima Yojana insurance; MADAD portal for consular grievances; Pravasi Bharatiya Sahayata Kendra helpline."
+            },
+            {
+              "label": "Consular law",
+              "text": "Vienna Convention on Diplomatic Relations (1961) and on Consular Relations (1963); Passports Act, 1967."
+            },
+            {
+              "label": "Mobility agreements",
+              "text": "Migration and mobility partnerships with France, the United Kingdom, Germany, Italy, Austria and Australia, among others."
+            },
+            {
+              "label": "Global Compact for Migration",
+              "text": "Adopted at Marrakesh in December 2018; non-binding; India supported it."
+            },
+            {
+              "label": "Ministry",
+              "text": "The Ministry of Overseas Indian Affairs (2004) was merged with External Affairs in 2016."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifa-2025",
+              "claim": "Immigration and Foreigners Act, 2025",
+              "value": "In force 1 September 2025; replaces four older laws including the Foreigners Act, 1946",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "mobility-bill",
+              "claim": "Overseas Mobility (Facilitation and Welfare) Bill",
+              "value": "Draft published October 2025 to replace the Emigration Act, 1983; passage not reported",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Size and remittances",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The largest Indian communities are in the United States, the United Arab Emirates, Malaysia, Canada, Saudi Arabia, the United Kingdom and South Africa."
+            },
+            {
+              "text": "Gulf migration is largely temporary labour from Kerala, Uttar Pradesh, Bihar, Tamil Nadu and other States; migration to the West is largely professional and student."
+            },
+            {
+              "text": "The Reserve Bank's remittances survey (2023–24) found the United States the largest source, ahead of the UAE, with advanced economies together exceeding the Gulf."
+            },
+            {
+              "text": "Remittances are recorded as private transfers in the current account and offset part of the merchandise trade deficit."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "diaspora-size",
+              "claim": "Overseas Indians",
+              "value": "About 35.4 million: roughly 15.9 million NRIs and 19.6 million persons of Indian origin",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "remit-fy25",
+              "claim": "Remittances to India, 2024–25",
+              "value": "About USD 135 billion (gross private transfers), a record",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "h1b-fee",
+              "claim": "United States H-1B visa",
+              "value": "Proclamation of September 2025 set a USD 100,000 payment for new petitions; Indians hold about 70% of H-1B visas",
+              "as_of": "2025-09-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "The White House; US Citizenship and Immigration Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "outreach",
+      "title": "Engagement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pravasi Bharatiya Divas",
+              "text": "Held in the State of a different host city each time; the 18th convention was at Bhubaneswar in January 2025."
+            },
+            {
+              "label": "Pravasi Bharatiya Samman",
+              "text": "Highest honour for overseas Indians, conferred by the President."
+            },
+            {
+              "label": "Know India Programme",
+              "text": "Orientation visits for diaspora youth."
+            },
+            {
+              "label": "Scholarship Programme for Diaspora Children",
+              "text": "For undergraduate study in India."
+            },
+            {
+              "label": "VAJRA and Pravasi Teerth Darshan",
+              "text": "Visiting faculty scheme; heritage tours for older persons of Indian origin."
+            },
+            {
+              "label": "Soft power",
+              "text": "International Day of Yoga; Indian Council for Cultural Relations (1950)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pbd-19",
+              "claim": "19th Pravasi Bharatiya Divas convention",
+              "value": "Kolkata, 7–9 January 2027",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "evac",
+      "title": "Evacuation operations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "Year",
+            "From"
+          ],
+          "rows": [
+            [
+              "Kuwait airlift",
+              "1990",
+              "Kuwait and Iraq; about 1.7 lakh people"
+            ],
+            [
+              "Sukoon",
+              "2006",
+              "Lebanon"
+            ],
+            [
+              "Safe Homecoming",
+              "2011",
+              "Libya"
+            ],
+            [
+              "Rahat",
+              "2015",
+              "Yemen"
+            ],
+            [
+              "Vande Bharat Mission; Samudra Setu",
+              "2020",
+              "Worldwide, during COVID-19"
+            ],
+            [
+              "Devi Shakti",
+              "2021",
+              "Afghanistan"
+            ],
+            [
+              "Ganga",
+              "2022",
+              "Ukraine"
+            ],
+            [
+              "Kaveri",
+              "2023",
+              "Sudan"
+            ],
+            [
+              "Ajay",
+              "2023",
+              "Israel"
+            ],
+            [
+              "Sindhu",
+              "June 2025",
+              "Iran and Israel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about OCI cardholders: (1) They can vote in Lok Sabha elections. (2) They need no visa to visit India. (3) They can be appointed judges of the Supreme Court. How many are correct?",
+          "steps": [
+            "Statement 1: voting is for citizens; an OCI holder is a foreign citizen. Wrong.",
+            "Statement 2: the card is a lifelong multiple-entry visa. Correct.",
+            "Statement 3: constitutional offices are barred. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NRI",
+            "definition": "An Indian citizen residing outside India; holds an Indian passport; can vote in India."
+          },
+          "b": {
+            "term": "OCI cardholder",
+            "definition": "A foreign citizen of Indian origin registered under the Citizenship Act; cannot vote."
+          },
+          "difference": "An NRI is a citizen; an OCI holder is not.",
+          "test": "Ask which passport the person holds.",
+          "common_error": "Calling OCI 'dual citizenship'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on OCI rights; voting, public office and farmland purchase are the planted false rights."
+            },
+            {
+              "angle": "Pair-matching of operation and country: Rahat-Yemen, Ganga-Ukraine, Kaveri-Sudan, Devi Shakti-Afghanistan; the trap swaps Kaveri and Rahat."
+            },
+            {
+              "angle": "Statement on Pravasi Bharatiya Divas: date, the event it marks and its frequency (biennial since 2015)."
+            },
+            {
+              "angle": "Assertion-reason: OCI is not dual citizenship (A) because Article 9 ends Indian citizenship on voluntary acquisition of another (R); both true, R explains A."
+            },
+            {
+              "angle": "Chronological ordering of evacuations: Kuwait (1990), Rahat (2015), Vande Bharat (2020), Ganga (2022), Kaveri (2023)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

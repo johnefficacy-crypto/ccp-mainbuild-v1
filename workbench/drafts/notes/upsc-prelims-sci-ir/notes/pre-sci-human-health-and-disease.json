@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-human-health-and-disease",
+  "title": "Human health and disease: pathogens, deficiency diseases and non-communicable disorders",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "cc133a7d-9327-4e1f-9434-34844bb4494a",
+    "microtopic_name": "Human health and disease"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Biology, Class XII, chapter on human health and disease",
+    "NCERT Science, Class IX, chapter 'Why do we fall ill'",
+    "World Health Organization, fact sheets",
+    "Ministry of Health and Family Welfare, annual report and programme pages"
+  ],
+  "one_line": "Diseases are asked by causative agent: tuberculosis, typhoid and cholera are bacterial, dengue, polio and rabies viral, malaria and kala-azar protozoan; deficiency and genetic disorders are separate lists.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tb",
+      "prompt": "Which organism causes tuberculosis, and which vaccine protects against it?",
+      "answer": "Mycobacterium tuberculosis, a bacterium; BCG vaccine, given at birth.",
+      "section_key": "infect"
+    },
+    {
+      "key": "widal",
+      "prompt": "Which disease does the Widal test detect?",
+      "answer": "Typhoid, caused by Salmonella typhi.",
+      "section_key": "infect"
+    },
+    {
+      "key": "hep",
+      "prompt": "Which hepatitis viruses spread by contaminated food and water?",
+      "answer": "Hepatitis A and E; B, C and D spread through blood and body fluids.",
+      "section_key": "infect"
+    },
+    {
+      "key": "scurvy",
+      "prompt": "Deficiency of which vitamin causes scurvy?",
+      "answer": "Vitamin C (ascorbic acid).",
+      "section_key": "deficiency"
+    },
+    {
+      "key": "fatsol",
+      "prompt": "Which vitamins are fat-soluble?",
+      "answer": "A, D, E and K; the B group and C are water-soluble.",
+      "section_key": "deficiency"
+    },
+    {
+      "key": "sickle",
+      "prompt": "What kind of disorder is sickle cell anaemia?",
+      "answer": "An inherited (autosomal recessive) disorder of haemoglobin; red cells turn sickle-shaped.",
+      "section_key": "ncd"
+    },
+    {
+      "key": "pheic",
+      "prompt": "What is a PHEIC?",
+      "answer": "A Public Health Emergency of International Concern, declared by the WHO Director-General under the International Health Regulations, 2005.",
+      "section_key": "current"
+    }
+  ],
+  "sections": [
+    {
+      "key": "infect",
+      "title": "Infectious diseases by agent",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Health, in the WHO constitution of 1948, is complete physical, mental and social well-being, not merely absence of disease. Infectious diseases spread by air, water and food, vectors, contact or blood."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Diseases (organism or note)"
+          ],
+          "rows": [
+            [
+              "Bacteria",
+              "Tuberculosis (Mycobacterium tuberculosis); typhoid (Salmonella typhi); cholera (Vibrio cholerae); plague (Yersinia pestis); leprosy (Mycobacterium leprae); tetanus; diphtheria; whooping cough; anthrax; leptospirosis"
+            ],
+            [
+              "Viruses",
+              "Common cold (rhinovirus); influenza; measles; mumps; polio; rabies; hepatitis; AIDS (HIV); dengue; chikungunya; Japanese encephalitis; COVID-19 (SARS-CoV-2); Nipah; Zika; Ebola; mpox"
+            ],
+            [
+              "Protozoa",
+              "Malaria (Plasmodium); amoebic dysentery (Entamoeba histolytica); kala-azar (Leishmania donovani); sleeping sickness (Trypanosoma)"
+            ],
+            [
+              "Fungi",
+              "Ringworm; athlete's foot; candidiasis; mucormycosis ('black fungus')"
+            ],
+            [
+              "Helminths",
+              "Ascariasis (roundworm); lymphatic filariasis (Wuchereria bancrofti); taeniasis (tapeworm)"
+            ],
+            [
+              "Prions",
+              "Creutzfeldt–Jakob disease; 'mad cow' disease"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Antibiotics",
+              "text": "Act on bacteria only, not on viruses. Misuse drives antimicrobial resistance."
+            },
+            {
+              "label": "Hepatitis",
+              "text": "A and E are faeco-oral; B, C and D blood-borne; vaccines exist for A and B."
+            },
+            {
+              "label": "HIV",
+              "text": "A retrovirus that destroys helper T cells; ELISA screens, Western blot or PCR confirms; antiretroviral therapy controls but does not cure."
+            },
+            {
+              "label": "Zoonoses",
+              "text": "Rabies, Nipah (fruit bats), avian influenza, plague, anthrax, brucellosis pass from animals to humans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "deficiency",
+      "title": "Deficiency diseases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Nutrient",
+            "Deficiency disease",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Vitamin A (retinol)",
+              "Night blindness; xerophthalmia",
+              "Carrot, papaya, liver"
+            ],
+            [
+              "B1 (thiamine)",
+              "Beriberi",
+              "Whole grains"
+            ],
+            [
+              "B3 (niacin)",
+              "Pellagra",
+              "Cereals, meat"
+            ],
+            [
+              "B9 (folic acid)",
+              "Anaemia; neural-tube defects in the foetus",
+              "Leafy vegetables"
+            ],
+            [
+              "B12 (cobalamin)",
+              "Pernicious anaemia",
+              "Animal foods only"
+            ],
+            [
+              "C (ascorbic acid)",
+              "Scurvy",
+              "Citrus, amla"
+            ],
+            [
+              "D (calciferol)",
+              "Rickets in children; osteomalacia in adults",
+              "Sunlight on skin"
+            ],
+            [
+              "K",
+              "Poor clotting",
+              "Leafy vegetables; gut bacteria"
+            ],
+            [
+              "Iron",
+              "Anaemia",
+              "—"
+            ],
+            [
+              "Iodine",
+              "Goitre; cretinism",
+              "Iodised salt"
+            ],
+            [
+              "Protein and energy",
+              "Kwashiorkor (protein); marasmus (protein and calories)",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ncd",
+      "title": "Non-communicable and genetic disorders",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Diabetes mellitus",
+              "text": "Type 1: no insulin produced (autoimmune). Type 2: insulin resistance; by far the commoner form. HbA1c shows average glucose over about three months."
+            },
+            {
+              "label": "Cancer",
+              "text": "Uncontrolled cell division; malignant tumours spread (metastasis), benign ones do not. Carcinogens include tobacco, asbestos, ultraviolet and ionising radiation; some viruses (HPV, hepatitis B) cause cancer."
+            },
+            {
+              "label": "Cardiovascular",
+              "text": "Hypertension; atherosclerosis (cholesterol plaque); an ECG records the heart's electrical activity."
+            },
+            {
+              "label": "Sex-linked",
+              "text": "Haemophilia and red-green colour blindness: X-linked recessive, far commoner in males."
+            },
+            {
+              "label": "Autosomal",
+              "text": "Sickle cell anaemia and thalassaemia (haemoglobin disorders); phenylketonuria."
+            },
+            {
+              "label": "Chromosomal",
+              "text": "Down syndrome (trisomy 21); Turner (XO); Klinefelter (XXY)."
+            },
+            {
+              "label": "Addiction",
+              "text": "Opioids (morphine, heroin) come from the opium poppy; cannabinoids from Cannabis sativa; cocaine from the coca plant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "current",
+      "title": "Dated facts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These move from year to year; check them before the examination."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tb-incidence",
+              "claim": "India's tuberculosis incidence, last figure published by WHO",
+              "value": "187 per lakh population (2024); the 2026 report withheld India's estimate pending review",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "WHO Global Tuberculosis Report"
+            },
+            {
+              "key": "tb-target",
+              "claim": "India's target to end tuberculosis",
+              "value": "2025, five years ahead of the SDG date of 2030; not met",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "sickle-mission",
+              "claim": "National Sickle Cell Anaemia Elimination Mission",
+              "value": "Launched 1 July 2023; aims to eliminate it as a public health problem by 2047",
+              "as_of": "2023-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "pheic-2026",
+              "claim": "Most recent PHEIC determination",
+              "value": "Ebola (Bundibugyo virus) in DR Congo and Uganda, May 2026; mpox emergency ended September 2025",
+              "as_of": "2026-05-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "nipah-2026",
+              "claim": "Nipah cases confirmed in India in 2026 (WHO outbreak notices)",
+              "value": "West Bengal, two cases (January); Kozhikode, Kerala, one case (June)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Health Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following diseases are caused by bacteria? (1) Typhoid (2) Dengue (3) Leprosy (4) Malaria (5) Cholera.",
+          "steps": [
+            "Typhoid: Salmonella typhi, a bacterium. Yes.",
+            "Dengue: a flavivirus carried by Aedes. No.",
+            "Leprosy: Mycobacterium leprae. Yes.",
+            "Malaria: Plasmodium, a protozoan. No; this is the option-setter's favourite trap.",
+            "Cholera: Vibrio cholerae. Yes."
+          ],
+          "answer": "1, 3 and 5 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kwashiorkor",
+            "definition": "Protein deficiency with adequate calories; oedema, swollen belly; usually after weaning."
+          },
+          "b": {
+            "term": "Marasmus",
+            "definition": "Deficiency of both protein and calories; severe wasting, no oedema; usually in infants."
+          },
+          "difference": "Kwashiorkor shows oedema; marasmus shows wasting without it.",
+          "test": "Swelling of feet and face points to kwashiorkor; 'skin and bones' to marasmus.",
+          "common_error": "Calling both simply 'vitamin deficiency'."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why are antibiotics useless against a cold?",
+              "a": "Antibiotics block structures that bacteria have and human cells lack, such as the cell wall. Viruses have none of these and multiply inside host cells."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following are viral/bacterial diseases' lists; malaria (protozoan) and typhoid (bacterial) are planted to break a viral list."
+            },
+            {
+              "angle": "Pair-matching of vitamin and deficiency: A-night blindness, B1-beriberi, C-scurvy, D-rickets; the trap pairs vitamin D with scurvy."
+            },
+            {
+              "angle": "Statement set on hepatitis: 'hepatitis B spreads through contaminated water' is the trap; A and E do."
+            },
+            {
+              "angle": "Assertion-reason: haemophilia is commoner in men (A) because the gene is X-linked recessive and men have one X (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on HIV: 'ELISA is a confirmatory test' or 'HIV is a DNA virus' are the traps; it is an RNA retrovirus and ELISA only screens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

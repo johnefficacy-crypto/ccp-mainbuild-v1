@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-cell-structure-and-human-physiology",
+  "title": "Cell structure and human physiology: organelles, blood, organs and hormones",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "cea3c9c5-28f6-4169-8f35-573ac83ee43c",
+    "microtopic_name": "Cell structure and human physiology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class IX, chapters 5 and 6",
+    "NCERT Science, Class X, chapters on life processes and control and coordination",
+    "NCERT Biology, Class XI, units on cell and human physiology"
+  ],
+  "one_line": "The cell is the unit of life: prokaryotes lack a nucleus, eukaryotes have one; in humans the heart has four chambers, an adult has 206 bones, and blood group O negative is the universal donor.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mito",
+      "prompt": "Which organelle is the powerhouse of the cell?",
+      "answer": "The mitochondrion; it makes ATP by aerobic respiration and has its own DNA.",
+      "section_key": "cell"
+    },
+    {
+      "key": "prok",
+      "prompt": "What do prokaryotic cells lack?",
+      "answer": "A membrane-bound nucleus and membrane-bound organelles; they have 70S ribosomes.",
+      "section_key": "cell"
+    },
+    {
+      "key": "donor",
+      "prompt": "Which blood groups are the universal donor and universal recipient?",
+      "answer": "O negative is the universal donor; AB positive the universal recipient.",
+      "section_key": "blood"
+    },
+    {
+      "key": "rbc",
+      "prompt": "How long does a red blood cell live, and where is it made?",
+      "answer": "About 120 days; made in red bone marrow, broken down in the spleen and liver.",
+      "section_key": "blood"
+    },
+    {
+      "key": "pulm",
+      "prompt": "Which artery carries deoxygenated blood?",
+      "answer": "The pulmonary artery, from the right ventricle to the lungs.",
+      "section_key": "organs"
+    },
+    {
+      "key": "insulin",
+      "prompt": "Which gland secretes insulin?",
+      "answer": "The pancreas (beta cells of the islets of Langerhans); it lowers blood glucose.",
+      "section_key": "hormones"
+    },
+    {
+      "key": "bones",
+      "prompt": "How many bones has an adult human, and which are the longest and smallest?",
+      "answer": "206; femur is the longest, stapes (in the ear) the smallest.",
+      "section_key": "organs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cell",
+      "title": "The cell",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Robert Hooke named the cell in **1665**; Schleiden and Schwann framed cell theory in 1838–39, and Virchow added that cells arise only from existing cells (1855)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Prokaryote",
+            "Eukaryote"
+          ],
+          "rows": [
+            [
+              "Nucleus",
+              "None; DNA lies free (nucleoid)",
+              "Membrane-bound"
+            ],
+            [
+              "Organelles",
+              "No membrane-bound organelles",
+              "Mitochondria, endoplasmic reticulum, Golgi, lysosomes"
+            ],
+            [
+              "Ribosomes",
+              "70S",
+              "80S"
+            ],
+            [
+              "Examples",
+              "Bacteria, archaea, cyanobacteria",
+              "Plants, animals, fungi, protists"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Organelle",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Nucleus",
+              "Holds chromosomes; controls the cell"
+            ],
+            [
+              "Mitochondria",
+              "ATP production; own DNA, inherited from the mother"
+            ],
+            [
+              "Ribosomes",
+              "Protein synthesis"
+            ],
+            [
+              "Endoplasmic reticulum",
+              "Rough: proteins; smooth: lipids and detoxification"
+            ],
+            [
+              "Golgi apparatus",
+              "Packaging and secretion"
+            ],
+            [
+              "Lysosomes",
+              "Digestive enzymes; 'suicide bags'"
+            ],
+            [
+              "Chloroplast (plants)",
+              "Photosynthesis; own DNA"
+            ],
+            [
+              "Cell wall (plants)",
+              "Cellulose; gives rigidity"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Plant cells have a cell wall, plastids and a large central vacuole; animal cells have centrioles and small vacuoles."
+            },
+            {
+              "text": "**Mitosis** gives two identical cells for growth and repair; **meiosis** halves the chromosome number to form gametes. Human cells carry **46 chromosomes** (23 pairs)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "blood",
+      "title": "Blood and circulation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Role",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Plasma",
+              "About 55% of blood; carries nutrients, hormones, wastes",
+              "About 90% water"
+            ],
+            [
+              "Red blood cells",
+              "Carry oxygen on haemoglobin (iron)",
+              "No nucleus in mammals; life about 120 days"
+            ],
+            [
+              "White blood cells",
+              "Defence",
+              "Neutrophils most numerous; lymphocytes make antibodies"
+            ],
+            [
+              "Platelets",
+              "Clotting",
+              "Fall sharply in dengue"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ABO groups",
+              "text": "Karl Landsteiner, 1901. Group A carries antigen A and antibody B; AB carries both antigens and no antibodies; O carries neither antigen and both antibodies."
+            },
+            {
+              "label": "Rh factor",
+              "text": "An Rh-negative mother carrying a second Rh-positive foetus risks erythroblastosis foetalis."
+            },
+            {
+              "label": "Blood pressure",
+              "text": "Normal about **120/80 mm Hg**; measured with a sphygmomanometer."
+            },
+            {
+              "label": "Clotting",
+              "text": "Needs vitamin K and calcium; fibrinogen turns to fibrin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "organs",
+      "title": "Organ systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "Heart",
+              "Four chambers; right side pumps deoxygenated blood to the lungs; the sino-atrial node is the natural pacemaker; about 72 beats a minute"
+            ],
+            [
+              "Vessels",
+              "Arteries carry blood away from the heart, veins towards it; pulmonary artery and vein are the exceptions in oxygen content"
+            ],
+            [
+              "Digestion",
+              "Salivary amylase (starch), pepsin in acid stomach (protein), bile from the liver emulsifies fat and has no enzyme; most absorption occurs through villi of the small intestine"
+            ],
+            [
+              "Liver",
+              "Largest gland; makes bile and urea; stores glycogen"
+            ],
+            [
+              "Kidney",
+              "Nephron is the filtering unit; failure is managed by dialysis"
+            ],
+            [
+              "Lungs",
+              "Gas exchange in alveoli; the diaphragm drives breathing"
+            ],
+            [
+              "Brain",
+              "Cerebrum: thought and memory; cerebellum: balance and posture; medulla: heartbeat and breathing"
+            ],
+            [
+              "Skeleton",
+              "206 bones in adults, about 300 at birth; femur longest, stapes smallest; enamel is the hardest substance"
+            ],
+            [
+              "Skin",
+              "Largest organ; melanin gives colour"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hormones",
+      "title": "Endocrine glands",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Gland",
+            "Hormone",
+            "Function or disorder"
+          ],
+          "rows": [
+            [
+              "Pituitary ('master gland')",
+              "Growth hormone and others",
+              "Deficiency: dwarfism; excess: gigantism"
+            ],
+            [
+              "Thyroid",
+              "Thyroxine (needs iodine)",
+              "Metabolism; deficiency causes goitre"
+            ],
+            [
+              "Pancreas",
+              "Insulin; glucagon",
+              "Lower and raise blood glucose; diabetes mellitus"
+            ],
+            [
+              "Adrenal",
+              "Adrenaline; cortisol",
+              "'Fight or flight'; stress"
+            ],
+            [
+              "Testes; ovaries",
+              "Testosterone; oestrogen and progesterone",
+              "Secondary sexual characters"
+            ],
+            [
+              "Pineal",
+              "Melatonin",
+              "Sleep-wake cycle"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The pancreas is both exocrine (digestive enzymes) and endocrine. Hormones travel in blood; nerve signals travel as electrical impulses and cross synapses by chemical neurotransmitters."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) All arteries carry oxygenated blood. (2) Bile contains enzymes that digest fat. (3) Mature human red blood cells have no nucleus. How many are correct?",
+          "steps": [
+            "Statement 1: the pulmonary artery carries deoxygenated blood. Wrong; 'all' is the giveaway.",
+            "Statement 2: bile only emulsifies fat; lipase from the pancreas digests it. Wrong.",
+            "Statement 3: mammalian red cells lose the nucleus, leaving room for haemoglobin. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mitosis",
+            "definition": "One division giving two genetically identical cells with the full chromosome number."
+          },
+          "b": {
+            "term": "Meiosis",
+            "definition": "Two divisions giving four cells with half the chromosome number; occurs in gonads."
+          },
+          "difference": "Mitosis keeps chromosome number; meiosis halves it.",
+          "test": "Growth, repair, asexual reproduction: mitosis. Gametes and variation: meiosis.",
+          "common_error": "Saying skin wounds heal by meiosis."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on circulation with an absolute word ('all arteries', 'all veins'); the pulmonary vessels are the exception that makes it false."
+            },
+            {
+              "angle": "Pair-matching of gland and hormone: pancreas-insulin, thyroid-thyroxine, adrenal-adrenaline, pineal-melatonin; the trap gives insulin to the liver."
+            },
+            {
+              "angle": "Pair-matching of organelle and function: lysosome, ribosome, Golgi, mitochondrion; 'ribosome: energy production' is the wrong pair."
+            },
+            {
+              "angle": "Assertion-reason: group O is the universal donor (A) because its red cells carry neither A nor B antigen (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on prokaryotes: 'bacteria have no ribosomes' is the trap; they lack a nucleus, not ribosomes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

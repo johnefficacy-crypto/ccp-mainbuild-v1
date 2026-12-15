@@ -1,0 +1,417 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-internal-security-forces-and-paramilitary",
+  "title": "Internal security forces and paramilitary: the CAPFs, special forces and intelligence agencies",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "5849c447-8343-40a8-b987-ff447e7a297f",
+    "microtopic_name": "Internal security forces and paramilitary"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, annual report",
+    "Border Security Force Act, 1968; CRPF Act, 1949; CISF Act, 1968; ITBP Force Act, 1992; SSB Act, 2007; NSG Act, 1986",
+    "National Investigation Agency Act, 2008",
+    "Report of the Group of Ministers on Reforming the National Security System (2001)"
+  ],
+  "one_line": "The Home Ministry controls the Central Armed Police Forces: BSF, CRPF, CISF, ITBP, SSB and NSG, with the Assam Rifles under the Army's operational control; each land border has one guarding force.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "oldest",
+      "prompt": "Which is the oldest paramilitary force of India?",
+      "answer": "The Assam Rifles, raised in 1835 as the Cachar Levy.",
+      "section_key": "capf"
+    },
+    {
+      "key": "ar",
+      "prompt": "Who controls the Assam Rifles?",
+      "answer": "Administrative control lies with the Home Ministry; operational control with the Army (Defence Ministry).",
+      "section_key": "capf"
+    },
+    {
+      "key": "bsf",
+      "prompt": "When was the BSF raised, and which borders does it guard?",
+      "answer": "1 December 1965; the Pakistan and Bangladesh borders.",
+      "section_key": "capf"
+    },
+    {
+      "key": "itbp",
+      "prompt": "Which force guards the China border?",
+      "answer": "The Indo-Tibetan Border Police, raised 24 October 1962.",
+      "section_key": "capf"
+    },
+    {
+      "key": "ssb",
+      "prompt": "Which force guards the Nepal and Bhutan borders?",
+      "answer": "The Sashastra Seema Bal, raised in 1963 as the Special Service Bureau.",
+      "section_key": "capf"
+    },
+    {
+      "key": "nsg",
+      "prompt": "When and why was the NSG raised?",
+      "answer": "1984, as a federal contingency force against terrorism; NSG Act, 1986.",
+      "section_key": "special"
+    },
+    {
+      "key": "nia",
+      "prompt": "When was the NIA created?",
+      "answer": "2009, under the National Investigation Agency Act, 2008, after the Mumbai attacks of 26 November 2008.",
+      "section_key": "intel"
+    }
+  ],
+  "sections": [
+    {
+      "key": "capf",
+      "title": "Central Armed Police Forces",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Police' and 'public order' are State subjects; the Union may deploy its armed forces in aid of the civil power (Union List, entry 2A), and Article 355 obliges it to protect States against external aggression and internal disturbance."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Force",
+            "Raised",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Assam Rifles",
+              "1835",
+              "Indo-Myanmar border; counter-insurgency in the North-East; headquarters Shillong"
+            ],
+            [
+              "CRPF",
+              "1939 (as Crown Representative's Police); Act 1949",
+              "Largest; internal security, elections, Left Wing Extremism, Jammu and Kashmir"
+            ],
+            [
+              "ITBP",
+              "1962",
+              "India-China border, Karakoram to Arunachal Pradesh"
+            ],
+            [
+              "SSB",
+              "1963",
+              "Nepal and Bhutan borders"
+            ],
+            [
+              "BSF",
+              "1965",
+              "Pakistan and Bangladesh borders; has air, marine and artillery wings"
+            ],
+            [
+              "CISF",
+              "1969",
+              "Industrial undertakings, airports, Delhi Metro, Parliament complex; consultancy to private units"
+            ],
+            [
+              "NSG",
+              "1984",
+              "Counter-terrorism, hostage rescue, VIP security"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Border",
+            "Length (km)",
+            "Guarding force"
+          ],
+          "rows": [
+            [
+              "Bangladesh",
+              "4,096.7",
+              "BSF"
+            ],
+            [
+              "China",
+              "3,488",
+              "ITBP"
+            ],
+            [
+              "Pakistan",
+              "3,323",
+              "BSF (Army on the Line of Control)"
+            ],
+            [
+              "Nepal",
+              "1,751",
+              "SSB"
+            ],
+            [
+              "Myanmar",
+              "1,643",
+              "Assam Rifles"
+            ],
+            [
+              "Bhutan",
+              "699",
+              "SSB"
+            ],
+            [
+              "Afghanistan",
+              "106",
+              "—"
+            ]
+          ],
+          "caption": "'One border, one force' follows the Group of Ministers report of 2001"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "In October 2021 the BSF's jurisdiction for search, seizure and arrest was set at **50 km** from the border in Punjab, West Bengal and Assam, up from 15 km."
+            },
+            {
+              "text": "CAPF officers above a level are largely drawn from the Indian Police Service on deputation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Specialised units",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Parent",
+            "Role"
+          ],
+          "rows": [
+            [
+              "CoBRA",
+              "CRPF (2008)",
+              "Jungle warfare against Left Wing Extremism"
+            ],
+            [
+              "Rapid Action Force",
+              "CRPF (1992)",
+              "Riot and crowd control"
+            ],
+            [
+              "Special Protection Group",
+              "Cabinet Secretariat; SPG Act, 1988",
+              "Security of the Prime Minister and immediate family living with him, after the 2019 amendment"
+            ],
+            [
+              "NDRF",
+              "Home Ministry; Disaster Management Act, 2005",
+              "Disaster response; battalions drawn from CAPFs"
+            ],
+            [
+              "Railway Protection Force",
+              "Railway Ministry",
+              "Railway property and passengers"
+            ],
+            [
+              "Rashtriya Rifles",
+              "Army (Defence Ministry)",
+              "Counter-insurgency in Jammu and Kashmir; not a CAPF"
+            ],
+            [
+              "Special Frontier Force",
+              "Cabinet Secretariat",
+              "Covert unit raised in 1962"
+            ],
+            [
+              "MARCOS; Para SF; Garud",
+              "Navy; Army; Air Force",
+              "Military special forces"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The NSG ('Black Cats') has a Special Action Group from the Army and Special Ranger Groups from police forces; its main base is Manesar, with regional hubs in Mumbai, Chennai, Hyderabad, Kolkata and Gandhinagar."
+        }
+      ]
+    },
+    {
+      "key": "intel",
+      "title": "Intelligence and investigation agencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Under",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Intelligence Bureau",
+              "Home Ministry",
+              "Internal intelligence; traces its origin to 1887"
+            ],
+            [
+              "Research and Analysis Wing",
+              "Cabinet Secretariat",
+              "External intelligence; formed 1968"
+            ],
+            [
+              "NIA",
+              "Home Ministry",
+              "Investigates scheduled offences such as terrorism across States without State consent"
+            ],
+            [
+              "NTRO",
+              "National Security Adviser; Prime Minister's Office",
+              "Technical intelligence; 2004"
+            ],
+            [
+              "Narcotics Control Bureau",
+              "Home Ministry",
+              "NDPS Act enforcement; 1986"
+            ],
+            [
+              "CBI",
+              "Department of Personnel and Training",
+              "Delhi Special Police Establishment Act, 1946"
+            ],
+            [
+              "Enforcement Directorate; DRI",
+              "Finance Ministry",
+              "PMLA and FEMA; customs intelligence"
+            ],
+            [
+              "NATGRID; Multi Agency Centre",
+              "Home Ministry; IB",
+              "Linking databases; sharing intelligence"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Laws",
+              "text": "Unlawful Activities (Prevention) Act, 1967; Armed Forces (Special Powers) Act, 1958; National Security Act, 1980."
+            },
+            {
+              "label": "AFSPA",
+              "text": "Applies in areas declared 'disturbed' under Section 3; gives armed forces powers of search, arrest and use of force, with prior Central sanction needed for prosecution."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated facts",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lwe",
+              "claim": "Left Wing Extremism",
+              "value": "Government announced the 31 March 2026 deadline as met; official count of affected districts reported as nil",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs",
+              "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2292864"
+            },
+            {
+              "key": "afspa-2026",
+              "claim": "AFSPA 'disturbed areas' from 1 October 2026 (six months)",
+              "value": "Manipur except 13 police-station areas; nine districts of Nagaland; Tirap, Changlang, Longding in Arunachal Pradesh",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "manipur-pr",
+              "claim": "President's Rule in Manipur",
+              "value": "Imposed 13 February 2025; revoked 4 February 2026 when a Chief Minister was sworn in",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "bsf-dg",
+              "claim": "Director General, BSF",
+              "value": "Praveen Kumar (appointed January 2026)",
+              "as_of": "2026-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of border and guarding force: (1) India-Nepal: SSB. (2) India-Myanmar: BSF. (3) India-China: ITBP. (4) India-Bhutan: Assam Rifles. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: correct.",
+            "Pair 2: the Assam Rifles guard the Myanmar border. Wrong.",
+            "Pair 3: correct.",
+            "Pair 4: the SSB guards the Bhutan border. Wrong.",
+            "Fixing the two SSB borders first settles pairs 1 and 4 at once."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Assam Rifles",
+            "definition": "A CAPF under the Home Ministry, officered and operationally controlled by the Army; guards the Myanmar border."
+          },
+          "b": {
+            "term": "Rashtriya Rifles",
+            "definition": "A counter-insurgency force of the Army itself, under the Defence Ministry; deployed in Jammu and Kashmir."
+          },
+          "difference": "Assam Rifles is a CAPF; Rashtriya Rifles is part of the Army.",
+          "test": "North-East and Myanmar: Assam Rifles. Jammu and Kashmir: Rashtriya Rifles.",
+          "common_error": "Listing the Rashtriya Rifles among the Central Armed Police Forces."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of border and guarding force, four pairs, 'how many are correct'; Myanmar and Bhutan are the pairs usually mis-set."
+            },
+            {
+              "angle": "Pair-matching of agency and parent: R&AW-Cabinet Secretariat, CBI-Department of Personnel and Training, NIA-Home; the trap puts the CBI under Home."
+            },
+            {
+              "angle": "Chronological ordering by year raised: Assam Rifles (1835), CRPF (1939), ITBP (1962), BSF (1965), CISF (1969), NSG (1984)."
+            },
+            {
+              "angle": "Statement set on the SPG: 'protects former Prime Ministers and their families' is the trap after the 2019 amendment."
+            },
+            {
+              "angle": "Map question: order India's land borders by length; Bangladesh is the longest, Afghanistan the shortest."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

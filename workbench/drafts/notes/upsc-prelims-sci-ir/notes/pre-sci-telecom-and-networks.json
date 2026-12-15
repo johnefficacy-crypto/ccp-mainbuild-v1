@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-telecom-and-networks",
+  "title": "Telecom and networks: mobile generations, spectrum, satellite internet and the Telecommunications Act",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "3e99163e-c43b-4d4d-8963-1eea850b6288",
+    "microtopic_name": "Telecom and networks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Telecommunications Act, 2023",
+    "Telecom Regulatory Authority of India Act, 1997",
+    "Department of Telecommunications, Bharat 6G Vision (2023) and annual report",
+    "International Telecommunication Union, Radio Regulations and IMT-2020 documents"
+  ],
+  "one_line": "5G launched in India on 1 October 2022; the Telecommunications Act, 2023 replaces the Indian Telegraph Act, 1885 and allows administrative allocation of spectrum for satellite services.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fiveg",
+      "prompt": "When was 5G launched in India?",
+      "answer": "1 October 2022, at the India Mobile Congress, New Delhi.",
+      "section_key": "gens"
+    },
+    {
+      "key": "usecases",
+      "prompt": "What are the three use-case families of 5G?",
+      "answer": "Enhanced mobile broadband, ultra-reliable low-latency communication and massive machine-type communication.",
+      "section_key": "gens"
+    },
+    {
+      "key": "act2023",
+      "prompt": "Which laws does the Telecommunications Act, 2023 replace?",
+      "answer": "The Indian Telegraph Act, 1885 and the Indian Wireless Telegraphy Act, 1933.",
+      "section_key": "law"
+    },
+    {
+      "key": "dbn",
+      "prompt": "What is Digital Bharat Nidhi?",
+      "answer": "The renamed Universal Service Obligation Fund, under the 2023 Act; it funds rural and remote connectivity and research.",
+      "section_key": "law"
+    },
+    {
+      "key": "lifi",
+      "prompt": "What does Li-Fi use to carry data?",
+      "answer": "Visible light from LEDs; it cannot pass through walls.",
+      "section_key": "wireless"
+    },
+    {
+      "key": "leo",
+      "prompt": "Why does low-Earth-orbit satellite internet have low latency?",
+      "answer": "Satellites orbit at roughly 500–1,200 km, against about 36,000 km for geostationary satellites.",
+      "section_key": "satcom"
+    },
+    {
+      "key": "itu",
+      "prompt": "Where is the ITU headquartered?",
+      "answer": "Geneva; founded in 1865, it is the oldest UN specialised agency and allocates spectrum and satellite orbits.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "gens",
+      "title": "Mobile generations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Period",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "1G",
+              "1980s",
+              "Analogue voice"
+            ],
+            [
+              "2G",
+              "1990s",
+              "Digital voice and SMS; GSM and CDMA"
+            ],
+            [
+              "3G",
+              "2000s",
+              "Mobile data; video calls"
+            ],
+            [
+              "4G (LTE)",
+              "2010s",
+              "All-IP broadband; voice over LTE"
+            ],
+            [
+              "5G",
+              "From 2019; India 2022",
+              "Peak rates in gigabits per second; latency towards 1 millisecond; network slicing"
+            ],
+            [
+              "6G",
+              "Targeted around 2030",
+              "Terahertz bands; sensing and AI built in"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "5G bands",
+              "text": "Low (below 1 GHz: wide coverage), mid (1–6 GHz: balance; 3.3–3.67 GHz in India) and high or millimetre wave (around 26 GHz: very fast, short range)."
+            },
+            {
+              "label": "Stand-alone and non-stand-alone",
+              "text": "Stand-alone 5G has its own core; non-stand-alone rides on a 4G core."
+            },
+            {
+              "label": "Network slicing",
+              "text": "Several virtual networks on one physical network, each tuned to a use."
+            },
+            {
+              "label": "Open RAN",
+              "text": "Radio network built from interoperable parts from different vendors."
+            },
+            {
+              "label": "VoLTE; VoWiFi; eSIM",
+              "text": "Voice over 4G; voice over Wi-Fi; a SIM embedded in the device and programmed remotely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wireless",
+      "title": "Short-range and fixed technologies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Technology",
+            "Medium and range",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Wi-Fi (IEEE 802.11)",
+              "Radio at 2.4, 5 and 6 GHz; tens of metres",
+              "Local networks"
+            ],
+            [
+              "Bluetooth",
+              "Radio at 2.4 GHz; about 10 metres",
+              "Accessories"
+            ],
+            [
+              "NFC",
+              "Radio; a few centimetres",
+              "Tap-to-pay cards and phones"
+            ],
+            [
+              "RFID",
+              "Radio tags; passive tags need no battery",
+              "FASTag, inventory"
+            ],
+            [
+              "Li-Fi",
+              "Visible light",
+              "High-speed links in a room; Harald Haas, 2011"
+            ],
+            [
+              "Optical fibre",
+              "Light by total internal reflection",
+              "Backbone networks; Narinder Singh Kapany is called the father of fibre optics"
+            ],
+            [
+              "Submarine cables",
+              "Optical fibre on the sea bed",
+              "Carry the great bulk of international data; landing stations at Mumbai, Chennai, Kochi"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**BharatNet** (begun in 2011 as the National Optical Fibre Network) takes fibre to gram panchayats. **PM-WANI** (2020) allows public Wi-Fi through public data offices without a licence fee."
+            },
+            {
+              "text": "The Internet of Things links sensors and devices; narrow-band IoT and LoRa are low-power networks for it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "satcom",
+      "title": "Satellite communication",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Orbit",
+            "Altitude",
+            "Latency",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Geostationary (GEO)",
+              "About 35,786 km",
+              "High (around half a second round trip)",
+              "GSAT series; DTH television"
+            ],
+            [
+              "Medium (MEO)",
+              "About 2,000–35,000 km",
+              "Medium",
+              "O3b; navigation satellites"
+            ],
+            [
+              "Low (LEO)",
+              "About 500–1,200 km",
+              "Low; needs hundreds of satellites",
+              "Starlink, OneWeb, Kuiper"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Satellite broadband serves areas fibre cannot reach. In India an operator needs a telecom authorisation (earlier the GMPCS licence), clearance from IN-SPACe and spectrum."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "satcom-status",
+              "claim": "Satellite internet in India",
+              "value": "Starlink, OneWeb and Jio-SES hold licences; commercial service awaits spectrum assignment",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Telecommunications"
+            },
+            {
+              "key": "wireless-subs",
+              "claim": "Wireless telephone subscribers in India",
+              "value": "About 1,300 million (June 2026)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Telecom Regulatory Authority of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Law and institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or law",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Telecommunications Act, 2023",
+              "Authorisation replaces licence; spectrum by auction, with administrative allocation for listed uses including satellite services; biometric-based verification of users; interception and suspension powers on public emergency or public safety"
+            ],
+            [
+              "TRAI",
+              "Statutory regulator (1997); recommends on licensing and spectrum; fixes tariffs and quality norms"
+            ],
+            [
+              "TDSAT",
+              "Appellate tribunal (2000); also hears appeals under the DPDP Act"
+            ],
+            [
+              "Department of Telecommunications",
+              "Licensor and policy-maker; Digital Communications Commission is its apex body"
+            ],
+            [
+              "C-DOT",
+              "Government telecom research centre (1984); developed the indigenous 4G/5G core"
+            ],
+            [
+              "ITU",
+              "UN agency, Geneva; coordinates global spectrum and orbital slots; World Telecommunication Day is 17 May"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Net neutrality",
+              "text": "TRAI barred discriminatory data tariffs in February 2016; licence conditions adopted the principle in 2018."
+            },
+            {
+              "label": "Bharat 6G Vision",
+              "text": "Released March 2023; aims for India to contribute to 6G standards and deploy by 2030."
+            },
+            {
+              "label": "Direct-to-mobile",
+              "text": "Broadcasting video to phones without mobile data; under trial."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "telecom-act",
+              "claim": "Commencement of the Telecommunications Act, 2023",
+              "value": "In force in phases from 26 June 2024; authorisation provisions (Section 3) notified in June and August 2026",
+              "as_of": "2026-08-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Telecommunications"
+            },
+            {
+              "key": "bsnl-4g",
+              "claim": "BSNL indigenous 4G network",
+              "value": "Nationwide launch on 27 September 2025 using a home-grown technology stack",
+              "as_of": "2025-09-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Telecommunications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Li-Fi uses radio waves and passes through walls. (2) Low-Earth-orbit satellites give lower latency than geostationary ones. (3) Under the Telecommunications Act, 2023 all spectrum must be auctioned. How many are correct?",
+          "steps": [
+            "Statement 1: Li-Fi uses light and is blocked by walls. Wrong.",
+            "Statement 2: the signal travels a far shorter distance. Correct.",
+            "Statement 3: the First Schedule lists uses, including satellite services, for administrative allocation. Wrong; 'all' is the giveaway.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Wi-Fi",
+            "definition": "Local wireless networking over radio waves; passes through walls; IEEE 802.11."
+          },
+          "b": {
+            "term": "Li-Fi",
+            "definition": "Wireless data over visible or infrared light from LEDs; needs line of sight."
+          },
+          "difference": "Radio waves versus light.",
+          "test": "If the question mentions LED bulbs or 'no electromagnetic interference', it is Li-Fi.",
+          "common_error": "Calling Li-Fi a faster version of the same radio technology."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on 5G; 'millimetre-wave bands give the widest coverage' is the trap; they give the shortest range."
+            },
+            {
+              "angle": "Pair-matching of technology and medium: Li-Fi-light, NFC-very short-range radio, optical fibre-total internal reflection."
+            },
+            {
+              "angle": "Statement on the 2023 Act: which laws it repealed, and whether satellite spectrum is auctioned or allocated."
+            },
+            {
+              "angle": "Pair-matching of body and role: TRAI-regulator, TDSAT-appeals, ITU-global spectrum; the trap makes TRAI the licensor."
+            },
+            {
+              "angle": "Assertion-reason: geostationary links have high latency (A) because the satellite is about 36,000 km away (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

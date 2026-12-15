@@ -1,0 +1,416 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-connectivity-and-development-partnerships",
+  "title": "Connectivity and development partnerships: corridors, ports and India's development assistance",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "6c1b6671-b0aa-4be3-8427-e5dbfca61817",
+    "microtopic_name": "Connectivity and development partnerships"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, annual report and country briefs (Development Partnership Administration)",
+    "Memorandum of Understanding on the India-Middle East-Europe Economic Corridor (9 September 2023)",
+    "Inter-Governmental Agreement on the International North-South Transport Corridor (2000)",
+    "Ministry of Ports, Shipping and Waterways, annual report"
+  ],
+  "one_line": "INSTC links Mumbai to Russia through Iran, IMEC links India to Europe through the Gulf, and the Kaladan project links Kolkata to Mizoram through Myanmar's Sittwe port; India objects to China's CPEC on sovereignty grounds.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "instc",
+      "prompt": "Who founded the INSTC, and when?",
+      "answer": "India, Iran and Russia, by an agreement signed at St Petersburg in September 2000; about 7,200 km.",
+      "section_key": "corridors"
+    },
+    {
+      "key": "chabahar",
+      "prompt": "Which terminal does India operate at Chabahar?",
+      "answer": "The Shahid Beheshti terminal, through India Ports Global Ltd, under a 10-year contract signed on 13 May 2024.",
+      "section_key": "ports"
+    },
+    {
+      "key": "imec",
+      "prompt": "When and where was IMEC announced?",
+      "answer": "9 September 2023, at the G20 summit in New Delhi.",
+      "section_key": "corridors"
+    },
+    {
+      "key": "kaladan",
+      "prompt": "Trace the Kaladan route.",
+      "answer": "Kolkata by sea to Sittwe, by the Kaladan river to Paletwa, then by road to Zorinpui in Mizoram.",
+      "section_key": "corridors"
+    },
+    {
+      "key": "itec",
+      "prompt": "When was the ITEC programme launched?",
+      "answer": "1964; Indian Technical and Economic Cooperation, for training and capacity building.",
+      "section_key": "aid"
+    },
+    {
+      "key": "cpec",
+      "prompt": "Why does India oppose CPEC?",
+      "answer": "It passes through Pakistan-occupied Jammu and Kashmir, which India regards as its territory.",
+      "section_key": "others"
+    },
+    {
+      "key": "pipeline",
+      "prompt": "Which was South Asia's first cross-border petroleum pipeline?",
+      "answer": "Motihari (Bihar) to Amlekhganj (Nepal), opened in 2019.",
+      "section_key": "neighbour"
+    }
+  ],
+  "sections": [
+    {
+      "key": "corridors",
+      "title": "Corridors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Corridor",
+            "Route",
+            "Status or note"
+          ],
+          "rows": [
+            [
+              "INSTC",
+              "Mumbai, Bandar Abbas, across Iran to the Caspian (Bandar Anzali or Astara), Astrakhan, Moscow, St Petersburg",
+              "Multi-modal; 13 members; cuts time against the Suez route"
+            ],
+            [
+              "IMEC",
+              "Eastern leg India to the Gulf by sea; northern leg by rail across UAE, Saudi Arabia, Jordan, Israel, then sea to Europe",
+              "Signatories: India, United States, UAE, Saudi Arabia, European Union, France, Germany, Italy"
+            ],
+            [
+              "Eastern Maritime Corridor",
+              "Chennai to Vladivostok",
+              "About 10,300 km"
+            ],
+            [
+              "Kaladan Multi-Modal Transit Transport Project",
+              "Kolkata, Sittwe, Paletwa, Zorinpui",
+              "Sittwe port opened May 2023; road leg affected by conflict in Rakhine and Chin"
+            ],
+            [
+              "India-Myanmar-Thailand Trilateral Highway",
+              "Moreh (Manipur) to Mae Sot (Thailand), about 1,360 km",
+              "Incomplete; proposed extension to Cambodia, Laos, Vietnam"
+            ],
+            [
+              "Ashgabat Agreement",
+              "Central Asia to the Persian Gulf",
+              "India joined in 2018"
+            ],
+            [
+              "TAPI pipeline",
+              "Turkmenistan, Afghanistan, Pakistan, India",
+              "Gas; stalled"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ports",
+      "title": "Ports abroad",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Port",
+            "Country",
+            "India's role"
+          ],
+          "rows": [
+            [
+              "Chabahar",
+              "Iran, Gulf of Oman",
+              "Operates a terminal; access to Afghanistan and Central Asia bypassing Pakistan"
+            ],
+            [
+              "Sittwe",
+              "Myanmar",
+              "Built under Kaladan; operated by India Ports Global"
+            ],
+            [
+              "Duqm",
+              "Oman",
+              "Access for Indian naval ships (2018)"
+            ],
+            [
+              "Sabang",
+              "Indonesia",
+              "Port development cooperation near the Malacca Strait"
+            ],
+            [
+              "Colombo West International Terminal",
+              "Sri Lanka",
+              "Built by an Indian-led consortium; opened 2025"
+            ],
+            [
+              "Haifa",
+              "Israel",
+              "Indian company holds majority stake since 2023"
+            ],
+            [
+              "Mongla and Chattogram",
+              "Bangladesh",
+              "Transit access for the North-East"
+            ],
+            [
+              "Agaléga",
+              "Mauritius",
+              "Airstrip and jetty inaugurated February 2024"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For comparison: **Gwadar** (Pakistan) and **Hambantota** (Sri Lanka, 99-year lease from 2017) are operated by Chinese firms; China's first overseas military base is at Djibouti (2017). Chabahar lies about 170 km west of Gwadar."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "chabahar-waiver",
+              "claim": "US sanctions waiver for Chabahar",
+              "value": "Revoked September 2025; a temporary waiver ran to April 2026; position after that to be checked",
+              "as_of": "2026-04-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs; US Department of State"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "neighbour",
+      "title": "Links with neighbours",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Project",
+            "Partner",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Motihari-Amlekhganj pipeline",
+              "Nepal",
+              "2019"
+            ],
+            [
+              "Jaynagar-Kurtha railway",
+              "Nepal",
+              "First broad-gauge passenger link"
+            ],
+            [
+              "India-Bangladesh Friendship Pipeline",
+              "Bangladesh",
+              "Siliguri to Parbatipur; 2023"
+            ],
+            [
+              "Agartala-Akhaura rail link; Maitri Setu over the Feni",
+              "Bangladesh",
+              "2023; 2021"
+            ],
+            [
+              "BBIN Motor Vehicles Agreement",
+              "Bangladesh, Bhutan, Nepal",
+              "Signed 2015; Bhutan yet to ratify"
+            ],
+            [
+              "Greater Malé Connectivity Project",
+              "Maldives",
+              "Bridge and causeway linking Malé with three islands"
+            ],
+            [
+              "Kokrajhar-Gelephu and Banarhat-Samtse rail links",
+              "Bhutan",
+              "Announced 2025"
+            ],
+            [
+              "Ferry and power-grid links",
+              "Sri Lanka",
+              "Nagapattinam-Kankesanthurai ferry, 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other countries' initiatives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Sponsor",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Belt and Road Initiative",
+              "China",
+              "2013",
+              "Silk Road Economic Belt and Maritime Silk Road; CPEC is its flagship; India has not joined"
+            ],
+            [
+              "Partnership for Global Infrastructure and Investment",
+              "G7",
+              "2022",
+              "USD 600 billion target by 2027; IMEC falls under it"
+            ],
+            [
+              "Global Gateway",
+              "European Union",
+              "2021",
+              "Up to EUR 300 billion"
+            ],
+            [
+              "Asia-Africa Growth Corridor",
+              "India and Japan",
+              "2017",
+              "Proposed"
+            ],
+            [
+              "Blue Dot Network",
+              "United States, Japan, Australia",
+              "2019",
+              "Certification of quality infrastructure"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India's stated objections to the Belt and Road Initiative are sovereignty (CPEC) and the need for projects to follow openness, transparency and financial sustainability; China describes the initiative as open economic cooperation."
+        }
+      ]
+    },
+    {
+      "key": "aid",
+      "title": "India's development partnership",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Development Partnership Administration",
+              "text": "Set up in the External Affairs Ministry in 2012 to handle grants, lines of credit and training."
+            },
+            {
+              "label": "Lines of credit",
+              "text": "Concessional loans through EXIM Bank under the IDEAS scheme; Bangladesh is the largest recipient."
+            },
+            {
+              "label": "Grants",
+              "text": "Bhutan receives the largest share of aid in most budgets."
+            },
+            {
+              "label": "ITEC",
+              "text": "Training slots for partner countries; e-ITEC online."
+            },
+            {
+              "label": "High Impact Community Development Projects",
+              "text": "Small grant projects in neighbours."
+            },
+            {
+              "label": "Humanitarian aid",
+              "text": "Vaccine Maitri (2021); Operation Dost (Türkiye and Syria earthquake, 2023); Operation Brahma (Myanmar earthquake, 2025)."
+            },
+            {
+              "label": "Flagship works",
+              "text": "Afghan Parliament and Salma Dam; Metro Express and Supreme Court building in Mauritius; Jaffna Cultural Centre; hydropower in Bhutan."
+            },
+            {
+              "label": "South-South forums",
+              "text": "India-Africa Forum Summit (2008, 2011, 2015); Forum for India-Pacific Islands Cooperation (2014); India-UN Development Partnership Fund (2017)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mahasagar",
+              "claim": "MAHASAGAR",
+              "value": "Announced at Port Louis, Mauritius, March 2025: Mutual and Holistic Advancement for Security and Growth Across Regions",
+              "as_of": "2025-03-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The INSTC passes through Pakistan. (2) Sittwe port is in Myanmar. (3) IMEC was announced at the 2023 G20 summit. How many are correct?",
+          "steps": [
+            "Statement 1: the corridor runs through Iran and avoids Pakistan. Wrong.",
+            "Statement 2: Rakhine State, on the Bay of Bengal. Correct.",
+            "Statement 3: correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chabahar",
+            "definition": "Iranian port on the Gulf of Oman where India runs a terminal; outside the Strait of Hormuz."
+          },
+          "b": {
+            "term": "Gwadar",
+            "definition": "Pakistani port in Balochistan, developed and operated by China under CPEC."
+          },
+          "difference": "Chabahar is in Iran with India; Gwadar is in Pakistan with China.",
+          "test": "Both face the Arabian Sea; Chabahar is the western one.",
+          "common_error": "Placing Chabahar on the Persian Gulf inside the Strait of Hormuz."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Map question: locate Chabahar, Gwadar, Sittwe, Hambantota and Duqm by country and sea."
+            },
+            {
+              "angle": "Statement set on INSTC or IMEC; member lists are altered (Pakistan or China inserted)."
+            },
+            {
+              "angle": "Pair-matching of project and country: Kaladan-Myanmar, Salma Dam-Afghanistan, Metro Express-Mauritius, Maitri Setu-Bangladesh."
+            },
+            {
+              "angle": "Ordering places on the Kaladan route from Kolkata to Mizoram."
+            },
+            {
+              "angle": "Pair-matching of initiative and sponsor: Belt and Road-China, Global Gateway-European Union, PGII-G7."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
