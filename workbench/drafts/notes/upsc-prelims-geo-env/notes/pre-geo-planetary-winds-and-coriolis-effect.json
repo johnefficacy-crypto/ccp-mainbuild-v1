@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-planetary-winds-and-coriolis-effect",
+  "title": "Planetary winds, pressure belts and the Coriolis effect",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "eaacf60f-ac56-470b-a169-e563d7282ff6",
+    "microtopic_name": "Planetary winds and Coriolis effect"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 10 (Atmospheric Circulation and Weather Systems)",
+    "World Meteorological Organization, International Meteorological Vocabulary"
+  ],
+  "one_line": "Winds blow from high to low pressure but are deflected right in the northern hemisphere and left in the southern, giving trades, westerlies and polar easterlies.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coriolis",
+      "prompt": "Where is the Coriolis force zero and where is it greatest?",
+      "answer": "Zero at the Equator and greatest at the poles; it also increases with wind speed.",
+      "section_key": "forces"
+    },
+    {
+      "key": "ferrel",
+      "prompt": "In which direction are winds deflected in each hemisphere?",
+      "answer": "To the right in the northern hemisphere and to the left in the southern (Ferrel's law).",
+      "section_key": "forces"
+    },
+    {
+      "key": "geostrophic",
+      "prompt": "What is a geostrophic wind?",
+      "answer": "An upper-air wind blowing parallel to the isobars, where pressure gradient force and Coriolis force balance.",
+      "section_key": "forces"
+    },
+    {
+      "key": "horse",
+      "prompt": "What are the horse latitudes?",
+      "answer": "The subtropical high-pressure belts near 30 degrees North and South, with calm, descending, dry air.",
+      "section_key": "belts"
+    },
+    {
+      "key": "doldrums",
+      "prompt": "What are the doldrums?",
+      "answer": "The equatorial low-pressure belt of calms where the trade winds converge (the ITCZ).",
+      "section_key": "belts"
+    },
+    {
+      "key": "roaring",
+      "prompt": "Where do the Roaring Forties blow?",
+      "answer": "In the southern hemisphere westerly belt around 40 degrees South, over nearly unbroken ocean.",
+      "section_key": "winds"
+    },
+    {
+      "key": "chinook",
+      "prompt": "What is the Chinook?",
+      "answer": "A warm, dry wind descending the eastern slopes of the Rockies; called the 'snow eater'.",
+      "section_key": "local"
+    }
+  ],
+  "sections": [
+    {
+      "key": "forces",
+      "title": "Forces that govern wind",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Force",
+            "Acts",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "**Pressure gradient force**",
+              "From high to low pressure, at right angles to isobars",
+              "Sets air in motion; close isobars mean strong wind"
+            ],
+            [
+              "**Coriolis force**",
+              "At right angles to the wind's direction",
+              "Deflects wind right (north) and left (south); **zero at the Equator**, maximum at the poles"
+            ],
+            [
+              "**Frictional force**",
+              "Against the motion, within 1 to 3 km of the surface",
+              "Slows wind; greatest over land, least over the sea"
+            ],
+            [
+              "Gravity",
+              "Downward",
+              "Holds the atmosphere; balanced by the vertical pressure gradient"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Geostrophic wind",
+              "text": "Above the friction layer the first two forces balance and wind blows **parallel to isobars**."
+            },
+            {
+              "label": "Circulation round a low",
+              "text": "Anticlockwise in the northern hemisphere and clockwise in the southern; the reverse round a high."
+            },
+            {
+              "label": "Why no cyclones at the Equator",
+              "text": "With no Coriolis force, air flows straight into a low and fills it instead of rotating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "belts",
+      "title": "Pressure belts and cells",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Belt",
+            "Latitude",
+            "Cause",
+            "Character"
+          ],
+          "rows": [
+            [
+              "**Equatorial low**",
+              "About 10 N to 10 S",
+              "Thermal: heating and rising air",
+              "Doldrums; convergence of trades (**ITCZ**); daily convectional rain"
+            ],
+            [
+              "**Subtropical highs**",
+              "About 30 N and S",
+              "Dynamic: air sinking from the Hadley cell",
+              "**Horse latitudes**; calm, dry; the great hot deserts lie here"
+            ],
+            [
+              "**Sub-polar lows**",
+              "About 60 N and S",
+              "Dynamic: warm westerlies rise over cold polar air",
+              "Stormy; birthplace of temperate cyclones"
+            ],
+            [
+              "**Polar highs**",
+              "Near the poles",
+              "Thermal: intense cold",
+              "Dense sinking air"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The belts shift north in the northern summer and south in winter, following the apparent movement of the sun. Three cells link them: the **Hadley** cell (0 to 30 degrees), the **Ferrel** cell (30 to 60) and the **Polar** cell."
+        }
+      ]
+    },
+    {
+      "key": "winds",
+      "title": "Planetary winds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Wind",
+            "From and to",
+            "Direction",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Trade winds**",
+              "Subtropical highs to equatorial low",
+              "North-east in the north, south-east in the south",
+              "Steady; wet on east coasts, dry on west coasts of continents"
+            ],
+            [
+              "**Westerlies**",
+              "Subtropical highs to sub-polar lows",
+              "South-west in the north, north-west in the south",
+              "Stronger in the south: **Roaring Forties, Furious Fifties, Shrieking Sixties**"
+            ],
+            [
+              "**Polar easterlies**",
+              "Polar highs to sub-polar lows",
+              "North-east in the north, south-east in the south",
+              "Cold and dry"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "local",
+      "title": "Seasonal and local winds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Wind",
+            "Region",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "**Loo**",
+              "Northern plains of India, May and June",
+              "Hot, dry"
+            ],
+            [
+              "**Chinook**",
+              "Eastern slopes of the Rockies",
+              "Warm, dry; melts snow"
+            ],
+            [
+              "**Foehn**",
+              "Northern slopes of the Alps",
+              "Warm, dry"
+            ],
+            [
+              "**Mistral**",
+              "Rhone valley, France",
+              "Cold"
+            ],
+            [
+              "**Bora**",
+              "Adriatic coast",
+              "Cold, dry"
+            ],
+            [
+              "**Sirocco**",
+              "Sahara to the Mediterranean",
+              "Hot, dusty"
+            ],
+            [
+              "**Harmattan**",
+              "West Africa, from the Sahara",
+              "Dry; 'the doctor'"
+            ],
+            [
+              "**Santa Ana**",
+              "Southern California",
+              "Hot, dry; fans wildfires"
+            ],
+            [
+              "**Pampero**",
+              "Pampas of Argentina",
+              "Cold"
+            ],
+            [
+              "**Norwester (Kalbaisakhi)**",
+              "West Bengal and Assam, pre-monsoon",
+              "Violent thunderstorm"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Land and sea breezes reverse daily: the **sea breeze** blows by day, when land is warmer, and the **land breeze** at night. Valley breezes blow upslope by day; cold **katabatic** winds drain downslope at night. Monsoons are the same reversal on a seasonal scale."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Coriolis force is maximum at the Equator. (2) Winds in the upper atmosphere blow parallel to the isobars. (3) The subtropical high-pressure belts are thermally induced. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the force is zero at the Equator and maximum at the poles. Wrong.",
+            "Statement 2: free of friction, pressure gradient and Coriolis forces balance; the geostrophic wind follows the isobars. Correct.",
+            "Statement 3: they are dynamically induced by sinking air; a thermal cause would give low, not high, pressure at 30 degrees. Wrong.",
+            "Count: one. Thermal versus dynamic origin of the belts is the standard trap."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trade winds",
+            "definition": "Blow from subtropical highs towards the Equator; easterly; steady."
+          },
+          "b": {
+            "term": "Westerlies",
+            "definition": "Blow from subtropical highs towards 60 degrees; westerly; variable and stormy."
+          },
+          "difference": "Same source belt, opposite destinations and directions.",
+          "test": "Tropics and east-coast rain suggest trades; 40 to 60 degrees and west-coast rain suggest westerlies.",
+          "common_error": "Naming a wind by where it blows to; winds are named by where they come from."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Coriolis force: latitude, wind speed and direction of deflection. The trap puts the maximum at the Equator."
+            },
+            {
+              "angle": "Pair-matching: local wind with region (Mistral-France, Bora-Adriatic, Harmattan-West Africa, Chinook-Rockies); Mistral and Sirocco are exchanged."
+            },
+            {
+              "angle": "Assertion-reason: westerlies are stronger in the southern hemisphere because there is little land to obstruct them."
+            },
+            {
+              "angle": "Ordering pressure belts from Equator to pole and stating which are thermal and which dynamic."
+            },
+            {
+              "angle": "Map-based: why hot deserts lie on the western margins of continents between 20 and 30 degrees."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-alternative-and-cleaner-fuels",
+  "title": "Alternative and cleaner fuels: biofuels, hydrogen and gas",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "db700d76-f035-44c5-ad88-5c7272ea41d5",
+    "microtopic_name": "Alternative and cleaner fuels"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Policy on Biofuels, 2018 and amendments of 2022",
+    "National Green Hydrogen Mission (Ministry of New and Renewable Energy, January 2023) and Green Hydrogen Standard (August 2023)",
+    "Ministry of Petroleum and Natural Gas, annual report (Ethanol Blended Petrol Programme; SATAT)",
+    "International Energy Agency, Global Hydrogen Review"
+  ],
+  "one_line": "First-generation biofuels come from food crops, second-generation from residues; green hydrogen is made by electrolysis using renewable power; India's biofuel policy set a 20% ethanol blend for 2025-26.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gens",
+      "prompt": "How do first- and second-generation biofuels differ?",
+      "answer": "First-generation fuels use food feedstock such as sugarcane, grain and vegetable oil; second-generation fuels use non-food lignocellulosic biomass such as straw and bagasse.",
+      "section_key": "biofuels"
+    },
+    {
+      "key": "e20",
+      "prompt": "What is India's ethanol blending target?",
+      "answer": "20% ethanol in petrol (E20), advanced from 2030 to the ethanol supply year 2025-26 by the 2022 amendment.",
+      "section_key": "biofuels"
+    },
+    {
+      "key": "green-h2",
+      "prompt": "What is green hydrogen?",
+      "answer": "Hydrogen made by splitting water with electricity from renewable sources; India's standard allows up to 2 kg of CO2 equivalent per kg of hydrogen.",
+      "section_key": "hydrogen"
+    },
+    {
+      "key": "grey-blue",
+      "prompt": "How do grey and blue hydrogen differ?",
+      "answer": "Both are made from natural gas; blue hydrogen adds capture and storage of the carbon dioxide.",
+      "section_key": "hydrogen"
+    },
+    {
+      "key": "nghm",
+      "prompt": "What is the production target of the National Green Hydrogen Mission?",
+      "answer": "At least 5 million tonnes of green hydrogen a year by 2030.",
+      "section_key": "hydrogen"
+    },
+    {
+      "key": "satat",
+      "prompt": "What does the SATAT scheme promote?",
+      "answer": "Compressed biogas made from agricultural residue, dung and municipal waste, sold as transport fuel.",
+      "section_key": "gas"
+    },
+    {
+      "key": "cng-lpg",
+      "prompt": "What are CNG and LPG made of?",
+      "answer": "CNG is mainly methane; LPG is a mixture of propane and butane.",
+      "section_key": "gas"
+    }
+  ],
+  "sections": [
+    {
+      "key": "biofuels",
+      "title": "Biofuels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Feedstock",
+            "Fuels"
+          ],
+          "rows": [
+            [
+              "**First**",
+              "Sugarcane juice and molasses, maize, damaged grain; edible oils",
+              "Bioethanol, biodiesel"
+            ],
+            [
+              "**Second**",
+              "Rice and wheat straw, bagasse, corn cobs, bamboo, woody biomass; non-edible oils such as jatropha; used cooking oil",
+              "Cellulosic ethanol, biodiesel"
+            ],
+            [
+              "**Third**",
+              "Micro-algae",
+              "Algal biodiesel and bio-oil"
+            ],
+            [
+              "**Fourth**",
+              "Engineered organisms; processes that also capture carbon",
+              "Advanced drop-in fuels"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ethanol",
+              "text": "Made by fermenting sugars; blended with petrol; has about two-thirds of petrol's energy per litre."
+            },
+            {
+              "label": "Biodiesel",
+              "text": "Made by **transesterification** of vegetable oil or animal fat with an alcohol; blended with diesel."
+            },
+            {
+              "label": "National Policy on Biofuels, 2018",
+              "text": "Classes fuels as 'basic' (first-generation ethanol and biodiesel) and 'advanced' (second-generation ethanol, drop-in fuels, algae-based fuels, bio-CNG); widened ethanol feedstock to include sugarcane juice, sugar beet, sorghum, damaged and surplus food grain. The **2022 amendment** advanced E20 to 2025-26."
+            },
+            {
+              "label": "Schemes",
+              "text": "Pradhan Mantri JI-VAN Yojana (2019) funds second-generation ethanol plants; RUCO collects used cooking oil for biodiesel."
+            },
+            {
+              "label": "Trade-offs",
+              "text": "Supporters cite lower oil imports, farm income and reduced tailpipe carbon monoxide. Critics point to the water demand of sugarcane, diversion of grain (the food-versus-fuel question) and lower mileage in older vehicles."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "e20-status",
+              "claim": "Ethanol blending in petrol",
+              "value": "Average blending of about 20% reported as reached during 2025",
+              "as_of": "2025-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            },
+            {
+              "key": "gba",
+              "claim": "Global Biofuels Alliance",
+              "value": "Launched at the G20 summit, New Delhi, September 2023, led by India with the United States and Brazil",
+              "as_of": "2023-09-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hydrogen",
+      "title": "Hydrogen",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Colour",
+            "How it is made"
+          ],
+          "rows": [
+            [
+              "**Grey**",
+              "Steam reforming of natural gas; carbon dioxide released"
+            ],
+            [
+              "**Blue**",
+              "As grey, with carbon capture and storage"
+            ],
+            [
+              "**Green**",
+              "Electrolysis of water using renewable electricity"
+            ],
+            [
+              "**Brown or black**",
+              "Gasification of lignite or coal"
+            ],
+            [
+              "**Pink**",
+              "Electrolysis using nuclear power"
+            ],
+            [
+              "**Turquoise**",
+              "Pyrolysis of methane, leaving solid carbon"
+            ],
+            [
+              "**White**",
+              "Naturally occurring geological hydrogen"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why hydrogen",
+              "text": "It burns or reacts in a **fuel cell** to give energy and water only; suited to steel, fertiliser, refining, shipping and heavy transport, where direct electrification is hard."
+            },
+            {
+              "label": "Difficulties",
+              "text": "Low energy per unit volume, so it must be compressed, liquefied or carried as ammonia; electrolysis is energy-intensive."
+            },
+            {
+              "label": "National Green Hydrogen Mission",
+              "text": "Approved in January 2023; target of at least **5 million tonnes a year by 2030**; the SIGHT programme gives incentives for electrolyser manufacture and hydrogen production."
+            },
+            {
+              "label": "Green ammonia and methanol",
+              "text": "Made from green hydrogen; candidates for fertiliser and shipping fuel."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nghm-outlay",
+              "claim": "Initial outlay of the National Green Hydrogen Mission",
+              "value": "Rs 19,744 crore",
+              "as_of": "2023-01-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of New and Renewable Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gas",
+      "title": "Gaseous and other fuels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fuel",
+            "Composition or source",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**CNG**",
+              "Methane, compressed",
+              "Lower particulates and sulphur than diesel"
+            ],
+            [
+              "**LNG**",
+              "Methane, liquefied at about minus 162 degrees Celsius",
+              "For long-distance transport and import by ship"
+            ],
+            [
+              "**LPG**",
+              "Propane and butane",
+              "Cooking fuel; Ujjwala scheme"
+            ],
+            [
+              "**Biogas; compressed biogas**",
+              "Methane (about 50 to 65%) and carbon dioxide from anaerobic digestion; purified and compressed",
+              "**SATAT** (2018); GOBARdhan"
+            ],
+            [
+              "**Hydrogen-CNG**",
+              "CNG with about 18% hydrogen",
+              "Tried in Delhi buses"
+            ],
+            [
+              "**Methanol; dimethyl ether**",
+              "From coal, biomass or captured carbon dioxide",
+              "NITI Aayog's methanol economy programme"
+            ],
+            [
+              "**Coal-bed methane; shale gas**",
+              "Methane held in coal seams and shale",
+              "Fossil, but cleaner-burning than coal"
+            ],
+            [
+              "**Sustainable aviation fuel**",
+              "From used cooking oil, residues or alcohol",
+              "Counts under ICAO's CORSIA scheme"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Electric mobility",
+              "text": "Supported by FAME (2015 and 2019) and PM E-DRIVE (2024); emissions depend on how the electricity is generated."
+            },
+            {
+              "label": "Flex-fuel vehicles",
+              "text": "Engines that run on petrol-ethanol blends up to very high ethanol shares."
+            },
+            {
+              "label": "Fuel quality",
+              "text": "Bharat Stage VI fuel, with 10 ppm sulphur, has been sold nationwide since April 2020."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "saf-targets",
+              "claim": "Indicative blending targets for sustainable aviation fuel",
+              "value": "1% from 2027, 2% from 2028 and 5% from 2030, initially for international flights",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Petroleum and Natural Gas; Ministry of Civil Aviation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Ethanol produced from rice straw is a second-generation biofuel. (2) Blue hydrogen is produced by electrolysis of water using solar power. (3) CNG consists mainly of propane and butane. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: straw is lignocellulosic, non-food biomass. Correct.",
+            "Statement 2: that describes green hydrogen; blue hydrogen comes from natural gas with carbon capture. Wrong.",
+            "Statement 3: CNG is methane; propane and butane make LPG. Wrong.",
+            "Count: one. Colour codes of hydrogen and the make-up of gaseous fuels are the two exchanges."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CNG",
+            "definition": "Compressed natural gas: methane stored at high pressure."
+          },
+          "b": {
+            "term": "LPG",
+            "definition": "Liquefied petroleum gas: propane and butane liquefied under moderate pressure."
+          },
+          "difference": "Methane versus propane-butane.",
+          "test": "City buses and piped gas mean methane; the kitchen cylinder means LPG.",
+          "common_error": "Saying biogas is mainly propane."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on biofuel generations and permitted feedstock under the 2018 policy; the trap excludes sugarcane juice or damaged grain."
+            },
+            {
+              "angle": "Pair-matching: hydrogen colour with process (grey, blue, green, pink, turquoise)."
+            },
+            {
+              "angle": "Statement set on the National Green Hydrogen Mission: target, year, incentives. The trap gives 50 million tonnes."
+            },
+            {
+              "angle": "Pair-matching: fuel with composition (CNG-methane, LPG-propane and butane, biogas-methane and carbon dioxide)."
+            },
+            {
+              "angle": "Assertion-reason: a hydrogen fuel-cell vehicle emits only water because hydrogen combines with oxygen to produce electricity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

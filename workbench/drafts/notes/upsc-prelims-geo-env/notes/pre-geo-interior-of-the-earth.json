@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-interior-of-the-earth",
+  "title": "Interior of the earth: layers, discontinuities and seismic waves",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "b9e2268e-9f54-4ee2-9dde-330bcf8b0bd9",
+    "microtopic_name": "Interior of the earth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth)",
+    "NCERT Class VII, Our Environment, Chapter 2",
+    "United States Geological Survey, earthquake science glossary"
+  ],
+  "one_line": "The earth has a thin crust, a mantle to 2,900 km and a liquid outer core around a solid inner core; S-waves failing to cross the outer core is the proof.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "moho",
+      "prompt": "Which discontinuity separates the crust from the mantle?",
+      "answer": "The Mohorovicic discontinuity (Moho).",
+      "section_key": "layers"
+    },
+    {
+      "key": "gutenberg",
+      "prompt": "Which discontinuity lies at about 2,900 km?",
+      "answer": "The Gutenberg discontinuity, between the mantle and the outer core.",
+      "section_key": "layers"
+    },
+    {
+      "key": "s-wave",
+      "prompt": "Why do S-waves not pass through the outer core?",
+      "answer": "S-waves are transverse and travel only through solids; the outer core is liquid.",
+      "section_key": "waves"
+    },
+    {
+      "key": "shadow",
+      "prompt": "Where is the P-wave shadow zone?",
+      "answer": "Between about 105 and 145 degrees from the epicentre; the S-wave shadow zone covers everything beyond 105 degrees.",
+      "section_key": "waves"
+    },
+    {
+      "key": "crust-el",
+      "prompt": "Which two elements are most abundant in the crust?",
+      "answer": "Oxygen (about 46.6%) and silicon (about 27.7%), followed by aluminium and iron.",
+      "section_key": "composition"
+    },
+    {
+      "key": "astheno",
+      "prompt": "What is the asthenosphere?",
+      "answer": "The weak, partly molten upper mantle extending to about 400 km; the main source of magma.",
+      "section_key": "layers"
+    },
+    {
+      "key": "scales",
+      "prompt": "What do the Richter and Mercalli scales measure?",
+      "answer": "Richter measures magnitude (energy released); Mercalli measures intensity (visible damage), on a scale of 1 to 12.",
+      "section_key": "waves"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sources",
+      "title": "How the interior is known",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The earth's radius is about **6,370 km**, yet the deepest drilling, the **Kola borehole** in Russia, reached only about **12 km**. Knowledge of the interior therefore rests mostly on indirect evidence, above all the behaviour of earthquake waves."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Direct sources",
+              "text": "Surface rock, deep mines (South African gold mines reach 3 to 4 km), deep ocean and continental drilling projects, and volcanic eruptions that bring magma to the surface."
+            },
+            {
+              "label": "Indirect sources",
+              "text": "Rise of temperature, pressure and density with depth; meteorites, which are of similar material to the earth; gravity anomalies; the magnetic field; and seismic activity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "layers",
+      "title": "Layers and discontinuities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Depth",
+            "State and material",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Crust**",
+              "About 5 km under oceans; about 30 km under continents; up to 70 km under the Himalayas",
+              "Solid, brittle; continental crust granitic (**sial**), oceanic crust basaltic (**sima**)",
+              "Oceanic crust is thinner but denser (about 3 g/cm3 against 2.7)"
+            ],
+            [
+              "**Mantle**",
+              "Moho to **2,900 km**",
+              "Solid, but the **asthenosphere** (to about 400 km) is weak and flows",
+              "Largest layer by volume, about 84%"
+            ],
+            [
+              "**Outer core**",
+              "2,900 to about 5,150 km",
+              "**Liquid**; nickel and iron (**nife**)",
+              "Its motion generates the magnetic field"
+            ],
+            [
+              "**Inner core**",
+              "About 5,150 km to the centre",
+              "**Solid**, under extreme pressure",
+              "Density about 13 g/cm3 at the centre"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Discontinuity",
+            "Separates"
+          ],
+          "rows": [
+            [
+              "Conrad",
+              "Upper and lower crust"
+            ],
+            [
+              "**Mohorovicic (Moho)**",
+              "Crust and mantle"
+            ],
+            [
+              "Repetti",
+              "Upper and lower mantle"
+            ],
+            [
+              "**Gutenberg**",
+              "Mantle and outer core"
+            ],
+            [
+              "**Lehmann**",
+              "Outer core and inner core"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **lithosphere** is the crust plus the rigid uppermost mantle, 10 to 200 km thick. It is the lithosphere, not the crust alone, that is broken into plates."
+        }
+      ]
+    },
+    {
+      "key": "waves",
+      "title": "Earthquake waves and shadow zones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Wave",
+            "Type",
+            "Travels through",
+            "Speed and effect"
+          ],
+          "rows": [
+            [
+              "**P (primary)**",
+              "Longitudinal, like sound",
+              "Solids, liquids and gases",
+              "Fastest; first to arrive"
+            ],
+            [
+              "**S (secondary)**",
+              "Transverse",
+              "**Solids only**",
+              "Slower; arrives second"
+            ],
+            [
+              "**Surface (L)**",
+              "Love and Rayleigh waves",
+              "Along the surface",
+              "Slowest; last recorded; **most destructive**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Focus and epicentre",
+              "text": "The focus (hypocentre) is the point of energy release inside the earth; the epicentre is the point on the surface directly above it."
+            },
+            {
+              "label": "Shadow zone",
+              "text": "P-waves are bent at the core boundary, leaving a band from **105 to 145 degrees** with no P-waves. S-waves are absent beyond 105 degrees, a zone covering over 40% of the surface."
+            },
+            {
+              "label": "Measurement",
+              "text": "The **Richter** scale gives magnitude; the **Mercalli** scale gives intensity from 1 to 12. Waves are recorded on a seismograph."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rank",
+            "Crust (by weight)",
+            "Whole earth (by weight)"
+          ],
+          "rows": [
+            [
+              "1",
+              "Oxygen, about 46.6%",
+              "Iron, about 35%"
+            ],
+            [
+              "2",
+              "Silicon, about 27.7%",
+              "Oxygen, about 30%"
+            ],
+            [
+              "3",
+              "Aluminium, about 8.1%",
+              "Silicon, about 15%"
+            ],
+            [
+              "4",
+              "Iron, about 5%",
+              "Magnesium, about 13%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Aluminium is the most abundant **metal** in the crust; iron is the most abundant element in the earth as a whole because of the core."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) P-waves can travel through the outer core. (2) The Lehmann discontinuity separates the mantle from the core. (3) Oceanic crust is thinner and denser than continental crust. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: P-waves pass through solids, liquids and gases, so they cross the liquid outer core, although they are refracted. Correct.",
+            "Statement 2: the mantle and core are separated by the Gutenberg discontinuity; Lehmann is inside the core. Wrong.",
+            "Statement 3: oceanic crust is about 5 km thick and basaltic, so thinner and denser. Correct.",
+            "Count: two statements are correct. The usual trap is swapping the names Gutenberg and Lehmann."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lithosphere",
+            "definition": "Crust plus rigid uppermost mantle, 10 to 200 km thick; forms the plates."
+          },
+          "b": {
+            "term": "Asthenosphere",
+            "definition": "Weak, partly molten zone of the upper mantle below the lithosphere, to about 400 km."
+          },
+          "difference": "One is rigid and broken into plates; the other is plastic and lets them move.",
+          "test": "If the question speaks of plates, it means the lithosphere; if of magma source or flow, the asthenosphere.",
+          "common_error": "Treating the crust and the lithosphere as the same layer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on seismic waves: which waves cross liquids. The trap is a statement that S-waves pass through the outer core."
+            },
+            {
+              "angle": "Pair-matching of discontinuities (Conrad, Moho, Repetti, Gutenberg, Lehmann) with the layers they separate; Gutenberg and Lehmann are swapped."
+            },
+            {
+              "angle": "Assertion-reason: the outer core is liquid because S-waves disappear beyond 105 degrees. Check that the reason actually explains the assertion."
+            },
+            {
+              "angle": "Ordering by abundance: elements of the crust (oxygen, silicon, aluminium, iron). The trap puts iron or aluminium first."
+            },
+            {
+              "angle": "Depth and thickness statements: crust under the Himalayas versus under oceans; the mantle as the largest layer by volume, not the core."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

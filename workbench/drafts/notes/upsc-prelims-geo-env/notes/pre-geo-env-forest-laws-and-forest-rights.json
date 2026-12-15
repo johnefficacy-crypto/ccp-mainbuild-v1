@@ -1,0 +1,248 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-forest-laws-and-forest-rights",
+  "title": "Forest laws and forest rights",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "7a9ef97f-03cf-491f-a0f4-01851b3df797",
+    "microtopic_name": "Forest laws and forest rights"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Forest Act, 1927 (sections 3, 20, 28, 29)",
+    "Forest (Conservation) Act, 1980, renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980 by the Amendment Act of 2023",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "T.N. Godavarman Thirumulpad v. Union of India (1996); Orissa Mining Corporation v. Ministry of Environment and Forests (2013)"
+  ],
+  "one_line": "The 1927 Act classifies forests, the 1980 Act requires Union approval to divert forest land, and the Forest Rights Act, 2006 recognises individual and community rights with the gram sabha starting the process.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "rf-pf",
+      "prompt": "How do reserved and protected forests differ?",
+      "answer": "In a reserved forest every activity is prohibited unless permitted; in a protected forest activities are allowed unless prohibited.",
+      "section_key": "ifa"
+    },
+    {
+      "key": "fca",
+      "prompt": "What does the 1980 Act require?",
+      "answer": "Prior approval of the Central Government before a State de-reserves a forest or allows forest land to be used for a non-forest purpose.",
+      "section_key": "fca"
+    },
+    {
+      "key": "cutoff",
+      "prompt": "What is the cut-off date under the Forest Rights Act?",
+      "answer": "13 December 2005; other traditional forest dwellers must also show 75 years (three generations) of residence before it.",
+      "section_key": "fra"
+    },
+    {
+      "key": "limit",
+      "prompt": "What is the ceiling on individual forest land under the Act?",
+      "answer": "The area under actual occupation, not exceeding four hectares.",
+      "section_key": "fra"
+    },
+    {
+      "key": "gramsabha",
+      "prompt": "Which authority starts the process of determining forest rights?",
+      "answer": "The Gram Sabha; claims then go to the Sub-Divisional Level Committee and the District Level Committee, whose decision is final.",
+      "section_key": "fra"
+    },
+    {
+      "key": "nodal",
+      "prompt": "Which Ministry is nodal for the Forest Rights Act?",
+      "answer": "The Ministry of Tribal Affairs.",
+      "section_key": "fra"
+    },
+    {
+      "key": "godavarman",
+      "prompt": "What did the Godavarman judgment of 1996 hold about 'forest'?",
+      "answer": "That the word must be understood in its dictionary meaning and covers any area recorded as forest in government records, irrespective of ownership.",
+      "section_key": "fca"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ifa",
+      "title": "Indian Forest Act, 1927",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Colonial forest law began with the Acts of 1865 and 1878; the 1927 Act consolidated the law on forests, transit of forest produce and duty on timber. Forests moved from the State List to the **Concurrent List** by the 42nd Amendment, 1976."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Section",
+            "Character"
+          ],
+          "rows": [
+            [
+              "**Reserved forest**",
+              "Chapter II; notified under section 20",
+              "Most restricted; rights settled by a Forest Settlement Officer; everything prohibited unless specifically permitted"
+            ],
+            [
+              "**Protected forest**",
+              "Chapter IV; section 29",
+              "State may regulate; activities permitted unless specifically prohibited"
+            ],
+            [
+              "**Village forest**",
+              "Chapter III; section 28",
+              "Reserved forest assigned to a village community"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2017 amendment removed bamboo grown outside forests from the definition of tree. National Forest Policies followed in 1894, 1952 and **1988**; the 1988 policy put ecological stability and the needs of local people first and led to Joint Forest Management in 1990."
+        }
+      ]
+    },
+    {
+      "key": "fca",
+      "title": "Forest (Conservation) Act, 1980",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Core rule",
+              "text": "No State Government or other authority may, without **prior approval of the Central Government**, de-reserve a reserved forest, use forest land for a non-forest purpose, lease it to a private person, or clear naturally grown trees for reforestation."
+            },
+            {
+              "label": "Godavarman, 1996",
+              "text": "The Supreme Court applied the Act to all areas that are forest in the dictionary sense or recorded as forest, whoever owns them."
+            },
+            {
+              "label": "2023 amendment",
+              "text": "In force from 1 December 2023. The Act now applies to land notified as forest under any law and land recorded as forest in a government record on or after 25 October 1980. Exempted: forest land within **100 km** of international borders, the Line of Control or the Line of Actual Control for strategic linear projects of national importance; up to 10 hectares for security infrastructure; up to 5 hectares in areas affected by left-wing extremism for specified public utilities; small strips along roads and railways. Zoos, safaris and eco-tourism facilities are not treated as non-forest purposes."
+            },
+            {
+              "label": "Debate",
+              "text": "The Government stated that the amendment removes ambiguity, encourages plantations on private land and meets security needs. Petitioners before the Supreme Court and several conservation groups contend that it narrows the Godavarman coverage of unrecorded forests. In February 2024 the Court directed, as an interim measure, that the Godavarman meaning continue to be followed; the matter is pending."
+            },
+            {
+              "label": "Compensatory afforestation",
+              "text": "A user agency diverting forest land pays for compensatory afforestation and **net present value**; the Compensatory Afforestation Fund Act, 2016 created national and State funds, with 90% of the money going to States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fra",
+      "title": "Forest Rights Act, 2006",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Who",
+              "Forest-dwelling **Scheduled Tribes**, and **other traditional forest dwellers** who have lived in and depended on forests for three generations (75 years) before 13 December 2005"
+            ],
+            [
+              "Individual rights",
+              "To hold and live on forest land under occupation for habitation or self-cultivation, up to **4 hectares**; heritable but not transferable"
+            ],
+            [
+              "Community rights",
+              "Nistar, grazing, fishing; ownership of **minor forest produce**; habitat rights of particularly vulnerable tribal groups; conversion of forest villages into revenue villages"
+            ],
+            [
+              "Community forest resource right",
+              "Section 3(1)(i): to protect, regenerate, conserve and manage a community forest resource"
+            ],
+            [
+              "Development facilities",
+              "Section 3(2): diversion of under one hectare each for schools, dispensaries, roads and similar facilities, on Gram Sabha recommendation"
+            ],
+            [
+              "Procedure",
+              "Gram Sabha initiates; Sub-Divisional Level Committee examines; District Level Committee gives the final decision; State Monitoring Committee oversees"
+            ],
+            [
+              "Protected areas",
+              "Rights apply in national parks and sanctuaries too; 'critical wildlife habitats' may be kept inviolate after a prescribed process and consent"
+            ],
+            [
+              "Safeguard",
+              "Section 4(5): no eviction until recognition and verification are complete"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the **Niyamgiri** case (2013) the Supreme Court held that Gram Sabhas must decide whether mining would affect the religious and cultural rights of the Dongria Kondh. The **PESA Act, 1996** separately empowers gram sabhas in Fifth Schedule areas."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Forest Rights Act, 2006: (1) The Ministry of Environment, Forest and Climate Change is its nodal Ministry. (2) The Gram Sabha initiates the process of determining forest rights. (3) Rights recognised under it are heritable but not alienable or transferable. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the nodal Ministry is Tribal Affairs. Wrong.",
+            "Statement 2: section 6 gives the Gram Sabha that role. Correct.",
+            "Statement 3: section 4(4) says so. Correct.",
+            "Count: two. Because the subject is forests, candidates assume the Environment Ministry administers the Act."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reserved forest",
+            "definition": "Fully protected; activities banned unless expressly allowed."
+          },
+          "b": {
+            "term": "Protected forest",
+            "definition": "Partly protected; activities allowed unless expressly banned."
+          },
+          "difference": "The default rule is reversed between the two.",
+          "test": "'Prohibited unless permitted' is reserved; 'permitted unless prohibited' is protected.",
+          "common_error": "Treating 'protected forest' as the stricter class because of its name."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Forest Rights Act: nodal Ministry, cut-off date, four-hectare limit, authority that initiates and that decides finally."
+            },
+            {
+              "angle": "Statement set on the 1927 Act's forest classes; the trap reverses reserved and protected."
+            },
+            {
+              "angle": "Statement set on the 2023 amendment: the 100 km exemption, the 1980 cut-off for recorded forests, activities no longer treated as non-forest."
+            },
+            {
+              "angle": "Chronological ordering: Indian Forest Act (1927), Forest (Conservation) Act (1980), National Forest Policy (1988), PESA (1996), Forest Rights Act (2006), CAF Act (2016)."
+            },
+            {
+              "angle": "Assertion-reason: forests are a concurrent subject, which is why a Union law can restrain States from diverting forest land."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

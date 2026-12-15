@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-land-resources-and-agriculture",
+  "title": "Land resources and agriculture: land use, seasons and crops",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "913b826e-eebe-412a-a39e-4b6766e14a0b",
+    "microtopic_name": "Land resources and agriculture"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 3 (Land Resources and Agriculture)",
+    "NCERT Class X, Contemporary India II, Chapter 4 (Agriculture)",
+    "Ministry of Agriculture and Farmers Welfare, Agricultural Statistics at a Glance and advance estimates"
+  ],
+  "one_line": "Land-use records sort land into nine categories; kharif, rabi and zaid are the three crop seasons; cropping intensity is gross cropped area over net sown area, times 100.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nsa",
+      "prompt": "What is net sown area?",
+      "answer": "The physical extent of land on which crops are sown and harvested in a year, counted once.",
+      "section_key": "landuse"
+    },
+    {
+      "key": "intensity",
+      "prompt": "How is cropping intensity calculated?",
+      "answer": "Gross cropped area divided by net sown area, multiplied by 100.",
+      "section_key": "landuse"
+    },
+    {
+      "key": "fallow",
+      "prompt": "How does current fallow differ from other fallow?",
+      "answer": "Current fallow is left uncultivated for one agricultural year or less; other fallow for more than one and up to five years.",
+      "section_key": "landuse"
+    },
+    {
+      "key": "seasons",
+      "prompt": "Name the three cropping seasons with one crop each.",
+      "answer": "Kharif (June to September): rice. Rabi (October to March): wheat. Zaid (April to June): watermelon.",
+      "section_key": "seasons"
+    },
+    {
+      "key": "cotton",
+      "prompt": "What does cotton need?",
+      "answer": "High temperature, light rain or irrigation, about 210 frost-free days and bright sunshine; it grows well on black soil.",
+      "section_key": "crops"
+    },
+    {
+      "key": "jute",
+      "prompt": "Which State leads in jute?",
+      "answer": "West Bengal; jute is called the golden fibre and needs well-drained fertile floodplain soil renewed each year.",
+      "section_key": "crops"
+    },
+    {
+      "key": "jhum",
+      "prompt": "What is shifting cultivation called in north-east India?",
+      "answer": "Jhum (jhumming).",
+      "section_key": "seasons"
+    }
+  ],
+  "sections": [
+    {
+      "key": "landuse",
+      "title": "Land-use categories",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land-use data come from land revenue records, so the **reporting area** can differ from the geographical area measured by the Survey of India."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Forests",
+              "Area demarcated by government for forest growth, not actual forest cover"
+            ],
+            [
+              "Barren and wasteland",
+              "Hilly terrain, deserts, ravines; cannot be cultivated with available technology"
+            ],
+            [
+              "Land put to non-agricultural uses",
+              "Settlements, roads, canals, industries"
+            ],
+            [
+              "Permanent pastures and grazing land",
+              "Mostly owned by the village panchayat or government"
+            ],
+            [
+              "Miscellaneous tree crops and groves",
+              "Orchards and fruit trees not in net sown area"
+            ],
+            [
+              "**Culturable wasteland**",
+              "Left uncultivated for more than five years; can be reclaimed"
+            ],
+            [
+              "**Current fallow**",
+              "Uncultivated for one agricultural year or less"
+            ],
+            [
+              "**Fallow other than current fallow**",
+              "Uncultivated for more than one year but less than five"
+            ],
+            [
+              "**Net sown area**",
+              "Land on which crops are sown and harvested"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gross cropped area",
+              "text": "Net sown area plus area sown more than once."
+            },
+            {
+              "label": "Cropping intensity",
+              "text": "Gross cropped area as a percentage of net sown area; it rises with irrigation and short-duration varieties."
+            },
+            {
+              "label": "Common property resources",
+              "text": "Pastures, village water bodies and community forests that all members may use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seasons",
+      "title": "Seasons and farming types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Season",
+            "Sown and harvested",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "**Kharif**",
+              "June; harvested September to October",
+              "Rice, cotton, bajra, maize, jowar, tur, moong, urad, groundnut, soybean, jute"
+            ],
+            [
+              "**Rabi**",
+              "October to December; harvested April to June",
+              "Wheat, barley, gram, peas, rapeseed and mustard"
+            ],
+            [
+              "**Zaid**",
+              "Short summer season between the two",
+              "Watermelon, muskmelon, cucumber, vegetables, fodder"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Protective irrigation",
+              "definition": "Protects crops from soil-moisture deficiency; water is spread thinly over the largest possible area."
+            },
+            {
+              "term": "Productive irrigation",
+              "definition": "Gives enough water for high productivity; more water per unit of land."
+            },
+            {
+              "term": "Dryland farming",
+              "definition": "Rain-fed farming in areas with under 75 cm of rain: ragi, bajra, moong, gram, guar."
+            },
+            {
+              "term": "Wetland farming",
+              "definition": "Rain-fed farming where rain exceeds crop needs: rice, jute, sugarcane."
+            },
+            {
+              "term": "Shifting cultivation",
+              "definition": "Slash-and-burn: **jhum** in the north-east, podu in Andhra Pradesh and Odisha, bewar in Madhya Pradesh; milpa in Mexico, ladang in Indonesia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Major crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Conditions",
+            "Leading States"
+          ],
+          "rows": [
+            [
+              "**Rice**",
+              "Above 25 degrees Celsius; over 100 cm of rain or irrigation",
+              "West Bengal, Uttar Pradesh, Punjab, Telangana"
+            ],
+            [
+              "**Wheat**",
+              "Cool growing season, bright sun at ripening; 50 to 75 cm",
+              "Uttar Pradesh, Madhya Pradesh, Punjab, Haryana"
+            ],
+            [
+              "Jowar; bajra",
+              "Rain-fed, semi-arid",
+              "Maharashtra; Rajasthan"
+            ],
+            [
+              "Gram; tur",
+              "Rabi pulse; kharif pulse",
+              "Madhya Pradesh; Maharashtra and Karnataka"
+            ],
+            [
+              "Groundnut; mustard; soybean",
+              "Kharif; rabi; kharif",
+              "Gujarat; Rajasthan; Madhya Pradesh and Maharashtra"
+            ],
+            [
+              "**Cotton**",
+              "210 frost-free days; black soil",
+              "Gujarat, Maharashtra, Telangana"
+            ],
+            [
+              "**Jute**",
+              "Hot, humid; floodplain soil",
+              "West Bengal, Bihar, Assam"
+            ],
+            [
+              "**Sugarcane**",
+              "21 to 27 degrees Celsius; 75 to 100 cm",
+              "Uttar Pradesh, Maharashtra, Karnataka"
+            ],
+            [
+              "**Tea**",
+              "Warm, moist, frost-free; well-drained slopes",
+              "Assam, West Bengal, Tamil Nadu, Kerala"
+            ],
+            [
+              "**Coffee**",
+              "Shade, hill slopes; arabica and robusta",
+              "Karnataka, Kerala, Tamil Nadu"
+            ],
+            [
+              "Rubber",
+              "Over 200 cm; above 25 degrees Celsius",
+              "Kerala"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "foodgrain",
+              "claim": "Total foodgrain production, 2024-25",
+              "value": "About 354 million tonnes (third advance estimate), a record",
+              "as_of": "2025-05-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "ranks",
+              "claim": "India's rank in world production",
+              "value": "Largest: milk, pulses, jute. Second: wheat, sugarcane, groundnut. Rice: first or second (2025 reports put India first)",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "FAO; Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Green Revolution** of the mid-1960s brought high-yielding wheat from Mexico and rice from the Philippines to irrigated Punjab, Haryana and western Uttar Pradesh. The Mains GS3 notes take up its consequences; this note keeps to the facts of land use and crops."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Land left uncultivated for three years is classed as current fallow. (2) Gram and mustard are rabi crops. (3) Cropping intensity can exceed 100%. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: three years falls in 'fallow other than current fallow'; current fallow is one year or less. Wrong.",
+            "Statement 2: both are sown in winter. Correct.",
+            "Statement 3: where land is sown twice, gross cropped area exceeds net sown area, so the ratio passes 100. Correct.",
+            "Count: two. Time limits in the fallow categories (one year, five years) are the trap."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net sown area",
+            "definition": "Land actually cropped in a year, counted once."
+          },
+          "b": {
+            "term": "Gross cropped area",
+            "definition": "Net sown area plus land sown more than once."
+          },
+          "difference": "Double-cropped land is counted once in one and twice in the other.",
+          "test": "If the figure can exceed total cultivable land, it is gross cropped area.",
+          "common_error": "Using net sown area to work out production per season."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on land-use categories; the trap confuses culturable wasteland (over five years) with fallow."
+            },
+            {
+              "angle": "Pair-matching: crop with season; groundnut and soybean are wrongly shown as rabi, gram as kharif."
+            },
+            {
+              "angle": "Pair-matching: crop with leading State; examiners exchange jute (West Bengal) and cotton (Gujarat), or coffee and tea."
+            },
+            {
+              "angle": "Assertion-reason: cotton does well on black soil because the soil retains moisture through the dry growing period."
+            },
+            {
+              "angle": "Pair-matching of local names of shifting cultivation with regions: jhum, podu, bewar, milpa, ladang."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

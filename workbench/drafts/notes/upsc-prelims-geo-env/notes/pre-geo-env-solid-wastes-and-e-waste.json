@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-solid-wastes-and-e-waste",
+  "title": "Solid wastes, bio-medical waste and e-waste",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "cb0b98ec-6f66-4710-96e1-caba6a18dbc3",
+    "microtopic_name": "Solid wastes and e-waste"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Solid Waste Management Rules, 2016; Bio-Medical Waste Management Rules, 2016; Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016",
+    "E-Waste (Management) Rules, 2022; Battery Waste Management Rules, 2022",
+    "Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal, 1989",
+    "UNITAR and ITU, Global E-waste Monitor 2024"
+  ],
+  "one_line": "Waste rules rest on segregation at source and extended producer responsibility; bio-medical waste goes into four colour-coded containers; the Basel Convention controls movement of hazardous waste across borders.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "streams",
+      "prompt": "Into which streams did the 2016 Rules require households to segregate waste?",
+      "answer": "Three: biodegradable (wet), non-biodegradable (dry) and domestic hazardous waste.",
+      "section_key": "msw"
+    },
+    {
+      "key": "bulk",
+      "prompt": "Who is a bulk waste generator under the 2016 Rules?",
+      "answer": "An entity generating more than 100 kg of waste a day; it must process its biodegradable waste on site as far as possible.",
+      "section_key": "msw"
+    },
+    {
+      "key": "bmw",
+      "prompt": "What goes into yellow and red bio-medical waste bags?",
+      "answer": "Yellow: anatomical, soiled and pharmaceutical waste for incineration. Red: contaminated recyclable plastic such as tubing and syringes without needles.",
+      "section_key": "bmw"
+    },
+    {
+      "key": "epr",
+      "prompt": "What is extended producer responsibility?",
+      "answer": "The producer's obligation to collect and recycle a set share of the products it places on the market, proved through registered recyclers.",
+      "section_key": "ewaste"
+    },
+    {
+      "key": "basel",
+      "prompt": "What does the Basel Convention regulate?",
+      "answer": "Transboundary movement and disposal of hazardous wastes; adopted 1989, in force 1992.",
+      "section_key": "conventions"
+    },
+    {
+      "key": "rohs",
+      "prompt": "Which substances are restricted in electronic equipment?",
+      "answer": "Lead, mercury, cadmium, hexavalent chromium, polybrominated biphenyls and polybrominated diphenyl ethers.",
+      "section_key": "ewaste"
+    },
+    {
+      "key": "wte",
+      "prompt": "Why is incineration of mixed waste a concern?",
+      "answer": "Burning chlorinated plastics releases dioxins and furans; Indian waste is also wet and low in calorific value.",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "msw",
+      "title": "Municipal solid waste",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Solid Waste Management Rules, 2016** replaced the Municipal Solid Wastes Rules, 2000 and extended beyond municipal limits to census towns, industrial townships, railways, airports, ports and places of pilgrimage."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Generator's duty",
+              "text": "Segregate at source and hand over to authorised collectors; no littering, burning or burial of waste."
+            },
+            {
+              "label": "Fees and fines",
+              "text": "Local bodies may levy user fees and spot fines."
+            },
+            {
+              "label": "Bulk generators",
+              "text": "Institutions, markets and gated communities above the threshold handle their own wet waste by composting or biomethanation."
+            },
+            {
+              "label": "Producers",
+              "text": "Makers of sanitary products and of non-biodegradable packaging must help set up collection systems."
+            },
+            {
+              "label": "Landfill",
+              "text": "Only for residual, non-recyclable, non-combustible inert waste; old dumps are to be cleared by **biomining**."
+            },
+            {
+              "label": "Waste to energy",
+              "text": "Non-recyclable waste with a calorific value of 1,500 kcal per kg or more is to be used for energy, not landfilled."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "swm-2026",
+              "claim": "Revised Solid Waste Management Rules",
+              "value": "Notified 2026 to replace the 2016 Rules; four streams (wet, dry, sanitary, special care); details need checking",
+              "as_of": "2026-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Treatment methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Suited to",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Composting; vermicomposting**",
+              "Wet biodegradable waste",
+              "Earthworms such as Eisenia fetida speed the process"
+            ],
+            [
+              "**Biomethanation**",
+              "Wet waste, dung",
+              "Anaerobic digestion gives biogas and slurry; GOBARdhan scheme"
+            ],
+            [
+              "**Sanitary landfill**",
+              "Inert residue",
+              "Lined and covered; leachate and methane must be managed"
+            ],
+            [
+              "**Incineration**",
+              "Combustible and infectious waste",
+              "Volume falls sharply; risk of dioxins and furans"
+            ],
+            [
+              "**Pyrolysis; plasma gasification**",
+              "Plastics, hazardous waste",
+              "Heating with little or no oxygen to yield gas, oil and char"
+            ],
+            [
+              "**Bioremediation; biomining**",
+              "Contaminated soil; legacy dumps",
+              "Microbes degrade waste; dump is excavated and sorted"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Swachh Bharat Mission-Urban 2.0 (2021) aims at 'garbage-free cities' through full segregation, processing and remediation of legacy dumpsites."
+        }
+      ]
+    },
+    {
+      "key": "bmw",
+      "title": "Bio-medical waste",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Colour",
+            "Contents",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "**Yellow**",
+              "Human and animal anatomical waste, soiled dressings, expired medicines, laboratory waste",
+              "Incineration or deep burial"
+            ],
+            [
+              "**Red**",
+              "Contaminated recyclable plastic: tubing, catheters, IV sets, syringes without needles, gloves",
+              "Autoclaving or microwaving, then recycling"
+            ],
+            [
+              "**White (translucent)**",
+              "Sharps: needles, scalpels, blades",
+              "Sterilisation and shredding or encapsulation"
+            ],
+            [
+              "**Blue**",
+              "Glassware and metallic body implants",
+              "Disinfection, then recycling"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2016 Rules also phased out chlorinated plastic bags and gloves, and require bar-coding of bags and pre-treatment of laboratory and blood waste on site."
+        }
+      ]
+    },
+    {
+      "key": "ewaste",
+      "title": "E-waste and batteries",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "E-Waste (Management) Rules, 2022",
+              "text": "In force from 1 April 2023, replacing the 2016 Rules. Manufacturers, producers, refurbishers and recyclers must register on a CPCB portal; over 100 categories of equipment are covered, including solar photovoltaic modules."
+            },
+            {
+              "label": "EPR targets",
+              "text": "Producers must recycle through registered recyclers a rising share of the e-waste attributable to them: 60% in the first two years, then 70%, then 80% from 2027-28. Recyclers generate tradable EPR certificates."
+            },
+            {
+              "label": "Hazards",
+              "text": "Lead and cadmium in circuit boards and batteries, mercury in switches and lamps, brominated flame retardants in plastics; informal burning and acid leaching release them."
+            },
+            {
+              "label": "Battery Waste Management Rules, 2022",
+              "text": "EPR for all battery types, with minimum recovery of materials and use of recycled content in new batteries."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gem-2024",
+              "claim": "E-waste generated worldwide in 2022",
+              "value": "62 million tonnes, of which 22.3% was documented as properly collected and recycled",
+              "as_of": "2024-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Global E-waste Monitor 2024 (UNITAR, ITU)"
+            },
+            {
+              "key": "gem-india",
+              "claim": "India's rank among e-waste generators",
+              "value": "Third, after China and the United States",
+              "as_of": "2024-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Global E-waste Monitor 2024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "conventions",
+      "title": "Chemicals and waste conventions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Convention",
+            "Adopted",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "**Basel**",
+              "1989",
+              "Transboundary movement of hazardous wastes; plastic-waste amendments adopted 2019"
+            ],
+            [
+              "**Rotterdam**",
+              "1998",
+              "Prior informed consent for trade in certain hazardous chemicals and pesticides"
+            ],
+            [
+              "**Stockholm**",
+              "2001",
+              "Persistent organic pollutants"
+            ],
+            [
+              "**Minamata**",
+              "2013",
+              "Mercury"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Under the Bio-Medical Waste Management Rules, 2016, used needles go into the red bag. (2) The Basel Convention deals with persistent organic pollutants. (3) The E-Waste (Management) Rules, 2022 cover solar photovoltaic panels. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: sharps go into the white translucent puncture-proof container; red is for contaminated recyclable plastic. Wrong.",
+            "Statement 2: Basel covers hazardous waste movement; persistent organic pollutants fall under Stockholm. Wrong.",
+            "Statement 3: solar modules, panels and cells are listed. Correct.",
+            "Count: one. The three chemical conventions are exchanged; fix each to its subject."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Basel Convention",
+            "definition": "1989; controls cross-border movement of hazardous wastes."
+          },
+          "b": {
+            "term": "Rotterdam Convention",
+            "definition": "1998; prior informed consent for trade in listed hazardous chemicals."
+          },
+          "difference": "Wastes versus traded chemicals and pesticides.",
+          "test": "'Prior informed consent procedure' points to Rotterdam.",
+          "common_error": "Saying Basel bans all trade in waste; it regulates and requires consent."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the 2016 solid waste rules: who must segregate, bulk generators, user fees, application beyond municipal areas."
+            },
+            {
+              "angle": "Pair-matching: bio-medical waste colour with contents (yellow-anatomical, red-plastics, white-sharps, blue-glass)."
+            },
+            {
+              "angle": "Pair-matching: convention with subject (Basel, Rotterdam, Stockholm, Minamata)."
+            },
+            {
+              "angle": "Statement set on extended producer responsibility under the e-waste, battery and plastic rules."
+            },
+            {
+              "angle": "Assertion-reason: incinerating mixed municipal waste is discouraged because burning chlorinated plastic produces dioxins."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

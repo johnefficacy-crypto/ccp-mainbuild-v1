@@ -1,0 +1,395 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-climate-treaties-institutions-initiatives",
+  "title": "Climate treaties, institutions and initiatives",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "69f5f696-e1f0-4a23-95e0-447297437ac3",
+    "microtopic_name": "Climate treaties, institutions and initiatives"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Framework Convention on Climate Change, 1992; Kyoto Protocol, 1997; Paris Agreement, 2015",
+    "UNFCCC decisions of COP26 to COP30",
+    "Government of India, National Action Plan on Climate Change (2008) and updated Nationally Determined Contribution (2022)",
+    "Intergovernmental Panel on Climate Change, principles and procedures"
+  ],
+  "one_line": "The UNFCCC (1992) sets the framework, the Kyoto Protocol (1997) bound developed countries, and the Paris Agreement (2015) asks every party for nationally determined contributions reviewed by a five-yearly global stocktake.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "unfccc",
+      "prompt": "When was the UNFCCC adopted and what principle does it rest on?",
+      "answer": "At the Rio Earth Summit, 1992 (in force 1994); common but differentiated responsibilities and respective capabilities.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "kyoto",
+      "prompt": "When did the Kyoto Protocol enter into force?",
+      "answer": "On 16 February 2005; adopted in 1997, its first commitment period ran from 2008 to 2012.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "paris",
+      "prompt": "What is the temperature goal of the Paris Agreement?",
+      "answer": "To hold warming well below 2 degrees Celsius above pre-industrial levels and pursue efforts to limit it to 1.5.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "ipcc",
+      "prompt": "Who set up the IPCC and when?",
+      "answer": "The World Meteorological Organization and the UN Environment Programme, in 1988; it assesses science and does not conduct research.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "gcf",
+      "prompt": "Where is the Green Climate Fund based?",
+      "answer": "Songdo, Incheon, Republic of Korea; it was agreed at Cancun in 2010.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "isa",
+      "prompt": "Where is the International Solar Alliance headquartered?",
+      "answer": "Gurugram, Haryana; it was launched by India and France at COP21 in 2015.",
+      "section_key": "india"
+    },
+    {
+      "key": "napcc",
+      "prompt": "How many missions does the National Action Plan on Climate Change have?",
+      "answer": "Eight, launched in 2008.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "treaties",
+      "title": "The three treaties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "UNFCCC",
+            "Kyoto Protocol",
+            "Paris Agreement"
+          ],
+          "rows": [
+            [
+              "Adopted",
+              "1992, Rio de Janeiro",
+              "1997, COP3",
+              "2015, COP21"
+            ],
+            [
+              "In force",
+              "1994",
+              "2005",
+              "4 November 2016"
+            ],
+            [
+              "Obligations",
+              "Framework; no binding targets",
+              "Binding targets for developed (Annex I) countries",
+              "Every party submits a nationally determined contribution"
+            ],
+            [
+              "Approach",
+              "Principles and reporting",
+              "Top-down",
+              "Bottom-up, with a ratchet every five years"
+            ],
+            [
+              "Notes",
+              "Secretariat at Bonn; one of three Rio conventions",
+              "Average 5% cut below 1990 in 2008-2012; Doha Amendment for 2013-2020",
+              "Global stocktake every five years; enhanced transparency framework"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Annex I lists industrialised countries and economies in transition; Annex II, a subset, must provide finance and technology. Developing countries are non-Annex I parties. Negotiating groups include the G77 and China, **BASIC** (Brazil, South Africa, India, China), the Like-Minded Developing Countries, the Alliance of Small Island States and the Least Developed Countries."
+        }
+      ]
+    },
+    {
+      "key": "cops",
+      "title": "Conferences to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "COP",
+            "Place and year",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "COP3",
+              "Kyoto, 1997",
+              "Kyoto Protocol"
+            ],
+            [
+              "COP13",
+              "Bali, 2007",
+              "Bali Road Map"
+            ],
+            [
+              "COP15",
+              "Copenhagen, 2009",
+              "Pledge of 100 billion US dollars a year by 2020"
+            ],
+            [
+              "COP16",
+              "Cancun, 2010",
+              "Green Climate Fund"
+            ],
+            [
+              "COP19",
+              "Warsaw, 2013",
+              "Mechanism on loss and damage; REDD+ framework"
+            ],
+            [
+              "COP21",
+              "Paris, 2015",
+              "Paris Agreement"
+            ],
+            [
+              "COP26",
+              "Glasgow, 2021",
+              "Paris rulebook completed; 'phase-down' of unabated coal power; India's Panchamrit"
+            ],
+            [
+              "COP27",
+              "Sharm el-Sheikh, 2022",
+              "Decision to create a loss and damage fund"
+            ],
+            [
+              "COP28",
+              "Dubai, 2023",
+              "First global stocktake; 'transitioning away from fossil fuels'; tripling renewables by 2030"
+            ],
+            [
+              "COP29",
+              "Baku, 2024",
+              "New finance goal: at least 300 billion US dollars a year by 2035 from developed countries"
+            ],
+            [
+              "COP30",
+              "Belem, 2025",
+              "Held in the Amazon; decisions on adaptation finance and implementation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cop31",
+              "claim": "COP31, Antalya, Turkiye, November 2026",
+              "value": "Reported to have closed without consensus on a cover decision; from secondary sources, to be verified",
+              "as_of": "2026-11-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNFCCC"
+            },
+            {
+              "key": "us-paris",
+              "claim": "United States and the Paris Agreement",
+              "value": "Second withdrawal notified in January 2025, taking effect one year later",
+              "as_of": "2026-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations Treaty Collection"
+            },
+            {
+              "key": "icj-ao",
+              "claim": "International Court of Justice advisory opinion on climate obligations",
+              "value": "Delivered 23 July 2025: States have legal obligations to protect the climate system",
+              "as_of": "2025-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "International Court of Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Institutions and funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Set up",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**IPCC**",
+              "1988, by WMO and UNEP",
+              "Assessment reports; Sixth Assessment completed 2023; shared the Nobel Peace Prize in 2007"
+            ],
+            [
+              "**Global Environment Facility**",
+              "1991",
+              "Financial mechanism for several conventions: climate, biodiversity, desertification, POPs, mercury"
+            ],
+            [
+              "**Green Climate Fund**",
+              "2010",
+              "Largest dedicated climate fund; mitigation and adaptation"
+            ],
+            [
+              "**Adaptation Fund**",
+              "Under the Kyoto Protocol",
+              "Financed partly by a levy on carbon credits"
+            ],
+            [
+              "**Fund for responding to Loss and Damage**",
+              "Agreed 2022, operationalised 2023",
+              "Hosted initially by the World Bank"
+            ],
+            [
+              "SBSTA and SBI",
+              "Under the Convention",
+              "Subsidiary bodies for scientific advice and implementation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's commitments and initiatives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Panchamrit (COP26)",
+              "text": "500 GW of non-fossil capacity by 2030; half of energy requirement from renewables by 2030; one billion tonnes less projected emissions by 2030; 45% lower emissions intensity by 2030; net zero by 2070."
+            },
+            {
+              "label": "Updated NDC (2022)",
+              "text": "Formalised the intensity and non-fossil capacity targets and added Mission LiFE."
+            },
+            {
+              "label": "National Action Plan on Climate Change",
+              "text": "Eight missions: Solar; Enhanced Energy Efficiency; Sustainable Habitat; Water; Sustaining the Himalayan Ecosystem; Green India; Sustainable Agriculture; Strategic Knowledge for Climate Change."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Launched",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "**International Solar Alliance**",
+              "2015, with France",
+              "Solar deployment; treaty-based body headquartered in India"
+            ],
+            [
+              "**Coalition for Disaster Resilient Infrastructure**",
+              "2019, UN Climate Action Summit",
+              "Resilient infrastructure; secretariat in New Delhi"
+            ],
+            [
+              "**Leadership Group for Industry Transition**",
+              "2019, with Sweden",
+              "Low-carbon heavy industry"
+            ],
+            [
+              "**One Sun One World One Grid**",
+              "2021, with the United Kingdom",
+              "Interconnected solar grids"
+            ],
+            [
+              "**Infrastructure for Resilient Island States**",
+              "2021, COP26",
+              "Small island developing States"
+            ],
+            [
+              "**Mission LiFE**",
+              "Announced 2021; launched 2022",
+              "Lifestyle for Environment"
+            ],
+            [
+              "**Global Biofuels Alliance**",
+              "2023, G20 New Delhi",
+              "Biofuel trade and standards"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Kyoto Protocol placed binding emission targets on all parties. (2) Under the Paris Agreement, the global stocktake takes place every five years. (3) The IPCC conducts its own climate research. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: only developed countries listed in Annex B had targets. Wrong.",
+            "Statement 2: the first was concluded in 2023. Correct.",
+            "Statement 3: it assesses published literature; it does no research or monitoring of its own. Wrong.",
+            "Count: one. Who is bound, and how, is the difference between Kyoto and Paris."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kyoto Protocol",
+            "definition": "Binding, negotiated targets for developed countries only."
+          },
+          "b": {
+            "term": "Paris Agreement",
+            "definition": "Self-determined contributions from all parties; binding procedure, not binding targets."
+          },
+          "difference": "Top-down for some versus bottom-up for all.",
+          "test": "'NDC', 'stocktake' and '1.5 degrees' belong to Paris.",
+          "common_error": "Saying Paris penalises countries that miss their NDC targets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering: UNFCCC (1992), Kyoto (1997), Copenhagen (2009), Paris (2015), Glasgow (2021), Dubai (2023)."
+            },
+            {
+              "angle": "Pair-matching: COP with outcome (Cancun-Green Climate Fund, Warsaw-loss and damage mechanism, Dubai-global stocktake, Baku-finance goal)."
+            },
+            {
+              "angle": "Statement set on India's Panchamrit and NDC; the trap changes 2070 to 2050 or intensity to absolute emissions."
+            },
+            {
+              "angle": "Pair-matching: initiative with partner and headquarters (ISA-France-Gurugram, CDRI-New Delhi, LeadIT-Sweden)."
+            },
+            {
+              "angle": "Statement set on the IPCC, GEF and GCF: parent bodies, location and function."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

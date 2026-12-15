@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-plate-tectonics",
+  "title": "Plate tectonics: drift, sea-floor spreading and plate boundaries",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "2f44b4db-8b0d-4504-8161-5a04ea33a707",
+    "microtopic_name": "Plate tectonics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 4 (Distribution of Oceans and Continents)",
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)",
+    "United States Geological Survey, This Dynamic Earth"
+  ],
+  "one_line": "Seven major lithospheric plates move over the asthenosphere; crust is created at divergent boundaries, destroyed at convergent ones and conserved at transform boundaries.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wegener",
+      "prompt": "Who proposed continental drift and when?",
+      "answer": "Alfred Wegener, in 1912; he named the supercontinent Pangaea and the ocean Panthalassa.",
+      "section_key": "theories"
+    },
+    {
+      "key": "hess",
+      "prompt": "Who proposed sea-floor spreading?",
+      "answer": "Harry Hess, in 1961, using ocean-floor mapping and palaeomagnetic data.",
+      "section_key": "theories"
+    },
+    {
+      "key": "plates",
+      "prompt": "Name the seven major plates.",
+      "answer": "Pacific, North American, South American, Eurasian, African, Antarctic and Indo-Australian (India-Australia-New Zealand).",
+      "section_key": "plates"
+    },
+    {
+      "key": "transform",
+      "prompt": "What happens at a transform boundary?",
+      "answer": "Plates slide past each other; crust is neither produced nor destroyed. Example: San Andreas Fault.",
+      "section_key": "boundaries"
+    },
+    {
+      "key": "himalaya",
+      "prompt": "Which type of convergence built the Himalayas?",
+      "answer": "Continent-continent convergence of the Indian and Eurasian plates.",
+      "section_key": "boundaries"
+    },
+    {
+      "key": "rates",
+      "prompt": "Where is spreading fastest and slowest?",
+      "answer": "Fastest at the East Pacific Rise (over 15 cm a year); slowest at the Arctic Ridge (under 2.5 cm a year).",
+      "section_key": "plates"
+    },
+    {
+      "key": "deccan",
+      "prompt": "When did the Deccan Traps form?",
+      "answer": "About 60 million years ago, as the Indian plate moved north over a hotspot.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "theories",
+      "title": "From drift to plates",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Author and year",
+            "Core idea"
+          ],
+          "rows": [
+            [
+              "**Continental drift**",
+              "Alfred Wegener, 1912",
+              "All continents formed one landmass, **Pangaea**, in one ocean, **Panthalassa**; it split into **Laurasia** (north) and **Gondwanaland** (south), separated by the Tethys Sea"
+            ],
+            [
+              "**Convection currents**",
+              "Arthur Holmes, 1930s",
+              "Heat from radioactive decay drives currents in the mantle; supplies the force Wegener lacked"
+            ],
+            [
+              "**Sea-floor spreading**",
+              "Harry Hess, 1961",
+              "New crust forms at mid-ocean ridges and is consumed at trenches"
+            ],
+            [
+              "**Plate tectonics**",
+              "McKenzie and Parker, and Morgan, 1967",
+              "The lithosphere is broken into rigid plates that move over the asthenosphere"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wegener's evidence",
+              "text": "Jigsaw fit of Africa and South America; rocks of the same age across oceans; **tillite** of Gondwana in six landmasses; placer gold in Ghana with no local source rock (the source lies in Brazil); fossils of **Mesosaurus**, **Glossopteris** and the lemurs of India, Madagascar and Africa."
+            },
+            {
+              "label": "Forces he proposed",
+              "text": "Pole-fleeing force and tidal force. Both were judged far too weak, which is why the theory was rejected."
+            },
+            {
+              "label": "Proof of spreading",
+              "text": "Rocks are youngest at the ridge crest and older away from it; magnetic stripes are symmetrical on both sides; ocean-floor sediments are thin; ocean crust is nowhere older than about 200 million years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "plates",
+      "title": "The plates",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A plate may be continental, oceanic or both; the Pacific plate is largely oceanic, the Eurasian largely continental. Plates, not continents, move."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Minor plate",
+            "Location"
+          ],
+          "rows": [
+            [
+              "**Cocos**",
+              "Between Central America and the Pacific plate"
+            ],
+            [
+              "**Nazca**",
+              "Between South America and the Pacific plate"
+            ],
+            [
+              "**Arabian**",
+              "Mostly the Saudi Arabian landmass"
+            ],
+            [
+              "**Philippine**",
+              "Between the Asiatic and Pacific plates"
+            ],
+            [
+              "**Caroline**",
+              "Between the Philippine and Indian plates, north of New Guinea"
+            ],
+            [
+              "**Fuji**",
+              "North-east of Australia"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Spreading rates vary: the **Arctic Ridge** is slowest (under 2.5 cm a year) and the **East Pacific Rise** near Easter Island fastest (over 15 cm a year)."
+        }
+      ]
+    },
+    {
+      "key": "boundaries",
+      "title": "Three kinds of boundary",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Boundary",
+            "Motion",
+            "Crust",
+            "Features and examples"
+          ],
+          "rows": [
+            [
+              "**Divergent**",
+              "Plates move apart",
+              "Created",
+              "Mid-ocean ridges, rift valleys; **Mid-Atlantic Ridge**, East African Rift"
+            ],
+            [
+              "**Convergent: ocean-continent**",
+              "Denser ocean plate subducts",
+              "Destroyed",
+              "Trench and fold mountains with volcanoes; **Andes**, Peru-Chile Trench"
+            ],
+            [
+              "**Convergent: ocean-ocean**",
+              "Older plate subducts",
+              "Destroyed",
+              "Trench and island arc; **Mariana Trench**, Japan, Aleutians"
+            ],
+            [
+              "**Convergent: continent-continent**",
+              "Neither subducts readily",
+              "Thickened",
+              "Fold mountains, no volcanoes; **Himalayas**, Alps"
+            ],
+            [
+              "**Transform**",
+              "Plates slide past",
+              "Conserved",
+              "Faults at right angles to ridges; **San Andreas Fault**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Movement of the Indian plate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extent",
+              "text": "It includes peninsular India and the Australian continent. Its northern edge is the Himalayan subduction zone; its eastern edge runs through the Rakhine (Arakan Yoma) mountains to the Java Trench."
+            },
+            {
+              "label": "Journey",
+              "text": "India lay near 50 degrees south about 140 million years ago, separated from Asia by the **Tethys Sea**."
+            },
+            {
+              "label": "Deccan Traps",
+              "text": "Outpouring of basalt about **60 million years ago**, lasting a long period."
+            },
+            {
+              "label": "Collision",
+              "text": "India met Asia about 40 to 50 million years ago, starting the uplift of the Himalayas, which is still continuing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The theory of sea-floor spreading was proposed by Harry Hess. (2) At a transform boundary, crust is neither created nor destroyed. (3) The Himalayas were formed by ocean-continent convergence. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Hess, 1961. Correct.",
+            "Statement 2: plates slide horizontally; lithosphere is conserved. Correct.",
+            "Statement 3: the Tethys floor was consumed earlier, but the range itself is the product of continent-continent collision; ocean-continent convergence gives the Andes. Wrong.",
+            "Count: two. The trap is a statement that sounds half right because an ocean once lay between the plates."
+          ],
+          "answer": "Only two (statements 1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Continental drift",
+            "definition": "Wegener's 1912 idea that continents plough through the ocean floor, driven by pole-fleeing and tidal forces."
+          },
+          "b": {
+            "term": "Plate tectonics",
+            "definition": "1967 theory that rigid lithospheric plates, carrying continents and ocean floor, move over the asthenosphere."
+          },
+          "difference": "Drift moves continents; plate tectonics moves plates, and has a workable driving force.",
+          "test": "A question naming convection, ridges, trenches or subduction is about plate tectonics.",
+          "common_error": "Crediting Wegener with convection currents or sea-floor spreading."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on boundary types: where crust is created, destroyed or conserved. The trap states that crust is destroyed at transform boundaries."
+            },
+            {
+              "angle": "Pair-matching: minor plate with location (Cocos, Nazca, Caroline, Fuji). Cocos and Nazca are swapped."
+            },
+            {
+              "angle": "Chronological ordering: Wegener (1912), Holmes (1930s), Hess (1961), plate tectonics (1967)."
+            },
+            {
+              "angle": "Assertion-reason: the Himalayas have no active volcanoes because continental crust does not subduct readily."
+            },
+            {
+              "angle": "Map-based: identify the plate boundary that explains the Andes, the Mid-Atlantic Ridge, the Mariana Trench or the San Andreas Fault."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-solar-radiation-heat-balance-temperature",
+  "title": "Solar radiation, heat balance and temperature",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "6cfd3c3c-80c4-4cce-8ab5-0a037a8b9dbe",
+    "microtopic_name": "Solar radiation, heat balance and temperature"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 9 (Solar Radiation, Heat Balance and Temperature)",
+    "IPCC Sixth Assessment Report (AR6), Synthesis Report 2023 (energy budget)"
+  ],
+  "one_line": "Of 100 units of insolation, 35 are reflected (albedo) and 65 absorbed; the atmosphere is heated mainly from below by long-wave terrestrial radiation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "albedo",
+      "prompt": "What is the albedo of the earth in the NCERT heat budget?",
+      "answer": "35 units out of 100: 27 reflected by clouds, 6 scattered by the atmosphere and 2 by snow and ice.",
+      "section_key": "budget"
+    },
+    {
+      "key": "absorbed",
+      "prompt": "How are the 65 absorbed units divided?",
+      "answer": "14 units by the atmosphere and 51 by the earth's surface.",
+      "section_key": "budget"
+    },
+    {
+      "key": "terrestrial",
+      "prompt": "How is the atmosphere mainly heated?",
+      "answer": "By long-wave terrestrial radiation from the surface, absorbed by carbon dioxide and other greenhouse gases.",
+      "section_key": "heating"
+    },
+    {
+      "key": "inversion",
+      "prompt": "What conditions favour a temperature inversion?",
+      "answer": "A long winter night, clear sky and still air; cold air draining into valleys also produces it.",
+      "section_key": "temperature"
+    },
+    {
+      "key": "advection",
+      "prompt": "What is advection?",
+      "answer": "Horizontal transfer of heat by moving air; the loo of northern India is an advection process.",
+      "section_key": "heating"
+    },
+    {
+      "key": "surplus",
+      "prompt": "Which latitudes have a radiation surplus?",
+      "answer": "Those between about 40 degrees North and South; regions nearer the poles have a deficit.",
+      "section_key": "budget"
+    },
+    {
+      "key": "range",
+      "prompt": "Where is the annual range of temperature highest?",
+      "answer": "Over north-eastern Eurasia (Siberia), where it exceeds 60 degrees Celsius.",
+      "section_key": "temperature"
+    }
+  ],
+  "sections": [
+    {
+      "key": "insolation",
+      "title": "Insolation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Insolation** is incoming solar radiation, received as short waves. The earth intercepts a tiny share of the sun's output; the top of the atmosphere receives about **1.94 calories per square centimetre per minute** (the solar constant, about 1,361 watts per square metre)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Factors",
+              "text": "Rotation of the earth; the angle of the sun's rays (latitude); length of day; transparency of the atmosphere; and the configuration of land."
+            },
+            {
+              "label": "Where it is highest",
+              "text": "Over the **subtropical deserts**, not the Equator, because cloud is least there."
+            },
+            {
+              "label": "Seasonal quirk",
+              "text": "At the same latitude, continents receive more insolation than oceans. The earth's nearness to the sun in January matters little beside the angle of the rays."
+            },
+            {
+              "label": "Colour of the sky",
+              "text": "Scattering of shorter wavelengths makes the sky blue; at sunrise and sunset the longer path leaves red."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget",
+      "title": "The heat budget",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Units",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Incoming at top of atmosphere",
+              "100",
+              "Short-wave radiation"
+            ],
+            [
+              "Reflected to space (**albedo**)",
+              "35",
+              "Clouds 27; scattered by atmosphere 6; snow and ice 2"
+            ],
+            [
+              "Absorbed by the atmosphere",
+              "14",
+              "Directly from sunlight"
+            ],
+            [
+              "Absorbed by the surface",
+              "51",
+              "Land and oceans"
+            ],
+            [
+              "Surface radiates directly to space",
+              "17",
+              "Long-wave"
+            ],
+            [
+              "Surface passes to the atmosphere",
+              "34",
+              "Radiation 6; convection and turbulence 9; latent heat of condensation 19"
+            ],
+            [
+              "Atmosphere radiates to space",
+              "48",
+              "14 absorbed directly plus 34 from the surface"
+            ],
+            [
+              "Total returned",
+              "100",
+              "35 reflected plus 17 plus 48"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The balance holds for the earth as a whole, not for each latitude. There is a **surplus** between about 40 N and 40 S and a **deficit** towards the poles; winds and ocean currents carry the surplus poleward, so the tropics do not heat up indefinitely."
+        }
+      ]
+    },
+    {
+      "key": "heating",
+      "title": "How the atmosphere is heated",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Conduction",
+              "definition": "Transfer by contact; heats the lowest layer of air touching the ground."
+            },
+            {
+              "term": "Convection",
+              "definition": "Vertical transfer by rising warm air; confined to the troposphere."
+            },
+            {
+              "term": "Advection",
+              "definition": "Horizontal transfer by wind; more important than convection in the middle latitudes for daily weather changes."
+            },
+            {
+              "term": "Terrestrial radiation",
+              "definition": "Long-wave radiation from the surface, absorbed by carbon dioxide, water vapour and other gases; the atmosphere is thus heated from below."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "temperature",
+      "title": "Distribution and inversion",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Controls",
+              "text": "Latitude, altitude, distance from the sea, air masses and ocean currents, and local aspect."
+            },
+            {
+              "label": "Normal lapse rate",
+              "text": "**6.5 degrees Celsius per 1,000 m**."
+            },
+            {
+              "label": "Isotherms",
+              "text": "Run roughly parallel to latitudes; in **January** they bend north over the oceans and south over the continents in the northern hemisphere, the reverse of July. They are more regular in the southern hemisphere, which is mostly ocean."
+            },
+            {
+              "label": "Range",
+              "text": "Annual range is smallest near the Equator and over oceans, largest in continental interiors such as Siberia."
+            },
+            {
+              "label": "Inversion",
+              "text": "Temperature rises with height instead of falling. Ground inversion needs a long winter night, clear sky and calm air; in hills, cold dense air drains into valley floors (**air drainage**)."
+            },
+            {
+              "label": "Effects of inversion",
+              "text": "Fog, frost and trapped smoke and dust; it protects crops on slopes, which is why orchards and tea gardens are sited above valley floors."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The atmosphere is heated more by terrestrial radiation than by direct insolation. (2) Maximum insolation is received at the Equator. (3) Temperature inversion is favoured by cloudy skies and strong winds. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the air absorbs 14 units directly but 34 from the surface. Correct.",
+            "Statement 2: cloud cover cuts insolation at the Equator; the subtropical deserts receive the most. Wrong.",
+            "Statement 3: inversion needs clear skies and still air; cloud and wind prevent it. Wrong.",
+            "Count: one. Statement 2 is the plausible error, because the sun is high at the Equator."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Insolation",
+            "definition": "Incoming solar radiation, short-wave; mostly passes through the atmosphere."
+          },
+          "b": {
+            "term": "Terrestrial radiation",
+            "definition": "Outgoing radiation from the earth, long-wave; absorbed by greenhouse gases."
+          },
+          "difference": "Short-wave and incoming versus long-wave and outgoing.",
+          "test": "Ask which direction the energy travels and whether carbon dioxide can absorb it.",
+          "common_error": "Saying the atmosphere is heated mainly by direct sunlight."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the heat budget: albedo 35 units, atmosphere 14, surface 51. The trap exchanges the 14 and the 17."
+            },
+            {
+              "angle": "Assertion-reason: the tropics are not growing steadily hotter because surplus heat is transferred poleward by winds and currents."
+            },
+            {
+              "angle": "Statement set on inversion conditions and effects; the trap lists strong winds as a favourable condition."
+            },
+            {
+              "angle": "Map-based: direction in which January isotherms bend over the North Atlantic and over Siberia."
+            },
+            {
+              "angle": "Pair-matching: conduction, convection, advection and radiation with an example of each (loo for advection)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-biological-diversity-act-bmcs-nagoya",
+  "title": "Biological Diversity Act, 2002, BMCs and the Nagoya Protocol",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "a6df38b4-71c0-4f48-80d2-6735046e7545",
+    "microtopic_name": "Biological Diversity Act, BMCs and Nagoya Protocol"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Biological Diversity Act, 2002 (sections 3, 4, 6, 7, 21, 36, 37, 41) and Biological Diversity (Amendment) Act, 2023",
+    "Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization, 2010",
+    "Convention on Biological Diversity, 1992, Articles 8(j) and 15",
+    "National Biodiversity Authority, guidelines and ABS regulations"
+  ],
+  "one_line": "The 2002 Act implements the CBD through the National Biodiversity Authority, State Boards and local Biodiversity Management Committees; the Nagoya Protocol (2010) governs access and benefit-sharing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tiers",
+      "prompt": "What is the three-tier structure under the Act?",
+      "answer": "National Biodiversity Authority (Chennai), State Biodiversity Boards, and Biodiversity Management Committees in local bodies.",
+      "section_key": "structure"
+    },
+    {
+      "key": "s3",
+      "prompt": "Who needs prior approval of the NBA to access biological resources?",
+      "answer": "Non-citizens, non-resident Indians, and bodies not incorporated in India or foreign-controlled (section 3).",
+      "section_key": "access"
+    },
+    {
+      "key": "s6",
+      "prompt": "What does section 6 require before seeking intellectual property rights?",
+      "answer": "Approval of the NBA for any IPR, in or outside India, based on biological resources or knowledge obtained from India.",
+      "section_key": "access"
+    },
+    {
+      "key": "pbr",
+      "prompt": "What does a Biodiversity Management Committee prepare?",
+      "answer": "The People's Biodiversity Register, documenting local biological resources and associated knowledge.",
+      "section_key": "structure"
+    },
+    {
+      "key": "bhs",
+      "prompt": "Who notifies Biodiversity Heritage Sites?",
+      "answer": "State Governments, in consultation with local bodies, under section 37.",
+      "section_key": "structure"
+    },
+    {
+      "key": "nagoya",
+      "prompt": "When was the Nagoya Protocol adopted and when did it enter into force?",
+      "answer": "Adopted on 29 October 2010 at Nagoya, Japan; in force from 12 October 2014.",
+      "section_key": "nagoya"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Who is exempt from intimating the State Board for commercial use?",
+      "answer": "Local people and communities, growers and cultivators, vaids and hakims and, after the 2023 amendment, registered AYUSH practitioners and users of codified traditional knowledge.",
+      "section_key": "access"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Why the Act exists",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Convention on Biological Diversity** (1992, in force 1993) recognises the sovereign right of States over their biological resources and has three objectives: conservation, sustainable use, and fair and equitable sharing of benefits. India enacted the **Biological Diversity Act, 2002** to give effect to it; the Act came before the Nagoya Protocol and already contained an access and benefit-sharing (ABS) system."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Three-tier structure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Level",
+            "Functions"
+          ],
+          "rows": [
+            [
+              "**National Biodiversity Authority**",
+              "National; statutory body at Chennai, set up in 2003",
+              "Regulates access by foreign entities and all IPR applications; advises the Union; can oppose grants of IPR abroad on Indian resources"
+            ],
+            [
+              "**State Biodiversity Boards**",
+              "State",
+              "Regulate commercial use by Indian entities; advise States. Union Territories have Biodiversity Councils"
+            ],
+            [
+              "**Biodiversity Management Committees**",
+              "Every local body (panchayat, municipality)",
+              "Conservation and documentation; prepare the **People's Biodiversity Register**; may levy collection fees in their area"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Funds",
+              "text": "National, State and Local Biodiversity Funds receive benefit-sharing money."
+            },
+            {
+              "label": "Biodiversity Heritage Sites",
+              "text": "Notified by States under section 37; the first was the Nallur Tamarind Grove, Karnataka (2007)."
+            },
+            {
+              "label": "Threatened species",
+              "text": "Under section 38 the Union, in consultation with the State, notifies species on the verge of extinction."
+            },
+            {
+              "label": "Exclusions",
+              "text": "Normally traded commodities notified under section 40; value-added products; human genetic material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "access",
+      "title": "Access rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Who",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Foreigner, NRI, foreign or foreign-controlled company",
+              "Prior approval of the **NBA** to obtain any biological resource or associated knowledge for research, commercial use or bio-survey (sections 3 and 19)"
+            ],
+            [
+              "Anyone applying for IPR on Indian biological resources",
+              "NBA approval (section 6); the 2023 amendment shifts the timing to before grant for patents"
+            ],
+            [
+              "Transfer of research results abroad",
+              "NBA approval (section 4); collaborative projects under government guidelines are exempt"
+            ],
+            [
+              "Indian citizen or Indian company, for commercial use",
+              "**Prior intimation to the State Biodiversity Board** (section 7)"
+            ],
+            [
+              "Local communities, cultivators, vaids, hakims",
+              "Exempt"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "2023 amendment",
+              "text": "In force from April 2024. It exempts registered **AYUSH practitioners**, codified traditional knowledge and cultivated medicinal plants from benefit-sharing; defines foreign-controlled company by reference to the Companies Act, 2013; and **decriminalises** offences, replacing imprisonment with monetary penalties decided by an adjudicating officer."
+            },
+            {
+              "label": "Debate on the amendment",
+              "text": "The Government's stated aims were ease of doing business, encouragement of Indian systems of medicine and faster research. Several conservation groups and some members of the Joint Parliamentary Committee argued that the exemptions could reduce benefits flowing to communities that hold the knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nagoya",
+      "title": "Nagoya Protocol and related instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "**Cartagena Protocol**",
+              "Adopted 2000; in force 2003",
+              "Biosafety: transboundary movement of living modified organisms; advance informed agreement"
+            ],
+            [
+              "**Nagoya Protocol**",
+              "Adopted 2010; in force 2014",
+              "Access to genetic resources and benefit-sharing"
+            ],
+            [
+              "Nagoya-Kuala Lumpur Supplementary Protocol",
+              "Adopted 2010; in force 2018",
+              "Liability and redress for damage from living modified organisms"
+            ],
+            [
+              "International Treaty on Plant Genetic Resources (FAO)",
+              "2001",
+              "Multilateral system for crop germplasm; farmers' rights"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Prior informed consent",
+              "definition": "Permission of the provider country, and of indigenous and local communities where applicable, before access."
+            },
+            {
+              "term": "Mutually agreed terms",
+              "definition": "Contract between provider and user setting out use and benefits."
+            },
+            {
+              "term": "ABS Clearing-House",
+              "definition": "Online platform for sharing ABS information."
+            },
+            {
+              "term": "Internationally recognised certificate of compliance",
+              "definition": "Proof that a resource was accessed legally; India issued the first such certificate in 2015."
+            },
+            {
+              "term": "Benefits",
+              "definition": "Monetary (royalties, fees) and non-monetary (technology transfer, joint research)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Illustrations: the **Kani** tribe of Kerala shares benefits from the drug Jeevani, based on the plant arogyapacha; the **Traditional Knowledge Digital Library** (2001) documents Indian medicinal knowledge to defeat wrongful patents such as those once granted on turmeric and neem."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) An Indian company wholly owned and managed by Indians must obtain prior approval of the National Biodiversity Authority to use a biological resource commercially. (2) Biodiversity Management Committees are constituted by local bodies. (3) The Nagoya Protocol deals with biosafety of living modified organisms. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: an Indian entity gives prior intimation to the State Biodiversity Board; NBA approval is for foreign entities and for IPR. Wrong.",
+            "Statement 2: section 41 requires every local body to constitute one. Correct.",
+            "Statement 3: biosafety is the Cartagena Protocol; Nagoya is access and benefit-sharing. Wrong.",
+            "Count: one. Approval versus intimation, and NBA versus State Board, is the distinction tested."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cartagena Protocol",
+            "definition": "2000; safe handling and movement of living modified organisms."
+          },
+          "b": {
+            "term": "Nagoya Protocol",
+            "definition": "2010; access to genetic resources and sharing of benefits."
+          },
+          "difference": "Biosafety versus benefit-sharing.",
+          "test": "GM organisms and advance informed agreement mean Cartagena.",
+          "common_error": "Attributing the ABS Clearing-House to the Cartagena Protocol; its own is the Biosafety Clearing-House."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on who needs NBA approval and who only intimates the State Board; the trap treats all users alike."
+            },
+            {
+              "angle": "Pair-matching: protocol with subject and city (Cartagena-biosafety, Nagoya-ABS, Montreal-ozone, Kyoto-climate)."
+            },
+            {
+              "angle": "Statement set on BMCs and People's Biodiversity Registers; the trap says the NBA prepares the registers."
+            },
+            {
+              "angle": "Statement set on the 2023 amendment: AYUSH exemption, decriminalisation, foreign-controlled companies."
+            },
+            {
+              "angle": "Statement set on Biodiversity Heritage Sites: notified by States, not by the NBA or the Union."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

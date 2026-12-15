@@ -1,0 +1,384 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-seas-straits-maritime-chokepoints",
+  "title": "Seas, straits and maritime chokepoints",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "ac36747a-56a7-4b84-801c-411f44514efb",
+    "microtopic_name": "Seas, straits and maritime chokepoints"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Oxford School Atlas; Survey of India physical and political maps",
+    "United Nations Convention on the Law of the Sea, 1982 (Parts II, III and V)",
+    "United States Energy Information Administration, World Oil Transit Chokepoints"
+  ],
+  "one_line": "For every strait know the two land masses it separates and the two water bodies it joins; Hormuz, Malacca and Bab-el-Mandeb carry the trade India depends on.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "hormuz",
+      "prompt": "What does the Strait of Hormuz connect and separate?",
+      "answer": "It connects the Persian Gulf with the Gulf of Oman and separates Iran from Oman's Musandam peninsula and the UAE.",
+      "section_key": "straits"
+    },
+    {
+      "key": "malacca",
+      "prompt": "Where is the Strait of Malacca?",
+      "answer": "Between the Malay Peninsula and Sumatra, joining the Andaman Sea with the South China Sea through the Singapore Strait.",
+      "section_key": "straits"
+    },
+    {
+      "key": "bab",
+      "prompt": "What does Bab-el-Mandeb connect?",
+      "answer": "The Red Sea with the Gulf of Aden, between Yemen and Djibouti-Eritrea.",
+      "section_key": "straits"
+    },
+    {
+      "key": "turkish",
+      "prompt": "Name the Turkish straits in order from the Black Sea.",
+      "answer": "Bosphorus, then the Sea of Marmara, then the Dardanelles, opening into the Aegean Sea.",
+      "section_key": "straits"
+    },
+    {
+      "key": "black-sea",
+      "prompt": "Which countries border the Black Sea?",
+      "answer": "Turkey, Bulgaria, Romania, Ukraine, Russia and Georgia.",
+      "section_key": "seas"
+    },
+    {
+      "key": "eez",
+      "prompt": "How far do the territorial sea and the exclusive economic zone extend?",
+      "answer": "12 nautical miles and 200 nautical miles from the baseline, under UNCLOS.",
+      "section_key": "law"
+    },
+    {
+      "key": "palk",
+      "prompt": "What does the Palk Strait separate?",
+      "answer": "Tamil Nadu from northern Sri Lanka; it joins the Bay of Bengal with Palk Bay.",
+      "section_key": "straits"
+    }
+  ],
+  "sections": [
+    {
+      "key": "straits",
+      "title": "Straits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strait",
+            "Separates",
+            "Joins"
+          ],
+          "rows": [
+            [
+              "**Hormuz**",
+              "Iran and Oman (Musandam)",
+              "Persian Gulf and Gulf of Oman"
+            ],
+            [
+              "**Bab-el-Mandeb**",
+              "Yemen and Djibouti-Eritrea",
+              "Red Sea and Gulf of Aden"
+            ],
+            [
+              "**Malacca**",
+              "Malay Peninsula and Sumatra",
+              "Andaman Sea and South China Sea"
+            ],
+            [
+              "**Sunda**",
+              "Sumatra and Java",
+              "Java Sea and Indian Ocean"
+            ],
+            [
+              "**Lombok**",
+              "Bali and Lombok",
+              "Java Sea and Indian Ocean; deep alternative to Malacca"
+            ],
+            [
+              "**Makassar**",
+              "Borneo and Sulawesi",
+              "Celebes Sea and Java Sea"
+            ],
+            [
+              "**Bosphorus**",
+              "European and Asian Turkey (Istanbul)",
+              "Black Sea and Sea of Marmara"
+            ],
+            [
+              "**Dardanelles**",
+              "European and Asian Turkey",
+              "Sea of Marmara and Aegean Sea"
+            ],
+            [
+              "**Gibraltar**",
+              "Spain and Morocco",
+              "Mediterranean Sea and Atlantic Ocean"
+            ],
+            [
+              "**Dover**",
+              "England and France",
+              "English Channel and North Sea"
+            ],
+            [
+              "**Bering**",
+              "Russia and Alaska",
+              "Bering Sea and Arctic Ocean"
+            ],
+            [
+              "**Taiwan**",
+              "China and Taiwan",
+              "East China Sea and South China Sea"
+            ],
+            [
+              "**Korea (Tsushima)**",
+              "South Korea and Japan",
+              "East China Sea and Sea of Japan"
+            ],
+            [
+              "**Torres**",
+              "Australia and New Guinea",
+              "Arafura Sea and Coral Sea"
+            ],
+            [
+              "**Bass**",
+              "Australia and Tasmania",
+              "Indian Ocean side and Tasman Sea"
+            ],
+            [
+              "**Cook**",
+              "North and South Islands of New Zealand",
+              "Tasman Sea and Pacific"
+            ],
+            [
+              "**Magellan**",
+              "South America and Tierra del Fuego",
+              "Atlantic and Pacific"
+            ],
+            [
+              "**Kerch**",
+              "Crimea and Russia's Taman peninsula",
+              "Black Sea and Sea of Azov"
+            ],
+            [
+              "**Palk**",
+              "India and Sri Lanka",
+              "Bay of Bengal and Palk Bay"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Others: Mozambique Channel (Africa and Madagascar), Davis Strait (Greenland and Baffin Island), Denmark Strait (Greenland and Iceland), Otranto (Italy and Albania), Messina (Italy and Sicily), Drake Passage (South America and Antarctica). Around India: **Coco Channel** (North Andaman and Myanmar's Coco Islands), **Duncan Passage** (South and Little Andaman), **Six Degree or Great Channel** (Great Nicobar and Sumatra)."
+        }
+      ]
+    },
+    {
+      "key": "seas",
+      "title": "Seas and their shores",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sea or gulf",
+            "Bordering countries"
+          ],
+          "rows": [
+            [
+              "**Black Sea**",
+              "Turkey, Bulgaria, Romania, Ukraine, Russia, Georgia"
+            ],
+            [
+              "**Caspian Sea**",
+              "Russia, Kazakhstan, Turkmenistan, Iran, Azerbaijan"
+            ],
+            [
+              "**Red Sea**",
+              "Egypt, Sudan, Eritrea, Djibouti; Saudi Arabia, Yemen; Israel and Jordan through the Gulf of Aqaba"
+            ],
+            [
+              "**Persian Gulf**",
+              "Iran, Iraq, Kuwait, Saudi Arabia, Bahrain, Qatar, UAE, Oman"
+            ],
+            [
+              "**Baltic Sea**",
+              "Sweden, Finland, Russia, Estonia, Latvia, Lithuania, Poland, Germany, Denmark"
+            ],
+            [
+              "**South China Sea**",
+              "China, Taiwan, Philippines, Malaysia, Brunei, Indonesia, Vietnam; Paracel and Spratly Islands, Scarborough Shoal"
+            ],
+            [
+              "**Adriatic Sea**",
+              "Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro, Albania"
+            ],
+            [
+              "**Sea of Azov**",
+              "Ukraine, Russia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chokepoints",
+      "title": "Chokepoints",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A chokepoint is a narrow channel on a heavily used sea route where traffic can be blocked. The principal oil chokepoints are **Hormuz**, **Malacca**, the **Suez Canal with the SUMED pipeline**, **Bab-el-Mandeb**, the **Turkish straits**, the **Danish straits**, the **Panama Canal** and the route round the **Cape of Good Hope**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hormuz-flow",
+              "claim": "Oil flow through the Strait of Hormuz",
+              "value": "About 20 million barrels a day in 2024, roughly one-fifth of world petroleum liquids consumption",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "US Energy Information Administration",
+              "source_url": "https://www.eia.gov/todayinenergy/detail.php?id=65504"
+            },
+            {
+              "key": "red-sea",
+              "claim": "Red Sea shipping since late 2023",
+              "value": "Attacks near Bab-el-Mandeb diverted much traffic round the Cape of Good Hope; current status needs checking",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Conference on Trade and Development; International Maritime Organization"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why Hormuz matters to India",
+              "text": "A large share of India's crude oil and LNG imports from West Asia passes through it."
+            },
+            {
+              "label": "Malacca",
+              "text": "Shortest route between the Indian Ocean and East Asia; the Andaman and Nicobar Islands sit at its western approach."
+            },
+            {
+              "label": "Kra",
+              "text": "A canal across the Isthmus of Kra in Thailand has long been proposed as a bypass to Malacca; it has not been built."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Maritime zones under UNCLOS",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Zone",
+            "Limit from baseline",
+            "Rights"
+          ],
+          "rows": [
+            [
+              "**Territorial sea**",
+              "12 nautical miles",
+              "Sovereignty; foreign ships have innocent passage"
+            ],
+            [
+              "**Contiguous zone**",
+              "24 nautical miles",
+              "Control for customs, fiscal, immigration and sanitary laws"
+            ],
+            [
+              "**Exclusive economic zone**",
+              "200 nautical miles",
+              "Sovereign rights over living and non-living resources; freedom of navigation for all"
+            ],
+            [
+              "**Continental shelf**",
+              "200 nautical miles, extendable to 350 on a claim",
+              "Seabed and subsoil resources"
+            ],
+            [
+              "**High seas**",
+              "Beyond national zones",
+              "Open to all States"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "UNCLOS was adopted in 1982 and came into force in 1994. In straits used for international navigation, ships enjoy **transit passage**, which the coastal State may not suspend. One nautical mile is 1.852 km."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of strait and the water bodies joined: (1) Bosphorus - Black Sea and Sea of Marmara. (2) Bab-el-Mandeb - Red Sea and Persian Gulf. (3) Sunda - Java Sea and Indian Ocean. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the Bosphorus at Istanbul joins the Black Sea to the Sea of Marmara. Correct.",
+            "Pair 2: Bab-el-Mandeb joins the Red Sea to the Gulf of Aden; the Persian Gulf opens through Hormuz. Wrong.",
+            "Pair 3: Sunda lies between Sumatra and Java. Correct.",
+            "Count: two. The two West Asian straits are exchanged more often than any other pair."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bosphorus",
+            "definition": "Northern Turkish strait; Black Sea to Sea of Marmara; Istanbul stands on it."
+          },
+          "b": {
+            "term": "Dardanelles",
+            "definition": "Southern Turkish strait; Sea of Marmara to Aegean Sea."
+          },
+          "difference": "The Bosphorus is nearer the Black Sea; the Dardanelles nearer the Mediterranean.",
+          "test": "From the Black Sea outward the order is alphabetical: Bosphorus, then Dardanelles.",
+          "common_error": "Saying the Dardanelles open directly into the Black Sea."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: strait with the countries it separates or the seas it joins; Hormuz and Bab-el-Mandeb are swapped."
+            },
+            {
+              "angle": "Map-based: order of features sailing from Mumbai to Odesa or from Chennai to Shanghai."
+            },
+            {
+              "angle": "Statement set on which countries border a sea (Black, Caspian, Red, Baltic); the trap adds Moldova to the Black Sea or Uzbekistan to the Caspian."
+            },
+            {
+              "angle": "Statement set on UNCLOS limits: 12, 24 and 200 nautical miles and the rights in each zone."
+            },
+            {
+              "angle": "Assertion-reason: the Lombok Strait is used by the largest tankers because Malacca is shallow at its narrowest stretch."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

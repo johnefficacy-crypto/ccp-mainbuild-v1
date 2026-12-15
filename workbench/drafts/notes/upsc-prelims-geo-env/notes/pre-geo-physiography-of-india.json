@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-physiography-of-india",
+  "title": "Physiography of India: mountains, plains, plateau, coasts and islands",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "0cabc0e9-b5c9-42c3-8974-34134ec5bf8f",
+    "microtopic_name": "Physiography of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)",
+    "NCERT Class IX, Contemporary India I, Chapter 2 (Physical Features of India)",
+    "Oxford School Atlas; Survey of India physical and political maps"
+  ],
+  "one_line": "India has six physiographic divisions; the Himalayas run in three parallel ranges, the Western Ghats are higher and continuous, and Anai Mudi (2,695 m) is the peninsula's highest peak.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "divisions",
+      "prompt": "Name the six physiographic divisions of India.",
+      "answer": "Northern and north-eastern mountains, northern plain, peninsular plateau, Indian desert, coastal plains and islands.",
+      "section_key": "divisions"
+    },
+    {
+      "key": "ranges",
+      "prompt": "Name the three parallel ranges of the Himalayas from north to south.",
+      "answer": "Greater Himalaya (Himadri), Lesser Himalaya (Himachal) and the Shiwaliks.",
+      "section_key": "himalaya"
+    },
+    {
+      "key": "duns",
+      "prompt": "What are duns?",
+      "answer": "Longitudinal valleys between the Lesser Himalaya and the Shiwaliks: Dehra Dun, Kotli Dun, Patli Dun.",
+      "section_key": "himalaya"
+    },
+    {
+      "key": "bhabar",
+      "prompt": "What are bhabar and terai?",
+      "answer": "Bhabar is the pebble belt at the foot of the Shiwaliks where streams disappear; terai is the marshy belt south of it where they re-emerge.",
+      "section_key": "plains"
+    },
+    {
+      "key": "anaimudi",
+      "prompt": "Which is the highest peak of peninsular India?",
+      "answer": "Anai Mudi (2,695 m) in the Anaimalai Hills, Kerala; Doda Betta (2,637 m) is the highest in the Nilgiris.",
+      "section_key": "plateau"
+    },
+    {
+      "key": "channel",
+      "prompt": "Which channel separates the Andaman from the Nicobar Islands?",
+      "answer": "The Ten Degree Channel.",
+      "section_key": "coasts"
+    },
+    {
+      "key": "aravalli",
+      "prompt": "Which is the highest peak of the Aravallis?",
+      "answer": "Guru Shikhar (1,722 m) at Mount Abu, Rajasthan.",
+      "section_key": "plateau"
+    }
+  ],
+  "sections": [
+    {
+      "key": "divisions",
+      "title": "Location and divisions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India lies between **8 degrees 4 minutes and 37 degrees 6 minutes North** and **68 degrees 7 minutes and 97 degrees 25 minutes East**, covers about **3.28 million sq km** (seventh largest country, about 2.4% of world land) and has a land frontier of about 15,200 km. Its geology falls into three units: the old, stable peninsular block; the young, flexible Himalayas; and the Indo-Ganga-Brahmaputra plain between them."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coastline",
+              "claim": "Length of India's coastline, mainland and islands",
+              "value": "11,098.81 km on the revised measurement; earlier figure 7,516.6 km",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs, Annual Report; National Hydrographic Office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "himalaya",
+      "title": "The northern mountains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Range",
+            "Height and character",
+            "Names to know"
+          ],
+          "rows": [
+            [
+              "**Trans-Himalaya**",
+              "North of the Great Himalaya",
+              "Karakoram (K2, 8,611 m), Ladakh, Zaskar ranges"
+            ],
+            [
+              "**Greater Himalaya (Himadri)**",
+              "Average about 6,000 m; granite core; glaciers",
+              "Kanchenjunga, Nanga Parbat, Nanda Devi, Namcha Barwa"
+            ],
+            [
+              "**Lesser Himalaya (Himachal)**",
+              "3,700 to 4,500 m",
+              "Pir Panjal (longest), Dhauladhar, Mahabharat; hill stations"
+            ],
+            [
+              "**Shiwaliks**",
+              "900 to 1,100 m; unconsolidated river sediments",
+              "Duns lie behind them"
+            ],
+            [
+              "**Purvachal**",
+              "Eastern hills",
+              "Patkai, Naga, Manipur and Mizo (Lushai) hills"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Pass",
+            "State or UT",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "Zoji La",
+              "Ladakh-Kashmir",
+              "Srinagar to Leh road"
+            ],
+            [
+              "Banihal",
+              "Jammu and Kashmir",
+              "Pir Panjal; Jammu to Srinagar"
+            ],
+            [
+              "Rohtang",
+              "Himachal Pradesh",
+              "Kullu to Lahaul; Atal Tunnel beneath it"
+            ],
+            [
+              "Shipki La",
+              "Himachal Pradesh",
+              "Satluj enters India"
+            ],
+            [
+              "Lipulekh; Mana; Niti",
+              "Uttarakhand",
+              "Routes to Tibet"
+            ],
+            [
+              "Nathu La; Jelep La",
+              "Sikkim",
+              "Routes to the Chumbi valley"
+            ],
+            [
+              "Bomdi La; Diphu; Pangsau",
+              "Arunachal Pradesh",
+              "Diphu and Pangsau lead to Myanmar"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "West to east the Himalayas are also divided by rivers: Punjab Himalaya (Indus to Satluj), Kumaon (Satluj to Kali), Nepal (Kali to Tista) and Assam Himalaya (Tista to Dihang)."
+        }
+      ]
+    },
+    {
+      "key": "plains",
+      "title": "The northern plain",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Bhabar",
+              "definition": "Belt 8 to 10 km wide of pebbles at the break of slope; streams sink into it."
+            },
+            {
+              "term": "Terai",
+              "definition": "Wet, marshy belt south of the bhabar; thick forest, largely cleared for farming."
+            },
+            {
+              "term": "Bhangar",
+              "definition": "Older alluvium above flood level, with calcareous **kankar** nodules."
+            },
+            {
+              "term": "Khadar",
+              "definition": "Newer, fertile alluvium of the floodplains, renewed each year."
+            },
+            {
+              "term": "Doab",
+              "definition": "Land between two rivers; Punjab is the land of five rivers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "plateau",
+      "title": "Peninsular plateau and desert",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Western Ghats (Sahyadri)",
+            "Eastern Ghats"
+          ],
+          "rows": [
+            [
+              "Continuity",
+              "Continuous; crossed through passes (Thal, Bhor, Pal Ghat)",
+              "Discontinuous; cut by the Mahanadi, Godavari, Krishna, Kaveri"
+            ],
+            [
+              "Height",
+              "900 to 1,600 m; rises southward",
+              "About 600 m"
+            ],
+            [
+              "Highest peak",
+              "**Anai Mudi, 2,695 m**",
+              "Mahendragiri (1,501 m) in NCERT; Jindhagada in Andhra Pradesh is higher"
+            ],
+            [
+              "Rain",
+              "Orographic rain on the western slope",
+              "Less"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Central Highlands",
+              "text": "North of the Narmada: Malwa plateau, Bundelkhand, Baghelkhand, with the Chotanagpur plateau to the east; bounded by the Aravallis in the north-west."
+            },
+            {
+              "label": "Deccan Plateau",
+              "text": "Triangular; Satpura range on the north; Mahadev, Kaimur and Maikal hills to the east; tilts eastward."
+            },
+            {
+              "label": "North-east extension",
+              "text": "The Meghalaya plateau (Garo, Khasi, Jaintia hills) and Karbi Anglong are parts of the peninsular block, separated by the Malda gap."
+            },
+            {
+              "label": "Aravallis",
+              "text": "Among the oldest fold mountains, much eroded; run south-west to north-east from Gujarat to Delhi."
+            },
+            {
+              "label": "Indian desert",
+              "text": "West of the Aravallis; under 150 mm of rain; barchans; the **Luni** is the only large river."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "coasts",
+      "title": "Coasts and islands",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Coast",
+            "Sections",
+            "Character"
+          ],
+          "rows": [
+            [
+              "**Western**",
+              "Kachchh and Kathiawar, Konkan (Mumbai to Goa), Kannad, Malabar",
+              "Narrow, submerged; natural harbours; **kayals** (backwaters) in Kerala"
+            ],
+            [
+              "**Eastern**",
+              "Northern Circar (north), Coromandel (south)",
+              "Broad, emergent; large deltas; fewer natural harbours"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Andaman and Nicobar",
+              "text": "Elevated parts of submarine mountains; the **Ten Degree Channel** divides the groups; Saddle Peak (North Andaman) is the highest; Indira Point is India's southernmost point."
+            },
+            {
+              "label": "Lakshadweep",
+              "text": "Coral islands; Kavaratti is the headquarters; the **Nine Degree Channel** separates Minicoy from the rest, and the Eight Degree Channel separates Minicoy from the Maldives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Shiwaliks are the northernmost range of the Himalayas. (2) Khadar is newer alluvium than bhangar. (3) The Eastern Ghats are continuous and higher than the Western Ghats. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Shiwaliks are the outermost, southernmost range. Wrong.",
+            "Statement 2: khadar is renewed by floods each year; bhangar is the older terrace. Correct.",
+            "Statement 3: the description fits the Western Ghats. Wrong.",
+            "Count: one. The examiner reverses a north-south or east-west ordering and leaves the rest of the sentence true."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bhabar",
+            "definition": "Narrow pebble belt at the foot of the Shiwaliks; streams disappear."
+          },
+          "b": {
+            "term": "Terai",
+            "definition": "Marshy, forested belt south of the bhabar; streams re-emerge."
+          },
+          "difference": "Porous and dry on the surface versus waterlogged.",
+          "test": "Bhabar is nearer the hills; terai is nearer the plain.",
+          "common_error": "Reversing their order from north to south."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ordering ranges or hills from north to south or west to east: Karakoram, Ladakh, Zaskar, Pir Panjal, Shiwalik."
+            },
+            {
+              "angle": "Pair-matching: pass with State (Shipki La-Himachal Pradesh, Lipulekh-Uttarakhand, Nathu La-Sikkim, Bomdi La-Arunachal Pradesh)."
+            },
+            {
+              "angle": "Statement set comparing the Western and Eastern Ghats or the western and eastern coastal plains."
+            },
+            {
+              "angle": "Map-based: channels (Ten Degree, Nine Degree, Eight Degree) and the islands they separate; Nine and Ten Degree are exchanged."
+            },
+            {
+              "angle": "Assertion-reason: the Meghalaya plateau is part of the peninsular block although it lies in the north-east."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

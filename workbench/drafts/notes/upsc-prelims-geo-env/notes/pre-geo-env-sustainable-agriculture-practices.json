@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-sustainable-agriculture-practices",
+  "title": "Sustainable agriculture practices",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "1e6c07b8-b818-49ad-894e-9bdbdbed9080",
+    "microtopic_name": "Sustainable agriculture practices"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "FAO, Conservation Agriculture and Climate-Smart Agriculture sourcebooks",
+    "Department of Agriculture and Farmers Welfare, guidelines of Paramparagat Krishi Vikas Yojana and National Mission on Natural Farming",
+    "National Programme for Organic Production (APEDA); Participatory Guarantee System for India",
+    "National Agroforestry Policy, 2014"
+  ],
+  "one_line": "Conservation agriculture rests on minimum tillage, permanent soil cover and crop diversity; organic farming permits external organic inputs, while natural farming relies on on-farm inputs alone.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ca",
+      "prompt": "What are the three principles of conservation agriculture?",
+      "answer": "Minimum mechanical soil disturbance, permanent organic soil cover, and diversification of crops through rotation or association.",
+      "section_key": "systems"
+    },
+    {
+      "key": "sri",
+      "prompt": "What is the System of Rice Intensification?",
+      "answer": "Transplanting young single seedlings at wide spacing with intermittent wetting and drying; it saves water and seed and reduces methane. It began in Madagascar.",
+      "section_key": "practices"
+    },
+    {
+      "key": "zbnf",
+      "prompt": "What are the four pillars of zero budget natural farming?",
+      "answer": "Jeevamrit (microbial culture), bijamrit (seed treatment), acchadana (mulching) and whapasa (soil aeration with moisture).",
+      "section_key": "systems"
+    },
+    {
+      "key": "npop",
+      "prompt": "Which two certification systems exist for organic produce in India?",
+      "answer": "Third-party certification under NPOP (needed for export) and the Participatory Guarantee System, PGS-India, for the domestic market.",
+      "section_key": "systems"
+    },
+    {
+      "key": "sikkim",
+      "prompt": "Which was India's first fully organic State?",
+      "answer": "Sikkim, declared in 2016.",
+      "section_key": "systems"
+    },
+    {
+      "key": "agroforestry",
+      "prompt": "What distinction does the National Agroforestry Policy, 2014 hold?",
+      "answer": "India was the first country to adopt a national agroforestry policy.",
+      "section_key": "policy"
+    },
+    {
+      "key": "drip",
+      "prompt": "Which scheme promotes micro-irrigation?",
+      "answer": "The 'Per Drop More Crop' component of the Pradhan Mantri Krishi Sinchayee Yojana (2015).",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "systems",
+      "title": "Farming systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Core idea",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Organic farming**",
+              "No synthetic fertiliser, pesticide, growth regulator or genetically modified seed",
+              "Permits purchased organic inputs such as compost, vermicompost and approved biopesticides; certified"
+            ],
+            [
+              "**Natural farming**",
+              "Works with on-farm biological processes; no purchased inputs, even organic ones",
+              "Zero budget natural farming of Subhash Palekar; the earlier 'do-nothing' farming of Masanobu Fukuoka"
+            ],
+            [
+              "**Conservation agriculture**",
+              "Three FAO principles; residue retained",
+              "Zero-till wheat after rice in the Indo-Gangetic plain"
+            ],
+            [
+              "**Integrated farming system**",
+              "Crops, livestock, fish, poultry and trees on one holding; the waste of one feeds another",
+              "Suits small farms"
+            ],
+            [
+              "**Agroforestry**",
+              "Trees grown with crops or pasture",
+              "Fodder, fuel, shade, carbon storage"
+            ],
+            [
+              "**Permaculture**",
+              "Design of farms on patterns seen in natural ecosystems",
+              "Term coined by Bill Mollison and David Holmgren"
+            ],
+            [
+              "**Climate-smart agriculture**",
+              "Raise productivity, adapt to climate change and cut emissions together",
+              "FAO, 2010; India's NICRA project, 2011"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Certification: **NPOP** (2001, run by APEDA) uses accredited third-party agencies and is recognised for exports; **PGS-India** relies on peer review by groups of farmers; the FSSAI's **Jaivik Bharat** logo marks certified organic food."
+        }
+      ]
+    },
+    {
+      "key": "practices",
+      "title": "Practices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Practice",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "**Zero or minimum tillage**",
+              "Seed drilled into untilled soil; saves fuel and water; keeps carbon in soil; the Happy Seeder sows wheat through rice stubble"
+            ],
+            [
+              "**Crop rotation; intercropping; mixed cropping**",
+              "Break pest cycles; legumes add nitrogen; spread risk"
+            ],
+            [
+              "**Cover crops; mulching**",
+              "Protect soil from erosion and evaporation; suppress weeds"
+            ],
+            [
+              "**Green manure**",
+              "Dhaincha and sunn hemp ploughed in to add organic matter and nitrogen"
+            ],
+            [
+              "**Vermicomposting**",
+              "Earthworms convert farm waste into manure"
+            ],
+            [
+              "**System of Rice Intensification**",
+              "Less water and seed; stronger roots"
+            ],
+            [
+              "**Direct seeded rice; alternate wetting and drying**",
+              "Avoid continuous flooding; cut water use and methane"
+            ],
+            [
+              "**Micro-irrigation**",
+              "Drip and sprinkler; fertigation delivers nutrients with water"
+            ],
+            [
+              "**Precision farming**",
+              "Inputs applied by need, using sensors, drones and soil maps; laser land levelling"
+            ],
+            [
+              "**Contour farming; terracing; strip cropping**",
+              "Check erosion on slopes"
+            ],
+            [
+              "**Biochar**",
+              "Charred biomass added to soil; stores carbon and improves water holding"
+            ],
+            [
+              "**Millets and crop diversification**",
+              "Hardy, low-water cereals; 2023 was the International Year of Millets"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policies and schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "National Mission for Sustainable Agriculture",
+              "Under the National Action Plan on Climate Change, 2008",
+              "Rain-fed area development, soil health, water efficiency"
+            ],
+            [
+              "**National Agroforestry Policy**",
+              "2014",
+              "Trees on farms; eased felling and transit rules"
+            ],
+            [
+              "**Paramparagat Krishi Vikas Yojana**",
+              "2015",
+              "Organic farming in clusters with PGS certification"
+            ],
+            [
+              "Mission Organic Value Chain Development for North Eastern Region",
+              "2015",
+              "Certified organic value chains"
+            ],
+            [
+              "**Pradhan Mantri Krishi Sinchayee Yojana**",
+              "2015",
+              "'Har Khet Ko Pani' and 'Per Drop More Crop'"
+            ],
+            [
+              "Soil Health Card",
+              "2015",
+              "Soil testing and nutrient advice"
+            ],
+            [
+              "**National Mission on Natural Farming**",
+              "Approved November 2024",
+              "Stand-alone centrally sponsored scheme for chemical-free farming in clusters"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nmnf",
+              "claim": "Outlay of the National Mission on Natural Farming",
+              "value": "Rs 2,481 crore up to 2025-26, as approved by the Union Cabinet",
+              "as_of": "2024-11-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "debate",
+      "title": "What the evidence says",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Yields",
+              "text": "Field trials reported by ICAR institutes show yield penalties for some crops in the first years of conversion to organic or natural farming, especially in high-input irrigated areas; proponents point to lower costs and improved soil health over time."
+            },
+            {
+              "label": "Scale",
+              "text": "Sri Lanka's sudden nationwide ban on chemical fertiliser in 2021 was followed by sharp falls in rice and tea output and was reversed; it is cited as a caution against abrupt, compulsory transition."
+            },
+            {
+              "label": "Official position",
+              "text": "The Union government promotes natural and organic farming as voluntary, cluster-based options alongside balanced fertiliser use."
+            },
+            {
+              "label": "Genetically modified crops",
+              "text": "Excluded from organic standards. Bt cotton (2002) is the only GM crop cultivated commercially in India; approvals rest with the Genetic Engineering Appraisal Committee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Permanent soil cover is one of the principles of conservation agriculture. (2) Organic farming certification in India permits the use of genetically modified seeds. (3) The System of Rice Intensification requires continuous flooding of fields. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: with minimum tillage and crop diversification it makes up the three principles. Correct.",
+            "Statement 2: genetically modified organisms are prohibited under organic standards. Wrong.",
+            "Statement 3: the system keeps soil moist but not flooded, with alternate wetting and drying. Wrong.",
+            "Count: one. Practices are tested by reversing one defining feature."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Organic farming",
+            "definition": "Avoids synthetic chemicals; allows bought-in organic manures and certified inputs."
+          },
+          "b": {
+            "term": "Natural farming",
+            "definition": "Avoids all purchased inputs; uses on-farm preparations, mulching and native cattle dung."
+          },
+          "difference": "External organic inputs are allowed in one and avoided in the other.",
+          "test": "Vermicompost bought from a supplier fits organic, not natural, farming.",
+          "common_error": "Using the two terms as synonyms."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on conservation agriculture; the trap lists deep ploughing or residue burning among its principles."
+            },
+            {
+              "angle": "Statement set on the System of Rice Intensification or zero tillage and their benefits: water, seed, methane, fuel."
+            },
+            {
+              "angle": "Pair-matching: scheme with focus (PKVY-organic clusters, PMKSY-micro-irrigation, NMNF-natural farming)."
+            },
+            {
+              "angle": "Statement set separating NPOP from PGS-India: who certifies and which market each serves."
+            },
+            {
+              "angle": "Assertion-reason: legumes are included in rotations because their root nodules fix atmospheric nitrogen."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

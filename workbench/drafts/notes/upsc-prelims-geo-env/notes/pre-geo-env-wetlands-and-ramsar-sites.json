@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-wetlands-and-ramsar-sites",
+  "title": "Wetlands and Ramsar sites",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "be78492d-94b8-4869-9927-9662511b8cf3",
+    "microtopic_name": "Wetlands and Ramsar sites"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention on Wetlands of International Importance (Ramsar, 1971)",
+    "Wetlands (Conservation and Management) Rules, 2017",
+    "Ministry of Environment, Forest and Climate Change, annual report and Ramsar Sites Information Service",
+    "National Wetland Atlas (Space Applications Centre, ISRO)"
+  ],
+  "one_line": "The Ramsar Convention (1971) promotes wise use of wetlands; India joined in 1982, has two sites on the Montreux Record, and regulates wetlands under the 2017 Rules.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ramsar",
+      "prompt": "When and where was the Ramsar Convention signed?",
+      "answer": "On 2 February 1971 at Ramsar, Iran; it came into force in 1975. 2 February is World Wetlands Day.",
+      "section_key": "convention"
+    },
+    {
+      "key": "india-join",
+      "prompt": "When did India become a party, and which were its first sites?",
+      "answer": "India ratified with effect from 1 February 1982; Chilika Lake and Keoladeo National Park were designated in 1981.",
+      "section_key": "convention"
+    },
+    {
+      "key": "montreux",
+      "prompt": "Which Indian sites are on the Montreux Record?",
+      "answer": "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur); Chilika was removed in 2002.",
+      "section_key": "convention"
+    },
+    {
+      "key": "six-m",
+      "prompt": "What depth of marine water counts as wetland under Ramsar?",
+      "answer": "Areas of marine water whose depth at low tide does not exceed six metres.",
+      "section_key": "convention"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which are India's largest and smallest Ramsar sites?",
+      "answer": "Sundarban Wetland (West Bengal) is the largest; Renuka Wetland (Himachal Pradesh) is the smallest.",
+      "section_key": "sites"
+    },
+    {
+      "key": "rules",
+      "prompt": "Which body regulates wetlands in a State under the 2017 Rules?",
+      "answer": "The State Wetlands Authority, headed by the State's Environment Minister.",
+      "section_key": "rules"
+    },
+    {
+      "key": "wise",
+      "prompt": "What is 'wise use' of wetlands?",
+      "answer": "Maintenance of their ecological character through ecosystem approaches, within the context of sustainable development.",
+      "section_key": "convention"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What wetlands are and do",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Wetlands are areas where water is the main factor controlling the environment and its life: lands transitional between terrestrial and aquatic systems, with the water table at or near the surface. They are called the **kidneys of the landscape** because they filter pollutants."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Types",
+              "text": "Inland (lakes, marshes, floodplains, peatlands), coastal (lagoons, estuaries, mangroves, coral reefs) and human-made (reservoirs, tanks, salt pans, fish ponds)."
+            },
+            {
+              "label": "Functions",
+              "text": "Flood buffering, groundwater recharge, water purification, shoreline protection, carbon storage (peatlands especially), fisheries, and habitat for migratory waterbirds."
+            },
+            {
+              "label": "Threats",
+              "text": "Drainage and reclamation, encroachment, sewage and industrial effluent, siltation, invasive weeds such as water hyacinth, and altered river flows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "convention",
+      "title": "The Ramsar Convention",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Full name",
+              "Convention on Wetlands of International Importance especially as Waterfowl Habitat"
+            ],
+            [
+              "Nature",
+              "Intergovernmental treaty outside the UN system of environment conventions; secretariat at Gland, Switzerland, hosted by IUCN"
+            ],
+            [
+              "Three pillars",
+              "Wise use of all wetlands; designating sites of international importance; international cooperation"
+            ],
+            [
+              "Definition",
+              "Marsh, fen, peatland or water, natural or artificial, permanent or temporary, static or flowing, fresh, brackish or salt, including marine water up to **6 m** deep at low tide"
+            ],
+            [
+              "Criteria",
+              "Nine criteria; a site may qualify on rarity of type, threatened species, 20,000 or more waterbirds, or 1% of a waterbird population"
+            ],
+            [
+              "**Montreux Record**",
+              "Register of listed sites where ecological character has changed, is changing or is likely to change because of human interference"
+            ],
+            [
+              "Wetland City Accreditation",
+              "Voluntary recognition of cities that protect urban wetlands; Indore and Udaipur were India's first, in 2025"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Designation as a Ramsar site does not by itself create a protected area in Indian law; protection comes from domestic rules. The conferences of parties meet every three years; COP15 was held at Victoria Falls, Zimbabwe, in July 2025."
+        }
+      ]
+    },
+    {
+      "key": "sites",
+      "title": "Indian sites to locate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "State or UT",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Chilika**",
+              "Odisha",
+              "Brackish lagoon; among the first two sites"
+            ],
+            [
+              "**Keoladeo**",
+              "Rajasthan",
+              "Man-made wetland at Bharatpur; also a World Heritage Site"
+            ],
+            [
+              "**Loktak**",
+              "Manipur",
+              "Phumdis; Keibul Lamjao"
+            ],
+            [
+              "**Sundarban Wetland**",
+              "West Bengal",
+              "Largest; mangroves"
+            ],
+            [
+              "**Renuka**",
+              "Himachal Pradesh",
+              "Smallest"
+            ],
+            [
+              "Wular; Hokera; Surinsar-Mansar",
+              "Jammu and Kashmir",
+              "Jhelum basin and Jammu lakes"
+            ],
+            [
+              "Tso Moriri; Tso Kar",
+              "Ladakh",
+              "High-altitude lakes"
+            ],
+            [
+              "Harike; Kanjli; Ropar",
+              "Punjab",
+              "Harike is at the Beas-Satluj confluence"
+            ],
+            [
+              "Sambhar",
+              "Rajasthan",
+              "Salt lake"
+            ],
+            [
+              "Upper Ganga River",
+              "Uttar Pradesh",
+              "Brijghat to Narora stretch"
+            ],
+            [
+              "Bhoj",
+              "Madhya Pradesh",
+              "Upper and Lower Lakes of Bhopal"
+            ],
+            [
+              "Deepor Beel; Rudrasagar",
+              "Assam; Tripura",
+              "North-east floodplain lakes"
+            ],
+            [
+              "East Kolkata Wetlands",
+              "West Bengal",
+              "Sewage-fed fisheries"
+            ],
+            [
+              "Bhitarkanika",
+              "Odisha",
+              "Mangroves; saltwater crocodile"
+            ],
+            [
+              "Kolleru",
+              "Andhra Pradesh",
+              "Between two deltas"
+            ],
+            [
+              "Point Calimere; Pallikaranai",
+              "Tamil Nadu",
+              "Tamil Nadu has the most sites of any State"
+            ],
+            [
+              "Vembanad-Kol; Ashtamudi; Sasthamkotta",
+              "Kerala",
+              "Backwaters; Sasthamkotta is freshwater"
+            ],
+            [
+              "Nalsarovar; Lonar",
+              "Gujarat; Maharashtra",
+              "Bird sanctuary; crater lake"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ramsar-count",
+              "claim": "Ramsar sites in India",
+              "value": "100 reported by mid-2026 (26 in 2014); later reports cite a higher number",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change; Ramsar Sites Information Service"
+            },
+            {
+              "key": "ramsar-rank",
+              "claim": "Position of India by number of sites",
+              "value": "Most in Asia; third in the world after the United Kingdom and Mexico",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ramsar Sites Information Service"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Domestic framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wetlands (Conservation and Management) Rules, 2017",
+              "text": "Made under the Environment (Protection) Act, 1986; replaced the 2010 Rules and decentralised regulation to **State Wetlands Authorities**; a National Wetlands Committee advises the Union."
+            },
+            {
+              "label": "Coverage",
+              "text": "Ramsar sites and wetlands notified by the Union, States or UTs. Excluded: river channels, paddy fields, human-made water bodies built for drinking water, aquaculture, salt production, recreation or irrigation, and wetlands already under forest, wildlife or coastal regulation law."
+            },
+            {
+              "label": "Prohibited in notified wetlands",
+              "text": "Conversion to non-wetland use, setting up or expanding industries, dumping solid waste, discharge of untreated waste, poaching and permanent construction, with limited exceptions."
+            },
+            {
+              "label": "Schemes",
+              "text": "National Plan for Conservation of Aquatic Ecosystems (2013) merged the wetland and lake programmes; **Amrit Dharohar** and **MISHTI** (mangroves) were announced in the Union Budget 2023-24."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Under the Ramsar Convention, a designated site automatically becomes a legally protected area in the member country. (2) Chilika Lake is at present on the Montreux Record. (3) The Wetlands Rules, 2017 do not apply to paddy fields. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Convention asks for wise use and maintenance of ecological character; legal protection depends on national law. Wrong.",
+            "Statement 2: Chilika was placed on the Record in 1993 and removed in 2002 after restoration. Wrong.",
+            "Statement 3: paddy fields are expressly excluded. Correct.",
+            "Count: one. The Montreux Record statement uses a fact that was once true; check the tense."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ramsar List",
+            "definition": "List of Wetlands of International Importance designated by parties."
+          },
+          "b": {
+            "term": "Montreux Record",
+            "definition": "Sub-list of Ramsar sites whose ecological character is under threat."
+          },
+          "difference": "All designated sites versus the troubled ones needing priority attention.",
+          "test": "Keoladeo and Loktak are on both; most sites are only on the List.",
+          "common_error": "Reading inclusion in the Montreux Record as an honour."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Convention: year, place, definition, wise use. The trap says it is a UN convention under UNEP."
+            },
+            {
+              "angle": "Pair-matching: Ramsar site with State (Harike-Punjab, Deepor Beel-Assam, Rudrasagar-Tripura, Bhoj-Madhya Pradesh)."
+            },
+            {
+              "angle": "Statement set on the Montreux Record and which Indian sites are on it now."
+            },
+            {
+              "angle": "Statement set on the 2017 Rules: authority, exclusions and prohibited activities."
+            },
+            {
+              "angle": "Map-based: arranging sites north to south (Wular, Harike, Keoladeo, Bhoj, Kolleru, Ashtamudi)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

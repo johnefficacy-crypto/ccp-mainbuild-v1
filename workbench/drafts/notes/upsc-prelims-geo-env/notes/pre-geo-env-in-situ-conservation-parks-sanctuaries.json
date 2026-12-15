@@ -1,0 +1,416 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-in-situ-conservation-parks-sanctuaries",
+  "title": "In-situ conservation: national parks, sanctuaries, tiger and biosphere reserves",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "99998dde-a7ad-4cba-aea4-5149d5d7d140",
+    "microtopic_name": "In-situ conservation: parks and sanctuaries"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Wild Life (Protection) Act, 1972, Chapter IV (sections 18 to 38) and Chapter IVB (section 38V)",
+    "UNESCO Man and the Biosphere Programme, World Network of Biosphere Reserves",
+    "National Tiger Conservation Authority, list of tiger reserves",
+    "Wildlife Institute of India, ENVIS protected area database"
+  ],
+  "one_line": "National parks allow no human rights or grazing, sanctuaries may; conservation and community reserves were added in 2002; biosphere reserves are not statutory and have core, buffer and transition zones.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "np-ws",
+      "prompt": "What is the main legal difference between a national park and a sanctuary?",
+      "answer": "In a national park no rights of people and no grazing are allowed; in a sanctuary some rights and regulated grazing may continue.",
+      "section_key": "categories"
+    },
+    {
+      "key": "boundary",
+      "prompt": "How can the boundaries of a national park be altered?",
+      "answer": "Only on a recommendation of the National Board for Wild Life; the 2002 amendment replaced the earlier requirement of a State legislature resolution.",
+      "section_key": "categories"
+    },
+    {
+      "key": "reserves",
+      "prompt": "Which protected-area categories were added by the 2002 amendment?",
+      "answer": "Conservation reserves (on government land next to parks and sanctuaries) and community reserves (on private or community land).",
+      "section_key": "categories"
+    },
+    {
+      "key": "br-zones",
+      "prompt": "Name the three zones of a biosphere reserve.",
+      "answer": "Core (strictly protected), buffer (research, education, limited use) and transition (settlements and sustainable activity).",
+      "section_key": "biosphere"
+    },
+    {
+      "key": "first-br",
+      "prompt": "Which was India's first biosphere reserve?",
+      "answer": "The Nilgiri Biosphere Reserve, 1986.",
+      "section_key": "biosphere"
+    },
+    {
+      "key": "corbett",
+      "prompt": "Which was India's first national park?",
+      "answer": "Hailey National Park, 1936, now Jim Corbett National Park in Uttarakhand.",
+      "section_key": "parks"
+    },
+    {
+      "key": "cth",
+      "prompt": "What are the two parts of a tiger reserve?",
+      "answer": "A core or critical tiger habitat kept inviolate, and a buffer or peripheral area with coexistence.",
+      "section_key": "categories"
+    }
+  ],
+  "sections": [
+    {
+      "key": "categories",
+      "title": "Categories of protected area",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Legal basis",
+            "Key features"
+          ],
+          "rows": [
+            [
+              "**Wildlife sanctuary**",
+              "WLPA sections 18 and 26A",
+              "Declared by the State (or Union); certain rights may be allowed; grazing may be regulated by the Chief Wild Life Warden"
+            ],
+            [
+              "**National park**",
+              "WLPA section 35",
+              "Higher protection; all rights extinguished or settled; no grazing; no private land tenure"
+            ],
+            [
+              "**Conservation reserve**",
+              "WLPA section 36A",
+              "Government-owned land adjacent to parks and sanctuaries or linking them; managed with a local committee"
+            ],
+            [
+              "**Community reserve**",
+              "WLPA section 36C",
+              "Private or community land volunteered by its owners"
+            ],
+            [
+              "**Tiger reserve**",
+              "WLPA section 38V (2006 amendment)",
+              "Notified by the State on the recommendation of the **NTCA**; core and buffer"
+            ],
+            [
+              "**Biosphere reserve**",
+              "No statute; UNESCO Man and the Biosphere Programme (1971)",
+              "Designated by the Union government; may contain parks and sanctuaries"
+            ],
+            [
+              "**Elephant reserve**",
+              "Administrative, under Project Elephant",
+              "Not a legal category"
+            ],
+            [
+              "**Eco-sensitive zone**",
+              "Environment (Protection) Act, 1986",
+              "Regulated belt around a park or sanctuary, generally up to 10 km"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sacred groves, Ramsar wetlands, marine protected areas and natural World Heritage Sites are further forms of on-site protection."
+        }
+      ]
+    },
+    {
+      "key": "parks",
+      "title": "Parks and reserves to locate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Protected area",
+            "State or UT",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "**Jim Corbett**",
+              "Uttarakhand",
+              "First national park; Ramganga river; first Project Tiger reserve"
+            ],
+            [
+              "**Kaziranga**",
+              "Assam",
+              "One-horned rhinoceros; World Heritage Site"
+            ],
+            [
+              "**Manas**",
+              "Assam",
+              "Pygmy hog, golden langur; borders Bhutan"
+            ],
+            [
+              "**Gir**",
+              "Gujarat",
+              "Asiatic lion"
+            ],
+            [
+              "**Kanha**",
+              "Madhya Pradesh",
+              "Hard-ground barasingha"
+            ],
+            [
+              "**Kuno**",
+              "Madhya Pradesh",
+              "Cheetah reintroduction"
+            ],
+            [
+              "**Ranthambore; Sariska**",
+              "Rajasthan",
+              "Tiger reserves in the Aravalli-Vindhya junction"
+            ],
+            [
+              "**Keoladeo**",
+              "Rajasthan",
+              "Waterbirds; World Heritage Site"
+            ],
+            [
+              "**Hemis**",
+              "Ladakh",
+              "Largest national park; snow leopard"
+            ],
+            [
+              "**Dachigam**",
+              "Jammu and Kashmir",
+              "Hangul"
+            ],
+            [
+              "**Valley of Flowers; Nanda Devi**",
+              "Uttarakhand",
+              "Alpine meadows; World Heritage Site"
+            ],
+            [
+              "**Namdapha**",
+              "Arunachal Pradesh",
+              "Very wide altitude range; several big cat species"
+            ],
+            [
+              "**Keibul Lamjao**",
+              "Manipur",
+              "Floating park; sangai"
+            ],
+            [
+              "**Simlipal**",
+              "Odisha",
+              "Melanistic tigers"
+            ],
+            [
+              "**Sundarbans**",
+              "West Bengal",
+              "Mangrove tigers"
+            ],
+            [
+              "**Silent Valley; Periyar**",
+              "Kerala",
+              "Lion-tailed macaque; elephants and tigers round Periyar lake"
+            ],
+            [
+              "**Bandipur; Nagarhole; Mudumalai**",
+              "Karnataka; Tamil Nadu",
+              "Core of the Nilgiri Biosphere Reserve"
+            ],
+            [
+              "**Nagarjunsagar-Srisailam**",
+              "Andhra Pradesh",
+              "Largest tiger reserve"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biosphere",
+      "title": "Biosphere reserves",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A biosphere reserve conserves a representative ecosystem together with the people living in it. India has designated **18**, the first being **Nilgiri (1986)**; the Great Rann of Kachchh is the largest."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "In the UNESCO World Network",
+            "State or UT"
+          ],
+          "rows": [
+            [
+              "Nilgiri",
+              "Tamil Nadu, Kerala, Karnataka"
+            ],
+            [
+              "Gulf of Mannar",
+              "Tamil Nadu"
+            ],
+            [
+              "Sunderban",
+              "West Bengal"
+            ],
+            [
+              "Nanda Devi",
+              "Uttarakhand"
+            ],
+            [
+              "Nokrek",
+              "Meghalaya"
+            ],
+            [
+              "Pachmarhi",
+              "Madhya Pradesh"
+            ],
+            [
+              "Similipal",
+              "Odisha"
+            ],
+            [
+              "Achanakmar-Amarkantak",
+              "Chhattisgarh, Madhya Pradesh"
+            ],
+            [
+              "Great Nicobar",
+              "Andaman and Nicobar Islands"
+            ],
+            [
+              "Agasthyamala",
+              "Kerala, Tamil Nadu"
+            ],
+            [
+              "Khangchendzonga",
+              "Sikkim"
+            ],
+            [
+              "Panna",
+              "Madhya Pradesh"
+            ],
+            [
+              "Cold Desert",
+              "Himachal Pradesh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Not yet in the World Network: Manas, Dibru-Saikhowa, Dehang-Debang, Kachchh and Seshachalam."
+        }
+      ]
+    },
+    {
+      "key": "counts",
+      "title": "Counts that change",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tr-count",
+              "claim": "Tiger reserves in India",
+              "value": "58; Madhav (Madhya Pradesh) was the 58th, notified March 2025",
+              "as_of": "2025-03-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Tiger Conservation Authority",
+              "source_url": "https://ntca.gov.in/tiger-reserves"
+            },
+            {
+              "key": "pa-count",
+              "claim": "National parks and wildlife sanctuaries",
+              "value": "106 national parks and 573 wildlife sanctuaries",
+              "as_of": "2023-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Wildlife Institute of India, ENVIS"
+            },
+            {
+              "key": "br-unesco",
+              "claim": "Indian biosphere reserves in the UNESCO World Network",
+              "value": "13 of 18, after the Cold Desert was added in September 2025",
+              "as_of": "2025-09-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNESCO"
+            },
+            {
+              "key": "whs-natural",
+              "claim": "Natural and mixed World Heritage Sites in India",
+              "value": "Seven natural sites and one mixed site (Khangchendzonga)",
+              "as_of": "2025-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNESCO World Heritage Centre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Grazing of livestock may be permitted in a wildlife sanctuary but not in a national park. (2) Biosphere reserves are notified under the Wild Life (Protection) Act, 1972. (3) A community reserve can be declared on private land. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: section 35 bars grazing in national parks; in sanctuaries it can be regulated. Correct.",
+            "Statement 2: biosphere reserves have no statutory basis; they follow the UNESCO programme. Wrong.",
+            "Statement 3: that is the purpose of section 36C. Correct.",
+            "Count: two. The non-statutory categories (biosphere and elephant reserves) are regularly given a legal basis in a false statement."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Conservation reserve",
+            "definition": "Declared on government land beside or between protected areas."
+          },
+          "b": {
+            "term": "Community reserve",
+            "definition": "Declared on private or community land offered by its owners."
+          },
+          "difference": "Ownership of the land.",
+          "test": "Government land means conservation reserve; private or community land means community reserve.",
+          "common_error": "Saying both were part of the original 1972 Act; they came with the 2002 amendment."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set comparing national parks and sanctuaries on rights, grazing and alteration of boundaries."
+            },
+            {
+              "angle": "Pair-matching: protected area with State or flagship species; Dachigam-hangul and Keibul Lamjao-sangai are standard."
+            },
+            {
+              "angle": "Statement set on biosphere reserves: zones, statutory status, first reserve, World Network members."
+            },
+            {
+              "angle": "Map-based: arranging tiger reserves north to south (Corbett, Ranthambore, Kanha, Tadoba, Nagarjunsagar-Srisailam, Bandipur, Periyar)."
+            },
+            {
+              "angle": "Statement set on tiger reserves: who notifies, who recommends, core and buffer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
