@@ -20,7 +20,7 @@
     "National Sports Governance Act, 2025"
   ],
   "one_line": "The modern Olympics began at Athens in 1896; the next Summer Games are Los Angeles 2028 and Brisbane 2032; Ahmedabad hosts the 2030 Commonwealth Games; India's first individual Olympic gold was Abhinav Bindra's in 2008.",
-  "est_minutes": 7,
+  "est_minutes": 8,
   "remember": [
     {
       "key": "athens",
@@ -191,8 +191,8 @@
           "items": [
             {
               "key": "cwg-2026",
-              "claim": "Commonwealth Games, Glasgow 2026 (as reported)",
-              "value": "23 July–2 August 2026; India fourth with 39 medals",
+              "claim": "Commonwealth Games, Glasgow 2026",
+              "value": "23 July–2 August 2026; India fourth with 39 medals (13 gold, 17 silver, 9 bronze); Australia first",
               "as_of": "2026-08-02",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -200,8 +200,8 @@
             },
             {
               "key": "asiad-2026",
-              "claim": "Asian Games, Aichi-Nagoya 2026 (as reported)",
-              "value": "19 September–4 October 2026; India fourth with 85 medals (21 gold); China first",
+              "claim": "Asian Games, Aichi-Nagoya 2026",
+              "value": "19 September–4 October 2026; India fourth with 85 medals (21 gold, 27 silver, 37 bronze); China first",
               "as_of": "2026-10-04",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -210,7 +210,7 @@
             {
               "key": "winter-2026",
               "claim": "Winter Olympics, Milano Cortina 2026",
-              "value": "6–22 February 2026; Norway topped the medal table",
+              "value": "6–22 February 2026; Norway topped the table with 18 gold and 41 medals in all",
               "as_of": "2026-02-22",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -235,7 +235,7 @@
             [
               "FIFA World Cup",
               "FIFA, Zurich",
-              "First in Uruguay, 1930; Brazil has five titles; 2022 Argentina; 2026 in the United States, Canada and Mexico with 48 teams; 2030 Morocco, Spain, Portugal; 2034 Saudi Arabia"
+              "First in Uruguay, 1930; Brazil has five titles; 2022 Argentina; 2026 (United States, Canada and Mexico; 48 teams) Spain; 2030 Morocco, Spain, Portugal; 2034 Saudi Arabia"
             ],
             [
               "Cricket World Cup (ODI)",
@@ -245,7 +245,7 @@
             [
               "T20 World Cup",
               "ICC",
-              "India won 2007 and 2024"
+              "India won 2007, 2024 and 2026"
             ],
             [
               "Champions Trophy",
@@ -270,7 +270,7 @@
             [
               "Chess",
               "FIDE, Lausanne",
-              "D. Gukesh became the youngest world champion in December 2024; India won both golds at the 2024 Olympiad"
+              "D. Gukesh, youngest world champion in December 2024, lost the title to Javokhir Sindarov in December 2026; India won both golds at the 2024 Olympiad"
             ],
             [
               "Tennis Grand Slams",
@@ -320,7 +320,7 @@
       "blocks": [
         {
           "type": "paragraph",
-          "text": "From press reports; verify against the governing bodies."
+          "text": "Finals decided in 2026."
         },
         {
           "type": "figures",
@@ -328,7 +328,7 @@
             {
               "key": "fifa-2026",
               "claim": "FIFA World Cup 2026",
-              "value": "Spain beat Argentina 1–0 after extra time in the final, 19 July 2026, New Jersey",
+              "value": "Spain beat Argentina 1–0 after extra time in the final, 19 July 2026, New Jersey; Spain's second title",
               "as_of": "2026-07-19",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -337,7 +337,7 @@
             {
               "key": "t20-2026",
               "claim": "ICC Men's T20 World Cup 2026",
-              "value": "India beat New Zealand in the final at Ahmedabad, 8 March 2026; India's third title",
+              "value": "India beat New Zealand by 96 runs at Ahmedabad, 8 March 2026; third title, and the first side to retain it",
               "as_of": "2026-03-08",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -346,7 +346,7 @@
             {
               "key": "wt20-2026",
               "claim": "ICC Women's T20 World Cup 2026",
-              "value": "Australia beat England in the final at Lord's, 5 July 2026",
+              "value": "Australia beat England by 7 wickets at Lord's, 5 July 2026; Australia's seventh title",
               "as_of": "2026-07-05",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -355,7 +355,7 @@
             {
               "key": "chess-2026",
               "claim": "World Chess Championship 2026",
-              "value": "Javokhir Sindarov (Uzbekistan) beat D. Gukesh, December 2026",
+              "value": "Javokhir Sindarov (Uzbekistan) beat D. Gukesh 7½–5½ at Geneva, December 2026",
               "as_of": "2026-12-10",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -365,7 +365,7 @@
             {
               "key": "hockey-2026",
               "claim": "FIH Men's Hockey World Cup 2026",
-              "value": "Germany beat Spain 1–0 in the final, 30 August 2026",
+              "value": "Germany beat Spain 1–0 in the final at Wavre, Belgium, 30 August 2026; Germany's fourth title",
               "as_of": "2026-08-30",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
@@ -374,7 +374,7 @@
             {
               "key": "ipl-2026",
               "claim": "IPL 2026; Ranji Trophy 2025–26",
-              "value": "Royal Challengers Bengaluru; Jammu and Kashmir (first title)",
+              "value": "Royal Challengers Bengaluru, a second title in a row, beating Gujarat Titans; Jammu and Kashmir (first title)",
               "as_of": "2026-06-01",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",

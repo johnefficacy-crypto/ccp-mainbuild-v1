@@ -136,3 +136,24 @@ None.
 Close behind: **pre-sci-ir-conflict-zones-and-civil-wars** (the Iran conflict of 2026 and the Pakistan-Afghanistan entry), **pre-sci-ir-international-indices-and-rankings** (all 2026 ranks) and **pre-sci-joint-exercises-and-defence-cooperation** (2026 editions from a secondary compilation).
 
 Neutrality: contested matters (the Citizenship (Amendment) Act, Rohingya status, M23 backing, the Ukraine and Gaza wars, Agnipath, AFSPA, the SHANTI Act, the DPDP Act's RTI amendment) state the positions with attribution and take none.
+
+## Held notes: verification pass (2026-12-15)
+
+The six notes held back at activation were checked against web sources and corrected. This section supersedes their entries above, including the first three items under 'Least sure'.
+
+| note | result |
+|---|---|
+| `pre-sci-joint-exercises-and-defence-cooperation` | All six 2026 editions confirmed. **Corrected:** Malabar ran 5 to 12 November (was 4 to 12), per the Japanese navy's announcement. Varuna end date and ships added. |
+| `pre-sci-ir-international-indices-and-rankings` | HDI, GHI, GII, Gender Gap, Press Freedom, CPI and CCPI ranks confirmed. **Corrected:** IMF October 2026 puts India sixth by nominal GDP in 2026 (behind Japan and the United Kingdom), fourth in 2027; the draft said fifth. Release dates fixed for the Gender Gap (16 September) and Press Freedom (30 April) indices. |
+| `pre-sci-ir-awards-honours-and-civilian-decorations` | Nobel Peace and Literature 2026, both Booker prizes, 60th Jnanpith, Phalke for 2024, Padma 2026 counts and the Bharat Ratna total confirmed. The economics prize is not stated. |
+| `pre-sci-ir-sporting-events-and-championships` | Every 2026 result confirmed, with medal splits and margins added. T20 World Cup, FIFA and chess rows in the main table updated to match. |
+| `pre-sci-ir-political-instability-coups-and-transitions` | Venezuela, Bangladesh, Nepal, Hungary, Iran succession, Peru, Colombia, Brazil, US mid-terms, Japan and Thailand confirmed. Hungary and Thailand are worded to the election result only: who was sworn in afterwards was not checked. |
+| `pre-sci-ir-conflict-zones-and-civil-wars` | Gaza force, Sudan, Ukraine and Pakistan-Afghanistan figures rewritten from dated reports. |
+
+Single-source items the reviewer should know about:
+
+- Iran war: the 28 February strikes, the 8 April ceasefire and the 17 June memorandum are each in several reports. That the memorandum later broke down and no final settlement exists rests on one encyclopaedia page, read in part.
+- Colombia: the run-off date is given only as June.
+- Pakistan-Afghanistan: the figure is dated 3 May 2026; fighting later in the year was not traced.
+
+Not in this pass: notes already live in this folder still label some confirmed 2026 facts 'as reported' (Booker, Sahitya Akademi and FATF entries in `pre-sci-ir-books-authors-and-personalities-in-news`; the Physics Nobel in a space note; the Quad summit; the UN cybercrime convention).
