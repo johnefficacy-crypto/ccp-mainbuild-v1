@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-toxic-metals-and-industrial-pollution",
+  "title": "Toxic metals and industrial pollution",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "5a9e3e5b-e8ed-4fa4-86ca-97fa0dc33f7c",
+    "microtopic_name": "Toxic metals and industrial pollution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Minamata Convention on Mercury, 2013 (in force 2017)",
+    "Central Pollution Control Board, guidelines and status reports (categorisation of industries; Comprehensive Environmental Pollution Index)",
+    "NCERT Class XI Chemistry Part II (pre-2023 edition), Chapter 14 (Environmental Chemistry)",
+    "World Health Organization, fact sheets on lead, mercury, arsenic and cadmium"
+  ],
+  "one_line": "Mercury causes Minamata disease, cadmium itai-itai, lead damages the nervous system and hexavalent chromium is a carcinogen; the Minamata Convention (2013) controls mercury.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "minamata",
+      "prompt": "What caused Minamata disease?",
+      "answer": "Methyl mercury discharged by a chemical factory into Minamata Bay, Japan, in the 1950s, which accumulated in fish and shellfish.",
+      "section_key": "metals"
+    },
+    {
+      "key": "itai",
+      "prompt": "Which metal causes itai-itai disease?",
+      "answer": "Cadmium; it softens bones and damages kidneys. First seen in the Jinzu river basin, Japan.",
+      "section_key": "metals"
+    },
+    {
+      "key": "chromium",
+      "prompt": "Which industry is the main source of chromium pollution in India?",
+      "answer": "Leather tanning, as around Kanpur and in Tamil Nadu; chromite mining in Odisha's Sukinda valley is another.",
+      "section_key": "metals"
+    },
+    {
+      "key": "bhopal",
+      "prompt": "Which gas leaked at Bhopal in December 1984?",
+      "answer": "Methyl isocyanate, from the Union Carbide pesticide plant.",
+      "section_key": "disasters"
+    },
+    {
+      "key": "conv",
+      "prompt": "When was the Minamata Convention adopted and when did it come into force?",
+      "answer": "Adopted in 2013 at Kumamoto, Japan; in force from August 2017. India ratified it in 2018.",
+      "section_key": "convention"
+    },
+    {
+      "key": "colours",
+      "prompt": "How does the CPCB categorise industries?",
+      "answer": "By a pollution index: Red (60 and above), Orange (41 to 59), Green (21 to 40) and White (up to 20).",
+      "section_key": "regulation"
+    },
+    {
+      "key": "phyto",
+      "prompt": "What is phytoremediation?",
+      "answer": "Use of plants that take up and concentrate metals, such as Indian mustard for lead or the fern Pteris vittata for arsenic, to clean soil and water.",
+      "section_key": "regulation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "metals",
+      "title": "The metals and their effects",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Heavy metals are dense metallic elements that are toxic at low concentrations. They are not degraded; they persist in soil and sediment, accumulate in tissue, and some, notably **methyl mercury**, magnify up the food chain."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Metal",
+            "Sources",
+            "Effect on health"
+          ],
+          "rows": [
+            [
+              "**Lead**",
+              "Lead-acid batteries and their informal recycling, paints, old pipes, smelting; formerly leaded petrol",
+              "Damages the nervous system; lowers IQ in children; anaemia; kidney damage"
+            ],
+            [
+              "**Mercury**",
+              "Coal burning, chlor-alkali plants, small-scale gold mining, thermometers, lamps",
+              "**Minamata disease**: numbness, loss of coordination, damage to vision and hearing; harms the foetus"
+            ],
+            [
+              "**Cadmium**",
+              "Zinc smelting, nickel-cadmium batteries, phosphate fertiliser, electroplating",
+              "**Itai-itai**: painful bones; kidney failure"
+            ],
+            [
+              "**Arsenic**",
+              "Natural in groundwater; smelting, pesticides",
+              "Skin lesions, black-foot disease, cancers"
+            ],
+            [
+              "**Chromium (hexavalent)**",
+              "Tanneries, electroplating, chromite mining",
+              "Carcinogen; skin ulcers"
+            ],
+            [
+              "**Nickel**",
+              "Smelting, batteries, coal combustion",
+              "Respiratory damage; skin allergy"
+            ],
+            [
+              "**Copper; zinc**",
+              "Mining, smelting, electroplating",
+              "Essential in traces, toxic in excess"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fly ash",
+              "text": "Residue of coal-fired power plants; carries arsenic, lead and mercury in trace amounts; rules require its full utilisation in bricks, cement and road embankments."
+            },
+            {
+              "label": "Red mud",
+              "text": "Caustic residue of alumina refining from bauxite."
+            },
+            {
+              "label": "Acid mine drainage",
+              "text": "Sulphide minerals exposed by mining oxidise to sulphuric acid, which leaches metals into streams; a problem of coal mining in Meghalaya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disasters",
+      "title": "Industrial disasters to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Place and year",
+            "Substance"
+          ],
+          "rows": [
+            [
+              "**Bhopal gas tragedy**",
+              "Madhya Pradesh, 2-3 December 1984",
+              "Methyl isocyanate"
+            ],
+            [
+              "Minamata",
+              "Japan, identified 1956",
+              "Methyl mercury in effluent"
+            ],
+            [
+              "Seveso",
+              "Italy, 1976",
+              "Dioxin"
+            ],
+            [
+              "Love Canal",
+              "United States, 1978",
+              "Buried chemical waste under a housing estate"
+            ],
+            [
+              "Chernobyl",
+              "Ukraine (then USSR), 1986",
+              "Radioactive release from a reactor"
+            ],
+            [
+              "Fukushima Daiichi",
+              "Japan, 2011",
+              "Reactor meltdowns after a tsunami"
+            ],
+            [
+              "Visakhapatnam gas leak",
+              "Andhra Pradesh, May 2020",
+              "Styrene vapour from a polymer plant"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bhopal led directly to the **Environment (Protection) Act, 1986**, the Factories Act amendment of 1987 and the **Public Liability Insurance Act, 1991**. In the Oleum gas leak case (1987) the Supreme Court laid down **absolute liability** for enterprises engaged in hazardous activity."
+        }
+      ]
+    },
+    {
+      "key": "convention",
+      "title": "Minamata Convention on Mercury",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope",
+              "text": "The whole life cycle of mercury: a ban on new mercury mines and phase-out of existing ones, controls on emissions to air and releases to land and water, and regulation of artisanal and small-scale gold mining."
+            },
+            {
+              "label": "Products",
+              "text": "Phase-out of listed mercury-added products such as certain batteries, switches, lamps, cosmetics, thermometers and blood-pressure devices, with time-bound exemptions available to parties."
+            },
+            {
+              "label": "Processes",
+              "text": "Phase-out of mercury use in chlor-alkali production and acetaldehyde manufacture."
+            },
+            {
+              "label": "Finance",
+              "text": "The Global Environment Facility is part of its financial mechanism."
+            },
+            {
+              "label": "India",
+              "text": "Ratified in June 2018 with flexibility to continue certain mercury-based products and processes for a limited period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulation and clean-up in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Pollution index score",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Red**",
+              "60 and above",
+              "Tanneries, thermal power, cement, pesticides, large distilleries"
+            ],
+            [
+              "**Orange**",
+              "41 to 59",
+              "Food processing, pharmaceuticals formulation, hotels above a size"
+            ],
+            [
+              "**Green**",
+              "21 to 40",
+              "Flour mills, small engineering units"
+            ],
+            [
+              "**White**",
+              "Up to 20",
+              "Practically non-polluting, such as assembly of bicycles or fans; no consent to operate needed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Critically polluted areas",
+              "text": "The CPCB scores industrial clusters on the **Comprehensive Environmental Pollution Index**; a score of 70 or more marks a critically polluted area."
+            },
+            {
+              "label": "Consent",
+              "text": "Industries need consent to establish and to operate from the State Pollution Control Board under the Water and Air Acts."
+            },
+            {
+              "label": "Common effluent treatment plants",
+              "text": "Shared treatment for clusters of small units, as in tannery belts."
+            },
+            {
+              "label": "Lead in paint",
+              "text": "Household and decorative paints are limited to 90 parts per million of lead by rules notified in 2016."
+            },
+            {
+              "label": "Remediation",
+              "text": "**Phytoremediation** with hyperaccumulator plants; **bioremediation** with microbes; removal and secure landfill of contaminated soil."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "blue-cat",
+              "claim": "Fifth 'Blue' category of industries",
+              "value": "Introduced by CPCB for essential environmental services such as waste-management facilities; details need checking",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Central Pollution Control Board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of pollutant and disease: (1) Mercury - Minamata. (2) Cadmium - Itai-itai. (3) Lead - Blue baby syndrome. (4) Arsenic - Black-foot disease. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: methyl mercury caused Minamata disease. Correct.",
+            "Pair 2: cadmium in rice-field water caused itai-itai. Correct.",
+            "Pair 3: blue baby syndrome comes from nitrate; lead causes nervous-system damage. Wrong.",
+            "Pair 4: chronic arsenic exposure causes black-foot disease. Correct.",
+            "Count: three. Nitrate is not a metal, and its disease is the standard intruder in this set."
+          ],
+          "answer": "Only three pairs (1, 2 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minamata Convention",
+            "definition": "2013 treaty on mercury alone."
+          },
+          "b": {
+            "term": "Stockholm Convention",
+            "definition": "2001 treaty on persistent organic pollutants such as DDT and PCBs."
+          },
+          "difference": "A metal versus a class of organic chemicals.",
+          "test": "Thermometers, gold mining or chlor-alkali mean Minamata.",
+          "common_error": "Placing mercury or lead under the Stockholm Convention."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: metal with disease or source (mercury-chlor-alkali, chromium-tanneries, cadmium-batteries, lead-paint)."
+            },
+            {
+              "angle": "Statement set on the Minamata Convention: year, coverage, India's ratification. The trap says it covers all heavy metals."
+            },
+            {
+              "angle": "Pair-matching: industrial disaster with chemical (Bhopal-methyl isocyanate, Seveso-dioxin, Visakhapatnam-styrene)."
+            },
+            {
+              "angle": "Statement set on CPCB colour categories and what the White category is exempt from."
+            },
+            {
+              "angle": "Assertion-reason: methyl mercury is more dangerous than metallic mercury in water because it accumulates in fish and magnifies up the food chain."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

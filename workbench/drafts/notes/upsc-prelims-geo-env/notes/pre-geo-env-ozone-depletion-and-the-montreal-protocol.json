@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-ozone-depletion-and-the-montreal-protocol",
+  "title": "Ozone depletion and the Montreal Protocol",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "d56f6878-fbac-4791-bcc9-ca2474c1f64d",
+    "microtopic_name": "Ozone depletion and the Montreal Protocol"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Vienna Convention for the Protection of the Ozone Layer, 1985; Montreal Protocol on Substances that Deplete the Ozone Layer, 1987",
+    "Kigali Amendment to the Montreal Protocol, 2016",
+    "Ozone Depleting Substances (Regulation and Control) Rules, 2000; India Cooling Action Plan, 2019",
+    "WMO and UNEP, Scientific Assessment of Ozone Depletion: 2022"
+  ],
+  "one_line": "Chlorine from CFCs destroys stratospheric ozone catalytically; the Montreal Protocol (1987) phases out ozone-depleting substances and its Kigali Amendment (2016) phases down HFCs, with India freezing in 2028.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dobson",
+      "prompt": "In what unit is the ozone column measured?",
+      "answer": "Dobson units; one unit equals a layer 0.01 mm thick at standard temperature and pressure.",
+      "section_key": "science"
+    },
+    {
+      "key": "hole",
+      "prompt": "When and where does the ozone hole appear?",
+      "answer": "Over Antarctica in the southern spring, August to early November; it was reported in 1985.",
+      "section_key": "science"
+    },
+    {
+      "key": "catalyst",
+      "prompt": "How do CFCs destroy ozone?",
+      "answer": "Ultraviolet light releases chlorine atoms, which break ozone into oxygen and are regenerated, so each atom destroys many thousands of molecules.",
+      "section_key": "science"
+    },
+    {
+      "key": "montreal",
+      "prompt": "When was the Montreal Protocol signed?",
+      "answer": "On 16 September 1987, observed as World Ozone Day; it entered into force on 1 January 1989.",
+      "section_key": "treaty"
+    },
+    {
+      "key": "kigali",
+      "prompt": "What does the Kigali Amendment control?",
+      "answer": "Hydrofluorocarbons, which do not deplete ozone but are powerful greenhouse gases; it entered into force on 1 January 2019.",
+      "section_key": "kigali"
+    },
+    {
+      "key": "india-hfc",
+      "prompt": "What is India's HFC schedule under Kigali?",
+      "answer": "Freeze in 2028, then cuts of 10% in 2032, 20% in 2037, 30% in 2042 and 85% in 2047.",
+      "section_key": "kigali"
+    },
+    {
+      "key": "uvb",
+      "prompt": "What does UV-B radiation do to human health?",
+      "answer": "It damages DNA, causing skin cancers and ageing of skin, cataract, and snow blindness (inflammation of the cornea).",
+      "section_key": "science"
+    }
+  ],
+  "sections": [
+    {
+      "key": "science",
+      "title": "Ozone and how it is lost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "About 90% of ozone lies in the **stratosphere**, where it absorbs most ultraviolet-B radiation: this is 'good' ozone. Ozone near the ground is a pollutant and greenhouse gas: 'bad' ozone. In the stratosphere, ultraviolet light splits oxygen molecules and the atoms combine with oxygen to form ozone; formation and natural destruction were in balance until chlorine and bromine compounds arrived."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Catalytic cycle",
+              "text": "A chlorine atom takes an oxygen atom from ozone, forming chlorine monoxide and oxygen; the chlorine is then freed to repeat the cycle. CFCs are stable in the lower atmosphere, so they survive to reach the stratosphere."
+            },
+            {
+              "label": "Why Antarctica",
+              "text": "In the polar winter a **polar vortex** isolates very cold air, and **polar stratospheric clouds** form. Reactions on the cloud particles convert inactive chlorine into active forms; when sunlight returns in spring, ozone is destroyed rapidly."
+            },
+            {
+              "label": "Ozone hole",
+              "text": "Not an actual hole but an area where the column falls below 220 Dobson units."
+            },
+            {
+              "label": "Effects of UV-B",
+              "text": "Skin cancer, cataract and snow blindness in humans; reduced photosynthesis in phytoplankton and crops; damage to plastics and paints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "substances",
+      "title": "Ozone-depleting substances",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Substance",
+            "Use",
+            "Status"
+          ],
+          "rows": [
+            [
+              "**Chlorofluorocarbons (CFCs)**",
+              "Refrigerants, aerosol propellants, foam blowing",
+              "Phased out worldwide by 2010"
+            ],
+            [
+              "**Halons**",
+              "Fire extinguishers",
+              "Phased out; contain bromine, more destructive than chlorine"
+            ],
+            [
+              "**Carbon tetrachloride; methyl chloroform**",
+              "Solvents",
+              "Phased out"
+            ],
+            [
+              "**Methyl bromide**",
+              "Fumigant",
+              "Phased out except quarantine and pre-shipment uses"
+            ],
+            [
+              "**Hydrochlorofluorocarbons (HCFCs)**",
+              "Transitional refrigerants",
+              "Being phased out: developed countries by 2020, developing countries by 2030"
+            ],
+            [
+              "**Hydrofluorocarbons (HFCs)**",
+              "Replacement refrigerants",
+              "Zero ozone-depleting potential; phased down under Kigali for their warming effect"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nitrous oxide, not controlled by the Protocol, is now the largest ozone-depleting emission from human activity. Climate-friendly alternatives include hydrofluoroolefins, hydrocarbons such as propane and isobutane, ammonia and carbon dioxide."
+        }
+      ]
+    },
+    {
+      "key": "treaty",
+      "title": "Vienna Convention and Montreal Protocol",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "**Vienna Convention**",
+              "1985",
+              "Framework for cooperation and research; no binding controls"
+            ],
+            [
+              "**Montreal Protocol**",
+              "1987",
+              "Binding schedules for production and consumption of listed substances; trade restrictions with non-parties"
+            ],
+            [
+              "London Amendment",
+              "1990",
+              "Created the **Multilateral Fund** to assist developing countries"
+            ],
+            [
+              "Copenhagen; Montreal; Beijing Amendments",
+              "1992; 1997; 1999",
+              "Added HCFCs, methyl bromide and further controls"
+            ],
+            [
+              "**Kigali Amendment**",
+              "2016",
+              "Added HFCs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Universal",
+              "text": "Both treaties have been ratified by every UN member State, a first for UN treaties."
+            },
+            {
+              "label": "Differentiation",
+              "text": "Developing countries ('Article 5 parties') get later deadlines and financial support."
+            },
+            {
+              "label": "India",
+              "text": "Party since 1992; the Ozone Depleting Substances Rules, 2000 were made under the Environment (Protection) Act; CFCs were phased out in 2010."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ozone-recovery",
+              "claim": "Projected recovery of the ozone layer to 1980 values",
+              "value": "About 2040 for most of the world, 2045 over the Arctic and 2066 over the Antarctic, if controls hold",
+              "as_of": "2023-01-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "WMO and UNEP, Scientific Assessment of Ozone Depletion 2022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kigali",
+      "title": "Kigali Amendment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Freeze",
+            "Final step"
+          ],
+          "rows": [
+            [
+              "Developed countries",
+              "Reductions from 2019",
+              "85% cut by 2036"
+            ],
+            [
+              "Developing countries, Group 1 (China, Brazil, South Africa and most others)",
+              "2024",
+              "80% cut by 2045"
+            ],
+            [
+              "Developing countries, Group 2 (**India**, Pakistan, Iran, Iraq and Gulf States)",
+              "2028",
+              "85% cut by 2047"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefit",
+              "text": "Full implementation is expected to avoid up to about 0.5 degree Celsius of warming by 2100."
+            },
+            {
+              "label": "India",
+              "text": "Ratified in 2021. The **India Cooling Action Plan** (2019), the first of its kind, seeks to cut cooling demand by 20 to 25% and refrigerant demand by 25 to 30% by 2037-38."
+            },
+            {
+              "label": "Phase-out and phase-down",
+              "text": "Ozone-depleting substances are phased **out** to zero; HFCs are phased **down** to a residual level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Hydrofluorocarbons deplete the ozone layer. (2) The Montreal Protocol has been ratified by all member States of the United Nations. (3) Under the Kigali Amendment, India will freeze its HFC consumption in 2024. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: HFCs contain no chlorine or bromine; they are controlled for their warming effect. Wrong.",
+            "Statement 2: ratification is universal. Correct.",
+            "Statement 3: India is in the second group of developing countries, with a freeze in 2028; 2024 applies to the first group. Wrong.",
+            "Count: one. The Protocol now controls a non-ozone-depleting gas; that apparent paradox is what the examiner tests."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HCFCs",
+            "definition": "Contain chlorine; deplete ozone mildly; being phased out by 2030."
+          },
+          "b": {
+            "term": "HFCs",
+            "definition": "Contain no chlorine; do not deplete ozone; strong greenhouse gases; phased down under Kigali."
+          },
+          "difference": "One extra letter: chlorine present or absent.",
+          "test": "If the question is about global warming from refrigerants, it is about HFCs.",
+          "common_error": "Saying Kigali deals with ozone-depleting substances."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on HFCs, HCFCs and CFCs: which deplete ozone and which only warm."
+            },
+            {
+              "angle": "Chronological ordering: Vienna (1985), Montreal (1987), London (1990), Kigali (2016)."
+            },
+            {
+              "angle": "Statement set on India's Kigali schedule and the India Cooling Action Plan; the trap gives India the 2024 freeze."
+            },
+            {
+              "angle": "Assertion-reason: the ozone hole forms over Antarctica in spring because polar stratospheric clouds activate chlorine during the dark winter."
+            },
+            {
+              "angle": "Statement set on 'good' and 'bad' ozone and the Dobson unit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

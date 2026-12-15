@@ -20,6 +20,7 @@
     "UNITAR and ITU, Global E-waste Monitor 2024"
   ],
   "one_line": "Waste rules rest on segregation at source and extended producer responsibility; bio-medical waste goes into four colour-coded containers; the Basel Convention controls movement of hazardous waste across borders.",
+  "est_minutes": 7,
   "remember": [
     {
       "key": "streams",
@@ -108,7 +109,7 @@
             {
               "key": "swm-2026",
               "claim": "Revised Solid Waste Management Rules",
-              "value": "Notified in 2026 to replace the 2016 Rules, with segregation into four streams (wet, dry, sanitary and special-care waste); details and commencement need checking",
+              "value": "Notified 2026 to replace the 2016 Rules; four streams (wet, dry, sanitary, special care); details need checking",
               "as_of": "2026-01-31",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",

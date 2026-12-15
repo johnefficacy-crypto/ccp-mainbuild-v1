@@ -20,6 +20,7 @@
     "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (case study of polyblend roads)"
   ],
   "one_line": "Microplastics are plastic pieces under 5 mm; India banned identified single-use plastic items from 1 July 2022 and raised carry-bag thickness to 120 microns from 31 December 2022.",
+  "est_minutes": 7,
   "remember": [
     {
       "key": "micro",
@@ -246,7 +247,7 @@
             {
               "key": "inc-status",
               "claim": "Negotiations on the global plastics treaty",
-              "value": "INC-5 at Busan (late 2024) and its resumed session at Geneva (August 2025) ended without an agreed text; later status needs checking",
+              "value": "Busan (late 2024) and Geneva (August 2025) sessions ended without an agreed text; later status needs checking",
               "as_of": "2025-08-15",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
