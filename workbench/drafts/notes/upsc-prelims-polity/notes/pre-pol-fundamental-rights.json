@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-fundamental-rights",
+  "title": "Fundamental Rights: Articles 12 to 35 at a glance",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "c84898db-ce5a-4ae9-9bc5-219f81fac0e6",
+    "microtopic_name": "Fundamental Rights"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part III, Articles 12 to 35",
+    "Indra Sawhney v. Union of India (1992); Janhit Abhiyan v. Union of India (2022)",
+    "State of Punjab v. Davinder Singh (2024)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 2"
+  ],
+  "one_line": "Part III (Articles 12 to 35) guarantees six groups of justiciable rights against the State; five Articles protect citizens only, and Articles 15(2), 17, 23 and 24 bind private persons too.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "citizens-only",
+      "prompt": "Which Fundamental Rights are available only to citizens?",
+      "answer": "Articles 15, 16, 19, 29 and 30.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "art13",
+      "prompt": "What does Article 13 do?",
+      "answer": "Makes pre- and post-Constitution laws void to the extent they are inconsistent with Part III; the textual basis of judicial review.",
+      "section_key": "scheme"
+    },
+    {
+      "key": "art19",
+      "prompt": "List the six freedoms in Article 19(1).",
+      "answer": "Speech and expression; peaceful assembly without arms; associations, unions and co-operative societies; movement; residence; profession, trade or business.",
+      "section_key": "equality-freedom"
+    },
+    {
+      "key": "cap",
+      "prompt": "What ceiling did Indra Sawhney (1992) put on reservation?",
+      "answer": "50 per cent, with creamy-layer exclusion for the backward classes; no reservation in promotions, later allowed for Scheduled Castes and Tribes by Article 16(4A).",
+      "section_key": "equality-freedom"
+    },
+    {
+      "key": "ews",
+      "prompt": "Which amendment created reservation for economically weaker sections?",
+      "answer": "The 103rd Amendment, 2019, inserting Articles 15(6) and 16(6); upheld 3 to 2 in Janhit Abhiyan (2022).",
+      "section_key": "equality-freedom"
+    },
+    {
+      "key": "art17",
+      "prompt": "Which right is absolute and has no exception in its text?",
+      "answer": "Article 17, abolition of untouchability; enforced through the Protection of Civil Rights Act, 1955.",
+      "section_key": "equality-freedom"
+    },
+    {
+      "key": "art33",
+      "prompt": "Who can restrict the Fundamental Rights of the armed forces?",
+      "answer": "Parliament alone, under Article 33; Article 35 also reserves certain laws to Parliament.",
+      "section_key": "religion-culture"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scheme",
+      "title": "The scheme of Part III",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Articles",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "12",
+              "Definition of 'State': Union and State governments and legislatures, local authorities, and 'other authorities'"
+            ],
+            [
+              "13",
+              "Laws inconsistent with Part III are void; 'law' includes ordinances, rules, bye-laws, custom"
+            ],
+            [
+              "14–18",
+              "Right to equality"
+            ],
+            [
+              "19–22",
+              "Right to freedom"
+            ],
+            [
+              "23–24",
+              "Right against exploitation"
+            ],
+            [
+              "25–28",
+              "Right to freedom of religion"
+            ],
+            [
+              "29–30",
+              "Cultural and educational rights"
+            ],
+            [
+              "32",
+              "Right to constitutional remedies"
+            ],
+            [
+              "33–35",
+              "Armed forces; martial law; Parliament's exclusive power to legislate on specified matters"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Doctrine of severability",
+              "definition": "Only the offending part of a law is void if it can be separated from the rest."
+            },
+            {
+              "term": "Doctrine of eclipse",
+              "definition": "A pre-Constitution law inconsistent with Part III is dormant, not dead; it revives if the inconsistency is removed."
+            },
+            {
+              "term": "Waiver",
+              "definition": "A person cannot waive a Fundamental Right (*Basheshar Nath*, 1959)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Rights are **justiciable** but **not absolute**; reasonable restrictions apply."
+            },
+            {
+              "text": "**Citizens only:** Articles 15, 16, 19, 29, 30. All other rights extend to foreigners, except enemy aliens under Article 22."
+            },
+            {
+              "text": "**Against private persons too:** Articles 15(2), 17, 23, 24."
+            },
+            {
+              "text": "The separate notes on Articles 20 to 22, on property and on writs cover those rights in detail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "equality-freedom",
+      "title": "Equality and freedom",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Content",
+            "Watch for"
+          ],
+          "rows": [
+            [
+              "14",
+              "Equality before law (British) and equal protection of laws (American)",
+              "Permits reasonable classification; forbids class legislation and arbitrariness"
+            ],
+            [
+              "15",
+              "No discrimination on religion, race, caste, sex or place of birth",
+              "15(3) women and children; 15(4) backward classes (1st Amendment); 15(5) private educational institutions (93rd, 2005); 15(6) weaker sections"
+            ],
+            [
+              "16",
+              "Equal opportunity in public employment",
+              "Adds descent and residence as grounds; 16(4) reservation; 16(4A) promotion (77th, 1995); 16(4B) carry-forward (81st, 2000)"
+            ],
+            [
+              "17",
+              "Untouchability abolished",
+              "The term is not defined in the Constitution"
+            ],
+            [
+              "18",
+              "Titles abolished",
+              "Military and academic distinctions allowed; national awards are not titles (*Balaji Raghavan*, 1996)"
+            ],
+            [
+              "19",
+              "Six freedoms",
+              "Originally seven; the right to property, 19(1)(f), was deleted in 1978"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Grounds in Article 19(2)** for restricting speech: sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation, incitement to an offence. 'Public interest' is **not** among them; it appears only for trade under 19(6)."
+        },
+        {
+          "type": "paragraph",
+          "text": "*State of Punjab v. Davinder Singh* (2024, seven judges) allowed States to **sub-classify Scheduled Castes** for reservation, overruling *E. V. Chinnaiah* (2004)."
+        }
+      ]
+    },
+    {
+      "key": "religion-culture",
+      "title": "Exploitation, religion, culture and the closing Articles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Content"
+          ],
+          "rows": [
+            [
+              "23",
+              "Prohibits traffic in human beings, begar and forced labour; compulsory public service allowed without discrimination"
+            ],
+            [
+              "24",
+              "No child **below 14** in a factory, mine or other hazardous employment"
+            ],
+            [
+              "25",
+              "Freedom of conscience and to profess, practise and propagate religion; subject to public order, morality, health and other provisions of Part III"
+            ],
+            [
+              "26",
+              "Every religious denomination may manage its own affairs; subject to public order, morality and health only"
+            ],
+            [
+              "27",
+              "No tax whose proceeds go to promote a particular religion; fees are not barred"
+            ],
+            [
+              "28",
+              "No religious instruction in institutions wholly maintained out of State funds"
+            ],
+            [
+              "29",
+              "Any **section of citizens** may conserve its language, script or culture; no denial of admission on grounds of religion, race, caste or language"
+            ],
+            [
+              "30",
+              "**Religious and linguistic minorities** may establish and administer educational institutions"
+            ],
+            [
+              "33",
+              "Parliament may modify rights of armed forces, police and intelligence personnel"
+            ],
+            [
+              "34",
+              "Indemnity for acts done while martial law was in force"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on Fundamental Rights takes the debates and the answer structure; this note is the provision map."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Article 29 protects only minorities. (2) The right to form co-operative societies is a Fundamental Right. (3) Article 25 is subject to the other provisions of Part III, but Article 26 is not. How many are correct?",
+          "steps": [
+            "Statement 1: Article 29 says 'any section of the citizens'; the Supreme Court has read it to include the majority. Wrong.",
+            "Statement 2: the 97th Amendment, 2011 added 'co-operative societies' to Article 19(1)(c). Correct.",
+            "Statement 3: Article 25 opens with 'subject to public order, morality and health and to the other provisions of this Part'; Article 26 mentions only the first three. Correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two statements are correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Equality before law",
+            "definition": "A negative concept from Britain: no one is above the law and no special privileges."
+          },
+          "b": {
+            "term": "Equal protection of laws",
+            "definition": "A positive concept from the United States: like treatment in like circumstances."
+          },
+          "difference": "Absence of privilege versus equal treatment among equals.",
+          "test": "The second phrase is the one that justifies reasonable classification.",
+          "common_error": "Saying both phrases came from the American Constitution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of these rights is available to non-citizens': Articles 14, 20, 21, 25 are; 15, 16, 19, 29, 30 are not. The trap is Article 29 or 16."
+            },
+            {
+              "angle": "Statement set on Article 19(2): 'public interest' or 'sedition' inserted among the grounds; neither is in the text."
+            },
+            {
+              "angle": "Pair-matching of clauses and amendments: 15(4) with the 1st, 15(5) with the 93rd, 16(4A) with the 77th, 15(6) with the 103rd."
+            },
+            {
+              "angle": "Assertion-reason: Fundamental Rights are mostly against the State, yet Articles 17, 23 and 24 are enforceable against individuals."
+            },
+            {
+              "angle": "Statement set on Article 12: the judiciary acting judicially is generally not 'State'; statutory corporations and bodies under deep State control are."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

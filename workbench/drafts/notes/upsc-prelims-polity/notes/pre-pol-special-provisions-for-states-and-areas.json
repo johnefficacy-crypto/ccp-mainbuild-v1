@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-special-provisions-for-states-and-areas",
+  "title": "Special provisions: Articles 371 to 371J and the Fifth and Sixth Schedules",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "520ffe2a-eabf-4d28-bb1f-af3d3fdc0716",
+    "microtopic_name": "Special provisions for states and areas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XXI (Articles 369 to 392), Part X (Articles 244, 244A), Fifth and Sixth Schedules, Articles 239 to 241",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "In re Article 370 of the Constitution (Supreme Court, 2023)",
+    "Government of NCT of Delhi v. Union of India (2018 and 2023)"
+  ],
+  "one_line": "Part XXI gives twelve States special provisions in Articles 371 to 371J; Scheduled Areas fall under the Fifth Schedule and the tribal areas of four north-eastern States under the Sixth.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "art371a",
+      "prompt": "What does Article 371A protect?",
+      "answer": "Naga religious and social practices, customary law, and ownership of land and its resources: no Act of Parliament applies unless the Nagaland Assembly so resolves.",
+      "section_key": "art371"
+    },
+    {
+      "key": "art371j",
+      "prompt": "Which is the latest of the Article 371 series?",
+      "answer": "Article 371J for the Hyderabad-Karnataka region, added by the 98th Amendment, 2012.",
+      "section_key": "art371"
+    },
+    {
+      "key": "sixth-states",
+      "prompt": "Which States have Sixth Schedule tribal areas?",
+      "answer": "Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "schedules"
+    },
+    {
+      "key": "tac",
+      "prompt": "What body does the Fifth Schedule require?",
+      "answer": "A Tribes Advisory Council of up to 20 members, three-fourths of them Scheduled Tribe MLAs.",
+      "section_key": "schedules"
+    },
+    {
+      "key": "who-declares",
+      "prompt": "Who declares a Scheduled Area?",
+      "answer": "The President, who can also alter it after consulting the Governor.",
+      "section_key": "schedules"
+    },
+    {
+      "key": "art370",
+      "prompt": "What is the present position of Article 370?",
+      "answer": "It ceased to operate in August 2019; the Supreme Court upheld this on 11 December 2023.",
+      "section_key": "ut"
+    },
+    {
+      "key": "delhi",
+      "prompt": "Which amendment gave Delhi its Assembly?",
+      "answer": "The 69th Amendment, 1991, inserting Articles 239AA and 239AB.",
+      "section_key": "ut"
+    }
+  ],
+  "sections": [
+    {
+      "key": "art371",
+      "title": "Articles 371 to 371J",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "State",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "371",
+              "Maharashtra and Gujarat",
+              "Governor's special responsibility for development boards for Vidarbha, Marathwada, Saurashtra, Kutch"
+            ],
+            [
+              "371A",
+              "Nagaland",
+              "Customary law and land protected; Governor's responsibility for law and order"
+            ],
+            [
+              "371B",
+              "Assam",
+              "Assembly committee of members from tribal areas"
+            ],
+            [
+              "371C",
+              "Manipur",
+              "Assembly committee of members from hill areas; Governor's annual report to the President"
+            ],
+            [
+              "371D, 371E",
+              "Andhra Pradesh and Telangana",
+              "Equitable opportunities in public employment and education; a Central university"
+            ],
+            [
+              "371F",
+              "Sikkim",
+              "Assembly of not fewer than 30 members; protection of existing laws"
+            ],
+            [
+              "371G",
+              "Mizoram",
+              "Customary law and land protected, as for Nagaland; Assembly of not fewer than 40"
+            ],
+            [
+              "371H",
+              "Arunachal Pradesh",
+              "Governor's special responsibility for law and order; Assembly of not fewer than 30"
+            ],
+            [
+              "371I",
+              "Goa",
+              "Assembly of not fewer than 30"
+            ],
+            [
+              "371J",
+              "Karnataka",
+              "Development board and local reservation for the Hyderabad-Karnataka region"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These sit in **Part XXI**, 'Temporary, Transitional and Special Provisions'. The original Constitution had none of them except Article 371 in a different form; they came with State reorganisations and accords."
+        }
+      ]
+    },
+    {
+      "key": "schedules",
+      "title": "Fifth and Sixth Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Fifth Schedule",
+            "Sixth Schedule"
+          ],
+          "rows": [
+            [
+              "Applies to",
+              "Scheduled Areas and Scheduled Tribes in any State except the four below",
+              "Tribal areas of Assam, Meghalaya, Tripura, Mizoram"
+            ],
+            [
+              "Article",
+              "244(1)",
+              "244(2) and 275(1)"
+            ],
+            [
+              "Declared by",
+              "The President",
+              "Listed in the Schedule; the Governor can reorganise districts"
+            ],
+            [
+              "Institution",
+              "Tribes Advisory Council",
+              "Autonomous District Councils (up to 30 members, 4 nominated) and Regional Councils"
+            ],
+            [
+              "Governor",
+              "Reports to the President annually or when asked; may direct that a law shall not apply or apply with changes; may make regulations on land transfer and money-lending with the President's assent",
+              "In Assam the Governor decides whether Acts of Parliament and of the State apply; in the other three the President decides for Acts of Parliament and the Governor for State Acts"
+            ],
+            [
+              "Powers of local bodies",
+              "Advisory",
+              "Make laws on land, forests, shifting cultivation, village administration, inheritance, marriage and social customs; run village courts; collect land revenue and some taxes"
+            ],
+            [
+              "Amendment",
+              "By Parliament by simple majority",
+              "By Parliament by simple majority"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Ten States have Fifth Schedule areas: Andhra Pradesh, Telangana, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha and Rajasthan."
+            },
+            {
+              "text": "The **PESA Act, 1996** extends Part IX to Fifth Schedule areas with a stronger Gram Sabha."
+            },
+            {
+              "text": "Article **339** allows the Union to direct a State on schemes for Scheduled Tribes; Article **244A** allowed an autonomous State within Assam."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "adc-count",
+              "claim": "Autonomous councils under the Sixth Schedule",
+              "value": "Ten: three each in Assam, Meghalaya and Mizoram, one in Tripura",
+              "as_of": "2003-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs; Ministry of Tribal Affairs"
+            },
+            {
+              "key": "ladakh",
+              "claim": "Ladakh's demand for Sixth Schedule status or statehood",
+              "value": "Not granted; talks with the Union continuing, with an in-principle understanding on an elected body reported in May 2026",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ut",
+      "title": "Union Territories, Delhi and Jammu and Kashmir",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Content"
+          ],
+          "rows": [
+            [
+              "239",
+              "Union Territories administered by the President through an administrator"
+            ],
+            [
+              "239A",
+              "Parliament may create a legislature and Council of Ministers for Puducherry"
+            ],
+            [
+              "239AA",
+              "National Capital Territory of Delhi: Assembly may legislate on State and Concurrent subjects except **public order, police and land**"
+            ],
+            [
+              "239AB",
+              "President's Rule equivalent for Delhi"
+            ],
+            [
+              "240",
+              "President's regulations for Union Territories without legislatures"
+            ],
+            [
+              "241",
+              "High Courts for Union Territories"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "*Government of NCT of Delhi* (2018): the Lieutenant Governor is bound by ministerial advice except on the three reserved subjects, and may refer differences to the President. The 2023 judgment gave the elected government control over services; the **Government of NCT of Delhi (Amendment) Act, 2023** then created a National Capital Civil Service Authority."
+            },
+            {
+              "text": "Jammu and Kashmir: Constitution (Application to Jammu and Kashmir) Orders of **5 and 6 August 2019** applied the whole Constitution; the Reorganisation Act created two Union Territories from **31 October 2019**. The Supreme Court upheld the change and recorded the Union's assurance on restoring statehood."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on federalism and on Scheduled Areas discuss how these arrangements work; this note holds the map."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Article 371A: Nagaland. (2) Article 371C: Mizoram. (3) Article 371F: Sikkim. (4) Article 371H: Goa. How many pairs are correctly matched?",
+          "steps": [
+            "Anchor on the ones tied to a date: Sikkim joined in 1975 and got 371F. Pair 3 correct.",
+            "Nagaland is the earliest special article, 371A. Pair 1 correct.",
+            "371C is Manipur; Mizoram is 371G. Pair 2 wrong.",
+            "371H is Arunachal Pradesh; Goa is 371I. Pair 4 wrong.",
+            "The letters follow the order of insertion: Nagaland (A), Assam (B), Manipur (C), Andhra Pradesh (D, E), Sikkim (F), Mizoram (G), Arunachal Pradesh (H), Goa (I), Karnataka (J)."
+          ],
+          "answer": "Only two pairs are correctly matched."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Tribes Advisory Council",
+            "definition": "Fifth Schedule; advises the Governor on tribal welfare; no law-making power."
+          },
+          "b": {
+            "term": "Autonomous District Council",
+            "definition": "Sixth Schedule; elected body with legislative, executive and judicial powers."
+          },
+          "difference": "Advice versus self-government.",
+          "test": "Can the body make laws on land and customs? Then Sixth Schedule.",
+          "common_error": "Saying the Sixth Schedule applies to all north-eastern States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of Article 371 letters and States; Manipur (371C) and Mizoram (371G), and Arunachal Pradesh (371H) and Goa (371I), are exchanged."
+            },
+            {
+              "angle": "Map question: mark the four Sixth Schedule States; Nagaland, Manipur and Arunachal Pradesh are the distractors."
+            },
+            {
+              "angle": "Statement set on the Fifth Schedule: 'the Governor declares Scheduled Areas' and 'amendment needs Article 368' are false."
+            },
+            {
+              "angle": "Assertion-reason: Delhi's Assembly cannot legislate on police, public order and land because Article 239AA reserves them."
+            },
+            {
+              "angle": "Chronological ordering: 371A (1962), 371F (1975), 69th Amendment (1991), 371J (2012), Article 370 changes (2019)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

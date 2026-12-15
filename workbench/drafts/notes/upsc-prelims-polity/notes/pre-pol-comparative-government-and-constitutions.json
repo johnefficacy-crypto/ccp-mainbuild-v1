@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-comparative-government-and-constitutions",
+  "title": "Comparative government: borrowed features and other systems",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "da25c547-22e0-4588-9da6-394acc65d1ba",
+    "microtopic_name": "Comparative government and constitutions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended)",
+    "Government of India Act, 1935",
+    "NCERT Class XI, Indian Constitution at Work, chapter 1",
+    "Constitutions of the United States, Ireland, Canada, Australia, Japan and South Africa (texts)"
+  ],
+  "one_line": "India took its federal scheme and administrative detail from the 1935 Act, parliamentary government from Britain, Fundamental Rights and judicial review from the United States and Directive Principles from Ireland.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act-1935",
+      "prompt": "What came from the Government of India Act, 1935?",
+      "answer": "The federal scheme, office of Governor, judiciary, public service commissions, emergency provisions and administrative details.",
+      "section_key": "sources"
+    },
+    {
+      "key": "ireland",
+      "prompt": "Name three features taken from Ireland.",
+      "answer": "Directive Principles, nomination of members to the Rajya Sabha, and the method of electing the President.",
+      "section_key": "sources"
+    },
+    {
+      "key": "canada",
+      "prompt": "What did Canada contribute?",
+      "answer": "Federation with a strong Centre, residuary powers with the Centre, Centre-appointed Governors and the Supreme Court's advisory jurisdiction.",
+      "section_key": "sources"
+    },
+    {
+      "key": "australia",
+      "prompt": "What did Australia contribute?",
+      "answer": "The Concurrent List, freedom of trade and commerce, and the joint sitting of the two Houses.",
+      "section_key": "sources"
+    },
+    {
+      "key": "japan",
+      "prompt": "Which phrase came from Japan?",
+      "answer": "'Procedure established by law' in Article 21.",
+      "section_key": "sources"
+    },
+    {
+      "key": "weimar",
+      "prompt": "Suspension of Fundamental Rights during emergency came from where?",
+      "answer": "The Weimar Constitution of Germany.",
+      "section_key": "sources"
+    },
+    {
+      "key": "south-africa",
+      "prompt": "What came from South Africa?",
+      "answer": "The procedure for amendment and the election of Rajya Sabha members.",
+      "section_key": "sources"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sources",
+      "title": "Sources of the Constitution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Features borrowed"
+          ],
+          "rows": [
+            [
+              "Government of India Act, 1935",
+              "Federal scheme, Governor, judiciary, public service commissions, emergency provisions, administrative details"
+            ],
+            [
+              "Britain",
+              "Parliamentary government, rule of law, legislative procedure, single citizenship, cabinet system, prerogative writs, parliamentary privileges, bicameralism"
+            ],
+            [
+              "United States",
+              "Fundamental Rights, independent judiciary, judicial review, impeachment of the President, removal of Supreme Court and High Court judges, the Vice-President's office"
+            ],
+            [
+              "Ireland",
+              "Directive Principles, nomination to the Rajya Sabha, method of election of the President"
+            ],
+            [
+              "Canada",
+              "Federation with a strong Centre, residuary powers with the Centre, appointment of Governors by the Centre, advisory jurisdiction of the Supreme Court"
+            ],
+            [
+              "Australia",
+              "Concurrent List, freedom of trade, commerce and intercourse, joint sitting"
+            ],
+            [
+              "Weimar Germany",
+              "Suspension of Fundamental Rights during emergency"
+            ],
+            [
+              "Soviet Union",
+              "Fundamental Duties; the ideal of social, economic and political justice in the Preamble"
+            ],
+            [
+              "France",
+              "Republic; liberty, equality and fraternity in the Preamble"
+            ],
+            [
+              "South Africa",
+              "Procedure for amendment; election of Rajya Sabha members"
+            ],
+            [
+              "Japan",
+              "Procedure established by law"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Other systems at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Form",
+            "Points examined"
+          ],
+          "rows": [
+            [
+              "United Kingdom",
+              "Unwritten, unitary, parliamentary; constitutional monarchy",
+              "Parliamentary sovereignty; no judicial review of Acts of Parliament; Supreme Court since 2009"
+            ],
+            [
+              "United States",
+              "Written (1787), federal, presidential",
+              "Separation of powers with checks and balances; President serves four years, at most two terms; Senate has 100 members, the House 435; residuary powers with the states; dual citizenship"
+            ],
+            [
+              "France",
+              "Fifth Republic (1958), semi-presidential",
+              "Directly elected President with a Prime Minister responsible to the Assembly"
+            ],
+            [
+              "Switzerland",
+              "Federal; collegial executive",
+              "Seven-member Federal Council; referendum and initiative"
+            ],
+            [
+              "Germany",
+              "Basic Law (1949), federal, parliamentary",
+              "Chancellor; constructive vote of no confidence"
+            ],
+            [
+              "Japan",
+              "Constitution of 1947; parliamentary monarchy",
+              "Article 9 renounces war; legislature called the Diet"
+            ],
+            [
+              "China",
+              "Unitary, one-party",
+              "National People's Congress"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india-uk-us",
+      "title": "India against Britain and the United States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "India",
+            "Britain",
+            "United States"
+          ],
+          "rows": [
+            [
+              "Head of State",
+              "Elected President, nominal",
+              "Hereditary monarch, nominal",
+              "Elected President, real executive"
+            ],
+            [
+              "Executive and legislature",
+              "Fused; ministers are MPs",
+              "Fused",
+              "Separate; secretaries are not members of Congress"
+            ],
+            [
+              "Supremacy",
+              "Constitution; basic structure limits Parliament",
+              "Parliament",
+              "Constitution"
+            ],
+            [
+              "Due process",
+              "'Procedure established by law', read as fair procedure since 1978",
+              "Not applicable",
+              "'Due process of law'"
+            ],
+            [
+              "Residuary powers",
+              "Union (Article 248)",
+              "Unitary",
+              "States"
+            ],
+            [
+              "Upper House",
+              "States unequally represented",
+              "House of Lords, unelected",
+              "Two senators per state"
+            ],
+            [
+              "Dissolution of lower House",
+              "Possible before term ends",
+              "Possible",
+              "Not possible; fixed two-year term"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In India a minister may be from either House and a non-member may be a minister for **six months** (Article 75(5)); in Britain ministers must be members of Parliament by convention. India has no legal responsibility of ministers, since no counter-signature by a minister is required on the President's orders."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Concurrent List: Canada. (2) Directive Principles: Ireland. (3) Judicial review: United States. (4) Residuary powers with the Centre: Australia. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 2 and pair 3 are the textbook matches. Both correct.",
+            "Pair 1: the Concurrent List is Australian. Wrong.",
+            "Pair 4: residuary powers with the Centre is Canadian. Wrong.",
+            "Pairs 1 and 4 have simply exchanged Canada and Australia, the commonest construction."
+          ],
+          "answer": "Only two pairs are correctly matched."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Procedure established by law",
+            "definition": "A person may be deprived of life or liberty under a validly enacted law; Japanese source."
+          },
+          "b": {
+            "term": "Due process of law",
+            "definition": "The court also tests whether the law itself is fair and just; American doctrine."
+          },
+          "difference": "The first checks the procedure; the second also checks the law's fairness.",
+          "test": "After *Maneka Gandhi* (1978) Indian courts apply a fairness test under Article 21.",
+          "common_error": "Saying the words 'due process' appear in Article 21."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of feature and country: Canada and Australia are exchanged; so are Ireland (Directive Principles) and the Soviet Union (Fundamental Duties)."
+            },
+            {
+              "angle": "Statement set comparing India and Britain: 'in both, the head of State is elected' is false; 'in both, the executive is responsible to the lower House' is true."
+            },
+            {
+              "angle": "Assertion-reason: India is called quasi-federal because residuary powers lie with the Union, on the Canadian model, unlike the United States."
+            },
+            {
+              "angle": "Statement set on the American system: the President cannot dissolve Congress and is not responsible to it; the trap says the Cabinet sits in Congress."
+            },
+            {
+              "angle": "'Which of the following is not borrowed from Britain': Fundamental Rights and judicial review are the non-British items placed among British ones."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

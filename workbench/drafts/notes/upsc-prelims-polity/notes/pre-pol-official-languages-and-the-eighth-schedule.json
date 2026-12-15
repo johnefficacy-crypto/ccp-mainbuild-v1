@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-official-languages-and-the-eighth-schedule",
+  "title": "Official languages (Part XVII) and the Eighth Schedule",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "0a2e418a-424d-4fdf-8e46-254493318c5e",
+    "microtopic_name": "Official languages and the Eighth Schedule"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XVII (Articles 343 to 351), Articles 120 and 210, Eighth Schedule",
+    "Official Languages Act, 1963 (as amended in 1967); Official Languages Rules, 1976",
+    "Census of India 2011, Language tables",
+    "Ministry of Culture, criteria for classical languages (2004, revised 2024)"
+  ],
+  "one_line": "Article 343 makes Hindi in Devanagari script the official language of the Union, with English continuing under the 1963 Act; the Eighth Schedule lists 22 languages; India has no national language.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art343",
+      "prompt": "What is the official language of the Union?",
+      "answer": "Hindi in Devanagari script, with the international form of Indian numerals (Article 343).",
+      "section_key": "part17"
+    },
+    {
+      "key": "english",
+      "prompt": "On what basis does English continue?",
+      "answer": "The Official Languages Act, 1963, as amended in 1967, continues English indefinitely alongside Hindi.",
+      "section_key": "part17"
+    },
+    {
+      "key": "art348",
+      "prompt": "In which language are Supreme Court and High Court proceedings and authoritative texts of laws?",
+      "answer": "English, until Parliament provides otherwise (Article 348).",
+      "section_key": "part17"
+    },
+    {
+      "key": "count",
+      "prompt": "How many languages were in the Eighth Schedule in 1950 and how many now?",
+      "answer": "14 then; 22 now.",
+      "section_key": "eighth"
+    },
+    {
+      "key": "last-four",
+      "prompt": "Which languages did the 92nd Amendment, 2003 add?",
+      "answer": "Bodo, Dogri, Maithili and Santhali.",
+      "section_key": "eighth"
+    },
+    {
+      "key": "classical",
+      "prompt": "How many classical languages are there?",
+      "answer": "Eleven: Tamil, Sanskrit, Kannada, Telugu, Malayalam, Odia and, since October 2024, Marathi, Pali, Prakrit, Assamese and Bengali.",
+      "section_key": "classical"
+    },
+    {
+      "key": "art350a",
+      "prompt": "What does Article 350A require?",
+      "answer": "Facilities for instruction in the mother tongue at the primary stage for children of linguistic minorities.",
+      "section_key": "part17"
+    }
+  ],
+  "sections": [
+    {
+      "key": "part17",
+      "title": "Part XVII: Articles 343 to 351",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "343",
+              "Hindi in Devanagari as the Union's official language; English to continue for 15 years from 1950, and thereafter as Parliament provides"
+            ],
+            [
+              "344",
+              "Official Language Commission after five and ten years; a Committee of Parliament of 30 members (20 Lok Sabha, 10 Rajya Sabha) to examine its report"
+            ],
+            [
+              "345",
+              "A State legislature may adopt one or more languages in use in the State, or Hindi, as its official language"
+            ],
+            [
+              "346",
+              "Language for communication between States and with the Union: the Union's official language"
+            ],
+            [
+              "347",
+              "The President may direct official recognition of a language spoken by a substantial section of a State's population"
+            ],
+            [
+              "348",
+              "English for the Supreme Court, High Courts and authoritative texts of Bills, Acts and orders; a Governor, with the President's consent, may allow Hindi or the State language in High Court proceedings, but not in judgments"
+            ],
+            [
+              "350",
+              "A grievance may be submitted in any language used in the Union or the State"
+            ],
+            [
+              "350A, 350B",
+              "Mother-tongue primary instruction; Special Officer for Linguistic Minorities (7th Amendment, 1956)"
+            ],
+            [
+              "351",
+              "Union's duty to promote Hindi, drawing on Hindustani and the Eighth Schedule languages and primarily on Sanskrit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The first Official Language Commission (1955) was chaired by **B. G. Kher**; the parliamentary committee by **G. B. Pant**."
+            },
+            {
+              "text": "**Article 120**: business of Parliament in Hindi or English; the presiding officer may allow a member to speak in the mother tongue. **Article 210** is the parallel for State legislatures."
+            },
+            {
+              "text": "The 1963 Act requires **both Hindi and English** for resolutions, general orders, rules, notifications and papers laid before Parliament (Section 3(3))."
+            },
+            {
+              "text": "The Constitution names **no national language**."
+            },
+            {
+              "text": "The 1976 Rules divide States into **Regions A, B and C** for the language of Central correspondence; they do not apply to Tamil Nadu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eighth",
+      "title": "The Eighth Schedule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "When",
+            "Languages"
+          ],
+          "rows": [
+            [
+              "1950 (14)",
+              "Assamese, Bengali, Gujarati, Hindi, Kannada, Kashmiri, Malayalam, Marathi, Odia, Punjabi, Sanskrit, Tamil, Telugu, Urdu"
+            ],
+            [
+              "21st Amendment, 1967",
+              "Sindhi"
+            ],
+            [
+              "71st Amendment, 1992",
+              "Konkani, Manipuri, Nepali"
+            ],
+            [
+              "92nd Amendment, 2003",
+              "Bodo, Dogri, Maithili, Santhali"
+            ],
+            [
+              "96th Amendment, 2011",
+              "'Oriya' respelt as 'Odia'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Schedule is referred to in only two Articles: **344(1)** (members of the Commission) and **351** (enrichment of Hindi)."
+            },
+            {
+              "text": "**English is not** in the Schedule; nor are Pali and Prakrit."
+            },
+            {
+              "text": "There are **no fixed criteria** for inclusion; the Pahwa (1996) and Sitakant Mohapatra (2003) Committees did not settle them."
+            },
+            {
+              "text": "Census 2011: **121 languages** with 10,000 or more speakers (22 scheduled, 99 others); Hindi was the mother tongue of **43.63 per cent**, followed by Bengali."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "eighth-count",
+              "claim": "Languages in the Eighth Schedule",
+              "value": "22",
+              "as_of": "2004-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "pending-demands",
+              "claim": "Languages for which inclusion in the Eighth Schedule has been demanded",
+              "value": "38, as listed by the Home Ministry",
+              "as_of": "2024-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs, Department of Official Language"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classical",
+      "title": "Classical languages",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Language",
+            "Year declared"
+          ],
+          "rows": [
+            [
+              "Tamil",
+              "2004"
+            ],
+            [
+              "Sanskrit",
+              "2005"
+            ],
+            [
+              "Kannada, Telugu",
+              "2008"
+            ],
+            [
+              "Malayalam",
+              "2013"
+            ],
+            [
+              "Odia",
+              "2014"
+            ],
+            [
+              "Marathi, Pali, Prakrit, Assamese, Bengali",
+              "2024 (3 October)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The category was created in **2004**; it is an executive decision of the Union Cabinet on the advice of a Linguistic Experts Committee, **not a constitutional status**."
+            },
+            {
+              "text": "Criteria as revised in 2024: high antiquity of early texts or recorded history over **1,500 to 2,000 years**; a body of ancient literature valued as heritage; knowledge texts, especially prose, besides poetry, and epigraphic evidence; the classical form may be distinct from the current form."
+            },
+            {
+              "text": "Benefits: international awards for scholars, a Centre of Excellence, and university chairs."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "classical-count",
+              "claim": "Number of classical languages",
+              "value": "11",
+              "as_of": "2024-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Culture; Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The GS1 Mains notes on culture and on regionalism discuss language politics and the three-language formula."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Hindi is the national language under Article 343. (2) English is one of the languages in the Eighth Schedule. (3) A High Court may deliver judgments in the State's official language if the Governor so authorises with the President's consent. (4) Sindhi was added to the Eighth Schedule by amendment. How many are correct?",
+          "steps": [
+            "Statement 1: Article 343 says 'official language of the Union'; the term national language is absent. Wrong.",
+            "Statement 2: English is not listed. Wrong.",
+            "Statement 3: Article 348(2) covers proceedings but expressly excludes judgments, decrees and orders. Wrong.",
+            "Statement 4: 21st Amendment, 1967. Correct."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scheduled language",
+            "definition": "Listed in the Eighth Schedule; needs a constitutional amendment; 22 of them."
+          },
+          "b": {
+            "term": "Classical language",
+            "definition": "Declared by the Union Cabinet on set criteria; 11 of them."
+          },
+          "difference": "Constitutional listing versus executive recognition.",
+          "test": "Pali and Prakrit are classical but not scheduled.",
+          "common_error": "Assuming every classical language is in the Eighth Schedule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Article 343: 'national language', 'Roman numerals' and 'English ended in 1965' are the false statements."
+            },
+            {
+              "angle": "Pair-matching of amendment and languages: 21st (Sindhi), 71st (Konkani, Manipuri, Nepali), 92nd (Bodo, Dogri, Maithili, Santhali)."
+            },
+            {
+              "angle": "Chronological ordering of classical languages: Tamil, Sanskrit, Kannada and Telugu, Malayalam, Odia, the five of 2024."
+            },
+            {
+              "angle": "'Which of these is not in the Eighth Schedule': English, Bhojpuri, Rajasthani, Tulu, Pali among listed ones such as Nepali and Sindhi."
+            },
+            {
+              "angle": "Assertion-reason: laws are authoritative in English because Article 348 so provides, though Hindi is the Union's official language."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

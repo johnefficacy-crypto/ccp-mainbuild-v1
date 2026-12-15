@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-federalism-in-india",
+  "title": "Federalism in India: federal and unitary features, and reorganisation of States",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "347ca3d5-2c4c-416c-98e1-7895c3d7e9f8",
+    "microtopic_name": "Federalism in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 1 to 4, 263 and 279A",
+    "S. R. Bommai v. Union of India (1994)",
+    "States Reorganisation Commission report (1955); States Reorganisation Act, 1956",
+    "NCERT Class XI, Indian Constitution at Work, chapter 7"
+  ],
+  "one_line": "Article 1 calls India a 'Union of States': a federation not formed by agreement, from which no State can secede, and whose States Parliament can reshape by simple majority under Article 3.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "union",
+      "prompt": "Why 'Union of States' and not 'federation'?",
+      "answer": "Ambedkar: the federation is not the result of an agreement among States, and no State has the right to secede.",
+      "section_key": "features"
+    },
+    {
+      "key": "art3",
+      "prompt": "What is needed to introduce a Bill under Article 3?",
+      "answer": "The President's prior recommendation, after referring the Bill to the State legislature concerned for its views within a set time; the views do not bind Parliament.",
+      "section_key": "reorg"
+    },
+    {
+      "key": "art4",
+      "prompt": "Is a law under Articles 2 or 3 a constitutional amendment?",
+      "answer": "No. Article 4(2) says it is not an amendment under Article 368; it passes by simple majority.",
+      "section_key": "reorg"
+    },
+    {
+      "key": "fazl",
+      "prompt": "Who were the members of the States Reorganisation Commission?",
+      "answer": "Fazl Ali (chairman), K. M. Panikkar and H. N. Kunzru; appointed 1953, reported 1955.",
+      "section_key": "reorg"
+    },
+    {
+      "key": "sra",
+      "prompt": "What did the States Reorganisation Act, 1956 create?",
+      "answer": "14 States and 6 Union Territories, with the 7th Amendment abolishing the Part A, B, C and D classification.",
+      "section_key": "reorg"
+    },
+    {
+      "key": "first-linguistic",
+      "prompt": "Which was the first State formed on a linguistic basis?",
+      "answer": "Andhra State, in 1953, after Potti Sriramulu's death following a fast.",
+      "section_key": "reorg"
+    },
+    {
+      "key": "zonal",
+      "prompt": "Are Zonal Councils constitutional bodies?",
+      "answer": "No. They are statutory, set up by the States Reorganisation Act, 1956; there are five, each chaired by the Union Home Minister.",
+      "section_key": "bodies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Federal and unitary features",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Federal features",
+            "Unitary features"
+          ],
+          "rows": [
+            [
+              "Two levels of government",
+              "Strong Centre: more and weightier subjects in the Union List; residuary powers with the Union"
+            ],
+            [
+              "Written Constitution; its supremacy",
+              "States are not indestructible: Article 3"
+            ],
+            [
+              "Division of powers in the Seventh Schedule",
+              "Single Constitution and single citizenship"
+            ],
+            [
+              "Rigid amendment for federal provisions",
+              "Unequal representation of States in the Rajya Sabha"
+            ],
+            [
+              "Independent judiciary",
+              "Integrated judiciary, All-India Services, single audit and election machinery"
+            ],
+            [
+              "Bicameral Parliament",
+              "Emergency provisions; Governors appointed by the Centre; reservation of State Bills for the President; Parliament's power over State List subjects (Articles 249, 250, 252, 253)"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "K. C. Wheare",
+              "definition": "'Quasi-federal'."
+            },
+            {
+              "term": "Granville Austin",
+              "definition": "'Co-operative federalism'."
+            },
+            {
+              "term": "Morris-Jones",
+              "definition": "'Bargaining federalism'."
+            },
+            {
+              "term": "Ivor Jennings",
+              "definition": "A federation with a strong centralising tendency."
+            },
+            {
+              "term": "Ambedkar",
+              "definition": "Federal in normal times, unitary in emergencies; 'an indestructible Union of destructible States' is the usual gloss."
+            },
+            {
+              "term": "*S. R. Bommai* (1994)",
+              "definition": "Federalism is part of the basic structure; States are not mere appendages of the Centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reorg",
+      "title": "Union and its territory: Articles 1 to 4",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Content"
+          ],
+          "rows": [
+            [
+              "1",
+              "India, that is Bharat, shall be a Union of States; territory = States, Union Territories and acquired territories"
+            ],
+            [
+              "2",
+              "Admission or establishment of **new** States not previously part of India"
+            ],
+            [
+              "3",
+              "Forming new States; altering areas, boundaries or names of **existing** States"
+            ],
+            [
+              "4",
+              "Such laws may amend the First and Fourth Schedules and are not amendments under Article 368"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Ceding Indian territory** to a foreign State needs a constitutional amendment (*Berubari* opinion, 1960); hence the 9th Amendment, 1960 and the **100th Amendment, 2015** for the land boundary with Bangladesh."
+            },
+            {
+              "text": "**Dhar Commission** (1948) and the **JVP Committee** (1948 to 1949: Nehru, Patel, Pattabhi Sitaramayya) rejected language as the basis."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "State or change"
+          ],
+          "rows": [
+            [
+              "1953",
+              "Andhra State"
+            ],
+            [
+              "1956",
+              "States Reorganisation Act: 14 States, 6 Union Territories"
+            ],
+            [
+              "1960",
+              "Maharashtra and Gujarat"
+            ],
+            [
+              "1963",
+              "Nagaland"
+            ],
+            [
+              "1966",
+              "Haryana; Chandigarh as a Union Territory"
+            ],
+            [
+              "1971",
+              "Himachal Pradesh"
+            ],
+            [
+              "1972",
+              "Manipur, Tripura, Meghalaya"
+            ],
+            [
+              "1975",
+              "Sikkim (36th Amendment; associate State in 1974 by the 35th)"
+            ],
+            [
+              "1987",
+              "Mizoram, Arunachal Pradesh, Goa"
+            ],
+            [
+              "2000",
+              "Chhattisgarh, Uttarakhand, Jharkhand"
+            ],
+            [
+              "2014",
+              "Telangana"
+            ],
+            [
+              "2019",
+              "Jammu and Kashmir reorganised into two Union Territories (31 October)"
+            ],
+            [
+              "2020",
+              "Dadra and Nagar Haveli merged with Daman and Diu (26 January)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "states-count",
+              "claim": "Number of States and Union Territories",
+              "value": "28 States and 8 Union Territories",
+              "as_of": "2020-01-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "jk-status",
+              "claim": "Status of Jammu and Kashmir",
+              "value": "Union Territory with a legislature; statehood not restored",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Bodies for co-operation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Basis",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Inter-State Council",
+              "Article 263; set up in 1990 on the Sarkaria Commission's advice",
+              "Chaired by the Prime Minister; advisory"
+            ],
+            [
+              "Zonal Councils",
+              "States Reorganisation Act, 1956",
+              "Northern, Central, Eastern, Western, Southern; Home Minister chairs; Chief Ministers are vice-chairmen by rotation"
+            ],
+            [
+              "North Eastern Council",
+              "North Eastern Council Act, 1971",
+              "Separate from the five Zonal Councils"
+            ],
+            [
+              "GST Council",
+              "Article 279A",
+              "Union Finance Minister chairs; Centre has one-third of the vote, States two-thirds; decisions need three-fourths"
+            ],
+            [
+              "Finance Commission",
+              "Article 280",
+              "Constituted by the President every five years"
+            ],
+            [
+              "NITI Aayog Governing Council",
+              "Cabinet resolution, 2015",
+              "Prime Minister, Chief Ministers and Lieutenant Governors"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Asymmetry:** Articles 371 to 371J and the Fifth and Sixth Schedules give particular States and areas special arrangements; Article 370 ceased to operate in August 2019, upheld by the Supreme Court in December 2023. The Mains GS2 note on Union and States takes the debates; the Prelims note on Centre-State relations takes the lists and finances."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Parliament can change the name of a State only if that State's legislature consents. (2) A Bill to form a new State can be introduced only on the President's recommendation. (3) Such a Bill must be passed by a two-thirds majority. How many are correct?",
+          "steps": [
+            "Statement 1: the legislature's views are sought, not its consent; Parliament may disregard them. Wrong.",
+            "Statement 2: this is the proviso to Article 3. Correct.",
+            "Statement 3: Article 4(2) takes it out of Article 368; a simple majority suffices. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 2",
+            "definition": "Admits or establishes new States that were not part of the Union, such as Sikkim."
+          },
+          "b": {
+            "term": "Article 3",
+            "definition": "Reorganises States already within the Union, such as Telangana."
+          },
+          "difference": "External addition versus internal rearrangement.",
+          "test": "Was the territory already Indian? If yes, Article 3.",
+          "common_error": "Citing Article 2 for the creation of Telangana or Uttarakhand."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of these is a federal feature': single citizenship, All-India Services and emergency provisions are unitary items placed in the list."
+            },
+            {
+              "angle": "Statement set on Article 3: 'consent of the State', 'special majority' and 'ratification by States' are the planted errors."
+            },
+            {
+              "angle": "Chronological ordering of States: Nagaland (1963), Haryana (1966), Himachal Pradesh (1971), Sikkim (1975), Goa (1987), Telangana (2014)."
+            },
+            {
+              "angle": "Pair-matching of scholar and phrase: Wheare with quasi-federal, Austin with co-operative federalism, Morris-Jones with bargaining federalism."
+            },
+            {
+              "angle": "Statement set on Zonal Councils: 'constitutional bodies', 'chaired by the Prime Minister' and 'six in number' are false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

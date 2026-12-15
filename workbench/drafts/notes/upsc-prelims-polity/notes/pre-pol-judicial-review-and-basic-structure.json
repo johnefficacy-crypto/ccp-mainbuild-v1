@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-judicial-review-and-basic-structure",
+  "title": "Judicial review and the basic structure doctrine",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "63ae071a-bf31-4a07-92a2-b052ffb61f91",
+    "microtopic_name": "Judicial review and basic structure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 13, 32, 226, 245, 246 and 368",
+    "Kesavananda Bharati v. State of Kerala (1973)",
+    "Minerva Mills v. Union of India (1980); I. R. Coelho v. State of Tamil Nadu (2007)",
+    "NCERT Class XI, Indian Constitution at Work, chapters 6 and 9"
+  ],
+  "one_line": "Kesavananda Bharati (24 April 1973, thirteen judges, 7 to 6) held that Parliament may amend any part of the Constitution under Article 368 but cannot destroy its basic structure.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "kesavananda",
+      "prompt": "What was the Bench and margin in Kesavananda Bharati?",
+      "answer": "Thirteen judges, the largest Bench so far, decided 7 to 6 on 24 April 1973.",
+      "section_key": "cases"
+    },
+    {
+      "key": "term",
+      "prompt": "Does the Constitution use the phrase 'judicial review' or 'basic structure'?",
+      "answer": "Neither. Judicial review is drawn from Articles 13, 32, 226 and others; basic structure is a judicial doctrine.",
+      "section_key": "review"
+    },
+    {
+      "key": "cutoff",
+      "prompt": "What is the significance of 24 April 1973 for the Ninth Schedule?",
+      "answer": "Laws added after that date can be tested for damage to the basic structure (Waman Rao, 1981; I. R. Coelho, 2007).",
+      "section_key": "cases"
+    },
+    {
+      "key": "minerva",
+      "prompt": "What did Minerva Mills (1980) add?",
+      "answer": "Limited amending power, judicial review and the balance between Parts III and IV are basic features.",
+      "section_key": "cases"
+    },
+    {
+      "key": "njac",
+      "prompt": "Which basic feature decided the NJAC case (2015)?",
+      "answer": "Independence of the judiciary, including judicial primacy in appointments.",
+      "section_key": "cases"
+    },
+    {
+      "key": "ordinary",
+      "prompt": "Is an ordinary law tested against the basic structure?",
+      "answer": "No. It is tested against the Constitution's provisions; the doctrine applies to constitutional amendments.",
+      "section_key": "review"
+    },
+    {
+      "key": "golaknath",
+      "prompt": "What doctrine did Golaknath (1967) introduce?",
+      "answer": "Prospective overruling: the ruling applied only to future amendments.",
+      "section_key": "cases"
+    }
+  ],
+  "sections": [
+    {
+      "key": "review",
+      "title": "Judicial review",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Judicial review is the power of the Supreme Court and High Courts to test **legislation, executive action and constitutional amendments** against the Constitution and declare them void. It originated in the United States (*Marbury v. Madison*, 1803)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "What it contributes"
+          ],
+          "rows": [
+            [
+              "13",
+              "Laws inconsistent with Fundamental Rights are void"
+            ],
+            [
+              "32, 226",
+              "Remedies to enforce rights; writs"
+            ],
+            [
+              "131 to 136",
+              "Original and appellate jurisdiction"
+            ],
+            [
+              "245, 246",
+              "Limits of legislative competence"
+            ],
+            [
+              "251, 254",
+              "Repugnancy between Union and State laws"
+            ],
+            [
+              "368",
+              "Amending power, read with the basic structure limit"
+            ],
+            [
+              "372",
+              "Continuance of pre-Constitution laws, subject to the Constitution"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Grounds:** the law infringes a Fundamental Right, is beyond the legislature's competence, or is repugnant to another constitutional provision."
+            },
+            {
+              "text": "India's review is narrower than America's because Article 21 speaks of 'procedure established by law'; courts do not sit in judgment on the wisdom of policy."
+            },
+            {
+              "text": "An **ordinary statute** cannot be struck down for violating the basic structure as such (*Indira Nehru Gandhi*, 1975; *Kuldip Nayar*, 2006; *Anjum Kadari*, 2024)."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Doctrine of severability",
+              "definition": "The invalid part is cut away and the rest survives if separable."
+            },
+            {
+              "term": "Doctrine of eclipse",
+              "definition": "A pre-Constitution law contrary to Part III is overshadowed, not wiped out."
+            },
+            {
+              "term": "Reading down",
+              "definition": "A provision is given a narrower meaning to save its validity."
+            },
+            {
+              "term": "Presumption of constitutionality",
+              "definition": "The burden lies on the person challenging a law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cases",
+      "title": "The line of cases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Holding"
+          ],
+          "rows": [
+            [
+              "*Shankari Prasad*",
+              "1951",
+              "Article 368 extends to Part III; amendment is not 'law' under Article 13"
+            ],
+            [
+              "*Sajjan Singh*",
+              "1965",
+              "Followed Shankari Prasad; two judges doubted it"
+            ],
+            [
+              "*Golaknath*",
+              "1967",
+              "Fundamental Rights cannot be abridged; prospective overruling"
+            ],
+            [
+              "*Kesavananda Bharati*",
+              "1973",
+              "Overruled Golaknath; basic structure"
+            ],
+            [
+              "*Indira Nehru Gandhi v. Raj Narain*",
+              "1975",
+              "First use: struck down clause (4) of Article 329A inserted by the 39th Amendment; free and fair elections"
+            ],
+            [
+              "*Minerva Mills*",
+              "1980",
+              "Struck down Article 368(4) and (5) and the widened Article 31C"
+            ],
+            [
+              "*Waman Rao*",
+              "1981",
+              "Ninth Schedule laws after 24 April 1973 open to challenge"
+            ],
+            [
+              "*S. R. Bommai*",
+              "1994",
+              "Secularism, federalism and democracy"
+            ],
+            [
+              "*L. Chandra Kumar*",
+              "1997",
+              "Judicial review by High Courts and the Supreme Court"
+            ],
+            [
+              "*I. R. Coelho*",
+              "2007",
+              "Nine judges: Ninth Schedule is not a blanket immunity"
+            ],
+            [
+              "*Supreme Court Advocates-on-Record Association*",
+              "2015",
+              "99th Amendment void; independence of the judiciary"
+            ],
+            [
+              "*Janhit Abhiyan*",
+              "2022",
+              "103rd Amendment upheld 3 to 2; did not damage the basic structure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "elements",
+      "title": "What has been called basic structure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Supremacy of the Constitution."
+            },
+            {
+              "text": "Sovereign, democratic and republican form of government."
+            },
+            {
+              "text": "Secular character."
+            },
+            {
+              "text": "Separation of powers among legislature, executive and judiciary."
+            },
+            {
+              "text": "Federal character."
+            },
+            {
+              "text": "Unity and integrity of the nation."
+            },
+            {
+              "text": "Judicial review; the powers of the Supreme Court under Articles 32, 136, 141 and 142 and of High Courts under Articles 226 and 227."
+            },
+            {
+              "text": "Rule of law; equality."
+            },
+            {
+              "text": "Free and fair elections; parliamentary system."
+            },
+            {
+              "text": "Independence of the judiciary."
+            },
+            {
+              "text": "Harmony and balance between Fundamental Rights and Directive Principles."
+            },
+            {
+              "text": "Limited power of Parliament to amend the Constitution."
+            },
+            {
+              "text": "Welfare state; dignity of the individual."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Court has **never given an exhaustive list**; each case adds or confirms items. The **right to property is not** a basic feature. The idea is often traced to the German scholar Dietrich Conrad; Nani Palkhivala argued the case for the petitioners. The Mains GS2 note on separation of powers discusses activism and overreach."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The basic structure doctrine is written into Article 368. (2) Kesavananda Bharati held that Fundamental Rights cannot be amended. (3) A law placed in the Ninth Schedule in 1985 can be challenged. How many are correct?",
+          "steps": [
+            "Statement 1: the doctrine is judge-made; Article 368 has no such words. Wrong.",
+            "Statement 2: that was Golaknath. Kesavananda allowed amendment of any provision, short of damaging the basic structure. Wrong.",
+            "Statement 3: 1985 is after 24 April 1973, so the Coelho test applies. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Golaknath (1967)",
+            "definition": "Parliament cannot amend Part III at all; eleven judges, 6 to 5."
+          },
+          "b": {
+            "term": "Kesavananda Bharati (1973)",
+            "definition": "Parliament can amend any Part, but not the basic structure; thirteen judges, 7 to 6."
+          },
+          "difference": "A bar on amending rights versus a limit on destroying essentials.",
+          "test": "The phrase 'basic structure' belongs only to 1973.",
+          "common_error": "Saying Kesavananda upheld Golaknath."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of these is part of the basic structure': the right to property and the Preamble's individual words used as distractors against secularism, federalism and judicial review."
+            },
+            {
+              "angle": "Chronological ordering: Shankari Prasad, Sajjan Singh, Golaknath, Kesavananda Bharati, Minerva Mills, Waman Rao, Coelho."
+            },
+            {
+              "angle": "Pair-matching of case and feature: Indira Gandhi with free and fair elections; Bommai with secularism; L. Chandra Kumar with judicial review; the 2015 case with judicial independence."
+            },
+            {
+              "angle": "Assertion-reason: the Ninth Schedule no longer gives complete immunity, because of the 24 April 1973 cut-off."
+            },
+            {
+              "angle": "Statement set on Bench strength: thirteen in Kesavananda, eleven in Golaknath, nine in Coelho and Indra Sawhney."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-political-parties-and-anti-defection",
+  "title": "Political parties and the anti-defection law",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "7f08042b-edc7-4906-a2ff-59baa3b96176",
+    "microtopic_name": "Political parties and anti-defection"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Tenth Schedule; Articles 102(2) and 191(2)",
+    "Election Symbols (Reservation and Allotment) Order, 1968",
+    "Representation of the People Act, 1951, Sections 29A to 29C",
+    "Kihoto Hollohan v. Zachillhu (1992); Subhash Desai v. Principal Secretary, Governor of Maharashtra (2023)"
+  ],
+  "one_line": "Parties are registered under Section 29A of the 1951 Act and recognised under the Symbols Order, 1968; the Tenth Schedule disqualifies defectors unless two-thirds of a legislature party merge.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "tenth",
+      "prompt": "Which amendment added the Tenth Schedule?",
+      "answer": "The 52nd Amendment, 1985.",
+      "section_key": "defection"
+    },
+    {
+      "key": "merger",
+      "prompt": "What is the only group exception left in the Tenth Schedule?",
+      "answer": "Merger: at least two-thirds of the legislature party must agree. The one-third 'split' exception was deleted by the 91st Amendment, 2003.",
+      "section_key": "defection"
+    },
+    {
+      "key": "decider",
+      "prompt": "Who decides a defection case?",
+      "answer": "The Speaker or Chairman of the House; the decision is open to judicial review (Kihoto Hollohan, 1992).",
+      "section_key": "defection"
+    },
+    {
+      "key": "nominated",
+      "prompt": "When does a nominated member incur disqualification?",
+      "answer": "On joining a political party after six months from taking his seat.",
+      "section_key": "defection"
+    },
+    {
+      "key": "national",
+      "prompt": "Name one route to national party status.",
+      "answer": "Recognition as a State party in four States; or 2 per cent of Lok Sabha seats from three States; or 6 per cent of votes in four States plus four Lok Sabha seats.",
+      "section_key": "parties"
+    },
+    {
+      "key": "s29a",
+      "prompt": "Under which provision are parties registered?",
+      "answer": "Section 29A of the Representation of the People Act, 1951.",
+      "section_key": "parties"
+    },
+    {
+      "key": "bonds",
+      "prompt": "What did the Supreme Court decide on electoral bonds?",
+      "answer": "On 15 February 2024 a five-judge Bench struck down the scheme as violating the voter's right to information under Article 19(1)(a).",
+      "section_key": "funding"
+    }
+  ],
+  "sections": [
+    {
+      "key": "parties",
+      "title": "Registration and recognition",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The original Constitution did not mention political parties; they entered the text with the **Tenth Schedule** in 1985. Registration is by the Election Commission under **Section 29A**; recognition as a national or State party is under the **Symbols Order, 1968**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Status",
+            "Conditions (any one)"
+          ],
+          "rows": [
+            [
+              "National party",
+              "(a) 6 per cent of valid votes in four or more States at a Lok Sabha or Assembly election **and** four Lok Sabha seats; (b) 2 per cent of Lok Sabha seats, won from at least three States; (c) recognised as a State party in four States"
+            ],
+            [
+              "State party",
+              "(a) 6 per cent of votes in the Assembly election and two Assembly seats; (b) 6 per cent of votes in the State at a Lok Sabha election and one Lok Sabha seat; (c) 3 per cent of Assembly seats or three seats, whichever is more; (d) one Lok Sabha seat for every 25 allotted to the State; (e) 8 per cent of votes in the State"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A recognised party gets a **reserved symbol**, needs only one proposer, may name **40 star campaigners** (others 20), and gets free broadcast time and copies of electoral rolls."
+            },
+            {
+              "text": "Status is reviewed after every **second** general election cycle (changed in 2016)."
+            },
+            {
+              "text": "Under **paragraph 15** of the Symbols Order the Commission decides which faction of a split party is the party; *Sadiq Ali* (1971) approved the majority test."
+            },
+            {
+              "text": "The Commission can register a party but has **no general power to de-register** one (*Indian National Congress v. Institute of Social Welfare*, 2002)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "national-parties",
+              "claim": "Recognised national parties",
+              "value": "Six: BJP, Indian National Congress, CPI(M), Bahujan Samaj Party, National People's Party, Aam Aadmi Party",
+              "as_of": "2023-04-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "defection",
+      "title": "The Tenth Schedule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Member",
+            "Disqualified when"
+          ],
+          "rows": [
+            [
+              "Elected on a party ticket",
+              "Voluntarily gives up membership of the party; or votes or abstains against the party's direction without prior permission, unless condoned within **15 days**"
+            ],
+            [
+              "Independent",
+              "Joins any political party after election"
+            ],
+            [
+              "Nominated",
+              "Joins a party after **six months** from taking the seat"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exceptions",
+              "text": "Merger agreed by two-thirds of the legislature party (paragraph 4); a presiding officer who gives up party membership on election to that office and rejoins after leaving it (paragraph 5)."
+            },
+            {
+              "label": "Authority",
+              "text": "The Chairman or Speaker; if the question is about the presiding officer himself, a member elected by the House decides."
+            },
+            {
+              "label": "Courts",
+              "text": "Paragraph 7 barred courts; *Kihoto Hollohan* (1992) struck it down for want of State ratification and held the presiding officer acts as a tribunal."
+            },
+            {
+              "label": "91st Amendment, 2003",
+              "text": "Deleted the split exception; a disqualified defector cannot be a minister or hold a remunerative political post (Articles 75(1B), 164(1B), 361B)."
+            },
+            {
+              "label": "Scope",
+              "text": "Applies to Parliament and State legislatures; it does not apply to voting in elections for President, Vice-President or the Rajya Sabha."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "*Ravi Naik*",
+              "1994",
+              "'Voluntarily giving up membership' is wider than resignation; conduct can show it"
+            ],
+            [
+              "*Nabam Rebia*",
+              "2016",
+              "A Speaker facing a removal notice should not decide disqualification; referred to a larger Bench in 2023"
+            ],
+            [
+              "*Keisham Meghachandra Singh*",
+              "2020",
+              "Petitions should be decided within a reasonable period, ordinarily three months"
+            ],
+            [
+              "*Subhash Desai*",
+              "2023",
+              "The whip is appointed by the political party, not the legislature party"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funding",
+      "title": "Funding and transparency",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Section 29B",
+              "Parties may accept contributions from persons and companies, but not from a government company or a foreign source"
+            ],
+            [
+              "Section 29C",
+              "Contributions above ₹20,000 must be reported to the Commission each year"
+            ],
+            [
+              "Cash donations",
+              "Capped at ₹2,000 from one person since 2017"
+            ],
+            [
+              "Electoral bonds",
+              "Scheme of 2018; struck down in 2024 together with the removal of the cap on company donations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Committees on defection and party reform: **Dinesh Goswami** (1990), the **Law Commission's 170th Report** (1999) and the **National Commission to Review the Working of the Constitution** (2002) suggested that defection cases be decided by the President or Governor on the Election Commission's advice. The Mains GS2 note on political parties discusses inner-party democracy."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) An independent member who joins a party six months after election is not disqualified. (2) If one-third of a legislature party breaks away, its members are protected. (3) A member who abstains against a whip is disqualified unless the party condones it within 15 days. How many are correct?",
+          "steps": [
+            "Statement 1: the six-month window is for nominated members; an independent is disqualified on joining any party at any time. Wrong.",
+            "Statement 2: the split exception went in 2003; only a two-thirds merger protects. Wrong.",
+            "Statement 3: paragraph 2(1)(b). Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registered party",
+            "definition": "Entered in the Commission's register under Section 29A; no reserved symbol."
+          },
+          "b": {
+            "term": "Recognised party",
+            "definition": "A registered party that has met the vote or seat thresholds; national or State."
+          },
+          "difference": "Registration is entry; recognition is earned at elections.",
+          "test": "Does it have an exclusive reserved symbol?",
+          "common_error": "Treating every registered party as a recognised one."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Tenth Schedule: one-third split, the six-month rule applied to independents, and 'the decision is final and unreviewable' are the false statements."
+            },
+            {
+              "angle": "Pair-matching of amendment and content: 52nd (Tenth Schedule), 91st (split deleted; size of ministries)."
+            },
+            {
+              "angle": "Statement set on national party criteria: the figures 6, 4, 2, 3 and 4 are shuffled."
+            },
+            {
+              "angle": "Assertion-reason: cross-voting in a Rajya Sabha election does not attract the Tenth Schedule, though the ballot is open."
+            },
+            {
+              "angle": "Chronological ordering: Symbols Order (1968), 52nd Amendment (1985), Kihoto Hollohan (1992), 91st Amendment (2003), electoral bonds judgment (2024)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

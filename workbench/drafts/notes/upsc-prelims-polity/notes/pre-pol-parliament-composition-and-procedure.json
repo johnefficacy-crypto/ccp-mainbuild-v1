@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-parliament-composition-and-procedure",
+  "title": "Parliament: composition, sessions and devices of procedure",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "21e5e3a1-56af-4abf-87a3-cc41422f1351",
+    "microtopic_name": "Parliament: composition and procedure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 79 to 108 and 118 to 122",
+    "Rules of Procedure and Conduct of Business in Lok Sabha",
+    "Rules of Procedure and Conduct of Business in the Council of States",
+    "PRS Legislative Research, Bill summaries (2026)"
+  ],
+  "one_line": "Parliament is the President and two Houses; the Rajya Sabha has at most 250 members, the Lok Sabha 550, with one-tenth of a House as quorum and no more than six months between sessions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "parts",
+      "prompt": "What does Parliament consist of?",
+      "answer": "The President, the Council of States and the House of the People (Article 79).",
+      "section_key": "houses"
+    },
+    {
+      "key": "rs-max",
+      "prompt": "What is the maximum strength of the Rajya Sabha?",
+      "answer": "250: 238 representatives of States and Union Territories and 12 nominated by the President.",
+      "section_key": "houses"
+    },
+    {
+      "key": "ls-max",
+      "prompt": "What is the maximum strength of the Lok Sabha under Article 81?",
+      "answer": "550: up to 530 from States and 20 from Union Territories. Anglo-Indian nomination ended in January 2020.",
+      "section_key": "houses"
+    },
+    {
+      "key": "quorum",
+      "prompt": "What is the quorum of either House?",
+      "answer": "One-tenth of the total number of members of the House (Article 100).",
+      "section_key": "sessions"
+    },
+    {
+      "key": "gap",
+      "prompt": "What is the maximum gap between two sessions?",
+      "answer": "Six months must not intervene between the last sitting of one session and the first sitting of the next (Article 85).",
+      "section_key": "sessions"
+    },
+    {
+      "key": "zero-hour",
+      "prompt": "Is Zero Hour mentioned in the Rules of Procedure?",
+      "answer": "No. It is an Indian innovation in use since 1962; it follows Question Hour.",
+      "section_key": "devices"
+    },
+    {
+      "key": "joint",
+      "prompt": "Who presides over a joint sitting and how many have been held?",
+      "answer": "The Speaker of the Lok Sabha; three so far, on Bills of 1961, 1978 and 2002.",
+      "section_key": "sessions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "houses",
+      "title": "The two Houses",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rajya Sabha",
+            "Lok Sabha"
+          ],
+          "rows": [
+            [
+              "Article",
+              "80",
+              "81"
+            ],
+            [
+              "Maximum",
+              "250 (238 + 12 nominated)",
+              "550 (530 + 20)"
+            ],
+            [
+              "Election",
+              "Elected MLAs, proportional representation, single transferable vote, **open ballot**",
+              "Direct, first past the post, territorial constituencies"
+            ],
+            [
+              "Minimum age",
+              "30",
+              "25"
+            ],
+            [
+              "Term",
+              "Permanent House; members serve six years; one-third retire every second year",
+              "Five years; may be extended one year at a time during a national emergency"
+            ],
+            [
+              "Presiding officer",
+              "Vice-President as Chairman",
+              "Speaker"
+            ],
+            [
+              "Special powers",
+              "Article 249 (law on a State List subject); Article 312 (new All-India Service); initiates removal of the Vice-President",
+              "Money Bills; votes demands for grants; no-confidence; disapproves continuance of a national emergency"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 12 nominated members are persons with special knowledge of **literature, science, art and social service**. Seats in the Rajya Sabha are allotted by the **Fourth Schedule**; among Union Territories only **Delhi, Puducherry and Jammu and Kashmir** have seats."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ls-strength",
+              "claim": "Present strength of the Lok Sabha",
+              "value": "543 elected seats",
+              "as_of": "2020-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "rs-strength",
+              "claim": "Present strength of the Rajya Sabha",
+              "value": "245 (233 elected and 12 nominated)",
+              "as_of": "2019-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Rajya Sabha Secretariat"
+            },
+            {
+              "key": "bill-132-ls",
+              "claim": "Constitution (132nd Amendment) Bill, 2026: Lok Sabha ceiling raised to 850; each State's seats up 50 per cent",
+              "value": "Passed by both Houses (Lok Sabha 1 Dec, Rajya Sabha 3 Dec 2026); State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sessions",
+      "title": "Sessions, sittings and membership",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Summoning",
+              "definition": "By the President under Article 85; by convention three sessions a year: Budget, Monsoon and Winter."
+            },
+            {
+              "term": "Adjournment",
+              "definition": "Ends a sitting; done by the presiding officer. Adjournment sine die ends it without naming a day."
+            },
+            {
+              "term": "Prorogation",
+              "definition": "Ends a session; done by the President. Pending Bills do not lapse."
+            },
+            {
+              "term": "Dissolution",
+              "definition": "Ends the life of the Lok Sabha; only the Lok Sabha is dissolved."
+            },
+            {
+              "term": "Joint sitting",
+              "definition": "Article 108; for ordinary Bills only, on rejection, disagreement or six months' delay; decided by a majority of members present and voting."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Lapse on dissolution:** a Bill pending in the Lok Sabha lapses; so does a Bill passed by the Lok Sabha and pending in the Rajya Sabha. A Bill pending in the Rajya Sabha and **not passed by the Lok Sabha** does not lapse."
+            },
+            {
+              "text": "A seat falls vacant if a member is absent **60 days** without permission (Article 101)."
+            },
+            {
+              "text": "Disqualification under Article 102 is decided by the **President on the Election Commission's opinion** (Article 103); under the Tenth Schedule by the presiding officer."
+            },
+            {
+              "text": "Courts may not inquire into proceedings of Parliament (Article 122)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "devices",
+      "title": "Devices of procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Question Hour",
+              "First hour of a sitting. **Starred**: oral answer, supplementaries allowed. **Unstarred**: written answer. **Short notice**: less than ten days' notice"
+            ],
+            [
+              "Zero Hour",
+              "Matters raised without prior notice, after Question Hour; not in the Rules"
+            ],
+            [
+              "Adjournment motion",
+              "Lok Sabha only; urgent matter of public importance; needs 50 members; involves censure"
+            ],
+            [
+              "Calling attention",
+              "Member calls a minister's attention to an urgent matter; an Indian innovation of 1954, and it is in the Rules"
+            ],
+            [
+              "Half-an-hour discussion",
+              "On a matter arising from a recent question"
+            ],
+            [
+              "Short duration discussion",
+              "Rule 193 in the Lok Sabha; no formal motion or vote"
+            ],
+            [
+              "Motion of Thanks",
+              "On the President's Address under Article 87; must be passed"
+            ],
+            [
+              "Closure and guillotine",
+              "Closure cuts debate short; guillotine puts undiscussed clauses or demands to vote when time runs out"
+            ],
+            [
+              "Point of order",
+              "Raised on a breach of rules; suspends proceedings; no debate"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The separate notes on Bills, committees and presiding officers cover those areas. The Mains GS2 note on Parliament discusses its working and decline in sittings."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A Bill passed by the Lok Sabha and pending in the Rajya Sabha lapses on dissolution of the Lok Sabha. (2) A Bill introduced in the Rajya Sabha and pending there lapses on dissolution. (3) Prorogation of a session causes pending Bills to lapse. How many are correct?",
+          "steps": [
+            "Rule of thumb: a Bill that has touched the Lok Sabha and is not yet finished dies with that Lok Sabha.",
+            "Statement 1: passed by the Lok Sabha, pending in the Rajya Sabha. Lapses. Correct.",
+            "Statement 2: never passed by the Lok Sabha; it survives. Wrong.",
+            "Statement 3: Article 107(3) says prorogation does not cause lapse. Wrong."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Starred question",
+            "definition": "Asterisk-marked; answered orally on the floor; supplementary questions follow."
+          },
+          "b": {
+            "term": "Unstarred question",
+            "definition": "Answered in writing; no supplementary questions."
+          },
+          "difference": "Oral with follow-ups versus written.",
+          "test": "The asterisk signals the oral answer.",
+          "common_error": "Saying short notice questions are the same as starred questions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on lapse of Bills on dissolution; the trap is the Rajya Sabha Bill not yet passed by the Lok Sabha, which survives."
+            },
+            {
+              "angle": "'Which of these is an Indian innovation': Zero Hour and the calling attention motion; Question Hour and adjournment motion are British."
+            },
+            {
+              "angle": "Statement set on special powers of the Rajya Sabha: Articles 249 and 312 need two-thirds of members present and voting, not of total membership."
+            },
+            {
+              "angle": "Pair-matching of adjournment, prorogation and dissolution with who does it: presiding officer, President, President."
+            },
+            {
+              "angle": "Assertion-reason: a joint sitting cannot be called for a Money Bill or a Constitution Amendment Bill, since Article 108 covers ordinary Bills only."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

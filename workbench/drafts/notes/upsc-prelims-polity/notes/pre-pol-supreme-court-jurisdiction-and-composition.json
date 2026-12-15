@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-supreme-court-jurisdiction-and-composition",
+  "title": "Supreme Court: composition, appointment and jurisdiction",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "1dd4bd6f-633a-4a2b-aeb1-672574aacb30",
+    "microtopic_name": "Supreme Court: jurisdiction and composition"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part V, Chapter IV (Articles 124 to 147)",
+    "Supreme Court (Number of Judges) Act, 1956 (as amended)",
+    "Supreme Court Advocates-on-Record Association v. Union of India (1993 and 2015)",
+    "Judges (Inquiry) Act, 1968"
+  ],
+  "one_line": "Articles 124 to 147 create the Supreme Court; judges retire at 65, are removed only on an address by a special majority of both Houses, and the Court has original, appellate, writ and advisory jurisdiction.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "retire",
+      "prompt": "At what age do Supreme Court judges retire?",
+      "answer": "65 years; the Constitution prescribes no minimum age and no fixed tenure.",
+      "section_key": "composition"
+    },
+    {
+      "key": "qualify",
+      "prompt": "Who is qualified to be a Supreme Court judge?",
+      "answer": "A citizen who has been a High Court judge for five years, or a High Court advocate for ten years, or is a distinguished jurist in the President's opinion.",
+      "section_key": "composition"
+    },
+    {
+      "key": "collegium",
+      "prompt": "Who forms the collegium for Supreme Court appointments?",
+      "answer": "The Chief Justice of India and the four senior-most judges (Third Judges Case, 1998).",
+      "section_key": "composition"
+    },
+    {
+      "key": "removal",
+      "prompt": "How is a Supreme Court judge removed?",
+      "answer": "By the President's order after each House, in the same session, passes an address by a majority of total membership and two-thirds present and voting, for proved misbehaviour or incapacity.",
+      "section_key": "composition"
+    },
+    {
+      "key": "art131",
+      "prompt": "What falls under original jurisdiction in Article 131?",
+      "answer": "Disputes between the Union and States or between States; it is exclusive. Private parties cannot sue under it.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "art136",
+      "prompt": "What is special leave under Article 136?",
+      "answer": "A discretionary appeal from any court or tribunal in India, except a court or tribunal under armed-forces law.",
+      "section_key": "jurisdiction"
+    },
+    {
+      "key": "bench",
+      "prompt": "What is the minimum size of a Constitution Bench?",
+      "answer": "Five judges, for a substantial question of law on interpreting the Constitution or a reference under Article 143 (Article 145(3)).",
+      "section_key": "jurisdiction"
+    }
+  ],
+  "sections": [
+    {
+      "key": "composition",
+      "title": "Composition, appointment and removal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Strength",
+              "Fixed by Parliament by law (Article 124(1)); eight in 1950, including the Chief Justice"
+            ],
+            [
+              "Appointment",
+              "By the President by warrant under his hand and seal; in practice on the collegium's recommendation"
+            ],
+            [
+              "Oath",
+              "Before the President or a person appointed by him"
+            ],
+            [
+              "Resignation",
+              "To the President"
+            ],
+            [
+              "Removal",
+              "Article 124(4) with the Judges (Inquiry) Act, 1968: notice signed by **100 Lok Sabha** or **50 Rajya Sabha** members; a three-member committee inquires; then the address by special majority"
+            ],
+            [
+              "After retirement",
+              "Cannot plead or act in any court or before any authority in India (Article 124(7))"
+            ],
+            [
+              "Acting Chief Justice",
+              "Appointed by the President under Article 126"
+            ],
+            [
+              "Ad hoc judges",
+              "A High Court judge may sit when there is no quorum, at the Chief Justice of India's request with the President's previous consent (Article 127)"
+            ],
+            [
+              "Seat",
+              "Delhi, or other places the Chief Justice of India appoints with the President's approval (Article 130)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "First Judges Case (*S. P. Gupta*)",
+              "1981",
+              "'Consultation' does not mean concurrence; executive primacy"
+            ],
+            [
+              "Second Judges Case",
+              "1993",
+              "Consultation means concurrence; primacy of the Chief Justice of India acting with senior colleagues"
+            ],
+            [
+              "Third Judges Case",
+              "1998",
+              "Collegium of the Chief Justice and four senior-most judges"
+            ],
+            [
+              "Fourth Judges Case",
+              "2015",
+              "99th Amendment and the National Judicial Appointments Commission struck down"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sc-strength",
+              "claim": "Sanctioned strength of the Supreme Court, including the Chief Justice of India",
+              "value": "38, raised from 34 by the Supreme Court (Number of Judges) Amendment Act, 2026",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Justice, Ministry of Law and Justice"
+            },
+            {
+              "key": "cji",
+              "claim": "Chief Justice of India",
+              "value": "Justice Surya Kant, 53rd Chief Justice, in office since 24 November 2025",
+              "as_of": "2025-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jurisdiction",
+      "title": "Jurisdiction and powers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Jurisdiction",
+            "Point"
+          ],
+          "rows": [
+            [
+              "32",
+              "Writ",
+              "For Fundamental Rights only"
+            ],
+            [
+              "131",
+              "Original",
+              "Federal disputes; does not cover pre-Constitution treaties, inter-State water disputes or matters referred to the Finance Commission"
+            ],
+            [
+              "132",
+              "Appeal in constitutional matters",
+              "High Court certifies a substantial question of law on interpreting the Constitution"
+            ],
+            [
+              "133",
+              "Appeal in civil matters",
+              "High Court certifies a substantial question of law of general importance"
+            ],
+            [
+              "134",
+              "Appeal in criminal matters",
+              "As of right where the High Court reverses an acquittal and sentences to death, or withdraws a case and sentences to death; otherwise on certificate"
+            ],
+            [
+              "136",
+              "Special leave",
+              "Discretionary; not a right of appeal"
+            ],
+            [
+              "137",
+              "Review",
+              "Of its own judgments"
+            ],
+            [
+              "143",
+              "Advisory",
+              "On a reference by the President; the opinion is not binding"
+            ],
+            [
+              "129",
+              "Court of record",
+              "Power to punish for contempt of itself"
+            ],
+            [
+              "141",
+              "Binding precedent",
+              "Law declared by the Court binds all courts in India"
+            ],
+            [
+              "142",
+              "Complete justice",
+              "Decrees and orders enforceable throughout India"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Under Article **143(1)** the Court **may decline** to answer (it did so in the 1993 Ayodhya reference); under **143(2)**, on pre-Constitution treaties, it must answer."
+            },
+            {
+              "text": "A **curative petition** (*Rupa Ashok Hurra*, 2002) lies after review is dismissed."
+            },
+            {
+              "text": "Article **139A** lets the Court transfer cases to itself or between High Courts."
+            },
+            {
+              "text": "The Chief Justice of India is the **master of the roster**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "independence",
+      "title": "Safeguards of independence",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Salaries and pensions are **charged on the Consolidated Fund of India** and cannot be varied to a judge's disadvantage after appointment, except in a financial emergency."
+            },
+            {
+              "text": "Conduct of judges cannot be discussed in Parliament except on a removal motion (Article **121**)."
+            },
+            {
+              "text": "Parliament may extend but **not curtail** the Court's jurisdiction and powers."
+            },
+            {
+              "text": "The Chief Justice of India appoints the Court's officers and staff (Article **146**)."
+            },
+            {
+              "text": "No judge of the Supreme Court has been removed so far; the motion against Justice V. Ramaswami failed in the Lok Sabha in 1993."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on the judiciary discusses pendency, the collegium debate and regional benches; this note holds the provisions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A dispute between a private company and a State government can be brought under Article 131. (2) An advisory opinion under Article 143 binds the President. (3) The Supreme Court can grant special leave against an order of a tribunal. How many are correct?",
+          "steps": [
+            "Statement 1: Article 131 is confined to disputes between governments. Wrong.",
+            "Statement 2: the opinion is advisory; the President is not bound, and nor is the Court in later cases, though it carries weight. Wrong.",
+            "Statement 3: Article 136 covers 'any court or tribunal', armed-forces tribunals apart. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Original jurisdiction",
+            "definition": "Cases that begin in the Supreme Court: federal disputes under Article 131 and writs under Article 32."
+          },
+          "b": {
+            "term": "Appellate jurisdiction",
+            "definition": "Cases that come from High Courts and tribunals under Articles 132 to 136."
+          },
+          "difference": "Court of first instance versus court of appeal.",
+          "test": "Did a lower court decide the matter first?",
+          "common_error": "Calling Article 32 jurisdiction 'exclusive'; High Courts share it under Article 226."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on qualifications: a 'distinguished jurist' can be a Supreme Court judge but not a High Court judge; a minimum age is the invented condition."
+            },
+            {
+              "angle": "Pair-matching of Articles 131, 136, 137, 141, 143 with original, special leave, review, binding law, advisory."
+            },
+            {
+              "angle": "Chronological ordering of the four Judges Cases: 1981, 1993, 1998, 2015."
+            },
+            {
+              "angle": "Assertion-reason: Parliament can increase the number of judges by ordinary law, because Article 124(1) leaves strength to Parliament."
+            },
+            {
+              "angle": "Statement set on removal: '100 members of either House', 'simple majority' and 'different sessions' are the planted errors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

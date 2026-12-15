@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-constitutional-bodies",
+  "title": "Constitutional bodies: who appoints, for how long, and how removed",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "3fcb6de8-01c5-4837-a3d4-f5aff2b2f300",
+    "microtopic_name": "Constitutional bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 76, 148 to 151, 165, 279A, 280, 315 to 323, 324, 338, 338A, 338B and 350B",
+    "Comptroller and Auditor-General's (Duties, Powers and Conditions of Service) Act, 1971",
+    "Finance Commission (Miscellaneous Provisions) Act, 1951",
+    "Report of the Sixteenth Finance Commission"
+  ],
+  "one_line": "Bodies named in the Constitution include the Election Commission (324), UPSC (315), Finance Commission (280), CAG (148), the Commissions under Articles 338 to 338B and the GST Council (279A).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "upsc-term",
+      "prompt": "What is the term of a UPSC member?",
+      "answer": "Six years or until age 65, whichever is earlier; 62 for a State Public Service Commission.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "spsc-removal",
+      "prompt": "Who removes a member of a State Public Service Commission?",
+      "answer": "The President, though the Governor appoints.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "cag-removal",
+      "prompt": "How is the CAG removed?",
+      "answer": "In the same manner and on the same grounds as a Supreme Court judge.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "cag-after",
+      "prompt": "Can a retired CAG take another government post?",
+      "answer": "No: not eligible for further office under the Union or a State (Article 148(4)).",
+      "section_key": "bodies"
+    },
+    {
+      "key": "fc",
+      "prompt": "What is the composition of the Finance Commission?",
+      "answer": "A Chairman and four members appointed by the President; qualifications are fixed by Parliament by law.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "split",
+      "prompt": "Which amendment split the SC and ST Commission?",
+      "answer": "The 89th Amendment, 2003, creating separate Commissions under Articles 338 and 338A from 2004.",
+      "section_key": "commissions"
+    },
+    {
+      "key": "ncbc",
+      "prompt": "Which amendment gave the Backward Classes Commission constitutional status?",
+      "answer": "The 102nd Amendment, 2018, inserting Article 338B.",
+      "section_key": "commissions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "bodies",
+      "title": "The main bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Article",
+            "Appointment and term",
+            "Removal"
+          ],
+          "rows": [
+            [
+              "Election Commission",
+              "324",
+              "President; six years or 65 (by statute)",
+              "Chief Election Commissioner like a Supreme Court judge"
+            ],
+            [
+              "Union Public Service Commission",
+              "315 to 323",
+              "President; six years or 65",
+              "President; for misbehaviour only after a Supreme Court inquiry (Article 317)"
+            ],
+            [
+              "State Public Service Commission",
+              "315 to 323",
+              "Governor; six years or 62",
+              "President, on the same grounds"
+            ],
+            [
+              "Finance Commission",
+              "280",
+              "President; term set in the order",
+              "Not specified"
+            ],
+            [
+              "Comptroller and Auditor General",
+              "148 to 151",
+              "President, by warrant; six years or 65",
+              "Like a Supreme Court judge"
+            ],
+            [
+              "Attorney General",
+              "76",
+              "President; pleasure",
+              "By the President"
+            ],
+            [
+              "Advocate General",
+              "165",
+              "Governor; pleasure",
+              "By the Governor"
+            ],
+            [
+              "GST Council",
+              "279A",
+              "Union Finance Minister, Union Minister of State for finance, State finance ministers",
+              "Not applicable"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "UPSC",
+              "text": "Half the members should have held government office for ten years. A chairman is ineligible for any further government employment; a member may become chairman of the Union or a State Commission. Expenses are charged on the Consolidated Fund. Its advice is **not binding**; it reports annually to the President (Article 323)."
+            },
+            {
+              "label": "Joint Commission",
+              "text": "A Joint State Public Service Commission for two or more States is created by **Parliament** on the States' request; it is statutory, not constitutional."
+            },
+            {
+              "label": "CAG",
+              "text": "Audits all receipts and expenditure of the Union and States and of bodies substantially financed by them; reports go to the President or Governor and are laid before the legislature (Article 151). Article 150: form of accounts prescribed by the President on the CAG's advice. Since 1976 the CAG no longer compiles the Union's accounts."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "Recommends distribution of tax proceeds, principles for grants under Article 275, and measures to augment State funds for panchayats and municipalities; recommendations are advisory. The first was chaired by K. C. Neogy (1951)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cag",
+              "claim": "Comptroller and Auditor General of India",
+              "value": "K. Sanjay Murthy, in office since 21 November 2024",
+              "as_of": "2024-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Office of the CAG"
+            },
+            {
+              "key": "upsc-chair",
+              "claim": "Chairman of the UPSC",
+              "value": "Ajay Kumar, in office since May 2025",
+              "as_of": "2025-05-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Union Public Service Commission"
+            },
+            {
+              "key": "fc16",
+              "claim": "Finance Commission whose award is in force",
+              "value": "Sixteenth, chaired by Arvind Panagariya; award period 2026-27 to 2030-31",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Finance Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "commissions",
+      "title": "Commissions for particular classes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Article",
+            "Point"
+          ],
+          "rows": [
+            [
+              "National Commission for Scheduled Castes",
+              "338",
+              "Chairperson, Vice-Chairperson and three members; appointed by the President by warrant"
+            ],
+            [
+              "National Commission for Scheduled Tribes",
+              "338A",
+              "Same structure; separate since 2004"
+            ],
+            [
+              "National Commission for Backward Classes",
+              "338B",
+              "Statutory from 1993; constitutional from 2018"
+            ],
+            [
+              "Special Officer for Linguistic Minorities",
+              "350B",
+              "Added by the 7th Amendment, 1956; reports to the President"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "All three Commissions have the **powers of a civil court** while investigating complaints."
+            },
+            {
+              "text": "They report to the **President**, who lays the reports before Parliament with a memorandum of action taken."
+            },
+            {
+              "text": "The Union and States must **consult** them on major policy matters affecting the group."
+            },
+            {
+              "text": "The Commission for Scheduled Castes formerly also looked after Anglo-Indians and, until 2018, backward classes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "not",
+      "title": "Bodies that are not constitutional",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "NITI Aayog",
+              "Cabinet resolution of 1 January 2015; replaced the Planning Commission (1950), also set up by resolution"
+            ],
+            [
+              "National Human Rights Commission",
+              "Protection of Human Rights Act, 1993"
+            ],
+            [
+              "Central Information Commission",
+              "Right to Information Act, 2005"
+            ],
+            [
+              "Central Vigilance Commission",
+              "Resolution of 1964; statutory from 2003"
+            ],
+            [
+              "Lokpal",
+              "Lokpal and Lokayuktas Act, 2013"
+            ],
+            [
+              "National Commission for Women",
+              "Act of 1990"
+            ],
+            [
+              "National Commission for Minorities",
+              "Act of 1992"
+            ],
+            [
+              "Central Bureau of Investigation",
+              "Delhi Special Police Establishment Act, 1946"
+            ],
+            [
+              "Inter-State Council",
+              "Constitutional in origin (Article 263) but set up by Presidential order in 1990"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other bodies with a constitutional base: the **State Election Commission** (243K), **State Finance Commission** (243I), **District and Metropolitan Planning Committees** (243ZD, 243ZE) and **Tribes Advisory Councils** (Fifth Schedule). The separate note on statutory and regulatory bodies covers the right-hand column above; the Mains GS2 notes on constitutional bodies discuss independence and reform."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Chairman of a State Public Service Commission is appointed and removed by the Governor. (2) The CAG holds office during the pleasure of the President. (3) The Finance Commission's recommendations bind the Union government. (4) The National Commission for Backward Classes is a constitutional body. How many are correct?",
+          "steps": [
+            "Statement 1: appointed by the Governor, removed by the President. Wrong.",
+            "Statement 2: the CAG has security of tenure and is removed like a Supreme Court judge. Wrong.",
+            "Statement 3: they are advisory; Article 281 only requires them to be laid with an explanatory memorandum. Wrong.",
+            "Statement 4: Article 338B, since 2018. Correct."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Constitutional body",
+            "definition": "Created by an Article of the Constitution; changing it needs an amendment."
+          },
+          "b": {
+            "term": "Statutory body",
+            "definition": "Created by an Act of Parliament or a State legislature; changed by ordinary law."
+          },
+          "difference": "Source in the Constitution versus source in a statute.",
+          "test": "Ask which Article or which Act set it up.",
+          "common_error": "Calling NITI Aayog, the NHRC or the CVC constitutional bodies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of these is a constitutional body': NITI Aayog, NHRC, CIC and Lokpal placed among the Finance Commission, UPSC and the Article 338 Commissions."
+            },
+            {
+              "angle": "Pair-matching of body and Article: 148, 280, 315, 324, 338A, 279A."
+            },
+            {
+              "angle": "Statement set on post-retirement bars: CAG and UPSC chairman barred; Election Commissioners not barred by the Constitution."
+            },
+            {
+              "angle": "Statement set on who removes: the State Commission member (President), Advocate General (Governor), CAG (parliamentary address)."
+            },
+            {
+              "angle": "Assertion-reason: the CAG is called guardian of the public purse, yet has no control over the issue of money from the Consolidated Fund."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

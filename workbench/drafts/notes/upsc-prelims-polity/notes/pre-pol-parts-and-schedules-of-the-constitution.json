@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-parts-and-schedules-of-the-constitution",
+  "title": "Parts and Schedules of the Constitution: the map",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "0ebbb2b4-5582-46ed-88d2-5e2f88ad76d7",
+    "microtopic_name": "Parts and Schedules of the Constitution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Parts I to XXII and Schedules I to XII",
+    "I. R. Coelho v. State of Tamil Nadu (2007)",
+    "Union of India v. Rajendra N. Shah (2021)"
+  ],
+  "one_line": "The Constitution began with 22 Parts and 8 Schedules; it now has 25 Parts and 12 Schedules, with Parts IVA, IXA, IXB and XIVA added and Part VII repealed.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many Parts and Schedules now, against 1950?",
+      "answer": "25 Parts and 12 Schedules now; 22 Parts and 8 Schedules in 1950.",
+      "section_key": "parts"
+    },
+    {
+      "key": "repealed",
+      "prompt": "Which Part was repealed, and by which amendment?",
+      "answer": "Part VII (Part B States), by the 7th Amendment, 1956.",
+      "section_key": "parts"
+    },
+    {
+      "key": "added-parts",
+      "prompt": "Which Parts were added later?",
+      "answer": "IVA (42nd, 1976), XIVA (42nd, 1976), IX (73rd, 1992), IXA (74th, 1992) and IXB (97th, 2011).",
+      "section_key": "parts"
+    },
+    {
+      "key": "ninth",
+      "prompt": "Which amendment added the Ninth Schedule and what limits it?",
+      "answer": "The 1st Amendment, 1951. Laws added after 24 April 1973 can be tested against the basic structure (I. R. Coelho, 2007).",
+      "section_key": "schedules"
+    },
+    {
+      "key": "tenth",
+      "prompt": "What is the Tenth Schedule?",
+      "answer": "Anti-defection provisions, added by the 52nd Amendment, 1985.",
+      "section_key": "schedules"
+    },
+    {
+      "key": "sixth",
+      "prompt": "Which States does the Sixth Schedule cover?",
+      "answer": "Tribal areas of Assam, Meghalaya, Tripura and Mizoram.",
+      "section_key": "schedules"
+    },
+    {
+      "key": "eleventh",
+      "prompt": "How many subjects in the Eleventh and Twelfth Schedules?",
+      "answer": "29 for Panchayats (Eleventh) and 18 for Municipalities (Twelfth).",
+      "section_key": "schedules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "parts",
+      "title": "The Parts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Subject",
+            "Articles"
+          ],
+          "rows": [
+            [
+              "I",
+              "The Union and its territory",
+              "1–4"
+            ],
+            [
+              "II",
+              "Citizenship",
+              "5–11"
+            ],
+            [
+              "III",
+              "Fundamental Rights",
+              "12–35"
+            ],
+            [
+              "IV",
+              "Directive Principles of State Policy",
+              "36–51"
+            ],
+            [
+              "IVA",
+              "Fundamental Duties",
+              "51A"
+            ],
+            [
+              "V",
+              "The Union",
+              "52–151"
+            ],
+            [
+              "VI",
+              "The States",
+              "152–237"
+            ],
+            [
+              "VIII",
+              "Union Territories",
+              "239–242"
+            ],
+            [
+              "IX",
+              "Panchayats",
+              "243–243O"
+            ],
+            [
+              "IXA",
+              "Municipalities",
+              "243P–243ZG"
+            ],
+            [
+              "IXB",
+              "Co-operative societies",
+              "243ZH–243ZT"
+            ],
+            [
+              "X",
+              "Scheduled and Tribal Areas",
+              "244–244A"
+            ],
+            [
+              "XI",
+              "Relations between the Union and the States",
+              "245–263"
+            ],
+            [
+              "XII",
+              "Finance, property, contracts and suits",
+              "264–300A"
+            ],
+            [
+              "XIII",
+              "Trade, commerce and intercourse",
+              "301–307"
+            ],
+            [
+              "XIV",
+              "Services under the Union and the States",
+              "308–323"
+            ],
+            [
+              "XIVA",
+              "Tribunals",
+              "323A–323B"
+            ],
+            [
+              "XV",
+              "Elections",
+              "324–329A"
+            ],
+            [
+              "XVI",
+              "Special provisions relating to certain classes",
+              "330–342A"
+            ],
+            [
+              "XVII",
+              "Official language",
+              "343–351"
+            ],
+            [
+              "XVIII",
+              "Emergency provisions",
+              "352–360"
+            ],
+            [
+              "XIX",
+              "Miscellaneous",
+              "361–367"
+            ],
+            [
+              "XX",
+              "Amendment of the Constitution",
+              "368"
+            ],
+            [
+              "XXI",
+              "Temporary, transitional and special provisions",
+              "369–392"
+            ],
+            [
+              "XXII",
+              "Short title, commencement, Hindi text, repeals",
+              "393–395"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Part VII was repealed in 1956. **Part IXB** was struck down in *Rajendra N. Shah* (2021) so far as it applies to State co-operative societies, because half the States had not ratified it; it survives for multi-State societies."
+        }
+      ]
+    },
+    {
+      "key": "schedules",
+      "title": "The Schedules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule",
+            "Content",
+            "Note"
+          ],
+          "rows": [
+            [
+              "First",
+              "Names and territories of States and Union Territories",
+              "Articles 1 and 4"
+            ],
+            [
+              "Second",
+              "Emoluments of the President, Governors, presiding officers, Supreme Court and High Court judges, CAG",
+              "Not of ministers or MPs"
+            ],
+            [
+              "Third",
+              "Forms of oaths and affirmations",
+              "The President's oath is in Article 60, the Governor's in Article 159"
+            ],
+            [
+              "Fourth",
+              "Allocation of Rajya Sabha seats",
+              "Articles 4 and 80"
+            ],
+            [
+              "Fifth",
+              "Scheduled Areas and Scheduled Tribes",
+              "States other than the four Sixth Schedule States"
+            ],
+            [
+              "Sixth",
+              "Tribal areas of Assam, Meghalaya, Tripura, Mizoram",
+              "Autonomous District Councils"
+            ],
+            [
+              "Seventh",
+              "Union, State and Concurrent Lists",
+              "Article 246"
+            ],
+            [
+              "Eighth",
+              "Recognised languages",
+              "14 originally"
+            ],
+            [
+              "Ninth",
+              "Acts and Regulations protected from challenge",
+              "1st Amendment, 1951; Article 31B"
+            ],
+            [
+              "Tenth",
+              "Disqualification on ground of defection",
+              "52nd Amendment, 1985"
+            ],
+            [
+              "Eleventh",
+              "29 subjects of Panchayats",
+              "73rd Amendment, 1992"
+            ],
+            [
+              "Twelfth",
+              "18 subjects of Municipalities",
+              "74th Amendment, 1992"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "states-uts",
+              "claim": "States and Union Territories in the First Schedule",
+              "value": "28 States and 8 Union Territories",
+              "as_of": "2020-01-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "eighth-languages",
+              "claim": "Languages in the Eighth Schedule",
+              "value": "22",
+              "as_of": "2004-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (A) Anti-defection, (B) Allocation of Rajya Sabha seats, (C) Forms of oath, (D) Land-reform laws shielded from challenge, with (1) Third, (2) Fourth, (3) Ninth, (4) Tenth Schedule. A setter offers A-4, B-1, C-2, D-3 as one option.",
+          "steps": [
+            "Start with the pair you are surest of: anti-defection is the Tenth Schedule, so A-4. That keeps the option alive.",
+            "B: Rajya Sabha seats are in the Fourth Schedule, so B-2, not B-1. The option fails here.",
+            "C: oaths are in the Third Schedule, C-1.",
+            "D: the Ninth Schedule, D-3.",
+            "One sure pair eliminates most options; a second settles it."
+          ],
+          "answer": "A-4, B-2, C-1, D-3."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fifth Schedule",
+            "definition": "Scheduled Areas in States other than Assam, Meghalaya, Tripura and Mizoram; Tribes Advisory Council; Governor's report."
+          },
+          "b": {
+            "term": "Sixth Schedule",
+            "definition": "Tribal areas in those four States; Autonomous District Councils with legislative and judicial powers."
+          },
+          "difference": "Advisory council versus self-governing councils.",
+          "test": "Name the State: the four north-eastern States mean Sixth.",
+          "common_error": "Placing Manipur, Nagaland or Arunachal Pradesh under the Sixth Schedule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of Schedules and content: the Third and Fourth are swapped most often; anchor on the Tenth (defection) and Seventh (lists)."
+            },
+            {
+              "angle": "Statement set on the Second Schedule: 'it fixes salaries of Members of Parliament' is false; MPs' salaries are set by law under Article 106."
+            },
+            {
+              "angle": "Chronological ordering of additions: Ninth (1951), Part IVA and XIVA (1976), Tenth (1985), Eleventh and Twelfth (1992), Part IXB (2011)."
+            },
+            {
+              "angle": "Assertion-reason: laws in the Ninth Schedule are immune from review (false after *I. R. Coelho*, 2007, for laws added after 24 April 1973)."
+            },
+            {
+              "angle": "Location question: which States have Sixth Schedule areas; Nagaland (Article 371A) and Manipur (Article 371C) are the standing distractors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

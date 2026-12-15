@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-legal-profession-and-access-to-justice",
+  "title": "Legal profession and access to justice: Advocates Act, legal aid and Lok Adalats",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "6fe2005c-d962-4ba5-b43c-6bb5342d52d0",
+    "microtopic_name": "Legal profession and access to justice"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 22(1), 39A and 145",
+    "Advocates Act, 1961",
+    "Legal Services Authorities Act, 1987",
+    "Mediation Act, 2023; Arbitration and Conciliation Act, 1996"
+  ],
+  "one_line": "Article 39A directs the State to provide free legal aid; the Legal Services Authorities Act, 1987 carries it out through NALSA and Lok Adalats, whose awards are final and not appealable.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art39a",
+      "prompt": "Which amendment added Article 39A?",
+      "answer": "The 42nd Amendment, 1976: equal justice and free legal aid.",
+      "section_key": "aid"
+    },
+    {
+      "key": "nalsa-day",
+      "prompt": "When did the Legal Services Authorities Act come into force?",
+      "answer": "9 November 1995, observed as National Legal Services Day.",
+      "section_key": "aid"
+    },
+    {
+      "key": "nalsa-heads",
+      "prompt": "Who heads NALSA?",
+      "answer": "The Chief Justice of India is Patron-in-Chief; a serving or retired Supreme Court judge is Executive Chairman.",
+      "section_key": "aid"
+    },
+    {
+      "key": "lok-adalat",
+      "prompt": "What is the status of a Lok Adalat award?",
+      "answer": "It is deemed a decree of a civil court, is final and binding, and no appeal lies; court fee paid is refunded.",
+      "section_key": "adr"
+    },
+    {
+      "key": "permanent",
+      "prompt": "What do Permanent Lok Adalats deal with?",
+      "answer": "Disputes about public utility services, before litigation; they can decide on merits if conciliation fails.",
+      "section_key": "adr"
+    },
+    {
+      "key": "bci",
+      "prompt": "What kind of body is the Bar Council of India?",
+      "answer": "A statutory body under the Advocates Act, 1961; it sets standards of professional conduct and legal education.",
+      "section_key": "profession"
+    },
+    {
+      "key": "aor",
+      "prompt": "Who alone can file a case in the Supreme Court?",
+      "answer": "An Advocate-on-Record, under the Supreme Court Rules made under Article 145.",
+      "section_key": "profession"
+    }
+  ],
+  "sections": [
+    {
+      "key": "profession",
+      "title": "The legal profession",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "One class",
+              "The Advocates Act, 1961 recognises only 'advocates', of two kinds: senior advocates and other advocates (Section 16)"
+            ],
+            [
+              "Enrolment",
+              "By State Bar Councils; an enrolled advocate may practise throughout India (Section 30)"
+            ],
+            [
+              "Bar Council of India",
+              "Lays down conduct rules, recognises law degrees, hears disciplinary appeals; conducts the All India Bar Examination since 2010"
+            ],
+            [
+              "Senior advocates",
+              "Designated by the Supreme Court or a High Court; cannot file a vakalatnama or appear without a briefing advocate"
+            ],
+            [
+              "Advocate-on-Record",
+              "Passes the Supreme Court's examination; only this category can file and act for a party there"
+            ],
+            [
+              "Strikes",
+              "*Ex-Capt. Harish Uppal* (2003): lawyers have no right to strike or call a boycott of courts"
+            ],
+            [
+              "Foreign lawyers",
+              "*A. K. Balaji* (2018): no practice in India except 'fly in, fly out' advice; Bar Council rules of 2023 allow foreign-law practice on reciprocity"
+            ],
+            [
+              "Touts",
+              "Advocates (Amendment) Act, 2023 repealed the Legal Practitioners Act, 1879 and provides for lists of touts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Attorney General** (Article 76), **Solicitor General** and Additional Solicitors General are the Union's law officers; only the first is a constitutional office. The **Law Commission** is neither constitutional nor statutory: it is set up by executive order for a fixed term. The first was chaired by Macaulay under the Charter Act, 1833; the first after Independence (1955) by M. C. Setalvad."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "law-commission",
+              "claim": "Law Commission of India currently in office",
+              "value": "23rd Law Commission, term 1 September 2024 to 31 August 2027; chaired by Justice Dinesh Maheshwari",
+              "as_of": "2025-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Law and Justice"
+            },
+            {
+              "key": "ecourts",
+              "claim": "e-Courts Mission Mode Project, Phase III",
+              "value": "2023 to 2027; outlay ₹7,210 crore",
+              "as_of": "2023-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aid",
+      "title": "Free legal aid",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Body",
+            "Head"
+          ],
+          "rows": [
+            [
+              "National",
+              "National Legal Services Authority (NALSA)",
+              "Chief Justice of India as Patron-in-Chief"
+            ],
+            [
+              "Supreme Court",
+              "Supreme Court Legal Services Committee",
+              "A Supreme Court judge"
+            ],
+            [
+              "State",
+              "State Legal Services Authority",
+              "Chief Justice of the High Court as Patron-in-Chief"
+            ],
+            [
+              "District",
+              "District Legal Services Authority",
+              "District Judge as Chairman"
+            ],
+            [
+              "Taluk",
+              "Taluk Legal Services Committee",
+              "Senior civil judge"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Entitled under Section 12:** members of Scheduled Castes and Tribes; women and children; victims of trafficking or begar; persons with disabilities; victims of mass disaster, ethnic violence, caste atrocity, flood, drought or earthquake; industrial workmen; persons in custody; and persons below the prescribed income limit."
+            },
+            {
+              "text": "Women, children and persons in custody qualify **whatever their income**."
+            },
+            {
+              "text": "*M. H. Hoskot* (1978), *Hussainara Khatoon* (1979) and *Khatri v. State of Bihar* (1981) read free legal aid into **Article 21**; *Suk Das* (1986) held that a trial without offering legal aid is vitiated."
+            },
+            {
+              "text": "Article **22(1)** gives an arrested person the right to consult a lawyer of his choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "adr",
+      "title": "Lok Adalats and alternative dispute resolution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Basis",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Lok Adalat",
+              "Chapter VI of the 1987 Act",
+              "Settles pending or pre-litigation cases by compromise; cannot take non-compoundable offences; no decision if parties do not agree"
+            ],
+            [
+              "Permanent Lok Adalat",
+              "Chapter VIA, added in 2002",
+              "Public utility services such as transport, post, power, water, insurance; value up to ₹1 crore"
+            ],
+            [
+              "Gram Nyayalaya",
+              "2008 Act",
+              "Civil and criminal court at the doorstep; conciliation first"
+            ],
+            [
+              "Arbitration",
+              "1996 Act",
+              "Binding award by a private tribunal"
+            ],
+            [
+              "Mediation",
+              "Mediation Act, 2023",
+              "Voluntary; mediated settlement agreement enforceable like a decree; Mediation Council of India"
+            ],
+            [
+              "Section 89, Code of Civil Procedure",
+              "Inserted 1999",
+              "Courts may refer cases to arbitration, conciliation, Lok Adalat or mediation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The first Lok Adalat was held in Gujarat in **1982**."
+            },
+            {
+              "text": "Schemes of the Department of Justice: **Tele-Law** (advice through Common Service Centres), **Nyaya Bandhu** (pro bono lawyers), the Legal Aid Defense Counsel system and the National Judicial Data Grid."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on the judiciary and on dispute-redressal mechanisms discuss how well these work."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about Lok Adalats: (1) An appeal against an award lies to the High Court. (2) They can take up cases that have not yet reached a court. (3) They can try a murder case if both sides agree. How many are correct?",
+          "steps": [
+            "Statement 1: Section 21 makes the award final; no appeal lies. Wrong.",
+            "Statement 2: pre-litigation matters are within their scope. Correct.",
+            "Statement 3: non-compoundable offences are excluded whatever the parties want. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Lok Adalat",
+            "definition": "Records a settlement only if parties agree; any compoundable or civil matter."
+          },
+          "b": {
+            "term": "Permanent Lok Adalat",
+            "definition": "Public utility disputes before litigation; may decide on merits if conciliation fails."
+          },
+          "difference": "Pure conciliation versus conciliation then adjudication.",
+          "test": "Is it a public utility service and is there a decision without consent?",
+          "common_error": "Saying every Lok Adalat can impose a decision on unwilling parties."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Lok Adalats: 'appealable', 'court fee not refunded' and 'only pending cases' are the false statements."
+            },
+            {
+              "angle": "'Who is entitled to free legal aid': a list with a woman of high income (entitled) and a senior citizen as such (not listed in Section 12)."
+            },
+            {
+              "angle": "Pair-matching: Article 39A with legal aid, Article 22(1) with counsel of choice, Article 145 with Supreme Court rules."
+            },
+            {
+              "angle": "Statement set on bodies: Bar Council (statutory), Law Commission (executive order), Attorney General (constitutional)."
+            },
+            {
+              "angle": "Assertion-reason: the Chief Justice of India is Patron-in-Chief of NALSA, not its Executive Chairman."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

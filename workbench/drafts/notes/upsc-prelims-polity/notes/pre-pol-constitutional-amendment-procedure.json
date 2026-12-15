@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-constitutional-amendment-procedure",
+  "title": "Constitutional amendment procedure: Article 368",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "ef19b179-017a-4b69-8d81-c9b245ca681f",
+    "microtopic_name": "Constitutional amendment procedure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XX, Article 368",
+    "Kesavananda Bharati v. State of Kerala (1973); Minerva Mills v. Union of India (1980)",
+    "Constitution (Twenty-fourth Amendment) Act, 1971",
+    "PRS Legislative Research, Bill summaries (2024 to 2026)"
+  ],
+  "one_line": "Under Article 368 a Bill passed in each House by a majority of total membership and two-thirds of those present and voting amends the Constitution; federal provisions also need ratification by half the States.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "majority",
+      "prompt": "What is the special majority under Article 368?",
+      "answer": "In each House: a majority of the total membership and at least two-thirds of the members present and voting.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "joint",
+      "prompt": "Is a joint sitting possible on a Constitution Amendment Bill?",
+      "answer": "No. Each House must pass it separately; Article 108 does not apply.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "assent",
+      "prompt": "Can the President withhold assent to an amendment Bill?",
+      "answer": "No. The 24th Amendment, 1971 made assent obligatory; the Bill cannot be returned either.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "ratify",
+      "prompt": "How many States must ratify a federal amendment, and by what majority?",
+      "answer": "The legislatures of not less than half the States, by simple majority; no time limit is prescribed.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "initiate",
+      "prompt": "Who can introduce an amendment Bill?",
+      "answer": "A minister or a private member, in either House of Parliament; not in a State legislature. No prior recommendation of the President is needed.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "basic",
+      "prompt": "Which case limits the amending power?",
+      "answer": "Kesavananda Bharati (1973): Parliament may amend any provision but cannot alter the basic structure.",
+      "section_key": "limits"
+    },
+    {
+      "key": "latest",
+      "prompt": "Which is the latest amendment enacted?",
+      "answer": "The 106th Amendment Act, 2023, reserving one-third of seats for women in the Lok Sabha and State Assemblies.",
+      "section_key": "list"
+    }
+  ],
+  "sections": [
+    {
+      "key": "procedure",
+      "title": "Three ways of changing the Constitution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Majority",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Simple majority, outside Article 368",
+              "Majority of members present and voting",
+              "New States and boundary changes (Articles 2 to 4); creation or abolition of Legislative Councils (Article 169); Second Schedule; citizenship; Fifth and Sixth Schedules; number of Supreme Court judges; delimitation"
+            ],
+            [
+              "Special majority, Article 368",
+              "Majority of total membership **and** two-thirds present and voting, in each House",
+              "Fundamental Rights; Directive Principles; everything not in the other two classes"
+            ],
+            [
+              "Special majority plus ratification",
+              "As above, plus resolutions of **half the State legislatures**",
+              "Election of the President (Articles 54, 55); extent of executive power (Articles 73, 162); Supreme Court and High Courts; Article 241; distribution of legislative powers; the Seventh Schedule lists; representation of States in Parliament; Article 368 itself"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Introduced in **either House**, by a minister or a private member; **no prior permission** of the President."
+            },
+            {
+              "text": "**No joint sitting**: a deadlock kills the Bill."
+            },
+            {
+              "text": "State legislatures cannot initiate an amendment; they can only ratify or, under Article 169, request a Legislative Council."
+            },
+            {
+              "text": "The President **must assent**; no veto and no return for reconsideration."
+            },
+            {
+              "text": "'Total membership' counts all seats, including vacancies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits on the power",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case or Act",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "*Shankari Prasad*",
+              "1951",
+              "Article 368 covers Fundamental Rights; an amendment is not 'law' under Article 13"
+            ],
+            [
+              "*Golaknath*",
+              "1967",
+              "Parliament cannot take away or abridge Fundamental Rights"
+            ],
+            [
+              "24th Amendment",
+              "1971",
+              "Restored Parliament's power; added Articles 13(4) and 368(3)"
+            ],
+            [
+              "*Kesavananda Bharati*",
+              "1973",
+              "Overruled Golaknath; laid down the **basic structure** doctrine, by 7 to 6"
+            ],
+            [
+              "42nd Amendment",
+              "1976",
+              "Clauses (4) and (5) of Article 368: no amendment to be questioned in court"
+            ],
+            [
+              "*Minerva Mills*",
+              "1980",
+              "Struck down those clauses; limited amending power is itself a basic feature"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "Amendments to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "No.",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "1st",
+              "1951",
+              "Ninth Schedule; Articles 15(4), 19(2), 31A, 31B"
+            ],
+            [
+              "7th",
+              "1956",
+              "States reorganisation; Union Territories"
+            ],
+            [
+              "42nd",
+              "1976",
+              "Preamble words; Fundamental Duties; Parts IVA and XIVA; five subjects moved to the Concurrent List"
+            ],
+            [
+              "44th",
+              "1978",
+              "Property no longer a Fundamental Right; 'armed rebellion' in Article 352"
+            ],
+            [
+              "52nd",
+              "1985",
+              "Tenth Schedule"
+            ],
+            [
+              "61st",
+              "1988",
+              "Voting age 18"
+            ],
+            [
+              "73rd, 74th",
+              "1992",
+              "Panchayats and Municipalities"
+            ],
+            [
+              "86th",
+              "2002",
+              "Article 21A; eleventh Fundamental Duty"
+            ],
+            [
+              "91st",
+              "2003",
+              "Council of Ministers capped at 15 per cent"
+            ],
+            [
+              "99th",
+              "2014",
+              "National Judicial Appointments Commission; struck down in 2015"
+            ],
+            [
+              "101st",
+              "2016",
+              "Goods and Services Tax"
+            ],
+            [
+              "102nd",
+              "2018",
+              "Constitutional status for the National Commission for Backward Classes"
+            ],
+            [
+              "103rd",
+              "2019",
+              "10 per cent reservation for economically weaker sections"
+            ],
+            [
+              "104th",
+              "2019",
+              "Seat reservation for Scheduled Castes and Tribes extended to 2030; Anglo-Indian nomination ended"
+            ],
+            [
+              "105th",
+              "2021",
+              "States' power to identify socially and educationally backward classes"
+            ],
+            [
+              "106th",
+              "2023",
+              "One-third seats for women in the Lok Sabha and Assemblies"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "latest-amendment-act",
+              "claim": "Latest Constitution Amendment Act in force",
+              "value": "106th Amendment Act, 2023",
+              "as_of": "2023-09-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Legislative Department, Ministry of Law and Justice"
+            },
+            {
+              "key": "bill-132",
+              "claim": "Constitution (132nd Amendment) Bill, 2026 (Lok Sabha seats up to 850; delimitation; women's reservation)",
+              "value": "Passed by both Houses (Lok Sabha 1 Dec, Rajya Sabha 3 Dec 2026); State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            },
+            {
+              "key": "bill-129",
+              "claim": "Constitution (129th Amendment) Bill, 2024 on simultaneous elections",
+              "value": "Before a Joint Parliamentary Committee; not passed",
+              "as_of": "2026-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            },
+            {
+              "key": "bill-131",
+              "claim": "Constitution (131st Amendment) Bill, 2026",
+              "value": "Defeated in the Lok Sabha on 17 April 2026 (298 for, 230 against; short of two-thirds)",
+              "as_of": "2026-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A House of 543 members has 13 vacancies; 450 members are present and vote on an amendment Bill, 290 in favour. Consider: (1) The Bill has the required majority. (2) If the other House rejects it, a joint sitting may be called. Which is correct?",
+          "steps": [
+            "Limb one: majority of total membership = more than half of 543, that is at least 272. Vacancies are not deducted. 290 passes.",
+            "Limb two: two-thirds of those present and voting = two-thirds of 450 = 300. 290 fails.",
+            "Both limbs must be met, so statement 1 is wrong.",
+            "Statement 2: Article 368 requires each House to pass the Bill; Article 108 does not apply. Wrong."
+          ],
+          "answer": "Neither statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bill number",
+            "definition": "Serial given to an amendment Bill on introduction, such as the 129th Amendment Bill."
+          },
+          "b": {
+            "term": "Act number",
+            "definition": "Serial of amendments actually enacted; the latest is the 106th."
+          },
+          "difference": "Bills are numbered ahead of Acts; many lapse.",
+          "test": "Look for the word Act or Bill and the year.",
+          "common_error": "Saying the Constitution has been amended 129 or more times."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on procedure: 'the President may return the Bill', 'prior recommendation is needed' and 'a joint sitting resolves deadlock' are the three stock false statements."
+            },
+            {
+              "angle": "'Which of these needs ratification by States': Fundamental Rights and Directive Principles do not; the lists, the President's election and Article 368 do."
+            },
+            {
+              "angle": "Pair-matching of amendment numbers and content: 42nd and 44th are exchanged, as are 73rd and 74th, and 102nd and 105th."
+            },
+            {
+              "angle": "Chronological ordering of cases: Shankari Prasad (1951), Golaknath (1967), Kesavananda Bharati (1973), Minerva Mills (1980)."
+            },
+            {
+              "angle": "Assertion-reason: creating a new State changes the First and Fourth Schedules yet is not an amendment under Article 368 (true, Article 4(2))."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
