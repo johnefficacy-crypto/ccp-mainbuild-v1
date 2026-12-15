@@ -1,0 +1,378 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-carbon-markets-and-climate-metrics",
+  "title": "Carbon markets and climate metrics",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "741b1b26-bb16-4931-96bb-2459aa06a661",
+    "microtopic_name": "Carbon markets and climate metrics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Kyoto Protocol, 1997 (Articles 6, 12 and 17); Paris Agreement, 2015 (Article 6)",
+    "Energy Conservation (Amendment) Act, 2022; Carbon Credit Trading Scheme, 2023 (Ministry of Power notification)",
+    "Regulation (EU) 2023/956 establishing a carbon border adjustment mechanism",
+    "Greenhouse Gas Protocol, Corporate Accounting and Reporting Standard"
+  ],
+  "one_line": "One carbon credit is one tonne of CO2 equivalent; Kyoto created the CDM, Paris replaced it with Article 6, and India's Carbon Credit Trading Scheme (2023) sets intensity targets for obligated industries.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "credit",
+      "prompt": "What does one carbon credit represent?",
+      "answer": "One tonne of carbon dioxide equivalent reduced, avoided or removed.",
+      "section_key": "basics"
+    },
+    {
+      "key": "kyoto3",
+      "prompt": "Name the three Kyoto flexibility mechanisms.",
+      "answer": "International Emissions Trading, the Clean Development Mechanism and Joint Implementation.",
+      "section_key": "kyoto"
+    },
+    {
+      "key": "art6",
+      "prompt": "What do Articles 6.2 and 6.4 of the Paris Agreement provide?",
+      "answer": "6.2: bilateral cooperation using internationally transferred mitigation outcomes. 6.4: a UN-supervised crediting mechanism that succeeds the CDM.",
+      "section_key": "paris"
+    },
+    {
+      "key": "ccts",
+      "prompt": "Which bodies run India's Carbon Credit Trading Scheme?",
+      "answer": "The Bureau of Energy Efficiency administers it, the Central Electricity Regulatory Commission regulates trading and the Grid Controller of India keeps the registry.",
+      "section_key": "india"
+    },
+    {
+      "key": "pat",
+      "prompt": "What is the PAT scheme?",
+      "answer": "Perform, Achieve and Trade (2012): energy-intensive units get efficiency targets and trade Energy Saving Certificates.",
+      "section_key": "india"
+    },
+    {
+      "key": "cbam",
+      "prompt": "What is the EU's CBAM?",
+      "answer": "A carbon border adjustment mechanism charging imports of steel, aluminium, cement, fertiliser, electricity and hydrogen for embedded emissions; its definitive phase began in January 2026.",
+      "section_key": "paris"
+    },
+    {
+      "key": "scopes",
+      "prompt": "What are Scope 1, 2 and 3 emissions?",
+      "answer": "Direct emissions from owned sources; indirect emissions from purchased energy; all other indirect emissions in the value chain.",
+      "section_key": "metrics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "How carbon pricing works",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "How it works",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Carbon tax**",
+              "Government fixes a price per tonne; quantity emitted is left to the market",
+              "Sweden; India's coal cess was an implicit carbon tax"
+            ],
+            [
+              "**Cap-and-trade (emissions trading)**",
+              "Government fixes the total quantity (cap) and issues allowances; price is left to the market",
+              "EU Emissions Trading System, 2005; China's national system, 2021"
+            ],
+            [
+              "**Baseline-and-credit**",
+              "Entities beating an intensity benchmark earn credits; those missing it buy them",
+              "India's Carbon Credit Trading Scheme"
+            ],
+            [
+              "**Offset**",
+              "A project outside the regulated sector earns credits for reductions or removals",
+              "Afforestation, clean cookstoves, renewable energy"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Compliance market",
+              "definition": "Created by law; participants must surrender units."
+            },
+            {
+              "term": "Voluntary market",
+              "definition": "Companies buy credits by choice to meet their own pledges; standards include Verra and Gold Standard."
+            },
+            {
+              "term": "Additionality",
+              "definition": "The reduction would not have happened without the credit revenue."
+            },
+            {
+              "term": "Carbon leakage",
+              "definition": "Production and emissions shift to places with weaker rules."
+            },
+            {
+              "term": "Double counting",
+              "definition": "The same reduction claimed by both seller and buyer; prevented under Paris by 'corresponding adjustments'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kyoto",
+      "title": "Kyoto mechanisms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mechanism",
+            "Article",
+            "Between",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "**Emissions Trading**",
+              "17",
+              "Developed (Annex B) countries",
+              "Assigned amount units"
+            ],
+            [
+              "**Clean Development Mechanism**",
+              "12",
+              "Developed country investor and developing country host",
+              "Certified emission reductions (CERs)"
+            ],
+            [
+              "**Joint Implementation**",
+              "6",
+              "Two developed countries",
+              "Emission reduction units"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India hosted one of the largest numbers of CDM projects. A 2% levy on CERs financed the Adaptation Fund."
+        }
+      ]
+    },
+    {
+      "key": "paris",
+      "title": "Paris Agreement Article 6 and border measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 6.2",
+              "text": "Countries trade **internationally transferred mitigation outcomes** under bilateral agreements; the seller adds the emissions back to its own account."
+            },
+            {
+              "label": "Article 6.4",
+              "text": "The **Paris Agreement Crediting Mechanism**, run by a Supervisory Body under the COP; eligible CDM projects may transition to it."
+            },
+            {
+              "label": "Article 6.8",
+              "text": "Non-market approaches: cooperation without trading."
+            },
+            {
+              "label": "Rulebook",
+              "text": "Agreed at COP26 (Glasgow, 2021); remaining standards were adopted at COP29 (Baku, 2024)."
+            },
+            {
+              "label": "CBAM",
+              "text": "Importers into the EU buy certificates matching the carbon price that would have been paid under the EU system. India and other developing countries have called it a unilateral trade barrier inconsistent with common but differentiated responsibilities; the EU presents it as a measure against carbon leakage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Design"
+          ],
+          "rows": [
+            [
+              "Renewable Energy Certificates",
+              "2010",
+              "Tradable proof of renewable generation to meet purchase obligations"
+            ],
+            [
+              "**Perform, Achieve and Trade**",
+              "2012",
+              "Under the National Mission for Enhanced Energy Efficiency; Energy Saving Certificates"
+            ],
+            [
+              "**Energy Conservation (Amendment) Act**",
+              "2022",
+              "Empowers the Union to specify a carbon credit trading scheme and mandate non-fossil energy use"
+            ],
+            [
+              "**Carbon Credit Trading Scheme**",
+              "2023",
+              "Compliance mechanism with greenhouse-gas intensity targets for obligated entities, plus an offset mechanism for others"
+            ],
+            [
+              "Green Credit Programme",
+              "2023",
+              "Separate scheme under the Environment (Protection) Act for voluntary environmental actions; not a carbon market"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ccts-targets",
+              "claim": "First emission-intensity targets under the Carbon Credit Trading Scheme",
+              "value": "Notified in 2025 for aluminium, cement, chlor-alkali, pulp and paper; start of trading needs checking",
+              "as_of": "2025-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change; Bureau of Energy Efficiency"
+            },
+            {
+              "key": "cbam-phase",
+              "claim": "EU CBAM timeline",
+              "value": "Transitional reporting phase October 2023 to December 2025; definitive phase from 1 January 2026",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "European Commission"
+            },
+            {
+              "key": "ndc-2035",
+              "claim": "India's NDC for 2031-2035",
+              "value": "Reported as submitted April 2026: emissions intensity 47% below 2005 by 2035; secondary sources, to be verified",
+              "as_of": "2026-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNFCCC NDC registry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "metrics",
+      "title": "Climate metrics",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "CO2 equivalent",
+              "definition": "Common unit that converts each gas using its global warming potential."
+            },
+            {
+              "term": "Emissions intensity",
+              "definition": "Emissions per unit of GDP; India's 2030 target is a 45% cut from the 2005 level."
+            },
+            {
+              "term": "Per-capita and cumulative emissions",
+              "definition": "Emissions per person, and the historical total since industrialisation; both are central to equity arguments."
+            },
+            {
+              "term": "Carbon footprint",
+              "definition": "Total greenhouse gases caused by a person, product or organisation."
+            },
+            {
+              "term": "Carbon budget",
+              "definition": "Remaining emissions consistent with a temperature limit."
+            },
+            {
+              "term": "Net zero and carbon neutral",
+              "definition": "Net zero covers all greenhouse gases with deep cuts and limited removals; carbon neutral is often claimed through offsets."
+            },
+            {
+              "term": "Emissions gap",
+              "definition": "Difference between pledged emissions and those consistent with the Paris goals; reported yearly by UNEP."
+            },
+            {
+              "term": "Social cost of carbon",
+              "definition": "Estimated economic damage from emitting one more tonne."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India's 2030 commitments (updated NDC, August 2022): 45% lower emissions intensity than 2005; about 50% of installed electric capacity from non-fossil sources; the additional forest sink; and net zero by **2070**."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Clean Development Mechanism allowed developed countries to earn credits from projects in developing countries. (2) Under a cap-and-trade system the government fixes the price of carbon. (3) India's Carbon Credit Trading Scheme is administered by the Bureau of Energy Efficiency. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: that is Article 12 of the Kyoto Protocol. Correct.",
+            "Statement 2: cap-and-trade fixes the quantity; a carbon tax fixes the price. Wrong.",
+            "Statement 3: the Bureau is the administrator under the Ministry of Power. Correct.",
+            "Count: two. Price against quantity is the one-line distinction between a tax and a trading system."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Carbon tax",
+            "definition": "Fixed price per tonne; emissions outcome uncertain."
+          },
+          "b": {
+            "term": "Emissions trading",
+            "definition": "Fixed emissions cap; price set by the market."
+          },
+          "difference": "Certainty of price versus certainty of quantity.",
+          "test": "'Allowances' and 'cap' mean trading.",
+          "common_error": "Describing the Green Credit Programme as India's carbon market."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: Kyoto mechanism with parties and unit (CDM-CERs, Joint Implementation-ERUs)."
+            },
+            {
+              "angle": "Statement set on Article 6: what 6.2, 6.4 and 6.8 cover. The trap says the CDM continues unchanged under Paris."
+            },
+            {
+              "angle": "Statement set on India's scheme: enabling Act, administrator, regulator, type of target (intensity, not absolute cap)."
+            },
+            {
+              "angle": "Statement set on CBAM: sectors covered, start date, who pays."
+            },
+            {
+              "angle": "Statement set on metrics: emissions intensity against absolute emissions; India's 2030 targets and the net-zero year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

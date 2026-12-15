@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-renewable-energy",
+  "title": "Renewable energy in India: sources, capacity and schemes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "75ca9347-8351-48c9-ad9a-237adcdd675e",
+    "microtopic_name": "Renewable energy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of New and Renewable Energy, annual report and monthly physical progress",
+    "Central Electricity Authority, installed capacity reports",
+    "Guidelines of PM-KUSUM (2019) and PM Surya Ghar: Muft Bijli Yojana (2024)",
+    "International Renewable Energy Agency, Renewable Capacity Statistics"
+  ],
+  "one_line": "Solar leads India's renewable capacity, followed by wind and large hydro; non-fossil sources crossed half of installed power capacity in 2025, against a 2030 target of 500 GW.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What is India's 2030 target for non-fossil power capacity?",
+      "answer": "500 GW of installed capacity from non-fossil sources.",
+      "section_key": "targets"
+    },
+    {
+      "key": "hydro",
+      "prompt": "Since when is large hydropower counted as renewable in India?",
+      "answer": "Since March 2019; small hydro means projects of 25 MW or less.",
+      "section_key": "sources"
+    },
+    {
+      "key": "kusum",
+      "prompt": "What does PM-KUSUM provide?",
+      "answer": "Decentralised solar plants on farmland, stand-alone solar pumps, and solarisation of grid-connected agricultural pumps.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "suryaghar",
+      "prompt": "What is PM Surya Ghar: Muft Bijli Yojana?",
+      "answer": "A 2024 scheme subsidising rooftop solar for one crore households, aimed at up to 300 units of free electricity a month.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "puga",
+      "prompt": "Where is India's best-known geothermal field?",
+      "answer": "Puga valley in Ladakh; Manikaran in Himachal Pradesh and Tattapani in Chhattisgarh are others.",
+      "section_key": "sources"
+    },
+    {
+      "key": "tidal",
+      "prompt": "Where is India's tidal energy potential concentrated?",
+      "answer": "In the Gulf of Khambhat and the Gulf of Kachchh in Gujarat and the Sundarbans delta of West Bengal.",
+      "section_key": "sources"
+    },
+    {
+      "key": "csp",
+      "prompt": "How does concentrated solar power differ from photovoltaics?",
+      "answer": "It uses mirrors to focus sunlight and raise steam for a turbine; photovoltaic cells convert light directly to electricity.",
+      "section_key": "sources"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sources",
+      "title": "Sources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "How it works",
+            "India: where"
+          ],
+          "rows": [
+            [
+              "**Solar photovoltaic**",
+              "Semiconductor cells, mostly silicon, convert light to direct current",
+              "Rajasthan, Gujarat, Karnataka, Tamil Nadu, Maharashtra"
+            ],
+            [
+              "**Concentrated solar power**",
+              "Mirrors focus heat; can store it in molten salt",
+              "Small capacity, in Rajasthan"
+            ],
+            [
+              "**Wind**",
+              "Turbines; output rises steeply with wind speed",
+              "Gujarat, Tamil Nadu, Karnataka, Maharashtra, Rajasthan; offshore potential off Gujarat and Tamil Nadu"
+            ],
+            [
+              "**Hydropower**",
+              "Falling water turns turbines",
+              "Himalayan States and the north-east hold most of the untapped potential"
+            ],
+            [
+              "**Biomass and bagasse cogeneration**",
+              "Burning crop residue or sugar-mill bagasse for heat and power",
+              "Maharashtra, Uttar Pradesh, Karnataka"
+            ],
+            [
+              "**Waste to energy; biogas**",
+              "Combustion or anaerobic digestion of waste",
+              "Cities; rural digesters"
+            ],
+            [
+              "**Geothermal**",
+              "Heat from hot rock and springs",
+              "Puga, Manikaran, Tattapani, Cambay"
+            ],
+            [
+              "**Tidal, wave, ocean thermal**",
+              "Tidal range, wave motion, and the temperature gap between surface and deep water",
+              "Gulfs of Gujarat; Sundarbans; islands"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Renewable and non-fossil",
+              "text": "'Non-fossil' adds nuclear power to renewables; India's capacity target is stated in non-fossil terms."
+            },
+            {
+              "label": "Capacity and generation",
+              "text": "Solar and wind run only part of the time, so their share of electricity generated is well below their share of installed capacity."
+            },
+            {
+              "label": "Storage",
+              "text": "Pumped-storage hydropower and battery energy storage systems balance variable output."
+            },
+            {
+              "label": "Wind-solar hybrid policy",
+              "text": "2018; lets both share land and transmission."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "places",
+      "title": "Projects to locate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Project",
+            "State or UT",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Bhadla Solar Park**",
+              "Rajasthan",
+              "Among the world's largest solar parks, in Jodhpur district"
+            ],
+            [
+              "**Pavagada Solar Park**",
+              "Karnataka",
+              "Land leased from farmers"
+            ],
+            [
+              "**Khavda Renewable Energy Park**",
+              "Gujarat",
+              "Hybrid solar-wind park under development in the Rann of Kachchh"
+            ],
+            [
+              "**Rewa Ultra Mega Solar**",
+              "Madhya Pradesh",
+              "Supplies the Delhi Metro"
+            ],
+            [
+              "**Omkareshwar floating solar**",
+              "Madhya Pradesh",
+              "On the Narmada reservoir"
+            ],
+            [
+              "**Ramagundam floating solar**",
+              "Telangana",
+              "On an NTPC reservoir"
+            ],
+            [
+              "**Modhera**",
+              "Gujarat",
+              "Declared India's first round-the-clock solar-powered village, 2022"
+            ],
+            [
+              "**Cochin International Airport**",
+              "Kerala",
+              "First airport fully powered by solar energy"
+            ],
+            [
+              "**Muppandal wind farm**",
+              "Tamil Nadu",
+              "Near Kanyakumari"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Capacity and targets",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "re-total",
+              "claim": "Installed renewable capacity including large hydro",
+              "value": "About 303 GW at end-October 2026: solar about 175, wind about 60, large hydro about 52 (secondary reports of MNRE data)",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "nonfossil-half",
+              "claim": "Share of non-fossil sources in installed power capacity",
+              "value": "Crossed 50% in mid-2025, five years ahead of the 2030 NDC target",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy; Central Electricity Authority"
+            },
+            {
+              "key": "re-rank",
+              "claim": "India's world rank in installed capacity",
+              "value": "Third in solar and fourth in wind; reported in 2026 as third in total renewable capacity",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "International Renewable Energy Agency; Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "target-500",
+              "claim": "2030 target",
+              "value": "500 GW of non-fossil installed capacity",
+              "as_of": "2021-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Government of India (COP26 statement)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme or body",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "**National Solar Mission**",
+              "2010",
+              "One of the eight climate missions; target later raised to 100 GW of solar"
+            ],
+            [
+              "Solar parks scheme",
+              "2014",
+              "Large parks with shared infrastructure"
+            ],
+            [
+              "National Offshore Wind Energy Policy",
+              "2015",
+              "Development in the exclusive economic zone"
+            ],
+            [
+              "**PM-KUSUM**",
+              "2019",
+              "Component A: small solar plants on barren land. B: stand-alone solar pumps. C: solarising grid-connected pumps"
+            ],
+            [
+              "Production Linked Incentive for solar modules",
+              "2021",
+              "Domestic manufacture of high-efficiency modules"
+            ],
+            [
+              "Green Energy Corridor",
+              "2015 onwards",
+              "Transmission for renewable-rich States"
+            ],
+            [
+              "**PM Surya Ghar: Muft Bijli Yojana**",
+              "2024",
+              "Rooftop solar subsidy for households"
+            ],
+            [
+              "Renewable Purchase Obligation",
+              "Electricity Act, 2003",
+              "Distribution companies must buy a minimum share from renewables"
+            ],
+            [
+              "SECI; IREDA",
+              "2011; 1987",
+              "Solar Energy Corporation of India conducts auctions; IREDA lends to projects"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **International Solar Alliance** is covered in the note on climate treaties; green hydrogen and biofuels in the note on cleaner fuels."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "suryaghar-outlay",
+              "claim": "Outlay and coverage of PM Surya Ghar",
+              "value": "Rs 75,021 crore for one crore households",
+              "as_of": "2024-02-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) In India, hydropower projects above 25 MW are not counted as renewable energy. (2) India's 500 GW target for 2030 refers to non-fossil capacity, which includes nuclear power. (3) A 50% share of non-fossil sources in installed capacity means that half of India's electricity is generated from them. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: large hydro has been classed as renewable since 2019. Wrong.",
+            "Statement 2: the target is framed as non-fossil. Correct.",
+            "Statement 3: capacity is not generation; coal plants run for more hours, so fossil fuels still supply most electricity. Wrong.",
+            "Count: one. Capacity against generation is the distinction that turns a true-sounding statement false."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Installed capacity",
+            "definition": "Maximum output a plant can deliver, in megawatts or gigawatts."
+          },
+          "b": {
+            "term": "Generation",
+            "definition": "Energy actually produced over time, in units (kilowatt-hours)."
+          },
+          "difference": "Potential rate versus actual energy delivered.",
+          "test": "'Share of capacity' flatters solar and wind; 'share of generation' is lower.",
+          "common_error": "Reading the 50% non-fossil capacity milestone as 50% clean electricity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on targets: 500 GW non-fossil, the 50% capacity share, net zero 2070. The trap replaces 'non-fossil' with 'solar'."
+            },
+            {
+              "angle": "Pair-matching: project with State (Bhadla-Rajasthan, Pavagada-Karnataka, Khavda-Gujarat, Rewa-Madhya Pradesh)."
+            },
+            {
+              "angle": "Statement set on PM-KUSUM components and PM Surya Ghar beneficiaries."
+            },
+            {
+              "angle": "Map-based: geothermal and tidal potential sites (Puga, Manikaran, Gulf of Khambhat, Sundarbans)."
+            },
+            {
+              "angle": "Assertion-reason: battery and pumped storage are needed with solar and wind because their output varies with weather and time of day."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
