@@ -208,6 +208,25 @@ IPL-p. Mastery writes still key on the snapshot `topic_id`; moving them is IPL-6
 emitter for this mode returns nothing yet, so the hub is unchanged. Only the English drills
 page launches it, and it falls back to `topic_pyq` on a 4xx.
 
+**Check route and answer lock (IPL-2).** `POST /api/study/mocks/attempts/{attempt_id}/questions/{question_id}/check`
+checks one saved answer, per IPL-b. It is allowed only on an in-progress, unexpired attempt whose
+`template_snapshot` has `runtime_mode: "interactive_practice"` and `presentation_mode` ∈
+{`learn`, `practise`} (IPL-a). Every other attempt gets 403 `check_not_available`: timed
+presentation, `topic_pyq`, `timed_practice` and mocks. The route also returns 404 for a foreign
+attempt or a question that is not in it, 409 `not_in_progress`, and 422 `no_answer`, so a check
+never reveals a key for free. The first check sets `mock_attempt_responses.checked_at`
+(migration 345), conditional on it being unset. The response returns this question's verdict
+and review fields only: the key, the numeric spec, `correct_order`, the explanation, the trap and
+the strategies. These come from the same block builder as `get_review`. A repeat check returns
+the same payload. The check writes no score: submit re-grades the locked answer from the frozen
+snapshot as before. Once `checked_at` is set, `save_answer` refuses the question with 409
+`answer_locked`. Its update is conditional on `checked_at IS NULL`, so a check that races a save
+cannot be overwritten; an idempotent replay still answers `already_recorded`. `get_attempt`
+adds only a per-question `checked` flag. The same migration adds `assisted boolean not null
+default false` (IPL-g); nothing writes it yet. Both columns are server-written only:
+SEC-FIX-1d (migration 344) leaves clients owner-SELECT on the table. Mastery reads and writes
+are unchanged (IPL-f).
+
 ---
 
 ## 3. Quant
