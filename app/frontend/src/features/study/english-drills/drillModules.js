@@ -22,6 +22,13 @@
  */
 export const ENGLISH_SUBJECT_ID = "55555555-5555-5555-5555-555555555552";
 
+/**
+ * IPL-1: launch drill sets as `interactive_practice` (presentation `practise`).
+ * The server assembles the same set as `topic_pyq`; the attempt additionally
+ * records the presentation mode. Set false to launch `topic_pyq` directly.
+ */
+export const INTERACTIVE_PRACTICE_ENABLED = true;
+
 export const MODULES = [
   {
     id: "pj",

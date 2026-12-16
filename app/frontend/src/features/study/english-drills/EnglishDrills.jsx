@@ -7,9 +7,12 @@
  *   scope    GET  /api/study/topics?subject_id=<English>  — the caller's current
  *            exam's LOCKED coverage (load_scoped_coverage), with verified PYQ
  *            count + account mastery per topic. Modules are narrowed to it.
- *   launch   POST /api/study/subjects/<English>/practice/start {topic_pyq} —
+ *   launch   POST /api/study/subjects/<English>/practice/start
+ *            {interactive_practice, presentation_mode: practise} —
  *            server resolves the exam, re-checks the topic is locked for this
- *            subject, and assembles a verified, actively-projected PYQ attempt.
+ *            subject, and assembles a verified, actively-projected PYQ attempt
+ *            (the topic_pyq assembly). If the server rejects the new mode with
+ *            a 4xx other than 409, the page falls back to {topic_pyq}.
  *   answer   POST /api/study/mocks/attempts/:id/answer   (useAnswerSync: retry
  *            with backoff, idempotent client_seq — the offline path)
  *   check    POST /api/study/mocks/attempts/:id/submit   (server grades; mastery
@@ -29,7 +32,7 @@ import useAnswerSync, { SYNC } from "../../../pages/study/mocks/useAnswerSync";
 import MathRenderer from "../../../pages/study/mocks/components/questions/shared/MathRenderer";
 import PyqExplanationPanel from "../../../pages/study/mocks/components/questions/shared/PyqExplanationPanel";
 import { formatOptionLabel } from "../../../pages/study/mocks/optionLabels";
-import { ENGLISH_SUBJECT_ID, MODULES } from "./drillModules";
+import { ENGLISH_SUBJECT_ID, INTERACTIVE_PRACTICE_ENABLED, MODULES } from "./drillModules";
 import {
   clearAttemptPointer,
   initialArrangement,
@@ -60,6 +63,32 @@ const K = {
 
 const TOPICS_URL = "/api/study/topics";
 const ATTEMPTS = "/api/study/mocks/attempts";
+const LAUNCH_URL = `/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`;
+
+/**
+ * Start a drill set for one topic. Posts `interactive_practice` when enabled; a
+ * 4xx for that mode (e.g. a backend without it) falls back to the existing
+ * `topic_pyq` launch. 409 is not a rejection of the mode — it means no verified
+ * set for this topic, and `topic_pyq` assembles the same set — so it is
+ * returned to the caller as the empty state without a second request.
+ */
+async function launchDrillSet(topicId) {
+  if (INTERACTIVE_PRACTICE_ENABLED) {
+    try {
+      return await api.post(LAUNCH_URL, {
+        mode: "interactive_practice",
+        presentation_mode: "practise",
+        topic_id: topicId,
+      });
+    } catch (e) {
+      const status = e?.status;
+      if (!(status >= 400 && status < 500) || status === 409) throw e;
+      // eslint-disable-next-line no-console
+      console.warn(`English drills: interactive_practice launch rejected (${status}); using topic_pyq`);
+    }
+  }
+  return api.post(LAUNCH_URL, { mode: "topic_pyq", topic_id: topicId });
+}
 
 function byDisplayOrder(a, b) {
   const ad = a?.display_order;
@@ -374,10 +403,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
     run({
       action: async () => {
         try {
-          return await api.post(`/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`, {
-            mode: "topic_pyq",
-            topic_id: topic.id,
-          });
+          return await launchDrillSet(topic.id);
         } catch (e) {
           // 409 = no verified, projected set for this topic in this exam: an
           // honest empty state, not an error toast.

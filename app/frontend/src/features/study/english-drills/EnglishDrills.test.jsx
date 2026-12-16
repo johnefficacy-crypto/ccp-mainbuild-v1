@@ -191,9 +191,50 @@ test("launch goes through the subject practice endpoint; 409 is an empty state, 
   fireEvent.click(screen.getByText("Start set →"));
   expect(await screen.findByTestId("ed-set-empty")).toBeInTheDocument();
   expect(api.post).toHaveBeenCalledWith(`/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`, {
-    mode: "topic_pyq",
+    mode: "interactive_practice",
+    presentation_mode: "practise",
     topic_id: SYN,
   });
+  // 409 = no verified set; topic_pyq would assemble the same set, so no fallback.
+  expect(api.post).toHaveBeenCalledTimes(1);
+});
+
+test("launch posts interactive_practice with presentation_mode practise", async () => {
+  scope([topicRow(SYN, 1, 20)]);
+  routes.post["/api/study/subjects/"] = { kind: "pyq_practice", route: "/x", attempt_id: "att-1" };
+  routes.get["/api/study/mocks/attempts/att-1"] = MCQ_ATTEMPT;
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  fireEvent.click(screen.getByText("Start set →"));
+  expect(await screen.findByTestId("ed-answering")).toBeInTheDocument();
+  const launches = api.post.mock.calls.filter(([url]) => url.endsWith("/practice/start"));
+  expect(launches).toEqual([
+    [
+      `/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`,
+      { mode: "interactive_practice", presentation_mode: "practise", topic_id: SYN },
+    ],
+  ]);
+});
+
+test("a 4xx for interactive_practice falls back to topic_pyq with a console warning", async () => {
+  scope([topicRow(SYN, 1, 20)]);
+  const warn = jest.spyOn(console, "warn").mockImplementation(() => {});
+  routes.post["/api/study/subjects/"] = (url, body) =>
+    body.mode === "interactive_practice"
+      ? Promise.reject(Object.assign(new Error("unknown practice mode"), { status: 422 }))
+      : Promise.resolve({ kind: "pyq_practice", route: "/x", attempt_id: "att-1" });
+  routes.get["/api/study/mocks/attempts/att-1"] = MCQ_ATTEMPT;
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  fireEvent.click(screen.getByText("Start set →"));
+  expect(await screen.findByTestId("ed-answering")).toBeInTheDocument();
+  const launches = api.post.mock.calls.filter(([url]) => url.endsWith("/practice/start")).map(([, b]) => b);
+  expect(launches).toEqual([
+    { mode: "interactive_practice", presentation_mode: "practise", topic_id: SYN },
+    { mode: "topic_pyq", topic_id: SYN },
+  ]);
+  expect(warn).toHaveBeenCalledWith(expect.stringContaining("interactive_practice"));
+  warn.mockRestore();
 });
 
 // ── answer → check → verdict ────────────────────────────────────────────────
