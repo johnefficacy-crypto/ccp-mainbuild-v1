@@ -6,8 +6,9 @@
  * (55555555-5555-5555-5555-555555555552) catalogue — 68 rows in
  * workbench/catalogs/topic_catalog_nabard_277.json plus the three added by
  * migration 306 (md5('ccp:topic:' || slug)::uuid). All 71 are accounted for
- * below: 58 mapped to a module, 13 EXCLUDED with the reason. A test asserts the
- * total and that no id is mapped twice.
+ * below: 51 mapped to a module, 20 EXCLUDED with the reason. A test asserts the
+ * total and that no id is mapped twice. Writing-assessment criteria (EWP,
+ * migration 205 map targets) are excluded; they never hold MCQ questions.
  *
  * What a learner sees is always narrowed further at runtime to the topics in
  * their current exam's LOCKED coverage (GET /api/study/topics?subject_id=…,
@@ -113,19 +114,12 @@ export const MODULES = [
     desc: "Agreement, tense, pronouns, articles and prepositions, modifiers, parallelism, redundancy and confused words.",
     topics: [
       { id: "7c71b869-e50a-4ebd-aea1-fe291dbee5ed", label: "Subject–verb agreement" },
-      { id: "b9facc82-38d7-f725-7c97-8b5894c157f0", label: "Subject–verb agreement (legacy)" },
       { id: "f146f9b5-b13d-47c0-8aca-c80a6566b4fe", label: "Tense & sequence" },
-      { id: "aa680736-24d9-abb2-d7f2-ad3bcb2acb77", label: "Tense (legacy)" },
       { id: "ee103c0c-a9fa-4ae8-98dd-78cdc4378732", label: "Pronoun reference" },
-      { id: "c6beb287-3fef-397f-e204-57f8e4053328", label: "Pronoun reference (legacy)" },
       { id: "f9c12eec-a497-4d10-b219-2da6b28a92f7", label: "Prepositions & articles" },
-      { id: "5db857e5-5b9d-2f80-0046-1978c199ed85", label: "Prepositions" },
-      { id: "b790ab2c-17e8-9025-f313-2c44d24dac8d", label: "Articles" },
       { id: "e5efcb86-127f-460d-83fb-9faa38ee400c", label: "Parallelism" },
       { id: "3ab068c5-397c-4189-913f-0d26569b3899", label: "Word order & modifiers" },
-      { id: "aca53761-13fc-65c9-bd3c-9f324e9a589f", label: "Modifiers (legacy)" },
       { id: "e6e0700f-0130-49e0-961d-89cbe5eab3f8", label: "Redundancy & wordiness" },
-      { id: "84fae1ba-f1d4-98da-1c09-45c51ceb2e22", label: "Redundancy (legacy)" },
       { id: "0df7dc1f-8059-4012-a9a4-59b8bc8b7181", label: "Confused word pairs" },
       { id: "5bc8efce-f987-86cc-afc9-1d5fc5d03881", label: "Word usage" },
       { id: "c18d927f-2eab-49db-b302-a017cf1f2193", label: "Word interchange" },
@@ -159,6 +153,13 @@ export const MODULES = [
  */
 export const EXCLUDED_TOPICS = [
   { id: "f911f68b-418c-d7bb-37e3-00499792e022", label: "Cohesion", reason: "writing assessment" },
+  { id: "5db857e5-5b9d-2f80-0046-1978c199ed85", label: "Prepositions", reason: "writing assessment" },
+  { id: "b790ab2c-17e8-9025-f313-2c44d24dac8d", label: "Articles", reason: "writing assessment" },
+  { id: "aa680736-24d9-abb2-d7f2-ad3bcb2acb77", label: "Tense", reason: "writing assessment" },
+  { id: "b9facc82-38d7-f725-7c97-8b5894c157f0", label: "Subject-Verb Agreement", reason: "writing assessment" },
+  { id: "c6beb287-3fef-397f-e204-57f8e4053328", label: "Pronoun Reference", reason: "writing assessment" },
+  { id: "aca53761-13fc-65c9-bd3c-9f324e9a589f", label: "Modifiers", reason: "writing assessment" },
+  { id: "84fae1ba-f1d4-98da-1c09-45c51ceb2e22", label: "Redundancy", reason: "writing assessment" },
   { id: "b2d49393-0e86-3521-fc2d-c5ec26e286e9", label: "Conclusion", reason: "writing assessment" },
   { id: "0e4fdd22-0bfe-ee0a-c0bc-d74b9518afeb", label: "Content Relevance", reason: "writing assessment" },
   { id: "63d9ed95-155f-b31b-acd8-3bb63b0bbb76", label: "Essay Writing", reason: "writing assessment" },
