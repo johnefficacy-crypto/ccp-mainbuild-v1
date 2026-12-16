@@ -144,7 +144,12 @@ def test_same_seed_yields_identical_selection():
 def test_readiness_is_identical_with_and_without_history():
     sb = _sb()
     bank = [q["id"] for q in sb.db["mock_question_bank"]]
-    heavy = {qid: _seen(1, i % 2 == 0) for i, qid in enumerate(bank)}  # everything cooling
+    # build_blueprint_with_selection reads the wall clock (no `now` parameter),
+    # so history must be relative to real time, not the fixed NOW, or wrong
+    # answers stop cooling 7 days after NOW (EXPO-FIX-1).
+    real_now = datetime.now(timezone.utc)
+    heavy = {qid: mx.SeenEntry(real_now - timedelta(days=1), i % 2 == 0)
+             for i, qid in enumerate(bank)}  # everything cooling
     plain = _build(sb, seen={}, seed="bp-x")
     hist = _build(sb, seen=heavy, seed="bp-x")
     assert hist["readiness_snapshot"] == plain["readiness_snapshot"]
