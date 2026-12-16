@@ -22,7 +22,7 @@ from typing import Literal, Protocol
 
 from pydantic import BaseModel, ConfigDict, model_validator
 
-from . import deterministic
+from . import deterministic, style_rules
 
 logger = logging.getLogger("career_copilot.study_os.writing_language_evaluator")
 
@@ -30,7 +30,10 @@ logger = logging.getLogger("career_copilot.study_os.writing_language_evaluator")
 # evaluation row as language_evaluator_version so historical findings stay
 # auditable (§4.6). v2 adds deterministic source-comparison result states
 # (EWP-SP1): source_unchanged / meaning_not_preserved / source_comparison_uncertain.
-LANGUAGE_EVALUATOR_VERSION = "lang-mock-v2"
+# v3 adds the deterministic advisory style pass (EWP-SW-1, style_rules.py) for
+# non-source exercise types and aligns source-dependence with migration 226.
+# Rows stamped lang-mock-v2 stay valid; nothing branches on the version string.
+LANGUAGE_EVALUATOR_VERSION = "lang-mock-v3"
 
 # --- EWP-SP1 source-aware evaluation ---------------------------------------
 
@@ -50,13 +53,26 @@ SourceComparison = Literal[
 # must correct / transform a given sentence). Pure CONSTRUCTION prompts
 # (sentence_construction, paragraph_writing, …) have no source and are UNAFFECTED
 # — source-comparison is skipped for them entirely.
+#
+# Mirrors cms_writing_source_dependent_types() in migration 226 exactly for every
+# exercise type in the writing_prompts CHECK enum (parity pinned by
+# tests/study_os/test_writing_source_dependence_parity.py). The substring rules
+# below are kept for legacy/non-enum labels only.
+_SOURCE_DEPENDENT_TYPES = frozenset({
+    "sentence_correction",
+    "sentence_rewrite",
+    "sentence_reconstruction",
+    "vocabulary_in_context",
+})
+
+
 def _is_source_dependent(exercise_type: str | None) -> bool:
     t = (exercise_type or "").lower()
     return (
-        "correction" in t
+        t in _SOURCE_DEPENDENT_TYPES
+        or "correction" in t
         or "grammar" in t
         or t.startswith("vocabulary")
-        or "vocabulary_in_context" in t
     )
 
 
@@ -184,9 +200,32 @@ def utf16_span(text: str, substring: str, start_char: int = 0) -> tuple[int, int
     char_idx = text.find(substring, start_char)
     if char_idx < 0:
         return None
-    start = len(text[:char_idx].encode("utf-16-le")) // 2
+    start = utf16_offset(text, char_idx)
     end = start + len(substring.encode("utf-16-le")) // 2
     return start, end
+
+
+def utf16_offset(text: str, char_idx: int) -> int:
+    """UTF-16 code-unit offset of Python character index ``char_idx`` in ``text``."""
+    return len(text[:char_idx].encode("utf-16-le")) // 2
+
+
+def utf16_spans(text: str, substring: str) -> list[tuple[int, int]]:
+    """Every non-overlapping occurrence of ``substring`` as UTF-16 (start, end).
+
+    Scans left to right like repeated ``str.find``; the first element always
+    equals ``utf16_span(text, substring)``. An empty ``substring`` yields [].
+    """
+    if not substring:
+        return []
+    spans: list[tuple[int, int]] = []
+    width = len(substring.encode("utf-16-le")) // 2
+    char_idx = text.find(substring)
+    while char_idx >= 0:
+        start = utf16_offset(text, char_idx)
+        spans.append((start, start + width))
+        char_idx = text.find(substring, char_idx + len(substring))
+    return spans
 
 
 @dataclass
@@ -255,6 +294,9 @@ class MockLanguageEvaluator:
     - an informal token from ``_INFORMAL_TOKENS`` → ``informal_usage`` (should_fix)
     - a sentence > 45 words with no internal period → ``run_on_sentence`` (must_fix)
     - the bigrams ``he/she/it are`` or ``they is`` → ``subject_verb_agreement`` (must_fix)
+    - for non-source exercise types only, the advisory style pass in
+      ``style_rules`` → ``word_choice`` / ``redundancy`` / ``informal_usage`` /
+      ``cohesion`` (advisory; never mastery evidence, SW-a / migration 343)
 
     Findings are sorted by ``span_start_utf16``. Lineage: when a detected issue's
     ``quoted_text`` matches an ``active_prior_issues`` item of the same
@@ -307,11 +349,14 @@ class MockLanguageEvaluator:
 
         # Rule: informal usage. Scan tokens deterministically, first hit per token.
         seen_starts: set[int] = set()
+        informal_char_spans: list[tuple[int, int]] = []
         for token in deterministic.tokenize_words(answer_text):
             if token.casefold() in _INFORMAL_TOKENS:
                 span = utf16_span(answer_text, token)
                 if span is not None and span[0] not in seen_starts:
                     seen_starts.add(span[0])
+                    char_idx = answer_text.find(token)
+                    informal_char_spans.append((char_idx, char_idx + len(token)))
                     issues.append(
                         LanguageIssueOut(
                             issue_type="informal_usage",
@@ -361,6 +406,13 @@ class MockLanguageEvaluator:
                         )
                     )
 
+        # EWP-SW-1: advisory style pass, learner prose only. Source-dependent
+        # exercises quote a supplied sentence, so style advice there would judge
+        # the source, not the learner. De-duplicated against the mock's own
+        # informal_usage spans above.
+        if not _is_source_dependent(exercise_type):
+            issues.extend(_style_issues(answer_text, informal_char_spans))
+
         # Lineage: link detected issues to matching prior active issues.
         _apply_lineage(issues, active_prior_issues or [])
 
@@ -380,19 +432,44 @@ class MockLanguageEvaluator:
         )
 
 
+def _style_issues(
+    answer_text: str, informal_char_spans: list[tuple[int, int]],
+) -> list[LanguageIssueOut]:
+    """Convert ``style_rules`` findings to validated advisory issues (UTF-16 spans)."""
+    return [
+        LanguageIssueOut(
+            issue_type=f.issue_type,
+            span_start_utf16=utf16_offset(answer_text, f.start),
+            span_end_utf16=utf16_offset(answer_text, f.end),
+            quoted_text=f.quoted_text,
+            explanation=f.explanation,
+            severity="advisory",
+        )
+        for f in style_rules.style_findings(
+            answer_text, existing_informal_spans=informal_char_spans)
+    ]
+
+
 def _split_sentences(text: str) -> list[str]:
     """Split on newlines (coarse boundary that keeps periodless run-ons intact)."""
     return [seg for seg in text.split("\n") if seg.strip()]
 
 
 def _apply_lineage(issues: list[LanguageIssueOut], active_prior_issues: list[dict]) -> None:
-    for issue in issues:
+    # Each prior issue continues at most ONE new issue (in text order), so two
+    # findings that share type + quote (e.g. two repeated-opener cohesion issues
+    # quoting the same word) never fork one lineage.
+    used: set = set()
+    for issue in sorted(issues, key=lambda i: i.span_start_utf16):
         for prior in active_prior_issues:
+            prior_id = prior.get("issue_event_id")
             if (
-                prior.get("issue_type") == issue.issue_type
+                prior_id not in used
+                and prior.get("issue_type") == issue.issue_type
                 and prior.get("quoted_text") == issue.quoted_text
             ):
-                issue.predecessor_issue_event_id = prior.get("issue_event_id")
+                issue.predecessor_issue_event_id = prior_id
+                used.add(prior_id)
                 break
 
 

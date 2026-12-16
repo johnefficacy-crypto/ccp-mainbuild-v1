@@ -407,3 +407,60 @@ def test_worker_records_semantic_shadow_telemetry_without_raw_payload(monkeypatc
     assert "They are happy." not in serialized
     assert "Correct the sentence." not in serialized
     assert "Raw semantic shadow snippet must not persist." not in serialized
+
+
+# --- EWP-SW-1 / SW-a ---------------------------------------------------------
+
+
+def _complete_params(monkeypatch, claim):
+    monkeypatch.setenv("FF_WRITING_MASTERY_WRITES", "shadow")
+    sb = FakeSupabase({
+        "ewp_claim_evaluation_job": claim,
+        "ewp_complete_language_evaluation": {"ok": True},
+    })
+    assert evaluation_worker.run_worker_pass(sb)["status"] == "succeeded"
+    return sb.params_for("ewp_complete_language_evaluation")
+
+
+def test_style_only_text_keeps_routing_and_evidence_of_a_clean_text(monkeypatch):
+    # P3 regression: advisory style issues change no verdict, review routing or
+    # unit-level evidence. Same claim identity → the evidence key encodes the tier.
+    clean = _complete_params(monkeypatch, _claim(answer_text="To win, we train daily."))
+    styled = _complete_params(
+        monkeypatch, _claim(answer_text="In order to win, we train a lot of hours."))
+    assert clean["p_issues"] == []
+    assert styled["p_issues"] and {i["severity"] for i in styled["p_issues"]} == {"advisory"}
+    assert {i["issue_type"] for i in styled["p_issues"]} == {"redundancy", "word_choice"}
+    assert styled["p_needs_human_review"] is clean["p_needs_human_review"] is False
+    assert styled["p_language_result"]["needs_human_review"] is False
+    assert styled["p_language_result"]["source_comparison"] is None
+    assert styled["p_mastery_flag"] == clean["p_mastery_flag"] == "shadow"
+    assert styled["p_mastery_idempotency_key"] == clean["p_mastery_idempotency_key"]
+    assert styled["p_evaluator_version"] == "lang-mock-v3"
+
+
+def _prior(severity):
+    return [{"issue_event_id": "prior-1", "issue_type": "redundancy",
+             "lineage_id": "lin-1", "quoted_text": "in order to", "severity": severity}]
+
+
+def test_resolving_only_advisory_priors_keeps_production_tier(monkeypatch):
+    # SW-a: a style-only rewrite resolves an advisory prior → resolved_count 0 →
+    # tier 'production', identical to a first submission with no priors.
+    text = "To win, we train daily."
+    none = _complete_params(monkeypatch, _claim(answer_text=text))
+    advisory = _complete_params(
+        monkeypatch, _claim(answer_text=text, active_prior_issues=_prior("advisory")))
+    should_fix = _complete_params(
+        monkeypatch, _claim(answer_text=text, active_prior_issues=_prior("should_fix")))
+    assert advisory["p_mastery_idempotency_key"] == none["p_mastery_idempotency_key"]
+    # a resolved non-advisory prior still lifts the tier to 'correction'.
+    assert should_fix["p_mastery_idempotency_key"] != none["p_mastery_idempotency_key"]
+
+
+def test_prior_without_severity_still_counts_pre_343_payload(monkeypatch):
+    text = "To win, we train daily."
+    none = _complete_params(monkeypatch, _claim(answer_text=text))
+    legacy = [{k: v for k, v in _prior("should_fix")[0].items() if k != "severity"}]
+    old = _complete_params(monkeypatch, _claim(answer_text=text, active_prior_issues=legacy))
+    assert old["p_mastery_idempotency_key"] != none["p_mastery_idempotency_key"]

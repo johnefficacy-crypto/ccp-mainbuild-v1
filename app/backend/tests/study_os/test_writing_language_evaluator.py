@@ -163,8 +163,9 @@ def test_invalid_predecessor_reference_raises(monkeypatch):
 
 
 def test_evaluator_version_bumped():
-    # Historical fixtures are keyed on the version; the source-aware change bumps it.
-    assert LANGUAGE_EVALUATOR_VERSION == "lang-mock-v2"
+    # Historical fixtures are keyed on the version; the source-aware change (v2)
+    # and the EWP-SW-1 advisory style pass (v3) each bumped it.
+    assert LANGUAGE_EVALUATOR_VERSION == "lang-mock-v3"
 
 
 def test_source_unchanged_detected_and_fails_closed():
