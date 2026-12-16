@@ -6,7 +6,7 @@
  * (55555555-5555-5555-5555-555555555552) catalogue — 68 rows in
  * workbench/catalogs/topic_catalog_nabard_277.json plus the three added by
  * migration 306 (md5('ccp:topic:' || slug)::uuid). All 71 are accounted for
- * below: 51 mapped to a module, 20 EXCLUDED with the reason. A test asserts the
+ * below: 47 mapped to a module, 24 EXCLUDED with the reason. A test asserts the
  * total and that no id is mapped twice. Writing-assessment criteria (EWP,
  * migration 205 map targets) are excluded; they never hold MCQ questions.
  *
@@ -102,8 +102,6 @@ export const MODULES = [
       { id: "e6f14cb6-df7f-4e3a-9aa4-5efbf45b7946", label: "One-word" },
       { id: "22591465-673a-c375-3460-2702125f6fc3", label: "Spelling" },
       { id: "37a65bc7-1c55-43e7-b59a-c25f3bc3232f", label: "Phrasal verbs" },
-      { id: "1ea65bf4-15e7-e99a-3687-b3e324f4b5b9", label: "Collocations" },
-      { id: "640b124b-d77a-5052-7d60-c5263b23bbd8", label: "Formal vocabulary" },
       { id: "d24db813-295b-cb39-e6b3-327409910c6f", label: "Word choice" },
     ],
   },
@@ -123,7 +121,6 @@ export const MODULES = [
       { id: "0df7dc1f-8059-4012-a9a4-59b8bc8b7181", label: "Confused word pairs" },
       { id: "5bc8efce-f987-86cc-afc9-1d5fc5d03881", label: "Word usage" },
       { id: "c18d927f-2eab-49db-b302-a017cf1f2193", label: "Word interchange" },
-      { id: "c777f14a-2058-a3ec-1208-bb4b36e2a19a", label: "Punctuation" },
       { id: "eeed4b11-c9a3-4c0d-9f08-e31d6d8bcdac", label: "Formal register" },
     ],
   },
@@ -140,7 +137,6 @@ export const MODULES = [
       { id: "4d511b04-901c-8fb4-06a9-a1efe500e4f6", label: "Simple sentences" },
       { id: "5f033e03-98a8-9e1e-f503-3d837e169983", label: "Compound sentences" },
       { id: "5194a509-d374-28d7-24f8-7a49f7a308b8", label: "Complex sentences" },
-      { id: "1ecdc0ab-2bc0-7ea9-2d55-064bd36f0cdc", label: "Sentence structure" },
     ],
   },
 ];
@@ -160,6 +156,10 @@ export const EXCLUDED_TOPICS = [
   { id: "c6beb287-3fef-397f-e204-57f8e4053328", label: "Pronoun Reference", reason: "writing assessment" },
   { id: "aca53761-13fc-65c9-bd3c-9f324e9a589f", label: "Modifiers", reason: "writing assessment" },
   { id: "84fae1ba-f1d4-98da-1c09-45c51ceb2e22", label: "Redundancy", reason: "writing assessment" },
+  { id: "1ea65bf4-15e7-e99a-3687-b3e324f4b5b9", label: "Collocations", reason: "writing assessment" },
+  { id: "640b124b-d77a-5052-7d60-c5263b23bbd8", label: "Formal Vocabulary", reason: "writing assessment" },
+  { id: "c777f14a-2058-a3ec-1208-bb4b36e2a19a", label: "Punctuation", reason: "writing assessment" },
+  { id: "1ecdc0ab-2bc0-7ea9-2d55-064bd36f0cdc", label: "Sentence Structure", reason: "writing assessment" },
   { id: "b2d49393-0e86-3521-fc2d-c5ec26e286e9", label: "Conclusion", reason: "writing assessment" },
   { id: "0e4fdd22-0bfe-ee0a-c0bc-d74b9518afeb", label: "Content Relevance", reason: "writing assessment" },
   { id: "63d9ed95-155f-b31b-acd8-3bb63b0bbb76", label: "Essay Writing", reason: "writing assessment" },

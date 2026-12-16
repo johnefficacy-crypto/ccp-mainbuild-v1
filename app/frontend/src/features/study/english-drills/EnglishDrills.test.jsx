@@ -107,7 +107,7 @@ function scope(items) {
 test("mapping accounts for all 71 English microtopics exactly once, with no parts-of-speech module", () => {
   const mapped = MODULES.flatMap((m) => m.topics.map((t) => t.id));
   const excluded = EXCLUDED_TOPICS.map((t) => t.id);
-  expect(mapped).toHaveLength(51);
+  expect(mapped).toHaveLength(47);
   expect(new Set([...mapped, ...excluded]).size).toBe(71);
   expect(mapped.length + excluded.length).toBe(71);
   expect(MODULES.map((m) => m.id)).toEqual(["pj", "err", "imp", "cloze", "rc", "voc", "ce", "sc"]);
@@ -125,6 +125,10 @@ const EWP_CRITERIA = [
   "c6beb287-3fef-397f-e204-57f8e4053328", // Pronoun Reference
   "aca53761-13fc-65c9-bd3c-9f324e9a589f", // Modifiers
   "84fae1ba-f1d4-98da-1c09-45c51ceb2e22", // Redundancy
+  "1ea65bf4-15e7-e99a-3687-b3e324f4b5b9", // Collocations
+  "640b124b-d77a-5052-7d60-c5263b23bbd8", // Formal Vocabulary
+  "c777f14a-2058-a3ec-1208-bb4b36e2a19a", // Punctuation
+  "1ecdc0ab-2bc0-7ea9-2d55-064bd36f0cdc", // Sentence Structure
 ];
 
 test("EWP writing-assessment criteria feed no drill module and are excluded as writing assessment", () => {
