@@ -57,6 +57,13 @@ def run_outbox_pass(sb: Any, *, lease_seconds: int = 900) -> dict[str, Any]:
 
         # One projection-linked row per current-state automatic issue projection.
         for proj in claim.get("issue_projections") or []:
+            # SW-a defence in depth: migration 343 already excludes advisory
+            # issues from the claim, so this should never fire.
+            if proj.get("severity") == "advisory":
+                logger.warning(
+                    "advisory issue projection %s reached the mastery drain for "
+                    "outbox %s; skipped (SW-a)", proj.get("issue_projection_id"), outbox_id)
+                continue
             row = ev.derive_issue_evidence(
                 user_id=claim["user_id"], evaluation_id=claim["evaluation_id"],
                 topic_id=claim["topic_id"], exam_id=claim.get("exam_id"),

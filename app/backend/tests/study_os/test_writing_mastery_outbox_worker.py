@@ -170,3 +170,40 @@ def test_failure_path(monkeypatch):
     assert "ewp_fail_mastery_outbox" in sb.call_names()
     p = sb.params_for("ewp_fail_mastery_outbox")
     assert p["p_claim_token"] == "outbox-tok-1"
+
+
+# --- EWP-SW-1 / SW-a ---------------------------------------------------------
+
+
+def test_advisory_projection_is_skipped_should_fix_kept(caplog):
+    projs = [
+        {"issue_projection_id": "proj-adv", "microtopic_id": "mt-a",
+         "issue_type": "word_choice", "severity": "advisory", "evidence_tier": "correction"},
+        {"issue_projection_id": "proj-sf", "microtopic_id": "mt-b",
+         "issue_type": "informal_usage", "severity": "should_fix", "evidence_tier": "correction"},
+    ]
+    sb = FakeSupabase({
+        "ewp_claim_mastery_outbox": _terminal(
+            has_unresolved_must_fix=True, issue_projections=projs),
+        "ewp_complete_mastery_outbox_batch": None,
+    })
+    with caplog.at_level("WARNING", logger="career_copilot.study_os.writing_mastery_outbox"):
+        result = mastery_outbox_worker.run_outbox_pass(sb)
+    assert result["status"] == "done" and result["rows"] == 1
+    pairs = sb.params_for("ewp_complete_mastery_outbox_batch")["p_pairs"]
+    assert [p["evidence"]["issue_projection_id"] for p in pairs] == ["proj-sf"]
+    assert any("proj-adv" in r.getMessage() for r in caplog.records)
+
+
+def test_style_only_rewrite_zero_resolved_gives_production_tier():
+    # SW-a: migration 343 reports resolved_issue_count=0 when only advisory issues
+    # were resolved, so the unit row stays 'production'.
+    sb = FakeSupabase({
+        "ewp_claim_mastery_outbox": _terminal(resolved_issue_count=0, issue_projections=[]),
+        "ewp_complete_mastery_outbox_batch": None,
+    })
+    result = mastery_outbox_worker.run_outbox_pass(sb)
+    assert result["rows"] == 1
+    (pair,) = sb.params_for("ewp_complete_mastery_outbox_batch")["p_pairs"]
+    assert pair["evidence"]["evidence_tier"] == "production"
+    assert pair["evidence"]["issue_projection_id"] is None

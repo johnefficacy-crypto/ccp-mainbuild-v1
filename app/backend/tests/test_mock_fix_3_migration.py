@@ -17,9 +17,14 @@ _CODE = "\n".join(line.split("--", 1)[0] for line in SQL.splitlines()).lower()
 
 
 def test_file_name_is_max_plus_one_and_unique():
+    # This used to also assert numbers[-1] == 342 — a claim about the PR that
+    # shipped 342, guaranteed to fail for whoever added 343 (same reason it was
+    # dropped from 306/307's tests). CI's migration-numbers workflow enforces
+    # MAX(main)+1 at PR time; what stays true here is that 342 is unique.
     assert _PATH.name == "342_mock_fix_3_timing_blocks.sql"
     numbers = sorted(int(p.name.split("_", 1)[0]) for p in _MIGRATIONS.glob("[0-9]*_*.sql"))
-    assert numbers.count(342) == 1 and numbers[-1] == 342
+    assert numbers.count(342) == 1
+    assert len(numbers) == len(set(numbers)), "two migrations share a number"
 
 
 def test_single_transaction_and_schema_reload():
