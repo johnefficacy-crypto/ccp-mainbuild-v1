@@ -110,6 +110,80 @@ def test_fixed_first_and_last_sentences_are_flagged():
     assert any(f.startswith("fixed_sentence_in_segment") for f in d["flags"])
 
 
+# ── SEQ-FIX-1: punctuation-only and numbered fixed-sentence segments ─────────
+
+FOUR = ["BADC", "ABCD", "DCBA", "CADB"]
+
+
+def test_labels_printed_only_in_the_instruction_are_flagged_empty():
+    # 2026 shape: the labels sit in the instruction and no part text follows them.
+    stem = (
+        "The following sentence has been split into five parts designated as (A), (B), (C), (D), and (E). "
+        "These parts are jumbled. Select the option that gives their correct logical sequence."
+    )
+    d = bso.derive(_q(stem=stem), _opts(FIVE))
+    for label in "ABCD":
+        assert f"empty_segment:{label}" in d["flags"], d["flags"]
+    assert "empty_segment:E" not in d["flags"]  # E swallows the rest of the instruction
+    assert d["segments"] == []
+
+
+@pytest.mark.parametrize("closing", ["6.)", "6)", "(6)"])
+def test_numbered_fixed_sentence_inside_a_lettered_segment_is_flagged(closing):
+    stem = (
+        "Rearrange the statements A, B, C and D to form a coherent paragraph together with statements 1 and 6.\n"
+        "1.) Water is the basis of all life.\n"
+        "A.) Rivers carry it to the plains.\n"
+        "B.) Farmers draw it for their fields.\n"
+        "C.) Cities depend on it for drinking.\n"
+        f"D.) Industry needs it in great quantity.\n{closing} If all these are done carefully, there will be enough.\n"
+        "Options:"
+    )
+    d = bso.derive(_q(stem=stem), _opts(FOUR))
+    assert "fixed_sentence_in_segment:D" in d["flags"], d["flags"]
+    assert not any(f in d["flags"] for f in ("fixed_sentence_in_segment:A", "fixed_sentence_in_segment:B",
+                                             "fixed_sentence_in_segment:C"))
+    assert d["segments"] == []
+
+
+def test_numbers_inside_prose_do_not_flag_a_lettered_segment():
+    stem = (
+        "Given below are four sentences in jumbled order. Select the option that gives their correct logical sequence.\n"
+        "A. India added 142 million new internet users.\n"
+        "B. The policy was announced in 2019.\n"
+        "C. Growth slowed to 1.5% and two-thirds of firms cut hiring.\n"
+        "D. It was a 20th-century idea revived for 2 reasons."
+    )
+    d = bso.derive(_q(stem=stem), _opts(FOUR))
+    assert d["flags"] == []
+    assert len(d["segments"]) == 4
+
+
+def test_numbered_paragraph_question_stays_clean():
+    stem = (
+        "Rearrange the following sentences into a meaningful paragraph.\n"
+        "1. The train left at dawn.\n"
+        "2. Passengers settled in quietly.\n"
+        "3. A vendor walked the aisle.\n"
+        "4. The hills came into view.\n"
+        "5. Children pressed to the windows.\n"
+        "6. The journey ended at noon."
+    )
+    d = bso.derive(_q(stem=stem), _opts(["123456", "213456", "654321", "132546"]))
+    assert d["flags"] == []
+    assert [s["label"] for s in d["segments"]] == ["1", "2", "3", "4", "5", "6"]
+
+
+def test_pqrs_sentence_parts_stay_clean():
+    stem = (
+        "Rearrange the parts of the sentence.\n"
+        "The committee, P. after a long debate\nQ. approved the plan\nR. late on Friday\nS. with 3 changes"
+    )
+    d = bso.derive(_q(stem=stem), _opts(["PQRS", "QPSR", "SRQP", "RPQS"]))
+    assert d["flags"] == []
+    assert [s["label"] for s in d["segments"]] == ["P", "Q", "R", "S"]
+
+
 # ── worksheet ───────────────────────────────────────────────────────────────
 
 def test_worksheet_keeps_the_review_shape_with_a_blank_decision(tmp_path):
