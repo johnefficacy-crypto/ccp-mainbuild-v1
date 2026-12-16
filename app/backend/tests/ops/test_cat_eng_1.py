@@ -188,7 +188,7 @@ def test_slugs_unique_and_follow_the_convention():
 def test_no_record_carries_metadata_exams():
     doc = _doc()
     assert "exams" not in doc["row_metadata"] and "exams" not in doc["subject_metadata"]
-    assert doc["row_metadata"]["ticket"] == "CAT-ENG-1"
+    assert doc["row_metadata"] == {"tier": "taxonomy", "ticket": "CAT-ENG-1"}
     for it in doc["items"]:
         assert "exams" not in it and "exams" not in (it.get("metadata") or {})
 
@@ -259,7 +259,7 @@ def test_dry_run_writes_nothing_and_live_writes_the_locked_rows():
     assert written == {(ids[p], n) for p, names in LOCKED.items() for n in names}
     for r in api.writes:
         assert r["subject_id"] == SUBJECT_ID and r["level"] == "microtopic" and r["is_active"] is True
-        assert r["metadata"] == {"tier": "official", "ticket": "CAT-ENG-1"}
+        assert r["metadata"] == {"tier": "taxonomy", "ticket": "CAT-ENG-1"}
     assert set(api.reasons) == {cw.reason_of(_doc())}
     # A re-run plans nothing.
     _, again = _plan(api)

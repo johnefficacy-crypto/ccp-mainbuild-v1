@@ -36,7 +36,7 @@ The CAT-WAVE1-1 script `scripts/cat_wave1_1.py`, with `--data`. The script is un
 - **Skip rule.** An item is skipped when its parent already holds a row with the same name (case-insensitive) or
   the same slug. The script never updates, re-parents or deactivates a row.
 - **Rows written.** `level = 'microtopic'`, `is_active = true`,
-  `metadata = {"tier": "official", "ticket": "CAT-ENG-1"}`. No `metadata.exams` key: `english-language` is
+  `metadata = {"tier": "taxonomy", "ticket": "CAT-ENG-1"}`. No `metadata.exams` key: `english-language` is
   body-agnostic. Audit reason: `CAT-ENG-1: approved English taxonomy addition (claude/english-topic-taxonomy.md)`.
 - **Slugs.** `eng-<slugified name>-<left(md5(name), 8)>`, from `make_slug(name, "eng")` in
   `workbench/corpus/qre/reglib.py`.
