@@ -33,6 +33,7 @@ from app.exam_intelligence.authored_scope import (
 )
 from app.study_os.generated_mock_attempt import _load_questions
 from app.study_os.mock_engine import _question_snapshot
+from app.study_os.topic_leaf import resolve_leaf_topic_id
 from app.utils.safe import safe_required
 from app.common.pagination import paginate
 
@@ -90,6 +91,13 @@ ROLLUP_MODE = "topic_rollup"
 _ROLLUP_SOURCE = _MODES["topic"][0]
 # topics.level is topic -> microtopic -> concept; bounds the descendant walk.
 _ROLLUP_MAX_DEPTH = 3
+
+# ``interactive_practice`` (IPL-a): the subject launch freezes this marker and the
+# learner's presentation mode into the attempt's template. Selection, tier rules
+# and exposure are topic mode's; only the frozen record differs.
+INTERACTIVE_PRACTICE_RUNTIME = "interactive_practice"
+PRESENTATION_MODES: tuple[str, ...] = ("learn", "practise", "timed")
+DEFAULT_PRESENTATION_MODE = "practise"
 
 
 def _now_iso() -> str:
@@ -245,13 +253,10 @@ def _row_level_id(row: dict) -> str | None:
     """The single coverage-lock id a bank row belongs to, under either shape.
 
     ``microtopic_id`` when the row carries one (post-270 split row), else its
-    ``topic_id``. Never both — a row is practised at exactly one level.
+    ``topic_id``. Never both — a row is practised at exactly one level. This is
+    the IPL-p leaf rule; see :func:`app.study_os.topic_leaf.resolve_leaf_topic_id`.
     """
-    microtopic_id = row.get("microtopic_id")
-    if microtopic_id:
-        return str(microtopic_id)
-    topic_id = row.get("topic_id")
-    return str(topic_id) if topic_id else None
+    return resolve_leaf_topic_id(row)
 
 
 # Authored rows (REG-CORPUS-02) join TOPIC mode only: they carry no paper or
@@ -849,6 +854,49 @@ def _load_subject_names(sb, subject_ids: list) -> dict[str, str]:
     return out
 
 
+def stimulus_set_key(q: dict | None) -> str | None:
+    """Shared-stimulus set key for one loaded bank row (IPL-c), or ``None``.
+
+    A projected PYQ is keyed on the lineage ``pyq_stimulus_id`` of its first
+    stimulus in display order; an authored case-set row on its
+    ``metadata.stimulus_group``. The prefix keeps the two id spaces apart. Rows
+    with neither carry no key. No table: the key is only frozen into the
+    question snapshot so a later shell (IPL-3) can render the set as one.
+    """
+    if not q:
+        return None
+    for s in q.get("stimuli") or []:
+        sid = s.get("pyq_stimulus_id") if isinstance(s, dict) else None
+        if sid:
+            return f"pyq_stimulus:{sid}"
+    meta = q.get("metadata") if isinstance(q.get("metadata"), dict) else {}
+    group = meta.get("stimulus_group")
+    return f"stimulus_group:{group}" if group else None
+
+
+def _freeze_interactive(
+    template_snapshot: dict,
+    response_rows: list[dict],
+    questions_by_id: dict[str, dict],
+    *,
+    presentation_mode: str,
+) -> None:
+    """Stamp an ``interactive_practice`` attempt's frozen record in place.
+
+    Adds the runtime marker and presentation mode to the template, and a
+    ``stimulus_set_key`` to each question snapshot where one is derivable.
+    Grading, timer and review read none of these keys. ``timed`` only records
+    the value; the countdown is still owned by ``duration_sec``."""
+    if presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
+    template_snapshot["runtime_mode"] = INTERACTIVE_PRACTICE_RUNTIME
+    template_snapshot["presentation_mode"] = presentation_mode
+    for row in response_rows:
+        key = stimulus_set_key(questions_by_id.get(row["question_id"]))
+        if key:
+            row["question_snapshot"]["stimulus_set_key"] = key
+
+
 def _build_practice_payload(
     ids: list[str],
     questions_by_id: dict[str, dict],
@@ -960,6 +1008,7 @@ def start_pyq_practice(
     duration_sec: int | None = None,
     seconds_per_question: int | None = None,
     include_other_tier: bool = False,
+    presentation_mode: str | None = None,
 ) -> dict:
     """Assemble and atomically start a PYQ practice attempt.
 
@@ -975,7 +1024,15 @@ def start_pyq_practice(
     a duplicate. Task-bound launchers (PR-9) derive it from the study task id so a
     double-click / retry returns the same attempt; once that attempt is submitted,
     the same id correctly starts a fresh attempt. Omit for a one-shot attempt.
+
+    ``presentation_mode``: set only by the ``interactive_practice`` launch. When
+    given it must be one of :data:`PRESENTATION_MODES` (else
+    ``PracticeInputError``), and the attempt is frozen as an interactive one (see
+    :func:`_freeze_interactive`). ``None`` leaves the frozen record exactly as
+    before.
     """
+    if presentation_mode is not None and presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
     is_rollup = mode == ROLLUP_MODE
     if mode not in _MODES and not is_rollup:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
@@ -1041,6 +1098,11 @@ def start_pyq_practice(
         duration_sec=duration_sec,
         subject_names=subject_names,
     )
+    if presentation_mode is not None:
+        _freeze_interactive(
+            template_snapshot, response_rows, questions_by_id,
+            presentation_mode=presentation_mode,
+        )
 
     blueprint_for_rpc = {
         "source": source,

@@ -193,6 +193,21 @@ Responsibilities:
 Compatibility: English and PYQ behaviour must be preserved by policy entries + regression tests;
 this PR ships no behavioural change for existing subjects.
 
+**Wired runtime mode `interactive_practice` (IPL-1).** Wired for the english, quant and reasoning
+families (not GA, not the generic fallback). It launches through the same server-owned topic
+assembly as `topic_pyq`, so selection, tier rules and exposure are unchanged. The launch takes
+an optional `presentation_mode` ∈ {`learn`, `practise`, `timed`}, default `practise`, and returns
+422 for any other value. The value is frozen into the attempt's `template_snapshot`
+(`runtime_mode: "interactive_practice"`, `presentation_mode`), per IPL-a. `timed` only records
+the value; it adds no countdown. Each question snapshot also freezes a `stimulus_set_key`
+where one can be derived: `pyq_stimulus:<pyq_stimulus_id>` for a projected PYQ, or
+`stimulus_group:<metadata.stimulus_group>` for an authored case set. No table is added for
+this (IPL-c), and grouped rendering is IPL-3. Runtime reads resolve an item's leaf topic as
+`coalesce(microtopic_id, topic_id)` through `study_os/topic_leaf.resolve_leaf_topic_id`, per
+IPL-p. Mastery writes still key on the snapshot `topic_id`; moving them is IPL-6. The hub
+emitter for this mode returns nothing yet, so the hub is unchanged. Only the English drills
+page launches it, and it falls back to `topic_pyq` on a 4xx.
+
 ---
 
 ## 3. Quant

@@ -43,6 +43,10 @@ MODE_TOPIC_PYQ = "topic_pyq"
 MODE_TIMED_PRACTICE = "timed_practice"
 MODE_WEEKLY_CURRENT_AFFAIRS = "weekly_current_affairs"
 MODE_CALCULATION_GYM = "calculation_gym"
+# IPL-a: one launch mode for interactive practice. The learner's presentation
+# (learn / practise / timed) is a request field frozen into the attempt, not a
+# separate mode.
+MODE_INTERACTIVE_PRACTICE = "interactive_practice"
 
 # Reserved identifier for the bundle-driven GA current-affairs "subject". GA is NOT a
 # topic-coverage subject — current-affairs is bundle-driven, not topic-driven — so it has
@@ -210,6 +214,14 @@ WIRED_RUNTIME_MODES: dict[str, RuntimeModeAdapter] = {
         mode=MODE_WEEKLY_CURRENT_AFFAIRS,
         label="Weekly current affairs",
     ),
+    # IPL-1: topic practice through the same server-owned assembly as topic_pyq,
+    # with a server-validated presentation_mode frozen into the attempt (IPL-a).
+    # Launchable now (English drills post it); its hub emitter is empty until the
+    # shared practice shell lands, so the hub is unchanged.
+    MODE_INTERACTIVE_PRACTICE: RuntimeModeAdapter(
+        mode=MODE_INTERACTIVE_PRACTICE,
+        label="Interactive practice",
+    ),
 }
 
 
@@ -268,6 +280,12 @@ def _emit_calculation_gym(ctx: InventoryContext) -> list[dict[str, Any]]:
     return WIRED_RUNTIME_MODES[MODE_CALCULATION_GYM].hub_entries()
 
 
+def _emit_interactive_practice(ctx: InventoryContext) -> list[dict[str, Any]]:
+    # IPL-1 wires the launch only. No hub entry until the shared practice shell
+    # (IPL-3) exists; until then the hub is visibly unchanged for every family.
+    return []
+
+
 # Per wired-mode signal resolver. Registering a runtime = adding an entry here + to a
 # policy's ``wired_runtime_modes``; no branch is added to ``subjects.py``.
 _MODE_EMITTERS: dict[str, Callable[[InventoryContext], list[dict[str, Any]]]] = {
@@ -276,6 +294,7 @@ _MODE_EMITTERS: dict[str, Callable[[InventoryContext], list[dict[str, Any]]]] = 
     MODE_TIMED_PRACTICE: _emit_timed_practice,
     MODE_WEEKLY_CURRENT_AFFAIRS: _emit_weekly_current_affairs,
     MODE_CALCULATION_GYM: _emit_calculation_gym,
+    MODE_INTERACTIVE_PRACTICE: _emit_interactive_practice,
 }
 
 
@@ -364,7 +383,7 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
     FAMILY_ENGLISH: _policy(
         family=FAMILY_ENGLISH,
         supported_modes=("objective_practice", "english_writing_session"),
-        wired_runtime_modes=(MODE_ENGLISH_WRITING, MODE_TOPIC_PYQ),
+        wired_runtime_modes=(MODE_ENGLISH_WRITING, MODE_TOPIC_PYQ, MODE_INTERACTIVE_PRACTICE),
         attempt_kind="learning_session",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,
@@ -372,7 +391,7 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
     FAMILY_QUANT: _policy(
         family=FAMILY_QUANT,
         supported_modes=("topic_practice", "timed_practice", "heuristic_drill", "calculation_gym"),
-        wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_CALCULATION_GYM),
+        wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_CALCULATION_GYM, MODE_INTERACTIVE_PRACTICE),
         attempt_kind="mock_attempt",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,
@@ -383,7 +402,7 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
         # v1 wired: topic PYQ (topic_practice) + timed_practice over the objective
         # runtime. reasoning_set (shared text/table stimulus sets) is the deferred
         # slice — it needs a stimulus-grouped selector, tracked as GQR-R10 set-runtime.
-        wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_TIMED_PRACTICE),
+        wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_TIMED_PRACTICE, MODE_INTERACTIVE_PRACTICE),
         attempt_kind="mock_attempt",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,

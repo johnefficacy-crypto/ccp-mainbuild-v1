@@ -7,6 +7,8 @@ choosing a prompt_id or a question set:
     prompt server-side, create a learning session (EWP single-birth path).
   * topic_pyq       -> assemble a verified, actively-projected PYQ practice attempt
     via the existing PYQ practice engine (topic mode).
+  * interactive_practice -> the topic_pyq assembly, with a validated
+    presentation_mode (learn | practise | timed) frozen into the attempt.
   * calculation_gym -> create a deterministic frozen Quant fluency session with
     server-owned limits and seed.
 Exam context is ALWAYS resolved server-side from the caller's target exam — a
@@ -28,10 +30,16 @@ from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.lookup import InactiveExamError
 from app.study_os.calc_gym import create_session as create_calc_gym_session
 from app.study_os.planner import _resolve_target_exam
-from app.study_os.pyq_practice import PracticeInputError, start_pyq_practice
+from app.study_os.pyq_practice import (
+    DEFAULT_PRESENTATION_MODE,
+    PRESENTATION_MODES,
+    PracticeInputError,
+    start_pyq_practice,
+)
 from app.study_os.subject_runtime_policy import (
     MODE_CALCULATION_GYM,
     MODE_ENGLISH_WRITING,
+    MODE_INTERACTIVE_PRACTICE,
     MODE_TIMED_PRACTICE,
     MODE_TOPIC_PYQ,
     MODE_WEEKLY_CURRENT_AFFAIRS,
@@ -66,6 +74,9 @@ class StartSubjectPracticeRequest(BaseModel):
     # Topic modes serve authored rows of the learner's exam tier only; True adds
     # the other tier's rows (REG-CORPUS-04). Ignored by non-topic modes.
     include_other_tier: bool = False
+    # interactive_practice only (IPL-a): learn | practise | timed, default practise.
+    # Validated server-side; ignored by every other mode.
+    presentation_mode: str | None = None
 
 
 @router.post("/{subject_id}/practice/start")
@@ -98,6 +109,15 @@ def start_subject_practice(
     handler = _LAUNCH_HANDLERS.get(body.mode) if is_wired_mode(body.mode) else None
     if handler is None:
         raise HTTPException(status_code=422, detail=f"unknown practice mode: {body.mode}")
+    if (
+        handler is _handle_interactive_practice
+        and body.presentation_mode is not None
+        and body.presentation_mode not in PRESENTATION_MODES
+    ):
+        raise HTTPException(
+            status_code=422,
+            detail=f"unknown presentation_mode: {body.presentation_mode!r}",
+        )
     # Subject-family gate (checkpost #960): a wired mode must also be wired for THIS
     # subject's family — the browser is never trusted to only send modes the hub
     # offered. e.g. timed_practice is Reasoning-only in v1; posting it to a Quant
@@ -117,6 +137,8 @@ def start_subject_practice(
             detail=f"practice mode {body.mode!r} is not available for this subject",
         )
     extra = {"include_other_tier": body.include_other_tier} if handler in _TOPIC_HANDLERS else {}
+    if handler is _handle_interactive_practice:
+        extra["presentation_mode"] = body.presentation_mode or DEFAULT_PRESENTATION_MODE
     return handler(
         supabase, user_id=user_id, subject_id=str(subject_id),
         topic_id=str(body.topic_id) if body.topic_id else None, exam_id=exam_id, **extra,
@@ -153,6 +175,26 @@ def _handle_timed_practice(supabase, *, user_id, subject_id, topic_id, exam_id, 
         seconds_per_question=_TIMED_SECONDS_PER_QUESTION, include_other_tier=include_other_tier,
     )
     return {"kind": "pyq_practice", "route": f"/app/study/mocks/attempts/{attempt_id}"}
+
+
+def _handle_interactive_practice(
+    supabase, *, user_id, subject_id, topic_id, exam_id, include_other_tier=False,
+    presentation_mode=DEFAULT_PRESENTATION_MODE,
+) -> dict:
+    # IPL-1: the topic_pyq assembly and scope gate, unchanged; the attempt also
+    # freezes the runtime marker, the presentation mode and per-question
+    # stimulus_set_key. Grading, submit, timer and review are untouched — timed
+    # only records the value here.
+    attempt_id = _launch_topic_pyq(
+        supabase, user_id=user_id, subject_id=subject_id, topic_id=topic_id, exam_id=exam_id,
+        include_other_tier=include_other_tier, presentation_mode=presentation_mode,
+    )
+    return {
+        "kind": "pyq_practice",
+        "route": f"/app/study/mocks/attempts/{attempt_id}",
+        "attempt_id": attempt_id,
+        "presentation_mode": presentation_mode,
+    }
 
 
 def _handle_weekly_current_affairs(supabase, *, user_id, subject_id, topic_id, exam_id) -> dict:
@@ -221,9 +263,10 @@ _LAUNCH_HANDLERS = {
     MODE_TIMED_PRACTICE: _handle_timed_practice,
     MODE_WEEKLY_CURRENT_AFFAIRS: _handle_weekly_current_affairs,
     MODE_CALCULATION_GYM: _handle_calculation_gym,
+    MODE_INTERACTIVE_PRACTICE: _handle_interactive_practice,
 }
 # Handlers that launch topic practice and so take ``include_other_tier``.
-_TOPIC_HANDLERS = (_handle_topic_pyq, _handle_timed_practice)
+_TOPIC_HANDLERS = (_handle_topic_pyq, _handle_timed_practice, _handle_interactive_practice)
 
 
 def _launch_english(supabase, *, user_id, subject_id, topic_id, exam_id):
@@ -240,7 +283,7 @@ def _launch_english(supabase, *, user_id, subject_id, topic_id, exam_id):
 
 
 def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, seconds_per_question=None,
-                      include_other_tier=False):
+                      include_other_tier=False, presentation_mode=None):
     if not topic_id:
         raise HTTPException(status_code=422, detail="topic_id is required for topic practice")
     if not exam_id:
@@ -259,6 +302,7 @@ def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, secon
             exam_id=exam_id, limit=_PRACTICE_LIMIT,
             seconds_per_question=seconds_per_question,
             include_other_tier=include_other_tier,
+            **({"presentation_mode": presentation_mode} if presentation_mode is not None else {}),
         )
     except PracticeInputError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
