@@ -217,9 +217,13 @@ def to_import_row(
             "content_text": case_text,
         }]
     expl = q["explanation"]
+    tita = is_tita(q)
+    options = [] if tita else q["options"]
     row = {
         "question_text": stem,
-        "correct_option": str(next(i for i, o in enumerate(q["options"]) if o["is_correct"]) + 1),
+        **({} if tita else {
+            "correct_option": str(next(i for i, o in enumerate(options) if o["is_correct"]) + 1),
+        }),
         "difficulty": q["difficulty"],
         "rubric_level": q["rubric_level"],
         "stimulus_group": q.get("stimulus_group"),
@@ -230,7 +234,7 @@ def to_import_row(
             "formula_used": [expl["formula_used"]] if expl.get("formula_used") else [],
             "common_traps": [expl["trap"]],
             "option_rationales": {
-                str(i): o["error"] for i, o in enumerate(q["options"]) if o.get("error")
+                str(i): o["error"] for i, o in enumerate(options) if o.get("error")
             },
         },
         "metadata": {
@@ -246,9 +250,19 @@ def to_import_row(
         "topic_id": topic_id,
         "external_id": q["id"],
     }
-    for i, o in enumerate(q["options"]):
+    if tita:
+        # IMP-NUM-1: a type-in row carries its key, not options.
+        row["question_type"] = "integer"
+        row["numeric_answer"] = dict(q["numeric_answer"])
+        return row
+    for i, o in enumerate(options):
         row[f"option_{i + 1}"] = o["text"]
     return row
+
+
+def is_tita(q: dict) -> bool:
+    """A type-in (TITA) corpus row: ``question_kind`` ``tita`` with a numeric key."""
+    return (q.get("question_kind") or q.get("kind")) == "tita" and q.get("numeric_answer") is not None
 
 
 # ── build ──────────────────────────────────────────────────────────────────────

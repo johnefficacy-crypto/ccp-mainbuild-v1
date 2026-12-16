@@ -65,6 +65,7 @@ import hashlib
 import io
 import json
 import logging
+import math
 from datetime import datetime, timezone
 from typing import Any
 
@@ -129,18 +130,30 @@ def _parse_row(row: dict, row_num: int) -> tuple[dict | None, list[str]]:
         if val:
             options_raw.append(val)
 
-    if len(options_raw) < 2:
-        errors.append(f"at least 2 options required; found {len(options_raw)}")
+    question_type = _parse_question_type(row, errors)
+    numeric_answer: dict | None = None
+    correct_idx = 0
+    if question_type == "integer":
+        # IMP-NUM-1: a type-in row carries its key in numeric_answer and has
+        # no options and no correct_option.
+        if options_raw:
+            errors.append(f"integer question must have no options; found {len(options_raw)}")
+        if str(row.get("correct_option") or "").strip():
+            errors.append("integer question must not carry correct_option")
+        numeric_answer = _parse_numeric_answer(row.get("numeric_answer"), errors)
+    else:
+        if len(options_raw) < 2:
+            errors.append(f"at least 2 options required; found {len(options_raw)}")
 
-    correct_raw = str(row.get("correct_option") or "").strip()
-    try:
-        correct_idx = int(correct_raw) - 1  # 1-based → 0-based
-        if not (0 <= correct_idx < len(options_raw)):
-            errors.append(f"correct_option {correct_raw!r} out of range")
+        correct_raw = str(row.get("correct_option") or "").strip()
+        try:
+            correct_idx = int(correct_raw) - 1  # 1-based → 0-based
+            if not (0 <= correct_idx < len(options_raw)):
+                errors.append(f"correct_option {correct_raw!r} out of range")
+                correct_idx = 0
+        except ValueError:
+            errors.append(f"correct_option must be a number; got {correct_raw!r}")
             correct_idx = 0
-    except ValueError:
-        errors.append(f"correct_option must be a number; got {correct_raw!r}")
-        correct_idx = 0
 
     difficulty = (row.get("difficulty") or "medium").lower().strip()
     if difficulty not in ("easy", "medium", "hard"):
@@ -170,13 +183,21 @@ def _parse_row(row: dict, row_num: int) -> tuple[dict | None, list[str]]:
     correct_opt_text = options_raw[correct_idx] if options_raw else ""
 
     # Pre-compute fingerprint (without DB ids, so use text representation)
-    sorted_opts = sorted(options_raw)
-    sorted_correct_idx = sorted_opts.index(options_raw[correct_idx]) if options_raw else 0
-    fp_raw = (
-        " ".join(q_text.lower().split())
-        + "|" + "|".join(sorted_opts)
-        + "|" + str(sorted_correct_idx)
-    )
+    if numeric_answer is not None:
+        # IMP-NUM-1: the canonical numeric key stands where an MCQ row has its
+        # options + correct index. MCQ fingerprints are unchanged.
+        fp_raw = (
+            " ".join(q_text.lower().split())
+            + "|numeric:" + _canonical_number(numeric_answer["value"])
+        )
+    else:
+        sorted_opts = sorted(options_raw)
+        sorted_correct_idx = sorted_opts.index(options_raw[correct_idx]) if options_raw else 0
+        fp_raw = (
+            " ".join(q_text.lower().split())
+            + "|" + "|".join(sorted_opts)
+            + "|" + str(sorted_correct_idx)
+        )
     # A case-set row's identity includes its stimulus (REG-CORPUS-04); rows
     # without stimuli keep their existing fingerprint.
     fp_raw += authored.stimulus_fingerprint_suffix(authored_fields.get("stimuli"))
@@ -185,7 +206,7 @@ def _parse_row(row: dict, row_num: int) -> tuple[dict | None, list[str]]:
     return {
         "question_text": q_text,
         "difficulty": difficulty,
-        "question_type": "mcq",
+        "question_type": question_type,
         "is_conceptual": _parse_bool(row, "is_conceptual"),
         "is_factual": _parse_bool(row, "is_factual"),
         "is_current": _parse_bool(row, "is_current"),
@@ -204,8 +225,76 @@ def _parse_row(row: dict, row_num: int) -> tuple[dict | None, list[str]]:
         "correct_option_text": correct_opt_text,
         "fingerprint": fingerprint,
         "_row_num": row_num,
+        **({"numeric_answer": numeric_answer} if numeric_answer is not None else {}),
         **authored_fields,
     }, []
+
+
+#: question_type values the authored import accepts (IMP-NUM-1). A blank cell
+#: means MCQ, as before; anything else is a row error.
+_IMPORT_QUESTION_TYPES = ("mcq", "integer")
+
+
+def _parse_question_type(row: dict, errors: list[str]) -> str:
+    raw = row.get("question_type")
+    qtype = "mcq" if raw in (None, "") else str(raw).strip().lower()
+    if qtype not in _IMPORT_QUESTION_TYPES:
+        errors.append(f"question_type must be mcq|integer; got {raw!r}")
+        return "mcq"
+    return qtype
+
+
+def _finite_number(value: Any, name: str) -> float:
+    """A finite float from a JSON number or a numeric CSV cell; raises ValueError."""
+    if isinstance(value, bool) or value is None:
+        raise ValueError(f"{name} must be a finite number; got {value!r}")
+    if isinstance(value, str):
+        value = value.strip()
+        if not value:
+            raise ValueError(f"{name} must be a finite number; got ''")
+    try:
+        num = float(value)
+    except (TypeError, ValueError):
+        raise ValueError(f"{name} must be a finite number; got {value!r}") from None
+    if not math.isfinite(num):
+        raise ValueError(f"{name} must be a finite number; got {value!r}")
+    return num
+
+
+def _parse_numeric_answer(value: Any, errors: list[str]) -> dict | None:
+    """``{"value", "tolerance"}`` (migration 250 shape) from an object, a bare
+    number, or a CSV cell holding either. Tolerance is absolute, default 0."""
+    if isinstance(value, str) and value.strip().startswith("{"):
+        try:
+            value = json.loads(value)
+        except ValueError:
+            errors.append("numeric_answer is not valid JSON")
+            return None
+    if value in (None, ""):
+        errors.append("integer question requires numeric_answer")
+        return None
+    try:
+        if isinstance(value, dict):
+            if "value" not in value:
+                raise ValueError("numeric_answer.value is required")
+            num = _finite_number(value.get("value"), "numeric_answer.value")
+            tol_raw = value.get("tolerance")
+            tol = 0.0 if tol_raw in (None, "") else _finite_number(tol_raw, "numeric_answer.tolerance")
+        else:
+            num = _finite_number(value, "numeric_answer")
+            tol = 0.0
+    except ValueError as exc:
+        errors.append(str(exc))
+        return None
+    if tol < 0:
+        errors.append(f"numeric_answer.tolerance must be >= 0; got {tol!r}")
+        return None
+    return {"value": num + 0.0, "tolerance": tol + 0.0}  # + 0.0 folds -0.0 to 0.0
+
+
+def _canonical_number(num: float) -> str:
+    """One spelling per value: 2, 2.0 and "2" all fingerprint as ``2.0``."""
+    return repr(float(num) + 0.0)
 
 
 def _json_list(value: Any) -> Any:
@@ -568,6 +657,8 @@ def commit_import(supabase: Any, actor: dict, import_token: str) -> dict:
                 q_row["metadata"] = p["metadata"]
             if p.get("common_trap"):
                 q_row["common_trap"] = p["common_trap"]
+            if p.get("numeric_answer") is not None:
+                q_row["numeric_answer"] = p["numeric_answer"]
             result = supabase.table("mock_question_bank").insert(q_row).execute()
             rows = result.data or []
             if not rows:
@@ -575,31 +666,33 @@ def commit_import(supabase: Any, actor: dict, import_token: str) -> dict:
                 continue
             question_id = rows[0]["id"]
 
-            # Insert options
-            opt_rows = [
-                {
-                    "question_id": question_id,
-                    "option_text": o["option_text"],
-                    "option_index": o["option_index"],
-                    "is_correct": o["is_correct"],
-                }
-                for o in p["options"]
-            ]
-            supabase.table("mock_question_options").insert(opt_rows).execute()
+            opts: list[dict] = []
+            if p["options"]:  # an integer row has none (IMP-NUM-1)
+                # Insert options
+                opt_rows = [
+                    {
+                        "question_id": question_id,
+                        "option_text": o["option_text"],
+                        "option_index": o["option_index"],
+                        "is_correct": o["is_correct"],
+                    }
+                    for o in p["options"]
+                ]
+                supabase.table("mock_question_options").insert(opt_rows).execute()
 
-            # Set correct_option_id
-            opts = (
-                supabase.table("mock_question_options")
-                .select("id, option_index, is_correct")
-                .eq("question_id", question_id)
-                .execute()
-                .data
-            ) or []
-            correct_opt = next((o for o in opts if o.get("is_correct")), None)
-            if correct_opt:
-                supabase.table("mock_question_bank").update({
-                    "correct_option_id": correct_opt["id"]
-                }).eq("id", question_id).execute()
+                # Set correct_option_id
+                opts = (
+                    supabase.table("mock_question_options")
+                    .select("id, option_index, is_correct")
+                    .eq("question_id", question_id)
+                    .execute()
+                    .data
+                ) or []
+                correct_opt = next((o for o in opts if o.get("is_correct")), None)
+                if correct_opt:
+                    supabase.table("mock_question_bank").update({
+                        "correct_option_id": correct_opt["id"]
+                    }).eq("id", question_id).execute()
 
             # Source row with external_id encoded for idempotency
             source_row = {
