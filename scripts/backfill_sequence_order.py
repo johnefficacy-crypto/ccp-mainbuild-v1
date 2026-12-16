@@ -49,7 +49,10 @@ Derivation never guesses. A row is flagged (and cannot be applied) when: no
 option or more than one option is marked correct; any option is not a
 permutation of one shared label set; two options name the same order; a label
 is missing from the stem or appears more than once as a marker; fewer than two
-segments are found; or a segment swallows a fixed sentence marker (S1/S6).
+segments are found; a segment holds no letter or digit beyond a bare "and" / "or"
+(",", ", and"); or a
+segment swallows a fixed sentence marker (S1/S6, or a numbered "6.)" / "(6)" /
+"6)" / "6. " sentence when the labels are letters).
 
 Usage:
     export CCP_API_BASE=https://<host> CCP_ADMIN_JWT=<admin jwt>
@@ -153,6 +156,18 @@ def _marker_pattern(label: str) -> re.Pattern:
 
 
 _FIXED_SENTENCE = re.compile(r"(?:^|\s)(?:\(?\s*S\s*[0-9]\s*\)?\s*[.:)\-–])", re.I)
+# A numbered fixed sentence ("6.) If all these…", "(6) …", "6) …", "6. …") swallowed
+# into a LETTERED segment ("Rearrange A, B, C and D … together with statements 1
+# and 6"). One digit 1-9 at a word start, then ".)", ")" or "." and a space; so
+# "142 million", "in 2019.", "1.5%" and "20th-century" do not match. Only checked
+# when every label is a letter: with digit labels these are the labels themselves.
+_NUMBERED_SENTENCE = re.compile(r"(?<!\S)(?:\([1-9]\)|[1-9](?:\.\)|\)|\.))(?=\s)")
+# A segment with no letter or digit (",") is empty: the labels were printed in
+# the instruction ("designated as (A), (B), (C), (D), and (E)") with no part
+# text. The connective left before the last label (", and" / ", or") is not part
+# text either, so it is dropped before the check.
+_HAS_WORD_CHAR = re.compile(r"[^\W_]")
+_CONNECTIVE = re.compile(r"\b(?:and|or)\b", re.I)
 # A question line printed AFTER the last sentence would otherwise be swallowed
 # into it ("…D. Sentence.\nWhich is the correct sequence?").
 _TRAILING_INSTRUCTION = re.compile(
@@ -175,14 +190,15 @@ def split_segments(stem: str, labels: list[str]) -> tuple[str, list[dict], str, 
     if flags:
         return "", [], "", flags
     hits.sort()
+    lettered = all(label.isalpha() for label in labels)
     lead = stem[: hits[0][0]].strip()
     segments = []
     for i, (_, end, label) in enumerate(hits):
         stop = hits[i + 1][0] if i + 1 < len(hits) else len(stem)
         text = stem[end:stop].strip()
-        if not text:
+        if not _HAS_WORD_CHAR.search(_CONNECTIVE.sub("", text)):
             flags.append(f"empty_segment:{label}")
-        if _FIXED_SENTENCE.search(text):
+        if _FIXED_SENTENCE.search(text) or (lettered and _NUMBERED_SENTENCE.search(text)):
             flags.append(f"fixed_sentence_in_segment:{label}")
         if i == len(hits) - 1 and _TRAILING_INSTRUCTION.search(text):
             flags.append(f"instruction_in_last_segment:{label}")
