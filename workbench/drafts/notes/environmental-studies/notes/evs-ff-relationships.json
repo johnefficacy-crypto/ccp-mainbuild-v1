@@ -1,0 +1,243 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-ff-relationships",
+  "title": "Family and Friends: relationships",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Family and Friends",
+    "topic_id": "c47228c6-72d2-4d36-b10f-51955ecf01dc",
+    "microtopic_id": "af1ab2be-361f-40ac-afb6-917519f66792",
+    "microtopic_name": "Relationships"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "CBSE, CTET information bulletin: Paper I syllabus, Environmental Studies content themes"
+  ],
+  "one_line": "Families differ in size and form and change through birth, marriage, migration and death; children learn to respect every family and every person's way of communicating.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "nuclear",
+      "prompt": "What is a nuclear family?",
+      "answer": "Parents and their unmarried children living together.",
+      "section_key": "types"
+    },
+    {
+      "key": "joint",
+      "prompt": "What is a joint family?",
+      "answer": "Two or more generations, such as grandparents, parents, uncles, aunts and cousins, sharing one home and kitchen.",
+      "section_key": "types"
+    },
+    {
+      "key": "change",
+      "prompt": "Name three events that change a family.",
+      "answer": "Birth of a baby, a marriage, death, or a member moving away for work or study (transfer).",
+      "section_key": "types"
+    },
+    {
+      "key": "inherit",
+      "prompt": "Give two traits a child can inherit from parents.",
+      "answer": "Curly or straight hair and attached or free earlobes; tongue rolling is the classroom example.",
+      "section_key": "traits"
+    },
+    {
+      "key": "braille",
+      "prompt": "How many raised dots make one Braille cell?",
+      "answer": "Six, in two columns of three. Louis Braille devised the system in 1824.",
+      "section_key": "communicate"
+    },
+    {
+      "key": "senior",
+      "prompt": "Who is a senior citizen under the 2007 Act?",
+      "answer": "A person aged 60 or above, under the Maintenance and Welfare of Parents and Senior Citizens Act, 2007.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where relationships sit in the theme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Relationships** is the core of **Family and Friends**: the family, the extended family, neighbours and friends. NCERT avoids presenting one 'normal' family; chapters such as Class III 'Families can be Different' and Class IV 'Changing Families' show many forms and treat each with respect. CTET rewards a teacher who draws on every child's family without judgement."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Children draw their own family tree; no child is asked to explain an absent parent (see the EVS pedagogy note 'Problems')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Kinds of families and how they change",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Nuclear family",
+              "Parents and unmarried children"
+            ],
+            [
+              "Joint family",
+              "Several generations sharing a home and kitchen"
+            ],
+            [
+              "Extended family",
+              "Relatives who live apart but stay closely linked"
+            ],
+            [
+              "Single-parent family",
+              "One parent raising the children"
+            ],
+            [
+              "Family with adopted children",
+              "Children who join by adoption"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Change",
+              "text": "A family grows with births and marriages and shrinks with deaths or when members move away for work, study or transfer."
+            },
+            {
+              "label": "Elders",
+              "text": "Grandparents pass on stories, skills and care. The **Maintenance and Welfare of Parents and Senior Citizens Act, 2007** makes children responsible for parents' maintenance; a senior citizen is **60 or above**."
+            },
+            {
+              "label": "In class",
+              "text": "Children interview a grandparent about how the home has changed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "traits",
+      "title": "What we inherit and what we learn",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inherited",
+              "text": "Features passed from parents: hair type, skin colour, eye colour, dimples, earlobe type, tongue rolling."
+            },
+            {
+              "label": "Learnt",
+              "text": "Skills and habits picked up by practice: language, cycling, cooking, a song."
+            },
+            {
+              "label": "Class V link",
+              "text": "'Like Father, Like Daughter' compares family photos and asks which features run in the family."
+            },
+            {
+              "label": "In class",
+              "text": "Children survey tongue rolling across the class and grandparents; no one is mocked for any feature."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inherited trait",
+            "definition": "A feature passed from parents to children, such as hair type or earlobe shape."
+          },
+          "b": {
+            "term": "Acquired skill",
+            "definition": "Something learnt by practice, such as speaking a language or riding a cycle."
+          },
+          "difference": "Born with versus learnt by practice.",
+          "test": "Ask whether the child could have it without being taught.",
+          "common_error": "Calling a family's language an inherited trait."
+        }
+      ]
+    },
+    {
+      "key": "communicate",
+      "title": "Feelings and ways of communicating",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Without words",
+              "text": "Class III 'Saying without Speaking' covers gestures, expressions, mime and the mudras of dance."
+            },
+            {
+              "label": "Sign language",
+              "text": "Deaf people use sign languages with their own grammar; India has **Indian Sign Language**."
+            },
+            {
+              "label": "Braille",
+              "text": "Raised dots read by touch: **six dots** in a 2 × 3 cell, devised by **Louis Braille** (France) in **1824**."
+            },
+            {
+              "label": "Sharing feelings",
+              "text": "Class III 'Sharing our Feelings' asks how a child who cannot see or walk feels when left out."
+            },
+            {
+              "label": "In class",
+              "text": "Children try to convey a message without speaking, then discuss how it felt (see 'Discussion')."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Riya's family: grandmother, parents, Riya and her brother live together. Her uncle's family lives in another city. Her elder brother moves to Pune for college. Classify the family before and after.",
+          "steps": [
+            "Before: three generations sharing a home: a joint family.",
+            "The uncle's family is extended family living apart.",
+            "After the move: the brother is still family; the household has become smaller."
+          ],
+          "answer": "A joint household that changes in size when a member moves away for study."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scenario: a child says his family has only his mother; the right option accepts every family form and avoids pity or prying."
+            },
+            {
+              "angle": "Nuclear versus joint family definitions; distractors mix 'extended' and 'joint'."
+            },
+            {
+              "angle": "Inherited versus learnt: language and cycling are learnt, earlobe type is inherited."
+            },
+            {
+              "angle": "Braille: six dots, Louis Braille, 1824; distractors give eight dots or Helen Keller as inventor."
+            },
+            {
+              "angle": "Teacher's aim: valuing diversity of families, not ranking them; the 'ideal family' option is the trap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

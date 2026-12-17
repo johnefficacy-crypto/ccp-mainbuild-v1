@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-water",
+  "title": "Water: sources, properties, harvesting and health",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Water",
+    "topic_id": "fd92c55a-4135-4ebf-8d06-1b7060820099"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "Ministry of Jal Shakti, Jal Jeevan Mission operational guidelines (2019)"
+  ],
+  "one_line": "Water comes from rain through rivers, ponds and groundwater; traditional systems such as kuin, tanka and stepwells store it, and unsafe water spreads disease.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cycle",
+      "prompt": "Name the three main steps of the water cycle.",
+      "answer": "Evaporation, condensation (clouds) and precipitation (rain, snow), with water returning to seas and groundwater.",
+      "section_key": "sources"
+    },
+    {
+      "key": "tanka",
+      "prompt": "What is a tanka?",
+      "answer": "An underground tank in Rajasthan that stores rainwater collected from a roof or courtyard.",
+      "section_key": "harvest"
+    },
+    {
+      "key": "stepwell",
+      "prompt": "What is a baoli or stepwell?",
+      "answer": "A well reached by flights of steps down to the water; common in Rajasthan, Gujarat and Delhi.",
+      "section_key": "harvest"
+    },
+    {
+      "key": "rajendra",
+      "prompt": "Who is called the 'Waterman of India'?",
+      "answer": "Rajendra Singh of Tarun Bharat Sangh, who revived johads in Alwar, Rajasthan; Stockholm Water Prize 2015.",
+      "section_key": "harvest"
+    },
+    {
+      "key": "ors",
+      "prompt": "How is ORS made at home?",
+      "answer": "Six level teaspoons of sugar and half a level teaspoon of salt in one litre of clean drinking water.",
+      "section_key": "health"
+    },
+    {
+      "key": "anopheles",
+      "prompt": "Which mosquito spreads malaria, and where does it breed?",
+      "answer": "The female Anopheles mosquito; it breeds in stagnant water.",
+      "section_key": "health"
+    },
+    {
+      "key": "float",
+      "prompt": "Why does an iron nail sink but an iron ship float?",
+      "answer": "The ship's shape pushes aside a large volume of water, enough to hold it up; the solid nail cannot.",
+      "section_key": "properties"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the theme covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Water** runs through all three NCERT EVS books: *Water O' Water!* and *Drop by Drop* (Class III), *Too Much Water, Too Little Water* and *A River's Tale* (Class IV), and *Every Drop Counts*, *Experiments with Water* and *A Treat for Mosquitoes* (Class V). The aim is to connect water with daily life: where it comes from, who fetches it, how it is saved, and how dirty water makes people ill."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Related note",
+              "text": "The UPSC Prelims note 'Water pollution and its control' covers BOD, sewage treatment and river programmes; this note stays at the household and classroom level."
+            },
+            {
+              "label": "In class",
+              "text": "Children record every use of water at home in a day and estimate the amount in buckets (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Sources and the water cycle",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sources",
+              "text": "Rain is the main source; it fills rivers, lakes, ponds and tanks and seeps underground to feed wells and handpumps."
+            },
+            {
+              "label": "Water cycle",
+              "text": "Sun heats water: **evaporation**; vapour cools into clouds: **condensation**; clouds give rain or snow: **precipitation**."
+            },
+            {
+              "label": "States",
+              "text": "Ice (solid), water (liquid), steam or vapour (gas)."
+            },
+            {
+              "label": "Uneven supply",
+              "text": "Class IV 'Too Much Water, Too Little Water' sets floods beside droughts and long walks to fetch water."
+            },
+            {
+              "label": "In class",
+              "text": "Breathe on a cold glass or mirror to show condensation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "properties",
+      "title": "Experiments with water",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Float or sink",
+              "text": "Wood, leaves and plastic float; stones and nails sink. Shape matters: a ball of foil sinks, the same foil as a boat floats."
+            },
+            {
+              "label": "Dissolve",
+              "text": "Salt and sugar dissolve; sand, chalk and oil do not. Oil floats on water."
+            },
+            {
+              "label": "Salty water",
+              "text": "An egg sinks in plain water but floats in very salty water; people float easily in the **Dead Sea**."
+            },
+            {
+              "label": "Evaporation",
+              "text": "Wet clothes dry faster in sun and wind; salt is made by evaporating seawater in salt pans."
+            },
+            {
+              "label": "In class",
+              "text": "Children predict, test and record before explaining (see 'Experimentation/Practical Work')."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Soluble",
+            "definition": "Mixes completely in water and cannot be seen, such as salt or sugar."
+          },
+          "b": {
+            "term": "Insoluble",
+            "definition": "Does not mix; settles, floats or stays visible, such as sand, chalk or oil."
+          },
+          "difference": "Disappears in water versus stays separate.",
+          "test": "Stir and let stand: does anything settle or float?",
+          "common_error": "Calling oil soluble because it spreads on the water surface."
+        }
+      ]
+    },
+    {
+      "key": "harvest",
+      "title": "Saving and harvesting water",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Where",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Kuin",
+              "Rajasthan",
+              "Deep narrow pit that collects water seeping underground"
+            ],
+            [
+              "Tanka",
+              "Rajasthan",
+              "Underground tank for roof or courtyard rainwater"
+            ],
+            [
+              "Johad",
+              "Rajasthan, Haryana",
+              "Earthen check dam holding rainwater to recharge groundwater"
+            ],
+            [
+              "Baoli, stepwell",
+              "Rajasthan, Gujarat, Delhi",
+              "Well with steps down to the water"
+            ],
+            [
+              "Bamboo drip",
+              "Meghalaya",
+              "Bamboo pipes carry stream water to plants"
+            ],
+            [
+              "Kuhl",
+              "Himachal Pradesh",
+              "Channels bringing glacier water to fields"
+            ],
+            [
+              "Zing",
+              "Ladakh",
+              "Tanks collecting melted glacier water"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Every Drop Counts",
+              "text": "Class V tells of **Ghadsisar** lake built by a king in Jaisalmer and of people's care for water in the desert."
+            },
+            {
+              "label": "Rajendra Singh",
+              "text": "Revived johads in **Alwar** through **Tarun Bharat Sangh**; **Stockholm Water Prize, 2015**."
+            },
+            {
+              "label": "Jal Jeevan Mission",
+              "text": "Launched **15 August 2019** to give every rural household a functional tap connection."
+            },
+            {
+              "label": "In class",
+              "text": "Survey the school's taps and leaks; children suggest and try one saving measure."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jjm-norm",
+              "claim": "Jal Jeevan Mission service norm and deadline",
+              "value": "At least 55 litres per person per day of potable water; mission extended to 2028 in the Union Budget 2025–26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "title": "Water and health",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Water-borne diseases",
+              "text": "Cholera, typhoid, diarrhoea and jaundice (hepatitis A) spread through dirty water."
+            },
+            {
+              "label": "Making water safe",
+              "text": "Boiling, filtering through cloth or a filter, chlorine tablets, and alum to settle mud."
+            },
+            {
+              "label": "Mosquitoes",
+              "text": "Breed in stagnant water. **Malaria**: female *Anopheles*; **dengue**: *Aedes*. **Ronald Ross** proved the malaria–mosquito link in **1897** (Nobel Prize, 1902)."
+            },
+            {
+              "label": "ORS",
+              "text": "For diarrhoea: **6 level teaspoons sugar + ½ level teaspoon salt in 1 litre** of clean water."
+            },
+            {
+              "label": "In class",
+              "text": "Children check the school surroundings for standing water in coolers, tyres and pots."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A school has a 10 m × 5 m flat roof. A year's rain is 600 mm. About how much water can be harvested, ignoring losses?",
+          "steps": [
+            "Roof area = 10 × 5 = 50 square metres.",
+            "Rain depth = 600 mm = 0.6 m.",
+            "Volume = 50 × 0.6 = 30 cubic metres.",
+            "1 cubic metre = 1,000 litres."
+          ],
+          "answer": "About 30,000 litres a year."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Harvesting system to State: kuin and tanka–Rajasthan, zing–Ladakh, bamboo drip–Meghalaya; distractor swaps kuhl and johad."
+            },
+            {
+              "angle": "Float and sink reasoning: shape and salt matter; distractor says heavy things always sink."
+            },
+            {
+              "angle": "Disease–vector matching: malaria–Anopheles, dengue–Aedes; distractor gives housefly."
+            },
+            {
+              "angle": "Scenario: a class discusses who fetches water at home; the right option links it to gender and time lost, not to blame."
+            },
+            {
+              "angle": "Teaching water: predict–test–record experiments beat demonstrations by the teacher alone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

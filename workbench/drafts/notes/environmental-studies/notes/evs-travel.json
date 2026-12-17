@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-travel",
+  "title": "Travel: transport, communication, maps and journeys",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Travel",
+    "topic_id": "b23ed10c-3a57-4b6a-9a6a-fa94e02f343a"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "India Post, PIN code system (introduced 15 August 1972)"
+  ],
+  "one_line": "People travel by land, water and air, send messages by post and phone, and find their way with directions and maps; EVS also follows journeys to mountain peaks and space.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pin",
+      "prompt": "How many digits does a PIN code have, and what does the first show?",
+      "answer": "Six digits; the first shows the postal region (1–8 for regions, 9 for the Army Postal Service).",
+      "section_key": "communicate"
+    },
+    {
+      "key": "train",
+      "prompt": "When and between which places did India's first passenger train run?",
+      "answer": "16 April 1853, from Bori Bunder (Bombay) to Thane, about 34 km.",
+      "section_key": "transport"
+    },
+    {
+      "key": "bachendri",
+      "prompt": "Who was the first Indian woman to climb Mount Everest?",
+      "answer": "Bachendri Pal, on 23 May 1984.",
+      "section_key": "journeys"
+    },
+    {
+      "key": "rakesh",
+      "prompt": "Who was the first Indian in space?",
+      "answer": "Rakesh Sharma, aboard Soyuz T-11 in April 1984.",
+      "section_key": "journeys"
+    },
+    {
+      "key": "kalpana",
+      "prompt": "Who was the first woman of Indian origin in space?",
+      "answer": "Kalpana Chawla, on the US space shuttle Columbia in 1997; she died when Columbia broke up on 1 February 2003.",
+      "section_key": "journeys"
+    },
+    {
+      "key": "compass",
+      "prompt": "Which way does a magnetic compass needle point?",
+      "answer": "North–south; its marked end points north.",
+      "section_key": "maps"
+    },
+    {
+      "key": "cng",
+      "prompt": "Why did Delhi's buses switch to CNG?",
+      "answer": "A 1998 Supreme Court order, to cut air pollution from diesel buses.",
+      "section_key": "transport"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the theme covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Travel** covers how people and goods move, how messages travel, and how we find our way. NCERT chapters include *From Here to There*, *Here Comes a Letter* and *Left-Right* (Class III), *Going to School* and *Omana's Journey* (Class IV), and *Up You Go!*, *Sunita in Space* and *On the Move Again* (Class V). The lens is the child's own journey: to school, to a relative's home, and beyond."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Related notes",
+              "text": "The UPSC Prelims note 'Transport and communication' and the general-knowledge note 'Transport corridors and ports' hold national networks; this note keeps to the child's journeys."
+            },
+            {
+              "label": "In class",
+              "text": "Children map their route to school and the transport they use (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transport",
+      "title": "Means of transport",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Land",
+              "Walking, bicycle, bullock and camel carts, bus, train, metro, jugaad"
+            ],
+            [
+              "Water",
+              "Boat, ferry, shikara, ship, vallam (Kerala)"
+            ],
+            [
+              "Air",
+              "Aeroplane, helicopter"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Going to School",
+              "text": "Class IV shows children crossing rivers by **trolley** on a rope, walking over **bamboo bridges** in Assam, riding camel and bullock carts, rowing boats in Kerala and walking through snow."
+            },
+            {
+              "label": "Railways",
+              "text": "First passenger train **16 April 1853**, Bori Bunder to Thane. The **Delhi Metro** opened on **24 December 2002**."
+            },
+            {
+              "label": "Fuels",
+              "text": "Petrol and diesel come from petroleum, which will run out; Class V 'What if it Finishes...?' asks children to plan for that. Delhi's buses moved to **CNG** after a **1998 Supreme Court** order."
+            },
+            {
+              "label": "Road safety",
+              "text": "Red stop, amber wait, green go; zebra crossings; helmets and seat belts."
+            },
+            {
+              "label": "In class",
+              "text": "A class survey of how each child travels, shown as a pictograph."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "communicate",
+      "title": "Messages and communication",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Post",
+              "text": "Postcard, inland letter, envelope; letters are sorted by **PIN code** (six digits, introduced **15 August 1972**). First digit: region; first three: sorting district; last three: delivery post office."
+            },
+            {
+              "label": "Older ways",
+              "text": "Messengers, pigeons, drums; the **telegram** service ended on **15 July 2013**."
+            },
+            {
+              "label": "Today",
+              "text": "Telephone, mobile, email, video calls."
+            },
+            {
+              "label": "In class",
+              "text": "Children write and post a postcard to a classmate and track its journey (see 'Teaching material/Aids')."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "First digit",
+            "Region"
+          ],
+          "rows": [
+            [
+              "1",
+              "Delhi, Haryana, Punjab, Himachal, J&K, Ladakh"
+            ],
+            [
+              "2",
+              "Uttar Pradesh, Uttarakhand"
+            ],
+            [
+              "3",
+              "Rajasthan, Gujarat"
+            ],
+            [
+              "4",
+              "Maharashtra, Goa, Madhya Pradesh, Chhattisgarh"
+            ],
+            [
+              "5",
+              "Andhra Pradesh, Telangana, Karnataka"
+            ],
+            [
+              "6",
+              "Tamil Nadu, Kerala"
+            ],
+            [
+              "7",
+              "West Bengal, Odisha, North-East"
+            ],
+            [
+              "8",
+              "Bihar, Jharkhand"
+            ],
+            [
+              "9",
+              "Army Postal Service"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "maps",
+      "title": "Directions and maps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directions",
+              "text": "Sun rises in the **east**, sets in the **west**. Facing the rising Sun, north is on the left."
+            },
+            {
+              "label": "Map",
+              "text": "A flat drawing of a place from above, with **symbols**, a **key** and a **scale**; north is usually at the top."
+            },
+            {
+              "label": "Left-Right",
+              "text": "Class III builds directions from 'left of', 'right of' and landmarks before compass directions."
+            },
+            {
+              "label": "In class",
+              "text": "Children draw a classroom map from above, then a school map with a key."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Map",
+            "definition": "A flat drawing of all or part of the Earth, with a scale and symbols."
+          },
+          "b": {
+            "term": "Globe",
+            "definition": "A round model of the whole Earth, true in shape and direction."
+          },
+          "difference": "Flat and partial versus round and whole.",
+          "test": "Can it show only your village? Then it is a map.",
+          "common_error": "Thinking a globe can show local streets."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Ravi faces the rising Sun. The school is on his right; the market is behind him. In which directions are the school and the market?",
+          "steps": [
+            "Facing the rising Sun means facing east.",
+            "Right of east is south: the school is to the south.",
+            "Behind him is west: the market is to the west."
+          ],
+          "answer": "School to the south; market to the west."
+        }
+      ]
+    },
+    {
+      "key": "journeys",
+      "title": "Journeys up mountains and into space",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Everest",
+              "text": "**Tenzing Norgay and Edmund Hillary** first reached the top on **29 May 1953**. **Bachendri Pal** became the first Indian woman to climb it on **23 May 1984**; Class V 'Up You Go!' follows her training."
+            },
+            {
+              "label": "Space",
+              "text": "**Rakesh Sharma**, first Indian in space (**April 1984**, Soyuz T-11). **Kalpana Chawla**, first woman of Indian origin in space (1997). Class V 'Sunita in Space' uses **Sunita Williams**' time on the space station to show the Earth is round and things float without gravity."
+            },
+            {
+              "label": "Migration",
+              "text": "Class V 'On the Move Again': families leave home every year for seasonal work."
+            },
+            {
+              "label": "In class",
+              "text": "Children list what they would pack for a journey to the mountains, and say why."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "everest-height",
+              "claim": "Height of Mount Everest",
+              "value": "8,848.86 m, announced jointly by Nepal and China",
+              "as_of": "2020-12-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Survey Department of Nepal"
+            },
+            {
+              "key": "shukla-iss",
+              "claim": "First Indian aboard the International Space Station",
+              "value": "Shubhanshu Shukla, on the Axiom-4 mission, 26 June to 14 July 2025",
+              "as_of": "2025-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Indian Space Research Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Direction puzzles from the rising Sun; the trap is confusing the child's left and right."
+            },
+            {
+              "angle": "PIN code: six digits, first is region, 9 for Army Postal Service; distractors say five or seven digits."
+            },
+            {
+              "angle": "Firsts: Bachendri Pal 1984, Rakesh Sharma 1984, Kalpana Chawla 1997; distractors swap the two women."
+            },
+            {
+              "angle": "Scenario: a teacher teaches maps by having children draw the classroom from above; the textbook-map-first option is the trap."
+            },
+            {
+              "angle": "Means of transport by terrain: trolley and bamboo bridge in hills and rivers; distractor matches camel to snow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

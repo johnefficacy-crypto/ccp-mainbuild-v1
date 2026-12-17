@@ -1,0 +1,384 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-food",
+  "title": "Food: sources, nutrients, cooking, digestion and sharing",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Food",
+    "topic_id": "413c5150-ef41-4800-9be8-3af4b3962030"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "Ministry of Education, PM POSHAN scheme guidelines (2021); National Food Security Act, 2013"
+  ],
+  "one_line": "Food comes from plants and animals, supplies nutrients the body needs, is cooked and preserved in many regional ways, and begins to be digested in the mouth.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "starch",
+      "prompt": "What colour does iodine turn on food containing starch?",
+      "answer": "Blue-black. Rice, potato and roti give it; egg white and cooking oil do not.",
+      "section_key": "nutrients"
+    },
+    {
+      "key": "saliva",
+      "prompt": "Why does roti taste sweet after long chewing?",
+      "answer": "Saliva starts breaking starch down into sugar in the mouth; digestion begins there.",
+      "section_key": "digestion"
+    },
+    {
+      "key": "teeth",
+      "prompt": "How many milk teeth and permanent teeth does a person have?",
+      "answer": "20 milk teeth and 32 permanent teeth.",
+      "section_key": "digestion"
+    },
+    {
+      "key": "beaumont",
+      "prompt": "Whose stomach did William Beaumont study through a wound in 1822?",
+      "answer": "Alexis St. Martin's, after a gunshot left an opening into the stomach; it showed how the stomach digests food.",
+      "section_key": "digestion"
+    },
+    {
+      "key": "scurvy",
+      "prompt": "Which vitamin's lack causes scurvy and bleeding gums?",
+      "answer": "Vitamin C, found in amla, citrus fruits and guava.",
+      "section_key": "nutrients"
+    },
+    {
+      "key": "poshan",
+      "prompt": "Which classes does PM POSHAN cover?",
+      "answer": "Balvatika (pre-primary) and Classes I–VIII in government and government-aided schools.",
+      "section_key": "sharing"
+    },
+    {
+      "key": "preserve",
+      "prompt": "Give three home methods of preserving food.",
+      "answer": "Drying in the sun (aam papad, papad), salting or oil (pickles), sugar (jam, murabba); also cooling.",
+      "section_key": "cooking"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the theme covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Food** is one of the six CTET EVS themes. Class III–V chapters move from 'what we eat' (*Foods We Eat*, *The Story of Food*) to how food is cooked (*What is Cooking*), how it reaches us (*From Market to Home*, *Basva's Farm*), how it keeps or spoils (*Mangoes Round the Year*) and how the body uses it (*From Tasting to Digesting*). Food also opens social questions: who eats what, who goes hungry, and eating together."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Related note",
+              "text": "The general-knowledge note 'Crops, cropping seasons and leading producer states' covers kharif and rabi crops; this note keeps to the household and classroom view."
+            },
+            {
+              "label": "In class",
+              "text": "Children record what they ate in a day and compare across families without ranking diets (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nutrients",
+      "title": "Sources and nutrients",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "From plants",
+              "text": "Cereals, pulses, vegetables, fruits, oils, spices, sugar."
+            },
+            {
+              "label": "From animals",
+              "text": "Milk, curd, eggs, meat, fish, honey."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Nutrient",
+            "Use",
+            "Sources"
+          ],
+          "rows": [
+            [
+              "Carbohydrates",
+              "Energy",
+              "Rice, wheat, potato, sugar"
+            ],
+            [
+              "Proteins",
+              "Growth and repair",
+              "Pulses, milk, eggs, fish"
+            ],
+            [
+              "Fats",
+              "Stored energy",
+              "Ghee, oil, nuts"
+            ],
+            [
+              "Vitamins and minerals",
+              "Protect from disease",
+              "Fruits, green vegetables, milk"
+            ],
+            [
+              "Roughage",
+              "Helps bowel movement",
+              "Whole grains, vegetables, fruit peel"
+            ],
+            [
+              "Water",
+              "Carries materials; cools body",
+              "Drinking water, fruits"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Lack of",
+            "Disease"
+          ],
+          "rows": [
+            [
+              "Vitamin A",
+              "Night blindness"
+            ],
+            [
+              "Vitamin B1",
+              "Beriberi"
+            ],
+            [
+              "Vitamin C",
+              "Scurvy (bleeding gums)"
+            ],
+            [
+              "Vitamin D or calcium",
+              "Rickets (soft, bent bones)"
+            ],
+            [
+              "Iron",
+              "Anaemia; Class V links it to tiredness"
+            ],
+            [
+              "Iodine",
+              "Goitre"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kwashiorkor",
+            "definition": "Protein deficiency in a child; swollen belly and legs, skin patches."
+          },
+          "b": {
+            "term": "Marasmus",
+            "definition": "Deficiency of both protein and energy; the child is thin and wasted."
+          },
+          "difference": "Protein lacking versus everything lacking.",
+          "test": "Swelling points to kwashiorkor; wasting to marasmus.",
+          "common_error": "Reading the swollen belly as a sign of being well fed."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "The iodine test is done by children in groups, with predictions written first (see 'Experimentation/Practical Work')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cooking",
+      "title": "Cooking, fuels and keeping food",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Boiling",
+              "Rice, dal, eggs"
+            ],
+            [
+              "Steaming",
+              "Idli, dhokla, momos"
+            ],
+            [
+              "Frying",
+              "Puri, pakora"
+            ],
+            [
+              "Roasting",
+              "Roti, corn on fire, papad"
+            ],
+            [
+              "Baking",
+              "Bread, cake"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fuels",
+              "text": "Wood, cow-dung cakes, coal, kerosene, LPG, biogas, electricity, solar cookers. Wood and dung give smoke that harms the cook's lungs and eyes."
+            },
+            {
+              "label": "Spoilage",
+              "text": "Fungus grows on bread kept moist and warm for a few days; spoilt food smells, changes colour or tastes different."
+            },
+            {
+              "label": "Preservation",
+              "text": "Drying (aam papad, papad, dried fish), salt and oil (pickles), sugar (jam, murabba), cooling (refrigerator, earthen pot)."
+            },
+            {
+              "label": "In class",
+              "text": "Children watch a bread slice over a week and record changes; a family member demonstrates making aam papad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "digestion",
+      "title": "Tasting and digesting",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mouth",
+              "text": "Teeth cut and grind; saliva wets food and begins breaking starch into sugar."
+            },
+            {
+              "label": "Teeth",
+              "text": "**20** milk teeth, **32** permanent teeth."
+            },
+            {
+              "label": "Stomach",
+              "text": "**William Beaumont**, an army doctor, observed digestion through an opening in **Alexis St. Martin's** stomach left by a gunshot (**1822**)."
+            },
+            {
+              "label": "Glucose",
+              "text": "A weak patient is given glucose because it gives energy without digestion."
+            },
+            {
+              "label": "In class",
+              "text": "Chew a piece of roti for a minute and note the change in taste."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Children put iodine solution on boiled rice, a raw potato slice, boiled egg white and a cucumber slice. Predict the results.",
+          "steps": [
+            "Rice: rich in starch, turns blue-black.",
+            "Potato: rich in starch, turns blue-black.",
+            "Egg white: protein, no starch, stays brown-yellow.",
+            "Cucumber: little starch, little or no change."
+          ],
+          "answer": "Rice and potato turn blue-black; egg white does not."
+        }
+      ]
+    },
+    {
+      "key": "sharing",
+      "title": "Getting and sharing food",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Market to home",
+              "text": "Vegetables move from field to wholesale mandi to retailer to home; prices rise at each step."
+            },
+            {
+              "label": "Eating together",
+              "text": "Community kitchens (langar in gurdwaras) and the school midday meal let children of all backgrounds eat together."
+            },
+            {
+              "label": "PM POSHAN",
+              "text": "The **National Programme of Mid-Day Meal in Schools** (from **1995**) was renamed **PM POSHAN** in **2021**; it serves a hot cooked meal in government and aided schools."
+            },
+            {
+              "label": "Food security",
+              "text": "The **National Food Security Act, 2013** gives subsidised grain through ration shops; hunger exists alongside plenty."
+            },
+            {
+              "label": "In class",
+              "text": "Discuss why some families cannot afford enough food, without identifying any child."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "poshan-norms",
+              "claim": "PM POSHAN nutrition norm per child per day",
+              "value": "Primary: 450 kcal and 12 g protein; upper primary: 700 kcal and 20 g protein",
+              "as_of": "2021-09-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "nfsa-entitlement",
+              "claim": "NFSA foodgrain entitlement",
+              "value": "Priority households 5 kg per person a month; Antyodaya 35 kg per household a month; free from 1 Jan 2023",
+              "as_of": "2023-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Department of Food and Public Distribution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scenario: a child mocks a classmate's tiffin; the right option has the class share and discuss foods from different homes."
+            },
+            {
+              "angle": "Iodine test result for starch: blue-black; distractors give red or green."
+            },
+            {
+              "angle": "Deficiency matching: scurvy–vitamin C, rickets–vitamin D, goitre–iodine; the vitamin A and B1 pair is often swapped."
+            },
+            {
+              "angle": "Digestion begins in the mouth, not the stomach; Beaumont–St. Martin is asked as a 'who studied' item."
+            },
+            {
+              "angle": "PM POSHAN coverage and midday meal aims (nutrition, enrolment, social equity); 'to reduce teachers' work' is the distractor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
