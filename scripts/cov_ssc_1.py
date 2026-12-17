@@ -48,6 +48,19 @@ written to metadata.ticket and decides which rows a re-run resumes; "reason" is
 the create's audit reason. A topic under cov_resect_1.DESCRIPTIVE_ROOTS is
 placed only on descriptive sections (W1); every other topic only on objective
 ones. The SSC default file lists no descriptive topic, so its plan is unchanged. Runbook: docs/runbooks/cov-ssc-1-ssc-coverage.md
+
+Rule values (COV-BANK-1). A subject's value (or a topic_sets entry) may be an object
+instead of a list; it is expanded against LIVE top-level topics before resolution:
+
+  {"names": [...],               exact names, resolved as a list is
+   "all_top_level": true,        every active top-level topic of the subject
+   "name_contains": ["Static"],  every active top-level topic whose name contains one of these
+   "except": [...],              dropped from the rule-derived names; each must exist live
+   "exclude_descriptive": true}  rule-derived names under DESCRIPTIVE_ROOTS dropped
+
+A rule that yields no topic, or an "except" name with no live top-level topic, STOPs.
+Optional top-level "metadata_source" is written to metadata.source on each create.
+List and set-name values behave exactly as before.
 """
 from __future__ import annotations
 
@@ -95,6 +108,7 @@ class ExamSpec:
     label: str
     topics: dict[str, list[str]]          # subject slug -> topic names
     reject_microtopics: bool = False
+    rules: dict[str, dict] = field(default_factory=dict)   # subject slug -> rule (expanded live)
 
 
 @dataclass
@@ -105,6 +119,25 @@ class Catalogue:
     exams: list[ExamSpec]
     ticket: str = TICKET                  # metadata.ticket of the rows this file creates
     reason: str = CREATE_REASON           # audit reason of every create
+    metadata_source: str | None = None    # metadata.source of every create (None: not written)
+
+
+RULE_KEYS = {"names", "all_top_level", "name_contains", "except", "exclude_descriptive"}
+
+
+def _check_rule(where: str, rule: dict) -> dict:
+    unknown = set(rule) - RULE_KEYS
+    if unknown:
+        raise Stop(f"{where}: unknown rule key(s) {sorted(unknown)}")
+    for key in ("names", "name_contains", "except"):
+        val = rule.get(key, [])
+        if not isinstance(val, list) or not all(isinstance(x, str) and x for x in val):
+            raise Stop(f"{where}: rule {key!r} must be a list of names")
+        if len(set(val)) != len(val):
+            raise Stop(f"{where}: duplicate name in rule {key!r}")
+    if not (rule.get("names") or rule.get("all_top_level") or rule.get("name_contains")):
+        raise Stop(f"{where}: rule selects nothing (give names, all_top_level or name_contains)")
+    return dict(rule)
 
 
 def load_catalogue(path: Path = DEFAULT_TOPICS) -> Catalogue:
@@ -113,6 +146,7 @@ def load_catalogue(path: Path = DEFAULT_TOPICS) -> Catalogue:
     exams = []
     for e in raw["exams"]:
         topics: dict[str, list[str]] = {}
+        rules: dict[str, dict] = {}
         for subject, names in e["topics"].items():
             if isinstance(names, str):
                 if names not in sets:
@@ -120,14 +154,58 @@ def load_catalogue(path: Path = DEFAULT_TOPICS) -> Catalogue:
                 names = sets[names]
             if subject not in raw["subjects"]:
                 raise Stop(f"{e['slug']}: subject {subject!r} is not declared under 'subjects'")
+            if isinstance(names, dict):
+                rules[subject] = _check_rule(f"{e['slug']} › {subject}", names)
+                topics[subject] = list(names.get("names") or [])   # rule-derived names added live
+                continue
             if len(set(names)) != len(names):
                 raise Stop(f"{e['slug']}: duplicate topic name in {subject}")
             topics[subject] = list(names)
         exams.append(ExamSpec(e["slug"], e.get("label") or e["slug"], topics,
-                              bool(e.get("reject_superseded_microtopics"))))
+                              bool(e.get("reject_superseded_microtopics")), rules))
     ticket = raw.get("ticket") or TICKET
     reason = CREATE_REASON if ticket == TICKET else (raw.get("reason") or f"{ticket}: syllabus coverage")
-    return Catalogue(raw["review_notes"], raw.get("reject_notes") or {}, raw["subjects"], exams, ticket, reason)
+    return Catalogue(raw["review_notes"], raw.get("reject_notes") or {}, raw["subjects"], exams, ticket, reason,
+                     raw.get("metadata_source") or None)
+
+
+def expand_rules(cat: Catalogue, topics: dict[str, dict], subj: dict[str, dict]) -> list[str]:
+    """Expand every exam's rule values into concrete names on spec.topics (idempotent:
+    always rebuilt from the rule). Returns the problems found; resolution STOPs on them."""
+    problems: list[str] = []
+    descriptive_ids = cr.descriptive_topic_ids(topics)
+    for spec in cat.exams:
+        for slug, rule in spec.rules.items():
+            if slug not in subj:
+                continue
+            sid = str(subj[slug]["id"])
+            roots = sorted((t for t in topics.values()
+                            if not t.get("parent_topic_id") and str(t.get("subject_id")) == sid),
+                           key=lambda t: (str(t.get("name")), str(t.get("id"))))
+            live_names = {t.get("name") for t in roots}
+            where = f"{spec.slug} › {slug}"
+            for name in rule.get("except") or []:
+                if name not in live_names:
+                    problems.append(f"{where}: except {name!r} has no live top-level topic")
+            contains = rule.get("name_contains") or []
+            derived: list[str] = []
+            for t in roots:
+                if t.get("is_active") is False:
+                    continue
+                name = t.get("name")
+                if not (rule.get("all_top_level") or any(c in name for c in contains)):
+                    continue
+                if name in (rule.get("except") or []):
+                    continue
+                if rule.get("exclude_descriptive") and str(t["id"]) in descriptive_ids:
+                    continue
+                if name not in derived:
+                    derived.append(name)
+            if (rule.get("all_top_level") or contains) and not derived:
+                problems.append(f"{where}: rule yields no live top-level topic")
+            names = list(rule.get("names") or [])
+            spec.topics[slug] = names + [n for n in derived if n not in names]
+    return problems
 
 
 def resolve_topics(cat: Catalogue, topics: dict[str, dict], subjects: dict[str, dict]
@@ -148,6 +226,7 @@ def resolve_topics(cat: Catalogue, topics: dict[str, dict], subjects: dict[str, 
             problems.append(f"subject {slug!r}: live id {rows[0]['id']} is not the expected {expected}")
             continue
         subj[slug] = rows[0]
+    problems += expand_rules(cat, topics, subj)
     roots: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for t in topics.values():
         if not t.get("parent_topic_id"):
@@ -449,7 +528,7 @@ def write_outputs(plan: Plan, world: cr.World, out_dir: Path, ticket: str = TICK
 
 
 def apply_create(api: Api, a: Action, review_notes: str, ticket: str = TICKET,
-                 reason: str = CREATE_REASON) -> str:
+                 reason: str = CREATE_REASON, metadata_source: str | None = None) -> str:
     row_id = (a.target or {}).get("id")
     for step in a.steps:
         if step == "create":
@@ -459,7 +538,7 @@ def apply_create(api: Api, a: Action, review_notes: str, ticket: str = TICKET,
                 "section_id": a.section["section_id"],
                 "topic_id": a.topic_id,
                 "source_basis": SOURCE_BASIS,
-                "metadata": {"ticket": ticket},
+                "metadata": {"ticket": ticket, **({"source": metadata_source} if metadata_source else {})},
             }
             res = api.post(f"{CMS}/exam-topic-coverage", {"reason": reason, "payload": payload}) or {}
             row = res.get("row") or {}
@@ -498,7 +577,7 @@ def apply_plan(api: Api, plan: Plan, cat: Catalogue, workers: int = 4, log=print
 
     def run_create(a: Action) -> None:
         try:
-            apply_create(api, a, cat.review_notes, cat.ticket, cat.reason)
+            apply_create(api, a, cat.review_notes, cat.ticket, cat.reason, cat.metadata_source)
             tally.done[a.kind] += 1
         except Exception as exc:  # noqa: BLE001
             tally.failed.append((a, str(exc)))
