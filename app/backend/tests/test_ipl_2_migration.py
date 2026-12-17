@@ -43,11 +43,11 @@ BODY = re.sub(
 
 # ── static ───────────────────────────────────────────────────────────────────
 
-def test_number_345_is_unique_and_highest():
+def test_number_345_is_unique():
+    """Only that 345 is this file and nobody else claimed it. The former
+    "and highest" half was a claim about the PR that shipped 345, so it broke
+    on the next migration (346, IPL-5), as 306's and 308's tests record."""
     assert [p.name for p in _MIG_DIR.glob("345_*.sql")] == [_PATH.name]
-    numbers = [int(m.group(1)) for p in _MIG_DIR.glob("*.sql")
-               if (m := re.match(r"(\d+)_", p.name))]
-    assert max(numbers) == 345
 
 
 def test_adds_exactly_the_two_columns():

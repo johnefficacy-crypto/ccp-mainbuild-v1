@@ -342,6 +342,12 @@ def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
     pyq_ids = [str(r["id"]) for r in rows if r.get("pyq_question_id")]
     if len(pyq_ids) < 2:
         return {}
+    return _anchors_from_first_stimuli(_pyq_first_stimuli(sb, pyq_ids), rows)
+
+
+def _pyq_first_stimuli(sb, pyq_ids: list[str]) -> dict[str, str]:
+    """``bank row id -> pyq_stimulus_id`` of its first lineage stimulus in
+    display order. Raises on a read failure."""
     stimuli: list[dict] = []
     for chunk in _chunks(pyq_ids, _ID_BATCH):
         page = safe_required(
@@ -364,9 +370,14 @@ def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
         rank = (st.get("display_order") is None, _num(st.get("display_order")), str(st.get("id")))
         if qid not in first or rank < first[qid][0]:
             first[qid] = (rank, str(st["pyq_stimulus_id"]))
+    return {qid: sid for qid, (_rank, sid) in first.items()}
+
+
+def _anchors_from_first_stimuli(first: dict[str, str], rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """Anchors for the PYQ sets among ``rows`` (see :func:`_pyq_set_anchors`)."""
     members: dict[str, list[dict]] = {}
     by_id = {str(r["id"]): r for r in rows if r.get("pyq_question_id")}
-    for qid, (_rank, sid) in first.items():
+    for qid, sid in first.items():
         if qid in by_id:
             members.setdefault(sid, []).append(by_id[qid])
     anchors: dict[str, tuple[int, str]] = {}
@@ -762,9 +773,20 @@ def practiceable_topic_ids(
         by_topic.setdefault(str(_row_level_id(r)), []).append(r)
     selected_by_topic: dict[str, list[str]] = {}
     selected_ids: list[str] = []
+    # IPL-5: order and cap with the same PYQ set anchors launch uses, so a set
+    # straddling the cap is judged exactly as launch would serve it. One
+    # stimulus read for every topic; each topic's anchors come from its own
+    # rows, as launch computes them from its own pool.
+    pyq_ids = [str(r["id"]) for r in pool if r.get("pyq_question_id")]
+    try:
+        first_stimuli = _pyq_first_stimuli(sb, pyq_ids) if len(pyq_ids) >= 2 else {}
+    except Exception:  # noqa: BLE001 — fail-closed, like launch's ordering read
+        logger.warning("practiceable_topic_ids: stimulus read failed", exc_info=True)
+        return set()
     for tid, rows in by_topic.items():
-        rows.sort(key=_topic_order_key)
-        chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit)]
+        anchors = _anchors_from_first_stimuli(first_stimuli, rows)
+        rows.sort(key=lambda r, a=anchors: _topic_order_key(r, a))
+        chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit, anchors)]
         selected_by_topic[tid] = chosen
         selected_ids.extend(chosen)
 

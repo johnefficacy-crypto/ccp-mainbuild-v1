@@ -21,7 +21,7 @@ import logging
 from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -30,6 +30,7 @@ from app.study_os.pyq_practice import (
     diagnose_empty_pool,
     start_pyq_practice,
 )
+from app.study_os.interaction_meta import TEXT_ANSWER_MAX
 from app.study_os.mastery_writer import (
     MasteryClassificationNotReady,
     MasteryWriter,
@@ -81,9 +82,22 @@ class AnswerBody(BaseModel):
     # Learner's typed value for integer/numerical questions (mutually exclusive
     # with selected_option_id). None for MCQ.
     numeric_answer: float | None = None
+    # IPL-5: a typed answer for a text_entry item; "" clears it. Absent for
+    # every other item, whose save writes exactly what it always did.
+    text_answer: str | None = None
     is_marked_for_review: bool = False
     client_seq: int = Field(ge=0)
     time_spent_sec: int = Field(default=0, ge=0)
+
+    @field_validator("text_answer")
+    @classmethod
+    def _trim_text_answer(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        v = v.strip()
+        if len(v) > TEXT_ANSWER_MAX:
+            raise ValueError(f"text_answer must be at most {TEXT_ANSWER_MAX} characters")
+        return v
 
 
 class SubmitBody(BaseModel):
@@ -214,6 +228,7 @@ async def answer(
             body.client_seq,
             body.time_spent_sec,
             numeric_answer=body.numeric_answer,
+            text_answer=body.text_answer,
         )
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))

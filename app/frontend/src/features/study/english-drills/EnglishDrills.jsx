@@ -359,6 +359,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
   const [phase, setPhase] = useState("idle"); // idle | loading | answering | review | empty | error
   const [attempt, setAttempt] = useState(null);
   const [answers, setAnswers] = useState({});
+  const [texts, setTexts] = useState({}); // qid -> typed answer (IPL-5 text_entry)
   const [idx, setIdx] = useState(0);
   const [review, setReview] = useState(null);
   const [message, setMessage] = useState("");
@@ -398,6 +399,11 @@ function DrillSet({ topic, module, sound, onChecked }) {
         if (q.selected_option_id) restored[q.question_id] = q.selected_option_id;
       });
       setAnswers(restored);
+      const typed = {};
+      (a?.questions || []).forEach((q) => {
+        if (typeof q.text_answer === "string" && q.text_answer) typed[q.question_id] = q.text_answer;
+      });
+      setTexts(typed);
       setCheckedIds(new Set((a?.questions || []).filter((q) => q.checked).map((q) => q.question_id)));
       setIdx(0);
       setPhase("answering");
@@ -462,10 +468,30 @@ function DrillSet({ topic, module, sound, onChecked }) {
     });
   };
 
+  // IPL-5: a typed answer for a text_entry item. Saved as `text_answer`; the
+  // server grades it against the frozen accepted forms.
+  const type = (qid, text, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
+    setTexts((t) => ({ ...t, [qid]: text }));
+    sync.queueSave(qid, {
+      question_id: qid,
+      text_answer: text,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
+  };
+
   // Before a Check: the server grades what it holds, so this question's save
   // must have landed. The save carries the latest active seconds.
   const beforeCheck = async (qid, seconds) => {
-    if (answers[qid] != null && !checkedIds.has(qid)) {
+    if (texts[qid] && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        text_answer: texts[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    } else if (answers[qid] != null && !checkedIds.has(qid)) {
       sync.queueSave(qid, {
         question_id: qid,
         selected_option_id: answers[qid],
@@ -509,6 +535,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
     setAttempt(null);
     setReview(null);
     setAnswers({});
+    setTexts({});
     setCheckedIds(new Set());
     setPhase("idle");
   };
@@ -569,14 +596,19 @@ function DrillSet({ topic, module, sound, onChecked }) {
   }
 
   const qs = attempt?.questions || [];
-  const answered = Object.keys(answers).length;
+  const isAnswered = (q) => answers[q.question_id] != null || !!(texts[q.question_id] || "").trim();
+  const answered = qs.filter(isAnswered).length;
   const pending = sync.pendingCount;
   const checking = canCheck(attempt?.presentation_mode);
   return (
     <div data-testid="ed-answering">
       <PracticeShell
         attempt={attempt}
-        isAnswered={(q) => answers[q.question_id] != null}
+        isAnswered={isAnswered}
+        answerFor={(q) => ({ selectedOptionId: answers[q.question_id] || null, textAnswer: texts[q.question_id] || "" })}
+        onAnswer={(qid, patch, seconds) =>
+          "text_answer" in patch ? type(qid, patch.text_answer, seconds) : choose(qid, patch.selected_option_id, seconds)
+        }
         beforeCheck={beforeCheck}
         onChecked={onQuestionChecked}
         meta={
@@ -586,7 +618,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
             {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
           </span>
         }
-        renderQuestion={(q, { locked, verdict, secondsSpent }) => (
+        renderQuestion={(q, { locked, verdict, secondsSpent, primitive }) => (
           <>
             <QuestionBody
               q={q}
@@ -595,6 +627,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
               sequenceModule={!!module.sequence}
               locked={locked}
               verdict={verdict}
+              primitive={primitive}
             />
             {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
               <Note tone="bad" testId="ed-save-failed">
@@ -634,7 +667,7 @@ function Passage({ stimuli }) {
   );
 }
 
-function QuestionBody({ q, selected, onChoose, sequenceModule, locked, verdict }) {
+function QuestionBody({ q, selected, onChoose, sequenceModule, locked, verdict, primitive }) {
   // The passage is rendered once per set by the practice shell's StimulusPanel.
   return (
     <>
@@ -650,7 +683,7 @@ function QuestionBody({ q, selected, onChoose, sequenceModule, locked, verdict }
               This question has no reviewed order yet, so it is answered as a choice.
             </p>
           )}
-          <Options options={q.options} selected={selected} onChoose={onChoose} verdict={verdict} locked={locked} />
+          {primitive || <Options options={q.options} selected={selected} onChoose={onChoose} verdict={verdict} locked={locked} />}
         </>
       )}
     </>

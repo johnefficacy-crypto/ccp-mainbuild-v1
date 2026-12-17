@@ -538,3 +538,59 @@ test("a parajumble answers by keyboard through the shared reorder list", async (
   expect(screen.getByTestId("ed-pj-code")).toHaveTextContent("B A C D E");
   expect(screen.getByTestId("ed-pj-live")).toHaveTextContent("Part B dropped at position 1 of 5.");
 });
+
+// ── IPL-5: interaction primitives through the drills tenant ─────────────────
+
+const TEXT_ATTEMPT = {
+  attempt_id: "att-7",
+  status: "in_progress",
+  presentation_mode: "practise",
+  questions: [
+    {
+      question_id: "tx1",
+      question_text: "One word for a fear of heights.",
+      options: [
+        { id: "tx1-a", option_text: "Acrophobia", display_order: 1, source_label: "(a)" },
+        { id: "tx1-b", option_text: "Hydrophobia", display_order: 2, source_label: "(b)" },
+      ],
+      stimuli: [],
+      stimulus_set_key: null,
+      sequence: null,
+      selected_option_id: null,
+      checked: false,
+      interaction: { kind: "text_entry", max_len: 20 },
+      text_answer: "acro",
+    },
+  ],
+};
+
+test("a text_entry item resumes the typed answer, saves text_answer, and shows the accepted form after Check", async () => {
+  scope([topicRow(SYN, 1)]);
+  window.localStorage.setItem(`ccp-english-drills:attempt:${SYN}`, "att-7");
+  routes.get["/api/study/mocks/attempts/att-7"] = TEXT_ATTEMPT;
+  routes.post["/api/study/mocks/attempts/att-7/questions/tx1/check"] = {
+    question_id: "tx1",
+    checked: true,
+    correct_option_id: "tx1-a",
+    question_snapshot: { options: TEXT_ATTEMPT.questions[0].options },
+    is_correct: true,
+    interaction_reveal: { kind: "text_entry", max_len: 20, answer: "Acrophobia" },
+    solution_strategies: [],
+    stimulus_solution_strategies: [],
+  };
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  const input = await screen.findByTestId("ps-text-tx1");
+  expect(input).toHaveValue("acro");
+  expect(screen.queryByTestId("ed-opt-0")).toBeNull();
+  expect(screen.getByTestId("ed-sync")).toHaveTextContent("1 answered");
+  fireEvent.change(input, { target: { value: " Acrophobia " } });
+  fireEvent.click(screen.getByText("Check answer"));
+  expect(await screen.findByTestId("ps-verdict-tx1")).toHaveTextContent("Correct");
+  expect(api.post).toHaveBeenCalledWith(
+    "/api/study/mocks/attempts/att-7/answer",
+    expect.objectContaining({ question_id: "tx1", text_answer: " Acrophobia " }),
+  );
+  expect(screen.getByTestId("ps-text-reveal-tx1")).toHaveTextContent("Acrophobia");
+  expect(screen.getByTestId("ps-text-tx1")).toHaveAttribute("readonly");
+});

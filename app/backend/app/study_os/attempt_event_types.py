@@ -38,6 +38,12 @@ ANSWER_SAVE_RETRIED = "answer.save_retried"
 # event loss (a declared final seq greater than the max observed seq).
 ATTEMPT_SUBMIT_FLUSH = "attempt.submit_flush"
 
+# ── Practice primitives (IPL-5, IPL-g) — client-emitted, record-only ──────────
+# Telemetry only: grading and mastery never read events. Payloads are checked
+# by attempt_events.ingest_client_events (CLIENT_PAYLOAD_VALIDATORS).
+ELIMINATION_REASON = "elimination_reason"  # {question_id, option_id, reason_code}
+EVIDENCE_PINNED    = "evidence_pinned"     # {question_id, start, end}
+
 KNOWN_CLIENT_EVENTS: frozenset[str] = frozenset({
     QUESTION_VISITED,
     QUESTION_ANSWERED,
@@ -52,6 +58,8 @@ KNOWN_CLIENT_EVENTS: frozenset[str] = frozenset({
     ANSWER_SAVE_FAILED,
     ANSWER_SAVE_RETRIED,
     ATTEMPT_SUBMIT_FLUSH,
+    ELIMINATION_REASON,
+    EVIDENCE_PINNED,
 })
 
 KNOWN_SERVER_EVENTS: frozenset[str] = frozenset({

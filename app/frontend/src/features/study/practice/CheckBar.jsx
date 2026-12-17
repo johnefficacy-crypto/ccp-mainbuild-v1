@@ -32,6 +32,14 @@ function byDisplayOrder(a, b) {
 /** The correct answer as the learner saw it on the paper. */
 export function correctAnswerText(result, options) {
   if (!result) return "";
+  // IPL-5: a typed answer shows the accepted form; a token item names the token.
+  const reveal = result.interaction_reveal;
+  if (reveal?.kind === "text_entry" && typeof reveal.answer === "string") return `“${reveal.answer}”`;
+  if (reveal?.kind === "token_select" && Array.isArray(reveal.tokens)) {
+    if (reveal.error_index == null) return "No error";
+    const tok = reveal.tokens[reveal.error_index];
+    if (typeof tok === "string") return `“${tok}”`;
+  }
   if (Array.isArray(result.correct_order) && result.correct_order.length) {
     return result.correct_order.join(" ");
   }
