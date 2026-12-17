@@ -60,8 +60,8 @@
     },
     {
       "key": "boundaries",
-      "prompt": "How many planetary boundaries were crossed in the 2023 assessment?",
-      "answer": "Six of nine (Richardson and others, Science Advances, 2023).",
+      "prompt": "How many planetary boundaries are now crossed?",
+      "answer": "Seven of nine in the Planetary Health Check 2025; ocean acidification joined the six crossed in 2023. Only ozone and aerosols remain safe.",
       "section_key": "impacts"
     }
   ],
@@ -152,12 +152,12 @@
           "items": [
             {
               "key": "planetary-boundaries",
-              "claim": "Planetary boundaries crossed (2023 assessment)",
-              "value": "Six of nine",
-              "as_of": "2023-09-13",
+              "claim": "Planetary boundaries crossed (Planetary Health Check 2025)",
+              "value": "Seven of nine; ocean acidification added in 2025",
+              "as_of": "2025-09-24",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
-              "institution": "Stockholm Resilience Centre (Richardson and others, Science Advances)"
+              "institution": "Potsdam Institute for Climate Impact Research; Stockholm Resilience Centre"
             }
           ]
         }

@@ -17,10 +17,10 @@
     "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
     "Ministry of New and Renewable Energy, physical progress pages; Central Electricity Authority installed capacity reports",
     "Forest Survey of India, India State of Forest Report 2023",
-    "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022)"
+    "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022); India's NDC 2031–2035 (submitted 24 April 2026)"
   ],
   "one_line": "Resources are renewable (solar, wind, hydro, biomass, geothermal, tidal) or non-renewable (coal, oil, gas, uranium); India targets 500 GW non-fossil capacity by 2030 and net zero by 2070.",
-  "est_minutes": 5,
+  "est_minutes": 6,
   "remember": [
     {
       "key": "classify",
@@ -165,8 +165,8 @@
             {
               "key": "nonfossil-share",
               "claim": "Non-fossil share of installed power capacity",
-              "value": "Crossed 50% in 2025, against the NDC goal of 50% by 2030",
-              "as_of": "2025-07-01",
+              "value": "Over 54% (300.5 GW of about 552 GW) on 31 July 2026; 50% was first crossed in June 2025",
+              "as_of": "2026-07-31",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of New and Renewable Energy"

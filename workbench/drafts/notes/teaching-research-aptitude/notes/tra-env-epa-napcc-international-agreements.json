@@ -17,10 +17,10 @@
     "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
     "Environment (Protection) Act, 1986, as amended by the Jan Vishwas (Amendment of Provisions) Act, 2023",
     "Prime Minister's Council on Climate Change, National Action Plan on Climate Change (2008)",
-    "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022)"
+    "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022); India's NDC 2031–2035 (submitted 24 April 2026)"
   ],
   "one_line": "The Environment (Protection) Act, 1986 is India's umbrella law; the NAPCC (2008) set eight national missions; and treaties from Ramsar (1971) to Paris (2015) frame global action.",
-  "est_minutes": 5,
+  "est_minutes": 6,
   "remember": [
     {
       "key": "epa-year",
@@ -50,6 +50,12 @@
       "key": "ndc",
       "prompt": "What is India's 2030 emissions-intensity target?",
       "answer": "Reduce emissions intensity of GDP by 45% from the 2005 level (updated NDC, August 2022).",
+      "section_key": "agreements"
+    },
+    {
+      "key": "ndc35",
+      "prompt": "What does India's NDC for 2031–2035 commit to?",
+      "answer": "A 47% cut in emissions intensity of GDP from 2005 by 2035 and about 60% non-fossil power capacity; submitted 24 April 2026.",
       "section_key": "agreements"
     },
     {
@@ -262,6 +268,15 @@
               "as_of": "2022-08-26",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "india-ndc-2035",
+              "claim": "India's NDC for 2031–2035",
+              "value": "47% cut in emissions intensity of GDP from 2005 by 2035; about 60% non-fossil power capacity",
+              "as_of": "2026-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
               "institution": "Ministry of Environment, Forest and Climate Change"
             }
           ]

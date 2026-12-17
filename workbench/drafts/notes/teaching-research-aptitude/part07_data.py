@@ -230,7 +230,7 @@ def build():
                ("Data Protection Board of India", "The adjudicating body under the Act for breaches and penalties.")),
             P("The **Supreme Court** recognised privacy as a fundamental right in **Justice K.S. Puttaswamy v. Union of India (2017)**, which led to the **Digital Personal Data Protection Act, 2023**."),
             FIG(fig("dpdp-act", "Digital Personal Data Protection Act", "Received assent 11 August 2023", as_of="2023-08-11", stale_by="2027-06-15", inst="Ministry of Electronics and Information Technology"),
-                fig("dpdp-rules", "Digital Personal Data Protection Rules", "Notified November 2025, with obligations phased in over the following months", as_of="2025-11-14", stale_by="2027-06-15", inst="Ministry of Electronics and Information Technology"))),
+                fig("dpdp-rules", "Digital Personal Data Protection Rules", "Notified 14 November 2025; consent managers from November 2026, core duties from 14 May 2027", as_of="2025-11-14", stale_by="2027-06-15", inst="Ministry of Electronics and Information Technology"))),
          S("uses", "Data in practice",
             WE("A State wants to know whether a girls' bicycle scheme raised secondary enrolment. Which data sources and comparison would a data-literate officer use?",
                ["Administrative data: UDISE+ enrolment by school and gender, before and after the scheme.", "Survey data: NSS education rounds or PLFS for attendance by age.", "Comparison: districts or cohorts with and without the scheme (difference-in-differences).", "Protect identities: use aggregated or anonymised records."],

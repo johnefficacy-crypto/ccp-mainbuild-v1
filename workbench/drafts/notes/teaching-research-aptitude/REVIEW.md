@@ -98,6 +98,25 @@ No web access, so each item below is unconfirmed against a full official page.
 - Any BIS seismic zone revision (zone VI) after IS 1893:2016.
 - Current UGC NET cycle dates and any change to the Paper 1 pattern.
 
+## Verification pass (2026-12-18, web search)
+
+Checked in chat against PIB, UNFCCC, PRS, UGC, NTA and news reports.
+
+**Corrected in the notes:**
+
+- #13 Planetary boundaries: now **seven of nine** crossed (Planetary Health Check 2025, 24 September 2025; ocean acidification added). Remember item and figure updated.
+- #15 Non-fossil share: over 54% (300.5 GW of about 552 GW) on 31 July 2026; 50% first crossed June 2025.
+- #18 Seismic zoning: IS 1893:2025 with a new Zone VI was published in November 2025 and **withdrawn by BIS on 3 March 2026**; the 2016 code (zones II–V) still applies. The figure now says so.
+- #20 NDC: India submitted its **NDC 2031–2035 on 24 April 2026** (47% emissions-intensity cut from 2005 by 2035; about 60% non-fossil capacity). Added a remember item and a figure; the 2030 targets stay.
+- #21 AISHE: latest is **2023–24** (released July 2026): 1,289 universities and 48,246 colleges registered.
+- Gap (HECI): the **Viksit Bharat Shiksha Adhishthan Bill, 2025** was introduced on 15 December 2025 and referred to a Joint Parliamentary Committee. It would replace UGC, AICTE and NCTE with one Commission and three councils (no funding vertical); not yet passed. Added to the professional-education FAQ, the NEP section and the policies one-line.
+- #5 UGC-CARE: discontinued from 11 February 2025; suggestive parameters issued 16 July 2025 (figure date and wording).
+- #10 DPDP Rules: notified 14 November 2025; consent-manager rules from November 2026; core duties from 14 May 2027.
+
+**Confirmed as drafted:** #1 Paper 1 pattern (50 MCQs × 2 marks, no negative marking, CBT by NTA; December 2026 bulletin); #2 five questions per unit; #14 SDG India Index 2023–24 is still the latest edition; #25 NAAC binary plus maturity-based levels 1–5 remain in phased rollout (the figure's wording holds).
+
+**Still open:** the remaining rows above (CBCS grade scale, RPE course, plagiarism levels, ONOS, citation editions, PRP Act, SWAYAM, NIRF weights, NAAQS, ISFR, DM Amendment Act, ANRF, PM-USHA, B.Voc. dates). These are fixed historical or statutory facts, not values that drift.
+
 ## Overlaps
 
 | Note | Neighbour | Angle taken |

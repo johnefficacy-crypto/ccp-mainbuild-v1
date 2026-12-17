@@ -157,8 +157,8 @@
             {
               "key": "seismic-zones",
               "claim": "Seismic zoning in IS 1893 (Part 1): 2016",
-              "value": "Four zones, II (lowest) to V (highest)",
-              "as_of": "2016-12-01",
+              "value": "Four zones, II (lowest) to V (highest); a 2025 revision adding Zone VI was withdrawn in March 2026",
+              "as_of": "2026-03-03",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Bureau of Indian Standards"

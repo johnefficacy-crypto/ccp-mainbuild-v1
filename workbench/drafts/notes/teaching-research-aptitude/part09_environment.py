@@ -14,7 +14,7 @@ MDGS = "United Nations Millennium Declaration (General Assembly resolution 55/2,
 NITI = "NITI Aayog, SDG India Index reports"
 EPA = "Environment (Protection) Act, 1986, as amended by the Jan Vishwas (Amendment of Provisions) Act, 2023"
 NAPCC = "Prime Minister's Council on Climate Change, National Action Plan on Climate Change (2008)"
-NDC = "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022)"
+NDC = "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022); India's NDC 2031–2035 (submitted 24 April 2026)"
 FSI = "Forest Survey of India, India State of Forest Report 2023"
 MNRE = "Ministry of New and Renewable Energy, physical progress pages; Central Electricity Authority installed capacity reports"
 
@@ -33,7 +33,7 @@ def build():
          ("ipat", "What does I = P × A × T mean?", "Environmental impact equals population × affluence (consumption per person) × technology (impact per unit consumed); Ehrlich and Holdren, 1971.", "impacts"),
          ("commons", "What is the tragedy of the commons?", "Individuals using a shared resource in self-interest deplete it; Garrett Hardin, 1968.", "impacts"),
          ("chipko", "Where and when did the Chipko movement begin?", "Mandal and Reni villages, Chamoli district (now Uttarakhand), 1973–74; Gaura Devi led the women at Reni.", "india"),
-         ("boundaries", "How many planetary boundaries were crossed in the 2023 assessment?", "Six of nine (Richardson and others, Science Advances, 2023).", "impacts")],
+         ("boundaries", "How many planetary boundaries are now crossed?", "Seven of nine in the Planetary Health Check 2025; ocean acidification joined the six crossed in 2023. Only ozone and aerosols remain safe.", "impacts")],
         [S("approaches", "Approaches to human–environment relations",
             T(["Approach", "Thinkers", "Idea"], [
                 ["**Environmental determinism**", "Friedrich **Ratzel**, Ellen Churchill **Semple**, Ellsworth **Huntington**", "Nature controls human activity and culture"],
@@ -50,7 +50,7 @@ def build():
               ("Planetary boundaries", "Johan **Rockström** and others (2009): nine Earth-system limits; the **2023** update found **six** crossed."),
               ("Anthropocene", "Term popularised by Paul Crutzen and Eugene Stoermer (2000) for the era of human dominance; the International Union of Geological Sciences declined to formalise it as an epoch in 2024."),
               ("Gaia and deep ecology", "James **Lovelock**'s Gaia hypothesis treats Earth as a self-regulating system; Arne **Naess** (1973) contrasted 'shallow' and 'deep' ecology.")),
-            FIG(fig("planetary-boundaries", "Planetary boundaries crossed (2023 assessment)", "Six of nine", as_of="2023-09-13", stale_by="2027-06-15", inst="Stockholm Resilience Centre (Richardson and others, Science Advances)"))),
+            FIG(fig("planetary-boundaries", "Planetary boundaries crossed (Planetary Health Check 2025)", "Seven of nine; ocean acidification added in 2025", as_of="2025-09-24", stale_by="2027-06-15", inst="Potsdam Institute for Climate Impact Research; Stockholm Resilience Centre"))),
          S("india", "People's movements in India",
             T(["Movement", "Year", "Place and leaders"], [
                 ["**Bishnoi** sacrifice", "1730", "Khejarli, Rajasthan; Amrita Devi and 363 people died protecting khejri trees"],
@@ -226,7 +226,7 @@ def build():
                 ["**Nuclear**", "Three-stage plan; India holds large thorium reserves in monazite sands of Kerala and Odisha"],
                 ["**Coal**", "Largest source of electricity; Gondwana coalfields of the Damodar valley"]]),
             FIG(fig("nonfossil-target", "Non-fossil capacity target", "500 GW of installed non-fossil capacity by 2030", as_of="2021-11-01", stale_by="2027-06-15", inst="Ministry of New and Renewable Energy"),
-                fig("nonfossil-share", "Non-fossil share of installed power capacity", "Crossed 50% in 2025, against the NDC goal of 50% by 2030", as_of="2025-07-01", stale_by="2027-06-15", inst="Ministry of New and Renewable Energy"),
+                fig("nonfossil-share", "Non-fossil share of installed power capacity", "Over 54% (300.5 GW of about 552 GW) on 31 July 2026; 50% was first crossed in June 2025", as_of="2026-07-31", stale_by="2027-06-15", inst="Ministry of New and Renewable Energy"),
                 fig("net-zero", "Net-zero target year", "2070", as_of="2021-11-01", stale_by="2027-12-01", inst="Government of India (COP26 statement)"))),
          S("resources", "Land, forest, water and soil",
             B(("Forests", "**ISFR 2023**: forest cover **21.76%** and forest plus tree cover **25.17%** of geographical area; National Forest Policy 1988 goal is **33%**."),
@@ -280,7 +280,7 @@ def build():
                 ["Hydro-meteorological", "Cyclone, flood, drought, cloudburst, heat wave, cold wave, lightning"],
                 ["Biological", "Epidemics, pest attacks"],
                 ["Technological / human-made", "Industrial accidents (Bhopal 1984), fires, nuclear accidents"]]),
-            FIG(fig("seismic-zones", "Seismic zoning in IS 1893 (Part 1): 2016", "Four zones, II (lowest) to V (highest)", as_of="2016-12-01", stale_by="2027-06-15", inst="Bureau of Indian Standards")),
+            FIG(fig("seismic-zones", "Seismic zoning in IS 1893 (Part 1): 2016", "Four zones, II (lowest) to V (highest); a 2025 revision adding Zone VI was withdrawn in March 2026", as_of="2026-03-03", stale_by="2027-06-15", inst="Bureau of Indian Standards")),
             B("The Himalayan arc, the North-East, Kutch and the Andaman and Nicobar Islands are the highest-risk seismic areas.",
               "Major events: Latur earthquake (1993), Odisha super cyclone (1999), Bhuj earthquake (26 January 2001), Indian Ocean tsunami (26 December 2004), Kedarnath floods (2013), Kerala floods (2018).",
               "Climate change raises the frequency of heat waves, extreme rainfall and intense cyclones, so adaptation now forms part of disaster planning.",
@@ -387,6 +387,7 @@ def build():
          ("napcc", "When was the NAPCC released, and how many missions does it have?", "30 June 2008; eight national missions.", "napcc"),
          ("missions", "Name three NAPCC missions.", "Solar; enhanced energy efficiency; sustainable habitat; water; Himalayan ecosystem; Green India; sustainable agriculture; strategic knowledge for climate change.", "napcc"),
          ("ndc", "What is India's 2030 emissions-intensity target?", "Reduce emissions intensity of GDP by 45% from the 2005 level (updated NDC, August 2022).", "agreements"),
+         ("ndc35", "What does India's NDC for 2031–2035 commit to?", "A 47% cut in emissions intensity of GDP from 2005 by 2035 and about 60% non-fossil power capacity; submitted 24 April 2026.", "agreements"),
          ("ramsar", "Which is the oldest of the major environmental treaties?", "The Ramsar Convention on wetlands, 1971.", "agreements"),
          ("kigali", "What did the Kigali Amendment do?", "Added hydrofluorocarbons (HFCs) to the Montreal Protocol for phase-down (2016).", "agreements")],
         [S("epa", "Environment (Protection) Act, 1986",
@@ -426,7 +427,8 @@ def build():
                 ["Paris Agreement", "2015", "NDCs; well below 2 °C, pursue 1.5 °C"],
                 ["Kigali Amendment", "2016", "HFC phase-down"],
                 ["Kunming–Montreal Global Biodiversity Framework", "2022", "30% of land and sea protected by 2030"]]),
-            FIG(fig("india-ndc", "India's updated NDC (2030)", "45% cut in emissions intensity of GDP from 2005; 50% non-fossil power capacity", as_of="2022-08-26", stale_by="2027-06-15", inst="Ministry of Environment, Forest and Climate Change"))),
+            FIG(fig("india-ndc", "India's updated NDC (2030)", "45% cut in emissions intensity of GDP from 2005; 50% non-fossil power capacity", as_of="2022-08-26", stale_by="2027-06-15", inst="Ministry of Environment, Forest and Climate Change"),
+                fig("india-ndc-2035", "India\'s NDC for 2031–2035", "47% cut in emissions intensity of GDP from 2005 by 2035; about 60% non-fossil power capacity", as_of="2026-04-24", stale_by="2027-12-15", inst="Ministry of Environment, Forest and Climate Change"))),
          S("apply", "Applying it",
             WE("Match each problem to the right instrument: (a) a factory discharging beyond standards; (b) a city needing energy-efficient buildings; (c) export of e-waste to India; (d) HFCs in air-conditioners.",
                ["(a) EPA section 7 (and the Water Act): domestic law.", "(b) National Mission on Sustainable Habitat (NAPCC).", "(c) Basel Convention (1989).", "(d) Kigali Amendment to the Montreal Protocol (2016)."],

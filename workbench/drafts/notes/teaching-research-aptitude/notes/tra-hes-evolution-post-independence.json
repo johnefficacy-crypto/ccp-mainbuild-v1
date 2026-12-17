@@ -161,9 +161,9 @@
           "items": [
             {
               "key": "aishe-count",
-              "claim": "Universities and colleges (AISHE 2021–22)",
-              "value": "1,168 universities and 45,473 colleges",
-              "as_of": "2024-01-25",
+              "claim": "Universities and colleges registered (AISHE 2023–24)",
+              "value": "1,289 universities and 48,246 colleges; report released July 2026",
+              "as_of": "2026-07-08",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Education (AISHE)"

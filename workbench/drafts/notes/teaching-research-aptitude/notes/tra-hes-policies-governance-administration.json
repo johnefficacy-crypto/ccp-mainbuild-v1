@@ -19,7 +19,7 @@
     "National Education Policy 2020, Ministry of Education, Government of India",
     "NAAC Manuals for Universities and Colleges; National Institutional Ranking Framework (Ministry of Education)"
   ],
-  "one_line": "Higher education rests on Union List Entry 66 and Concurrent List Entry 25; the UGC and sectoral councils regulate, NAAC and NIRF assess, and NEP 2020 proposes HECI.",
+  "one_line": "Higher education rests on Union List Entry 66 and Concurrent List Entry 25; the UGC and sectoral councils regulate, NAAC and NIRF assess; a 2025 Bill would set up a single regulator.",
   "est_minutes": 6,
   "remember": [
     {
@@ -285,6 +285,9 @@
             },
             {
               "text": "Medical and legal education remain outside HECI."
+            },
+            {
+              "text": "The **Viksit Bharat Shiksha Adhishthan Bill, 2025** (introduced **15 December 2025**, referred to a **Joint Parliamentary Committee**) gives HECI its form: one Commission with **three** councils for regulation, accreditation and standards, replacing the **UGC, AICTE and NCTE**. Funding stays with the Ministry, so the fourth vertical is dropped."
             }
           ]
         },

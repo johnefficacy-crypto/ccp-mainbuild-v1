@@ -386,7 +386,7 @@ def build():
             B(("COPE", "Committee on Publication Ethics, 1997: flowcharts for handling misconduct."),
               ("Salami slicing", "Least publishable units from one study."),
               ("Journal quality", "UGC ran the UGC-CARE reference list of journals from 2019 and discontinued it in 2025, leaving institutions to judge journal quality on stated parameters.")),
-            FIG(fig("ugc-care", "Status of the UGC-CARE journal list", "Discontinued by UGC in 2025; UGC issued suggestive parameters for choosing peer-reviewed journals", as_of="2025-02-01", stale_by="2027-06-15", inst="University Grants Commission")),
+            FIG(fig("ugc-care", "Status of the UGC-CARE journal list", "Discontinued from 11 February 2025; suggestive parameters for choosing journals issued 16 July 2025", as_of="2025-07-16", stale_by="2027-06-15", inst="University Grants Commission")),
             CP("Fabrication", "Inventing data or results that were never obtained.",
                "Falsification", "Altering or selectively omitting real data so the record is inaccurate.",
                "Invented versus distorted data.",

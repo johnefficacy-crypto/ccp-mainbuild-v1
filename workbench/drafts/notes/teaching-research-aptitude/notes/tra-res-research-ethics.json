@@ -255,8 +255,8 @@
             {
               "key": "ugc-care",
               "claim": "Status of the UGC-CARE journal list",
-              "value": "Discontinued by UGC in 2025; UGC issued suggestive parameters for choosing peer-reviewed journals",
-              "as_of": "2025-02-01",
+              "value": "Discontinued from 11 February 2025; suggestive parameters for choosing journals issued 16 July 2025",
+              "as_of": "2025-07-16",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "University Grants Commission"
