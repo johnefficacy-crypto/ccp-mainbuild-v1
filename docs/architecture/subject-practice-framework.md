@@ -227,6 +227,24 @@ default false` (IPL-g); nothing writes it yet. Both columns are server-written o
 SEC-FIX-1d (migration 344) leaves clients owner-SELECT on the table. Mastery reads and writes
 are unchanged (IPL-f).
 
+**Shared practice shell (IPL-3).** `features/study/practice/PracticeShell` plays any objective
+practice attempt from `GET /api/study/mocks/attempts/{id}`. That read now also returns the
+frozen `presentation_mode` and each question's `stimulus_set_key` and `checked`; it still
+withholds every key. Adjacent questions sharing a `stimulus_set_key` form one set (IPL-c), and
+its passage or table shows once in a `StimulusPanel`: beside the questions, and sticky, on a wide
+container; above them on a narrow one. Topic ordering keeps a PYQ set contiguous
+(`pyq_practice._pyq_set_anchors`): the set sorts at its newest year and lowest row id, and a pool
+with no shared stimulus orders exactly as before. Check follows the frozen presentation mode
+(IPL-a). In `learn` and `practise` an answered question shows a Check button; the verdict,
+correct answer, explanation and strategies then show under it, and its controls lock (IPL-b). A
+late answer save refused 409 `answer_locked` is treated as saved. `timed`, a `topic_pyq`
+fallback and mocks have no Check: answer, submit, then review. Submit ends every set, and the
+review marks questions checked during it. Reordering uses one shared primitive, `ReorderList`
+(IPL-h): native HTML5 drag, tap-swap, Space plus the arrow keys, and an `aria-live`
+announcement, with no dependency. A sequence question whose frozen record does not validate
+still renders as a plain MCQ. English drills is the first tenant, with a Learn | Practise choice
+remembered per device. Stimulus media (images and charts) is not yet carried on the snapshot.
+
 ---
 
 ## 3. Quant

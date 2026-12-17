@@ -917,6 +917,9 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             # IPL-2: the answer was checked (and is locked). The verdict is
             # fetched by calling check again; no key is exposed here.
             "checked": bool((r or {}).get("checked_at")),
+            # IPL-3 (IPL-c): questions sharing this key form one set and render
+            # under one stimulus. Frozen by interactive practice; None otherwise.
+            "stimulus_set_key": snap.get("stimulus_set_key"),
         })
 
     time_remaining = _practice_aware_time_remaining_sec(attempt, snapshot)
@@ -938,6 +941,10 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
         # ADAPT-1: the generated mode, and for an adaptive mock the topics it
         # picked and why (frozen at start; read-only here).
         "mode": attempt_mode(snapshot),
+        # IPL-3 (IPL-a): learn / practise / timed, frozen at launch for an
+        # interactive_practice attempt; None for every other attempt. Check is
+        # offered only for learn and practise.
+        "presentation_mode": snapshot.get("presentation_mode"),
         "adaptive_plan": snapshot.get("adaptive_plan"),
         # MOCK-FIX-3: timing blocks — plan + server runtime, and the open
         # block's remaining seconds computed from its entered_at.

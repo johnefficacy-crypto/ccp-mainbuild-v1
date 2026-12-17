@@ -65,19 +65,6 @@ export function matchArrangement(optionOrders, arrangement) {
   return hit ? hit[0] : null;
 }
 
-export function moveItem(arr, from, to) {
-  if (from == null || to == null || from === to) return arr;
-  const next = arr.slice();
-  const [x] = next.splice(from, 1);
-  next.splice(to, 0, x);
-  return next;
-}
-
-export function swapItems(arr, a, b) {
-  const next = arr.slice();
-  [next[a], next[b]] = [next[b], next[a]];
-  return next;
-}
 
 // ── device-local resume pointer ────────────────────────────────────────────
 // Only the attempt id lives on the device. Answers, grading and mastery are on
@@ -106,5 +93,29 @@ export function clearAttemptPointer(topicId) {
     window.localStorage.removeItem(KEY(topicId));
   } catch (e) {
     /* ignore */
+  }
+}
+
+// ── device-local presentation mode (IPL-a) ─────────────────────────────────
+// Learn | Practise, remembered per device and sent as `presentation_mode` at
+// launch. `timed` is not offered here yet: it has no countdown (IPL-1).
+export const DRILL_PRESENTATION_MODES = Object.freeze(["learn", "practise"]);
+const MODE_KEY = "ccp-english-drills:presentation-mode";
+
+export function loadPresentationMode() {
+  try {
+    const v = window.localStorage.getItem(MODE_KEY);
+    return DRILL_PRESENTATION_MODES.includes(v) ? v : "practise";
+  } catch (e) {
+    return "practise";
+  }
+}
+
+export function savePresentationMode(mode) {
+  if (!DRILL_PRESENTATION_MODES.includes(mode)) return;
+  try {
+    window.localStorage.setItem(MODE_KEY, mode);
+  } catch (e) {
+    /* storage blocked — the choice lasts for this page only */
   }
 }

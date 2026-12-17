@@ -327,12 +327,70 @@ def _authored_rows_for_targets(
     ]
 
 
-def _topic_order_key(r: dict) -> tuple:
+def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """Sort anchors that keep a PYQ stimulus set contiguous (IPL-3, IPL-c).
+
+    A PYQ row's set is the lineage ``pyq_stimulus_id`` of its first stimulus in
+    display order: the rule :func:`stimulus_set_key` freezes. Only a set with
+    two or more rows in ``rows`` gets an anchor: every member sorts at the
+    set's newest year and its lowest row id, so the set lands where its first
+    member would have and stays together. A row in no shared set gets no
+    anchor and keeps its exact pre-IPL-3 position relative to other such rows.
+    Fail-closed on a read failure, like the freeze that reads the same table.
+    """
+    pyq_ids = [str(r["id"]) for r in rows if r.get("pyq_question_id")]
+    if len(pyq_ids) < 2:
+        return {}
+    stimuli: list[dict] = []
+    for chunk in _chunks(pyq_ids, _ID_BATCH):
+        page = safe_required(
+            lambda c=chunk: sb.table("mock_question_stimuli")
+            .select("id,mock_question_id,pyq_stimulus_id,display_order")
+            .in_("mock_question_id", c)
+            .execute(),
+            op="pyq_practice.set_anchors",
+            log=logger,
+            allow_empty=True,
+        )
+        if page is None:
+            raise RuntimeError("pyq_practice: could not read PYQ stimuli to order stimulus sets")
+        stimuli.extend(page)
+    first: dict[str, tuple] = {}
+    for st in stimuli:
+        if not st.get("pyq_stimulus_id"):
+            continue
+        qid = str(st.get("mock_question_id"))
+        rank = (st.get("display_order") is None, _num(st.get("display_order")), str(st.get("id")))
+        if qid not in first or rank < first[qid][0]:
+            first[qid] = (rank, str(st["pyq_stimulus_id"]))
+    members: dict[str, list[dict]] = {}
+    by_id = {str(r["id"]): r for r in rows if r.get("pyq_question_id")}
+    for qid, (_rank, sid) in first.items():
+        if qid in by_id:
+            members.setdefault(sid, []).append(by_id[qid])
+    anchors: dict[str, tuple[int, str]] = {}
+    for group in members.values():
+        if len(group) < 2:
+            continue
+        anchor = (
+            max(int(r.get("pyq_year") or 0) for r in group),
+            min(str(r["id"]) for r in group),
+        )
+        for r in group:
+            anchors[str(r["id"])] = anchor
+    return anchors
+
+
+def _topic_order_key(r: dict, anchors: dict[str, tuple[int, str]] | None = None) -> tuple:
     """Topic-mode order: PYQ rows first, newest year then id (the pre-authored
-    order, unchanged); then authored rows with each case set kept contiguous
-    (``metadata.stimulus_group``), then id."""
+    order, unchanged), with a shared-stimulus PYQ set kept contiguous at its
+    anchor (:func:`_pyq_set_anchors`); then authored rows with each case set
+    kept contiguous (``metadata.stimulus_group``), then id."""
     if r.get("pyq_question_id"):
-        return (0, -(r.get("pyq_year") or 0), "", str(r.get("id")))
+        rid = str(r.get("id"))
+        anchor = (anchors or {}).get(rid)
+        year, lead = anchor if anchor else (r.get("pyq_year") or 0, rid)
+        return (0, -year, "", lead, rid)
     meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
     group = meta.get("stimulus_group")
     return (1, 0, str(group) if group else str(r.get("id")), str(r.get("id")))
@@ -451,7 +509,8 @@ def select_practice_rows(
             )
         pool.sort(key=_key)
     else:  # topic: newest PYQ year first, then id; authored rows after PYQ
-        pool.sort(key=_topic_order_key)
+        anchors = _pyq_set_anchors(sb, pool)
+        pool.sort(key=lambda r: _topic_order_key(r, anchors))
         return _cap_topic_rows(pool, limit)
     return pool[:limit]
 
@@ -776,7 +835,8 @@ def select_rollup_practice_rows(
             pool.append(r)
     if not pool:
         return []
-    pool.sort(key=_topic_order_key)
+    anchors = _pyq_set_anchors(sb, pool)
+    pool.sort(key=lambda r: _topic_order_key(r, anchors))
     return _cap_topic_rows(pool, limit)
 
 
