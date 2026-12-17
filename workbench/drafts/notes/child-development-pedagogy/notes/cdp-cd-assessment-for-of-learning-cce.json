@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-assessment-for-of-learning-cce",
+  "title": "Assessment for and of learning; school-based assessment and CCE",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "e71c873e-0016-45e1-8817-54123230f9da",
+    "microtopic_name": "Assessment for learning vs assessment of learning; School-Based Assessment, CCE"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Sections 29(2)(h) and 16 (as amended 2019)",
+    "P. Black and D. Wiliam, Inside the Black Box (1998)",
+    "National Education Policy 2020 (Ministry of Education) (holistic progress card, PARAKH)"
+  ],
+  "one_line": "Assessment of learning sums up achievement; assessment for learning gives ongoing feedback to improve teaching; CCE under RTE Section 29(2)(h) covers scholastic and co-scholastic areas continuously.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "of",
+      "prompt": "What is assessment of learning?",
+      "answer": "Summative assessment at the end of a unit or term to judge and report achievement.",
+      "section_key": "types"
+    },
+    {
+      "key": "for",
+      "prompt": "What is assessment for learning?",
+      "answer": "Formative assessment during teaching that gives feedback to adjust teaching and help learners improve.",
+      "section_key": "types"
+    },
+    {
+      "key": "as",
+      "prompt": "What is assessment as learning?",
+      "answer": "Learners assess themselves and peers, building metacognition and self-regulation.",
+      "section_key": "types"
+    },
+    {
+      "key": "cce-rte",
+      "prompt": "Which RTE provision requires CCE?",
+      "answer": "Section 29(2)(h): comprehensive and continuous evaluation of the child's understanding and ability to apply it.",
+      "section_key": "cce"
+    },
+    {
+      "key": "comprehensive",
+      "prompt": "What does 'comprehensive' in CCE mean?",
+      "answer": "Covering both scholastic (subjects) and co-scholastic (life skills, attitudes, arts, health) areas.",
+      "section_key": "cce"
+    },
+    {
+      "key": "continuous",
+      "prompt": "What does 'continuous' in CCE mean?",
+      "answer": "Assessment spread through the teaching–learning process, not only at term end.",
+      "section_key": "cce"
+    },
+    {
+      "key": "hpc",
+      "prompt": "What does NEP 2020 propose in place of marks-only report cards?",
+      "answer": "A 360-degree holistic progress card with self, peer and teacher assessment.",
+      "section_key": "now"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Three purposes of assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Of learning",
+            "For learning",
+            "As learning"
+          ],
+          "rows": [
+            [
+              "Type",
+              "Summative",
+              "Formative",
+              "Self and peer"
+            ],
+            [
+              "When",
+              "End of unit or term",
+              "During teaching",
+              "During learning"
+            ],
+            [
+              "Purpose",
+              "Judge, grade, certify",
+              "Improve teaching and learning",
+              "Build self-monitoring"
+            ],
+            [
+              "Who uses it",
+              "School, parents, system",
+              "Teacher and learner",
+              "Learner"
+            ],
+            [
+              "Tools",
+              "Term tests, board exams",
+              "Questioning, observation, quick checks, feedback",
+              "Checklists, rubrics, journals"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Assessment for learning",
+            "definition": "Ongoing, formative checks used to give feedback and change teaching."
+          },
+          "b": {
+            "term": "Assessment of learning",
+            "definition": "End-point, summative judgement of what has been learnt."
+          },
+          "difference": "'For' improves learning now; 'of' reports learning afterwards.",
+          "test": "Will the result change tomorrow's lesson? Then it is for learning.",
+          "common_error": "Calling a unit test formative just because it is short."
+        }
+      ]
+    },
+    {
+      "key": "cce",
+      "title": "Continuous and comprehensive evaluation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**RTE Act 2009, Section 29(2)(h)** requires **comprehensive and continuous evaluation** of the child's understanding of knowledge and ability to apply it. **Continuous** means regular and built into teaching; **comprehensive** means both **scholastic** and **co-scholastic** areas."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scholastic",
+              "text": "Subject learning: languages, mathematics, EVS, science, social science."
+            },
+            {
+              "label": "Co-scholastic",
+              "text": "Life skills, attitudes and values, work education, arts, health and physical education."
+            },
+            {
+              "label": "Tools",
+              "text": "Observation, anecdotal records, portfolios, projects, oral work, checklists, rating scales, self and peer assessment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "School-based assessment and recent changes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "School-based assessment means teachers assess their own pupils continuously, using varied tools, as part of teaching rather than relying only on external exams."
+            },
+            {
+              "text": "NEP 2020 moves assessment from rote recall to competencies and proposes a **holistic progress card** and a national assessment centre, **PARAKH**."
+            },
+            {
+              "text": "Feedback should be specific and descriptive (what was done well, what to improve), not just a grade."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cbse-cce-end",
+              "claim": "CBSE scheme of CCE with FA/SA for Classes IX–X",
+              "value": "Replaced from 2017–18 by a uniform system with a compulsory Class X board examination",
+              "as_of": "2017-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "CBSE"
+            },
+            {
+              "key": "rte-no-detention",
+              "claim": "Status of no-detention under RTE Section 16",
+              "value": "RTE (Amendment) Act, 2019 lets States hold back children in Classes 5 and 8 after a re-examination",
+              "as_of": "2019-01-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Law and Justice (Gazette of India)"
+            },
+            {
+              "key": "central-rules-2024",
+              "claim": "No-detention in Central Government schools (KVs, JNVs)",
+              "value": "Ended by RTE amendment rules notified by the Ministry of Education in December 2024",
+              "as_of": "2024-12-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "After teaching fractions, a teacher asks each child to show 3/4 on a paper strip and notices half the class shade three parts of unequal size. What kind of assessment is this and what next?",
+          "steps": [
+            "The check happens during teaching and informs the next step: assessment for learning.",
+            "The error shows the idea of equal parts is missing.",
+            "She re-teaches equal partitioning with folding before moving on."
+          ],
+          "answer": "Formative assessment; use the finding to re-teach equal parts."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the same test be formative and summative?",
+              "a": "Yes. What matters is how the result is used: if it changes teaching and gives learners feedback it serves learning; if it is only recorded and reported it is summative."
+            },
+            {
+              "q": "Does CCE mean more tests?",
+              "a": "No. It means assessment woven into teaching through observation, discussion and tasks, not frequent formal tests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Tools of CCE",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Anecdotal record",
+              "definition": "Brief factual note of a significant incident in a child's behaviour or learning."
+            },
+            {
+              "term": "Portfolio",
+              "definition": "Purposeful collection of a child's work over time showing progress."
+            },
+            {
+              "term": "Rubric",
+              "definition": "Scoring guide with criteria and levels of quality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Identify the type from a scenario: feedback during class is assessment for learning; distractor 'of learning'."
+            },
+            {
+              "angle": "CCE comprehensive = scholastic plus co-scholastic; trap 'covers more chapters'."
+            },
+            {
+              "angle": "RTE section for CCE: 29(2)(h); distractor Section 17 (physical punishment)."
+            },
+            {
+              "angle": "Best feedback: descriptive and specific; trap 'marks and rank'."
+            },
+            {
+              "angle": "Assessment as learning involves self and peer assessment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

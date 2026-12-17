@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-concept-of-development-and-learning",
+  "title": "Development: concept, growth vs development, and its link with learning",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "2402dc99-f7f2-453f-a170-960f854abf50",
+    "microtopic_name": "Concept of development and its relationship with learning"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "E. B. Hurlock, Developmental Psychology / Child Development",
+    "L. S. Vygotsky, Mind in Society (1978)"
+  ],
+  "one_line": "Development is lifelong, qualitative and quantitative change across physical, cognitive, social and emotional domains; it sets readiness for learning, and learning in turn drives further development.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "growth-dev",
+      "prompt": "How does growth differ from development?",
+      "answer": "Growth is quantitative and measurable (height, weight) and stops at maturity; development is qualitative and quantitative and continues through life.",
+      "section_key": "growth"
+    },
+    {
+      "key": "maturation",
+      "prompt": "What is maturation?",
+      "answer": "Change that unfolds from the genetic blueprint with age, independent of training, such as walking or puberty.",
+      "section_key": "maturation"
+    },
+    {
+      "key": "readiness",
+      "prompt": "What does 'readiness' mean for a teacher?",
+      "answer": "The point at which maturation and prior learning let a child benefit from a new task; teaching before it wastes effort.",
+      "section_key": "maturation"
+    },
+    {
+      "key": "domains",
+      "prompt": "Name the four domains of development CTET uses.",
+      "answer": "Physical (motor), cognitive, social, and emotional; they are interrelated, so change in one affects the others.",
+      "section_key": "domains"
+    },
+    {
+      "key": "stages-age",
+      "prompt": "What ages define childhood stages in Indian texts?",
+      "answer": "Infancy 0–2, early childhood 2–6, later childhood 6–11 or 12, adolescence about 12–18.",
+      "section_key": "domains"
+    },
+    {
+      "key": "vyg-link",
+      "prompt": "What is Vygotsky's view of learning and development?",
+      "answer": "Learning leads development: well-organised learning in the zone of proximal development pulls development forward.",
+      "section_key": "link"
+    },
+    {
+      "key": "piaget-link",
+      "prompt": "What is Piaget's view of learning and development?",
+      "answer": "Development precedes learning: a child can learn only what the current stage of cognitive structures allows.",
+      "section_key": "link"
+    }
+  ],
+  "sections": [
+    {
+      "key": "growth",
+      "title": "Growth and development",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CTET opens the Child Development syllabus with the **concept of development** because every later unit assumes it. **Growth** is an increase in size or quantity: height, weight, vocabulary count. **Development** is the sum of orderly, progressive changes, both **quantitative and qualitative**, that lead to maturity and continue across the **life span**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Growth",
+            "Development"
+          ],
+          "rows": [
+            [
+              "Quantitative change",
+              "Quantitative and qualitative change"
+            ],
+            [
+              "Measurable (centimetres, kilograms)",
+              "Observed and inferred (reasoning, empathy)"
+            ],
+            [
+              "Stops at physical maturity",
+              "Lifelong, from conception to old age"
+            ],
+            [
+              "Part of development",
+              "Wider: includes growth"
+            ],
+            [
+              "Mainly physical",
+              "Physical, cognitive, social, emotional, moral"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "domains",
+      "title": "Domains and stages",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Examples of change"
+          ],
+          "rows": [
+            [
+              "Physical and motor",
+              "Gross motor (running), fine motor (holding a pencil), puberty"
+            ],
+            [
+              "Cognitive",
+              "Attention, memory, reasoning, problem solving, language"
+            ],
+            [
+              "Social",
+              "Relationships, cooperation, roles, peer group"
+            ],
+            [
+              "Emotional",
+              "Recognising and regulating feelings, self-concept"
+            ],
+            [
+              "Moral",
+              "Judging right and wrong (Kohlberg)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Indian teacher-education texts divide childhood into **infancy (0–2)**, **early childhood (2–6)**, **later childhood (6–11/12)** and **adolescence (about 12–18)**. CTET Paper I covers ages 6–11 and Paper II ages 11–14, so later childhood and early adolescence matter most."
+        }
+      ]
+    },
+    {
+      "key": "maturation",
+      "title": "Maturation, learning and readiness",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Maturation",
+              "text": "Genetically timed change that needs no practice: crawling, walking, puberty."
+            },
+            {
+              "label": "Learning",
+              "text": "A relatively permanent change in behaviour from experience or practice."
+            },
+            {
+              "label": "Readiness",
+              "text": "Maturation plus prior learning that makes a new task possible. Forcing writing before fine-motor control develops causes failure and anxiety, not learning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "link",
+      "title": "How development and learning relate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Thinker",
+            "Position",
+            "Classroom meaning"
+          ],
+          "rows": [
+            [
+              "Piaget",
+              "Development precedes learning",
+              "Match tasks to the child's stage"
+            ],
+            [
+              "Vygotsky",
+              "Learning leads development",
+              "Teach slightly ahead, with support, in the ZPD"
+            ],
+            [
+              "Behaviourists",
+              "Development is accumulated learning",
+              "Shape behaviour step by step"
+            ],
+            [
+              "NCF 2005",
+              "Children construct knowledge actively",
+              "Activities, talk and exploration over rote"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 1 teacher finds that many children cannot copy letters neatly but can identify and say them. What should she conclude?",
+          "steps": [
+            "Copying letters needs fine-motor control, which develops with maturation.",
+            "Identifying and saying letters shows the cognitive learning is under way.",
+            "Pushing neat writing now ignores readiness; giving clay, drawing and tracing builds the motor base."
+          ],
+          "answer": "Development in the motor domain lags the cognitive domain; provide readiness activities rather than more copying drills."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Growth",
+            "definition": "Increase in size or amount; quantitative, measurable, ends at physical maturity."
+          },
+          "b": {
+            "term": "Development",
+            "definition": "Orderly qualitative and quantitative change across domains, continuing throughout life."
+          },
+          "difference": "Growth is one part of development; development also covers quality of functioning.",
+          "test": "Can it be measured with a ruler or scale alone? Then it is growth.",
+          "common_error": "Saying development stops at adolescence or that it is only physical."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does development ever stop?",
+              "a": "No. Physical growth stops at maturity, but cognitive, social and emotional development continue across adulthood; this is the life-span view."
+            },
+            {
+              "q": "Is maturation the same for every child?",
+              "a": "The sequence is common; the timing differs. A teacher should treat a late walker or late reader as varying in pace, not as deficient."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement 'development is lifelong and qualitative as well as quantitative' is correct; distractor: 'development stops at adulthood'."
+            },
+            {
+              "angle": "Growth vs development: growth is quantitative; distractor reverses the two."
+            },
+            {
+              "angle": "Scenario on a child not ready to write: right option gives readiness activities; trap is extra drill or punishment."
+            },
+            {
+              "angle": "Piaget vs Vygotsky on learning and development: 'learning leads development' is Vygotsky."
+            },
+            {
+              "angle": "Domains are interrelated: a child's illness can affect social and cognitive progress; distractor treats domains as separate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
