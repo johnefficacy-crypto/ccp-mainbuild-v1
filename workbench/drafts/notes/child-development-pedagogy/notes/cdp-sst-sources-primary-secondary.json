@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-sources-primary-secondary",
+  "title": "Sources: primary and secondary",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "cd4b14a5-c9d6-4ed5-8397-c130f805f2b8",
+    "microtopic_name": "Sources - Primary & Secondary"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "NCERT, Our Pasts I–III (Classes VI–VIII)"
+  ],
+  "one_line": "Primary sources come from the time or the people studied (inscriptions, coins, manuscripts, letters, photographs, eyewitness accounts); secondary sources interpret them later (textbooks, histories). Children learn history by questioning both.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "primary",
+      "prompt": "What is a primary source?",
+      "answer": "Material produced at the time, or by someone directly involved, such as an inscription, coin, diary or photograph.",
+      "section_key": "types"
+    },
+    {
+      "key": "secondary",
+      "prompt": "What is a secondary source?",
+      "answer": "A later account that interprets primary sources, such as a textbook or history book.",
+      "section_key": "types"
+    },
+    {
+      "key": "epigraphy",
+      "prompt": "What is epigraphy?",
+      "answer": "The study of inscriptions on stone, metal or other durable surfaces.",
+      "section_key": "types"
+    },
+    {
+      "key": "numismatics",
+      "prompt": "What is numismatics?",
+      "answer": "The study of coins.",
+      "section_key": "types"
+    },
+    {
+      "key": "manuscript",
+      "prompt": "What were early Indian manuscripts written on?",
+      "answer": "Palm leaves or the bark of the birch tree (bhoj patra), later on paper.",
+      "section_key": "types"
+    },
+    {
+      "key": "questions",
+      "prompt": "Name three questions to ask of any source.",
+      "answer": "Who made it? When and why? What does it show and leave out?",
+      "section_key": "using"
+    },
+    {
+      "key": "archaeology",
+      "prompt": "What do archaeologists study?",
+      "answer": "Material remains: buildings, tools, pottery, ornaments, bones, found by exploration and excavation.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Types of sources",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Primary source",
+            "definition": "Created at the time or by a participant or eyewitness."
+          },
+          "b": {
+            "term": "Secondary source",
+            "definition": "Created later by someone interpreting primary sources."
+          },
+          "difference": "Primary is first-hand; secondary is an interpretation.",
+          "test": "Was the creator present at the time or event?",
+          "common_error": "Treating the textbook as a primary source."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Examples",
+            "Field"
+          ],
+          "rows": [
+            [
+              "Archaeological",
+              "Buildings, pottery, tools, ornaments, bones",
+              "Archaeology"
+            ],
+            [
+              "Inscriptions",
+              "Ashoka's edicts, copper-plate grants",
+              "Epigraphy"
+            ],
+            [
+              "Coins",
+              "Punch-marked coins, Kushana and Gupta gold coins",
+              "Numismatics"
+            ],
+            [
+              "Manuscripts",
+              "Texts on palm leaf and birch bark",
+              "Literary sources"
+            ],
+            [
+              "Records and letters",
+              "Official documents, diaries, letters",
+              "Archives"
+            ],
+            [
+              "Visual",
+              "Paintings, photographs, maps of the time",
+              "Visual sources"
+            ],
+            [
+              "Oral",
+              "Eyewitness accounts, folk songs",
+              "Oral history"
+            ],
+            [
+              "Secondary",
+              "Textbooks, history books, encyclopaedias",
+              "Interpretation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NCERT's **Our Pasts I** (Class VI) introduces these sources early: manuscripts written on **palm leaf** or **birch bark**, inscriptions, and archaeological finds."
+        }
+      ]
+    },
+    {
+      "key": "using",
+      "title": "Using sources in class",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Question the source",
+              "text": "Who made it? When? Why? For whom?"
+            },
+            {
+              "label": "Look for bias and silence",
+              "text": "Whose voice is missing: women, peasants, labourers?"
+            },
+            {
+              "label": "Corroborate",
+              "text": "Compare with other sources."
+            },
+            {
+              "label": "Infer",
+              "text": "What can we learn that the source does not state directly?"
+            },
+            {
+              "label": "Handle replicas",
+              "text": "Coins, pottery shards, copies of inscriptions, old photographs."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Corroboration",
+              "definition": "Checking one source against others."
+            },
+            {
+              "term": "Excavation",
+              "definition": "Digging a site systematically to uncover remains."
+            },
+            {
+              "term": "Archive",
+              "definition": "A place where historical records and documents are kept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 6 teacher shows a photograph of an Ashokan inscription. How can she use it?",
+          "steps": [
+            "Explain it is a primary source from Ashoka's time.",
+            "Ask: why carve on rock? Who was it for? What message does it give?",
+            "Compare with a textbook passage about Ashoka (secondary).",
+            "Discuss what the inscription tells us and what it does not."
+          ],
+          "answer": "Use the source to ask questions and compare with a secondary account."
+        },
+        {
+          "type": "paragraph",
+          "text": "Working with sources shows children that **history is constructed from evidence** and that interpretations can differ. This is more valuable than memorising the conclusions."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are primary sources always more reliable?",
+              "a": "Not always. They are first-hand but may be biased or incomplete; secondary sources may combine many primary sources carefully."
+            },
+            {
+              "q": "Is a modern photograph of an ancient temple primary?",
+              "a": "For the temple's present state, yes; for its ancient history, the building itself is the primary source and the photograph a record of it."
+            },
+            {
+              "q": "Can a newspaper be a primary source?",
+              "a": "Yes, for the time it was published, such as a 1947 newspaper reporting Independence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "How historians work with sources",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Historians **find** sources (in archives, excavations, libraries, communities), **date** them, **check** their authenticity, **read** them closely, **compare** them with others, and then **write** an interpretation. Children can follow a simplified version: look at a source, ask questions, compare with another, and write what they conclude and how sure they are."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Studies"
+          ],
+          "rows": [
+            [
+              "Archaeology",
+              "Material remains"
+            ],
+            [
+              "Epigraphy",
+              "Inscriptions"
+            ],
+            [
+              "Numismatics",
+              "Coins"
+            ],
+            [
+              "Palaeography",
+              "Old handwriting and scripts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why teach children about sources at all?",
+              "a": "So they understand that history is built from evidence and can judge claims they meet in books, media and conversation."
+            },
+            {
+              "q": "Are travellers' accounts primary sources?",
+              "a": "Yes, for what the traveller saw, though they may misunderstand local customs; they are read alongside other sources."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify a source: a coin is primary; a textbook is secondary."
+            },
+            {
+              "angle": "Epigraphy is inscriptions; numismatics is coins."
+            },
+            {
+              "angle": "Best use of sources: question and compare; trap 'memorise what the source says'."
+            },
+            {
+              "angle": "Manuscripts on palm leaf and birch bark."
+            },
+            {
+              "angle": "Primary sources may be biased; trap 'primary sources are always true'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

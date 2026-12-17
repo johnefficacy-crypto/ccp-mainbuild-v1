@@ -1,0 +1,309 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-critical-thinking",
+  "title": "Developing critical thinking in social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "7be244c2-a81a-4bbd-aab7-b937bfcac527",
+    "microtopic_name": "Developing Critical thinking"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "R. H. Ennis, definition of critical thinking (1987)"
+  ],
+  "one_line": "Critical thinking means judging claims by reasons and evidence: social science builds it through open questions, comparison of sources and viewpoints, detecting bias, and asking 'who says, why, and how do we know?'",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "How did Robert Ennis define critical thinking?",
+      "answer": "Reasonable, reflective thinking focused on deciding what to believe or do.",
+      "section_key": "what"
+    },
+    {
+      "key": "skills",
+      "prompt": "Name four critical thinking skills.",
+      "answer": "Analysis, interpretation, inference, evaluation, explanation, self-regulation.",
+      "section_key": "what"
+    },
+    {
+      "key": "bias",
+      "prompt": "What is bias in a source?",
+      "answer": "A one-sided view shaped by the author's interests, position or beliefs.",
+      "section_key": "how"
+    },
+    {
+      "key": "socratic",
+      "prompt": "What is Socratic questioning?",
+      "answer": "Probing questions that examine assumptions, evidence and implications.",
+      "section_key": "how"
+    },
+    {
+      "key": "perspectives",
+      "prompt": "How do multiple perspectives build critical thinking?",
+      "answer": "Comparing how different groups saw an event shows that interpretations depend on viewpoint and evidence.",
+      "section_key": "how"
+    },
+    {
+      "key": "fact-opinion",
+      "prompt": "What is the difference between fact and opinion?",
+      "answer": "A fact can be checked against evidence; an opinion is a judgement or belief.",
+      "section_key": "how"
+    },
+    {
+      "key": "bloom",
+      "prompt": "Which Bloom levels involve critical thinking?",
+      "answer": "Analyse and evaluate (and create) in the revised taxonomy.",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What critical thinking is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Robert Ennis** defined critical thinking as **reasonable, reflective thinking focused on deciding what to believe or do**. In social science it means not accepting a statement because it is in a book or said by an authority, but asking for **reasons and evidence**, considering **other viewpoints**, and reaching a **reasoned judgement**. NCF 2005 wants social science to develop children who can think independently and **question** received ideas, including those in textbooks."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "Social science example"
+          ],
+          "rows": [
+            [
+              "Analysis",
+              "Breaking down causes of a revolt"
+            ],
+            [
+              "Interpretation",
+              "Reading what a cartoon or photograph suggests"
+            ],
+            [
+              "Inference",
+              "Concluding from a map why a town grew at a river crossing"
+            ],
+            [
+              "Evaluation",
+              "Judging whether a source is reliable"
+            ],
+            [
+              "Explanation",
+              "Giving reasons for a position"
+            ],
+            [
+              "Self-regulation",
+              "Rethinking one's view after new evidence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How to develop it",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Open, 'why' and 'how' questions",
+              "text": "'Why did people support this law? Who opposed it?'"
+            },
+            {
+              "label": "Compare sources",
+              "text": "Two accounts of the same event from different sides."
+            },
+            {
+              "label": "Detect bias",
+              "text": "Who wrote it? For whom? What is left out?"
+            },
+            {
+              "label": "Fact and opinion",
+              "text": "Sort statements; check facts against evidence."
+            },
+            {
+              "label": "Debates and role play",
+              "text": "Argue a position you may not hold."
+            },
+            {
+              "label": "Socratic questioning",
+              "text": "Probe assumptions: 'What do you mean? How do you know? What if…?'"
+            },
+            {
+              "label": "Link to present",
+              "text": "Compare past and present issues: water, migration, equality."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fact",
+            "definition": "A statement that can be checked against evidence."
+          },
+          "b": {
+            "term": "Opinion",
+            "definition": "A personal judgement, belief or interpretation."
+          },
+          "difference": "Facts are verifiable; opinions are not.",
+          "test": "Could you prove it right or wrong with a source?",
+          "common_error": "Treating a textbook writer's interpretation as a fact."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 8 lesson presents a British official's account of 1857 calling it a 'mutiny'. How can the teacher build critical thinking?",
+          "steps": [
+            "Ask who wrote the account, when and why.",
+            "Compare it with an Indian account calling it a 'war of independence'.",
+            "Discuss why the words differ and what each side wanted to show.",
+            "Children write their own reasoned view using evidence from both."
+          ],
+          "answer": "Source comparison, bias detection and evidence-based judgement."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Bias",
+              "definition": "One-sidedness in a source due to the author's position or interests."
+            },
+            {
+              "term": "Perspective",
+              "definition": "The point of view from which an event is seen."
+            },
+            {
+              "term": "Evidence",
+              "definition": "Information from sources that supports or challenges a claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Will questioning textbooks confuse children?",
+              "a": "It teaches them that knowledge rests on evidence; the teacher guides them to weigh it, not to reject everything."
+            },
+            {
+              "q": "Can young children think critically?",
+              "a": "Yes, at their level: comparing two stories, asking 'is this fair?' and giving reasons."
+            },
+            {
+              "q": "How is critical thinking assessed?",
+              "a": "Through open questions asking for reasons, source-based tasks and debates judged on use of evidence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "barriers",
+      "title": "Barriers to critical thinking",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Textbook treated as the final word, with no room to question."
+            },
+            {
+              "text": "Assessment that rewards only recall."
+            },
+            {
+              "text": "Classroom climate where disagreeing with the teacher is seen as disrespect."
+            },
+            {
+              "text": "Fear of discussing sensitive issues, so prejudices go unexamined."
+            },
+            {
+              "text": "Lack of varied sources to compare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is critical thinking the same as criticising?",
+              "a": "No. It means evaluating claims fairly with evidence, which may lead to agreeing as well as disagreeing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "More terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Inference",
+              "definition": "A conclusion reached from evidence and reasoning rather than stated directly."
+            },
+            {
+              "term": "Assumption",
+              "definition": "An idea taken for granted without proof; critical thinkers bring assumptions into the open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best way to build critical thinking: compare sources and perspectives; trap 'memorise the textbook account'."
+            },
+            {
+              "angle": "Fact vs opinion identification."
+            },
+            {
+              "angle": "Socratic questioning probes assumptions."
+            },
+            {
+              "angle": "Bias detection: who wrote it and why."
+            },
+            {
+              "angle": "Bloom's analyse and evaluate are higher-order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
