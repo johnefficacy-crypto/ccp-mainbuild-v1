@@ -39,7 +39,9 @@ from app.study_os.mock_engine import (
     AnswerLockedError,
     AnswerPersistenceError,
     CheckNotAllowedError,
+    HintNotAllowedError,
     check_answer,
+    reveal_hint,
     AttemptFinalizationError,
     BlockClosedError,
     advance_block,
@@ -271,6 +273,32 @@ async def check(
         raise HTTPException(status_code=exc.status, detail={"code": exc.code})
     except AnswerPersistenceError as exc:
         logger.error("check persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/hint")
+async def hint(
+    attempt_id: str,
+    question_id: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-6: reveal the next hint of a question's reviewed ladder (learn /
+    practise only). Before the question is checked this marks the answer
+    assisted, so it does not count toward mastery (IPL-f). 404 not the owner /
+    no such question / no_hints; 409 not_in_progress / hints_exhausted;
+    403 hints_not_available."""
+    try:
+        return reveal_hint(get_supabase_admin(), user["id"], attempt_id, question_id)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except HintNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("hint persistence failed attempt=%s", attempt_id, exc_info=exc)
         raise HTTPException(
             status_code=503,
             detail={"error": "persistence_failed", "detail": str(exc)},

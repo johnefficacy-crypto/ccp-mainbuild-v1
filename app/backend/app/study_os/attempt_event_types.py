@@ -15,6 +15,9 @@ ATTEMPT_EXPIRED        = "attempt.expired"
 # ── Question interaction — client-emitted, server-corroborated ─────────────────
 QUESTION_VISITED  = "question.visited"
 QUESTION_ANSWERED = "question.answered"
+# IPL-6: a hint from the question's reviewed ladder was revealed. Server-only:
+# written by the hint route, which derives the next index from these rows.
+HINT_SHOWN = "hint_shown"                 # {question_id, index}
 QUESTION_MARKED   = "question.marked"
 QUESTION_UNMARKED = "question.unmarked"
 QUESTION_CLEARED  = "question.cleared"
@@ -69,6 +72,7 @@ KNOWN_SERVER_EVENTS: frozenset[str] = frozenset({
     ATTEMPT_AUTO_SUBMITTED,
     ATTEMPT_EXPIRED,
     QUESTION_ANSWERED,
+    HINT_SHOWN,
 })
 
 ALL_KNOWN_EVENTS: frozenset[str] = KNOWN_CLIENT_EVENTS | KNOWN_SERVER_EVENTS

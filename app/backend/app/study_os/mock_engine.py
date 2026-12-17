@@ -17,6 +17,7 @@ from typing import Any
 
 from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os import interaction_meta
+from app.study_os.hint_ladders import ladders_for_questions
 from app.study_os.sequence_order import freeze_sequence, public_sequence
 from app.study_os.attempt_events import record_server_event
 from app.study_os.solution_strategies import strategies_for_questions, strategies_for_stimuli
@@ -30,6 +31,7 @@ from app.study_os.attempt_event_types import (
     ATTEMPT_AUTO_SUBMITTED,
     ATTEMPT_STARTED,
     ATTEMPT_SUBMITTED,
+    HINT_SHOWN,
     QUESTION_ANSWERED,
 )
 from app.utils.safe import safe_required
@@ -949,6 +951,8 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             if public_interaction["kind"] == "text_entry":
                 # IPL-5: the learner's own typed answer, for resume.
                 questions_out[-1]["text_answer"] = (r or {}).get("text_answer")
+
+    _add_hint_state(supabase, attempt_id, snapshot, questions_out)
 
     time_remaining = _practice_aware_time_remaining_sec(attempt, snapshot)
 
@@ -2239,6 +2243,156 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
             for sid in dict.fromkeys(stimulus_ids)
             if by_stimulus.get(sid)
         ],
+    }
+
+
+# ── IPL-6: hint ladder ────────────────────────────────────────────────────────
+
+
+class HintNotAllowedError(Exception):
+    """IPL-6: a refused hint request. ``code`` and ``status`` map 1:1 to the
+    route's HTTP response."""
+
+    def __init__(self, code: str, status: int):
+        super().__init__(code)
+        self.code = code
+        self.status = status
+
+
+def _hints_enabled(snapshot: dict) -> bool:
+    """Hints exist only where Check does: an interactive practice attempt in
+    learn or practise (IPL-f: timed offers none; mocks never)."""
+    return (
+        snapshot.get("runtime_mode") == _INTERACTIVE_PRACTICE_RUNTIME
+        and snapshot.get("presentation_mode") in _CHECKABLE_PRESENTATION_MODES
+    )
+
+
+def _hint_shown_counts(rows: list[dict]) -> dict[str, int]:
+    """``{question_id: highest index shown}`` from ``hint_shown`` event rows.
+    The highest index, not the row count, so a duplicate row from two
+    concurrent requests never skips a hint."""
+    out: dict[str, int] = {}
+    for r in rows:
+        p = r.get("payload") if isinstance(r, dict) else None
+        if not isinstance(p, dict):
+            continue
+        qid, idx = p.get("question_id"), p.get("index")
+        if isinstance(qid, str) and isinstance(idx, int) and not isinstance(idx, bool) and idx > 0:
+            out[qid] = max(out.get(qid, 0), idx)
+    return out
+
+
+def _hint_event_rows(supabase: Any, attempt_id: str) -> list[dict]:
+    """Server-written ``hint_shown`` rows of one attempt (raises on failure)."""
+    res = (
+        supabase.table("mock_attempt_events")
+        .select("payload")
+        .eq("attempt_id", attempt_id)
+        .eq("event_type", HINT_SHOWN)
+        .eq("source", "server")
+        .execute()
+    )
+    return getattr(res, "data", None) or []
+
+
+def _add_hint_state(supabase: Any, attempt_id: str, snapshot: dict, questions_out: list[dict]) -> None:
+    """IPL-6 learner fields on ``get_attempt``, interactive practice only.
+
+    ``hints_available`` (a bool, never a count) and ``hints_shown``. The ladder
+    text is never sent before it is requested: only hints already revealed
+    come back (``hints``, with ``hints_remaining``) so a reload resumes.
+    Every other attempt is left exactly as before. Fail-soft: a read failure
+    shows no hints rather than breaking the attempt.
+    """
+    if snapshot.get("runtime_mode") != _INTERACTIVE_PRACTICE_RUNTIME:
+        return
+    ladders: dict[str, list[dict]] = {}
+    shown: dict[str, int] = {}
+    if _hints_enabled(snapshot):
+        qids = [q["question_id"] for q in questions_out]
+        ladders = _safe(lambda: ladders_for_questions(supabase, qids), default={}) or {}
+        if ladders:
+            shown = _hint_shown_counts(_safe(lambda: _hint_event_rows(supabase, attempt_id), default=[]) or [])
+    for q in questions_out:
+        ladder = ladders.get(q["question_id"])
+        n = min(shown.get(q["question_id"], 0), len(ladder)) if ladder else 0
+        q["hints_available"] = bool(ladder)
+        q["hints_shown"] = n
+        if n:
+            q["hints"] = ladder[:n]
+            q["hints_remaining"] = len(ladder) - n
+
+
+def reveal_hint(supabase: Any, user_id: str, attempt_id: str, question_id: str) -> dict:
+    """Reveal the next hint of one question's reviewed ladder (IPL-6, IPL-f/g).
+
+    Refusals mirror the check route: ``LookupError`` (404) for a missing or
+    foreign attempt or a question not in it; ``HintNotAllowedError`` 409
+    ``not_in_progress``, 403 ``hints_not_available`` (timed, or not an
+    interactive practice attempt), 404 ``no_hints`` (no verified ladder),
+    409 ``hints_exhausted``.
+
+    Before the question is checked, ``assisted`` is set on its response row
+    (conditional on ``checked_at IS NULL``, so idempotent and never after a
+    check) — that is the flag mastery reads (IPL-f). A hint after a check is
+    allowed and leaves ``assisted`` as it was. The next index is derived from
+    the server's ``hint_shown`` events, so a reload resumes; the event is
+    written before the hint is returned.
+    """
+    attempt = _fetch_attempt(supabase, user_id, attempt_id)
+    if attempt.get("status") != "in_progress" or _time_remaining_sec(attempt) <= 0:
+        raise HintNotAllowedError("not_in_progress", 409)
+    snapshot = attempt.get("template_snapshot") or {}
+    if not _hints_enabled(snapshot):
+        raise HintNotAllowedError("hints_not_available", 403)
+    row = _read_check_row(supabase, attempt_id, question_id)
+    if row is None:
+        raise LookupError("question not found in attempt")
+
+    ladder = ladders_for_questions(supabase, [question_id]).get(question_id)
+    if not ladder:
+        raise HintNotAllowedError("no_hints", 404)
+    shown = min(_hint_shown_counts(_hint_event_rows(supabase, attempt_id)).get(question_id, 0), len(ladder))
+    if shown >= len(ladder):
+        raise HintNotAllowedError("hints_exhausted", 409)
+    index = shown + 1
+
+    if not row.get("checked_at"):
+        try:
+            (
+                supabase.table("mock_attempt_responses")
+                .update({"assisted": True})
+                .eq("attempt_id", attempt_id)
+                .eq("question_id", question_id)
+                .is_("checked_at", None)
+                .execute()
+            )
+        except Exception as exc:
+            raise AnswerPersistenceError(
+                f"assisted flag not recorded: attempt={attempt_id} question={question_id}: {exc}"
+            ) from exc
+    try:
+        supabase.table("mock_attempt_events").insert({
+            "attempt_id": attempt_id,
+            "user_id": user_id,
+            "event_type": HINT_SHOWN,
+            "payload": {"question_id": question_id, "index": index},
+            "source": "server",
+            "occurred_at": _now_iso(),
+        }).execute()
+    except Exception as exc:
+        raise AnswerPersistenceError(
+            f"hint_shown not recorded: attempt={attempt_id} question={question_id}: {exc}"
+        ) from exc
+
+    return {
+        "attempt_id": attempt_id,
+        "question_id": question_id,
+        "index": index,
+        "hint": ladder[index - 1],
+        "hints": ladder[:index],
+        "remaining": len(ladder) - index,
     }
 
 

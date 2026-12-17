@@ -44,6 +44,7 @@ import PropTypes from "prop-types";
 import { api } from "../../../lib/api";
 import useApiAction from "../../../lib/hooks/useApiAction";
 import CheckBar from "./CheckBar";
+import HintPanel from "./HintPanel";
 import StimulusPanel from "./StimulusPanel";
 import useActiveQuestionTime from "../../../pages/study/mocks/useActiveQuestionTime";
 import { canCheck, groupQuestions, unitLabel } from "./practiceSets";
@@ -60,6 +61,23 @@ const CHECK_ERRORS = {
   no_answer: "Answer this question first, then check it.",
   check_not_available: "Check isn’t available for this set.",
 };
+
+const HINT_ERRORS = {
+  not_in_progress: "This set is closed. Submit it to see the review.",
+  hints_not_available: "Hints aren’t available for this set.",
+  no_hints: "No hints for this question.",
+};
+
+/** Hints already revealed on this attempt, from the attempt payload (resume). */
+function initialHints(questions) {
+  const out = {};
+  questions.forEach((q) => {
+    if (Array.isArray(q.hints) && q.hints.length) {
+      out[q.question_id] = { status: "idle", shown: q.hints, remaining: q.hints_remaining ?? 0, error: null };
+    }
+  });
+  return out;
+}
 
 const STIMULUS_CAPTION = { passage: "Passage", caselet: "Caselet", table: "Table" };
 
@@ -91,6 +109,9 @@ export default function PracticeShell({
   const [unitIdx, setUnitIdx] = useState(0);
   const [checks, setChecks] = useState({}); // qid -> { status, result, error }
   const { run } = useApiAction();
+  const [hints, setHints] = useState(() => initialHints(questions)); // qid -> { status, shown, remaining, error }
+  // A reloaded attempt payload seeds hints not yet in local state.
+  useEffect(() => setHints((h) => ({ ...initialHints(questions), ...h })), [questions]);
   const [ruledOut, setRuledOut] = useState({}); // qid -> { optionId: reason_code }
   const [pins, setPins] = useState({}); // qid -> [{ start, end }]
   const resolved = useMemo(() => {
@@ -159,6 +180,23 @@ export default function PracticeShell({
     if (!out?.ok) {
       const code = out?.error?.code || out?.error?.detail?.code;
       setCheck(qid, { status: "idle", error: CHECK_ERRORS[code] || "Couldn’t check this answer. Try again." });
+    }
+  };
+
+  // IPL-6: the next hint of a question's ladder. The server records it (and,
+  // before a check, marks the answer assisted); a reload resumes from there.
+  const setHint = useCallback((qid, patch) => setHints((h) => ({ ...h, [qid]: { ...h[qid], ...patch } })), []);
+  const nextHint = async (qid) => {
+    setHint(qid, { status: "loading", error: null });
+    const out = await run({
+      action: () => api.post(`${ATTEMPTS}/${attemptId}/questions/${encodeURIComponent(qid)}/hint`),
+      onSuccess: (res) => setHint(qid, { status: "idle", shown: res.hints || [], remaining: res.remaining ?? 0, error: null }),
+      errorMessage: "Couldn’t load a hint.",
+    });
+    if (!out?.ok) {
+      const code = out?.error?.code || out?.error?.detail?.code;
+      if (code === "hints_exhausted") setHint(qid, { status: "idle", remaining: 0, error: null });
+      else setHint(qid, { status: "idle", error: HINT_ERRORS[code] || "Couldn’t load a hint. Try again." });
     }
   };
 
@@ -289,6 +327,13 @@ export default function PracticeShell({
                   verdict: c?.result ? { correct: c.result.correct_option_id, isCorrect: c.result.is_correct } : null,
                   primitive: primitiveFor(q, locked, c?.result),
                 })}
+                <HintPanel
+                  question={q}
+                  presentationMode={presentationMode}
+                  checked={!!c?.result || !!q.checked}
+                  hint={hints[q.question_id]}
+                  onHint={nextHint}
+                />
                 <CheckBar
                   question={q}
                   presentationMode={presentationMode}
@@ -332,6 +377,9 @@ PracticeShell.propTypes = {
         question_id: PropTypes.string.isRequired,
         stimulus_set_key: PropTypes.string,
         checked: PropTypes.bool,
+        hints_available: PropTypes.bool,
+        hints: PropTypes.arrayOf(PropTypes.object),
+        hints_remaining: PropTypes.number,
         time_spent_sec: PropTypes.number,
         stimuli: PropTypes.arrayOf(PropTypes.object),
       }),
