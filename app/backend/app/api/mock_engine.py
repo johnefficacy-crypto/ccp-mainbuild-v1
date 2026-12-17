@@ -57,11 +57,14 @@ from app.study_os.mock_engine import (
     get_result,
     get_review,
     get_analytics,
+    get_stimulus_media,
     save_answer,
     start_attempt,
     submit_attempt,
     enter_section,
 )
+
+from app.study_os.stimulus_media import MediaReadError, MediaStorageError
 
 logger = logging.getLogger("career_copilot.api.mock_engine")
 
@@ -451,6 +454,34 @@ async def review(
         raise HTTPException(status_code=404, detail=str(exc))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
+
+
+@router.get("/attempts/{attempt_id}/stimuli/{stimulus_ref}/media")
+async def stimulus_media_url(
+    attempt_id: str,
+    stimulus_ref: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """A short-lived signed URL for an image, chart or diagram stimulus frozen
+    into the caller's own attempt (MEDIA-1, MD-c).
+
+    ``stimulus_ref`` is the attempt-local ``media.ref`` the attempt, check and
+    review payloads carry. 404 for a foreign attempt, an unknown ref, or a
+    stimulus that is no longer verified media; the file is never public.
+    """
+    from app.core.config import get_settings
+
+    try:
+        return get_stimulus_media(
+            get_supabase_admin(), user["id"], attempt_id, stimulus_ref,
+            ttl_seconds=int(get_settings().LIBRARY_DOWNLOAD_URL_TTL_SECONDS),
+        )
+    except LookupError:
+        raise HTTPException(status_code=404, detail="Media not found")
+    except MediaReadError:
+        raise HTTPException(status_code=503, detail="Media is unavailable right now")
+    except MediaStorageError as exc:
+        raise HTTPException(status_code=502, detail=str(exc)) from exc
 
 
 @router.get("/attempts/{attempt_id}/analytics")

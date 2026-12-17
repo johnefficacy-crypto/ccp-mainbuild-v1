@@ -17,6 +17,7 @@ from typing import Any
 
 from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os import interaction_meta
+from app.study_os import stimulus_media
 from app.study_os.hint_ladders import ladders_for_questions
 from app.study_os.sequence_order import freeze_sequence, public_sequence
 from app.study_os.attempt_events import record_server_event
@@ -176,6 +177,8 @@ def _load_questions_for_template(supabase: Any, template: dict) -> list[dict]:
         if not q:
             continue
         out.append({**q, "options": opts_by_q.get(qid, []), "stimuli": stim_by_q.get(qid, [])})
+    # MEDIA-1: one batched, fail-soft read for the whole template.
+    stimulus_media.attach(supabase, out)
     return out
 
 
@@ -349,6 +352,13 @@ def _question_snapshot(
                 "content_text": s.get("content_text"),
                 "language": s.get("language"),
                 "display_order": s.get("display_order"),
+                # MEDIA-1 (MD-b): a reference to the verified image asset, never
+                # a URL. Present only for a stimulus that passed the media gate
+                # at load, so every other snapshot stays byte-identical.
+                **(
+                    {stimulus_media.SNAPSHOT_KEY: stimulus_media.frozen(s)}
+                    if stimulus_media.frozen(s) else {}
+                ),
             }
             for s in (q.get("stimuli") or [])
         ],
@@ -914,7 +924,7 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             "options": snap.get("options") or [],
             # PR-5/6: shared passage/stimulus + source section, frozen at start,
             # so a projected PYQ renders its passage while the learner attempts it.
-            "stimuli": snap.get("stimuli") or [],
+            "stimuli": stimulus_media.public_stimuli(snap.get("stimuli")),
             "section_id": snap.get("section_id"),
             # Where the question comes from, for the per-question source label.
             "source_kind": snap.get("source_kind"),
@@ -1716,7 +1726,7 @@ def _serialise_question_for_attempt(q: dict, *, marks_per_correct: float, marks_
         "negative_marks": float(
             q["negative_marks"] if q.get("negative_marks") is not None else marks_per_wrong
         ),
-        "stimuli": q.get("stimuli") or [],
+        "stimuli": stimulus_media.public_stimuli(q.get("stimuli")),
         "section_id": q.get("section_id"),
         "options": [
             {
@@ -1771,7 +1781,7 @@ def _build_result(
             "is_correct": is_correct,
             "marks_awarded": marks_awarded,
             "options": snap.get("options") or [],
-            "stimuli": snap.get("stimuli") or [],
+            "stimuli": stimulus_media.public_stimuli(snap.get("stimuli")),
             "section_id": snap.get("section_id"),
             "explanation": snap.get("explanation"),
             # Per-question client dwell, so the result Time tab can render a real
@@ -1965,13 +1975,17 @@ def _review_question_block(
     IPL-4: the frozen ``interaction`` block is private (e.g. every accepted
     type-in spelling), so it never leaves inside ``question_snapshot``; its
     keyed view is the sibling ``interaction_reveal``, present only when the
-    question froze one."""
+    question froze one.
+
+    MEDIA-1: a frozen ``stimulus_media`` reference (asset id) is private too;
+    the stimuli leave through :func:`stimulus_media.public_stimuli`."""
     frozen_interaction = snap.get("interaction")
     # TRAP-1: a trap drill freezes per-option insights privately; they leave
     # only as the sibling ``trap_insights`` below, like ``interaction``.
     frozen_trap_insights = snap.get("trap_insights")
     if "interaction" in snap or "trap_insights" in snap:
         snap = {k: v for k, v in snap.items() if k not in ("interaction", "trap_insights")}
+    snap = stimulus_media.public_snapshot(snap)
     block = {
         "question_snapshot": snap,
         "selected_option_id": r.get("selected_option_id"),
@@ -2103,6 +2117,39 @@ def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
         "questions": questions,
         "stimulus_solution_strategies": strategy_groups,
     }
+
+# ── MEDIA-1: stimulus media ──────────────────────────────────────────────────
+
+
+def get_stimulus_media(
+    supabase: Any, user_id: str, attempt_id: str, stimulus_ref: str, *, ttl_seconds: int
+) -> dict:
+    """A short-lived signed URL for media frozen into the caller's own attempt
+    (MD-c): ``{url, expires_in, alt_text}``.
+
+    ``stimulus_ref`` is looked up only inside this attempt's frozen snapshots;
+    no asset id is ever accepted. ``LookupError`` (404) for a missing/foreign
+    attempt, an unknown ref, or a source that no longer passes the media gate.
+    """
+    _fetch_attempt(supabase, user_id, attempt_id)
+    rows = safe_required(
+        lambda: supabase.table("mock_attempt_responses")
+        .select("question_snapshot")
+        .eq("attempt_id", attempt_id)
+        .execute(),
+        op="mock_engine.stimulus_media.read_snapshots",
+        log=logger,
+        allow_empty=True,
+    )
+    if rows is None:
+        raise stimulus_media.MediaReadError("attempt snapshots read failed")
+    stimulus = stimulus_media.find_frozen(
+        (r.get("question_snapshot") for r in rows if isinstance(r, dict)), stimulus_ref
+    )
+    if stimulus is None:
+        raise LookupError("media not found")
+    return stimulus_media.signed_media(supabase, stimulus, ttl_seconds=ttl_seconds)
+
 
 # ── IPL-2: practice check ─────────────────────────────────────────────────────
 
