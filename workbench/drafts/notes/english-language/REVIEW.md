@@ -18,11 +18,10 @@ None of the three notes is attached to the EWP writing-criteria rows "Articles" 
 
 - `eng-rule-articles` goes through `notes_lib.note()`: its `notes_catalogue.csv` row (`f9c12eec-…`) supplies the names, ids and `exams`.
 - `eng-rule-quantifiers` and `eng-rule-prepositions` have no catalogue row. `build.py` builds the same fields with `topic_ref` by names only (topic and microtopic name). The loader resolves names in phase 2; the validator accepts a `topic_ref` without ids.
-- **exams = `["ifsca-grade-a"]` on all three. ⚠ Flagged.**
-  - Source: the only repo source of exam slugs for these units is the catalogue row for "Preposition and article errors" (`ifsca-grade-a`).
-  - The QRE lists' `exams` column (`english-language.tsv`, `ENG-A.tsv`, `ENG-B.tsv`) is empty for all three units. A read-only check of live `topics.metadata.exams` found null on all three microtopics.
-  - Quantifiers and Prepositions therefore reuse the Articles row's list, as the brief directs for Quantifiers. The same fallback is applied to Prepositions, which has no source either.
-  - The reviewer should widen the list when the exam scope for these units is decided (see CAT-ENG-3).
+- **exams (CAT-ENG-3, CE3-d): the English-examining exams, the same list on all three.** `exams` is a display label.
+  - Derived in `build.py` (`ENGLISH_EXAMS`) from repo sources: pattern packs under `workbench/pattern/packs/**` with an objective English Language section, plus the `authored_scope.EXAM_AGNOSTIC_SUBJECTS` entries that include `english-language`.
+  - The list is cut to the `topic_note/v1` `exam_slug` enum so the notes still validate: `ifsca-grade-a`, `national-nabard-grade-a`, `national-ssc-combined-graduate-level-cgl`, `pfrda-grade-a`, `rbi-grade-b`, `sebi-grade-a`. The derived slugs outside the enum are listed in the CAT-ENG-3 PR body. Adding them needs a schema change, which is a separate decision.
+  - It replaces the earlier fallback (`["ifsca-grade-a"]`, copied from the Articles catalogue row).
 
 ## Least-certain rules (check these first)
 

@@ -10,8 +10,8 @@ Writes notes/*.json (validated, est_minutes injected), rule_keys.csv, preview.ht
 "Preposition and article errors" has a notes_catalogue.csv row, so it goes through
 notes_lib.note(). Quantifiers and "Preposition and phrasal completion" have none:
 their dicts are built here with the same fields note() produces and a topic_ref by
-names only (load_topic_notes.py resolves names in phase 2). See REVIEW.md for the
-exams choice.
+names only (load_topic_notes.py resolves names in phase 2). `exams` on all three is
+ENGLISH_EXAMS (CAT-ENG-3, CE3-d); see the comment there.
 """
 import csv, pathlib, subprocess, sys
 BASE = pathlib.Path(__file__).resolve().parent
@@ -20,10 +20,23 @@ from notes_lib import *  # noqa: E402,F401,F403
 
 TODAY = '2026-12-17'
 SUBJECT = 'english-language'
-# P2: the only repo source of exam slugs for these units is the notes_catalogue.csv row
-# for "Preposition and article errors" (ifsca-grade-a). The QRE lists' exams column is
-# empty for all three; Quantifiers and Prepositions reuse that list (flagged in REVIEW.md).
-EXAMS_FALLBACK = CAT['f9c12eec-a497-4d10-b219-2da6b28a92f7']['exams'].split(';')
+# CAT-ENG-3 (CE3-d): `exams` is a display label, so it names the exams that examine
+# English, derived from repo sources (not a single catalogue row):
+#   * workbench/pattern/packs/**: an objective section whose label names English and
+#     whose subjects include English Language (55555555-…-555555555552), and
+#   * authored_scope.EXAM_AGNOSTIC_SUBJECTS entries that include english-language,
+# intersected with the topic_note/v1 `exam_slug` enum so the notes still validate.
+# The 16 derived slugs outside that enum are listed in the CAT-ENG-3 PR body; adding
+# them needs a schema change, which is a separate decision. Same list on all three.
+ENGLISH_EXAMS = [
+    'ifsca-grade-a',
+    'national-nabard-grade-a',
+    'national-ssc-combined-graduate-level-cgl',
+    'pfrda-grade-a',
+    'rbi-grade-b',
+    'sebi-grade-a',
+]
+EXAMS_FALLBACK = ENGLISH_EXAMS
 OK, NO = '✓ Correct', '✗ Incorrect'
 REFS = ["Standard British English usage, as followed in Indian competitive examinations",
         "Cambridge Dictionary, grammar reference"]
@@ -520,6 +533,10 @@ for n in notes:
     assert set(rules) == {sk for (c, sk) in KEYS if c == n['card_code']}, n['card_code']
     assert 6 <= len(n['remember']) <= 8, n['card_code']
     assert all(r['section_key'] in rules for r in n['remember']), n['card_code']
+
+# CE3-d: the catalogue row's exams (ifsca-grade-a) applies to note() output too.
+for n in notes:
+    n['exams'] = list(ENGLISH_EXAMS)
 
 print(finalize(notes, BASE / 'notes', today=TODAY))
 

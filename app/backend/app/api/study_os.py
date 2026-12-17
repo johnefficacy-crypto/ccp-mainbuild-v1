@@ -1466,6 +1466,14 @@ async def get_topics(
             coverage = [c for c in coverage if c.get("subject_id") == subject_id]
 
         pyq_counts = verified_pyq_topic_counts(supabase, exam_id) or {}
+        # CAT-ENG-3 (CE3-b): authored rows the topic launch would serve, from
+        # the launch's own eligibility + tier rule. One batched read; fails
+        # closed to 0. Additive: no existing field changes.
+        from app.study_os.pyq_practice import authored_topic_counts
+
+        authored_counts = authored_topic_counts(
+            supabase, exam_id=exam_id, topic_ids=[c["topic_id"] for c in coverage]
+        )
         mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
 
         def _next_action(mast, has_err):
@@ -1503,6 +1511,7 @@ async def get_topics(
                     "next_action": _next_action(mast, has_err),
                     "evidence_count": int(pyq_counts.get(tid, 0)),
                     "trust_status": "locked",
+                    "authored_count": int(authored_counts.get(str(tid), 0)),
                 }
             )
         return {

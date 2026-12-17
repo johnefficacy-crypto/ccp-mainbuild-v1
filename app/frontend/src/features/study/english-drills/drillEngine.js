@@ -10,7 +10,9 @@ import { MODULES } from "./drillModules";
  *
  * `items` is GET /api/study/topics?subject_id=… — the caller's SCOPED locked
  * coverage, each row with `verified_pyq_count` (verified PYQs tagged to it for
- * this exam) and `mastery_score` (account-level, written back on submit).
+ * this exam), `authored_count` (authored rows the topic launch would serve for
+ * this exam and tier, CAT-ENG-3) and `mastery_score` (account-level, written
+ * back on submit). A topic is practiceable when the two counts sum above 0.
  */
 export function scopeModules(items) {
   const byId = new Map((items || []).map((it) => [String(it.topic_id), it]));
@@ -23,7 +25,10 @@ export function scopeModules(items) {
       else
         locked.push({
           ...t,
-          verified: Number(row.verified_pyq_count) || 0,
+          // CE3-b/c: one number. Practiceable questions are verified PYQs plus
+          // the authored rows the topic launch would serve; the learner never
+          // sees which is which.
+          verified: (Number(row.verified_pyq_count) || 0) + (Number(row.authored_count) || 0),
           mastery: row.mastery_score == null ? null : Number(row.mastery_score),
         });
     });

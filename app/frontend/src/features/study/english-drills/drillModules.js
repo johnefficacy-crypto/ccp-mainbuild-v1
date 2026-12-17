@@ -5,9 +5,11 @@
  * Source of the ids: the English Language subject
  * (55555555-5555-5555-5555-555555555552) catalogue — 68 rows in
  * workbench/catalogs/topic_catalog_nabard_277.json plus the three added by
- * migration 306 (md5('ccp:topic:' || slug)::uuid). All 71 are accounted for
- * below: 47 mapped to a module, 24 EXCLUDED with the reason. A test asserts the
- * total and that no id is mapped twice. Writing-assessment criteria (EWP,
+ * migration 306 (md5('ccp:topic:' || slug)::uuid), plus Quantifiers
+ * (90dc72e9-64e2-4107-8ffc-5f4c3d609cbe, CAT-ENG-1; live id per the
+ * OPS-CNT-ENG-1 operator SQL, 2026-12-17; its questions are authored). All 72
+ * are accounted for below: 48 mapped to a module, 24 EXCLUDED with the reason.
+ * A test asserts the total and that no id is mapped twice. Writing-assessment criteria (EWP,
  * migration 205 map targets) are excluded; they never hold MCQ questions.
  *
  * What a learner sees is always narrowed further at runtime to the topics in
@@ -122,6 +124,7 @@ export const MODULES = [
       { id: "f146f9b5-b13d-47c0-8aca-c80a6566b4fe", label: "Tense & sequence" },
       { id: "ee103c0c-a9fa-4ae8-98dd-78cdc4378732", label: "Pronoun reference" },
       { id: "f9c12eec-a497-4d10-b219-2da6b28a92f7", label: "Prepositions & articles" },
+      { id: "90dc72e9-64e2-4107-8ffc-5f4c3d609cbe", label: "Quantifiers" },
       { id: "e5efcb86-127f-460d-83fb-9faa38ee400c", label: "Parallelism" },
       { id: "3ab068c5-397c-4189-913f-0d26569b3899", label: "Word order & modifiers" },
       { id: "e6e0700f-0130-49e0-961d-89cbe5eab3f8", label: "Redundancy & wordiness" },
