@@ -111,8 +111,8 @@ def si(sk, tier, level, sentence, correct, wrongs, why, trap):
 NA = "no article"
 
 # ══ Articles ═════════════════════════════════════════════════════════════════
-es("art-a-an-sound", F, "L1", ["The workshop turned out", "to be an useful exercise", "for the new recruits."], 1,
-   "The workshop turned out to be a useful exercise for the new recruits.",
+es("art-a-an-sound", F, "L1", ["It proved to be an useful exercise", "for the new recruits who joined", "the branch last month."], 0,
+   "It proved to be a useful exercise for the new recruits who joined the branch last month.",
    "'Useful' begins with the consonant sound 'you', so it takes a.",
    "The letter u looks like a vowel; the sound decides.")
 fb("art-a-an-sound", F, "L1", "The plant manager took ___ hour to inspect the boiler.", "an",
@@ -138,8 +138,8 @@ fb("art-the-identified", F, "L1", "The farmers waited for ___ sun to come out be
     ("an", "an goes before a vowel sound and does not fit a unique noun"),
     (NA, "a unique noun such as sun needs the")],
    "The sun is unique, so it takes the.", "Treating 'sun' like any first-mention noun.")
-es("art-the-identified", F, "L2", ["I ordered a laptop and a printer;", "a printer arrived damaged,", "but the laptop was fine."], 1,
-   "I ordered a laptop and a printer; the printer arrived damaged, but the laptop was fine.",
+es("art-the-identified", F, "L2", ["I ordered a laptop and a printer", "from the same online store, but", "a printer arrived damaged."], 2,
+   "I ordered a laptop and a printer from the same online store, but the printer arrived damaged.",
    "The printer is mentioned a second time, so the reader knows which one: the printer.",
    "The first clause uses a correctly, which makes the second a look consistent.")
 si("art-the-identified", O, "L2", "**File that you sent on Monday** has not reached the registry.",
@@ -149,8 +149,8 @@ si("art-the-identified", O, "L2", "**File that you sent on Monday** has not reac
     (NI, "a singular countable noun cannot stand without an article")],
    "The clause 'that you sent on Monday' makes the file specific, so it takes the.",
    "Missing that a defining clause after the noun calls for the.")
-es("art-the-identified", O, "L3", ["The report notes that", "a moon will be closest", "to the earth on Thursday."], 1,
-   "The report notes that the moon will be closest to the earth on Thursday.",
+es("art-the-identified", O, "L3", ["According to the report,", "the earth will be closest to", "a moon on Thursday."], 2,
+   "According to the report, the earth will be closest to the moon on Thursday.",
    "Earth has one moon; a unique noun takes the.",
    "'A full moon' is correct, which makes 'a moon' look possible here.")
 
@@ -160,8 +160,8 @@ fb("art-the-superlative", F, "L1", "Rani was ___ first woman in her village to o
     (NA, "an ordinal needs the before it")],
    "'First' is an ordinal; it singles out one woman, so it takes the.",
    "Dropping the article because a name (Rani) begins the sentence.")
-es("art-the-superlative", F, "L2", ["According to the survey team, this is", "most reliable estimate", "of the rabi harvest so far."], 1,
-   "According to the survey team, this is the most reliable estimate of the rabi harvest so far.",
+es("art-the-superlative", F, "L2", ["This is most reliable estimate", "of the rabi harvest that", "the survey team has made so far."], 0,
+   "This is the most reliable estimate of the rabi harvest that the survey team has made so far.",
    "'Most reliable' is a superlative and needs the.", "Short segments make the gap easy to miss.")
 es("art-the-superlative", O, "L2", ["The most of the members", "voted in favour", "of the amended bye-laws."], 0,
    "Most of the members voted in favour of the amended bye-laws.",
@@ -179,8 +179,8 @@ fb("art-geography", F, "L1", "Kolkata stands on the banks of ___ Hooghly.", "the
    [("a", "a river name is unique"), ("an", "an never marks a river name"),
     (NA, "river names take the")],
    "Rivers take the: the Hooghly.", "Treating a river name like a city name.")
-es("art-geography", F, "L2", ["Every winter, tourists flock", "to the Lake Pichola", "in Udaipur."], 1,
-   "Every winter, tourists flock to Lake Pichola in Udaipur.",
+es("art-geography", F, "L2", ["Tourists flock to the Lake Pichola", "every winter to enjoy", "the sunset boat rides for which Udaipur is known."], 0,
+   "Tourists flock to Lake Pichola every winter to enjoy the sunset boat rides for which Udaipur is known.",
    "'Lake' + name is a single lake and takes no article.",
    "Rivers take the, so learners add it to lakes too.")
 es("art-geography", O, "L2", ["The team surveyed glaciers", "in Himalayas before", "returning to Dehradun."], 1,
@@ -232,8 +232,8 @@ si("art-institutions", O, "L3", "The rights of citizens are guaranteed by **Cons
    "The Constitution of India is a unique document named with common nouns, so it takes the.",
    "Dropping the article after a preposition such as 'by'.")
 
-es("art-zero-meals-games-languages", F, "L1", ["We usually have", "the breakfast at seven", "before the shift begins."], 1,
-   "We usually have breakfast at seven before the shift begins.",
+es("art-zero-meals-games-languages", F, "L1", ["We usually have the breakfast", "at seven in the canteen", "before the morning shift begins."], 0,
+   "We usually have breakfast at seven in the canteen before the morning shift begins.",
    "A meal used in a general sense takes no article.", "Habits ('usually') call for the general sense.")
 fb("art-zero-meals-games-languages", F, "L2", "Both her children speak ___ Kannada at home.", NA,
    [("the", "a language used generally takes no article"),
@@ -306,8 +306,8 @@ fb("qnt-few", F, "L1", "___ members turned up, so the meeting had to be adjourne
 es("qnt-few", F, "L2", ["I have few friends", "in Pune, so I never", "feel lonely there."], 0,
    "I have a few friends in Pune, so I never feel lonely there.",
    "The result (never lonely) is positive, so 'a few' (some).", "'Few' and 'a few' differ by one small word.")
-es("qnt-few", O, "L2", ["Stranded at the station, he spent", "a few rupees he had left", "on a ticket for the last bus."], 1,
-   "Stranded at the station, he spent the few rupees he had left on a ticket for the last bus.",
+es("qnt-few", O, "L2", ["Stranded at the station late at night,", "he bought a ticket for the last bus with", "a few rupees he had left."], 2,
+   "Stranded at the station late at night, he bought a ticket for the last bus with the few rupees he had left.",
    "'He had left' identifies them: all of a small number, so 'the few'.", "Reading it as 'some rupees'.")
 si("qnt-few", O, "L3", "**Quite few** employees have opted for the new pension scheme, which surprised the union.",
    "Quite a few",
@@ -344,8 +344,8 @@ fb("qnt-much-many", F, "L1", "How ___ forms do you need to fill in?", "many",
 es("qnt-much-many", F, "L2", ["There were much complaints", "from account holders about", "the delay in issuing passbooks."], 0,
    "There were many complaints from account holders about the delay in issuing passbooks.",
    "Complaints are countable, so many.", "Much and many both mean 'a large amount'.")
-es("qnt-much-many", O, "L2", ["Many a candidate", "have failed to clear", "this paper on the first attempt."], 1,
-   "Many a candidate has failed to clear this paper on the first attempt.",
+es("qnt-much-many", O, "L2", ["This paper is so demanding that", "on the first attempt", "many a candidate have failed it."], 2,
+   "This paper is so demanding that on the first attempt many a candidate has failed it.",
    "'Many a' takes a singular noun and a singular verb.", "'Many' suggests a plural verb.")
 si("qnt-much-many", O, "L3", "The new rules have created **much confusions** among small traders.",
    "much confusion",
@@ -358,8 +358,8 @@ fb("qnt-some-any", F, "L1", "I did not get ___ reply from the bank.", "any",
    [("some", "a negative sentence takes any"), ("much", "reply is countable"),
     ("many", "many needs a plural noun")],
    "In a negative sentence use any.", "Some feels natural after 'get'.")
-es("qnt-some-any", F, "L2", ["Please give me", "any water;", "I am very thirsty."], 1,
-   "Please give me some water; I am very thirsty.",
+es("qnt-some-any", F, "L2", ["Please give me any water", "from the cooler, because", "I am very thirsty after the walk."], 0,
+   "Please give me some water from the cooler, because I am very thirsty after the walk.",
    "A request that expects yes takes some.", "Any is right in questions, which this resembles.")
 es("qnt-some-any", O, "L2", ["Any graduate", "who has two years' experience", "may apply for the post."], None,
    "Any graduate who has two years' experience may apply for the post.",
@@ -392,8 +392,8 @@ fb("qnt-less-fewer", F, "L1", "There were ___ road accidents in the district thi
    [("less", "accidents are counted"), ("lesser", "lesser is an adjective, not a comparative of quantity"),
     ("little", "little goes with uncountable nouns")],
    "Accidents are countable, so fewer.", "Less is common in speech for everything.")
-es("qnt-less-fewer", F, "L2", ["This month the hostel used", "fewer water", "than it did in May."], 1,
-   "This month the hostel used less water than it did in May.",
+es("qnt-less-fewer", F, "L2", ["The hostel used fewer water", "this month than it did", "during the summer holidays in May."], 0,
+   "The hostel used less water this month than it did during the summer holidays in May.",
    "Water is uncountable, so less.", "Over-correcting to fewer.")
 es("qnt-less-fewer", O, "L2", ["The scheme reached", "less than 200 farmers", "in its first year."], 1,
    "The scheme reached fewer than 200 farmers in its first year.",
@@ -413,8 +413,8 @@ fb("qnt-number-of", F, "L1", "A number of applicants ___ rejected for incomplete
 es("qnt-number-of", F, "L2", ["The number of", "students in the hostel", "have doubled since 2020."], 2,
    "The number of students in the hostel has doubled since 2020.",
    "'The number' (the total) is singular, so has doubled.", "The plural 'students' sits next to the verb.")
-es("qnt-number-of", O, "L2", ["A large number of", "branches has been", "merged this year."], 1,
-   "A large number of branches have been merged this year.",
+es("qnt-number-of", O, "L2", ["Under the merger plan announced in June,", "the bank said that", "a large number of branches has been merged."], 2,
+   "Under the merger plan announced in June, the bank said that a large number of branches have been merged.",
    "'A large number of' means many; the verb agrees with 'branches'.", "'Number' looks like the subject.")
 fb("qnt-number-of", O, "L3", "___ number of complaints ___ 4,200 last year.", "The, was",
    [("A, was", "'a number of' means several and takes a plural verb"),
@@ -466,8 +466,8 @@ fb("prp-since-for", F, "L1", "They have lived in Nagpur ___ six years.", "for",
     ("from", "from needs an end point or a different tense"),
     ("by", "by marks a deadline")],
    "Six years is a length of time, so for.", "The perfect tense suggests since.")
-es("prp-since-for", F, "L2", ["I have been unwell", "from Monday", "and could not attend office."], 1,
-   "I have been unwell since Monday and could not attend office.",
+es("prp-since-for", F, "L2", ["I have been unwell from Monday", "and so I could not", "attend office for the rest of the week."], 0,
+   "I have been unwell since Monday and so I could not attend office for the rest of the week.",
    "With a perfect tense, a starting point takes since.", "From is common in Indian English speech.")
 es("prp-since-for", O, "L2", ["She has been heading", "the regional office", "since 2021."], None,
    "She has been heading the regional office since 2021.",
@@ -521,8 +521,8 @@ fb("prp-into-onto", F, "L1", "The boy jumped ___ the pond to save the puppy.", "
    [("onto", "onto is for a surface"), ("at", "at does not show movement into a place"),
     ("by", "by means next to and does not show entry")],
    "Jumping ends inside the pond: into.", "'In the pond' is correct for position, which tempts in.")
-es("prp-into-onto", F, "L2", ["Pour the milk", "in the jug", "slowly and carefully."], 1,
-   "Pour the milk into the jug slowly and carefully.",
+es("prp-into-onto", F, "L2", ["Pour the milk in the jug", "slowly and carefully so that", "none of it spills."], 0,
+   "Pour the milk into the jug slowly and carefully so that none of it spills.",
    "Pouring is movement that ends inside: into.", "In describes where something is, not where it goes.")
 es("prp-into-onto", O, "L2", ["The passengers", "arrived into Delhi", "two hours late."], 1,
    "The passengers arrived in Delhi two hours late.",
@@ -538,8 +538,8 @@ fb("prp-between-among", F, "L1", "Divide the sweets equally ___ the two children
    [("among", "two people take between"), ("amongst", "a variant of among; two people take between"),
     ("with", "with does not show sharing out")],
    "Two people: between.", "'Divide among' is common for groups.")
-es("prp-between-among", F, "L2", ["There was", "a lot of resentment between", "the workers of the mill."], 1,
-   "There was a lot of resentment among the workers of the mill.",
+es("prp-between-among", F, "L2", ["After the wage cut was announced,", "the mood in the mill turned sour, and", "there was resentment between the workers."], 2,
+   "After the wage cut was announced, the mood in the mill turned sour, and there was resentment among the workers.",
    "The workers are a group seen as a whole: among.", "Resentment suggests two sides.")
 es("prp-between-among", O, "L2", ["This matter must", "stay between", "you and I."], 2,
    "This matter must stay between you and me.",
@@ -607,8 +607,8 @@ fb("prp-no-preposition", F, "L1", "The train reached ___ Shimla at dawn.", "no p
    [("at", "reach takes a direct object"), ("to", "reach takes a direct object"),
     ("in", "reach takes a direct object")],
    "Reach takes a direct object: reached Shimla.", "Arrive at and arrive in are correct, which misleads.")
-es("prp-no-preposition", F, "L2", ["As soon as the minister", "entered into the hall,", "everyone stood up."], 1,
-   "As soon as the minister entered the hall, everyone stood up.",
+es("prp-no-preposition", F, "L2", ["Everyone stood up", "as soon as the chief guest", "entered into the auditorium."], 2,
+   "Everyone stood up as soon as the chief guest entered the auditorium.",
    "Enter a place takes no preposition.", "'Enter into a contract' is correct, which misleads.")
 es("prp-no-preposition", O, "L2", ["Everyone in the family agrees that the child", "resembles with her mother", "in looks as well as in temperament."], 1,
    "Everyone in the family agrees that the child resembles her mother in looks as well as in temperament.",
@@ -641,11 +641,15 @@ def cue(lens, c):
     return s[-1] >= 25 and c == s[-1] and c > 1.15 * s[-2]
 
 
+es_items = [q for q in B.Q if "_seq" in q]
+assert sum(1 for q in es_items if q["_seq"][3][1]) >= 0.10 * len(es_items), "need >= 10% 'No error'"
 bad = [q["id"] for q in B.Q if cue([len(q["_correct"])] + [len(w) for w, _ in q["_wrongs"]], len(q["_correct"]))]
 assert not bad, bad
 stems = Counter(q["stem"] for q in B.Q)
 assert all(v == 1 for v in stems.values()), [s for s, v in stems.items() if v > 1]
 
 B.write()
+keys = Counter(q["correct_label"] for q in B.Q)
+assert max(keys.values()) <= 0.30 * len(B.Q), keys
 print("items per note:", dict(Counter(q["source_note"]["card_code"] for q in B.Q)),
       "tiers:", dict(Counter(q["exam_tier"] for q in B.Q)))

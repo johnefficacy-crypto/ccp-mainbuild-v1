@@ -19,11 +19,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) The workshop turned out (B) to be an useful exercise (C) for the new recruits. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) It proved to be an useful exercise (B) for the new recruits who joined (C) the branch last month. (D) No error",
       "explanation": {
         "steps": [
           "'Useful' begins with the consonant sound 'you', so it takes a.",
-          "Corrected: The workshop turned out to be a useful exercise for the new recruits."
+          "Corrected: It proved to be a useful exercise for the new recruits who joined the branch last month."
         ],
         "formula_used": "a before a consonant sound, an before a vowel sound; pronunciation decides.",
         "trap": "The letter u looks like a vowel; the sound decides."
@@ -44,19 +44,19 @@
       },
       "options": [
         {
-          "text": "(A) The workshop turned out",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) It proved to be an useful exercise",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) to be an useful exercise",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) for the new recruits who joined",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) for the new recruits.",
+          "text": "(C) the branch last month.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -64,11 +64,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-002",
@@ -327,11 +327,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) I ordered a laptop and a printer; (B) a printer arrived damaged, (C) but the laptop was fine. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) I ordered a laptop and a printer (B) from the same online store, but (C) a printer arrived damaged. (D) No error",
       "explanation": {
         "steps": [
           "The printer is mentioned a second time, so the reader knows which one: the printer.",
-          "Corrected: I ordered a laptop and a printer; the printer arrived damaged, but the laptop was fine."
+          "Corrected: I ordered a laptop and a printer from the same online store, but the printer arrived damaged."
         ],
         "formula_used": "the for unique things, second mention and nouns made specific by what follows.",
         "trap": "The first clause uses a correctly, which makes the second a look consistent."
@@ -352,31 +352,31 @@
       },
       "options": [
         {
-          "text": "(A) I ordered a laptop and a printer;",
+          "text": "(A) I ordered a laptop and a printer",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) a printer arrived damaged,",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) from the same online store, but",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) but the laptop was fine.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) a printer arrived damaged.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-007",
@@ -450,11 +450,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) The report notes that (B) a moon will be closest (C) to the earth on Thursday. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) According to the report, (B) the earth will be closest to (C) a moon on Thursday. (D) No error",
       "explanation": {
         "steps": [
           "Earth has one moon; a unique noun takes the.",
-          "Corrected: The report notes that the moon will be closest to the earth on Thursday."
+          "Corrected: According to the report, the earth will be closest to the moon on Thursday."
         ],
         "formula_used": "the for unique things, second mention and nouns made specific by what follows.",
         "trap": "'A full moon' is correct, which makes 'a moon' look possible here."
@@ -475,31 +475,31 @@
       },
       "options": [
         {
-          "text": "(A) The report notes that",
+          "text": "(A) According to the report,",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) a moon will be closest",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) the earth will be closest to",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) to the earth on Thursday.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) a moon on Thursday.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-009",
@@ -573,11 +573,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) According to the survey team, this is (B) most reliable estimate (C) of the rabi harvest so far. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) This is most reliable estimate (B) of the rabi harvest that (C) the survey team has made so far. (D) No error",
       "explanation": {
         "steps": [
           "'Most reliable' is a superlative and needs the.",
-          "Corrected: According to the survey team, this is the most reliable estimate of the rabi harvest so far."
+          "Corrected: This is the most reliable estimate of the rabi harvest that the survey team has made so far."
         ],
         "formula_used": "the before superlatives, ordinals, only and same.",
         "trap": "Short segments make the gap easy to miss."
@@ -598,19 +598,19 @@
       },
       "options": [
         {
-          "text": "(A) According to the survey team, this is",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) This is most reliable estimate",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) most reliable estimate",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) of the rabi harvest that",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) of the rabi harvest so far.",
+          "text": "(C) the survey team has made so far.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -618,11 +618,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-011",
@@ -819,11 +819,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Every winter, tourists flock (B) to the Lake Pichola (C) in Udaipur. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Tourists flock to the Lake Pichola (B) every winter to enjoy (C) the sunset boat rides for which Udaipur is known. (D) No error",
       "explanation": {
         "steps": [
           "'Lake' + name is a single lake and takes no article.",
-          "Corrected: Every winter, tourists flock to Lake Pichola in Udaipur."
+          "Corrected: Tourists flock to Lake Pichola every winter to enjoy the sunset boat rides for which Udaipur is known."
         ],
         "formula_used": "the before rivers, seas, ranges and island groups; none before single lakes, peaks and most countries.",
         "trap": "Rivers take the, so learners add it to lakes too."
@@ -844,19 +844,19 @@
       },
       "options": [
         {
-          "text": "(A) Every winter, tourists flock",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) Tourists flock to the Lake Pichola",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) to the Lake Pichola",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) every winter to enjoy",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) in Udaipur.",
+          "text": "(C) the sunset boat rides for which Udaipur is known.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -864,11 +864,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-015",
@@ -1498,11 +1498,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) We usually have (B) the breakfast at seven (C) before the shift begins. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) We usually have the breakfast (B) at seven in the canteen (C) before the morning shift begins. (D) No error",
       "explanation": {
         "steps": [
           "A meal used in a general sense takes no article.",
-          "Corrected: We usually have breakfast at seven before the shift begins."
+          "Corrected: We usually have breakfast at seven in the canteen before the morning shift begins."
         ],
         "formula_used": "No article before meals, games and languages used in general.",
         "trap": "Habits ('usually') call for the general sense."
@@ -1523,19 +1523,19 @@
       },
       "options": [
         {
-          "text": "(A) We usually have",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) We usually have the breakfast",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) the breakfast at seven",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) at seven in the canteen",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) before the shift begins.",
+          "text": "(C) before the morning shift begins.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -1543,11 +1543,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-026",
@@ -2359,11 +2359,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Stranded at the station, he spent (B) a few rupees he had left (C) on a ticket for the last bus. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Stranded at the station late at night, (B) he bought a ticket for the last bus with (C) a few rupees he had left. (D) No error",
       "explanation": {
         "steps": [
           "'He had left' identifies them: all of a small number, so 'the few'.",
-          "Corrected: Stranded at the station, he spent the few rupees he had left on a ticket for the last bus."
+          "Corrected: Stranded at the station late at night, he bought a ticket for the last bus with the few rupees he had left."
         ],
         "formula_used": "few = hardly any; a few = some; the few = all of a small number (countable).",
         "trap": "Reading it as 'some rupees'."
@@ -2384,31 +2384,31 @@
       },
       "options": [
         {
-          "text": "(A) Stranded at the station, he spent",
+          "text": "(A) Stranded at the station late at night,",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) a few rupees he had left",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) he bought a ticket for the last bus with",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) on a ticket for the last bus.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) a few rupees he had left.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-040",
@@ -2851,11 +2851,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Many a candidate (B) have failed to clear (C) this paper on the first attempt. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) This paper is so demanding that (B) on the first attempt (C) many a candidate have failed it. (D) No error",
       "explanation": {
         "steps": [
           "'Many a' takes a singular noun and a singular verb.",
-          "Corrected: Many a candidate has failed to clear this paper on the first attempt."
+          "Corrected: This paper is so demanding that on the first attempt many a candidate has failed it."
         ],
         "formula_used": "many with countable plurals, much with uncountables; many a + singular verb.",
         "trap": "'Many' suggests a plural verb."
@@ -2876,31 +2876,31 @@
       },
       "options": [
         {
-          "text": "(A) Many a candidate",
+          "text": "(A) This paper is so demanding that",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) have failed to clear",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) on the first attempt",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) this paper on the first attempt.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) many a candidate have failed it.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-048",
@@ -3035,11 +3035,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Please give me (B) any water; (C) I am very thirsty. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Please give me any water (B) from the cooler, because (C) I am very thirsty after the walk. (D) No error",
       "explanation": {
         "steps": [
           "A request that expects yes takes some.",
-          "Corrected: Please give me some water; I am very thirsty."
+          "Corrected: Please give me some water from the cooler, because I am very thirsty after the walk."
         ],
         "formula_used": "some in affirmatives and offers; any in negatives, questions and 'no matter which'.",
         "trap": "Any is right in questions, which this resembles."
@@ -3060,19 +3060,19 @@
       },
       "options": [
         {
-          "text": "(A) Please give me",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) Please give me any water",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) any water;",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) from the cooler, because",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) I am very thirsty.",
+          "text": "(C) I am very thirsty after the walk.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -3080,11 +3080,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-051",
@@ -3527,11 +3527,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) This month the hostel used (B) fewer water (C) than it did in May. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) The hostel used fewer water (B) this month than it did (C) during the summer holidays in May. (D) No error",
       "explanation": {
         "steps": [
           "Water is uncountable, so less.",
-          "Corrected: This month the hostel used less water than it did in May."
+          "Corrected: The hostel used less water this month than it did during the summer holidays in May."
         ],
         "formula_used": "fewer with countable plurals, less with uncountables and single amounts.",
         "trap": "Over-correcting to fewer."
@@ -3552,19 +3552,19 @@
       },
       "options": [
         {
-          "text": "(A) This month the hostel used",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) The hostel used fewer water",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) fewer water",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) this month than it did",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) than it did in May.",
+          "text": "(C) during the summer holidays in May.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -3572,11 +3572,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-059",
@@ -3835,11 +3835,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) A large number of (B) branches has been (C) merged this year. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Under the merger plan announced in June, (B) the bank said that (C) a large number of branches has been merged. (D) No error",
       "explanation": {
         "steps": [
           "'A large number of' means many; the verb agrees with 'branches'.",
-          "Corrected: A large number of branches have been merged this year."
+          "Corrected: Under the merger plan announced in June, the bank said that a large number of branches have been merged."
         ],
         "formula_used": "a number of + plural verb; the number of + singular verb.",
         "trap": "'Number' looks like the subject."
@@ -3860,31 +3860,31 @@
       },
       "options": [
         {
-          "text": "(A) A large number of",
+          "text": "(A) Under the merger plan announced in June,",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) branches has been",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) the bank said that",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) merged this year.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) a large number of branches has been merged.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-064",
@@ -4514,11 +4514,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) I have been unwell (B) from Monday (C) and could not attend office. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) I have been unwell from Monday (B) and so I could not (C) attend office for the rest of the week. (D) No error",
       "explanation": {
         "steps": [
           "With a perfect tense, a starting point takes since.",
-          "Corrected: I have been unwell since Monday and could not attend office."
+          "Corrected: I have been unwell since Monday and so I could not attend office for the rest of the week."
         ],
         "formula_used": "since + starting point, for + length of time; perfect tense for actions continuing to now.",
         "trap": "From is common in Indian English speech."
@@ -4539,19 +4539,19 @@
       },
       "options": [
         {
-          "text": "(A) I have been unwell",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) I have been unwell from Monday",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) from Monday",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) and so I could not",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) and could not attend office.",
+          "text": "(C) attend office for the rest of the week.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -4559,11 +4559,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-075",
@@ -5253,11 +5253,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Pour the milk (B) in the jug (C) slowly and carefully. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Pour the milk in the jug (B) slowly and carefully so that (C) none of it spills. (D) No error",
       "explanation": {
         "steps": [
           "Pouring is movement that ends inside: into.",
-          "Corrected: Pour the milk into the jug slowly and carefully."
+          "Corrected: Pour the milk into the jug slowly and carefully so that none of it spills."
         ],
         "formula_used": "into/onto after verbs of movement; in/on for position; arrive in/at.",
         "trap": "In describes where something is, not where it goes."
@@ -5278,19 +5278,19 @@
       },
       "options": [
         {
-          "text": "(A) Pour the milk",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(A) Pour the milk in the jug",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "(B) in the jug",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) slowly and carefully so that",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) slowly and carefully.",
+          "text": "(C) none of it spills.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"
@@ -5298,11 +5298,11 @@
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (A)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "ENR-087",
@@ -5499,11 +5499,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) There was (B) a lot of resentment between (C) the workers of the mill. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) After the wage cut was announced, (B) the mood in the mill turned sour, and (C) there was resentment between the workers. (D) No error",
       "explanation": {
         "steps": [
           "The workers are a group seen as a whole: among.",
-          "Corrected: There was a lot of resentment among the workers of the mill."
+          "Corrected: After the wage cut was announced, the mood in the mill turned sour, and there was resentment among the workers."
         ],
         "formula_used": "between for two or one-to-one; among for a group; between you and me.",
         "trap": "Resentment suggests two sides."
@@ -5524,31 +5524,31 @@
       },
       "options": [
         {
-          "text": "(A) There was",
+          "text": "(A) After the wage cut was announced,",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) a lot of resentment between",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) the mood in the mill turned sour, and",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) the workers of the mill.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) there was resentment between the workers.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-091",
@@ -6483,11 +6483,11 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) As soon as the minister (B) entered into the hall, (C) everyone stood up. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) Everyone stood up (B) as soon as the chief guest (C) entered into the auditorium. (D) No error",
       "explanation": {
         "steps": [
           "Enter a place takes no preposition.",
-          "Corrected: As soon as the minister entered the hall, everyone stood up."
+          "Corrected: Everyone stood up as soon as the chief guest entered the auditorium."
         ],
         "formula_used": "enter, reach, attack and resemble take a direct object.",
         "trap": "'Enter into a contract' is correct, which misleads."
@@ -6508,31 +6508,31 @@
       },
       "options": [
         {
-          "text": "(A) As soon as the minister",
+          "text": "(A) Everyone stood up",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) entered into the hall,",
-          "is_correct": true,
-          "error": null,
+          "text": "(B) as soon as the chief guest",
+          "is_correct": false,
+          "error": "this part is correct as written",
           "label": "B"
         },
         {
-          "text": "(C) everyone stood up.",
-          "is_correct": false,
-          "error": "this part is correct as written",
+          "text": "(C) entered into the auditorium.",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
           "text": "(D) No error",
           "is_correct": false,
-          "error": "misses the error in part (B)",
+          "error": "misses the error in part (C)",
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "ENR-107",

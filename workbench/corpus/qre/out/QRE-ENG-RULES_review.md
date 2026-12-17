@@ -1,6 +1,6 @@
 # QRE-ENG-RULES — english-language — SME review sheet (108 Q)
 
-Levels {'L1': 28, 'L2': 53, 'L3': 27} · key positions {'B': 44, 'C': 22, 'A': 21, 'D': 21} · microtopics covered 3/3
+Levels {'L1': 28, 'L2': 53, 'L3': 27} · key positions {'A': 29, 'B': 29, 'C': 29, 'D': 21} · microtopics covered 3/3
 Status `ai_drafted` / `draft`. ⚠ = verify_fact (statute / rate / threshold — check against current official text).
 
 
@@ -10,17 +10,17 @@ Status `ai_drafted` / `draft`. ⚠ = verify_fact (statute / rate / threshold —
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) The workshop turned out (B) to be an useful exercise (C) for the new recruits. (D) No error
+(A) It proved to be an useful exercise (B) for the new recruits who joined (C) the branch last month. (D) No error
 
-- **A.** (A) The workshop turned out  _(error: this part is correct as written)_
-- **B.** (B) to be an useful exercise ✅
-- **C.** (C) for the new recruits.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) It proved to be an useful exercise ✅
+- **B.** (B) for the new recruits who joined  _(error: this part is correct as written)_
+- **C.** (C) the branch last month.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. 'Useful' begins with the consonant sound 'you', so it takes a.
-2. Corrected: The workshop turned out to be a useful exercise for the new recruits.
+2. Corrected: It proved to be a useful exercise for the new recruits who joined the branch last month.
 
 **Formula:** a before a consonant sound, an before a vowel sound; pronunciation decides.  
 **Trap:** The letter u looks like a vowel; the sound decides.
@@ -128,17 +128,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) I ordered a laptop and a printer; (B) a printer arrived damaged, (C) but the laptop was fine. (D) No error
+(A) I ordered a laptop and a printer (B) from the same online store, but (C) a printer arrived damaged. (D) No error
 
-- **A.** (A) I ordered a laptop and a printer;  _(error: this part is correct as written)_
-- **B.** (B) a printer arrived damaged, ✅
-- **C.** (C) but the laptop was fine.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) I ordered a laptop and a printer  _(error: this part is correct as written)_
+- **B.** (B) from the same online store, but  _(error: this part is correct as written)_
+- **C.** (C) a printer arrived damaged. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. The printer is mentioned a second time, so the reader knows which one: the printer.
-2. Corrected: I ordered a laptop and a printer; the printer arrived damaged, but the laptop was fine.
+2. Corrected: I ordered a laptop and a printer from the same online store, but the printer arrived damaged.
 
 **Formula:** the for unique things, second mention and nouns made specific by what follows.  
 **Trap:** The first clause uses a correctly, which makes the second a look consistent.
@@ -175,17 +175,17 @@ Choose the alternative that best replaces the part in bold. If no improvement is
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) The report notes that (B) a moon will be closest (C) to the earth on Thursday. (D) No error
+(A) According to the report, (B) the earth will be closest to (C) a moon on Thursday. (D) No error
 
-- **A.** (A) The report notes that  _(error: this part is correct as written)_
-- **B.** (B) a moon will be closest ✅
-- **C.** (C) to the earth on Thursday.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) According to the report,  _(error: this part is correct as written)_
+- **B.** (B) the earth will be closest to  _(error: this part is correct as written)_
+- **C.** (C) a moon on Thursday. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. Earth has one moon; a unique noun takes the.
-2. Corrected: The report notes that the moon will be closest to the earth on Thursday.
+2. Corrected: According to the report, the earth will be closest to the moon on Thursday.
 
 **Formula:** the for unique things, second mention and nouns made specific by what follows.  
 **Trap:** 'A full moon' is correct, which makes 'a moon' look possible here.
@@ -222,17 +222,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) According to the survey team, this is (B) most reliable estimate (C) of the rabi harvest so far. (D) No error
+(A) This is most reliable estimate (B) of the rabi harvest that (C) the survey team has made so far. (D) No error
 
-- **A.** (A) According to the survey team, this is  _(error: this part is correct as written)_
-- **B.** (B) most reliable estimate ✅
-- **C.** (C) of the rabi harvest so far.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) This is most reliable estimate ✅
+- **B.** (B) of the rabi harvest that  _(error: this part is correct as written)_
+- **C.** (C) the survey team has made so far.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. 'Most reliable' is a superlative and needs the.
-2. Corrected: According to the survey team, this is the most reliable estimate of the rabi harvest so far.
+2. Corrected: This is the most reliable estimate of the rabi harvest that the survey team has made so far.
 
 **Formula:** the before superlatives, ordinals, only and same.  
 **Trap:** Short segments make the gap easy to miss.
@@ -316,17 +316,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) Every winter, tourists flock (B) to the Lake Pichola (C) in Udaipur. (D) No error
+(A) Tourists flock to the Lake Pichola (B) every winter to enjoy (C) the sunset boat rides for which Udaipur is known. (D) No error
 
-- **A.** (A) Every winter, tourists flock  _(error: this part is correct as written)_
-- **B.** (B) to the Lake Pichola ✅
-- **C.** (C) in Udaipur.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Tourists flock to the Lake Pichola ✅
+- **B.** (B) every winter to enjoy  _(error: this part is correct as written)_
+- **C.** (C) the sunset boat rides for which Udaipur is known.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. 'Lake' + name is a single lake and takes no article.
-2. Corrected: Every winter, tourists flock to Lake Pichola in Udaipur.
+2. Corrected: Tourists flock to Lake Pichola every winter to enjoy the sunset boat rides for which Udaipur is known.
 
 **Formula:** the before rivers, seas, ranges and island groups; none before single lakes, peaks and most countries.  
 **Trap:** Rivers take the, so learners add it to lakes too.
@@ -577,17 +577,17 @@ The rights of citizens are guaranteed by **Constitution of India**.
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) We usually have (B) the breakfast at seven (C) before the shift begins. (D) No error
+(A) We usually have the breakfast (B) at seven in the canteen (C) before the morning shift begins. (D) No error
 
-- **A.** (A) We usually have  _(error: this part is correct as written)_
-- **B.** (B) the breakfast at seven ✅
-- **C.** (C) before the shift begins.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) We usually have the breakfast ✅
+- **B.** (B) at seven in the canteen  _(error: this part is correct as written)_
+- **C.** (C) before the morning shift begins.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. A meal used in a general sense takes no article.
-2. Corrected: We usually have breakfast at seven before the shift begins.
+2. Corrected: We usually have breakfast at seven in the canteen before the morning shift begins.
 
 **Formula:** No article before meals, games and languages used in general.  
 **Trap:** Habits ('usually') call for the general sense.
@@ -906,17 +906,17 @@ Read the sentence and find the part that contains a grammatical or usage error. 
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) Stranded at the station, he spent (B) a few rupees he had left (C) on a ticket for the last bus. (D) No error
+(A) Stranded at the station late at night, (B) he bought a ticket for the last bus with (C) a few rupees he had left. (D) No error
 
-- **A.** (A) Stranded at the station, he spent  _(error: this part is correct as written)_
-- **B.** (B) a few rupees he had left ✅
-- **C.** (C) on a ticket for the last bus.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Stranded at the station late at night,  _(error: this part is correct as written)_
+- **B.** (B) he bought a ticket for the last bus with  _(error: this part is correct as written)_
+- **C.** (C) a few rupees he had left. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. 'He had left' identifies them: all of a small number, so 'the few'.
-2. Corrected: Stranded at the station, he spent the few rupees he had left on a ticket for the last bus.
+2. Corrected: Stranded at the station late at night, he bought a ticket for the last bus with the few rupees he had left.
 
 **Formula:** few = hardly any; a few = some; the few = all of a small number (countable).  
 **Trap:** Reading it as 'some rupees'.
@@ -1094,17 +1094,17 @@ Read the sentence and find the part that contains a grammatical or usage error. 
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) Many a candidate (B) have failed to clear (C) this paper on the first attempt. (D) No error
+(A) This paper is so demanding that (B) on the first attempt (C) many a candidate have failed it. (D) No error
 
-- **A.** (A) Many a candidate  _(error: this part is correct as written)_
-- **B.** (B) have failed to clear ✅
-- **C.** (C) this paper on the first attempt.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) This paper is so demanding that  _(error: this part is correct as written)_
+- **B.** (B) on the first attempt  _(error: this part is correct as written)_
+- **C.** (C) many a candidate have failed it. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. 'Many a' takes a singular noun and a singular verb.
-2. Corrected: Many a candidate has failed to clear this paper on the first attempt.
+2. Corrected: This paper is so demanding that on the first attempt many a candidate has failed it.
 
 **Formula:** many with countable plurals, much with uncountables; many a + singular verb.  
 **Trap:** 'Many' suggests a plural verb.
@@ -1164,17 +1164,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) Please give me (B) any water; (C) I am very thirsty. (D) No error
+(A) Please give me any water (B) from the cooler, because (C) I am very thirsty after the walk. (D) No error
 
-- **A.** (A) Please give me  _(error: this part is correct as written)_
-- **B.** (B) any water; ✅
-- **C.** (C) I am very thirsty.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Please give me any water ✅
+- **B.** (B) from the cooler, because  _(error: this part is correct as written)_
+- **C.** (C) I am very thirsty after the walk.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. A request that expects yes takes some.
-2. Corrected: Please give me some water; I am very thirsty.
+2. Corrected: Please give me some water from the cooler, because I am very thirsty after the walk.
 
 **Formula:** some in affirmatives and offers; any in negatives, questions and 'no matter which'.  
 **Trap:** Any is right in questions, which this resembles.
@@ -1352,17 +1352,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) This month the hostel used (B) fewer water (C) than it did in May. (D) No error
+(A) The hostel used fewer water (B) this month than it did (C) during the summer holidays in May. (D) No error
 
-- **A.** (A) This month the hostel used  _(error: this part is correct as written)_
-- **B.** (B) fewer water ✅
-- **C.** (C) than it did in May.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) The hostel used fewer water ✅
+- **B.** (B) this month than it did  _(error: this part is correct as written)_
+- **C.** (C) during the summer holidays in May.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. Water is uncountable, so less.
-2. Corrected: This month the hostel used less water than it did in May.
+2. Corrected: The hostel used less water this month than it did during the summer holidays in May.
 
 **Formula:** fewer with countable plurals, less with uncountables and single amounts.  
 **Trap:** Over-correcting to fewer.
@@ -1470,17 +1470,17 @@ Read the sentence and find the part that contains a grammatical or usage error. 
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) A large number of (B) branches has been (C) merged this year. (D) No error
+(A) Under the merger plan announced in June, (B) the bank said that (C) a large number of branches has been merged. (D) No error
 
-- **A.** (A) A large number of  _(error: this part is correct as written)_
-- **B.** (B) branches has been ✅
-- **C.** (C) merged this year.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Under the merger plan announced in June,  _(error: this part is correct as written)_
+- **B.** (B) the bank said that  _(error: this part is correct as written)_
+- **C.** (C) a large number of branches has been merged. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. 'A large number of' means many; the verb agrees with 'branches'.
-2. Corrected: A large number of branches have been merged this year.
+2. Corrected: Under the merger plan announced in June, the bank said that a large number of branches have been merged.
 
 **Formula:** a number of + plural verb; the number of + singular verb.  
 **Trap:** 'Number' looks like the subject.
@@ -1731,17 +1731,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) I have been unwell (B) from Monday (C) and could not attend office. (D) No error
+(A) I have been unwell from Monday (B) and so I could not (C) attend office for the rest of the week. (D) No error
 
-- **A.** (A) I have been unwell  _(error: this part is correct as written)_
-- **B.** (B) from Monday ✅
-- **C.** (C) and could not attend office.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) I have been unwell from Monday ✅
+- **B.** (B) and so I could not  _(error: this part is correct as written)_
+- **C.** (C) attend office for the rest of the week.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. With a perfect tense, a starting point takes since.
-2. Corrected: I have been unwell since Monday and could not attend office.
+2. Corrected: I have been unwell since Monday and so I could not attend office for the rest of the week.
 
 **Formula:** since + starting point, for + length of time; perfect tense for actions continuing to now.  
 **Trap:** From is common in Indian English speech.
@@ -2014,17 +2014,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) Pour the milk (B) in the jug (C) slowly and carefully. (D) No error
+(A) Pour the milk in the jug (B) slowly and carefully so that (C) none of it spills. (D) No error
 
-- **A.** (A) Pour the milk  _(error: this part is correct as written)_
-- **B.** (B) in the jug ✅
-- **C.** (C) slowly and carefully.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Pour the milk in the jug ✅
+- **B.** (B) slowly and carefully so that  _(error: this part is correct as written)_
+- **C.** (C) none of it spills.  _(error: this part is correct as written)_
+- **D.** (D) No error  _(error: misses the error in part (A))_
 
 **Working**
 
 1. Pouring is movement that ends inside: into.
-2. Corrected: Pour the milk into the jug slowly and carefully.
+2. Corrected: Pour the milk into the jug slowly and carefully so that none of it spills.
 
 **Formula:** into/onto after verbs of movement; in/on for position; arrive in/at.  
 **Trap:** In describes where something is, not where it goes.
@@ -2108,17 +2108,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) There was (B) a lot of resentment between (C) the workers of the mill. (D) No error
+(A) After the wage cut was announced, (B) the mood in the mill turned sour, and (C) there was resentment between the workers. (D) No error
 
-- **A.** (A) There was  _(error: this part is correct as written)_
-- **B.** (B) a lot of resentment between ✅
-- **C.** (C) the workers of the mill.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) After the wage cut was announced,  _(error: this part is correct as written)_
+- **B.** (B) the mood in the mill turned sour, and  _(error: this part is correct as written)_
+- **C.** (C) there was resentment between the workers. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. The workers are a group seen as a whole: among.
-2. Corrected: There was a lot of resentment among the workers of the mill.
+2. Corrected: After the wage cut was announced, the mood in the mill turned sour, and there was resentment among the workers.
 
 **Formula:** between for two or one-to-one; among for a group; between you and me.  
 **Trap:** Resentment suggests two sides.
@@ -2484,17 +2484,17 @@ Fill in the blank:
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) As soon as the minister (B) entered into the hall, (C) everyone stood up. (D) No error
+(A) Everyone stood up (B) as soon as the chief guest (C) entered into the auditorium. (D) No error
 
-- **A.** (A) As soon as the minister  _(error: this part is correct as written)_
-- **B.** (B) entered into the hall, ✅
-- **C.** (C) everyone stood up.  _(error: this part is correct as written)_
-- **D.** (D) No error  _(error: misses the error in part (B))_
+- **A.** (A) Everyone stood up  _(error: this part is correct as written)_
+- **B.** (B) as soon as the chief guest  _(error: this part is correct as written)_
+- **C.** (C) entered into the auditorium. ✅
+- **D.** (D) No error  _(error: misses the error in part (C))_
 
 **Working**
 
 1. Enter a place takes no preposition.
-2. Corrected: As soon as the minister entered the hall, everyone stood up.
+2. Corrected: Everyone stood up as soon as the chief guest entered the auditorium.
 
 **Formula:** enter, reach, attack and resemble take a direct object.  
 **Trap:** 'Enter into a contract' is correct, which misleads.
