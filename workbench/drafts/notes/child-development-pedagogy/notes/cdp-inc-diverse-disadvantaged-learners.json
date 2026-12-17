@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-inc-diverse-disadvantaged-learners",
+  "title": "Inclusive education: learners from diverse and disadvantaged backgrounds",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Concept of Inclusive education and understanding children with special needs",
+    "topic_id": "3614429e-6770-4a9f-8ccb-d145c2616bd3",
+    "microtopic_id": "e08d627a-bb35-434c-8e84-afd9577d3637",
+    "microtopic_name": "Addressing learners from diverse backgrounds including disadvantaged and deprived"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Sections 2(d), 2(e), 8, 9, 12(1)(c), 13",
+    "National Education Policy 2020 (Ministry of Education) (socio-economically disadvantaged groups)",
+    "National Curriculum Framework 2005 (NCERT)"
+  ],
+  "one_line": "Inclusion means every child learns in the same school with the support needed; RTE bars discrimination and screening and reserves 25% of entry seats in private unaided schools for disadvantaged children.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sedg",
+      "prompt": "What term does NEP 2020 use for disadvantaged learners?",
+      "answer": "Socio-economically disadvantaged groups (SEDGs), grouped by gender, socio-cultural, geographical, disability and socio-economic identities.",
+      "section_key": "who"
+    },
+    {
+      "key": "rte-12",
+      "prompt": "What does RTE Section 12(1)(c) require?",
+      "answer": "Private unaided and specified category schools admit at least 25% of the entry class from weaker sections and disadvantaged groups, free.",
+      "section_key": "law"
+    },
+    {
+      "key": "rte-13",
+      "prompt": "What does RTE Section 13 prohibit?",
+      "answer": "Capitation fees and any screening procedure for admitting a child.",
+      "section_key": "law"
+    },
+    {
+      "key": "rte-2d",
+      "prompt": "Who is a 'child belonging to disadvantaged group' under RTE Section 2(d)?",
+      "answer": "A child with disability, or of SC, ST, socially and educationally backward class or other group notified by the government.",
+      "section_key": "law"
+    },
+    {
+      "key": "first-gen",
+      "prompt": "Who is a first-generation learner?",
+      "answer": "A child whose parents did not attend or complete school, so home offers little support for school learning.",
+      "section_key": "who"
+    },
+    {
+      "key": "deficit",
+      "prompt": "What is the 'deficit view' CTET rejects?",
+      "answer": "Seeing disadvantaged children as lacking ability, rather than seeing their language and experience as resources.",
+      "section_key": "practice"
+    },
+    {
+      "key": "pedagogy",
+      "prompt": "What is culturally responsive teaching?",
+      "answer": "Using children's languages, cultures and experiences as starting points and examples in teaching.",
+      "section_key": "practice"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Integration, inclusion, exclusion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Inclusive education** means all children, whatever their background or ability, learn together in the neighbourhood school, and the **school changes** to meet their needs. It differs from **integration**, where a child is placed in a regular class but expected to fit in unchanged, and from **segregation**, where children are taught separately."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Who adapts",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Exclusion",
+              "No one; child kept out",
+              "Child not admitted"
+            ],
+            [
+              "Segregation",
+              "Separate system",
+              "Special school only"
+            ],
+            [
+              "Integration",
+              "The child",
+              "Child placed in class without support"
+            ],
+            [
+              "Inclusion",
+              "The school and teacher",
+              "Curriculum, methods and building adapted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who is disadvantaged",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "By social identity",
+              "text": "Scheduled Castes, Scheduled Tribes, OBCs, religious and linguistic minorities."
+            },
+            {
+              "label": "By gender",
+              "text": "Girls and transgender children."
+            },
+            {
+              "label": "By geography",
+              "text": "Children in remote villages, hilly areas, urban slums, conflict zones."
+            },
+            {
+              "label": "By economy",
+              "text": "Children of migrant workers, child labourers, street children, orphans."
+            },
+            {
+              "label": "By disability",
+              "text": "Children with disabilities (see the separate note on impairment and learning difficulties)."
+            },
+            {
+              "label": "By language",
+              "text": "Children whose home language differs from the school language; first-generation learners."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NEP 2020** groups these as **socio-economically disadvantaged groups (SEDGs)** and proposes **Special Education Zones** for areas with large SEDG populations."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal safeguards under RTE 2009",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "2(d), 2(e)",
+              "Define child of a disadvantaged group and of a weaker section"
+            ],
+            [
+              "8(c), 9(c)",
+              "Government and local authority ensure such children are not discriminated against or prevented from completing elementary education"
+            ],
+            [
+              "12(1)(c)",
+              "25% of entry-class seats in private unaided and specified schools for these children, reimbursed by government"
+            ],
+            [
+              "13",
+              "No capitation fee; no screening of child or parents"
+            ],
+            [
+              "17",
+              "No physical punishment or mental harassment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "What inclusive teaching looks like",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Use children's home languages for explanation and discussion; build bridges to the school language."
+            },
+            {
+              "text": "Draw examples from all children's lives: farm work, crafts, festivals, migration."
+            },
+            {
+              "text": "Seat children in mixed groups; never by caste, religion or economic status."
+            },
+            {
+              "text": "Check textbooks and talk for stereotypes; challenge discrimination in class immediately."
+            },
+            {
+              "text": "Hold high expectations: a first-generation learner may need more scaffolding, not a lower goal."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Deficit view",
+              "definition": "Seeing a child's background as a lack to be corrected."
+            },
+            {
+              "term": "Asset (funds of knowledge) view",
+              "definition": "Seeing the knowledge, skills and language children bring from home as resources."
+            },
+            {
+              "term": "Equity",
+              "definition": "Giving each child what that child needs to reach common goals; not identical treatment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 child from a migrant brick-kiln family joins mid-year, speaks only Bhojpuri and is teased for her clothes. What should the teacher do?",
+          "steps": [
+            "Admit and welcome her without asking for documents as a precondition (RTE bars screening and denial).",
+            "Address the teasing at once and discuss respect with the class.",
+            "Pair her with a buddy, use pictures and some Bhojpuri words, and build Hindi gradually.",
+            "Plan bridge support so she can catch up without being held back."
+          ],
+          "answer": "Welcome, protect from discrimination, and support her through her home language and peers."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Equality",
+            "definition": "Giving every child exactly the same treatment and resources."
+          },
+          "b": {
+            "term": "Equity",
+            "definition": "Giving each child the support needed so all can reach the same goals."
+          },
+          "difference": "Equality is sameness; equity is fairness by need.",
+          "test": "Does the support vary by child's need? Then equity.",
+          "common_error": "Thinking extra help for a disadvantaged child is unfair to others."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does inclusion lower standards for others?",
+              "a": "No. Mixed classes with good support help all children learn; peer explanation benefits the explainer too."
+            },
+            {
+              "q": "Is the 25% quota under Section 12(1)(c) for all classes?",
+              "a": "It applies to the entry class (pre-school or Class 1), and those children continue free until they complete elementary education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Inclusive education means the school adapts; distractor 'the child adapts to the school'."
+            },
+            {
+              "angle": "RTE 12(1)(c) is 25% seats in private unaided schools; distractor 15% or 50%."
+            },
+            {
+              "angle": "Scenario of a child from a marginalised community: right option uses home language and culture; trap 'separate remedial section'."
+            },
+            {
+              "angle": "Section 13 bans screening and capitation fees."
+            },
+            {
+              "angle": "Equity vs equality: equity gives support by need."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

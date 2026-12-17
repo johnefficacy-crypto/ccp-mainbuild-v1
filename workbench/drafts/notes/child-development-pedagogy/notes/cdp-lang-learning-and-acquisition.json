@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-learning-and-acquisition",
+  "title": "Language learning and language acquisition",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "24749779-3d3a-48f9-99c8-ff52484704bb",
+    "microtopic_name": "Learning and acquisition"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "S. D. Krashen, Principles and Practice in Second Language Acquisition (1982)",
+    "N. Chomsky, Aspects of the Theory of Syntax (1965)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)"
+  ],
+  "one_line": "Acquisition is the natural, subconscious picking up of a language through meaningful use; learning is conscious study of its rules. Krashen held that acquisition drives fluency, given comprehensible input and low anxiety.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "acq",
+      "prompt": "What is language acquisition?",
+      "answer": "Subconscious development of a language through exposure and meaningful communication, as a child picks up the mother tongue.",
+      "section_key": "two"
+    },
+    {
+      "key": "learn",
+      "prompt": "What is language learning?",
+      "answer": "Conscious study of a language's rules and forms, usually through formal instruction.",
+      "section_key": "two"
+    },
+    {
+      "key": "input",
+      "prompt": "What is Krashen's input hypothesis?",
+      "answer": "Acquisition happens when learners understand input slightly beyond their current level, 'i + 1'.",
+      "section_key": "krashen"
+    },
+    {
+      "key": "filter",
+      "prompt": "What is the affective filter?",
+      "answer": "Anxiety, low motivation or low confidence that blocks input from being acquired.",
+      "section_key": "krashen"
+    },
+    {
+      "key": "monitor",
+      "prompt": "What does the monitor do in Krashen's model?",
+      "answer": "Learned rules act as an editor that checks output when there is time and focus on form.",
+      "section_key": "krashen"
+    },
+    {
+      "key": "lad",
+      "prompt": "What is Chomsky's language acquisition device?",
+      "answer": "An innate capacity, with universal grammar, that enables any child to acquire a language from exposure.",
+      "section_key": "theories"
+    },
+    {
+      "key": "class",
+      "prompt": "What does acquisition theory imply for classrooms?",
+      "answer": "Provide rich, meaningful, comprehensible input and a low-anxiety environment, not rule drills alone.",
+      "section_key": "class"
+    }
+  ],
+  "sections": [
+    {
+      "key": "two",
+      "title": "Acquisition versus learning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every child **acquires** a first language without lessons, by hearing it used meaningfully. In school, a second or third language is often **learnt** through instruction. CTET expects classrooms to create conditions for **acquisition**: exposure, use and meaning."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Acquisition",
+            "definition": "Subconscious, natural picking up of language through meaningful use."
+          },
+          "b": {
+            "term": "Learning",
+            "definition": "Conscious study of rules and forms, usually through instruction."
+          },
+          "difference": "Acquisition is implicit and use-based; learning is explicit and rule-based.",
+          "test": "Is the child focused on meaning rather than on rules? Then acquisition.",
+          "common_error": "Believing grammar drills are the main route to fluency."
+        }
+      ]
+    },
+    {
+      "key": "krashen",
+      "title": "Krashen's five hypotheses",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Hypothesis",
+            "Claim"
+          ],
+          "rows": [
+            [
+              "Acquisition–learning",
+              "Two separate systems: acquired and learnt"
+            ],
+            [
+              "Monitor",
+              "Learnt rules only edit output under time and attention"
+            ],
+            [
+              "Natural order",
+              "Grammatical features are acquired in a predictable order"
+            ],
+            [
+              "Input",
+              "Comprehensible input slightly above level (i + 1) drives acquisition"
+            ],
+            [
+              "Affective filter",
+              "Anxiety and low motivation block acquisition"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Krashen's ideas, set out in **Principles and Practice in Second Language Acquisition (1982)**, are not all accepted, but the classroom message is widely used: lots of meaningful input, low anxiety, focus on communication."
+        }
+      ]
+    },
+    {
+      "key": "theories",
+      "title": "Other perspectives",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Thinker",
+            "View of how language is gained"
+          ],
+          "rows": [
+            [
+              "B. F. Skinner",
+              "Imitation and reinforcement (behaviourist)"
+            ],
+            [
+              "N. Chomsky",
+              "Innate language acquisition device and universal grammar"
+            ],
+            [
+              "L. S. Vygotsky",
+              "Social interaction; language as a cultural tool"
+            ],
+            [
+              "J. Bruner",
+              "Language acquisition support system: adults' scaffolding"
+            ],
+            [
+              "E. Lenneberg",
+              "Critical period: easiest before puberty (1967)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "class",
+      "title": "Classroom implications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Create a print-rich and talk-rich environment: labels, posters, story books, songs."
+            },
+            {
+              "text": "Use stories, conversations and games where meaning comes first."
+            },
+            {
+              "text": "Accept errors as part of acquisition; respond to meaning and model correct forms."
+            },
+            {
+              "text": "Lower anxiety: no ridicule for accent or mistakes."
+            },
+            {
+              "text": "Build on the home language; it supports acquiring the school language."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Comprehensible input",
+              "definition": "Language a learner can understand from context, slightly above current level."
+            },
+            {
+              "term": "Silent period",
+              "definition": "An early phase when a new learner listens and understands before speaking."
+            },
+            {
+              "term": "Interlanguage",
+              "definition": "A learner's developing system between first and target language, with its own rules."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 1 child from a Tamil-speaking home joins a Hindi-medium school and speaks little for two months, though she follows instructions. What should the teacher do?",
+          "steps": [
+            "Recognise a normal silent period in acquiring a new language.",
+            "Keep giving meaningful input with gestures, pictures, songs and stories.",
+            "Allow responses through actions, drawing or Tamil; do not force speech."
+          ],
+          "answer": "Treat it as a silent period; give rich input in a low-anxiety class."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is grammar teaching useless then?",
+              "a": "No. Learnt knowledge helps editing and accuracy for older learners, but it should support, not replace, meaningful use."
+            },
+            {
+              "q": "Can an older child acquire a language?",
+              "a": "Yes. Acquisition continues at any age with enough meaningful input, though native-like pronunciation is easier for young learners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "signs",
+      "title": "Signs that acquisition is happening",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The child understands more than she can say: comprehension runs ahead of production."
+            },
+            {
+              "text": "Errors follow patterns ('foots', 'goed'), showing the child is building rules, not copying."
+            },
+            {
+              "text": "The child uses chunks such as 'Can I go?' before analysing their parts."
+            },
+            {
+              "text": "Speech becomes longer and more varied as input grows, without drills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Acquisition is subconscious and meaning-focused; distractor 'acquisition comes from grammar rules'."
+            },
+            {
+              "angle": "Krashen's affective filter: anxiety blocks acquisition."
+            },
+            {
+              "angle": "Input hypothesis: i + 1; distractor 'input far beyond the level'."
+            },
+            {
+              "angle": "Scenario of a silent new learner: right option gives input without forcing speech."
+            },
+            {
+              "angle": "LAD with Chomsky; reinforcement with Skinner."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

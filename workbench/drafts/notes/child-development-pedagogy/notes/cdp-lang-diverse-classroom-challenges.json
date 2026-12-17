@@ -1,0 +1,263 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-diverse-classroom-challenges",
+  "title": "Challenges of teaching language in a diverse classroom",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "95a69316-8537-49c9-97c0-e963e1b70753",
+    "microtopic_name": "Challenges of teaching language in a diverse classroom"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "National Education Policy 2020 (Ministry of Education) (multilingualism and the power of language)"
+  ],
+  "one_line": "Indian classrooms hold many home languages and dialects; NCF 2005 asks teachers to treat multilingualism as a resource, build on home languages and avoid stigmatising dialects or accents.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "challenge",
+      "prompt": "Name three challenges of a linguistically diverse classroom.",
+      "answer": "Home and school language gap, varied proficiency, dialects stigmatised, large classes and few materials.",
+      "section_key": "challenges"
+    },
+    {
+      "key": "resource",
+      "prompt": "How should multilingualism be treated, per NCF 2005?",
+      "answer": "As a resource and a classroom strategy, not as a problem.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "dialect",
+      "prompt": "How should a teacher treat a child's dialect?",
+      "answer": "Respect it as a legitimate, rule-governed variety and build bridges to the standard form.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "tlf",
+      "prompt": "What is the three-language formula?",
+      "answer": "Policy that children learn three languages; NEP 2020 says at least two should be native to India, with flexibility for States.",
+      "section_key": "policy"
+    },
+    {
+      "key": "bridge",
+      "prompt": "What is a bridge language programme?",
+      "answer": "Teaching that starts in the home language and moves gradually to the school language.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "translang",
+      "prompt": "What is translanguaging?",
+      "answer": "Using all of a learner's languages together to make meaning.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "multigrade",
+      "prompt": "What is a multigrade class?",
+      "answer": "One teacher teaching children of several grades together, common in small rural schools.",
+      "section_key": "challenges"
+    }
+  ],
+  "sections": [
+    {
+      "key": "challenges",
+      "title": "The challenges",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Challenge",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Home language differs from school language",
+              "Child cannot follow or express; seen wrongly as 'weak'"
+            ],
+            [
+              "Dialects and accents stigmatised",
+              "Shame, silence, loss of confidence"
+            ],
+            [
+              "Varied proficiency levels",
+              "Single-level teaching leaves many behind"
+            ],
+            [
+              "Multigrade and large classes",
+              "Little individual attention"
+            ],
+            [
+              "First-generation learners",
+              "Little print at home"
+            ],
+            [
+              "Few materials in children's languages",
+              "Reliance on one textbook"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "strategies",
+      "title": "Strategies",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multilingualism as a resource",
+              "text": "Ask children to say words in their languages; compare and discuss."
+            },
+            {
+              "label": "Bridge from home language",
+              "text": "Begin with familiar language and move to the school language gradually."
+            },
+            {
+              "label": "Translanguaging",
+              "text": "Let children think and discuss in any language, then express in the target language."
+            },
+            {
+              "label": "Respect varieties",
+              "text": "Do not mock dialect or accent; model the standard form alongside."
+            },
+            {
+              "label": "Group and pair work",
+              "text": "Mixed-language groups where children help each other."
+            },
+            {
+              "label": "Varied materials",
+              "text": "Bilingual picture books, local stories, songs, community voices."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Multilingual approach",
+            "definition": "Uses all children's languages as resources for learning the target language."
+          },
+          "b": {
+            "term": "Monolingual approach",
+            "definition": "Allows only the target language; home languages excluded."
+          },
+          "difference": "Multilingual includes home languages; monolingual excludes them.",
+          "test": "Are children's languages welcomed in class? Then multilingual.",
+          "common_error": "Thinking a ban on the mother tongue speeds learning of English."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NCF 2005",
+              "text": "Multilingualism is a resource; children's languages should be used in class."
+            },
+            {
+              "label": "RTE Act s.29(2)(f)",
+              "text": "Medium of instruction, as far as practicable, in the mother tongue."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Home language as medium at least till Grade 5; three-language formula with flexibility, at least two languages native to India; no language imposed on any State."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Code-mixing",
+              "definition": "Using words from two languages within one sentence."
+            },
+            {
+              "term": "Standard variety",
+              "definition": "The prestige form used in writing and formal settings."
+            },
+            {
+              "term": "Linguistic diversity",
+              "definition": "Presence of many languages and dialects in one place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In a Class 5 class in Jharkhand, children speak Santhali, Mundari, Bhojpuri and Hindi. The textbook is in Hindi. How should the teacher plan a lesson on 'my village'?",
+          "steps": [
+            "Ask children to name places in the village in their own languages; write some on the board.",
+            "Discuss the Hindi words alongside; groups describe their village in any language.",
+            "Each group writes a short Hindi paragraph with help from the teacher and peers."
+          ],
+          "answer": "Use home languages as a bridge to Hindi through discussion and group writing."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Will using home languages confuse children?",
+              "a": "No. Research and NCF 2005 indicate that strength in the first language supports learning a second; skills transfer across languages."
+            },
+            {
+              "q": "How can a teacher handle languages she does not know?",
+              "a": "By asking children and parents for words, inviting community members, and using bilingual picture dictionaries made with the class."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher-attitude",
+      "title": "The teacher's attitude",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The deciding factor is the teacher's attitude. A teacher who treats a child's home language as 'wrong' or 'rustic' teaches the child to stay silent. A teacher who is curious about children's languages, learns a few words of them and uses them in class signals that every child belongs. CTET options that **respect, include and build bridges** are correct; options that **ban, correct harshly or segregate** are traps."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Multilingualism is a resource; trap 'a barrier to be removed'."
+            },
+            {
+              "angle": "Child speaking a dialect: right option respects it and models standard form; trap 'correct and scold'."
+            },
+            {
+              "angle": "Home language until at least Grade 5 (NEP 2020)."
+            },
+            {
+              "angle": "Best strategy: bridge from home language; distractor 'only English from day one'."
+            },
+            {
+              "angle": "Translanguaging means using all languages to make meaning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

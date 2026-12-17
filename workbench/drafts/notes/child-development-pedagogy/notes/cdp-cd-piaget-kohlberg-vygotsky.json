@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-piaget-kohlberg-vygotsky",
+  "title": "Piaget, Kohlberg and Vygotsky: constructs and critical perspectives",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "1c73f1eb-9093-4c0a-90f0-664313699c63",
+    "microtopic_name": "Piaget, Kohlberg and Vygotsky: constructs and critical perspectives"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "J. Piaget, The Origins of Intelligence in Children (1952 English edition)",
+    "L. Kohlberg, The Philosophy of Moral Development (1981)",
+    "L. S. Vygotsky, Mind in Society (1978); C. Gilligan, In a Different Voice (1982)"
+  ],
+  "one_line": "Piaget: four cognitive stages built through assimilation and accommodation; Kohlberg: three levels, six stages of moral reasoning; Vygotsky: learning is social, in the zone of proximal development.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pia-stages",
+      "prompt": "Name Piaget's four stages with ages.",
+      "answer": "Sensorimotor 0–2, pre-operational 2–7, concrete operational 7–11, formal operational 11 onward.",
+      "section_key": "piaget"
+    },
+    {
+      "key": "pia-conserve",
+      "prompt": "In which stage does conservation appear?",
+      "answer": "Concrete operational (7–11), with reversibility and decentration.",
+      "section_key": "piaget"
+    },
+    {
+      "key": "kohl-levels",
+      "prompt": "Name Kohlberg's three levels.",
+      "answer": "Pre-conventional, conventional and post-conventional, each with two stages.",
+      "section_key": "kohlberg"
+    },
+    {
+      "key": "kohl-heinz",
+      "prompt": "What method did Kohlberg use?",
+      "answer": "Moral dilemmas such as the Heinz dilemma; he scored the reasoning, not the yes or no answer.",
+      "section_key": "kohlberg"
+    },
+    {
+      "key": "zpd",
+      "prompt": "Define the zone of proximal development.",
+      "answer": "The gap between what a child can do alone and what the child can do with help from a more knowledgeable other.",
+      "section_key": "vygotsky"
+    },
+    {
+      "key": "gilligan",
+      "prompt": "Who criticised Kohlberg for neglecting an ethic of care?",
+      "answer": "Carol Gilligan, In a Different Voice (1982).",
+      "section_key": "critique"
+    },
+    {
+      "key": "private",
+      "prompt": "What is private speech for Vygotsky?",
+      "answer": "Self-directed talk that guides thinking and later becomes inner speech.",
+      "section_key": "vygotsky"
+    }
+  ],
+  "sections": [
+    {
+      "key": "piaget",
+      "title": "Piaget: cognitive constructivism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Jean Piaget** saw the child as a **little scientist** who builds knowledge through action. Mental structures (**schemas**) change by **assimilation** and **accommodation**, driven by **equilibration**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Age",
+            "Hallmarks"
+          ],
+          "rows": [
+            [
+              "Sensorimotor",
+              "0–2",
+              "Learning through senses and actions; object permanence"
+            ],
+            [
+              "Pre-operational",
+              "2–7",
+              "Symbolic play, language; egocentrism, centration, animism, no conservation"
+            ],
+            [
+              "Concrete operational",
+              "7–11",
+              "Conservation, reversibility, classification, seriation on concrete objects"
+            ],
+            [
+              "Formal operational",
+              "11+",
+              "Abstract and hypothetico-deductive reasoning"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Assimilation",
+            "definition": "Fitting new experience into an existing schema."
+          },
+          "b": {
+            "term": "Accommodation",
+            "definition": "Changing a schema, or making a new one, when experience does not fit."
+          },
+          "difference": "Assimilation keeps the schema; accommodation changes it.",
+          "test": "Did the child's idea change? Then accommodation.",
+          "common_error": "Calling 'a child calls a cow a big dog' accommodation; it is assimilation."
+        }
+      ]
+    },
+    {
+      "key": "kohlberg",
+      "title": "Kohlberg: moral reasoning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Stage",
+            "Basis of judgement"
+          ],
+          "rows": [
+            [
+              "Pre-conventional",
+              "1 Obedience and punishment",
+              "Avoid punishment"
+            ],
+            [
+              "Pre-conventional",
+              "2 Individualism and exchange",
+              "Self-interest, fair deals"
+            ],
+            [
+              "Conventional",
+              "3 Good interpersonal relations",
+              "Approval; 'good boy, good girl'"
+            ],
+            [
+              "Conventional",
+              "4 Law and order",
+              "Duty, rules, social order"
+            ],
+            [
+              "Post-conventional",
+              "5 Social contract",
+              "Rights; laws can be changed by agreement"
+            ],
+            [
+              "Post-conventional",
+              "6 Universal ethical principles",
+              "Self-chosen principles of justice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vygotsky",
+      "title": "Vygotsky: sociocultural theory",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Zone of proximal development (ZPD)",
+              "definition": "Distance between independent performance and performance with guidance."
+            },
+            {
+              "term": "More knowledgeable other (MKO)",
+              "definition": "Teacher, parent or peer who knows more about the task."
+            },
+            {
+              "term": "Scaffolding",
+              "definition": "Temporary, adjustable support withdrawn as the child gains competence; the term is from Wood, Bruner and Ross (1976)."
+            },
+            {
+              "term": "Private speech",
+              "definition": "Talking to oneself to guide action; becomes inner speech."
+            },
+            {
+              "term": "Cultural tools",
+              "definition": "Language, signs and symbols through which thinking develops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "critique",
+      "title": "Critical perspectives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Piaget",
+              "text": "Underestimated young children (later research shows earlier object permanence and less egocentrism with familiar tasks); stages less rigid and culture-bound than he proposed."
+            },
+            {
+              "label": "Kohlberg",
+              "text": "Gilligan argued the scale favours a male justice orientation over an ethic of care; stage 6 is rarely seen; reasoning may not predict action."
+            },
+            {
+              "label": "Vygotsky",
+              "text": "ZPD is hard to measure; less attention to individual biological development."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher asks a Class 3 child to solve a word problem; he fails alone but succeeds when she asks guiding questions, then succeeds alone next week. Which construct explains this?",
+          "steps": [
+            "Alone he could not; with guidance he could: the task lay in his ZPD.",
+            "Guiding questions were scaffolding, then withdrawn.",
+            "Independent success shows the ZPD has moved."
+          ],
+          "answer": "Vygotsky's ZPD with scaffolding."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do Piaget and Vygotsky disagree on everything?",
+              "a": "No. Both are constructivists who see the child as active. Piaget stresses individual discovery and stage readiness; Vygotsky stresses social interaction, language and the role of the more knowledgeable other."
+            },
+            {
+              "q": "Can a child skip a Kohlberg stage?",
+              "a": "Kohlberg held that stages are invariant: people move through them in order, one at a time, and most adults stay at the conventional level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "More Piagetian terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Object permanence",
+              "definition": "Knowing an object exists when out of sight; develops in the sensorimotor stage."
+            },
+            {
+              "term": "Egocentrism",
+              "definition": "Difficulty taking another's point of view, shown in the three-mountains task."
+            },
+            {
+              "term": "Centration",
+              "definition": "Focusing on one feature, such as height, and ignoring others."
+            },
+            {
+              "term": "Reversibility",
+              "definition": "Mentally undoing an action; supports conservation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stage from behaviour: a child who says the taller glass has more juice is pre-operational (centration)."
+            },
+            {
+              "angle": "Kohlberg stage from a reason: 'I won't steal because I'll be caught' is stage 1."
+            },
+            {
+              "angle": "ZPD vs scaffolding: ZPD is a zone, scaffolding is the support."
+            },
+            {
+              "angle": "Critique match: Gilligan with Kohlberg; cultural bias with Piaget's stages."
+            },
+            {
+              "angle": "Assimilation vs accommodation from a vignette; distractor swaps them."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

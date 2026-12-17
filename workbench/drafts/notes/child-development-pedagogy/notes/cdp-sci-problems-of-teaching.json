@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-problems-of-teaching",
+  "title": "Problems of teaching science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "0bd2ae97-0f3f-486d-a8e4-d17cd4af52cf",
+    "microtopic_name": "Problems"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "Yash Pal Committee, Learning without Burden (1993)"
+  ],
+  "one_line": "Science teaching suffers from rote, exam-driven learning, little hands-on work, heavy jargon, unaddressed alternative conceptions, gender stereotypes and few labs; NCF 2005 asks for inquiry, depth and real-world links.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "rote",
+      "prompt": "What is the central problem identified in Indian school science?",
+      "answer": "Exam-driven, rote learning of facts and definitions with little inquiry.",
+      "section_key": "problems"
+    },
+    {
+      "key": "terms",
+      "prompt": "Why is terminology a problem?",
+      "answer": "Technical terms are introduced before concepts, so children memorise words without meaning.",
+      "section_key": "problems"
+    },
+    {
+      "key": "altcon",
+      "prompt": "How do alternative conceptions hinder science learning?",
+      "answer": "Children's everyday ideas persist and conflict with scientific concepts unless addressed.",
+      "section_key": "problems"
+    },
+    {
+      "key": "gender",
+      "prompt": "What gender problem affects science classrooms?",
+      "answer": "Stereotypes that science is for boys, reflected in tasks, examples and expectations.",
+      "section_key": "problems"
+    },
+    {
+      "key": "lab",
+      "prompt": "What can a teacher do without a lab?",
+      "answer": "Use low-cost and improvised experiments and the local environment.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "load",
+      "prompt": "What did the Yash Pal Committee call heavy, ununderstood content?",
+      "answer": "Curricular burden, in its report Learning without Burden (1993).",
+      "section_key": "problems"
+    },
+    {
+      "key": "solution",
+      "prompt": "Name two NCF 2005 remedies.",
+      "answer": "Inquiry and hands-on learning; linking science to life and environment; fewer, deeper topics.",
+      "section_key": "solutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Problem",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Rote and exam focus",
+              "Memorised definitions, little understanding"
+            ],
+            [
+              "Textbook-centred teaching",
+              "Few activities; reading aloud and notes"
+            ],
+            [
+              "Heavy syllabus and jargon",
+              "Curricular burden; terms before ideas"
+            ],
+            [
+              "Alternative conceptions",
+              "Everyday ideas persist unchallenged"
+            ],
+            [
+              "Lack of labs and materials",
+              "Experiments skipped or only shown"
+            ],
+            [
+              "Gender stereotypes",
+              "Girls given recording tasks, boys the apparatus"
+            ],
+            [
+              "Weak teacher preparation",
+              "Discomfort with open inquiry"
+            ],
+            [
+              "Language",
+              "Science taught in a language children do not command well"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Yash Pal Committee report, Learning without Burden (1993)**, described the problem of information-heavy content that children do not understand. NCF 2005's science position paper adds that science is too often divorced from children's lives and from process skills."
+        }
+      ]
+    },
+    {
+      "key": "solutions",
+      "title": "What helps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inquiry and hands-on work",
+              "text": "Children do experiments, not only watch."
+            },
+            {
+              "label": "Concepts before terms",
+              "text": "Build the idea, then name it."
+            },
+            {
+              "label": "Address alternative conceptions",
+              "text": "Elicit, challenge and reconstruct ideas."
+            },
+            {
+              "label": "Low-cost experiments",
+              "text": "No lab needed for most upper primary work."
+            },
+            {
+              "label": "Link to life and environment",
+              "text": "Local problems become investigations."
+            },
+            {
+              "label": "Gender-fair practices",
+              "text": "Rotate roles; show women scientists."
+            },
+            {
+              "label": "Assessment of understanding",
+              "text": "Explain, predict, design; not only recall."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coverage",
+            "definition": "Finishing all topics in the syllabus, often quickly and superficially."
+          },
+          "b": {
+            "term": "Depth",
+            "definition": "Fewer topics explored thoroughly through inquiry and discussion."
+          },
+          "difference": "Coverage counts topics; depth builds understanding.",
+          "test": "Do children understand and apply, or just have notes?",
+          "common_error": "Equating finishing the textbook with achieving science aims."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 8 teacher says, 'My students score well but cannot explain why we see lightning before thunder.' What does this indicate and what should change?",
+          "steps": [
+            "Scores reflect memorised answers, not understanding.",
+            "Teach through questions and models: compare speeds of light and sound with a simple activity (a drum struck far away).",
+            "Change assessment to ask for explanation and application."
+          ],
+          "answer": "Rote, exam-driven learning; shift teaching and assessment to understanding."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Curricular burden",
+              "definition": "Load of content not understood (Yash Pal, 1993)."
+            },
+            {
+              "term": "Jargon",
+              "definition": "Technical terms used before the concepts behind them are understood."
+            },
+            {
+              "term": "Alternative conception",
+              "definition": "A child's own everyday explanation that differs from the scientific one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the lack of a lab the main problem?",
+              "a": "It is a constraint, but most upper primary science can be done with low-cost materials; method and mindset matter more."
+            },
+            {
+              "q": "Should science be taught in English for better careers?",
+              "a": "NCF 2005 and NEP 2020 favour the home language for concept building, with terms in both languages."
+            },
+            {
+              "q": "Why do girls lose interest in science?",
+              "a": "Stereotyped roles, examples and expectations; gender-fair teaching and role models counter this."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher-role",
+      "title": "The teacher's response",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many problems are outside a single teacher's control, but much is within it. A teacher can begin lessons with questions, run low-cost experiments in groups, build concepts before terms, elicit and challenge alternative conceptions, rotate roles fairly, and ask children to explain rather than recite. These changes address most problems in the table without new equipment."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How does exam pressure shape science teaching?",
+              "a": "If exams reward recall, teachers and children focus on memorising; assessment reform is part of solving the problem."
+            },
+            {
+              "q": "Can a large class do group experiments?",
+              "a": "Yes, with groups of five or six, clear roles and simple materials shared in turn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Main problem: rote, exam-driven learning; trap 'too many experiments'."
+            },
+            {
+              "angle": "Without a lab: low-cost experiments; trap 'skip practicals'."
+            },
+            {
+              "angle": "Alternative conceptions need eliciting and challenging."
+            },
+            {
+              "angle": "Gender bias in role allocation is a problem."
+            },
+            {
+              "angle": "Yash Pal Committee: Learning without Burden (1993)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

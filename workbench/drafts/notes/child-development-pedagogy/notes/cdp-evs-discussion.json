@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-discussion",
+  "title": "Discussion as a method in EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "52f44519-80fd-45eb-9d75-3d86ca4f4864",
+    "microtopic_name": "Discussion"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "Discussion lets children share experiences, compare ideas, question each other and form opinions; Looking Around uses it constantly, and the teacher's role is to frame open questions, include every voice and draw ideas together.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "why",
+      "prompt": "Why is discussion important in EVS?",
+      "answer": "Children share diverse experiences, clarify ideas, learn from peers and develop reasoning and expression.",
+      "section_key": "why"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What is the teacher's role in discussion?",
+      "answer": "Pose open questions, encourage all to speak, accept varied views and summarise key ideas.",
+      "section_key": "role"
+    },
+    {
+      "key": "open",
+      "prompt": "What kind of question starts a good discussion?",
+      "answer": "An open question linked to children's lives, such as 'Who fetches water in your home?'",
+      "section_key": "role"
+    },
+    {
+      "key": "issues",
+      "prompt": "Which sensitive issues does Looking Around open for discussion?",
+      "answer": "Gender roles, caste discrimination, disability, water sharing, migration and poverty.",
+      "section_key": "why"
+    },
+    {
+      "key": "ground",
+      "prompt": "Name two ground rules for discussion.",
+      "answer": "One person speaks at a time; listen and respect different views.",
+      "section_key": "role"
+    },
+    {
+      "key": "forms",
+      "prompt": "Name two forms of discussion.",
+      "answer": "Whole-class discussion; small-group or pair discussion; panel or debate for older children.",
+      "section_key": "forms"
+    },
+    {
+      "key": "assess",
+      "prompt": "What can a teacher assess in discussion?",
+      "answer": "Expression, listening, reasoning, questioning and respect for others' views.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why discussion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In an EVS class, children bring different experiences: some fetch water daily, some have taps; some travel by bus, some walk miles. **Discussion** turns this diversity into learning. Children **articulate** their experience, **hear** others', **compare**, **question** and **form opinions**. **Looking Around** asks children to discuss constantly, including on sensitive issues such as **who does housework**, **discrimination** and **water sharing**."
+        }
+      ]
+    },
+    {
+      "key": "forms",
+      "title": "Forms of discussion",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Pair talk",
+              "Quick sharing; every child speaks"
+            ],
+            [
+              "Small group",
+              "Explore a question; report back"
+            ],
+            [
+              "Whole class",
+              "Pool ideas; teacher draws them together"
+            ],
+            [
+              "Debate (older children)",
+              "Argue positions with reasons"
+            ],
+            [
+              "Circle time",
+              "Share feelings and experiences safely"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "The teacher's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Frame open questions",
+              "text": "'Why do you think…?', 'Have you seen…?', 'What would you do if…?'"
+            },
+            {
+              "label": "Include all",
+              "text": "Draw in quiet children, girls, children with different languages."
+            },
+            {
+              "label": "Set ground rules",
+              "text": "One voice at a time; listen; disagree politely."
+            },
+            {
+              "label": "Accept varied views",
+              "text": "No humiliation for different or 'wrong' ideas."
+            },
+            {
+              "label": "Probe",
+              "text": "'How do you know?', 'Can you give an example?'"
+            },
+            {
+              "label": "Summarise",
+              "text": "Bring together key points and link to the concept."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Discussion",
+            "definition": "Children exchange and build on each other's ideas with the teacher facilitating."
+          },
+          "b": {
+            "term": "Question–answer",
+            "definition": "Teacher asks recall questions; individual children answer."
+          },
+          "difference": "Discussion is many-to-many; question–answer is teacher-to-child.",
+          "test": "Do children respond to each other, or only to the teacher?",
+          "common_error": "Calling a teacher's recall quiz a discussion."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Looking Around chapter shows a girl who cannot attend school because she fetches water. How should the teacher run the discussion?",
+          "steps": [
+            "Ask: who fetches water in your home? How long does it take?",
+            "Groups discuss why the girl misses school and how it could change.",
+            "Whole class shares; the teacher draws out ideas on gender roles and water access.",
+            "Children suggest what their school or village could do."
+          ],
+          "answer": "Open, experience-based questions leading to reasoning about fairness and solutions."
+        },
+        {
+          "type": "paragraph",
+          "text": "The teacher does not deliver a moral; children reach ideas through sharing and reasoning. Sensitive points are handled with respect for every child's background."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if a child says something prejudiced?",
+              "a": "Do not shame the child; ask others to respond and probe reasons, then present facts and perspectives calmly."
+            },
+            {
+              "q": "How long should discussions last?",
+              "a": "For young children, short and focused, often 10–15 minutes, with clear questions."
+            },
+            {
+              "q": "Can discussion work in a multilingual class?",
+              "a": "Yes; allow home languages in groups and help reporters share in the class language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Discussion prompts from Looking Around",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Looking Around books are full of discussion prompts built on real cases. **Who will do this Work?** (Class V) asks why some work is looked down upon and who does it, opening discussion of dignity of labour. **Chuskit Goes to School** (Class IV) asks how a school can be made accessible. Questions such as 'Have you seen…?' and 'What would you do?' have no single right answer; the aim is reasoning and empathy, not a fixed reply."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should the teacher give her own opinion?",
+              "a": "She may share it at the end, clearly as one view, after children have reasoned for themselves; she should not close the discussion with a verdict."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Purpose of discussion: share experiences and build ideas; trap 'test memory'."
+            },
+            {
+              "angle": "Teacher's role: facilitator; trap 'give the correct answer at once'."
+            },
+            {
+              "angle": "Handling a prejudiced remark: probe and discuss; trap 'punish'."
+            },
+            {
+              "angle": "Discussion vs question–answer."
+            },
+            {
+              "angle": "Sensitive issues in Looking Around: gender, caste, disability, water sharing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

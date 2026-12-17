@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-diagnostic-remedial-teaching",
+  "title": "Diagnostic and remedial teaching in mathematics",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "a913ceaa-89a1-4e18-9e5d-68ea1b238784",
+    "microtopic_name": "Diagnostic and Remedial Teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "J. Bruner, Toward a Theory of Instruction (1966)"
+  ],
+  "one_line": "A diagnostic test pinpoints the exact sub-skill or concept a child lacks; remedial teaching then reteaches it differently, using concrete materials and small steps, and rechecks progress.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "diag-test",
+      "prompt": "How does a diagnostic test differ from an achievement test?",
+      "answer": "A diagnostic test finds specific weaknesses; an achievement test measures how much has been learnt.",
+      "section_key": "diagnosis"
+    },
+    {
+      "key": "diag-design",
+      "prompt": "How is a diagnostic test designed?",
+      "answer": "Items graded in small steps for each sub-skill, so the point of breakdown shows.",
+      "section_key": "diagnosis"
+    },
+    {
+      "key": "remedial",
+      "prompt": "What is remedial teaching?",
+      "answer": "Teaching that corrects diagnosed gaps using different methods from the original teaching.",
+      "section_key": "remedy"
+    },
+    {
+      "key": "cpa",
+      "prompt": "What sequence suits remedial maths?",
+      "answer": "Concrete, pictorial, abstract: objects, then drawings, then symbols.",
+      "section_key": "remedy"
+    },
+    {
+      "key": "dienes",
+      "prompt": "What are Dienes blocks used for?",
+      "answer": "Base-ten blocks for place value, regrouping and operations.",
+      "section_key": "remedy"
+    },
+    {
+      "key": "causes",
+      "prompt": "Name causes of maths difficulty to check.",
+      "answer": "Missing prerequisites, language problems, absence, anxiety, sensory issues and dyscalculia.",
+      "section_key": "diagnosis"
+    },
+    {
+      "key": "review",
+      "prompt": "What is the last step of remedial teaching?",
+      "answer": "Reassess to check whether the gap has closed, then adjust.",
+      "section_key": "remedy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "diagnosis",
+      "title": "Diagnosis",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Diagnostic test",
+            "definition": "Finds the exact sub-skills or concepts a child has not mastered."
+          },
+          "b": {
+            "term": "Achievement test",
+            "definition": "Measures overall learning in a unit or course."
+          },
+          "difference": "Diagnostic finds where and why; achievement says how much.",
+          "test": "Is the test built to locate a specific weakness? Then diagnostic.",
+          "common_error": "Using term marks to plan remedial work."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Example: subtraction"
+          ],
+          "rows": [
+            [
+              "List sub-skills",
+              "Facts within 20; no regrouping; regrouping tens; regrouping with zero"
+            ],
+            [
+              "Write graded items",
+              "Several items per sub-skill"
+            ],
+            [
+              "Administer and analyse",
+              "Find the first sub-skill the child fails"
+            ],
+            [
+              "Probe",
+              "Ask the child to explain; observe"
+            ],
+            [
+              "Identify cause",
+              "Concept, procedure, language, anxiety or a disability"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "remedy",
+      "title": "Remedial teaching",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Practice"
+          ],
+          "rows": [
+            [
+              "Different method",
+              "If taught by symbols, now use objects"
+            ],
+            [
+              "Small steps",
+              "One sub-skill at a time"
+            ],
+            [
+              "Concrete to abstract",
+              "Objects, pictures, symbols"
+            ],
+            [
+              "Short, frequent sessions",
+              "Daily 15–20 minutes in small groups"
+            ],
+            [
+              "Success and encouragement",
+              "Start where the child succeeds"
+            ],
+            [
+              "Peer support",
+              "Buddy explains using materials"
+            ],
+            [
+              "Recheck",
+              "Reassess, then move on or adjust"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Base-ten (Dienes) blocks",
+              "definition": "Units, rods of ten, flats of hundred, cubes of thousand for place value."
+            },
+            {
+              "term": "Abacus",
+              "definition": "Bead frame for place value and operations."
+            },
+            {
+              "term": "Fraction strips",
+              "definition": "Strips cut into equal parts to compare fractions."
+            },
+            {
+              "term": "Geoboard",
+              "definition": "Board with pegs and rubber bands for shapes, area and perimeter."
+            },
+            {
+              "term": "Dyscalculia",
+              "definition": "A specific learning disability in number sense and calculation; needs specialist support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A diagnostic test shows a Class 3 child succeeds in addition without carrying but fails all items with carrying. Plan remediation.",
+          "steps": [
+            "Diagnosis: regrouping in addition is the gap; place value may be weak.",
+            "Concrete: add with bundles of ten sticks; when ones reach ten, tie a bundle.",
+            "Pictorial: draw sticks and bundles for the same sums.",
+            "Abstract: write column addition, linking each step to the bundles.",
+            "Reassess with new carrying items."
+          ],
+          "answer": "Reteach regrouping through concrete–pictorial–abstract steps, then recheck."
+        },
+        {
+          "type": "paragraph",
+          "text": "Remedial teaching should not become a fixed label. Groups are **flexible**: a child joins for a specific gap and leaves when it is closed."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is remedial teaching the same as repeating the lesson slowly?",
+              "a": "No. It uses a different approach, targeted at the specific gap, with materials and small steps."
+            },
+            {
+              "q": "When should a teacher suspect dyscalculia?",
+              "a": "When difficulties with number sense persist despite good teaching and are out of line with the child's other abilities; refer for assessment."
+            },
+            {
+              "q": "Can remedial teaching happen within the regular class?",
+              "a": "Yes, through small-group time while others do independent or extension work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mistakes",
+      "title": "Mistakes to avoid",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Teaching remedial groups by repeating the same board explanation."
+            },
+            {
+              "text": "Using marks alone to decide who needs help, without finding the gap."
+            },
+            {
+              "text": "Keeping children in a remedial group permanently."
+            },
+            {
+              "text": "Giving remedial children only mechanical drill and no problem solving."
+            },
+            {
+              "text": "Holding remedial sessions in a way that publicly labels or shames children."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Good remediation is **targeted, different, concrete, short and checked**. It aims to return the child to full participation in class work as soon as possible."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What should a teacher tell parents about remedial support?",
+              "a": "Which specific skill the child is working on, how they can help at home through games or everyday counting, and that the support is temporary."
+            },
+            {
+              "q": "How is progress in remediation measured?",
+              "a": "With short items on the same sub-skill before and after support, plus observation of the child using the skill in regular class work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Diagnostic test locates specific weakness; trap 'ranks students'."
+            },
+            {
+              "angle": "Remedial teaching uses different methods; trap 'repeat the same explanation louder'."
+            },
+            {
+              "angle": "Sequence: concrete, pictorial, abstract."
+            },
+            {
+              "angle": "Material for place value: Dienes blocks or bundles of sticks."
+            },
+            {
+              "angle": "Order of steps: diagnose, plan, teach, reassess."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

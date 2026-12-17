@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-evaluating-comprehension-proficiency",
+  "title": "Evaluating language comprehension and proficiency",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "a9a08cd3-6014-4212-9ff8-7f143d5a6d3a",
+    "microtopic_name": "Evaluating language comprehension and proficiency"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT) (Position Paper on Examination Reforms)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "W. L. Taylor, cloze procedure (1953)"
+  ],
+  "one_line": "Language assessment should test the ability to understand and use language in new contexts, through unseen texts, open questions at literal, inferential and evaluative levels, and continuous observation of all four skills.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "levels",
+      "prompt": "Name three levels of comprehension questions.",
+      "answer": "Literal (stated facts), inferential (reading between the lines), evaluative or critical (judging and responding).",
+      "section_key": "levels"
+    },
+    {
+      "key": "unseen",
+      "prompt": "Why use unseen passages?",
+      "answer": "They test reading ability, not memory of a textbook lesson.",
+      "section_key": "tools"
+    },
+    {
+      "key": "cloze",
+      "prompt": "What is a cloze test?",
+      "answer": "A passage with words deleted at regular intervals; the learner fills them using context (Taylor, 1953).",
+      "section_key": "tools"
+    },
+    {
+      "key": "proficiency",
+      "prompt": "What does language proficiency mean?",
+      "answer": "The ability to use a language effectively and appropriately in real situations across skills.",
+      "section_key": "levels"
+    },
+    {
+      "key": "fluency",
+      "prompt": "How do accuracy and fluency differ?",
+      "answer": "Accuracy is correctness of form; fluency is smooth, natural flow of meaningful language.",
+      "section_key": "levels"
+    },
+    {
+      "key": "portfolio",
+      "prompt": "What is a language portfolio?",
+      "answer": "A collection of a child's writing, recordings and work over time showing progress.",
+      "section_key": "tools"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What should language tests avoid, per NCF 2005?",
+      "answer": "Testing memorised answers to textbook questions instead of ability to use language.",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "levels",
+      "title": "What to assess",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Comprehension level",
+            "What it asks",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Literal",
+              "Facts stated in the text",
+              "Where did Meena go?"
+            ],
+            [
+              "Inferential",
+              "Ideas implied, not stated",
+              "Why do you think Meena was worried?"
+            ],
+            [
+              "Evaluative or critical",
+              "Judgement, opinion, connection to life",
+              "Was Meena right? What would you do?"
+            ],
+            [
+              "Creative",
+              "New response using the text",
+              "Write a different ending."
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Accuracy",
+            "definition": "Correctness of grammar, vocabulary and pronunciation."
+          },
+          "b": {
+            "term": "Fluency",
+            "definition": "Ability to speak or write smoothly and naturally with meaning."
+          },
+          "difference": "Accuracy is about correctness; fluency about flow.",
+          "test": "Is the focus on errors or on smooth communication?",
+          "common_error": "Judging proficiency only by the number of grammar errors."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "Assessment tools"
+          ],
+          "rows": [
+            [
+              "Listening",
+              "Following oral instructions, answering questions on a story heard"
+            ],
+            [
+              "Speaking",
+              "Show-and-tell, role play, interviews, observation with rubric"
+            ],
+            [
+              "Reading",
+              "Unseen passages, cloze, reading aloud, reading logs"
+            ],
+            [
+              "Writing",
+              "Free writing, letters, stories, portfolios, process drafts"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Use **unseen** texts to test reading, not memory."
+            },
+            {
+              "text": "Ask **open-ended** questions that allow children's own words."
+            },
+            {
+              "text": "Assess **continuously** through observation and records (CCE), not only term tests."
+            },
+            {
+              "text": "Use **rubrics** so criteria are clear."
+            },
+            {
+              "text": "Include **self and peer assessment** of writing and speaking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 5 language test asks, 'Write the answer to Question 3 from Lesson 4.' Why is this weak and how can it be improved?",
+          "steps": [
+            "It tests memory of a written answer, not comprehension.",
+            "Improve by giving an unseen passage at the same level.",
+            "Ask literal, inferential and evaluative questions on it, and let children answer in their own words."
+          ],
+          "answer": "Replace memory items with unseen texts and multi-level questions."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Rubric",
+              "definition": "Scoring guide listing criteria and levels of performance."
+            },
+            {
+              "term": "Reading log",
+              "definition": "Record of books a child has read, with brief responses."
+            },
+            {
+              "term": "Running record",
+              "definition": "Teacher's notes of a child's oral reading errors and self-corrections."
+            },
+            {
+              "term": "Anecdotal record",
+              "definition": "Short note on an observed language behaviour."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should spelling errors reduce marks in a comprehension answer?",
+              "a": "When assessing comprehension, the focus is meaning; spelling is assessed separately or noted for feedback."
+            },
+            {
+              "q": "How can listening be assessed in a large class?",
+              "a": "With short oral instructions to follow, picture-based responses, and observation of groups over several days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles of language assessment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Language assessment should check whether children can **use** language: understand a new story, explain an idea, write a letter for a real purpose. NCF 2005's position paper on examination reforms criticises tests that ask children to reproduce memorised answers, because these reward rote memory, not reading or writing ability."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Valid",
+              "text": "Tests the skill it claims to test: a reading test uses a text the child has not memorised."
+            },
+            {
+              "label": "Varied",
+              "text": "Covers all four skills with different tools."
+            },
+            {
+              "label": "Continuous",
+              "text": "Part of daily teaching, recorded through observation and portfolios."
+            },
+            {
+              "label": "Feedback-focused",
+              "text": "Tells the child what was done well and what to improve."
+            },
+            {
+              "label": "Fair",
+              "text": "Allows for language background; does not penalise dialect in content questions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are multiple-choice questions useful in language tests?",
+              "a": "For quick checks of literal understanding, yes; but they cannot show how a child expresses ideas, so open responses are needed too."
+            },
+            {
+              "q": "How often should a teacher assess?",
+              "a": "Informally every day through observation and talk; formally at intervals, using the evidence to plan teaching."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best test of reading: unseen passage; trap 'questions from the textbook lesson'."
+            },
+            {
+              "angle": "Classify question: 'Why do you think…' is inferential."
+            },
+            {
+              "angle": "Cloze test uses deleted words in context."
+            },
+            {
+              "angle": "Assessment should focus on using language, not memorised answers."
+            },
+            {
+              "angle": "Fluency vs accuracy from a scenario; early stages favour fluency."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

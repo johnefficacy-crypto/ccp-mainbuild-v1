@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-formulating-assessment-questions",
+  "title": "Formulating appropriate questions for assessing learners",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "c845bbb7-2f23-4251-8a57-1bb7e1afaf62",
+    "microtopic_name": "Formulating appropriate questions for assessing learners"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT) (Position Paper on Examination Reforms)",
+    "B. S. Bloom et al., Taxonomy of Educational Objectives (1956); L. W. Anderson and D. R. Krathwohl, revised taxonomy (2001)",
+    "M. B. Rowe, research on wait time (1972 onward)"
+  ],
+  "one_line": "Good assessment questions test understanding and application, not just recall: they are clear, open where possible, span Bloom's levels, connect to children's contexts, and allow varied correct responses.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "bloom-rev",
+      "prompt": "List the six levels of the revised Bloom's taxonomy.",
+      "answer": "Remember, understand, apply, analyse, evaluate, create.",
+      "section_key": "bloom"
+    },
+    {
+      "key": "bloom-orig",
+      "prompt": "What did the 2001 revision change at the top?",
+      "answer": "Synthesis became 'create' and moved above 'evaluate'; nouns became verbs.",
+      "section_key": "bloom"
+    },
+    {
+      "key": "open",
+      "prompt": "Why does CTET favour open-ended questions?",
+      "answer": "They allow many correct answers, show children's reasoning and encourage divergent thinking.",
+      "section_key": "types"
+    },
+    {
+      "key": "wait",
+      "prompt": "What is wait time?",
+      "answer": "The pause after asking a question; Mary Budd Rowe found that waiting three seconds or more gives fuller answers.",
+      "section_key": "practice"
+    },
+    {
+      "key": "hots",
+      "prompt": "Give an example of a higher-order question for Class 5.",
+      "answer": "'Why do you think the village pond dries up in May? What could the village do?'",
+      "section_key": "types"
+    },
+    {
+      "key": "bad",
+      "prompt": "Name two features of a poor question.",
+      "answer": "Ambiguous wording and asking only for memorised text.",
+      "section_key": "practice"
+    },
+    {
+      "key": "context",
+      "prompt": "Why set questions in familiar contexts?",
+      "answer": "Children can apply ideas to real situations, showing understanding rather than recall.",
+      "section_key": "practice"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Questions are the teacher's main assessment tool. NCF 2005 and its position paper on examination reforms ask that questions test **understanding and application** rather than memorised textbook lines. A good question reveals how a child thinks."
+        }
+      ]
+    },
+    {
+      "key": "bloom",
+      "title": "Bloom's taxonomy as a guide",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level (revised, 2001)",
+            "Verb stems",
+            "Sample question"
+          ],
+          "rows": [
+            [
+              "Remember",
+              "List, name, recall",
+              "Name the parts of a plant."
+            ],
+            [
+              "Understand",
+              "Explain, summarise",
+              "Explain why leaves are green."
+            ],
+            [
+              "Apply",
+              "Use, solve, show",
+              "Use a map to find the way to the station."
+            ],
+            [
+              "Analyse",
+              "Compare, classify",
+              "Compare a village and a city market."
+            ],
+            [
+              "Evaluate",
+              "Judge, justify",
+              "Is it fair that only boys play cricket in recess? Why?"
+            ],
+            [
+              "Create",
+              "Design, compose",
+              "Design a poster to save water at school."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Kinds of questions",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Closed question",
+            "definition": "One correct, often short, answer; checks recall or a specific skill."
+          },
+          "b": {
+            "term": "Open-ended question",
+            "definition": "Several acceptable answers; asks for reasons, ideas or opinions."
+          },
+          "difference": "Closed checks a fact; open reveals thinking.",
+          "test": "Can two different answers both be right? Then it is open-ended.",
+          "common_error": "Assuming open questions cannot be assessed fairly."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convergent",
+              "text": "Leads to one answer: 'What is 7 × 8?'"
+            },
+            {
+              "label": "Divergent",
+              "text": "Invites many answers: 'In how many ways can you make 56?'"
+            },
+            {
+              "label": "Higher-order",
+              "text": "Analysis, evaluation, creation."
+            },
+            {
+              "label": "Probing",
+              "text": "Follow-up: 'How did you get that?', 'What if…?'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "Framing good questions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Use clear, simple language matched to the age; avoid double negatives and trick wording."
+            },
+            {
+              "text": "Set questions in children's contexts: market, home, local festivals."
+            },
+            {
+              "text": "Mix question types and levels; do not stay at recall."
+            },
+            {
+              "text": "Give wait time; Mary Budd Rowe found three seconds or more produced longer, more thoughtful answers."
+            },
+            {
+              "text": "Accept varied correct responses and ask for reasons."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which question best assesses a Class 4 child's understanding of 'transport'? (a) Name four means of transport. (b) Your grandmother lives 200 km away; which transport would you choose to visit her, and why?",
+          "steps": [
+            "(a) checks recall only.",
+            "(b) asks the child to apply knowledge of speed, cost and comfort to a real situation and justify a choice.",
+            "(b) allows several right answers, each with reasons."
+          ],
+          "answer": "(b): it is open, contextual and tests application."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are recall questions bad?",
+              "a": "No. Some recall is needed, but a paper that asks only for memorised definitions cannot show understanding; balance levels."
+            },
+            {
+              "q": "How should a teacher respond to a wrong answer?",
+              "a": "Probe the reasoning, ask the child or peers to explain, and use the error to guide teaching, rather than saying 'wrong' and moving on."
+            },
+            {
+              "q": "What makes a multiple-choice item good?",
+              "a": "One clearly best answer; plausible distractors based on common misconceptions; no clues in grammar or length; and a stem that asks for thinking, not just a definition."
+            },
+            {
+              "q": "Who should ask questions in class?",
+              "a": "Children too. Encouraging children's own questions is part of assessment and of learning; NCF 2005 values the child who asks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Stem",
+              "definition": "The question or problem part of an item."
+            },
+            {
+              "term": "Distractor",
+              "definition": "A wrong option in a multiple-choice item, ideally built on a real misconception."
+            },
+            {
+              "term": "Higher-order thinking skills (HOTS)",
+              "definition": "Analysis, evaluation and creation in Bloom's revised taxonomy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best question tests understanding or application; distractor recall of a textbook definition."
+            },
+            {
+              "angle": "Classify a question by Bloom level: 'design' is create."
+            },
+            {
+              "angle": "Open-ended question allows more than one right answer."
+            },
+            {
+              "angle": "Wait time improves response quality; trap 'move to the next child quickly'."
+            },
+            {
+              "angle": "Feature of a good question: clarity and context; trap 'tricky wording to catch careless children'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

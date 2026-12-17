@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-nature-and-structure",
+  "title": "Nature and structure of science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "df178476-4c67-48f7-bcd6-8f15b8d6dc7f",
+    "microtopic_name": "Nature & Structure of Sciences"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "K. R. Popper, The Logic of Scientific Discovery (1959)"
+  ],
+  "one_line": "Science is at once a body of knowledge, a process of inquiry and a way of thinking; its knowledge is empirical, testable and tentative, organised as facts, concepts, principles, laws and theories.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "What three aspects make up the nature of science?",
+      "answer": "A body of knowledge (product), a process of inquiry, and a way of thinking (scientific attitude).",
+      "section_key": "nature"
+    },
+    {
+      "key": "tentative",
+      "prompt": "What does 'science is tentative' mean?",
+      "answer": "Scientific knowledge can change with new evidence; it is the best current explanation, not final truth.",
+      "section_key": "nature"
+    },
+    {
+      "key": "empirical",
+      "prompt": "What does 'empirical' mean?",
+      "answer": "Based on observation and experiment, not on authority or belief.",
+      "section_key": "nature"
+    },
+    {
+      "key": "popper",
+      "prompt": "What did Karl Popper say marks a scientific statement?",
+      "answer": "It must be falsifiable: capable of being shown wrong by evidence.",
+      "section_key": "nature"
+    },
+    {
+      "key": "law-theory",
+      "prompt": "How does a law differ from a theory?",
+      "answer": "A law describes a regular pattern; a theory explains why it happens, supported by much evidence.",
+      "section_key": "structure"
+    },
+    {
+      "key": "hypothesis",
+      "prompt": "What is a hypothesis?",
+      "answer": "A testable, tentative explanation or prediction that guides an investigation.",
+      "section_key": "structure"
+    },
+    {
+      "key": "substantive",
+      "prompt": "What are the substantive and syntactic structures of a discipline?",
+      "answer": "Substantive: its concepts and theories; syntactic: its methods of inquiry and rules of evidence (Schwab).",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "nature",
+      "title": "Nature of science",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Product",
+              "Organised body of knowledge: facts, concepts, laws, theories"
+            ],
+            [
+              "Process",
+              "Ways of finding out: observing, hypothesising, experimenting, inferring"
+            ],
+            [
+              "Way of thinking",
+              "Scientific attitude: curiosity, objectivity, scepticism, open-mindedness"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Empirical",
+              "text": "Rests on observation and experiment."
+            },
+            {
+              "label": "Tentative",
+              "text": "Open to revision with new evidence."
+            },
+            {
+              "label": "Testable and falsifiable",
+              "text": "Claims can be checked and possibly shown wrong (Popper)."
+            },
+            {
+              "label": "Self-correcting",
+              "text": "Errors are found and fixed through peer review and replication."
+            },
+            {
+              "label": "Universal and public",
+              "text": "Results can be checked by anyone using the same methods."
+            },
+            {
+              "label": "Human and social",
+              "text": "Done by people within societies; influenced by culture and history."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Structure of scientific knowledge",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Fact",
+              "Directly observed and verifiable",
+              "Water boils at 100 °C at sea level"
+            ],
+            [
+              "Concept",
+              "A general idea grouping facts",
+              "Evaporation"
+            ],
+            [
+              "Principle",
+              "A general rule relating concepts",
+              "Heat flows from hot to cold"
+            ],
+            [
+              "Hypothesis",
+              "Tentative, testable explanation",
+              "Plants grow faster under red light"
+            ],
+            [
+              "Law",
+              "Description of a consistent pattern",
+              "Newton's laws of motion"
+            ],
+            [
+              "Theory",
+              "Well-supported explanation of many facts and laws",
+              "Cell theory"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scientific law",
+            "definition": "A statement describing a regular pattern in nature, often mathematical."
+          },
+          "b": {
+            "term": "Scientific theory",
+            "definition": "A well-tested explanation of why phenomena and laws occur."
+          },
+          "difference": "A law describes; a theory explains. Theories do not 'become' laws.",
+          "test": "Does the statement say what happens, or why?",
+          "common_error": "Thinking a theory is a guess that becomes a law when proven."
+        },
+        {
+          "type": "paragraph",
+          "text": "Joseph **Schwab** distinguished the **substantive structure** of a discipline (its concepts and theories) from its **syntactic structure** (its methods and standards of evidence). School science must teach both."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Teaching the nature of science means letting children **do** science: ask questions, design tests, argue from evidence and revise ideas. It also means sharing **stories from history**, such as how ideas about the solar system changed, to show that science is human and tentative. Presenting science only as a list of facts to memorise misrepresents its nature."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 7 child asks, 'If scientists were wrong about the atom before, how can we trust science?' How should the teacher respond?",
+          "steps": [
+            "Acknowledge the question as a good scientific question.",
+            "Explain that science changes when better evidence appears; this is its strength (self-correcting, tentative).",
+            "Give an example: models of the atom revised from Dalton to Thomson to Rutherford to Bohr as experiments revealed more."
+          ],
+          "answer": "Use the question to teach that science is tentative and self-correcting."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is science only what happens in laboratories?",
+              "a": "No. Observation of nature, fieldwork and everyday investigation are science too; traditional knowledge can also be examined scientifically."
+            },
+            {
+              "q": "If science is tentative, is everything uncertain?",
+              "a": "No. Many findings are extremely well supported; tentative means open to revision, not unreliable."
+            },
+            {
+              "q": "What is the 'process' side of science for children?",
+              "a": "Skills such as observing, classifying, measuring, predicting, experimenting and communicating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "misread",
+      "title": "Common misreadings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'A theory is just a guess': in science a theory is a well-tested explanation; a guess is closer to a hypothesis."
+            },
+            {
+              "text": "'The scientific method is a fixed recipe': scientists use varied, creative routes; the common thread is evidence."
+            },
+            {
+              "text": "'Science gives certain truth': it gives the best-supported current explanation, open to revision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Science is product, process and attitude; trap 'only a body of facts'."
+            },
+            {
+              "angle": "Scientific knowledge is tentative; trap 'absolute and unchanging'."
+            },
+            {
+              "angle": "Law vs theory: law describes, theory explains."
+            },
+            {
+              "angle": "Falsifiability: Popper."
+            },
+            {
+              "angle": "Best teaching reflecting nature of science: inquiry and evidence; trap 'memorise definitions'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-environmental-studies-education",
+  "title": "Environmental studies and environmental education",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "25d90e73-3578-41bf-8bd9-9ee88728f3f2",
+    "microtopic_name": "Environmental Studies & Environmental Education"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "UNESCO–UNEP, Tbilisi Declaration (1977)",
+    "Supreme Court of India, M. C. Mehta v. Union of India (directions on environmental education)"
+  ],
+  "one_line": "EVS is a school subject about the child's surroundings; environmental education is a purpose running through all subjects, aiming, as the 1977 Tbilisi Declaration put it, at awareness, knowledge, attitudes, skills and participation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "ee",
+      "prompt": "What is environmental education?",
+      "answer": "Education that develops awareness, knowledge, attitudes, skills and participation for protecting the environment.",
+      "section_key": "ee"
+    },
+    {
+      "key": "tbilisi",
+      "prompt": "When and where was the first intergovernmental conference on environmental education?",
+      "answer": "Tbilisi, Georgia (then USSR), 1977, organised by UNESCO with UNEP.",
+      "section_key": "ee"
+    },
+    {
+      "key": "objectives",
+      "prompt": "List the five Tbilisi objectives.",
+      "answer": "Awareness, knowledge, attitudes, skills and participation.",
+      "section_key": "ee"
+    },
+    {
+      "key": "belgrade",
+      "prompt": "Which 1975 document preceded Tbilisi?",
+      "answer": "The Belgrade Charter, a global framework for environmental education.",
+      "section_key": "ee"
+    },
+    {
+      "key": "mcmehta",
+      "prompt": "Which Supreme Court case led to compulsory environmental education?",
+      "answer": "M. C. Mehta v. Union of India: the Court directed that environmental education be taught at all levels.",
+      "section_key": "india"
+    },
+    {
+      "key": "infusion",
+      "prompt": "How does NCF 2005 place environmental education in Classes VI–XII?",
+      "answer": "Infused across subjects, with projects; at primary it is part of EVS.",
+      "section_key": "india"
+    },
+    {
+      "key": "about-in-for",
+      "prompt": "What do 'about, in and for the environment' mean?",
+      "answer": "Learning facts about it, learning outdoors in it, and acting to protect it.",
+      "section_key": "approach"
+    }
+  ],
+  "sections": [
+    {
+      "key": "difference",
+      "title": "EVS and EE",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Environmental studies",
+            "definition": "A primary school curricular area studying the child's natural, social and cultural surroundings."
+          },
+          "b": {
+            "term": "Environmental education",
+            "definition": "An educational goal and process to build awareness, attitudes and action for the environment."
+          },
+          "difference": "EVS is a subject; EE is a purpose running across subjects.",
+          "test": "Is it a timetabled subject with a textbook? Then EVS.",
+          "common_error": "Treating EVS and EE as identical."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the primary stage, **environmental education is part of EVS**. From Class VI, **NCF 2005** asks for it to be **infused** into science, social science and languages, supported by **projects**."
+        }
+      ]
+    },
+    {
+      "key": "ee",
+      "title": "Goals of environmental education",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Belgrade Charter (1975)** and the **Tbilisi Declaration (1977)**, from the first intergovernmental conference on environmental education organised by **UNESCO with UNEP** at Tbilisi, set out its aims."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tbilisi objective",
+            "Meaning",
+            "Classroom example"
+          ],
+          "rows": [
+            [
+              "Awareness",
+              "Sensitivity to the environment and its problems",
+              "Notice the litter around school"
+            ],
+            [
+              "Knowledge",
+              "Understanding of the environment and problems",
+              "Learn how plastic affects drains and animals"
+            ],
+            [
+              "Attitudes",
+              "Values and concern for the environment",
+              "Feel responsible for the school garden"
+            ],
+            [
+              "Skills",
+              "Ability to identify and solve problems",
+              "Sort waste; make compost"
+            ],
+            [
+              "Participation",
+              "Active involvement in solving problems",
+              "Run a no-plastic campaign"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "In India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Supreme Court",
+              "text": "In M. C. Mehta v. Union of India, the Court directed that environmental education be a compulsory part of education at all levels, and NCERT prepared a model syllabus in response."
+            },
+            {
+              "label": "NCF 2005",
+              "text": "EE integrated in EVS at primary; infused across subjects with projects later."
+            },
+            {
+              "label": "Habitat and Learning",
+              "text": "NCERT's position paper (2006) links learning to children's habitat and local environment."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Infusion approach",
+              "definition": "Adding environmental ideas into existing subjects rather than a separate subject."
+            },
+            {
+              "term": "Education about, in and for the environment",
+              "definition": "Knowledge; outdoor experience; action to protect it."
+            },
+            {
+              "term": "Sustainable development",
+              "definition": "Development that meets present needs without harming future generations' ability to meet theirs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "approach",
+      "title": "Teaching for the environment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Good environmental education moves children from **knowing** to **caring** to **doing**. Lectures on pollution build little; a survey of water use at home, a school composting pit or a tree adoption project builds awareness, attitudes, skills and participation together."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 5 teacher wants to teach about waste. Which plan best reflects the Tbilisi objectives?",
+          "steps": [
+            "Children audit waste in the school for a week, sorting it into types (awareness, knowledge).",
+            "They discuss where each type goes and its effects (knowledge, attitudes).",
+            "They set up separate bins and a compost pit (skills).",
+            "They lead a campaign for families (participation)."
+          ],
+          "answer": "An audit-to-action project covering all five objectives."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is environmental education only about nature?",
+              "a": "No. It includes human settlements, health, livelihoods and justice, such as who bears the cost of pollution."
+            },
+            {
+              "q": "Can young children 'participate'?",
+              "a": "Yes, in age-appropriate ways: caring for plants, saving water, sorting waste, telling families."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Belgrade Charter (1975)",
+              "definition": "Framework from the International Workshop on Environmental Education in Belgrade, setting the goal of a world population aware of and concerned about the environment."
+            },
+            {
+              "term": "Tbilisi Declaration (1977)",
+              "definition": "Outcome of the first intergovernmental conference on environmental education; set its objectives and guiding principles."
+            },
+            {
+              "term": "Habitat and learning",
+              "definition": "NCERT position-paper idea that children's local habitat should be the base for learning about the environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EVS is a subject; EE is a goal across subjects; trap 'they are the same'."
+            },
+            {
+              "angle": "Tbilisi 1977: awareness, knowledge, attitudes, skills, participation."
+            },
+            {
+              "angle": "Supreme Court case for compulsory EE: M. C. Mehta v. Union of India."
+            },
+            {
+              "angle": "Best EE activity: action project; trap 'essay on pollution'."
+            },
+            {
+              "angle": "NCF 2005: EE infused across subjects beyond primary."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-remedial-teaching",
+  "title": "Remedial teaching in science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "5219342b-c8ad-4fc2-b70d-33067d1b19f5",
+    "microtopic_name": "Remedial Teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "J. D. Novak and D. B. Gowin, Learning How to Learn (1984)"
+  ],
+  "one_line": "Remedial science teaching diagnoses specific conceptual gaps or misconceptions, then reteaches through hands-on activities, models, analogies, concept maps and peer support, and checks whether understanding has changed.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "diag",
+      "prompt": "What comes before remedial teaching in science?",
+      "answer": "Diagnosis of the specific concept, misconception or skill gap.",
+      "section_key": "process"
+    },
+    {
+      "key": "tools-diag",
+      "prompt": "Name two diagnostic tools in science.",
+      "answer": "Diagnostic tests with distractors based on misconceptions; concept maps; interviews; observation of practical work.",
+      "section_key": "process"
+    },
+    {
+      "key": "concept-map",
+      "prompt": "How do concept maps help remediation?",
+      "answer": "They reveal how a child links ideas and show missing or wrong links (Novak).",
+      "section_key": "strategies"
+    },
+    {
+      "key": "analogy",
+      "prompt": "How are analogies used in remedial science?",
+      "answer": "Familiar comparisons explain abstract ideas, such as water flow for electric current.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "hands-on",
+      "prompt": "Why are hands-on activities central to remediation?",
+      "answer": "They give direct experience that challenges misconceptions and builds concepts.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "peer",
+      "prompt": "What role can peers play?",
+      "answer": "Peer tutoring and group work let children explain ideas in their own words.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "recheck",
+      "prompt": "What is the last step of remedial teaching?",
+      "answer": "Reassess to see if the concept is now understood, then adjust.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "Diagnosis and remediation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Science example"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "Many children say plants get food from soil"
+            ],
+            [
+              "Diagnose",
+              "Probe with questions and a concept map: 'food' confused with minerals"
+            ],
+            [
+              "Find causes",
+              "Everyday language ('plant food' on fertiliser bags), no experience of photosynthesis"
+            ],
+            [
+              "Plan",
+              "Activity-based reteaching with a different approach"
+            ],
+            [
+              "Teach",
+              "Starch test on leaves kept in light and dark"
+            ],
+            [
+              "Reassess",
+              "Ask children to explain again and apply to a new case"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Remedial teaching",
+            "definition": "Planned reteaching to overcome a diagnosed gap or misconception."
+          },
+          "b": {
+            "term": "Revision",
+            "definition": "Going over the same content again for everyone, usually the same way."
+          },
+          "difference": "Remediation is targeted and different; revision is general and repetitive.",
+          "test": "Is the teaching aimed at a specific diagnosed gap with a new method?",
+          "common_error": "Treating a revision class as remedial teaching."
+        }
+      ]
+    },
+    {
+      "key": "strategies",
+      "title": "Strategies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strategy",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Hands-on activity",
+              "Starch test on variegated leaves"
+            ],
+            [
+              "Models",
+              "Ball-and-stick model of molecules"
+            ],
+            [
+              "Analogies",
+              "Water flowing in pipes for electric current"
+            ],
+            [
+              "Concept maps",
+              "Children map 'photosynthesis' links and correct them"
+            ],
+            [
+              "Cognitive conflict",
+              "Predict, observe, explain tasks"
+            ],
+            [
+              "Peer tutoring",
+              "A child who understands explains with materials"
+            ],
+            [
+              "Simplified language",
+              "Concepts in home language, then terms"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Concept map",
+              "definition": "Diagram of concepts joined by labelled links (Novak and Gowin, 1984)."
+            },
+            {
+              "term": "Predict–observe–explain (POE)",
+              "definition": "Children predict, observe a demonstration, then reconcile any mismatch."
+            },
+            {
+              "term": "Diagnostic test",
+              "definition": "Test designed to locate specific misunderstandings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Class 7 children think a heavier object always falls faster. Plan remediation.",
+          "steps": [
+            "Diagnose with a prediction question: a crumpled paper ball and a book dropped together.",
+            "Predict–observe–explain: they land nearly together; flat paper falls slowly.",
+            "Discuss air resistance; compare crumpled and flat paper of the same mass.",
+            "Reassess: ask them to predict for a stone and a coin, and explain."
+          ],
+          "answer": "Use POE and comparison to challenge the misconception, then recheck."
+        },
+        {
+          "type": "paragraph",
+          "text": "Remedial groups should be **flexible** and **short-term**, focused on a concept, so children rejoin class work quickly without labels."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do misconceptions survive good teaching?",
+              "a": "Children often keep everyday ideas alongside school ideas; unless the everyday idea is directly challenged, it returns outside class."
+            },
+            {
+              "q": "Can analogies cause new misconceptions?",
+              "a": "Yes, if pushed too far; discuss where the analogy fits and where it breaks down."
+            },
+            {
+              "q": "Is remedial teaching only for low scorers?",
+              "a": "No. High scorers may hold misconceptions hidden by memorised answers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "misconceptions",
+      "title": "Common science misconceptions to diagnose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Misconception",
+            "Scientific idea"
+          ],
+          "rows": [
+            [
+              "Plants get food from soil",
+              "Plants make food by photosynthesis; soil supplies water and minerals"
+            ],
+            [
+              "Heavier objects fall faster",
+              "Without air resistance all fall at the same rate"
+            ],
+            [
+              "Summer is when earth is closest to sun",
+              "Seasons come from the tilt of the earth's axis"
+            ],
+            [
+              "Electric current is used up in a bulb",
+              "Current is the same around a series circuit; energy is transferred"
+            ],
+            [
+              "Sweaters produce heat",
+              "Sweaters reduce heat loss from the body"
+            ],
+            [
+              "Air has no weight",
+              "Air has mass and exerts pressure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How long should a remedial session be?",
+              "a": "Short and focused, often 20 to 30 minutes on one concept, repeated over a few days."
+            },
+            {
+              "q": "Should remedial children skip practical work?",
+              "a": "No. Hands-on work is often what they need most to grasp the concept."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Remedial science starts with diagnosis; trap 'repeat the chapter'."
+            },
+            {
+              "angle": "Best strategy for misconceptions: hands-on cognitive conflict; trap 'tell the right answer'."
+            },
+            {
+              "angle": "Concept maps reveal links between ideas."
+            },
+            {
+              "angle": "POE: predict, observe, explain."
+            },
+            {
+              "angle": "Remedial vs revision: remedial is targeted and different."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

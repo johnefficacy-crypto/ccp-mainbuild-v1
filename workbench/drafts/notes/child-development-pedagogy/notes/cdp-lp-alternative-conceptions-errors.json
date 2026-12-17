@@ -1,0 +1,284 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-alternative-conceptions-errors",
+  "title": "Alternative conceptions of learning and children's errors",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "bc61af5a-8d6d-4e93-add2-a54b091d28b6",
+    "microtopic_name": "Alternative conceptions of learning; children's errors as significant steps"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "G. J. Posner et al., conceptual change model, Science Education (1982)",
+    "NCERT, Position Paper on Teaching of Mathematics (2006)"
+  ],
+  "one_line": "Children come with their own explanations (alternative conceptions); their errors are systematic, show how they think, and are steps in learning that the teacher uses rather than punishes.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "altcon",
+      "prompt": "What is an alternative conception?",
+      "answer": "A child's own explanation of a phenomenon that differs from the accepted scientific idea, built from everyday experience.",
+      "section_key": "altcon"
+    },
+    {
+      "key": "example",
+      "prompt": "Give a common alternative conception in science.",
+      "answer": "Plants get their food from the soil; heavier objects fall faster.",
+      "section_key": "altcon"
+    },
+    {
+      "key": "errors",
+      "prompt": "How does CTET view children's errors?",
+      "answer": "As windows into their thinking and as natural, significant steps in learning.",
+      "section_key": "errors"
+    },
+    {
+      "key": "systematic",
+      "prompt": "What is a systematic error?",
+      "answer": "A repeated error that follows a consistent wrong rule, such as subtracting the smaller digit from the larger.",
+      "section_key": "errors"
+    },
+    {
+      "key": "posner",
+      "prompt": "What four conditions did Posner et al. give for conceptual change?",
+      "answer": "Dissatisfaction with the old idea; the new idea must be intelligible, plausible and fruitful.",
+      "section_key": "change"
+    },
+    {
+      "key": "conflict",
+      "prompt": "What is cognitive conflict?",
+      "answer": "A mismatch between a child's idea and evidence that motivates rethinking (Piaget's disequilibrium).",
+      "section_key": "change"
+    },
+    {
+      "key": "respond",
+      "prompt": "What is the best response to an alternative conception?",
+      "answer": "Elicit it, create a situation that challenges it, and let the child reconstruct the idea.",
+      "section_key": "change"
+    }
+  ],
+  "sections": [
+    {
+      "key": "altcon",
+      "title": "Alternative conceptions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Children do not come to class as blank slates. They have built their own **explanations** from daily experience: the sun goes round the earth, plants eat soil, a moving object needs a constant push. These are called **alternative conceptions**, **misconceptions** or **naive theories**. They are often sensible from the child's experience and are hard to change by telling."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Alternative conception",
+            "Accepted idea"
+          ],
+          "rows": [
+            [
+              "Plants",
+              "Plants get food from soil",
+              "Plants make food by photosynthesis"
+            ],
+            [
+              "Motion",
+              "Heavier objects fall faster",
+              "Without air resistance all fall at the same rate"
+            ],
+            [
+              "Earth",
+              "The sun moves round the earth",
+              "The earth rotates and revolves"
+            ],
+            [
+              "Heat",
+              "A sweater makes you warm",
+              "A sweater reduces heat loss"
+            ],
+            [
+              "Number",
+              "Multiplication always makes bigger",
+              "Multiplying by a fraction less than 1 makes smaller"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "errors",
+      "title": "Errors as significant steps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Errors are systematic",
+              "text": "They follow a rule the child believes; find the rule."
+            },
+            {
+              "label": "Errors show thinking",
+              "text": "'0.25 > 0.5 because 25 > 5' shows whole-number thinking applied to decimals."
+            },
+            {
+              "label": "Errors are natural",
+              "text": "Overgeneralisation in language ('goed') shows rule learning."
+            },
+            {
+              "label": "Errors are for teaching",
+              "text": "Analyse, discuss and use them to plan."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mistake (slip)",
+            "definition": "A careless, random error the child can correct when pointed out."
+          },
+          "b": {
+            "term": "Systematic error",
+            "definition": "A consistent error that comes from a misunderstood rule or concept."
+          },
+          "difference": "Slips are random; systematic errors repeat and follow a pattern.",
+          "test": "Does the same kind of error recur across items? Then systematic.",
+          "common_error": "Treating every error as carelessness and ordering more practice."
+        }
+      ]
+    },
+    {
+      "key": "change",
+      "title": "Bringing about conceptual change",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Teacher's action"
+          ],
+          "rows": [
+            [
+              "Elicit",
+              "Ask children to predict and explain before teaching"
+            ],
+            [
+              "Challenge",
+              "Present an observation that conflicts with the idea"
+            ],
+            [
+              "Discuss",
+              "Let children argue and compare explanations"
+            ],
+            [
+              "Reconstruct",
+              "Introduce the scientific idea as a better explanation"
+            ],
+            [
+              "Apply",
+              "Use the new idea in new situations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Posner and colleagues (1982)** said a learner changes a concept only when **dissatisfied** with the old one and when the new one is **intelligible**, **plausible** and **fruitful**. Piaget's **disequilibrium** describes the same tension."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 5 child writes 0.25 > 0.5. What should the teacher do?",
+          "steps": [
+            "Identify the rule: the child treats digits after the point as a whole number (25 > 5).",
+            "Use a strip or a 10 × 10 grid: shade 0.5 and 0.25 and compare.",
+            "Ask the child to explain which is more and why; discuss with the class."
+          ],
+          "answer": "Diagnose the whole-number rule and challenge it with a visual model."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Naive theory",
+              "definition": "A child's intuitive explanation of how the world works."
+            },
+            {
+              "term": "Cognitive conflict",
+              "definition": "Clash between expectation and observation that prompts rethinking."
+            },
+            {
+              "term": "Elicitation",
+              "definition": "Drawing out children's existing ideas before teaching."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should the teacher correct an alternative conception at once?",
+              "a": "Telling rarely changes it. First elicit it, then create experiences that challenge it, so the child reconstructs the idea."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Where alternative conceptions come from",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Everyday experience",
+              "text": "Pushing a cart: it stops when you stop pushing, so motion seems to need force."
+            },
+            {
+              "label": "Everyday language",
+              "text": "'The sun rises' suggests the sun moves; 'food for plants' on fertiliser bags."
+            },
+            {
+              "label": "Over-applied school rules",
+              "text": "'Multiplication makes bigger' from whole numbers, applied to fractions."
+            },
+            {
+              "label": "Textbook pictures",
+              "text": "Diagrams that show the earth's orbit as a long ellipse suggest seasons come from distance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Errors are windows into thinking; distractor 'errors should be ignored or punished'."
+            },
+            {
+              "angle": "Scenario of a systematic error: right option diagnoses the rule; trap 'more drill'."
+            },
+            {
+              "angle": "Alternative conceptions come from everyday experience; trap 'from lack of intelligence'."
+            },
+            {
+              "angle": "Conceptual change starts with eliciting prior ideas and creating cognitive conflict."
+            },
+            {
+              "angle": "Example identification: 'plants take food from soil' is an alternative conception."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

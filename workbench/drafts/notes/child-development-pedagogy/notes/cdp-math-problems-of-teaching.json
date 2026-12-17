@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-problems-of-teaching",
+  "title": "Problems of teaching mathematics",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "323348fc-04ef-4458-b604-de3eed6ac060",
+    "microtopic_name": "Problems of Teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "G. Polya, How to Solve It (1945)"
+  ],
+  "one_line": "Mathematics teaching suffers from children's fear and anxiety, abstract and rote presentation, gaps in earlier concepts, language difficulties, mixed abilities and narrow assessment; the cure is concrete, contextual, discussion-based teaching.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "anxiety",
+      "prompt": "What is mathematics anxiety?",
+      "answer": "Fear and tension about mathematics that disrupts thinking and leads to avoidance.",
+      "section_key": "problems"
+    },
+    {
+      "key": "cause-fear",
+      "prompt": "Name two causes of fear of mathematics.",
+      "answer": "Rote teaching without understanding, harsh correction, timed tests and public comparison.",
+      "section_key": "problems"
+    },
+    {
+      "key": "abstract",
+      "prompt": "How should abstract concepts be introduced?",
+      "answer": "Through concrete materials and pictures before symbols (concrete, pictorial, abstract).",
+      "section_key": "solutions"
+    },
+    {
+      "key": "polya",
+      "prompt": "List Polya's four steps of problem solving.",
+      "answer": "Understand the problem, devise a plan, carry out the plan, look back.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "hierarchy",
+      "prompt": "Why do gaps accumulate in mathematics?",
+      "answer": "Concepts build on each other; a missed foundation makes later topics hard.",
+      "section_key": "problems"
+    },
+    {
+      "key": "manip",
+      "prompt": "Name three mathematics manipulatives.",
+      "answer": "Base-ten (Dienes) blocks, abacus, geoboard, Cuisenaire rods, tangrams, fraction strips.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "mixed",
+      "prompt": "How should a teacher handle mixed ability in maths?",
+      "answer": "Varied tasks, open problems with many entry points, peer learning and flexible groups.",
+      "section_key": "solutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "problems",
+      "title": "The problems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Problem",
+            "How it shows"
+          ],
+          "rows": [
+            [
+              "Fear and anxiety",
+              "Children freeze, avoid, copy answers"
+            ],
+            [
+              "Abstract presentation",
+              "Symbols without meaning; rote procedures"
+            ],
+            [
+              "Hierarchical gaps",
+              "Weak place value blocks later arithmetic"
+            ],
+            [
+              "Language",
+              "Word problems and dual-meaning terms confuse"
+            ],
+            [
+              "Textbook-centred teaching",
+              "Exercises done mechanically, few real problems"
+            ],
+            [
+              "Mixed ability and large classes",
+              "Some bored, others lost"
+            ],
+            [
+              "Narrow assessment",
+              "Tests reward speed and recall"
+            ],
+            [
+              "Belief that maths is a talent",
+              "'Some people are just not maths people'"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NCF 2005**'s position paper names the core problems: **fear and failure** among a majority of children, a **disappointing curriculum**, **crude assessment** and **inadequate teacher preparation**."
+        }
+      ]
+    },
+    {
+      "key": "solutions",
+      "title": "What helps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Concrete to abstract",
+              "text": "Use objects, then pictures, then symbols (Bruner's enactive–iconic–symbolic)."
+            },
+            {
+              "label": "Contextual problems",
+              "text": "Use money, measurements and situations from children's lives."
+            },
+            {
+              "label": "Talk and reasoning",
+              "text": "Ask children to explain methods; accept multiple strategies."
+            },
+            {
+              "label": "Diagnose gaps",
+              "text": "Check prerequisites; reteach foundations."
+            },
+            {
+              "label": "Problem solving",
+              "text": "Teach Polya's steps; value 'looking back'."
+            },
+            {
+              "label": "Games and puzzles",
+              "text": "Build fluency and enjoyment without fear."
+            },
+            {
+              "label": "Manipulatives",
+              "text": "Dienes blocks, abacus, fraction strips, geoboards, tangrams."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Procedural knowledge",
+            "definition": "Knowing how to carry out steps of an algorithm."
+          },
+          "b": {
+            "term": "Conceptual knowledge",
+            "definition": "Understanding why the steps work and how ideas connect."
+          },
+          "difference": "Procedural is 'how'; conceptual is 'why'.",
+          "test": "Can the child explain why borrowing works? Then conceptual.",
+          "common_error": "Taking correct answers as proof of understanding."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Many Class 4 children do long division correctly but cannot say whether 96 ÷ 4 is more or less than 30. What does this show and what should the teacher do?",
+          "steps": [
+            "They have procedural skill without number sense or estimation.",
+            "Introduce estimation before computing: 4 × 30 = 120, so 96 ÷ 4 is less than 30.",
+            "Use sharing with bundles of sticks to give meaning to division."
+          ],
+          "answer": "Teach conceptual understanding and estimation, not only the algorithm."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Number sense",
+              "definition": "Intuitive feel for numbers, their size and relationships."
+            },
+            {
+              "term": "Algorithm",
+              "definition": "Fixed step-by-step procedure for a calculation."
+            },
+            {
+              "term": "Concrete–pictorial–abstract",
+              "definition": "Sequence from objects to drawings to symbols."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are some children simply not good at maths?",
+              "a": "CTET rejects this belief. Most difficulties come from teaching and gaps, and nearly all children can learn school mathematics with suitable support."
+            },
+            {
+              "q": "Should speed in tables be stressed?",
+              "a": "Fluency helps, but timed drills raise anxiety; games and patterns build recall more pleasantly."
+            },
+            {
+              "q": "How can large classes be managed?",
+              "a": "Pair and group work, peer explanation, and tasks with several levels of difficulty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher-beliefs",
+      "title": "Teacher beliefs that cause problems",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some problems come from beliefs: that maths is a fixed talent, that there is one right method, that speed shows ability, or that children should be quiet while doing maths. These beliefs lead to labelling, drilling and fear. NCF 2005 asks teachers to see mathematics as something every child can do, to welcome multiple methods and to make the classroom a place where children **talk, reason and make mistakes safely**."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How can a teacher reduce maths anxiety?",
+              "a": "Low-stakes practice, games, praise for effort and strategy, time to think, and treating mistakes as normal steps in learning."
+            },
+            {
+              "q": "What role do parents play?",
+              "a": "Parents who say 'I was bad at maths too' can pass on anxiety; the school can involve them in maths games and show them how children learn now."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Main problem (NCF 2005): fear and failure; trap 'lack of homework'."
+            },
+            {
+              "angle": "Remedy for abstraction: concrete materials first."
+            },
+            {
+              "angle": "Polya's steps in order; last is looking back."
+            },
+            {
+              "angle": "Scenario of procedural skill without understanding: teach concepts and estimation."
+            },
+            {
+              "angle": "Belief 'maths is a talent' is a problem; right option assumes all can learn."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

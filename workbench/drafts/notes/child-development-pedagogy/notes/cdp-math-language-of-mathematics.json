@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-language-of-mathematics",
+  "title": "The language of mathematics",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "51a203e1-3d78-4ad5-b3b8-6854b97ee9e3",
+    "microtopic_name": "Language of Mathematics"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "D. Pimm, Speaking Mathematically (1987)"
+  ],
+  "one_line": "Mathematics has its own symbols, vocabulary and syntax; children struggle when everyday words take special meanings, so teachers bridge home language, everyday language and formal mathematical language.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "features",
+      "prompt": "Name three features of mathematical language.",
+      "answer": "Symbols, specialised vocabulary and precise, compact syntax.",
+      "section_key": "features"
+    },
+    {
+      "key": "dual",
+      "prompt": "Give two words with different everyday and mathematical meanings.",
+      "answer": "'Table' (furniture vs multiplication table), 'difference' (unlikeness vs result of subtraction), 'product', 'volume', 'odd'.",
+      "section_key": "features"
+    },
+    {
+      "key": "word-problem",
+      "prompt": "Why are word problems hard for many children?",
+      "answer": "They must read, understand context, translate into mathematical language and then compute.",
+      "section_key": "word-problems"
+    },
+    {
+      "key": "symbol",
+      "prompt": "What is the risk of introducing symbols too early?",
+      "answer": "Children manipulate symbols without meaning, leading to rote procedures and errors.",
+      "section_key": "teach"
+    },
+    {
+      "key": "talk",
+      "prompt": "Why should children talk in maths class?",
+      "answer": "Explaining methods develops understanding and the mathematical language to express it.",
+      "section_key": "teach"
+    },
+    {
+      "key": "sequence",
+      "prompt": "What sequence moves children to formal language?",
+      "answer": "Experience, then home or everyday language, then mathematical words, then symbols.",
+      "section_key": "teach"
+    },
+    {
+      "key": "eq-sign",
+      "prompt": "What misconception do children hold about '='?",
+      "answer": "That it means 'write the answer', not 'is the same as'; so 3 + 4 = □ + 5 confuses them.",
+      "section_key": "features"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features of mathematical language",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Symbols",
+              "+, −, ×, ÷, =, <, >, %, π"
+            ],
+            [
+              "Specialised words",
+              "Numerator, perimeter, parallel, quotient"
+            ],
+            [
+              "Everyday words with special meanings",
+              "Table, difference, product, volume, odd, prime, mean"
+            ],
+            [
+              "Compact syntax",
+              "'3x + 2 = 11' packs a whole sentence"
+            ],
+            [
+              "Diagrams and graphs",
+              "Number line, bar graph, Venn diagram"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **equals sign** is a common trap: many children read '=' as 'now write the answer' rather than 'is the same as'. Asked 8 + 4 = □ + 5, they write 12. Balance activities and varied forms (7 = 3 + 4) fix this."
+        }
+      ]
+    },
+    {
+      "key": "word-problems",
+      "title": "Word problems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What the child must do"
+          ],
+          "rows": [
+            [
+              "Read",
+              "Decode words and sentences"
+            ],
+            [
+              "Comprehend",
+              "Understand the situation"
+            ],
+            [
+              "Translate",
+              "Choose the operation and write it in symbols"
+            ],
+            [
+              "Compute",
+              "Carry out the calculation"
+            ],
+            [
+              "Interpret",
+              "Check if the answer makes sense in context"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Children who can compute often fail word problems because of **language**, not arithmetic. Key-word tricks ('altogether means add') mislead; 'Ravi has 5 more than Sita, who has 8' needs comprehension."
+        }
+      ]
+    },
+    {
+      "key": "teach",
+      "title": "Teaching the language",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Start with experience and children's own words, including home language; introduce terms after the idea is grasped."
+            },
+            {
+              "text": "Make a class maths word wall with pictures and examples."
+            },
+            {
+              "text": "Ask children to explain methods aloud and to each other."
+            },
+            {
+              "text": "Let children write their own word problems from daily life."
+            },
+            {
+              "text": "Discuss dual-meaning words explicitly."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Everyday language",
+            "definition": "Words as used in daily life, with loose and context-dependent meanings."
+          },
+          "b": {
+            "term": "Mathematical language",
+            "definition": "Precise terms and symbols with fixed meanings in mathematics."
+          },
+          "difference": "Everyday meaning is flexible; mathematical meaning is exact.",
+          "test": "Would the word mean the same in a mathematics book and at home?",
+          "common_error": "Assuming children understand 'difference' or 'product' in the mathematical sense."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Asked 'What is the difference between 9 and 5?', a Class 2 child says, '9 is bigger and has a curl.' What should the teacher do?",
+          "steps": [
+            "The child uses the everyday meaning of 'difference'.",
+            "Accept the answer as sensible, then explain the mathematical meaning with objects: how many more is 9 than 5?",
+            "Use both meanings deliberately and build a word wall entry."
+          ],
+          "answer": "Bridge everyday and mathematical meaning rather than marking it wrong."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should maths be taught in the home language?",
+              "a": "Explaining concepts in the home language aids understanding; formal terms can be introduced alongside."
+            },
+            {
+              "q": "Do key words help in word problems?",
+              "a": "Only partly; they often mislead. Children should visualise the situation, draw it, and then choose operations."
+            },
+            {
+              "q": "Why write own word problems?",
+              "a": "Composing problems shows whether children understand what an operation means and links maths to their lives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "From talk to symbols",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Children first meet mathematical ideas in action: sharing, comparing, measuring. They describe them in **everyday or home language** ('more', 'bigger', 'half'). The teacher then introduces **mathematical terms** ('greater than', 'one-half') linked to the same experiences, and only then the **symbols** (>, 1/2). Skipping the early stages produces children who can write symbols but cannot say what they mean."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mathematical register",
+              "definition": "The special vocabulary and ways of speaking used in mathematics."
+            },
+            {
+              "term": "Representation",
+              "definition": "Showing an idea through objects, pictures, words or symbols."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do children read '5 − 3' as '3 take away 5' sometimes?",
+              "a": "They have not yet linked the order of symbols to the action; acting it out with objects and reading it aloud together helps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Children's difficulty with word problems is often linguistic; trap 'they lack computation skills'."
+            },
+            {
+              "angle": "Dual-meaning words: 'table', 'difference', 'product'."
+            },
+            {
+              "angle": "Equals sign means 'same as'; trap 'write the answer next'."
+            },
+            {
+              "angle": "Order: experience, everyday language, mathematical terms, symbols."
+            },
+            {
+              "angle": "Scenario of a child using everyday meaning: right option bridges meanings."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

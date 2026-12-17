@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-enquiry-empirical-evidence",
+  "title": "Enquiry and empirical evidence in social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "94d66175-e247-4530-80b2-0b716d9bda83",
+    "microtopic_name": "Enquiry/Empirical Evidence"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "NCERT, Social and Political Life and geography textbooks (Classes VI–VIII)"
+  ],
+  "one_line": "Social science enquiry asks a question, gathers empirical evidence through sources, surveys, interviews, observation and data, analyses it and reaches conclusions that remain open to new evidence.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "empirical",
+      "prompt": "What is empirical evidence?",
+      "answer": "Evidence gathered by observation, experience, records or data, rather than by belief or authority.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "steps",
+      "prompt": "Name the steps of an enquiry.",
+      "answer": "Pose a question, plan, collect evidence, organise and analyse, conclude, communicate.",
+      "section_key": "steps"
+    },
+    {
+      "key": "survey",
+      "prompt": "What is a survey?",
+      "answer": "Collecting information from many people with the same questions, such as on water sources.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "interview",
+      "prompt": "What is an interview in social science enquiry?",
+      "answer": "Asking a person questions to learn their experience, such as an elder on local history.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "fieldwork",
+      "prompt": "What is fieldwork?",
+      "answer": "Studying places and communities directly, such as a market, a village or a river bank.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "data",
+      "prompt": "Why use data in social science?",
+      "answer": "Numbers on population, prices or rainfall let children compare, find patterns and test claims.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "tentative",
+      "prompt": "Are social science conclusions final?",
+      "answer": "No; they depend on evidence and can change with new sources or data.",
+      "section_key": "steps"
+    }
+  ],
+  "sections": [
+    {
+      "key": "steps",
+      "title": "Steps of enquiry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Example: 'Why do people migrate from our district?'"
+          ],
+          "rows": [
+            [
+              "Pose a question",
+              "Children notice families leaving for cities"
+            ],
+            [
+              "Plan",
+              "Decide whom to ask and what data to find"
+            ],
+            [
+              "Collect evidence",
+              "Interview families, collect census figures, observe"
+            ],
+            [
+              "Organise and analyse",
+              "Tabulate reasons; make a bar graph"
+            ],
+            [
+              "Conclude",
+              "Most migrate for work after crop failure"
+            ],
+            [
+              "Communicate",
+              "Present to class; discuss other views"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Conclusions are **tentative**: new evidence may change them. This mirrors how historians, geographers and political scientists work."
+        }
+      ]
+    },
+    {
+      "key": "evidence",
+      "title": "Kinds of empirical evidence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Primary sources",
+              "Documents, inscriptions, coins, photographs from the time"
+            ],
+            [
+              "Surveys",
+              "Many people asked the same questions"
+            ],
+            [
+              "Interviews and oral history",
+              "Personal experiences and memories"
+            ],
+            [
+              "Observation and fieldwork",
+              "Markets, landforms, settlements"
+            ],
+            [
+              "Maps",
+              "Spatial patterns"
+            ],
+            [
+              "Statistics",
+              "Population, prices, rainfall, literacy"
+            ],
+            [
+              "Media reports",
+              "Current events, with care for bias"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Empirical evidence",
+            "definition": "Information from observation, records or data that can be checked."
+          },
+          "b": {
+            "term": "Assertion",
+            "definition": "A claim stated without evidence to support it."
+          },
+          "difference": "Evidence can be checked; an assertion only claims.",
+          "test": "Is there a source or data behind the claim?",
+          "common_error": "Accepting a confident statement as evidence."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Enquiry turns children from receivers into investigators. A **market survey** in Class 7 (Social and Political Life covers markets and how goods reach us) lets children trace a vegetable from farm to shop, interview sellers and compare prices. They learn concepts such as **wholesale**, **retail** and **profit** from evidence they gathered."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 6 class wants to know how their town has changed over 50 years. Plan an enquiry.",
+          "steps": [
+            "Question: what has changed in houses, transport and work?",
+            "Evidence: interview grandparents; collect old photographs; compare an old and a current map.",
+            "Organise: a then-and-now table.",
+            "Conclude and present: a class exhibition with sources labelled."
+          ],
+          "answer": "Oral history, photographs and maps used as evidence for a local history enquiry."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Oral history",
+              "definition": "Evidence from people's spoken memories of the past."
+            },
+            {
+              "term": "Questionnaire",
+              "definition": "Fixed list of questions used in a survey."
+            },
+            {
+              "term": "Sample",
+              "definition": "The group of people actually surveyed, chosen to represent a larger group."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is oral evidence reliable?",
+              "a": "It is valuable but may be coloured by memory and viewpoint; it is checked against other sources."
+            },
+            {
+              "q": "How can young children collect data?",
+              "a": "Simple tallies and picture charts: how many families have a bicycle, which festivals they celebrate."
+            },
+            {
+              "q": "Is enquiry only for history?",
+              "a": "No. Geography, economics and political life all use enquiry, through fieldwork, data and interviews."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ethics",
+      "title": "Ethics of enquiry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When children survey or interview people, they learn **ethics** too: ask permission, explain the purpose, respect privacy, do not embarrass anyone, and report answers honestly. Questions about caste, income or religion need special care; often they are better left out of children's surveys or asked in general terms. These habits are part of social science's normative role."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Seek consent before interviewing."
+            },
+            {
+              "text": "Record answers accurately; do not change them to fit expectations."
+            },
+            {
+              "text": "Thank respondents and share findings with them where possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How is social science enquiry different from science experiments?",
+              "a": "Social scientists rarely control variables; they rely on sources, surveys, observation and comparison, and must account for people's viewpoints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best way to teach a local topic: enquiry with surveys and interviews; trap 'read the chapter'."
+            },
+            {
+              "angle": "Order the steps of enquiry."
+            },
+            {
+              "angle": "Empirical evidence is observable and checkable; trap 'teacher's opinion'."
+            },
+            {
+              "angle": "Oral history as evidence for local history."
+            },
+            {
+              "angle": "Conclusions are tentative and open to new evidence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-experimentation-practical-work",
+  "title": "Experimentation and practical work in EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "ee378f0d-0de7-4ded-84aa-2bc184adf1a4",
+    "microtopic_name": "Experimentation/Practical Work"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "Simple experiments let primary children predict, test, observe and explain: soaking seeds, testing what floats, dissolving sugar; the aim is process skills and curiosity, not memorised results or teacher demonstrations alone.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "purpose",
+      "prompt": "What is the purpose of experiments in EVS?",
+      "answer": "To let children find out by testing ideas, building process skills and curiosity.",
+      "section_key": "purpose"
+    },
+    {
+      "key": "steps",
+      "prompt": "Name the steps of a simple experiment.",
+      "answer": "Question, prediction, testing, observation, recording, explanation.",
+      "section_key": "steps"
+    },
+    {
+      "key": "fair",
+      "prompt": "What is a fair test?",
+      "answer": "Changing only one factor while keeping others the same, so its effect can be seen.",
+      "section_key": "steps"
+    },
+    {
+      "key": "example",
+      "prompt": "Give an EVS experiment on germination.",
+      "answer": "Keep seeds in wet and dry cotton and observe for several days.",
+      "section_key": "examples"
+    },
+    {
+      "key": "predict",
+      "prompt": "Why ask children to predict first?",
+      "answer": "It brings out their ideas and makes the result meaningful, especially if it surprises them.",
+      "section_key": "steps"
+    },
+    {
+      "key": "demo",
+      "prompt": "Why is a teacher demonstration alone not enough?",
+      "answer": "Children learn more by doing the experiment themselves and handling materials.",
+      "section_key": "classroom"
+    },
+    {
+      "key": "unexpected",
+      "prompt": "What should a teacher do with an unexpected result?",
+      "answer": "Discuss it, check the procedure and treat it as an opportunity for inquiry.",
+      "section_key": "classroom"
+    }
+  ],
+  "sections": [
+    {
+      "key": "purpose",
+      "title": "Why experiment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At the primary stage, experimentation is not about laboratory equipment. It is about **asking a question and finding out by trying**. NCF 2005 and the NCERT EVS syllabus want children to develop **process skills**: observing, predicting, testing, measuring, recording, inferring and explaining."
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Steps of a simple experiment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Example: does salt dissolve faster in hot or cold water?"
+          ],
+          "rows": [
+            [
+              "Question",
+              "Which water dissolves salt faster?"
+            ],
+            [
+              "Predict",
+              "Children guess and give reasons"
+            ],
+            [
+              "Plan a fair test",
+              "Same amount of salt and water; only temperature differs"
+            ],
+            [
+              "Do and observe",
+              "Stir both; time how long salt takes to disappear"
+            ],
+            [
+              "Record",
+              "Note times in a table"
+            ],
+            [
+              "Explain",
+              "Compare with predictions; discuss why"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fair test",
+              "definition": "Only one factor is changed; all else kept the same."
+            },
+            {
+              "term": "Prediction",
+              "definition": "A guess, with a reason, about what will happen."
+            },
+            {
+              "term": "Observation",
+              "definition": "Careful noticing through the senses, recorded."
+            },
+            {
+              "term": "Inference",
+              "definition": "A conclusion drawn from observations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Simple EVS experiments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Experiment",
+            "Concept"
+          ],
+          "rows": [
+            [
+              "Seeds in wet and dry cotton",
+              "Germination needs water"
+            ],
+            [
+              "Objects in a tub of water",
+              "Floating and sinking"
+            ],
+            [
+              "Sugar, salt, sand in water",
+              "Soluble and insoluble"
+            ],
+            [
+              "Plant kept in dark and light",
+              "Plants need light"
+            ],
+            [
+              "Ice left in sun and shade",
+              "Melting and heat"
+            ],
+            [
+              "Wet cloth in sun and shade",
+              "Evaporation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Children should **handle materials themselves** in small groups; a teacher demonstration watched by forty children is a weak substitute. Predictions are recorded first, so the result can be compared with them. If a result does not match expectations, the class discusses why rather than the teacher declaring the 'right' answer."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Demonstration",
+            "definition": "Teacher performs the experiment while children watch."
+          },
+          "b": {
+            "term": "Hands-on experiment",
+            "definition": "Children perform the experiment themselves in groups."
+          },
+          "difference": "In a demonstration children observe; in hands-on work they act and observe.",
+          "test": "Who is handling the materials?",
+          "common_error": "Assuming watching a demonstration gives the same learning as doing."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a floating–sinking activity, a Class 4 child is surprised that a large wooden block floats but a small iron nail sinks. What should the teacher do?",
+          "steps": [
+            "Welcome the surprise: it challenges the idea that heavy things sink.",
+            "Ask children to test more objects of different sizes and materials.",
+            "Discuss: is it size or material that matters? Children record and conclude."
+          ],
+          "answer": "Use the surprise for further testing and discussion."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are experiments possible without a lab?",
+              "a": "Yes. Most EVS experiments need water, containers, seeds, cloth, salt and sugar."
+            },
+            {
+              "q": "Should children write formal reports?",
+              "a": "At primary level, drawings, simple tables and oral explanations are enough."
+            },
+            {
+              "q": "What if an experiment 'fails'?",
+              "a": "Discuss what might have gone wrong; this teaches more about testing than a perfect demonstration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skills",
+      "title": "Process skills built",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "Shown when the child"
+          ],
+          "rows": [
+            [
+              "Observing",
+              "Notices changes in seeds day by day"
+            ],
+            [
+              "Predicting",
+              "Says what will happen and why"
+            ],
+            [
+              "Measuring",
+              "Uses a scale, a cup or a timer"
+            ],
+            [
+              "Recording",
+              "Draws or tabulates observations"
+            ],
+            [
+              "Inferring",
+              "Draws a conclusion from results"
+            ],
+            [
+              "Communicating",
+              "Explains findings to the class"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How many factors should change in a primary experiment?",
+              "a": "One. Changing water and light together would not show which mattered; that is why a fair test keeps all else the same."
+            },
+            {
+              "q": "Is a prediction wrong if the result differs?",
+              "a": "No. A prediction is a reasoned guess; comparing it with results is the learning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Purpose of experiments: process skills and finding out; trap 'verify textbook statements'."
+            },
+            {
+              "angle": "Fair test: change one factor only."
+            },
+            {
+              "angle": "Unexpected result: discuss and test again; trap 'tell the correct answer'."
+            },
+            {
+              "angle": "Children should do experiments themselves; trap 'teacher demonstration'."
+            },
+            {
+              "angle": "Predict before testing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

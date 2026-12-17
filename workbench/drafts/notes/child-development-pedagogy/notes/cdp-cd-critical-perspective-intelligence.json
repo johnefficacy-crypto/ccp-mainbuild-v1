@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-critical-perspective-intelligence",
+  "title": "A critical perspective on the construct of intelligence",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "e36ba313-43f2-4b46-9d71-f8345803f877",
+    "microtopic_name": "Critical perspective of the construct of Intelligence"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "A. Binet and T. Simon, intelligence scale (1905)",
+    "H. Gardner, Frames of Mind (1983); R. J. Sternberg, Beyond IQ (1985)"
+  ],
+  "one_line": "IQ tests measure a narrow, culture-bound slice of ability; a single score cannot capture multiple, developing, context-dependent intelligences, and using it to label or track children harms learning.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "binet",
+      "prompt": "Who made the first practical intelligence test, and when?",
+      "answer": "Alfred Binet and Théodore Simon, 1905, in France, to identify children needing extra help.",
+      "section_key": "history"
+    },
+    {
+      "key": "iq",
+      "prompt": "How is ratio IQ calculated?",
+      "answer": "IQ = mental age divided by chronological age, multiplied by 100 (William Stern's formula).",
+      "section_key": "history"
+    },
+    {
+      "key": "g-factor",
+      "prompt": "What did Spearman propose?",
+      "answer": "A general factor 'g' plus specific factors 's' (two-factor theory, 1904).",
+      "section_key": "history"
+    },
+    {
+      "key": "bias",
+      "prompt": "What is cultural bias in an IQ test?",
+      "answer": "Items depend on language, experiences or knowledge familiar to one group, so others score low for reasons unrelated to ability.",
+      "section_key": "critique"
+    },
+    {
+      "key": "flynn",
+      "prompt": "What is the Flynn effect?",
+      "answer": "The rise in average IQ scores across generations, showing environment shapes measured intelligence.",
+      "section_key": "critique"
+    },
+    {
+      "key": "labelling",
+      "prompt": "Why does NCF 2005 warn against labelling?",
+      "answer": "Labels such as 'slow' or 'dull' lower expectations and become self-fulfilling.",
+      "section_key": "school"
+    },
+    {
+      "key": "pygmalion",
+      "prompt": "Which study showed teacher expectations raise performance?",
+      "answer": "Rosenthal and Jacobson, Pygmalion in the Classroom (1968).",
+      "section_key": "school"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "How the construct arose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Who and when"
+          ],
+          "rows": [
+            [
+              "First intelligence scale",
+              "Binet and Simon, France, 1905"
+            ],
+            [
+              "Ratio IQ = MA / CA × 100",
+              "William Stern (1912), used in Terman's Stanford–Binet (1916)"
+            ],
+            [
+              "Two-factor theory (g and s)",
+              "Charles Spearman, 1904"
+            ],
+            [
+              "Primary mental abilities",
+              "L. L. Thurstone, 1938"
+            ],
+            [
+              "Fluid and crystallised intelligence",
+              "R. B. Cattell, 1960s"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Binet built his test to **find children who needed help**, not to rank them for life. Later uses in mass testing, tracking and immigration policy turned a diagnostic tool into a label."
+        }
+      ]
+    },
+    {
+      "key": "critique",
+      "title": "Critique of IQ",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Narrow",
+              "text": "Tests sample verbal, numerical and spatial reasoning; they miss creativity, practical sense, social and bodily skills."
+            },
+            {
+              "label": "Single number",
+              "text": "One score suggests intelligence is unitary and fixed."
+            },
+            {
+              "label": "Culture-bound",
+              "text": "Items assume particular language, schooling and experiences; children from other backgrounds are disadvantaged."
+            },
+            {
+              "label": "Changeable",
+              "text": "Scores rise with schooling and across generations (Flynn effect), so they are not a fixed inborn quantity."
+            },
+            {
+              "label": "Static",
+              "text": "Measures what a child does alone now, not potential with help (Vygotsky's ZPD; dynamic assessment)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ratio IQ",
+            "definition": "Mental age divided by chronological age, times 100."
+          },
+          "b": {
+            "term": "Deviation IQ",
+            "definition": "Score from a person's position relative to an age-group norm, mean 100."
+          },
+          "difference": "Ratio uses mental age; deviation uses the normal distribution.",
+          "test": "Is mental age in the formula? Then ratio IQ.",
+          "common_error": "Thinking modern tests still use mental age / chronological age."
+        }
+      ]
+    },
+    {
+      "key": "alternatives",
+      "title": "Alternative views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "View of intelligence"
+          ],
+          "rows": [
+            [
+              "Gardner, multiple intelligences",
+              "Eight relatively independent intelligences"
+            ],
+            [
+              "Sternberg, triarchic theory",
+              "Analytical, creative and practical"
+            ],
+            [
+              "Vygotsky",
+              "Develops in social interaction; measured best with help"
+            ],
+            [
+              "Indian notions",
+              "Include social competence and self-reflection, not only speed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "Implications for teaching",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Do not label, stream or segregate children by an IQ score."
+            },
+            {
+              "text": "Use varied tasks and assessments so different strengths can show."
+            },
+            {
+              "text": "Expectations matter: Rosenthal and Jacobson's Pygmalion study (1968) found that pupils whom teachers expected to bloom gained more."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A school plans to place Class 3 children in 'bright' and 'weak' sections using a group IQ test. Which response fits CTET's perspective?",
+          "steps": [
+            "A single test score is narrow and culture-bound.",
+            "Tracking lowers expectations for the 'weak' section and reduces peer learning.",
+            "Mixed-ability classes with varied tasks and continuous assessment serve all learners."
+          ],
+          "answer": "Oppose IQ-based tracking; use mixed-ability groups and multiple measures."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are IQ tests useless?",
+              "a": "No. They predict some school outcomes and help identify children who need support, which was Binet's purpose. The criticism is of treating one score as fixed, complete and a basis for labelling."
+            },
+            {
+              "q": "What is dynamic assessment?",
+              "a": "Assessment that measures how much a child improves with hints or teaching, drawn from Vygotsky's ZPD; it shows potential, not only current performance."
+            },
+            {
+              "q": "Do IQ scores stay the same through life?",
+              "a": "They are fairly stable in adulthood but can shift in childhood with schooling, health and environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mental age",
+              "definition": "The age level at which a child performs on a test, used in ratio IQ."
+            },
+            {
+              "term": "Self-fulfilling prophecy",
+              "definition": "An expectation that causes the behaviour expected, as in the Pygmalion study."
+            },
+            {
+              "term": "Culture-fair test",
+              "definition": "A test that tries to reduce language and cultural content, such as Raven's Progressive Matrices; no test is fully culture-free."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "IQ formula: MA/CA × 100; numerical item with MA 12, CA 10 gives 120."
+            },
+            {
+              "angle": "Statement 'IQ tests are culturally neutral' is false."
+            },
+            {
+              "angle": "Binet's purpose was to identify children needing help; distractor 'to rank the gifted'."
+            },
+            {
+              "angle": "Scenario on labelling: right option avoids labels and uses varied tasks."
+            },
+            {
+              "angle": "Match theorist: Spearman g factor, Thurstone primary abilities, Sternberg triarchic."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

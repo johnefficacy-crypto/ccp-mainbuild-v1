@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-project-work",
+  "title": "Project work in social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "cf8cf34b-187a-4a89-a368-1060a612a35c",
+    "microtopic_name": "Projects Work"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "W. H. Kilpatrick, The Project Method, Teachers College Record (1918)"
+  ],
+  "one_line": "Project work, from Kilpatrick's project method (1918), engages children in a purposeful, real-life task through purposing, planning, executing and judging; in social science it builds enquiry, cooperation and links to the community.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "kilpatrick",
+      "prompt": "Who developed the project method, and when?",
+      "answer": "W. H. Kilpatrick, in 1918, building on John Dewey's ideas.",
+      "section_key": "method"
+    },
+    {
+      "key": "define",
+      "prompt": "How did Kilpatrick describe a project?",
+      "answer": "A wholehearted, purposeful activity proceeding in a social environment.",
+      "section_key": "method"
+    },
+    {
+      "key": "steps",
+      "prompt": "Name Kilpatrick's four steps of a project.",
+      "answer": "Purposing, planning, executing and judging.",
+      "section_key": "method"
+    },
+    {
+      "key": "types",
+      "prompt": "Name Kilpatrick's four types of project.",
+      "answer": "Producer (constructive), consumer (appreciation), problem, and drill (specific learning).",
+      "section_key": "method"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What is the teacher's role in project work?",
+      "answer": "Guide and facilitator who helps choose, plan and review, without doing the work.",
+      "section_key": "doing"
+    },
+    {
+      "key": "assess",
+      "prompt": "How should a project be assessed?",
+      "answer": "On process, enquiry, use of sources, cooperation and presentation, not only on appearance.",
+      "section_key": "doing"
+    },
+    {
+      "key": "example",
+      "prompt": "Give a social science project for Class 7.",
+      "answer": "Survey of local markets tracing goods from producer to consumer.",
+      "section_key": "doing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "method",
+      "title": "The project method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**W. H. Kilpatrick** described a project in **1918** as a **wholehearted, purposeful activity proceeding in a social environment**. It follows **Dewey**'s learning by doing. Children choose or accept a real purpose, plan, carry out and evaluate the work."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What children do"
+          ],
+          "rows": [
+            [
+              "Purposing",
+              "Choose a meaningful goal, often from a real problem"
+            ],
+            [
+              "Planning",
+              "Decide tasks, sources, roles and timeline"
+            ],
+            [
+              "Executing",
+              "Collect information, survey, interview, make products"
+            ],
+            [
+              "Judging",
+              "Review what was done and learnt; present"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type (Kilpatrick)",
+            "Aim",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Producer (constructive)",
+              "Make something",
+              "A model of a Harappan city"
+            ],
+            [
+              "Consumer (appreciation)",
+              "Enjoy or appreciate an experience",
+              "Study of folk songs of the region"
+            ],
+            [
+              "Problem",
+              "Solve an intellectual problem",
+              "Why is our river polluted?"
+            ],
+            [
+              "Drill (specific learning)",
+              "Gain a specific skill",
+              "Map-reading project"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "doing",
+      "title": "Doing projects well",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Real purpose",
+              "text": "Linked to children's lives or local issues."
+            },
+            {
+              "label": "Children's ownership",
+              "text": "They plan and do the work; parents or shops should not."
+            },
+            {
+              "label": "Group work with roles",
+              "text": "Everyone contributes; individual accountability."
+            },
+            {
+              "label": "Use of evidence",
+              "text": "Surveys, interviews, sources, maps."
+            },
+            {
+              "label": "Teacher as guide",
+              "text": "Helps with planning and reflection; does not do the work."
+            },
+            {
+              "label": "Process-based assessment",
+              "text": "Journals, observation, presentation and reflection."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Project",
+            "definition": "Extended, purposeful investigation planned and carried out by children."
+          },
+          "b": {
+            "term": "Assignment",
+            "definition": "A task set by the teacher, often short, with a fixed answer."
+          },
+          "difference": "Projects are child-planned and open; assignments are teacher-set and closed.",
+          "test": "Did the children shape the purpose and plan?",
+          "common_error": "Calling a bought chart pasted in a file a project."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Plan a Class 7 social science project on 'How a vegetable reaches our plate'.",
+          "steps": [
+            "Purposing: children wonder why tomato prices change.",
+            "Planning: groups split tasks: visit farmer, wholesale market, local seller.",
+            "Executing: interviews, price records, photographs, a flow chart.",
+            "Judging: groups present findings; class discusses who earns what share and why."
+          ],
+          "answer": "A problem project following Kilpatrick's four steps."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Purposeful activity",
+              "definition": "Activity children see as worth doing for a real goal."
+            },
+            {
+              "term": "Project journal",
+              "definition": "Diary of steps, findings and reflections."
+            },
+            {
+              "term": "Presentation",
+              "definition": "Sharing results through talk, chart, model or play."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do many school projects fail?",
+              "a": "They become decoration exercises done by parents or bought from shops, with no enquiry. Clear purpose, in-class work and process assessment prevent this."
+            },
+            {
+              "q": "How long should a project last?",
+              "a": "From a few days to several weeks, depending on scope and age."
+            },
+            {
+              "q": "Are projects suitable for all children?",
+              "a": "Yes, with roles matched to abilities; they suit varied learners well."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Assessing a project",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Criterion",
+            "What the teacher looks for"
+          ],
+          "rows": [
+            [
+              "Purpose and planning",
+              "Clear question and realistic plan"
+            ],
+            [
+              "Use of evidence",
+              "Sources, data, interviews used and acknowledged"
+            ],
+            [
+              "Analysis",
+              "Patterns found; conclusions supported"
+            ],
+            [
+              "Cooperation",
+              "Every member contributed; roles fulfilled"
+            ],
+            [
+              "Presentation",
+              "Clear communication to an audience"
+            ],
+            [
+              "Reflection",
+              "What was learnt; what could be done better"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Neatness and decoration matter far less than **enquiry and understanding**. A plain chart of real survey data is a better project than a glossy bought model."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should projects be done at home?",
+              "a": "Mostly in school, where the teacher can guide and see who does the work; home tasks may include interviewing family members."
+            },
+            {
+              "q": "Can a whole class do one project?",
+              "a": "Yes; groups take different parts of one larger question and combine findings at the end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Project method: Kilpatrick, 1918."
+            },
+            {
+              "angle": "Steps: purposing, planning, executing, judging."
+            },
+            {
+              "angle": "Assessment focuses on process and learning; trap 'neatness and decoration'."
+            },
+            {
+              "angle": "Teacher as guide; trap 'teacher designs everything'."
+            },
+            {
+              "angle": "Identify project type: a model is a producer (constructive) project."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

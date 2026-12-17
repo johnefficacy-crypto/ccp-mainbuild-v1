@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-child-centred-progressive-education",
+  "title": "Child-centred and progressive education",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "833ed0b9-cdf5-4db8-8dca-130fde47a678",
+    "microtopic_name": "Concepts of child-centered and progressive education"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Section 29(2)",
+    "John Dewey, Democracy and Education (1916)"
+  ],
+  "one_line": "Child-centred education puts the learner's needs, interests and experience at the centre; progressive education (Dewey) adds learning by doing, democracy and links between school and life.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "dewey",
+      "prompt": "Which book sets out Dewey's progressive education?",
+      "answer": "Democracy and Education (1916); his slogan is learning by doing.",
+      "section_key": "thinkers"
+    },
+    {
+      "key": "rousseau",
+      "prompt": "Which work started child-centred thinking?",
+      "answer": "Rousseau's Emile (1762): education should follow the child's nature.",
+      "section_key": "thinkers"
+    },
+    {
+      "key": "froebel",
+      "prompt": "Who founded the kindergarten?",
+      "answer": "Friedrich Froebel, in 1837, with play-based 'gifts' and occupations.",
+      "section_key": "thinkers"
+    },
+    {
+      "key": "rte29",
+      "prompt": "Which RTE section requires child-friendly, child-centred learning?",
+      "answer": "Section 29(2)(e): learning through activities, discovery and exploration in a child-friendly, child-centred manner.",
+      "section_key": "law"
+    },
+    {
+      "key": "fear",
+      "prompt": "What does Section 29(2)(g) of the RTE Act require?",
+      "answer": "Making the child free of fear, trauma and anxiety and helping the child express views freely.",
+      "section_key": "law"
+    },
+    {
+      "key": "teacher-role",
+      "prompt": "What is the teacher's role in child-centred education?",
+      "answer": "Facilitator who plans experiences, observes and guides, rather than the sole source of knowledge.",
+      "section_key": "features"
+    },
+    {
+      "key": "ncf-principle",
+      "prompt": "Which NCF 2005 principle links to progressive education?",
+      "answer": "Connecting knowledge to life outside the school.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Child-centred education** treats the child as an active learner whose interests, pace, experiences and language shape teaching. **Progressive education** is the movement, led by **John Dewey**, that applied this to schools: learning by doing, problem solving, cooperation and school as a miniature democratic society."
+        }
+      ]
+    },
+    {
+      "key": "thinkers",
+      "title": "Thinkers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Thinker",
+            "Key idea",
+            "Landmark"
+          ],
+          "rows": [
+            [
+              "J.-J. Rousseau",
+              "Natural education; follow the child's nature",
+              "Emile (1762)"
+            ],
+            [
+              "J. H. Pestalozzi",
+              "Head, heart and hand; learning through objects",
+              "Yverdon institute"
+            ],
+            [
+              "F. Froebel",
+              "Play as education; teacher as gardener",
+              "Kindergarten (1837)"
+            ],
+            [
+              "John Dewey",
+              "Learning by doing; school and society linked",
+              "Democracy and Education (1916)"
+            ],
+            [
+              "Maria Montessori",
+              "Prepared environment, self-correcting materials",
+              "Casa dei Bambini, Rome (1907)"
+            ],
+            [
+              "M. K. Gandhi",
+              "Nai Talim: education through productive craft",
+              "Wardha scheme (1937)"
+            ],
+            [
+              "R. Tagore",
+              "Freedom, nature and the arts",
+              "Santiniketan school (1901)"
+            ],
+            [
+              "Gijubhai Badheka",
+              "Child-centred pre-primary teaching in India",
+              "Divaswapna; Bal Mandir, Bhavnagar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Teacher-centred vs child-centred",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Teacher-centred",
+            "Child-centred"
+          ],
+          "rows": [
+            [
+              "Learner",
+              "Passive receiver",
+              "Active constructor of knowledge"
+            ],
+            [
+              "Teacher",
+              "Transmitter, authority",
+              "Facilitator, co-learner"
+            ],
+            [
+              "Method",
+              "Lecture, rote, drill",
+              "Activity, discussion, project, play"
+            ],
+            [
+              "Pace",
+              "Uniform",
+              "Individual"
+            ],
+            [
+              "Assessment",
+              "End-of-term tests of recall",
+              "Continuous, varied, for learning"
+            ],
+            [
+              "Errors",
+              "Punished",
+              "Used as windows into thinking"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Child-centred",
+            "definition": "Teaching planned around learners' needs, interests, pace and experience."
+          },
+          "b": {
+            "term": "Child-led",
+            "definition": "Children alone decide what and how to learn, with no teacher planning."
+          },
+          "difference": "Child-centred still needs a planning, guiding teacher.",
+          "test": "Is the teacher designing and guiding the activity? Then it is child-centred.",
+          "common_error": "Assuming child-centred means letting children do whatever they like."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Policy and law",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RTE Act 2009, s.29(2)",
+              "text": "Curriculum and evaluation must provide learning through activities, discovery and exploration in a child-friendly, child-centred manner (e), free the child of fear, trauma and anxiety (g), and use comprehensive and continuous evaluation (h)."
+            },
+            {
+              "label": "NCF 2005",
+              "text": "Guiding principles include connecting knowledge to life outside school and moving learning away from rote methods."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Experiential, play-, discovery- and inquiry-based learning; less content load, more conceptual understanding."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher wants Class 5 to learn about measurement. Which plan is most child-centred?",
+          "steps": [
+            "Option A: define units and have children copy a conversion table.",
+            "Option B: children measure their desks, the classroom and each other with hand-spans, then with a metre scale, and discuss why answers differ.",
+            "Option B uses experience, activity, discussion and leads to the need for standard units."
+          ],
+          "answer": "Option B: experience and discussion before formal units."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does child-centred mean no textbook or syllabus?",
+              "a": "No. The syllabus and textbook remain, but the teacher starts from children's experiences, uses activities and discussion, and treats the textbook as one resource among many."
+            },
+            {
+              "q": "What is 'learning without burden'?",
+              "a": "The title of the 1993 Yash Pal Committee report on curricular load, which argued that heavy, rote-based content made school joyless; NCF 2005 builds on it."
+            },
+            {
+              "q": "How is play educational?",
+              "a": "For Froebel and Montessori, play is the child's work: through it children explore materials, rules, language and social roles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Learning by doing",
+              "definition": "Dewey's principle that understanding grows from purposeful activity and reflection on it."
+            },
+            {
+              "term": "Prepared environment",
+              "definition": "Montessori's ordered classroom with self-correcting materials children choose freely."
+            },
+            {
+              "term": "Nai Talim",
+              "definition": "Gandhi's basic education built around a productive craft, in the mother tongue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Most child-centred option: activity, exploration, discussion; distractors lecture, rote, copying."
+            },
+            {
+              "angle": "Match thinker to idea: Dewey learning by doing, Froebel kindergarten, Montessori prepared environment."
+            },
+            {
+              "angle": "RTE s.29(2): free of fear, trauma and anxiety; distractor 'strict discipline'."
+            },
+            {
+              "angle": "Teacher's role: facilitator; distractor 'sole source of knowledge'."
+            },
+            {
+              "angle": "Assertion–reason style: child-centred does not mean no teacher planning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

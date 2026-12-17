@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-socialisation-processes",
+  "title": "Socialisation: the social world and children",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "decaeb25-da35-4378-87c1-81f23ad04e2f",
+    "microtopic_name": "Socialization processes: Social world & children"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "A. Bandura, Social Learning Theory (1977)",
+    "U. Bronfenbrenner, The Ecology of Human Development (1979)"
+  ],
+  "one_line": "Socialisation is the lifelong process by which children learn the norms, values and roles of their group, first through family (primary) and then school, peers and media (secondary).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "defn",
+      "prompt": "Define socialisation.",
+      "answer": "The process through which a child learns the norms, values, language and roles of society and becomes a functioning member of it.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "primary",
+      "prompt": "Which agent provides primary socialisation?",
+      "answer": "The family, in early childhood.",
+      "section_key": "agents"
+    },
+    {
+      "key": "secondary",
+      "prompt": "Name agents of secondary socialisation.",
+      "answer": "School, teachers, peer group, media, religious and community institutions, workplace.",
+      "section_key": "agents"
+    },
+    {
+      "key": "bandura",
+      "prompt": "What are the four processes in Bandura's observational learning?",
+      "answer": "Attention, retention, reproduction and motivation.",
+      "section_key": "bandura"
+    },
+    {
+      "key": "bobo",
+      "prompt": "Which experiment showed children imitate aggression they observe?",
+      "answer": "Bandura's Bobo doll experiment (1961).",
+      "section_key": "bandura"
+    },
+    {
+      "key": "micro",
+      "prompt": "In Bronfenbrenner's model, which system contains family and school?",
+      "answer": "The microsystem: settings the child takes part in directly.",
+      "section_key": "ecology"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What role does the teacher play in socialisation?",
+      "answer": "Model of behaviour and values; organiser of cooperative, inclusive peer interaction in class.",
+      "section_key": "school"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What socialisation is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Socialisation** is the lifelong process of learning a group's language, norms, values, roles and skills. It turns a biological infant into a social person. It is two-way: children are not passive; they interpret, resist and reshape what they receive."
+        }
+      ]
+    },
+    {
+      "key": "agents",
+      "title": "Agents of socialisation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Agent",
+            "What it teaches"
+          ],
+          "rows": [
+            [
+              "Primary",
+              "Family",
+              "Language, basic values, trust, gender roles, habits"
+            ],
+            [
+              "Secondary",
+              "School and teachers",
+              "Rules, discipline, cooperation, achievement, citizenship"
+            ],
+            [
+              "Secondary",
+              "Peer group",
+              "Equality, negotiation, belonging, sub-culture"
+            ],
+            [
+              "Secondary",
+              "Media",
+              "Images of roles, consumer values, information"
+            ],
+            [
+              "Secondary",
+              "Community, religion",
+              "Rituals, shared beliefs, identity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bandura",
+      "title": "Social learning theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Albert Bandura** showed that children learn by **observing models**. In the **Bobo doll experiment (1961)** children who watched an adult hit a doll copied the aggression. Learning through others' consequences is **vicarious reinforcement**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Process",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Attention",
+              "The child notices the model's behaviour"
+            ],
+            [
+              "Retention",
+              "The child remembers it"
+            ],
+            [
+              "Reproduction",
+              "The child is able to perform it"
+            ],
+            [
+              "Motivation",
+              "The child has a reason to perform it (reinforcement)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ecology",
+      "title": "Bronfenbrenner's ecological systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Microsystem",
+              "Family, school, peers: direct contact"
+            ],
+            [
+              "Mesosystem",
+              "Links among microsystems, such as parent–teacher contact"
+            ],
+            [
+              "Exosystem",
+              "Settings that affect the child indirectly, such as a parent's workplace"
+            ],
+            [
+              "Macrosystem",
+              "Culture, values, laws, economy"
+            ],
+            [
+              "Chronosystem",
+              "Change over time, such as a family move or a pandemic"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Microsystem",
+            "definition": "Settings the child directly participates in: home, class, playground."
+          },
+          "b": {
+            "term": "Mesosystem",
+            "definition": "Interconnections between the child's microsystems."
+          },
+          "difference": "Micro is a setting; meso is a link between settings.",
+          "test": "Is it a place the child is in, or a relation between two places?",
+          "common_error": "Calling parent–teacher meetings a microsystem."
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "School as a socialising agent",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "NCF 2005 wants classrooms that respect children's home cultures and languages, not ones that ask them to leave identity at the door."
+            },
+            {
+              "text": "Group work, games and shared responsibility teach cooperation and democratic values."
+            },
+            {
+              "text": "Teachers model behaviour: a teacher who listens and is fair teaches more than a lecture on fairness."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 child repeatedly uses abusive words picked up from older boys in his lane. What should the teacher do first?",
+          "steps": [
+            "Recognise this as learning by observation from a secondary agent (peers).",
+            "Avoid public shaming, which teaches humiliation, not better behaviour.",
+            "Talk with the child, model respectful language, and reinforce appropriate alternatives."
+          ],
+          "answer": "Model and reinforce appropriate language and talk with the child, rather than punish."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the school only a secondary agent?",
+              "a": "For most children yes, after the family. For children in residential schools or from disrupted families, the school can take on a large part of primary socialisation too."
+            },
+            {
+              "q": "How is socialisation different from education?",
+              "a": "Education is planned and intentional; socialisation includes all the informal, often unconscious learning of norms from family, peers and media. Schools do both."
+            },
+            {
+              "q": "What does 'resocialisation' mean?",
+              "a": "Learning new norms and roles that replace earlier ones, for example when a child migrates to a city school with different expectations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Norms",
+              "definition": "Shared rules about how members of a group should behave."
+            },
+            {
+              "term": "Role",
+              "definition": "Expected behaviour attached to a position, such as pupil, monitor, elder sibling."
+            },
+            {
+              "term": "Vicarious reinforcement",
+              "definition": "Learning from seeing another person rewarded or punished."
+            },
+            {
+              "term": "Peer group",
+              "definition": "Children of similar age and status; a strong source of equality-based norms in later childhood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Primary agent of socialisation is the family; distractor school."
+            },
+            {
+              "angle": "Bandura's processes in order: attention, retention, reproduction, motivation."
+            },
+            {
+              "angle": "Bronfenbrenner: identify the system from an example; parent's workplace is exosystem."
+            },
+            {
+              "angle": "Scenario of a child imitating aggression: right option models and reinforces alternatives; trap is punishment."
+            },
+            {
+              "angle": "Statement 'children are passive recipients of socialisation' is false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

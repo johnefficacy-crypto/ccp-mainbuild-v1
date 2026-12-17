@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-principles-of-development",
+  "title": "Principles of child development",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "0b3eb811-46fb-4bb2-9b9a-67126e3bef2b",
+    "microtopic_name": "Principles of the development of children"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "E. B. Hurlock, Child Development",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Child Development and Education (D.El.Ed. material)"
+  ],
+  "one_line": "Development is continuous, sequential and predictable, proceeds head-to-toe and centre-outward, moves general to specific, varies in rate between children, and results from heredity and environment together.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "cephalo",
+      "prompt": "What does the cephalocaudal principle state?",
+      "answer": "Development proceeds from head to toe: a baby controls the head before the trunk, and the trunk before the legs.",
+      "section_key": "direction"
+    },
+    {
+      "key": "proximo",
+      "prompt": "What does the proximodistal principle state?",
+      "answer": "Development proceeds from the centre of the body outward: shoulder and arm control come before finger control.",
+      "section_key": "direction"
+    },
+    {
+      "key": "gen-spec",
+      "prompt": "What is the general-to-specific principle?",
+      "answer": "Mass, whole-body responses come first; specific, differentiated responses follow, such as grasping with the whole hand before the pincer grip.",
+      "section_key": "direction"
+    },
+    {
+      "key": "sequence",
+      "prompt": "Is the sequence of development the same for all children?",
+      "answer": "Yes, the sequence is broadly uniform and predictable; the rate differs between individuals.",
+      "section_key": "sequence"
+    },
+    {
+      "key": "continuity",
+      "prompt": "What is meant by continuity of development?",
+      "answer": "Development is a continuous process from conception; no sudden jumps, though some phases are faster.",
+      "section_key": "sequence"
+    },
+    {
+      "key": "interaction",
+      "prompt": "What causes development, according to the principles?",
+      "answer": "The interaction of heredity (maturation) and environment (learning, nutrition, culture); neither acts alone.",
+      "section_key": "other"
+    },
+    {
+      "key": "integration",
+      "prompt": "What is the principle of integration?",
+      "answer": "Development moves from whole to parts and then integrates parts into coordinated wholes.",
+      "section_key": "other"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why principles matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Principles of development are regularities seen in all children. They let a teacher **predict** what comes next, **plan** age-appropriate activities, and recognise when a child's pace is different rather than deficient. CTET asks them directly and through classroom situations."
+        }
+      ]
+    },
+    {
+      "key": "direction",
+      "title": "Directional principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Cephalocaudal",
+              "Head to toe",
+              "Head control at 3–4 months, sitting, then standing and walking"
+            ],
+            [
+              "Proximodistal",
+              "Centre outward",
+              "Whole-arm scribbles before finger-controlled writing"
+            ],
+            [
+              "General to specific",
+              "Mass action to specific action",
+              "Whole-body excitement before a smile; palm grasp before pincer grasp"
+            ],
+            [
+              "Integration",
+              "Whole, then parts, then coordinated whole",
+              "Separate hand and eye movements combine into catching a ball"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sequence",
+      "title": "Sequence, rate and continuity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Continuous",
+              "text": "Development does not stop and start; it goes on from conception through life."
+            },
+            {
+              "label": "Sequential and predictable",
+              "text": "Stages follow a fixed order: babbling before words, crawling before walking."
+            },
+            {
+              "label": "Individual rate",
+              "text": "Children reach milestones at different ages; comparing two children's pace is not a measure of ability."
+            },
+            {
+              "label": "Not uniform in speed",
+              "text": "Rapid in infancy and adolescence, slower in middle childhood; domains develop at different rates."
+            },
+            {
+              "label": "Spiral, not linear",
+              "text": "Earlier skills are revisited at higher levels; a child may seem to regress before moving on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Interaction and interrelation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Heredity and environment",
+              "text": "Development is a product of both; heredity sets potential, environment determines how much is realised."
+            },
+            {
+              "label": "Interrelated domains",
+              "text": "Physical, cognitive, social and emotional development influence each other."
+            },
+            {
+              "label": "Cumulative",
+              "text": "Early experiences build the base for later ones; early deprivation has lasting effects."
+            },
+            {
+              "label": "Can be predicted, broadly",
+              "text": "Knowing the general pattern allows norms, but norms are averages, not targets."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Two Class 2 children of the same age differ: Ravi reads fluently, Meena is still decoding words. Which principle should guide the teacher?",
+          "steps": [
+            "Both follow the same sequence of reading development.",
+            "They differ in rate, which is normal individual variation.",
+            "The teacher should give Meena more time and support, not label her slow."
+          ],
+          "answer": "The principle of individual differences in rate with a uniform sequence."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cephalocaudal",
+            "definition": "Development from head downward to the feet."
+          },
+          "b": {
+            "term": "Proximodistal",
+            "definition": "Development from the body's centre outward to the extremities."
+          },
+          "difference": "One is vertical (head to toe); the other is centre to periphery.",
+          "test": "Head, trunk, legs is cephalocaudal; shoulder, arm, fingers is proximodistal.",
+          "common_error": "Calling arm-before-finger control cephalocaudal."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If the sequence is fixed, can it be speeded up?",
+              "a": "Training cannot skip a stage or change its order. A rich environment helps a child reach each stage at the best pace the child's maturation allows."
+            },
+            {
+              "q": "Are developmental norms targets?",
+              "a": "No. Norms are averages from large groups. A child a little ahead or behind a norm is usually within the normal range; persistent large gaps call for observation and support, not alarm or labels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Developmental milestone",
+              "definition": "A skill most children achieve within an age band, such as first words around 12 months."
+            },
+            {
+              "term": "Critical period",
+              "definition": "A window when a particular experience has its strongest effect on development."
+            },
+            {
+              "term": "Developmental delay",
+              "definition": "Persistent lag well beyond the normal range in one or more domains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Name the principle from an example: arm before finger is proximodistal; distractor cephalocaudal."
+            },
+            {
+              "angle": "Sequence uniform, rate varies: distractor says rate is the same for all."
+            },
+            {
+              "angle": "Statement 'development is discontinuous and stops at puberty' is false."
+            },
+            {
+              "angle": "Scenario of a slow-paced child: right option is patience and individual support; trap is comparison with peers."
+            },
+            {
+              "angle": "Development results from interaction of heredity and environment; distractor gives heredity alone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

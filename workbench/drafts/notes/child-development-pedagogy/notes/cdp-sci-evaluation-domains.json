@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-evaluation-domains",
+  "title": "Evaluation in science: cognitive, psychomotor and affective",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "ba2098ce-d2ce-4526-b37f-c9fc216537a1",
+    "microtopic_name": "Evaluation - cognitive/psycho-motor/affective"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "B. S. Bloom et al. (1956); L. W. Anderson and D. R. Krathwohl (2001)",
+    "R. H. Dave, psychomotor levels (1970); D. R. Krathwohl et al., affective domain (1964)"
+  ],
+  "one_line": "Science evaluation covers three domains: cognitive (knowledge to creation, Bloom), psychomotor (handling apparatus and skills, Dave or Simpson) and affective (attitudes and values, Krathwohl), using tests, practicals, observation and scales.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "cognitive",
+      "prompt": "List the revised Bloom levels for the cognitive domain.",
+      "answer": "Remember, understand, apply, analyse, evaluate, create.",
+      "section_key": "domains"
+    },
+    {
+      "key": "dave",
+      "prompt": "List Dave's psychomotor levels.",
+      "answer": "Imitation, manipulation, precision, articulation, naturalisation.",
+      "section_key": "domains"
+    },
+    {
+      "key": "affective",
+      "prompt": "List Krathwohl's affective levels.",
+      "answer": "Receiving, responding, valuing, organisation, characterisation by a value.",
+      "section_key": "domains"
+    },
+    {
+      "key": "practical",
+      "prompt": "How are psychomotor skills assessed?",
+      "answer": "Through practical tests and observation with checklists or rating scales while children handle apparatus.",
+      "section_key": "tools"
+    },
+    {
+      "key": "attitude",
+      "prompt": "How can scientific attitude be assessed?",
+      "answer": "Observation, anecdotal records, attitude scales (such as Likert scales) and self-reports.",
+      "section_key": "tools"
+    },
+    {
+      "key": "simpson",
+      "prompt": "Name the first and last levels of Simpson's psychomotor taxonomy.",
+      "answer": "Perception first; origination last.",
+      "section_key": "domains"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What does NCF 2005 want from science assessment?",
+      "answer": "Testing understanding, process skills and application, not only recall.",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "domains",
+      "title": "Three domains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Taxonomy",
+            "Levels"
+          ],
+          "rows": [
+            [
+              "Cognitive (knowing)",
+              "Bloom (1956), revised by Anderson and Krathwohl (2001)",
+              "Remember, understand, apply, analyse, evaluate, create"
+            ],
+            [
+              "Psychomotor (doing)",
+              "R. H. Dave (1970)",
+              "Imitation, manipulation, precision, articulation, naturalisation"
+            ],
+            [
+              "Psychomotor (alternative)",
+              "E. J. Simpson (1972)",
+              "Perception, set, guided response, mechanism, complex overt response, adaptation, origination"
+            ],
+            [
+              "Affective (feeling)",
+              "Krathwohl, Bloom and Masia (1964)",
+              "Receiving, responding, valuing, organisation, characterisation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Examples in science",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Objective",
+            "Assessment"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Explains why ice floats",
+              "Written or oral question asking for explanation"
+            ],
+            [
+              "Psychomotor",
+              "Measures volume with a measuring cylinder accurately",
+              "Practical test with checklist"
+            ],
+            [
+              "Affective",
+              "Shows concern for safe disposal of chemicals",
+              "Observation during lab work"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Psychomotor domain",
+            "definition": "Physical skills such as handling apparatus, measuring and drawing."
+          },
+          "b": {
+            "term": "Affective domain",
+            "definition": "Attitudes, interests, values and appreciation."
+          },
+          "difference": "Psychomotor is about doing; affective about feeling and valuing.",
+          "test": "Is the objective about a manual skill or an attitude?",
+          "common_error": "Placing 'appreciates the role of scientists' in the psychomotor domain."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Achievement test",
+              "definition": "Written or oral items, preferably covering higher-order levels."
+            },
+            {
+              "term": "Practical test",
+              "definition": "Child performs an experiment; assessed with a checklist."
+            },
+            {
+              "term": "Rating scale",
+              "definition": "Judges quality of a skill or behaviour on a graded scale."
+            },
+            {
+              "term": "Attitude scale",
+              "definition": "Statements rated by agreement (Likert scale) to gauge attitudes."
+            },
+            {
+              "term": "Anecdotal record",
+              "definition": "Notes on observed behaviour, such as curiosity or honesty in recording."
+            },
+            {
+              "term": "Project and portfolio",
+              "definition": "Extended work showing process and growth."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NCF 2005's science position paper criticises assessment that checks only memory. Good science assessment asks children to **explain, predict, design and interpret**, and observes them **doing** science."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Design a three-domain assessment for 'separation of mixtures' in Class 6.",
+          "steps": [
+            "Cognitive: 'Suggest how to separate salt from sea water, and explain why each step works.'",
+            "Psychomotor: practical test of filtering muddy water, observed with a checklist (folding filter paper, pouring along a rod).",
+            "Affective: observe cooperation and safe handling during group work; note in anecdotal records."
+          ],
+          "answer": "Combine an explanation task, a practical with checklist, and observation of attitudes."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can attitudes be marked?",
+              "a": "They are usually described rather than marked, through observation over time and qualitative remarks."
+            },
+            {
+              "q": "Why include higher-order items?",
+              "a": "Recall alone does not show understanding; analysis and application items reveal it."
+            },
+            {
+              "q": "Is practical assessment needed if there is no lab?",
+              "a": "Yes; low-cost practical tasks can be assessed in any classroom."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles of science evaluation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Science evaluation should be **continuous**, **comprehensive** and **process-oriented**. A child's notebook of observations, the way she handles a measuring cylinder, the questions she asks and the explanation she gives for an unexpected result are all evidence of learning. Written tests should include items that ask children to **interpret data**, **design a fair test**, **predict** and **explain**, not only to define terms."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Cover all three domains over a term."
+            },
+            {
+              "text": "Use varied tools suited to each domain."
+            },
+            {
+              "text": "Give descriptive feedback on process and reasoning."
+            },
+            {
+              "text": "Use results to plan remedial and enrichment work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is a checklist in a practical test?",
+              "a": "A list of steps or skills, such as 'reads the meniscus at eye level', ticked when observed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Likert scale",
+              "definition": "Statements rated on agreement levels, such as strongly agree to strongly disagree, to gauge attitudes."
+            },
+            {
+              "term": "Naturalisation (Dave)",
+              "definition": "Highest psychomotor level: performing a skill automatically and expertly."
+            },
+            {
+              "term": "Imitation (Dave)",
+              "definition": "Lowest psychomotor level: copying a skill after watching a demonstration."
+            },
+            {
+              "term": "Characterisation (Krathwohl)",
+              "definition": "Highest affective level: a value consistently guides behaviour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify objective by domain: handling apparatus is psychomotor."
+            },
+            {
+              "angle": "Order Bloom's revised levels; top is create."
+            },
+            {
+              "angle": "Dave's levels: imitation to naturalisation."
+            },
+            {
+              "angle": "Tool for attitude: observation or Likert scale; trap 'MCQ test'."
+            },
+            {
+              "angle": "Affective levels: receiving to characterisation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

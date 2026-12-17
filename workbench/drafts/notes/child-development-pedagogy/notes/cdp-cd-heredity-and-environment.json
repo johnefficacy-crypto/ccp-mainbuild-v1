@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-heredity-and-environment",
+  "title": "Influence of heredity and environment on development",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "d620abfa-1284-462d-876a-80f0a534aa9b",
+    "microtopic_name": "Influence of Heredity & Environment"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Francis Galton, Hereditary Genius (1869)",
+    "J. B. Watson, Behaviorism (1925)",
+    "National Curriculum Framework 2005 (NCERT)"
+  ],
+  "one_line": "Development is the product of heredity and environment acting together: genes set the range of potential, and nutrition, family, school and culture decide how much of it is realised.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "heredity",
+      "prompt": "What is heredity?",
+      "answer": "Transmission of traits from parents to offspring through genes carried on chromosomes at conception.",
+      "section_key": "heredity"
+    },
+    {
+      "key": "chromosomes",
+      "prompt": "How many chromosomes does a human cell normally have?",
+      "answer": "46, in 23 pairs; one pair, the sex chromosomes, is XX in females and XY in males.",
+      "section_key": "heredity"
+    },
+    {
+      "key": "galton",
+      "prompt": "Who coined 'nature versus nurture' and argued for heredity?",
+      "answer": "Francis Galton, author of Hereditary Genius (1869).",
+      "section_key": "debate"
+    },
+    {
+      "key": "watson",
+      "prompt": "Which psychologist claimed he could make any infant into any specialist?",
+      "answer": "J. B. Watson, the behaviourist, stressing environment.",
+      "section_key": "debate"
+    },
+    {
+      "key": "twins",
+      "prompt": "Why are identical twins reared apart studied?",
+      "answer": "They share all their genes, so differences between them point to environment.",
+      "section_key": "evidence"
+    },
+    {
+      "key": "interact",
+      "prompt": "What is the accepted modern view?",
+      "answer": "Heredity and environment interact; their effects cannot be separated or simply added.",
+      "section_key": "interaction"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What can a teacher change?",
+      "answer": "The environment: stimulation, encouragement, nutrition through mid-day meals, and inclusive classroom climate.",
+      "section_key": "interaction"
+    }
+  ],
+  "sections": [
+    {
+      "key": "heredity",
+      "title": "Heredity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Heredity** is the transmission of characteristics from parents through **genes** on **chromosomes**. A human cell has **46 chromosomes in 23 pairs**; the 23rd pair decides sex (**XX** female, **XY** male). Heredity sets traits such as eye colour, blood group and body build, and the **potential** for height, intelligence and temperament."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Genotype",
+              "definition": "The genetic make-up a person inherits."
+            },
+            {
+              "term": "Phenotype",
+              "definition": "The observable traits that result from genotype interacting with environment."
+            },
+            {
+              "term": "Monozygotic twins",
+              "definition": "Identical twins from one fertilised egg; they share all their genes."
+            },
+            {
+              "term": "Dizygotic twins",
+              "definition": "Fraternal twins from two eggs; they share about half their genes, like ordinary siblings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "title": "Environment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Environment** is every external influence from conception onward: prenatal conditions, nutrition, family, neighbourhood, school, peers, media, language and culture. It decides how far inherited potential is realised."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Environmental factor",
+            "Effect on development"
+          ],
+          "rows": [
+            [
+              "Prenatal (mother's health, nutrition)",
+              "Birth weight, brain development"
+            ],
+            [
+              "Nutrition",
+              "Physical growth, attention, school performance"
+            ],
+            [
+              "Family and socio-economic status",
+              "Language exposure, stimulation, aspirations"
+            ],
+            [
+              "School and teacher",
+              "Cognitive skills, self-concept, motivation"
+            ],
+            [
+              "Culture and community",
+              "Values, roles, language, ways of thinking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "debate",
+      "title": "Nature versus nurture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "View",
+            "Who",
+            "Claim"
+          ],
+          "rows": [
+            [
+              "Nature (hereditarian)",
+              "Francis Galton",
+              "Ability runs in families; heredity decides"
+            ],
+            [
+              "Nurture (environmentalist)",
+              "J. B. Watson, John Locke (tabula rasa)",
+              "Experience shapes the child"
+            ],
+            [
+              "Interactionist",
+              "Modern consensus",
+              "Both interact; neither alone explains development"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "evidence",
+      "title": "Evidence from twin and adoption studies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Identical twins reared apart show strong similarity in some traits, pointing to heredity; differences between them show environment's role. Adopted children's abilities move towards those of the adoptive home, pointing to environment. Together these studies support **interaction**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Heredity",
+            "definition": "Traits and potential passed through genes at conception."
+          },
+          "b": {
+            "term": "Environment",
+            "definition": "All external influences, from prenatal conditions to school and culture."
+          },
+          "difference": "Heredity fixes the range; environment decides the point reached within it.",
+          "test": "Is the influence present at conception through genes? Then heredity.",
+          "common_error": "Thinking intelligence is fixed by heredity and schooling cannot change it."
+        }
+      ]
+    },
+    {
+      "key": "interaction",
+      "title": "Interaction and the teacher's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Heredity and environment are like length and breadth of a rectangle: the area needs both."
+            },
+            {
+              "text": "The teacher cannot change heredity but controls much of the school environment."
+            },
+            {
+              "text": "Low achievement should not be blamed on 'family background' or 'genes'; the right CTET option improves the learning environment."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher says, 'Children from that village cannot learn maths; it is in their blood.' Which response matches CTET's position?",
+          "steps": [
+            "The statement assumes heredity alone fixes ability.",
+            "Development is an interaction; environment strongly shapes mathematical learning.",
+            "The teacher should provide rich, contextual experiences and hold high expectations."
+          ],
+          "answer": "Reject the hereditarian claim; improve the learning environment for all children."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can environment raise intelligence?",
+              "a": "Yes. Adoption studies and rising scores across generations show measured intelligence responds to nutrition, schooling and stimulation, within the range heredity allows."
+            },
+            {
+              "q": "Is a trait 'genetic' if it runs in families?",
+              "a": "Not necessarily. Families share environments as well as genes; reading habits run in families partly because homes have books."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gene",
+              "definition": "A segment of DNA carrying instructions for a trait."
+            },
+            {
+              "term": "Tabula rasa",
+              "definition": "Locke's idea that the mind at birth is a blank slate written on by experience."
+            },
+            {
+              "term": "Reaction range",
+              "definition": "The span within which environment can move a trait whose limits heredity sets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Accepted view is interaction of heredity and environment; distractors 'heredity only' or 'environment only'."
+            },
+            {
+              "angle": "Match thinker to view: Galton heredity, Watson environment."
+            },
+            {
+              "angle": "Identical twins reared apart are studied to separate heredity from environment."
+            },
+            {
+              "angle": "Chromosome count 46 (23 pairs); sex determined by the father's X or Y."
+            },
+            {
+              "angle": "Scenario blaming background: right option changes classroom environment; trap accepts the stereotype."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

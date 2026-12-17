@@ -1,0 +1,234 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-concept-and-nature",
+  "title": "Concept and nature of social science and social studies",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "6dcc7c7f-19ca-4a4e-9f25-9768e2bf78c2",
+    "microtopic_name": "Concept & Nature of Social Science/Social Studies"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "NCERT upper primary textbooks: Our Pasts; The Earth Our Habitat; Social and Political Life"
+  ],
+  "one_line": "Social studies integrates topics around citizenship; social sciences treat history, geography, political science and economics as disciplines with their own methods. NCF 2005 adopts the disciplinary approach with a normative, child-centred, inclusive stance.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "ss-vs",
+      "prompt": "How do social studies and social sciences differ?",
+      "answer": "Social studies integrates content around citizenship themes; social sciences treat each discipline with its own methods and concepts.",
+      "section_key": "concept"
+    },
+    {
+      "key": "ncf-choice",
+      "prompt": "Which approach does NCF 2005 adopt for upper primary?",
+      "answer": "Disciplinary social sciences: history, geography, and social and political life, with interdisciplinary links.",
+      "section_key": "concept"
+    },
+    {
+      "key": "spl",
+      "prompt": "What replaced 'civics' in NCERT upper primary books after NCF 2005?",
+      "answer": "Social and Political Life, focusing on democracy, equality, government and lived experience.",
+      "section_key": "concept"
+    },
+    {
+      "key": "normative",
+      "prompt": "What normative role does the NCF 2005 position paper give social sciences?",
+      "answer": "Building values such as freedom, trust, mutual respect and respect for diversity, and sensitivity to the marginalised.",
+      "section_key": "nature"
+    },
+    {
+      "key": "useful",
+      "prompt": "What perception does the position paper challenge?",
+      "answer": "That social sciences are less useful than science and mathematics and are about memorising facts.",
+      "section_key": "nature"
+    },
+    {
+      "key": "perspective",
+      "prompt": "Whose perspectives should social science include?",
+      "answer": "Those of women, Dalits, Adivasis, minorities and other marginalised groups, along with the mainstream.",
+      "section_key": "nature"
+    },
+    {
+      "key": "textbooks",
+      "prompt": "Name the three NCERT upper primary social science books.",
+      "answer": "Our Pasts (history), The Earth Our Habitat (geography), Social and Political Life.",
+      "section_key": "concept"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Social studies and social sciences",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Social studies",
+            "definition": "An integrated area combining history, geography, civics and economics around themes of citizenship."
+          },
+          "b": {
+            "term": "Social sciences",
+            "definition": "Distinct disciplines such as history and geography, each with its own concepts and methods."
+          },
+          "difference": "Social studies merges disciplines; social sciences keep their identities.",
+          "test": "Are subjects taught as separate disciplines with their methods? Then social sciences.",
+          "common_error": "Using the two terms as if they meant the same approach."
+        },
+        {
+          "type": "paragraph",
+          "text": "**NCF 2005**'s **Position Paper on Teaching of Social Sciences** prefers the term **social sciences**, recognising that each discipline has its own methods. At the upper primary stage NCERT's books are **Our Pasts** (history), **The Earth Our Habitat** (geography) and **Social and Political Life** (replacing civics), with interdisciplinary links. EVS covers social themes at the primary stage."
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "Nature of the subject",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Study of human society",
+              "People, their relationships, institutions and environment"
+            ],
+            [
+              "Multiple disciplines",
+              "History, geography, political science, economics, sociology"
+            ],
+            [
+              "Normative",
+              "Builds values: freedom, trust, respect for diversity, justice"
+            ],
+            [
+              "Plural perspectives",
+              "Includes marginalised voices: women, Dalits, Adivasis, minorities"
+            ],
+            [
+              "Evidence-based",
+              "Uses sources, data and field enquiry"
+            ],
+            [
+              "Contested and changing",
+              "Interpretations differ and evolve with evidence"
+            ],
+            [
+              "Linked to life",
+              "Children's own experiences of family, community, work and government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The position paper challenges the view that social sciences are **'useless'** or only about **memorising dates and names**. It calls for an **epistemic shift**: from information to understanding, from one narrative to multiple perspectives, and from an elite to an inclusive view of society."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lesson on **'equality'** in Social and Political Life starts with children's own experiences of fairness and unfairness, looks at cases of discrimination, connects to the Constitution's guarantees, and asks children to argue about what equality requires. This is the NCF 2005 view in practice: experience, evidence, values and discussion, not definitions to learn."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 6 teacher introduces 'Government' by dictating its definition and types. What does NCF 2005 suggest instead?",
+          "steps": [
+            "Start from children's experience: who makes decisions in the family, the school, the village?",
+            "Discuss why rules are needed and who should make them.",
+            "Use a local issue (a road, a water tank) to see how government works.",
+            "Introduce terms after children grasp the idea."
+          ],
+          "answer": "Begin from lived experience and real issues; terms come after understanding."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why was 'civics' renamed?",
+              "a": "NCF 2005 felt civics stressed duties and the structure of government; Social and Political Life focuses on democracy, equality and how people experience institutions."
+            },
+            {
+              "q": "Is the disciplinary approach against integration?",
+              "a": "No. Disciplines are recognised, but themes are linked across them where it aids understanding."
+            },
+            {
+              "q": "What is the 'normative' role?",
+              "a": "Social sciences should help children develop values of a democratic society, not merely transmit facts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Epistemic shift",
+              "definition": "NCF 2005's call to move social science from information to understanding and multiple perspectives."
+            },
+            {
+              "term": "Interdisciplinary",
+              "definition": "Drawing on two or more disciplines to understand one theme, such as water."
+            },
+            {
+              "term": "Normative",
+              "definition": "Concerned with values: what ought to be, such as equality and justice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NCF 2005 uses 'social sciences' (disciplinary); trap 'social studies as one integrated subject'."
+            },
+            {
+              "angle": "Normative role: values of freedom, trust, respect for diversity."
+            },
+            {
+              "angle": "Social and Political Life replaced civics."
+            },
+            {
+              "angle": "Include marginalised perspectives; trap 'only the history of rulers'."
+            },
+            {
+              "angle": "Social sciences are not about memorising dates; trap 'facts and dates'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
