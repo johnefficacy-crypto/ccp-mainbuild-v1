@@ -1,12 +1,12 @@
 {
   "batch": "QRE-FIN-A",
   "subject": "financial-awareness",
-  "count": 117,
+  "count": 155,
   "levels": {
-    "L1": 61,
-    "L2": 25,
-    "L3": 28,
-    "L4": 3
+    "L1": 63,
+    "L2": 31,
+    "L3": 52,
+    "L4": 9
   },
   "questions": [
     {
@@ -43,31 +43,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Stand-Up India Scheme",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Pradhan Mantri MUDRA Yojana",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Prime Minister's Employment Generation Programme",
+          "text": "Stand-Up India Scheme",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "PM Street Vendor's AtmaNirbhar Nidhi",
+          "text": "Prime Minister's Employment Generation Programme",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Pradhan Mantri MUDRA Yojana",
-          "is_correct": true,
-          "error": null,
+          "text": "PM Street Vendor's AtmaNirbhar Nidhi",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-002",
@@ -103,21 +103,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Ex-servicemen and their widows",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "SC/ST and women entrepreneurs",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Minority community artisans",
+          "text": "Ex-servicemen and their widows",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "SC/ST and women entrepreneurs",
-          "is_correct": true,
-          "error": null,
+          "text": "Minority community artisans",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -127,7 +127,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-003",
@@ -223,15 +223,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Urban street vendors",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Inland fishermen",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Urban street vendors",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -247,7 +247,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "B"
     },
     {
       "id": "FNA-005",
@@ -283,25 +283,85 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Small Industries Development Bank of India",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Khadi and Village Industries Commission",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "National Small Industries Corporation",
+          "text": "Small Industries Development Bank of India",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Khadi and Village Industries Commission",
+          "text": "National Small Industries Corporation",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "National Bank for Agriculture and Rural Development",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-006",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-credit-guarantee-and-msme-schemes-2505b01d",
+      "microtopic_name": "Credit guarantee and MSME schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "PM Vishwakarma, launched in 2023, is aimed at:",
+      "explanation": {
+        "steps": [
+          "PM Vishwakarma supports artisans and craftspeople who work with their hands and tools in traditional trades. It offers them recognition, skill upgradation and collateral-free credit."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Street vendors in urban areas': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Exporters of engineering goods",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Street vendors in urban areas",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Traditional artisans and craftspeople",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "National Bank for Agriculture and Rural Development",
+          "text": "Startups in deep technology fields",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
@@ -349,25 +409,205 @@
           "label": "A"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "2 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "1 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-008",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-credit-guarantee-and-msme-schemes-2505b01d",
+      "microtopic_name": "Credit guarantee and MSME schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which entity manages the Credit Guarantee Fund for Micro Units (CGFMU), which guarantees loans given under PMMY?",
+      "explanation": {
+        "steps": [
+          "The National Credit Guarantee Trustee Company, wholly owned by the Government of India, acts as trustee for several credit guarantee funds, including CGFMU. CGTMSE is a separate trust that guarantees loans to micro and small enterprises."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'CGTMSE': CGTMSE runs its own trust for MSE loans."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "ECGC",
+          "is_correct": false,
+          "error": "ECGC covers export credit risk",
+          "label": "A"
+        },
+        {
+          "text": "CGTMSE",
+          "is_correct": false,
+          "error": "CGTMSE runs its own trust for MSE loans",
+          "label": "B"
+        },
+        {
+          "text": "DICGC",
+          "is_correct": false,
+          "error": "DICGC insures bank deposits",
+          "label": "C"
+        },
+        {
+          "text": "NCGTC",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-009",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-credit-guarantee-and-msme-schemes-2505b01d",
+      "microtopic_name": "Credit guarantee and MSME schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The Emergency Credit Line Guarantee Scheme (ECLGS) of 2020 was announced as part of:",
+      "explanation": {
+        "steps": [
+          "ECLGS was announced in May 2020 as part of the Aatmanirbhar Bharat package. It gave a government guarantee on additional credit extended to businesses hit by the pandemic."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'The PM Garib Kalyan Package': PMGKP gave food and cash support to the poor."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "The National Infrastructure Pipeline",
+          "is_correct": false,
+          "error": "NIP is an infrastructure investment plan",
+          "label": "A"
+        },
+        {
+          "text": "The PM Garib Kalyan Package",
+          "is_correct": false,
+          "error": "PMGKP gave food and cash support to the poor",
+          "label": "B"
+        },
+        {
+          "text": "The Aatmanirbhar Bharat package",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "The Union Budget for 2019-20",
+          "is_correct": false,
+          "error": "ECLGS followed the 2020 lockdown",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-010",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-credit-guarantee-and-msme-schemes-2505b01d",
+      "microtopic_name": "Credit guarantee and MSME schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "PMEGP was formed by merging which two earlier schemes?",
+      "explanation": {
+        "steps": [
+          "PMEGP was created by merging the Prime Minister's Rozgar Yojana and the Rural Employment Generation Programme. It is a credit-linked subsidy programme of the Ministry of MSME."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'SGSY and SJSRY': these were self-employment schemes later restructured into livelihood missions."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "SGSY and SJSRY",
+          "is_correct": false,
+          "error": "these were self-employment schemes later restructured into livelihood missions",
+          "label": "A"
+        },
+        {
+          "text": "PMRY and SGSY",
+          "is_correct": false,
+          "error": "SGSY was not part of the merger",
+          "label": "B"
+        },
+        {
+          "text": "IRDP and TRYSEM",
+          "is_correct": false,
+          "error": "these were merged into SGSY in 1999",
+          "label": "C"
+        },
+        {
+          "text": "PMRY and REGP",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
     },
     {
       "id": "FNA-011",
@@ -409,25 +649,85 @@
           "label": "A"
         },
         {
+          "text": "A large corporate manufacturer",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
           "text": "A proprietor running a tailoring shop",
           "is_correct": false,
           "error": "a non-corporate micro unit",
-          "label": "B"
+          "label": "C"
         },
         {
           "text": "A small partnership running a bakery",
           "is_correct": false,
           "error": "a non-corporate small unit",
-          "label": "C"
-        },
-        {
-          "text": "A large corporate manufacturer",
-          "is_correct": true,
-          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-012",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-credit-guarantee-and-msme-schemes-2505b01d",
+      "microtopic_name": "Credit guarantee and MSME schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Under the MSMED Act framework as revised in 2020, enterprises are classified as micro, small or medium on the basis of:",
+      "explanation": {
+        "steps": [
+          "The 2020 revision replaced the investment-only test with a composite criterion of investment and turnover, and removed the separate thresholds for manufacturing and services. The numerical limits are revised from time to time."
+        ],
+        "formula_used": "Basis: Micro, Small and Medium Enterprises Development Act, 2006",
+        "trap": "Do not confuse the answer with 'Investment in plant and machinery only': the pre-2020 test rested on investment alone."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Micro, Small and Medium Enterprises Development Act, 2006"
+        }
+      ],
+      "basis": "Micro, Small and Medium Enterprises Development Act, 2006",
+      "options": [
+        {
+          "text": "Annual turnover only",
+          "is_correct": false,
+          "error": "turnover is one of two criteria",
+          "label": "A"
+        },
+        {
+          "text": "Investment in plant and machinery only",
+          "is_correct": false,
+          "error": "the pre-2020 test rested on investment alone",
+          "label": "B"
+        },
+        {
+          "text": "Investment and turnover combined",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Number of employees only",
+          "is_correct": false,
+          "error": "employment is not the statutory test",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
     },
     {
       "id": "FNA-013",
@@ -583,15 +883,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Department of Revenue",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
           "text": "Department of Financial Services",
           "is_correct": true,
           "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Department of Revenue",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
@@ -607,7 +907,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "FNA-016",
@@ -649,15 +949,15 @@
           "label": "A"
         },
         {
-          "text": "1 January 2013",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "1 July 2017",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 January 2013",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -667,7 +967,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-017",
@@ -703,21 +1003,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "A girl child",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Unorganised workers",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Women entrepreneurs",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "A girl child",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -727,7 +1027,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-018",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-financial-inclusion-schemes-27af35a3",
+      "microtopic_name": "Financial inclusion schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The Committee on Financial Inclusion that submitted its report in 2008 was chaired by:",
+      "explanation": {
+        "steps": [
+          "The Rangarajan committee defined financial inclusion as access to financial services and timely, adequate credit for vulnerable groups at affordable cost. The Nachiket Mor committee later dealt with comprehensive financial services for small businesses and low-income households."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Nachiket Mor': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Raghuram Rajan",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Deepak Mohanty",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Nachiket Mor",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "C. Rangarajan",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
     },
     {
       "id": "FNA-019",
@@ -763,15 +1123,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "1 only",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
           "text": "1 and 2 only",
           "is_correct": true,
           "error": null,
+          "label": "A"
+        },
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
@@ -787,7 +1147,247 @@
           "label": "D"
         }
       ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-020",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-financial-inclusion-schemes-27af35a3",
+      "microtopic_name": "Financial inclusion schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "RBI's Financial Inclusion Index (FI-Index) is built from which three sub-indices?",
+      "explanation": {
+        "steps": [
+          "The FI-Index expresses the extent of financial inclusion as a single value between 0 and 100. It is built from Access, Usage and Quality sub-indices, with Quality capturing aspects such as financial literacy and consumer protection."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Access, Cost and Coverage': cost is not a separate sub-index."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Access, Usage and Quality",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Access, Cost and Coverage",
+          "is_correct": false,
+          "error": "cost is not a separate sub-index",
+          "label": "B"
+        },
+        {
+          "text": "Availability, Depth and Efficiency",
+          "is_correct": false,
+          "error": "these are not the FI-Index parameters",
+          "label": "C"
+        },
+        {
+          "text": "Usage, Literacy and Penetration",
+          "is_correct": false,
+          "error": "literacy is part of Quality",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-021",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-financial-inclusion-schemes-27af35a3",
+      "microtopic_name": "Financial inclusion schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The National Strategy for Financial Inclusion 2019-24 was prepared by:",
+      "explanation": {
+        "steps": [
+          "The NSFI 2019-24 was prepared by the Reserve Bank of India, with inputs from the Government and other financial sector regulators. It set out a five-year roadmap for financial inclusion."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'NITI Aayog': NITI Aayog was not the author."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Department of Financial Services",
+          "is_correct": false,
+          "error": "DFS gave inputs but did not prepare it",
+          "label": "A"
+        },
+        {
+          "text": "Reserve Bank of India",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "NITI Aayog",
+          "is_correct": false,
+          "error": "NITI Aayog was not the author",
+          "label": "C"
+        },
+        {
+          "text": "NABARD",
+          "is_correct": false,
+          "error": "NABARD focuses on rural credit",
+          "label": "D"
+        }
+      ],
       "correct_label": "B"
+    },
+    {
+      "id": "FNA-022",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-financial-inclusion-schemes-27af35a3",
+      "microtopic_name": "Financial inclusion schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "A business correspondent engaged by a bank to serve an unbanked village mishandles a customer's cash deposit. Under RBI's business correspondent model, who is responsible to the customer?",
+      "explanation": {
+        "steps": [
+          "A business correspondent acts as the agent of the bank that engages it. The bank therefore remains fully responsible to customers for the acts and omissions of its BCs."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'The BC in its own capacity alone': the bank cannot shift its liability to its agent."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "The Reserve Bank of India",
+          "is_correct": false,
+          "error": "RBI regulates banks but is not liable for their agents",
+          "label": "A"
+        },
+        {
+          "text": "The village Gram Panchayat",
+          "is_correct": false,
+          "error": "the Panchayat has no role in the banking relationship",
+          "label": "B"
+        },
+        {
+          "text": "The BC in its own capacity alone",
+          "is_correct": false,
+          "error": "the bank cannot shift its liability to its agent",
+          "label": "C"
+        },
+        {
+          "text": "The bank that engaged the BC",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-023",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-financial-inclusion-schemes-27af35a3",
+      "microtopic_name": "Financial inclusion schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about PMJDY:\n1. Its initial aim was at least one basic bank account per household.\n2. It set a Guinness World Record for the most bank accounts opened in one week.\n3. It is a scheme of the Reserve Bank of India rather than of the Government of India.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "PMJDY began with the goal of at least one basic account for every household, and its first week of account opening was recognised by Guinness World Records. It is a national mission of the Government of India run by the Department of Financial Services, not an RBI scheme."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '1 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
     },
     {
       "id": "FNA-024",
@@ -823,31 +1423,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Crediting benefits straight to bank accounts",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Raising the issue price of subsidised goods",
           "is_correct": false,
           "error": "pricing does not target leakages",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Replacing cash subsidies with in-kind ones",
           "is_correct": false,
           "error": "DBT moves the other way",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Routing benefits through state treasuries",
           "is_correct": false,
           "error": "this adds intermediaries",
+          "label": "C"
+        },
+        {
+          "text": "Crediting benefits straight to bank accounts",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "D"
     },
     {
       "id": "FNA-025",
@@ -883,21 +1483,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Life cover for death from any cause",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Accidental death and disability",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Crop loss from natural calamities",
+          "text": "Life cover for death from any cause",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Accidental death and disability",
-          "is_correct": true,
-          "error": null,
+          "text": "Crop loss from natural calamities",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -907,7 +1507,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-026",
@@ -943,21 +1543,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "One-year renewable term life cover",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Defined-benefit pension scheme",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "One-year renewable accident cover",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "One-year renewable term life cover",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -967,7 +1567,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
     },
     {
       "id": "FNA-027",
@@ -1009,25 +1609,25 @@
           "label": "A"
         },
         {
-          "text": "PFRDA",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "IRDAI",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "LIC",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "PFRDA",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "D"
     },
     {
       "id": "FNA-028",
@@ -1063,25 +1663,85 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Permanent Retirement Account Number",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Pension Retirement Allocation Number",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Personal Retirement Account Number",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Permanent Registered Annuity Number",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Permanent Retirement Account Number",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-029",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-insurance-and-pension-schemes-1ae3ac8e",
+      "microtopic_name": "Insurance and pension schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Pradhan Mantri Fasal Bima Yojana, launched in 2016, replaced:",
+      "explanation": {
+        "steps": [
+          "PMFBY replaced the National Agricultural Insurance Scheme and the Modified NAIS. It is run by the Ministry of Agriculture and Farmers Welfare."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'PMSBY and PMJJBY': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "NAIS and Modified NAIS",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Kisan Credit Card and RIDF",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "PMSBY and PMJJBY",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "RKVY and NFSM",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
@@ -1129,15 +1789,15 @@
           "label": "A"
         },
         {
-          "text": "National Health Authority",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "General Insurance Corporation of India",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "National Health Authority",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -1147,7 +1807,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-031",
@@ -1189,25 +1849,25 @@
           "label": "A"
         },
         {
-          "text": "1, 2 and 3",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "2 only",
+          "text": "1, 2 and 3",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
+          "text": "2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-032",
@@ -1249,15 +1909,15 @@
           "label": "A"
         },
         {
-          "text": "1 January 2004",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "1 April 2005",
           "is_correct": false,
           "error": "not the central government cut-off",
+          "label": "B"
+        },
+        {
+          "text": "1 January 2004",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -1267,7 +1927,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-033",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-insurance-and-pension-schemes-1ae3ac8e",
+      "microtopic_name": "Insurance and pension schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Atal Pension Yojana, launched in 2015, replaced which earlier co-contributory pension scheme?",
+      "explanation": {
+        "steps": [
+          "Atal Pension Yojana took the place of the Swavalamban (NPS Lite) scheme for unorganised-sector workers. Both run on the NPS architecture under PFRDA."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Varishtha Pension Bima Yojana': an annuity scheme for senior citizens."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Varishtha Pension Bima Yojana",
+          "is_correct": false,
+          "error": "an annuity scheme for senior citizens",
+          "label": "A"
+        },
+        {
+          "text": "PM Vaya Vandana Yojana",
+          "is_correct": false,
+          "error": "an LIC pension plan for senior citizens",
+          "label": "B"
+        },
+        {
+          "text": "Swavalamban (NPS Lite)",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "National Old Age Pension Scheme",
+          "is_correct": false,
+          "error": "a non-contributory social assistance pension",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
     },
     {
       "id": "FNA-034",
@@ -1369,15 +2089,15 @@
           "label": "A"
         },
         {
-          "text": "Guaranteed minimum monthly pension",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Regulation by the PFRDA",
           "is_correct": false,
           "error": "both are regulated by PFRDA",
+          "label": "B"
+        },
+        {
+          "text": "Guaranteed minimum monthly pension",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -1387,7 +2107,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-036",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-insurance-and-pension-schemes-1ae3ac8e",
+      "microtopic_name": "Insurance and pension schemes",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) is best described as:",
+      "explanation": {
+        "steps": [
+          "PM-SYM, run by the Ministry of Labour and Employment, is a voluntary, contributory pension scheme in which the Centre matches the worker's contribution. It promises a fixed monthly pension after the age of 60."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'A health insurance scheme for organised-sector workers': PM-SYM is a pension scheme."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "A voluntary contributory pension for unorganised workers",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "A credit guarantee scheme for micro enterprises",
+          "is_correct": false,
+          "error": "that describes CGTMSE or CGFMU",
+          "label": "B"
+        },
+        {
+          "text": "A health insurance scheme for organised-sector workers",
+          "is_correct": false,
+          "error": "PM-SYM is a pension scheme",
+          "label": "C"
+        },
+        {
+          "text": "A wage-guarantee scheme for rural households",
+          "is_correct": false,
+          "error": "that describes MGNREGA",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
     },
     {
       "id": "FNA-037",
@@ -1423,31 +2203,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Revenue expenditure over revenue receipts",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Total expenditure over total receipts",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Revenue receipts over revenue expenditure",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Capital expenditure over capital receipts",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Revenue expenditure over revenue receipts",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "D"
     },
     {
       "id": "FNA-038",
@@ -1489,25 +2269,25 @@
           "label": "A"
         },
         {
-          "text": "Excess of imports over exports",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Borrowing requirement for the year",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "Outstanding stock of public debt",
+          "text": "Excess of imports over exports",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Borrowing requirement for the year",
-          "is_correct": true,
-          "error": null,
+          "text": "Outstanding stock of public debt",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-039",
@@ -1555,19 +2335,19 @@
           "label": "B"
         },
         {
-          "text": "Interest payments",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "Capital expenditure",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Interest payments",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
     },
     {
       "id": "FNA-040",
@@ -1663,21 +2443,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Revenue expenditure",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Revenue receipt",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Capital expenditure",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Revenue expenditure",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -1687,7 +2467,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
     },
     {
       "id": "FNA-042",
@@ -1723,15 +2503,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Justified afresh from zero",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Raised by a fixed percentage",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Justified afresh from zero",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -1744,6 +2524,66 @@
           "text": "Carried over from the previous year",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-043",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-budget-concepts-and-approach-b54f95f0",
+      "microtopic_name": "Budget concepts and approach",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Effective revenue deficit is obtained by deducting from the revenue deficit:",
+      "explanation": {
+        "steps": [
+          "Effective revenue deficit recognises that some revenue grants, such as those to states, finance the creation of capital assets. It is therefore the revenue deficit less grants for creation of capital assets."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Interest payments on the public debt': that yields primary revenue deficit."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Grants for creation of capital assets",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Recoveries of loans and advances",
+          "is_correct": false,
+          "error": "these are capital receipts",
+          "label": "B"
+        },
+        {
+          "text": "Interest payments on the public debt",
+          "is_correct": false,
+          "error": "that yields primary revenue deficit",
+          "label": "C"
+        },
+        {
+          "text": "Proceeds from PSU disinvestment",
+          "is_correct": false,
+          "error": "these are capital receipts",
           "label": "D"
         }
       ],
@@ -1789,25 +2629,25 @@
           "label": "A"
         },
         {
-          "text": "1 only",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "2 only",
+          "text": "1 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
+          "text": "2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-045",
@@ -1849,25 +2689,25 @@
           "label": "A"
         },
         {
+          "text": "Total expenditure - (revenue receipts + non-debt capital receipts)",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
           "text": "Total expenditure - revenue receipts - interest payments",
           "is_correct": false,
           "error": "subtracting interest gives a different measure",
-          "label": "B"
+          "label": "C"
         },
         {
           "text": "Total expenditure - (revenue receipts + all capital receipts)",
           "is_correct": false,
           "error": "all capital receipts include borrowings, so the gap would vanish",
-          "label": "C"
-        },
-        {
-          "text": "Total expenditure - (revenue receipts + non-debt capital receipts)",
-          "is_correct": true,
-          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-046",
@@ -1915,19 +2755,139 @@
           "label": "B"
         },
         {
-          "text": "The rise in RBI's net credit to government",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "The rise in banks' holdings of G-secs",
           "is_correct": false,
           "error": "that is market borrowing, not monetisation",
+          "label": "C"
+        },
+        {
+          "text": "The rise in RBI's net credit to government",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-047",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-budget-concepts-and-approach-b54f95f0",
+      "microtopic_name": "Budget concepts and approach",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the FRBM Act:\n1. It was enacted in 2003.\n2. It requires the Union government to lay fiscal policy statements before Parliament with the Budget.\n3. It prohibits the Union government from borrowing in the market.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The Fiscal Responsibility and Budget Management Act, 2003 requires fiscal policy statements to be laid with the annual Budget. It sets fiscal discipline rules but does not bar market borrowing."
+        ],
+        "formula_used": "Basis: Fiscal Responsibility and Budget Management Act, 2003",
+        "trap": "Do not confuse the answer with '1 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Fiscal Responsibility and Budget Management Act, 2003"
+        }
+      ],
+      "basis": "Fiscal Responsibility and Budget Management Act, 2003",
+      "options": [
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-048",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-budget-concepts-and-approach-b54f95f0",
+      "microtopic_name": "Budget concepts and approach",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The FRBM Review Committee chaired by N. K. Singh recommended which variable as the medium-term anchor of fiscal policy?",
+      "explanation": {
+        "steps": [
+          "The committee proposed the debt-to-GDP ratio as the medium-term anchor, with the fiscal deficit as the operational target. A later amendment to the FRBM Act moved in this direction."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Revenue deficit': it was not proposed as the anchor."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Primary deficit",
+          "is_correct": false,
+          "error": "not the recommended anchor",
+          "label": "A"
+        },
+        {
+          "text": "Revenue deficit",
+          "is_correct": false,
+          "error": "it was not proposed as the anchor",
+          "label": "B"
+        },
+        {
+          "text": "Inflation rate",
+          "is_correct": false,
+          "error": "inflation is the RBI's target",
+          "label": "C"
+        },
+        {
+          "text": "Debt-to-GDP ratio",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
     },
     {
       "id": "FNA-049",
@@ -1975,19 +2935,19 @@
           "label": "B"
         },
         {
-          "text": "Article 266",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "C"
-        },
-        {
           "text": "Article 112",
           "is_correct": true,
           "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Article 266",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "C"
     },
     {
       "id": "FNA-050",
@@ -2029,25 +2989,25 @@
           "label": "A"
         },
         {
-          "text": "Article 114",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Article 117",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Article 113",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Article 114",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "D"
     },
     {
       "id": "FNA-051",
@@ -2089,15 +3049,15 @@
           "label": "A"
         },
         {
-          "text": "The President",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "The CAG",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "The President",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -2107,7 +3067,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-052",
@@ -2203,31 +3163,31 @@
       "basis": "Constitution of India, Article 265",
       "options": [
         {
-          "text": "Article 265",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Article 112",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Article 266",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Article 280",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Article 265",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "D"
     },
     {
       "id": "FNA-054",
@@ -2329,15 +3289,15 @@
           "label": "A"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "2 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -2347,7 +3307,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-056",
@@ -2449,25 +3409,25 @@
           "label": "A"
         },
         {
+          "text": "Salaries of Supreme Court judges",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
           "text": "Pay of central government staff",
           "is_correct": false,
           "error": "this is voted",
-          "label": "B"
+          "label": "C"
         },
         {
           "text": "Salaries of Union ministers",
           "is_correct": false,
           "error": "these are voted",
-          "label": "C"
-        },
-        {
-          "text": "Salaries of Supreme Court judges",
-          "is_correct": true,
-          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-058",
@@ -2530,6 +3490,66 @@
       "correct_label": "C"
     },
     {
+      "id": "FNA-059",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-budget-documents-and-the-budget-process-5ca0ed20",
+      "microtopic_name": "Budget documents and the budget process",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Tax provisions in a Finance Bill can take effect from the date of introduction, before the Bill is passed, by virtue of the:",
+      "explanation": {
+        "steps": [
+          "The 1931 Act lets a declared provision of a Bill imposing or increasing a tax have immediate effect. The declaration has force only for a limited period and lapses if the provision is not enacted in time."
+        ],
+        "formula_used": "Basis: Provisional Collection of Taxes Act, 1931",
+        "trap": "Do not confuse the answer with 'Fiscal Responsibility and Budget Management Act, 2003': that Act deals with fiscal targets."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Provisional Collection of Taxes Act, 1931"
+        }
+      ],
+      "basis": "Provisional Collection of Taxes Act, 1931",
+      "options": [
+        {
+          "text": "Provisional Collection of Taxes Act, 1931",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Contingency Fund of India Act, 1950",
+          "is_correct": false,
+          "error": "that Act deals with unforeseen expenditure",
+          "label": "B"
+        },
+        {
+          "text": "Fiscal Responsibility and Budget Management Act, 2003",
+          "is_correct": false,
+          "error": "that Act deals with fiscal targets",
+          "label": "C"
+        },
+        {
+          "text": "Article 117 of the Constitution",
+          "is_correct": false,
+          "error": "that Article deals with Financial Bills",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
       "id": "FNA-060",
       "subject": "financial-awareness",
       "microtopic_slug": "fawa-budget-documents-and-the-budget-process-5ca0ed20",
@@ -2575,19 +3595,19 @@
           "label": "B"
         },
         {
-          "text": "Token cut",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "Guillotine",
           "is_correct": false,
           "error": "this closes discussion on pending demands",
+          "label": "C"
+        },
+        {
+          "text": "Token cut",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
     },
     {
       "id": "FNA-061",
@@ -2635,19 +3655,19 @@
           "label": "B"
         },
         {
-          "text": "Economic Division of the DEA",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "Budget Division of the DEA",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Economic Division of the DEA",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
     },
     {
       "id": "FNA-062",
@@ -2683,31 +3703,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Before the Union Budget",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "After the Budget is passed",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "With the RBI Annual Report",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "At the monsoon session's end",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Before the Union Budget",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "D"
     },
     {
       "id": "FNA-063",
@@ -2755,19 +3775,19 @@
           "label": "B"
         },
         {
-          "text": "No Article requires it",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "Article 113",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "No Article requires it",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
     },
     {
       "id": "FNA-064",
@@ -2830,6 +3850,66 @@
       "correct_label": "D"
     },
     {
+      "id": "FNA-065",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-structure-of-the-economic-survey-2a149d29",
+      "microtopic_name": "Structure of the Economic Survey",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The detailed data tables that accompany the Economic Survey are published as its:",
+      "explanation": {
+        "steps": [
+          "The Economic Survey carries a Statistical Appendix of data tables on the economy. Budget at a Glance, the Outcome Budget and the Annual Financial Statement are budget documents."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Budget at a Glance': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Budget at a Glance",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Statistical Appendix",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Outcome Budget",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Annual Financial Statement",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
       "id": "FNA-066",
       "subject": "financial-awareness",
       "microtopic_slug": "fawa-structure-of-the-economic-survey-2a149d29",
@@ -2863,21 +3943,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Audit findings on government accounts",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Economic performance in the past year",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "The RBI's monetary policy stance",
+          "text": "Audit findings on government accounts",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Economic performance in the past year",
-          "is_correct": true,
-          "error": null,
+          "text": "The RBI's monetary policy stance",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -2887,7 +3967,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-067",
@@ -2923,15 +4003,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "2 and 3 only",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
           "text": "1 and 3 only",
           "is_correct": true,
           "error": null,
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
@@ -2947,7 +4027,187 @@
           "label": "D"
         }
       ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-068",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-structure-of-the-economic-survey-2a149d29",
+      "microtopic_name": "Structure of the Economic Survey",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "A member argues that the Union Budget cannot be presented until Parliament has approved the Economic Survey by a vote. Why is the argument wrong?",
+      "explanation": {
+        "steps": [
+          "The Economic Survey is a review document laid before Parliament, and there is no vote to approve it. Parliament votes on demands for grants and passes the Appropriation and Finance Bills, not the Survey."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Only the Rajya Sabha votes on it': neither House votes on the Survey."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "The Survey is laid, not voted on",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "The President approves it instead",
+          "is_correct": false,
+          "error": "the Survey needs no approval from the President",
+          "label": "B"
+        },
+        {
+          "text": "Only the Rajya Sabha votes on it",
+          "is_correct": false,
+          "error": "neither House votes on the Survey",
+          "label": "C"
+        },
+        {
+          "text": "The RBI board approves it instead",
+          "is_correct": false,
+          "error": "the RBI has no role in approving the Survey",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-069",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-structure-of-the-economic-survey-2a149d29",
+      "microtopic_name": "Structure of the Economic Survey",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the contents of the Economic Survey:\n1. It reviews developments in sectors such as agriculture, industry, services and the external sector.\n2. It carries the Budget estimates of receipts and expenditure for the coming year.\n3. It reviews trends in prices and inflation over the year.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The Survey reviews the economy sector by sector, including prices and inflation. The Budget estimates for the coming year are set out in the Annual Financial Statement, not in the Survey."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '1 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
       "correct_label": "B"
+    },
+    {
+      "id": "FNA-070",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-structure-of-the-economic-survey-2a149d29",
+      "microtopic_name": "Structure of the Economic Survey",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Why does an Economic Survey tabled in late January give an estimate, rather than a final figure, for growth in the financial year then ending?",
+      "explanation": {
+        "steps": [
+          "India's financial year runs from April to March, so a Survey tabled before the Budget reviews a year still in progress. Its figures for that year therefore rest on advance estimates of national income."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'The NSO does not publish GDP data': the NSO compiles India's national accounts."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "The CAG must first audit the GDP figure",
+          "is_correct": false,
+          "error": "the CAG audits government accounts, not GDP",
+          "label": "A"
+        },
+        {
+          "text": "GDP is measured only once in five years",
+          "is_correct": false,
+          "error": "GDP is estimated every year and every quarter",
+          "label": "B"
+        },
+        {
+          "text": "The financial year is not yet over",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "The NSO does not publish GDP data",
+          "is_correct": false,
+          "error": "the NSO compiles India's national accounts",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
     },
     {
       "id": "FNA-071",
@@ -2989,15 +4249,15 @@
           "label": "A"
         },
         {
-          "text": "Annual Financial Statement",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Key to Budget Documents",
           "is_correct": false,
           "error": "a guide to the documents",
+          "label": "B"
+        },
+        {
+          "text": "Annual Financial Statement",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -3007,7 +4267,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-072",
@@ -3043,31 +4303,31 @@
       "basis": "concept",
       "options": [
         {
+          "text": "Economic Survey",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
           "text": "Annual Financial Statement",
           "is_correct": false,
           "error": "it gives receipt and expenditure estimates",
-          "label": "A"
+          "label": "B"
         },
         {
           "text": "Appropriation Act",
           "is_correct": false,
           "error": "it authorises withdrawals",
-          "label": "B"
+          "label": "C"
         },
         {
           "text": "Demands for Grants",
           "is_correct": false,
           "error": "these seek funds ministry by ministry",
-          "label": "C"
-        },
-        {
-          "text": "Economic Survey",
-          "is_correct": true,
-          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-073",
@@ -3103,21 +4363,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "0-14 years and 65 years and above",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "18-35 years and 50-64 years",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "0-5 years and 80 years and above",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "0-14 years and 65 years and above",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -3127,7 +4387,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
     },
     {
       "id": "FNA-074",
@@ -3169,25 +4429,25 @@
           "label": "A"
         },
         {
-          "text": "3.0",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "2.1",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "2.8",
+          "text": "3.0",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "2.1",
-          "is_correct": true,
-          "error": null,
+          "text": "2.8",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-075",
@@ -3289,25 +4549,25 @@
           "label": "A"
         },
         {
-          "text": "Lifetime after age 35",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Reproductive lifespan",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "First five years of marriage",
+          "text": "Lifetime after age 35",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Reproductive lifespan",
-          "is_correct": true,
-          "error": null,
+          "text": "First five years of marriage",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-077",
@@ -3343,21 +4603,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Births per 1,000 females",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Females per 1,000 males",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Females per 100 persons",
+          "text": "Births per 1,000 females",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Females per 1,000 males",
-          "is_correct": true,
-          "error": null,
+          "text": "Females per 100 persons",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -3367,7 +4627,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-078",
@@ -3469,15 +4729,15 @@
           "label": "A"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "1 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -3487,7 +4747,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-080",
@@ -3595,19 +4855,19 @@
           "label": "B"
         },
         {
-          "text": "2 and 3 only",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
           "text": "1 and 2 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "D"
     },
     {
       "id": "FNA-082",
@@ -3643,15 +4903,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Population momentum",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Demographic dividend",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Population momentum",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -3667,7 +4927,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-083",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-demographic-trends-792cb226",
+      "microtopic_name": "Demographic trends",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the history of the Census in India:\n1. The first, non-synchronous, Census was conducted around 1872.\n2. The first synchronous Census was held in 1881.\n3. 1921 is called the 'year of the great divide' because population grew continuously after it.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The Census of 1872 was not synchronous, while 1881 saw the first synchronous all-India enumeration. Population fell between 1911 and 1921 and has risen in every Census since, hence the term 'great divide' for 1921."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '1 and 2 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
     },
     {
       "id": "FNA-084",
@@ -3703,15 +5023,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "A later age at marriage",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
           "text": "Mortality and sex ratio at birth",
           "is_correct": true,
           "error": null,
+          "label": "A"
+        },
+        {
+          "text": "A later age at marriage",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
@@ -3722,6 +5042,66 @@
         },
         {
           "text": "International migration flows",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-085",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-gender-issues-and-social-justice-174008b3",
+      "microtopic_name": "Gender issues and social justice",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The Equal Remuneration Act, which required equal pay for men and women for the same work or work of a similar nature, was enacted in:",
+      "explanation": {
+        "steps": [
+          "The Equal Remuneration Act was passed in 1976 to give effect to the equal-pay principle in Article 39(d). Its provisions have since been carried into the Code on Wages, 2019."
+        ],
+        "formula_used": "Basis: Equal Remuneration Act, 1976",
+        "trap": "Do not confuse the answer with '1961': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Equal Remuneration Act, 1976"
+        }
+      ],
+      "basis": "Equal Remuneration Act, 1976",
+      "options": [
+        {
+          "text": "2005",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1976",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1961",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1986",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
@@ -3769,15 +5149,15 @@
           "label": "A"
         },
         {
-          "text": "1976",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "1961",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1976",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -3787,7 +5167,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
     },
     {
       "id": "FNA-087",
@@ -3835,19 +5215,79 @@
           "label": "B"
         },
         {
-          "text": "2005",
-          "is_correct": true,
-          "error": null,
+          "text": "2013",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "2013",
+          "text": "2005",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-088",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-gender-issues-and-social-justice-174008b3",
+      "microtopic_name": "Gender issues and social justice",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, complaints from an establishment with fewer than how many workers go to the Local Committee because it has no internal committee?",
+      "explanation": {
+        "steps": [
+          "Employers with ten or more workers must set up their own internal committee to hear complaints. Complaints from smaller establishments go to the Local Committee constituted by the District Officer."
+        ],
+        "formula_used": "Basis: Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+        "trap": "Do not confuse the answer with '5 workers': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013"
+        }
+      ],
+      "basis": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+      "options": [
+        {
+          "text": "10 workers",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "20 workers",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "50 workers",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "5 workers",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-089",
@@ -3883,31 +5323,31 @@
       "basis": "Constitution of India, Article 17",
       "options": [
         {
-          "text": "Article 15",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Article 17",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Article 18",
+          "text": "Article 15",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Article 14",
+          "text": "Article 18",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Article 17",
-          "is_correct": true,
-          "error": null,
+          "text": "Article 14",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-090",
@@ -3943,15 +5383,15 @@
       "basis": "Constitution of India, Article 243D",
       "options": [
         {
-          "text": "One-third",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "One-fourth",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "One-third",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -3967,7 +5407,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "B"
     },
     {
       "id": "FNA-091",
@@ -4075,15 +5515,75 @@
           "label": "B"
         },
         {
+          "text": "Article 21",
+          "is_correct": false,
+          "error": "protects life and personal liberty",
+          "label": "C"
+        },
+        {
           "text": "Article 23",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-093",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-gender-issues-and-social-justice-174008b3",
+      "microtopic_name": "Gender issues and social justice",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the Protection of Women from Domestic Violence Act, 2005:\n1. Its definition of domestic violence covers economic abuse.\n2. It protects women in a relationship in the nature of marriage, not only legally wedded wives.\n3. It provides only criminal punishment and no civil reliefs such as residence orders.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The Act defines domestic violence to include physical, sexual, verbal, emotional and economic abuse and covers any domestic relationship, including live-in relationships in the nature of marriage. It is chiefly a civil law offering protection, residence, monetary and custody orders, so statement 3 is wrong."
+        ],
+        "formula_used": "Basis: Protection of Women from Domestic Violence Act, 2005",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Protection of Women from Domestic Violence Act, 2005"
+        }
+      ],
+      "basis": "Protection of Women from Domestic Violence Act, 2005",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "Article 21",
+          "text": "1 and 3 only",
           "is_correct": false,
-          "error": "protects life and personal liberty",
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
@@ -4129,15 +5629,15 @@
           "label": "A"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "1 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -4147,7 +5647,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-095",
@@ -4208,6 +5708,66 @@
         }
       ],
       "correct_label": "C"
+    },
+    {
+      "id": "FNA-096",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-gender-issues-and-social-justice-174008b3",
+      "microtopic_name": "Gender issues and social justice",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements:\n1. Article 42 directs the State to make provision for just and humane conditions of work and for maternity relief.\n2. Article 51A(e) makes it a fundamental duty of every citizen to renounce practices derogatory to the dignity of women.\n3. A woman can approach the Supreme Court under Article 32 to enforce Article 42 directly.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Article 42 is a Directive Principle in Part IV and Article 51A(e) is a fundamental duty in Part IVA. Directive Principles are not enforceable by any court under Article 37, so statement 3 is wrong."
+        ],
+        "formula_used": "Basis: Constitution of India, Articles 42 and 51A",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Constitution of India, Articles 42 and 51A"
+        }
+      ],
+      "basis": "Constitution of India, Articles 42 and 51A",
+      "options": [
+        {
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
     },
     {
       "id": "FNA-097",
@@ -4429,15 +5989,15 @@
           "label": "A"
         },
         {
-          "text": "Real GDP",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Nominal GDP",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Real GDP",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -4447,7 +6007,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-101",
@@ -4489,25 +6049,25 @@
           "label": "A"
         },
         {
-          "text": "Real GDP / Nominal GDP x 100",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Nominal GDP / Real GDP x 100",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "Nominal GDP - Real GDP",
+          "text": "Real GDP / Nominal GDP x 100",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Nominal GDP / Real GDP x 100",
-          "is_correct": true,
-          "error": null,
+          "text": "Nominal GDP - Real GDP",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-102",
@@ -4549,25 +6109,85 @@
           "label": "A"
         },
         {
-          "text": "Subtracting net factor income",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Subtracting net indirect taxes",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "Adding net indirect taxes",
+          "text": "Subtracting net factor income",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Subtracting net indirect taxes",
-          "is_correct": true,
-          "error": null,
+          "text": "Adding net indirect taxes",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-103",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-measurement-of-growth-national-income-and-per-capita-income-cea20e3f",
+      "microtopic_name": "Measurement of growth — national income and per capita income",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about valuation in national accounts:\n1. GVA at basic prices = GVA at factor cost + production taxes - production subsidies.\n2. GDP at market prices = GVA at basic prices + product taxes - product subsidies.\n3. Land revenue is an example of a product tax.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Production taxes such as land revenue, stamp duty and professional tax are levied regardless of output volume, whereas product taxes such as GST are levied per unit of product. Basic prices include net production taxes; market prices further include net product taxes."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
     },
     {
       "id": "FNA-104",
@@ -4609,15 +6229,15 @@
           "label": "A"
         },
         {
-          "text": "100",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "110",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "100",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -4627,7 +6247,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
     },
     {
       "id": "FNA-105",
@@ -4663,31 +6283,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "NDP at factor cost",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "NNP at factor cost",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "GNP at market prices",
+          "text": "NDP at factor cost",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "GDP at market prices",
+          "text": "GNP at market prices",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "NNP at factor cost",
-          "is_correct": true,
-          "error": null,
+          "text": "GDP at market prices",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-106",
@@ -4729,15 +6349,15 @@
           "label": "A"
         },
         {
-          "text": "350",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "200",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "350",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -4747,7 +6367,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
     },
     {
       "id": "FNA-107",
@@ -4789,15 +6409,15 @@
           "label": "A"
         },
         {
-          "text": "1 and 2 only",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "2 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -4807,7 +6427,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-108",
@@ -4903,15 +6523,15 @@
       "basis": "Constitution of India, Article 30",
       "options": [
         {
-          "text": "Article 30",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Article 29",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Article 30",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -4927,7 +6547,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "B"
     },
     {
       "id": "FNA-110",
@@ -4969,15 +6589,15 @@
           "label": "A"
         },
         {
-          "text": "Language, script or culture",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Caste, creed or clan",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Language, script or culture",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -4987,7 +6607,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-111",
@@ -5029,15 +6649,15 @@
           "label": "A"
         },
         {
-          "text": "Appointment of the Special Officer for minorities",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "Instruction in the mother tongue at primary stage",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Appointment of the Special Officer for minorities",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -5047,7 +6667,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
     },
     {
       "id": "FNA-112",
@@ -5083,21 +6703,21 @@
       "basis": "Constitution of India, Article 350B",
       "options": [
         {
-          "text": "Article 350B",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Article 338",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Article 343",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Article 350B",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -5107,7 +6727,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
     },
     {
       "id": "FNA-113",
@@ -5203,31 +6823,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Adopt the majority culture entirely",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Coexist yet keep distinct identities",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "Live in complete isolation",
+          "text": "Adopt the majority culture entirely",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Merge into one uniform culture",
+          "text": "Live in complete isolation",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "Coexist yet keep distinct identities",
-          "is_correct": true,
-          "error": null,
+          "text": "Merge into one uniform culture",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-115",
@@ -5263,21 +6883,21 @@
       "basis": "Constitution of India, Articles 29 and 30",
       "options": [
         {
-          "text": "1 and 3 only",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "2 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "1, 2 and 3",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -5287,7 +6907,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-116",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-multiculturalism-f88b425a",
+      "microtopic_name": "Multiculturalism",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the Special Officer for Linguistic Minorities:\n1. The officer is appointed by the President.\n2. The officer's reports are laid before each House of Parliament and sent to the State Governments concerned.\n3. The provision was inserted by the Constitution (Seventh Amendment) Act, 1956.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Article 350B, inserted along with Article 350A by the Seventh Amendment of 1956, provides for a presidential appointee who reports to the President. The President causes the reports to be laid before Parliament and sent to the States concerned."
+        ],
+        "formula_used": "Basis: Constitution of India, Article 350B",
+        "trap": "Do not confuse the answer with '1 and 2 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Constitution of India, Article 350B"
+        }
+      ],
+      "basis": "Constitution of India, Article 350B",
+      "options": [
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
     },
     {
       "id": "FNA-117",
@@ -5449,15 +7129,15 @@
           "label": "A"
         },
         {
-          "text": "2 and 3 only",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "1 and 2 only",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -5467,7 +7147,67 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-120",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-multiculturalism-f88b425a",
+      "microtopic_name": "Multiculturalism",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The States Reorganisation Commission, whose report led to the reorganisation of States largely along linguistic lines in 1956, was chaired by:",
+      "explanation": {
+        "steps": [
+          "The Commission was headed by Justice Fazl Ali, with Panikkar and Kunzru as members. Its report formed the basis of the States Reorganisation Act, 1956."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'S. K. Dhar': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "K. M. Panikkar",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "H. N. Kunzru",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "S. K. Dhar",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Fazl Ali",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
     },
     {
       "id": "FNA-121",
@@ -5509,15 +7249,15 @@
           "label": "A"
         },
         {
-          "text": "150 days",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
           "text": "100 days",
           "is_correct": true,
           "error": null,
+          "label": "B"
+        },
+        {
+          "text": "150 days",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -5527,7 +7267,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "B"
     },
     {
       "id": "FNA-122",
@@ -5569,25 +7309,25 @@
           "label": "A"
         },
         {
-          "text": "2001",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "2005",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
-          "text": "1999",
+          "text": "2001",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "2005",
-          "is_correct": true,
-          "error": null,
+          "text": "1999",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "B"
     },
     {
       "id": "FNA-123",
@@ -5683,15 +7423,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Health, education, living standards",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "Income, employment, consumption",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Health, education, living standards",
+          "is_correct": true,
+          "error": null,
           "label": "B"
         },
         {
@@ -5707,7 +7447,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "B"
     },
     {
       "id": "FNA-125",
@@ -5749,19 +7489,319 @@
           "label": "A"
         },
         {
+          "text": "Share of population below poverty line",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
           "text": "Number of households owning land",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Average income gap of the poor",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-126",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-poverty-alleviation-and-employment-generation-in-india-e61c9d7c",
+      "microtopic_name": "Poverty alleviation and employment generation in India",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Under MGNREGA, if a registered applicant is not given work within how many days of applying, a daily unemployment allowance becomes payable?",
+      "explanation": {
+        "steps": [
+          "Work must be provided within fifteen days of the application or of the date from which work is sought. Otherwise the applicant is entitled to an unemployment allowance."
+        ],
+        "formula_used": "Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+        "trap": "Do not confuse the answer with '7 days': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+        }
+      ],
+      "basis": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+      "options": [
+        {
+          "text": "7 days",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "30 days",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Share of population below poverty line",
+          "text": "45 days",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "15 days",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-127",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-poverty-alleviation-and-employment-generation-in-india-e61c9d7c",
+      "microtopic_name": "Poverty alleviation and employment generation in India",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about poverty estimation in India:\n1. The Tendulkar Expert Group used a common poverty line basket, earlier applied to urban areas, for both rural and urban areas.\n2. The Tendulkar Expert Group moved away from calorie norms as the anchor of the poverty line.\n3. The Rangarajan Expert Group simply reverted to the Lakdawala methodology without change.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Tendulkar anchored both rural and urban lines to the urban poverty line basket and dropped calorie intake as the anchor, also adding health and education spending. Rangarajan built fresh baskets with calorie, protein and fat norms, so statement 3 is wrong."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "Average income gap of the poor",
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-128",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-poverty-alleviation-and-employment-generation-in-india-e61c9d7c",
+      "microtopic_name": "Poverty alleviation and employment generation in India",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the Rangarajan Expert Group on poverty measurement:\n1. It considered protein and fat requirements in addition to calories.\n2. It used a single common consumption basket for rural and urban areas.\n3. It was set up after public debate over the poverty line derived from the Tendulkar method.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Rangarajan drew separate rural and urban poverty line baskets covering food needs (calories, protein, fat) and normative non-food spending. It was constituted after controversy over the poverty lines derived from the Tendulkar method."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '1 and 2 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-129",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-poverty-alleviation-and-employment-generation-in-india-e61c9d7c",
+      "microtopic_name": "Poverty alleviation and employment generation in India",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about MGNREGA:\n1. Work is provided on demand to adult members of rural households willing to do unskilled manual work.\n2. Priority is given to women so that at least one-third of beneficiaries are women.\n3. Use of contractors and labour-displacing machinery is encouraged to speed up works.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The scheme is demand-driven and the Act requires that at least one-third of beneficiaries be women. Contractors are prohibited and machinery that displaces labour is to be avoided, so statement 3 is wrong."
+        ],
+        "formula_used": "Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+        }
+      ],
+      "basis": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+      "options": [
+        {
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "FNA-130",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-poverty-alleviation-and-employment-generation-in-india-e61c9d7c",
+      "microtopic_name": "Poverty alleviation and employment generation in India",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Under the Alkire-Foster method used in the global MPI, a person is identified as multidimensionally poor when deprived in at least:",
+      "explanation": {
+        "steps": [
+          "The global MPI uses a cut-off of one-third of the weighted indicators to identify the poor. Those deprived in 20 to 33 per cent are classed as vulnerable to poverty."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'One-half of weighted indicators': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "One-half of weighted indicators",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Two-thirds of weighted indicators",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "One-third of weighted indicators",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "One-fourth of weighted indicators",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
@@ -5869,15 +7909,15 @@
           "label": "A"
         },
         {
-          "text": "1, 2 and 3",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "2 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -5887,7 +7927,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     },
     {
       "id": "FNA-133",
@@ -5983,21 +8023,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "21",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "17",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "8",
+          "text": "21",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "17",
-          "is_correct": true,
-          "error": null,
+          "text": "8",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -6007,7 +8047,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-135",
@@ -6163,15 +8203,15 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Protection of the ozone layer",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
           "text": "Greenhouse gas emission cuts",
           "is_correct": true,
           "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Protection of the ozone layer",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
@@ -6187,7 +8227,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "A"
     },
     {
       "id": "FNA-138",
@@ -6235,19 +8275,19 @@
           "label": "B"
         },
         {
-          "text": "One barrel of oil equivalent",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "C"
-        },
-        {
           "text": "One tonne of CO2 equivalent",
           "is_correct": true,
           "error": null,
+          "label": "C"
+        },
+        {
+          "text": "One barrel of oil equivalent",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "C"
     },
     {
       "id": "FNA-139",
@@ -6370,6 +8410,126 @@
       "correct_label": "A"
     },
     {
+      "id": "FNA-141",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-sustainable-development-and-environmental-issues-61921a20",
+      "microtopic_name": "Sustainable development and environmental issues",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about the Forest Rights Act, 2006:\n1. It recognises both individual and community forest rights.\n2. The Gram Sabha is the authority to initiate the process of determining forest rights.\n3. It applies only to Scheduled Tribes and not to other traditional forest dwellers.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "The Act covers forest-dwelling Scheduled Tribes and other traditional forest dwellers, so statement 3 is wrong. The Act makes the Gram Sabha the authority that initiates the process of determining rights."
+        ],
+        "formula_used": "Basis: Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006"
+        }
+      ],
+      "basis": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+      "options": [
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "FNA-142",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-sustainable-development-and-environmental-issues-61921a20",
+      "microtopic_name": "Sustainable development and environmental issues",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Parliament enacted the Environment (Protection) Act, 1986 drawing on Article 253, which relates to:",
+      "explanation": {
+        "steps": [
+          "Article 253 lets Parliament legislate for any part of India to implement treaties and decisions of international conferences. The Act gave effect to decisions of the 1972 Stockholm Conference."
+        ],
+        "formula_used": "Basis: Constitution of India, Article 253",
+        "trap": "Do not confuse the answer with 'Protection of forests and wildlife': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": true,
+      "source_refs": [
+        {
+          "type": "statutory_or_standard",
+          "note": "Constitution of India, Article 253"
+        }
+      ],
+      "basis": "Constitution of India, Article 253",
+      "options": [
+        {
+          "text": "Implementing international agreements",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Residuary legislative powers",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Protection of forests and wildlife",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Concurrent List legislation",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
       "id": "FNA-143",
       "subject": "financial-awareness",
       "microtopic_slug": "fawa-sustainable-development-and-environmental-issues-61921a20",
@@ -6403,21 +8563,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Potential GDP",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "Green GDP",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "GDP deflator",
+          "text": "Potential GDP",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "Green GDP",
-          "is_correct": true,
-          "error": null,
+          "text": "GDP deflator",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
@@ -6427,7 +8587,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "C"
+      "correct_label": "A"
     },
     {
       "id": "FNA-144",
@@ -6463,31 +8623,91 @@
       "basis": "Constitution of India, Articles 48A and 51A(g)",
       "options": [
         {
-          "text": "1, 2 and 3",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "2 and 3 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "1 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "1 and 2 only",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "D"
+    },
+    {
+      "id": "FNA-145",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
+      "microtopic_name": "Urbanisation and migration",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "A place with no municipality or other urban local body that still meets the Census tests of population size, density and non-farm work is classified as a:",
+      "explanation": {
+        "steps": [
+          "A census town is treated as urban because it meets the Census demographic and economic tests, even though it has no urban local body. A statutory town, by contrast, is urban because it has a notified urban local body."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Statutory town': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Notified area",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Census town",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Urban outgrowth",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Statutory town",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
     },
     {
       "id": "FNA-146",
@@ -6550,66 +8770,6 @@
       "correct_label": "A"
     },
     {
-      "id": "FNA-147",
-      "subject": "financial-awareness",
-      "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
-      "microtopic_name": "Urbanisation and migration",
-      "exams": [
-        "ifsca"
-      ],
-      "rubric_level": "L1",
-      "difficulty": "easy",
-      "exam_tier": "foundation",
-      "question_kind": "conceptual",
-      "stimulus_group": null,
-      "stem": "What is the minimum population required for a place to qualify as a census town?",
-      "explanation": {
-        "steps": [
-          "A census town must have at least 5,000 people along with the workforce and density tests. All three conditions must be met together."
-        ],
-        "formula_used": "Basis: concept",
-        "trap": "Do not confuse the answer with '2,000': plausible confusion with a related concept."
-      },
-      "source_kind": "authored",
-      "provenance": "ai_drafted",
-      "review_status": "draft",
-      "verify_fact": false,
-      "source_refs": [
-        {
-          "type": "pattern_only",
-          "note": "concept"
-        }
-      ],
-      "basis": "concept",
-      "options": [
-        {
-          "text": "20,000",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "A"
-        },
-        {
-          "text": "2,000",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "B"
-        },
-        {
-          "text": "5,000",
-          "is_correct": true,
-          "error": null,
-          "label": "C"
-        },
-        {
-          "text": "10,000",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
-          "label": "D"
-        }
-      ],
-      "correct_label": "C"
-    },
-    {
       "id": "FNA-148",
       "subject": "financial-awareness",
       "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
@@ -6643,21 +8803,21 @@
       "basis": "concept",
       "options": [
         {
-          "text": "Seasonal migration",
-          "is_correct": true,
-          "error": null,
-          "label": "A"
-        },
-        {
           "text": "International migration",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "B"
+          "label": "A"
         },
         {
           "text": "Forced migration",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Seasonal migration",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -6667,7 +8827,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "A"
+      "correct_label": "C"
     },
     {
       "id": "FNA-149",
@@ -6763,31 +8923,31 @@
       "basis": "concept",
       "options": [
         {
-          "text": "10,00,000",
-          "is_correct": false,
-          "error": "plausible confusion with a related concept",
+          "text": "1,00,000",
+          "is_correct": true,
+          "error": null,
           "label": "A"
         },
         {
-          "text": "50,000",
+          "text": "10,00,000",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "B"
         },
         {
-          "text": "20,000",
+          "text": "50,000",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "1,00,000",
-          "is_correct": true,
-          "error": null,
+          "text": "20,000",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
           "label": "D"
         }
       ],
-      "correct_label": "D"
+      "correct_label": "A"
     },
     {
       "id": "FNA-151",
@@ -6910,6 +9070,126 @@
       "correct_label": "B"
     },
     {
+      "id": "FNA-153",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
+      "microtopic_name": "Urbanisation and migration",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Consider the following statements about census towns in India:\n1. They are identified by the Census on demographic and economic tests, not by a state notification.\n2. A census town may remain under the administration of a Gram Panchayat.\n3. They are by definition governed by an urban local body.\nWhich of the statements given above is/are correct?",
+      "explanation": {
+        "steps": [
+          "Census towns qualify on demographic and economic criteria and are often still administered by rural Panchayats. A place with an urban local body is a statutory town, so statement 3 is wrong."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "1 and 2 only",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "2 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "1, 2 and 3",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "1 and 3 only",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "FNA-154",
+      "subject": "financial-awareness",
+      "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
+      "microtopic_name": "Urbanisation and migration",
+      "exams": [
+        "ifsca"
+      ],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "In the Census, a person whose previous usual residence differs from the place of enumeration is counted as a migrant on the basis of:",
+      "explanation": {
+        "steps": [
+          "The Census records migration on two bases, place of birth and place of last residence. A person whose last usual residence differs from the place of enumeration is a migrant by last residence."
+        ],
+        "formula_used": "Basis: concept",
+        "trap": "Do not confuse the answer with 'Place of birth': plausible confusion with a related concept."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "concept"
+        }
+      ],
+      "basis": "concept",
+      "options": [
+        {
+          "text": "Place of birth",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "A"
+        },
+        {
+          "text": "Place of registration",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Place of work",
+          "is_correct": false,
+          "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Place of last residence",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
       "id": "FNA-155",
       "subject": "financial-awareness",
       "microtopic_slug": "fawa-urbanisation-and-migration-851c595d",
@@ -6949,25 +9229,25 @@
           "label": "A"
         },
         {
-          "text": "Over-urbanisation",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Re-urbanisation",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
-          "label": "C"
+          "label": "B"
         },
         {
           "text": "Suburbanisation",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "C"
+        },
+        {
+          "text": "Over-urbanisation",
+          "is_correct": true,
+          "error": null,
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "D"
     },
     {
       "id": "FNA-156",
@@ -7009,15 +9289,15 @@
           "label": "A"
         },
         {
-          "text": "Subsistence to capitalist sector",
-          "is_correct": true,
-          "error": null,
-          "label": "B"
-        },
-        {
           "text": "Capitalist to subsistence sector",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
+          "label": "B"
+        },
+        {
+          "text": "Subsistence to capitalist sector",
+          "is_correct": true,
+          "error": null,
           "label": "C"
         },
         {
@@ -7027,7 +9307,7 @@
           "label": "D"
         }
       ],
-      "correct_label": "B"
+      "correct_label": "C"
     }
   ]
 }

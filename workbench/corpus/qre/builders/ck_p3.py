@@ -58,12 +58,11 @@ def add_all(k):
                ("Subject", "Subject is not an address field.")],
         "The To field is for primary recipients, while CC is used for people who are copied for information. BCC is reserved for cases where a recipient's address should stay hidden.",
         trap="Using BCC for ordinary information copies, which hides the copy from others.")
-    k.o("Consider the following statements about email folders:\n1. The Spam folder is also called the Junk folder in many email clients.\n2. The Sent folder keeps copies of messages that have been sent.\n3. Messages in the Drafts folder are delivered automatically after a fixed period.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about email folders:\n1. Some email clients label the spam folder as Junk instead of Spam.\n2. The Sent folder keeps copies of messages that have been sent.\n3. Messages in the Drafts folder are delivered automatically after a fixed period.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "Statement 2 is also correct."),
                          ("2 and 3 only", "Statement 3 is false; drafts are never sent automatically."),
                          ("1, 2 and 3", "Statement 3 is false.")],
-        "Spam and Junk are two names for the folder of filtered unwanted mail, and Sent holds copies of sent messages. A draft is sent only when the user chooses to send it.",
-        doubt=(1, "folder naming varies by client; 'many clients' wording relied on"))
+        "Spam and Junk are two names for the folder of filtered unwanted mail, and Sent holds copies of sent messages. A draft is sent only when the user chooses to send it.")
 
     # ================= Internet protocols and addressing =================
     k.mt("ck-internet-protocols-and-addressing")
@@ -106,12 +105,11 @@ def add_all(k):
                 ("256", "No IP version uses 256-bit addresses.")],
         "An IPv6 address is 128 bits long, written as eight groups of hexadecimal digits. This vastly expands the address space compared with 32-bit IPv4.",
         basis="RFC 8200 (IPv6)", lv="L2", trap="Mixing up the IPv4 length (32 bits) with IPv6.")
-    k.o("Consider the following statements about email retrieval protocols:\n1. IMAP keeps messages on the server so that the same mailbox can be viewed from several devices.\n2. POP3 typically downloads messages to one device and may delete them from the server.\n3. The default port for POP3 is 143.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about email retrieval protocols:\n1. IMAP keeps messages on the server so that the same mailbox can be viewed from several devices.\n2. POP3 is designed mainly to download messages to one device, optionally deleting them from the server.\n3. The default port for POP3 is 143.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "Statement 2 is also correct."),
                          ("2 and 3 only", "Statement 3 is false."),
                          ("1, 2 and 3", "Statement 3 is false; 143 is the IMAP port.")],
-        "IMAP synchronises a server-side mailbox across devices, while POP3 traditionally downloads mail to a single device. POP3 uses port 110 and IMAP uses port 143.",
-        doubt=(1, "POP3 deletion behaviour is configurable; 'typically ... may delete' wording relied on"))
+        "IMAP synchronises a server-side mailbox across devices, while POP3 traditionally downloads mail to a single device. POP3 uses port 110 and IMAP uses port 143.")
     k.o("Which application protocol uses port 53 by default?",
         "DNS", [("SMTP", "SMTP uses port 25."),
                 ("POP3", "POP3 uses port 110."),
@@ -129,7 +127,7 @@ def add_all(k):
                                                  ("Encrypting the transferred files", "Plain FTP has no encryption."),
                                                  ("Resolving the server's domain name", "Name resolution is DNS on port 53.")],
         "FTP uses separate connections: port 21 carries the control channel (commands and replies). In active mode, file data travels over port 20.",
-        lv="L3", doubt=(1, "port 20 applies to active mode; passive mode uses negotiated ports"),
+        lv="L3",
         trap="Assuming one FTP port carries both commands and data.")
 
     # ================= Network topologies =================
@@ -176,25 +174,24 @@ def add_all(k):
                                                      ("To encrypt the data on the cable", "Terminators do no encryption.")],
         "Terminators absorb the signal at the ends of the bus so it does not bounce back. Reflected signals would otherwise collide with new transmissions.",
         trap="Thinking terminators amplify the signal.")
-    k.o("Token passing as a method of controlling access to the medium is most closely associated with which topology?",
-        "Ring", [("Bus", "Classic Ethernet bus used CSMA/CD, not tokens."),
-                 ("Star", "A star relies on the central device, not a circulating token."),
-                 ("Mesh", "Mesh uses dedicated links, so no shared token is needed.")],
+    k.o("In an IEEE 802.5 Token Ring network, a station may transmit data only when it:",
+        "Holds the circulating token", [("Senses that the cable is idle", "That is carrier sensing, as in Ethernet CSMA/CD."),
+                                        ("Detects a collision", "Token Ring avoids collisions altogether."),
+                                        ("Gets approval from a server", "No server grants turns in Token Ring.")],
         "In a Token Ring network a special frame called a token circulates around the ring, and only the holder may transmit. This avoids collisions on the shared medium.",
-        basis="IEEE 802.5 (Token Ring)", doubt=(1, "token passing was also used on token bus (IEEE 802.4); ring is the standard exam answer"),
-        trap="Choosing bus because classic Ethernet shared a medium.")
+        basis="IEEE 802.5 (Token Ring)",
+        trap="Confusing token passing with Ethernet's carrier sensing.")
     k.o("In a full mesh network of 8 devices, how many network ports does each device need for its direct links?",
         "7", [("8", "A device does not link to itself."),
               ("28", "28 is the total number of links, not ports per device."),
               ("56", "56 is n(n-1), double-counting links.")],
         "Each device in a full mesh links to every other device, so it needs n-1 ports. With 8 devices, each needs 7 ports.",
         lv="L3", trap="Confusing ports per device (n-1) with total links n(n-1)/2.")
-    k.o("Consider the following statements:\n1. A mesh topology offers high redundancy because there are multiple paths between nodes.\n2. A bus topology generally needs more cable than a star topology for the same devices.\n3. Faults are easier to isolate in a star topology than in a bus topology.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements:\n1. A mesh topology offers high redundancy because there are multiple paths between nodes.\n2. A star topology keeps working normally if its central hub fails.\n3. Faults are easier to isolate in a star topology than in a bus topology.\nWhich of the statements given above is/are correct?",
         "1 and 3 only", [("1 only", "Statement 3 is also correct."),
-                         ("2 and 3 only", "Statement 2 is false; bus usually needs the least cable."),
+                         ("2 and 3 only", "Statement 2 is false; the hub is a single point of failure."),
                          ("1, 2 and 3", "Statement 2 is false.")],
-        "Mesh networks are redundant because traffic can take alternative paths. A bus generally uses less cable than a star, but a fault on its shared cable is harder to locate than a fault on one star spoke.",
-        doubt=(2, "cable length comparison is a textbook generalisation and depends on physical layout"))
+        "Mesh networks are redundant because traffic can take alternative paths. In a star the central hub is a single point of failure, but a fault on one spoke is easy to isolate, unlike a fault on a shared bus cable.")
 
     # ================= Network types and scale =================
     k.mt("ck-network-types-and-scale")
@@ -234,12 +231,11 @@ def add_all(k):
                                ("LAN, MAN, PAN, WAN", "A PAN is the smallest.")],
         "A PAN covers one person, a LAN a building or campus, a MAN a city and a WAN a country or the world. Coverage therefore rises from PAN to WAN.",
         lv="L2", trap="Placing PAN above LAN.")
-    k.o("Consider the following statements:\n1. A LAN is usually owned and managed by a single organisation.\n2. WANs often rely on leased lines or links from telecom carriers.\n3. LANs generally offer lower data rates than WANs.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements:\n1. A LAN is usually owned and managed by a single organisation.\n2. WANs often rely on leased lines or links from telecom carriers.\n3. A LAN needs leased telecom lines to link computers within one office building.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "Statement 2 is also correct."),
-                         ("2 and 3 only", "Statement 3 is false; LANs are usually faster."),
+                         ("2 and 3 only", "Statement 3 is false; a LAN uses its own cabling or Wi-Fi."),
                          ("1, 2 and 3", "Statement 3 is false.")],
-        "A LAN is typically privately owned and, being short-range, usually offers higher data rates than a WAN. WANs commonly use carrier-provided or leased links to span long distances.",
-        doubt=(2, "speed comparison is a textbook generalisation; high-capacity WAN links exist"))
+        "A LAN is typically privately owned, and WANs commonly use carrier-provided or leased links to span long distances. Within one building a LAN runs over the organisation's own cabling or Wi-Fi, so statement 3 is false.")
     k.o("In which network model does every computer act both as a client and as a server, sharing resources directly without a dedicated server?",
         "Peer-to-peer", [("Client-server", "Client-server relies on dedicated servers."),
                          ("Mainframe", "A mainframe model centralises processing."),
@@ -296,7 +292,6 @@ def add_all(k):
                    ("Hub", "A hub does not filter traffic."),
                    ("Modem", "A modem converts signals for a service line.")],
         "A bridge links two LAN segments and passes a frame across only if its destination MAC address is on the other side. A switch is essentially a multi-port bridge.",
-        doubt=(1, "bridge/switch distinction is a textbook simplification"),
         trap="Choosing router, which works with IP addresses.")
     k.o("Consider the following statements:\n1. A hub forwards incoming data to all of its ports.\n2. A switch learns the MAC addresses of devices connected to its ports.\n3. A router maintains a routing table to choose paths for packets.\nWhich of the statements given above is/are correct?",
         "1, 2 and 3", [("1 and 2 only", "Statement 3 is also correct."),
@@ -356,11 +351,11 @@ def add_all(k):
         "The private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16-172.31) and 192.168.0.0/16. Such addresses are used inside organisations and are not routed on the public internet.",
         basis="RFC 1918", lv="L3", trap="Assuming all 172.x addresses are private.")
     k.o("In classful IPv4 addressing, an address whose first octet lies between 128 and 191 belongs to which class?",
-        "Class B", [("Class A", "Class A covers first octets 1 to 126."),
+        "Class B", [("Class A", "Class A first octets are all below 128."),
                     ("Class C", "Class C covers 192 to 223."),
                     ("Class D", "Class D (224 to 239) is for multicast.")],
         "Class B addresses have a first octet from 128 to 191 and a default mask of 255.255.0.0. Classful addressing has largely been replaced by CIDR but remains a standard exam concept.",
-        lv="L2", doubt=(1, "Class A boundary quoted as 1-126 because 127 is reserved for loopback; some texts say 0-127"),
+        lv="L2",
         trap="Mixing up the Class B and Class C ranges.")
     k.o("A network uses the subnet mask 255.255.255.0 (/24). How many usable host addresses does one such subnet provide?",
         "254", [("256", "Two addresses are reserved for network and broadcast."),
@@ -368,13 +363,12 @@ def add_all(k):
                 ("252", "Only two addresses are reserved, not four.")],
         "A /24 mask leaves 8 host bits, giving 2^8 = 256 addresses. Subtracting the network and broadcast addresses leaves 254 usable hosts.",
         lv="L3", trap="Forgetting to subtract the network and broadcast addresses.")
-    k.o("Consider the following statements about the OSI layers at which devices mainly operate:\n1. A router operates at the Network layer.\n2. A switch operates at the Data link layer.\n3. A hub operates at the Transport layer.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about the OSI layers at which devices mainly operate:\n1. A router operates at the Network layer.\n2. An ordinary unmanaged switch operates at the Data link layer.\n3. A hub operates at the Transport layer.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "Statement 2 is also correct."),
                          ("2 and 3 only", "Statement 3 is false; a hub is a Physical layer device."),
                          ("1, 2 and 3", "Statement 3 is false.")],
         "Routers work at layer 3 using IP addresses and switches at layer 2 using MAC addresses. A hub only repeats signals, so it is a layer 1 (Physical) device.",
         basis="OSI reference model, ISO/IEC 7498-1",
-        doubt=(1, "multilayer (layer 3) switches exist; the classic layer 2 mapping is assumed"),
         trap="Placing the hub above the Physical layer.")
     k.o("The IPv4 address 127.0.0.1 is reserved for which purpose?",
         "Loopback to the local host", [("Broadcast to all hosts", "Limited broadcast is 255.255.255.255."),
@@ -420,7 +414,7 @@ def add_all(k):
                          ("1 and 2 only", "Statement 2 is false; the network can still see the traffic."),
                          ("1, 2 and 3", "Statement 2 is false.")],
         "Private mode stops the browser from saving local history, cookies and form data after the session ends, but downloaded files stay on the device. It does not hide activity from the network operator, the ISP or the websites visited.",
-        lv="L3", doubt=(1, "browser implementations differ in detail; core behaviour assumed"),
+        lv="L3",
         trap="Believing private mode makes the user anonymous on the network.")
     k.o("A customer sees the padlock icon on a website that imitates a bank's login page. What does the padlock actually guarantee?",
         "The connection is encrypted", [("The site belongs to the bank", "Fraud sites can also obtain certificates."),

@@ -41,12 +41,14 @@ def add_all(k):
         "Mainframes are built for high-volume transaction processing, many concurrent users and high reliability. "
         "Supercomputers are designed instead for raw calculation speed on complex scientific problems.",
         trap="Supercomputers are faster at calculation but are not built for bulk transaction processing.")
-    k.o("An intensive-care monitor measures a patient's continuously varying signals and converts them into discrete values "
-        "for computation and display. Such a machine is best classified as a:",
-        "Hybrid computer", ["Analogue computer", "Digital computer", "Optical computer"],
-        "A hybrid computer combines analogue measurement of continuous quantities with digital processing. "
-        "Hospital ICU monitors are the standard textbook example of hybrid computers.",
-        doubt=(2, "Textbook classification; many modern monitors are effectively digital systems with analogue sensors."))
+    k.o("Consider the following statements:\n"
+        "1. An analogue computer works on continuously varying physical quantities such as voltage or pressure.\n"
+        "2. A digital computer represents data as discrete values, ultimately as binary digits.\n"
+        "3. Analogue computers generally give more exact results than digital computers.\n" + S,
+        "1 and 2 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
+        "Analogue machines measure continuous quantities, while digital machines work with discrete binary values. "
+        "Because analogue results are limited by measurement precision, digital computers are the more accurate of the two, so statement 3 is wrong.",
+        lv="L2")
     k.o("Consider the following statements:\n"
         "1. In the von Neumann architecture, program instructions and data are held in the same memory.\n"
         "2. The Harvard architecture uses separate memories and pathways for instructions and data.\n"
@@ -103,14 +105,13 @@ def add_all(k):
         "Edge computing", ["Grid computing", "Cloud computing", "Utility computing"],
         "Edge computing processes data close to where it is generated, cutting delay and bandwidth use. "
         "Cloud computing centralises processing in remote data centres.")
-    k.o("Pooling the idle resources of many geographically dispersed, loosely coupled computers belonging to different "
-        "owners to work on one large problem is known as:",
-        "Grid computing", [("Cluster computing", "uses tightly coupled machines, usually at one site under one owner"),
-                           ("Edge computing", "processes data near its source"),
-                           ("Serverless computing", "a cloud execution model for running functions")],
-        "Grid computing links heterogeneous, distributed machines into a virtual supercomputer. "
-        "Cluster computing, by contrast, uses tightly coupled, usually co-located nodes managed as one system.",
-        doubt=(1, "Grid and cluster boundaries are blurred in practice; key rests on the 'dispersed, loosely coupled' wording."))
+    k.o("In quantum computing, the property by which two qubits share a joint state, so that their measurement results "
+        "remain correlated however far apart they are, is called:",
+        "Entanglement", [("Superposition", "describes a single qubit holding a combination of 0 and 1"),
+                         ("Decoherence", "is the loss of a quantum state through interaction with the surroundings"),
+                         ("Tunnelling", "is a particle passing through an energy barrier")],
+        "Entangled qubits cannot be described independently of each other, which quantum algorithms exploit. "
+        "Superposition, by contrast, describes one qubit being in a combination of 0 and 1.")
     k.o("A cloud infrastructure provisioned for exclusive use by several organisations that share common concerns, such as "
         "a group of banks with the same compliance needs, is a:",
         "Community cloud", ["Public cloud", "Private cloud", "Hybrid cloud"],
@@ -156,12 +157,12 @@ def add_all(k):
         "The fifth generation aims at machines that use artificial intelligence and natural-language processing, built on parallel processing.")
     k.o("Consider the following statements:\n"
         "1. First-generation computers were programmed mainly in machine language.\n"
-        "2. High-level languages such as FORTRAN and COBOL came into use during the second generation.\n"
-        "3. Third-generation computers introduced keyboards, monitors and operating systems that allowed multiprogramming.\n" + S,
-        "1, 2 and 3", ["1 and 2 only", "2 and 3 only", "1 and 3 only"],
-        "All three are the standard descriptions of these generations. "
-        "Machine language dominated the first generation, early high-level languages arrived with transistors, and ICs brought interactive terminals and operating systems.",
-        lv="L2", doubt=(2, "Generation boundaries are textbook generalisations; FORTRAN appeared in 1957 at the first/second transition."))
+        "2. Third-generation computers were built using integrated circuits.\n"
+        "3. Transistors were the defining switching technology of the fourth generation.\n" + S,
+        "1 and 2 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
+        "First-generation machines were programmed in machine language, and integrated circuits define the third generation. "
+        "Transistors define the second generation, while the fourth is marked by VLSI microprocessors, so statement 3 is wrong.",
+        lv="L2")
     k.o("Which sequence correctly orders these switching technologies from oldest to newest?",
         "Valve, transistor, IC, VLSI chip", ["Transistor, valve, IC, VLSI chip", "Valve, IC, transistor, VLSI chip",
                                               "Valve, transistor, VLSI chip, IC"],
@@ -173,19 +174,16 @@ def add_all(k):
         "Intel was founded only in 1968.", lv="L2")
     k.o("The integrated circuit is credited to two inventors who worked independently: Jack Kilby of Texas Instruments and:",
         "Robert Noyce", ["Gordon Moore", "William Shockley", "Ted Hoff"],
-        "Kilby built a germanium IC in 1958 and Noyce, at Fairchild Semiconductor, developed a practical silicon IC in 1959. "
-        "Ted Hoff is associated with the Intel 4004 microprocessor.",
-        doubt=(1, "Years 1958/1959 widely cited; joint credit is standard but Kilby alone received the Nobel Prize."))
-    k.o("Which is widely regarded as the first commercially available single-chip microprocessor?",
-        "Intel 4004", ["Intel 8086", "Zilog Z80", "Motorola 6800"],
-        "The 4-bit Intel 4004, released in 1971, placed a complete CPU on one chip. "
-        "The 8086, Z80 and 6800 all came later in the 1970s.",
-        doubt=(1, "Some historians cite earlier or contemporaneous chips (e.g. TMS1000, CADC); 4004 is the standard exam answer."))
-    k.o("Moore's law, in its commonly cited form, predicts that roughly every two years the following approximately doubles:",
+        "Kilby at Texas Instruments and Noyce at Fairchild Semiconductor developed the integrated circuit independently at the end of the 1950s. "
+        "Shockley co-invented the transistor, and Ted Hoff is associated with the Intel 4004 microprocessor.")
+    k.o("The Intel 4004 of 1971, which placed a complete CPU on a single integrated circuit, processed data in words of:",
+        "4 bits", ["8 bits", "16 bits", "32 bits"],
+        "The 4004 was a 4-bit microprocessor. "
+        "Its successor, the 8008, moved to 8 bits, and the later 8086 introduced 16-bit processing.", lv="L2")
+    k.o("Moore's law is an observation about the steady, regular doubling over time of the:",
         "Transistors per chip", ["Processor clock speed", "Cost of a chip", "Hard disk capacity"],
-        "Gordon Moore observed that the number of transistors on an integrated circuit doubles about every two years. "
-        "Clock speed is often confused with it but is not what the law describes.",
-        doubt=(1, "Moore's original 1965 paper said yearly; revised to two years in 1975. Exam usage is 'about two years'."))
+        "Gordon Moore observed that the number of transistors that can be placed on an integrated circuit doubles at a regular interval. "
+        "Clock speed is often confused with it but is not what the law describes.")
     k.o("Which sequence correctly orders scales of integration from the fewest to the most components per chip?",
         "SSI, MSI, LSI, VLSI", ["MSI, SSI, LSI, VLSI", "SSI, LSI, MSI, VLSI", "SSI, MSI, VLSI, LSI"],
         "Small-scale, medium-scale, large-scale and very-large-scale integration describe progressively denser chips. "
@@ -196,10 +194,10 @@ def add_all(k):
     k.f("Who is popularly known as the 'Father of the Computer'?",
         "Charles Babbage", ["Alan Turing", "John von Neumann", "Blaise Pascal"],
         "Charles Babbage designed the Difference Engine and the Analytical Engine, the first concept of a programmable mechanical computer.")
-    k.f("Who is widely regarded as the first computer programmer for her notes on the Analytical Engine?",
-        "Ada Lovelace", ["Grace Hopper", "Margaret Hamilton", "Hedy Lamarr"],
-        "Ada Lovelace published an algorithm for computing Bernoulli numbers on Babbage's Analytical Engine in 1843.",
-        doubt=(1, "Attribution as 'first programmer' is conventional; some historians credit Babbage's own earlier programs."))
+    k.f("Ada Lovelace is remembered in computing history chiefly for her published notes on which machine?",
+        "Analytical Engine", ["Difference Engine", "Jacquard loom", "Pascaline"],
+        "Ada Lovelace's notes on Charles Babbage's Analytical Engine included a method for computing Bernoulli numbers on it. "
+        "This is often cited as the first published computer program.")
     k.f("The World Wide Web was invented by:",
         "Tim Berners-Lee", ["Vint Cerf", "Bill Gates", "Ray Tomlinson"],
         "Tim Berners-Lee proposed the Web at CERN in 1989, creating HTTP, HTML and the first browser.",
@@ -244,10 +242,13 @@ def add_all(k):
         "1 and 3 only", ["1 and 2 only", "2 and 3 only", "1, 2 and 3"],
         "TCP/IP was designed by Vint Cerf and Robert Kahn, while Berners-Lee created the World Wide Web. "
         "Von Neumann described the stored-program design, and Tomlinson sent the first networked email on ARPANET.")
-    k.o("PARAM, the indigenous supercomputer series that made India a supercomputing nation, was developed by:",
-        "C-DAC", ["ISRO", "BARC", "DRDO"],
-        "The Centre for Development of Advanced Computing (C-DAC), Pune, built PARAM 8000 in 1991 after India was denied supercomputer imports.",
-        lv="L2", doubt=(1, "PARAM 8000 year commonly given as 1991; some sources say 1990."))
+    k.o("Consider the following statements about India's PARAM supercomputers:\n"
+        "1. They were developed by the Centre for Development of Advanced Computing (C-DAC).\n"
+        "2. C-DAC was set up after India was denied the import of a supercomputer.\n"
+        "3. The first PARAM machines were imported from the United States.\n" + S,
+        "1 and 2 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
+        "C-DAC was established to build supercomputers indigenously after an import was refused, and the PARAM series was the result. "
+        "Being indigenous, PARAM was not imported, so statement 3 is wrong.", lv="L2")
 
     # ================= Programming languages and their generations =================
     k.mt("ck-programming-languages")
@@ -274,14 +275,21 @@ def add_all(k):
         "1 and 2 only", ["2 and 3 only", "1 only", "1, 2 and 3"],
         "Compilation produces a standalone executable, while an interpreter must be present each time and halts at the first error. "
         "Because interpretation translates during every run, it is generally slower, so statement 3 is wrong.")
-    k.o("SQL, in which the user states what data is wanted rather than how to retrieve it, is usually classed as a:",
-        "Fourth-generation language", ["Third-generation language", "Second-generation language", "Fifth-generation language"],
-        "Fourth-generation languages are non-procedural and closer to human language, with query languages such as SQL the standard example.",
-        doubt=(1, "Generation labels are informal; SQL as 4GL is the standard exam classification."))
-    k.o("Prolog, a declarative logic-programming language used in artificial intelligence, is commonly classed as a:",
-        "Fifth-generation language", ["Fourth-generation language", "Third-generation language", "Second-generation language"],
-        "Fifth-generation languages solve problems through constraints and logic rather than written algorithms, and Prolog is the usual example.",
-        doubt=(2, "Generation labels are informal; some texts call Prolog a 4GL or simply a declarative 3GL."))
+    k.o("Consider the following statements:\n"
+        "1. SQL is declarative: a query states what data is wanted, not the steps to fetch it.\n"
+        "2. Prolog is a logic-programming language used in artificial intelligence.\n"
+        "3. COBOL was designed chiefly for scientific and engineering computation.\n" + S,
+        "1 and 2 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
+        "SQL is declarative, and Prolog expresses programs as facts and logical rules. "
+        "COBOL was designed for business data processing, while FORTRAN served scientific work, so statement 3 is wrong.")
+    k.o("A program compiles without any error message but prints a wrong total because a formula uses '+' where '-' "
+        "was needed. This is a:",
+        "Logical error", [("Syntax error", "the compiler would have reported it"),
+                          ("Compilation error", "the program compiled successfully"),
+                          ("Linker error", "linking succeeded, since the program ran")],
+        "A logical error lets a program run but produce wrong results, and no translator can detect it automatically. "
+        "Syntax errors break the language's rules and are caught during compilation.",
+        trap="A program that compiles and runs can still be wrong; compilers catch only rule violations.")
     k.o("Which program combines separately compiled object modules and library routines into a single executable file?",
         "Linker", [("Loader", "places an already-built executable into memory for running"),
                    ("Debugger", "helps find errors"), ("Assembler", "translates assembly code")],
@@ -332,11 +340,10 @@ def add_all(k):
     k.o("Consider the following statements:\n"
         "1. PNG uses lossless compression.\n"
         "2. JPEG reduces file size by permanently discarding some image data.\n"
-        "3. A GIF image can display millions of colours in a single frame.\n" + S,
+        "3. Re-saving a JPEG photograph as PNG restores the detail lost in JPEG compression.\n" + S,
         "1 and 2 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
         "PNG is lossless and JPEG is lossy. "
-        "GIF uses an 8-bit palette of at most 256 colours per frame, so statement 3 is wrong.",
-        doubt=(1, "GIF technically allows multiple palettes across frames; the 256-colour limit per frame is the standard teaching."))
+        "Detail discarded by JPEG is gone for good, so saving the image as PNG only preserves what remains and statement 3 is wrong.")
     k.o("Which encoding standard is designed to represent the characters of virtually all the world's writing systems, "
         "including Devanagari, in a single scheme?",
         "Unicode", ["ASCII", "EBCDIC", "BCD"],

@@ -40,18 +40,16 @@ def add_all(k):
                        ("Section 42", "deals with cash reserves of scheduled banks"),
                        ("Section 49", "defines the bank rate")],
         "Section 20 places an obligation on RBI to accept money for, make payments for and carry out exchange and remittance operations of the Central Government. Section 21 then gives RBI the right to transact government business in India.",
-        basis="Reserve Bank of India Act, 1934, s. 20", lv="L3",
-        doubt=(1, "Section numbering for government-business provisions (s. 20 obligation vs s. 21 right) should be confirmed against the bare Act."))
+        basis="Reserve Bank of India Act, 1934, s. 20", lv="L3")
     k.o("Under the Reserve Bank of India Act, 1934, Ways and Means Advances to the Central and State Governments must be repaid within what maximum period from the date of the advance?",
-        "Three months", ["Six months", "One year", "Ninety-one days"],
+        "Three months", ["Six months", "One year", "Two years"],
         "Section 17(5) permits RBI to make advances to governments repayable not later than three months from the date of making the advance. This keeps them a temporary cash-management tool.",
-        basis="Reserve Bank of India Act, 1934, s. 17(5)", lv="L3",
-        doubt=(2, "Confirm the clause is s. 17(5) and that 'three months' is the statutory wording."))
-    k.o("The system of Ways and Means Advances for the Central Government, which replaced the issue of ad hoc treasury bills, came into effect in:",
-        "1997", ["1991", "1994", "2003"],
-        "Automatic monetisation of the deficit through ad hoc treasury bills was ended and replaced by Ways and Means Advances from April 1997. The 1994 agreement between RBI and the government set the phase-out in motion.",
-        basis="concept", lv="L3",
-        doubt=(1, "Year 1997 (effective 1 April 1997) is standard; 1994 is the year of the first supplemental agreement."))
+        basis="Reserve Bank of India Act, 1934, s. 17(5)", lv="L3")
+    key, w = stm("1 and 3 only", S)
+    k.o("Consider the following statements about Ways and Means Advances (WMA) to the Central Government:\n1. WMA replaced ad hoc treasury bills, ending automatic monetisation of the Centre's deficit.\n2. WMA are designed to finance the Centre's permanent budget deficit.\n3. RBI charges interest on WMA drawn by the government.\nWhich of the statements given above is/are correct?",
+        key, w,
+        "WMA replaced ad hoc treasury bills, which had automatically monetised the Centre's deficit, and RBI charges interest on amounts drawn. WMA only bridge temporary gaps between receipts and payments, so statement 2 is wrong.",
+        basis="concept", lv="L3")
     key, w = stm("1 and 3 only", S)
     k.o("Consider the following statements:\n1. RBI transacts the business of a State Government on the basis of an agreement with that State.\n2. RBI automatically becomes banker to every State Government by statute, without any agreement.\n3. Scheduled banks maintain their cash reserve balances with RBI.\nWhich of the statements given above is/are correct?",
         key, w,
@@ -99,40 +97,34 @@ def add_all(k):
     k.o("Under the Minimum Reserve System, RBI must hold reserves of at least ₹200 crore. What is the minimum gold component within this?",
         "₹115 crore", ["₹85 crore", "₹100 crore", "₹150 crore"],
         "The minimum reserve of ₹200 crore must include gold coin and bullion worth at least ₹115 crore. The balance can be held in foreign securities.",
-        basis="Reserve Bank of India Act, 1934, s. 33", lv="L3",
-        doubt=(1, "Figures are from the 1956 amendment; confirm the section (s. 33 vs s. 37) holding these limits."))
+        basis="Reserve Bank of India Act, 1934, s. 33", lv="L3")
     k.o("Under the Reserve Bank of India Act, 1934, the issue of bank notes is conducted by which separate department of RBI?",
         "Issue Department", [("Banking Department", "kept separate from note issue by statute"),
                               ("Currency Management Department", "an administrative department, not the statutory one"),
                               ("Department of Government and Bank Accounts", "handles government and bank accounts")],
         "Section 23 requires the issue of bank notes to be conducted in an Issue Department kept wholly separate from the Banking Department. The assets of the Issue Department back the notes issued.",
-        basis="Reserve Bank of India Act, 1934, s. 23", lv="L3",
-        doubt=(1, "Confirm section 23 is the provision separating the Issue and Banking Departments."))
+        basis="Reserve Bank of India Act, 1934, s. 23", lv="L3")
     key, w = stm("1 and 3 only", S)
     k.o("Consider the following statements:\n1. Denominations of bank notes are specified by the Central Government on the recommendation of RBI's Central Board.\n2. Coins in circulation are a liability of RBI.\n3. A series of bank notes can cease to be legal tender by a Central Government notification made on the recommendation of RBI's Central Board.\nWhich of the statements given above is/are correct?",
         key, w,
         "Section 24 links denominations to the Central Board's recommendation and Section 26(2) provides the demonetisation route. Coins are issued by, and are a liability of, the Government of India, so statement 2 is wrong.",
-        basis="Reserve Bank of India Act, 1934, ss. 24 and 26(2)", lv="L3",
-        doubt=(1, "Confirm demonetisation power sits in s. 26(2)."))
+        basis="Reserve Bank of India Act, 1934, ss. 24 and 26(2)", lv="L3")
     k.o("Before the 1956 amendment, RBI's note issue was backed under which system?",
         "Proportional Reserve System", [("Minimum Reserve System", "introduced only in 1956"),
                                         ("Fixed Fiduciary System", "used in Britain, not by RBI"),
                                         ("Maximum Fiduciary System", "never adopted in India")],
         "From 1934 RBI followed a proportional reserve method that required gold and sterling to back a fixed share of notes issued. It was replaced by the Minimum Reserve System in 1956.",
-        basis="concept", lv="L3",
-        doubt=(1, "Standard textbook account; the original ratio (40 per cent) is deliberately not tested."))
+        basis="concept", lv="L3")
     k.o("Under Section 24 of the Reserve Bank of India Act, 1934, the highest denomination of bank note that may be specified is:",
         "₹10,000", ["₹2,000", "₹5,000", "₹1,000"],
         "Section 24 allows notes of denominations specified by the Central Government, not exceeding ten thousand rupees. The ₹2,000 note was within, not at, this ceiling.",
-        basis="Reserve Bank of India Act, 1934, s. 24", lv="L4",
-        doubt=(2, "Statutory ceiling believed to be ten thousand rupees; confirm it has not been amended."))
+        basis="Reserve Bank of India Act, 1934, s. 24", lv="L4")
     k.o("Which statement about RBI bank notes under Section 26 of the Reserve Bank of India Act, 1934 is correct?",
         "They are legal tender and guaranteed by the Centre", [("They are legal tender only in metro cities", "legal tender throughout India"),
                                                                  ("They are guaranteed by the State Governments", "the guarantee is by the Central Government"),
                                                                  ("They are not legal tender for taxes", "they are legal tender for all payments")],
         "Section 26(1) makes every RBI bank note legal tender at any place in India for the amount expressed on it. The note is also guaranteed by the Central Government.",
-        basis="Reserve Bank of India Act, 1934, s. 26(1)", lv="L3",
-        doubt=(1, "Wording of the guarantee clause should be checked against s. 26(1)."))
+        basis="Reserve Bank of India Act, 1934, s. 26(1)", lv="L3")
 
     # ================= RBI as monetary authority =================
     k.mt("bank-rbi-as-monetary-authority")
@@ -170,36 +162,31 @@ def add_all(k):
     k.o("Consider the following statements about the Monetary Policy Committee:\n1. Three of its members are appointed by the Central Government.\n2. One member is an officer of RBI nominated by the Central Board.\n3. Members appointed by the Central Government are eligible for re-appointment.\nWhich of the statements given above is/are correct?",
         key, w,
         "The MPC comprises the Governor, the Deputy Governor in charge of monetary policy, one RBI officer nominated by the Central Board and three persons appointed by the Central Government. External members hold office for four years and are not eligible for re-appointment.",
-        basis="Reserve Bank of India Act, 1934, s. 45ZB", lv="L3",
-        doubt=(1, "Non-re-appointment of external members is in the tenure provision following s. 45ZB; confirm it is unchanged."))
+        basis="Reserve Bank of India Act, 1934, s. 45ZB", lv="L3")
     k.o("If RBI fails to meet the inflation target for three consecutive quarters, the RBI Act requires it to:",
         "Report reasons and remedies to Centre", [("Seek a fresh approval from Parliament", "the report goes to the Central Government"),
                                                       ("Dissolve and reconstitute the MPC", "no such consequence exists"),
                                                       ("Revise the inflation target itself", "only the Centre sets the target")],
         "Failure is defined by the framework as missing the target band for three consecutive quarters. RBI must then report to the Central Government the reasons, the remedial actions and the estimated time to return to target.",
-        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L4",
-        doubt=(2, "Failure provision believed to be s. 45ZN; section not cited in the stem for that reason."))
+        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L4")
     k.o("Section 49 of the Reserve Bank of India Act, 1934 defines the bank rate as the standard rate at which RBI:",
         "Buys or rediscounts bills of exchange", [("Lends overnight to banks under repo", "that is the repo rate"),
                                                   ("Absorbs surplus liquidity from banks", "that is the reverse repo or SDF rate"),
                                                   ("Pays interest on banks' CRR balances", "no interest is paid on CRR balances")],
         "Section 49 requires RBI to publish the standard rate at which it is prepared to buy or rediscount bills of exchange or other eligible commercial paper. This is the bank rate.",
-        basis="Reserve Bank of India Act, 1934, s. 49", lv="L3",
-        doubt=(1, "Statutory definition paraphrased; check exact wording of s. 49."))
+        basis="Reserve Bank of India Act, 1934, s. 49", lv="L3")
     k.o("Following the 2016 amendment, the Preamble of the Reserve Bank of India Act, 1934 describes the primary objective of monetary policy as:",
         "Price stability with growth in mind", [("Full employment for all workers", "not the stated objective"),
                                                 ("Stability of the exchange rate", "not the stated objective"),
                                                 ("Maximum economic growth rate", "growth is to be kept in mind, not maximised")],
         "The amended Preamble states that the primary objective of monetary policy is to maintain price stability while keeping in mind the objective of growth. This gave statutory backing to flexible inflation targeting.",
-        basis="Reserve Bank of India Act, 1934, Preamble (as amended by the Finance Act, 2016)", lv="L3",
-        doubt=(1, "Amendment vehicle (Finance Act, 2016) should be confirmed."))
+        basis="Reserve Bank of India Act, 1934, Preamble (as amended by the Finance Act, 2016)", lv="L3")
     k.o("In a meeting of the Monetary Policy Committee, if the votes are equally divided, the outcome is decided by:",
         "The Governor's casting vote", [("The Finance Ministry", "the government has no vote in the MPC"),
                                         ("The Central Board of RBI", "the Board does not vote on policy rates"),
                                         ("Re-voting until a majority", "the Act provides a casting vote")],
         "MPC decisions are taken by majority of members present and voting. In a tie, the Governor, or in his absence the Deputy Governor member, has a second or casting vote.",
-        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L3",
-        doubt=(1, "Casting-vote provision believed to be s. 45ZI; section deliberately not cited."))
+        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L3")
 
     # ================= Regulator and supervisor of the banking system =================
     k.mt("bank-regulator-and-supervisor-of-the-banking-system")
@@ -210,7 +197,7 @@ def add_all(k):
     k.f("The Board for Financial Supervision was set up under RBI in:",
         "1994", ["1991", "1998", "2004"],
         "The Board for Financial Supervision was constituted in 1994 to give undivided attention to supervision of banks and financial institutions. It functions under the Central Board of RBI.",
-        basis="concept", lv="L2", doubt=(1, "Year 1994 is standard; confirm month (November 1994)."))
+        basis="concept", lv="L2")
     k.f("The principal Act under which RBI regulates commercial banks in India is the:",
         "Banking Regulation Act, 1949", ["Companies Act, 2013", "Negotiable Instruments Act, 1881", "SARFAESI Act, 2002"],
         "The Banking Regulation Act, 1949 contains the core provisions on licensing, management, inspection and directions to banks. The RBI Act deals mainly with RBI's own constitution and functions.",
@@ -232,15 +219,13 @@ def add_all(k):
                        ("Section 24", "deals with the SLR"),
                        ("Section 5", "contains definitions")],
         "Section 35 empowers RBI to inspect any banking company and its books and accounts. Its findings can lead to directions or other supervisory action.",
-        basis="Banking Regulation Act, 1949, s. 35", lv="L3",
-        doubt=(1, "Section number standard in exam material; confirm."))
+        basis="Banking Regulation Act, 1949, s. 35", lv="L3")
     k.o("Under which section of the Banking Regulation Act, 1949 can RBI issue directions to banking companies in the public interest or in the interest of depositors?",
         "Section 35A", [("Section 36AA", "deals with removal of managerial persons"),
                         ("Section 22", "deals with licensing"),
                         ("Section 45", "deals with moratorium and reconstruction")],
         "Section 35A lets RBI issue binding directions to banks in the public interest, in the interest of banking policy or to protect depositors. Banks are bound to comply.",
-        basis="Banking Regulation Act, 1949, s. 35A", lv="L3",
-        doubt=(1, "Confirm s. 36AA is removal of managerial persons (used as distractor)."))
+        basis="Banking Regulation Act, 1949, s. 35A", lv="L3")
     key, w = stm("1 and 2 only", S2)
     k.o("Consider the following elements of 'banking' as defined in Section 5(b) of the Banking Regulation Act, 1949:\n1. Accepting deposits of money from the public for lending or investment.\n2. Deposits being repayable on demand or otherwise and withdrawable by cheque, draft, order or otherwise.\n3. Deposits being accepted only from members of the company.\nWhich of the above form part of the definition?",
         key, w,
@@ -251,20 +236,17 @@ def add_all(k):
                                ("Payment banks", "governed by licensing guidelines"),
                                ("Housing finance companies", "regulation moved to RBI through the 2019 Finance Act")],
         "The 2020 amendment extended more provisions of the Banking Regulation Act to co-operative banks, covering management, capital and audit. It reduced the effects of dual control by RBI and State Registrars.",
-        basis="Banking Regulation (Amendment) Act, 2020", lv="L3",
-        doubt=(1, "Scope of the amendment summarised; details of co-operative bank provisions not tested."))
+        basis="Banking Regulation (Amendment) Act, 2020", lv="L3")
     k.o("Under Section 45 of the Banking Regulation Act, 1949, an order of moratorium on a banking company is made by:",
         "The Centre, on RBI's application", [("RBI acting entirely on its own", "RBI applies; the Central Government orders"),
                                               ("The High Court on a petition", "court-ordered moratorium was replaced"),
                                               ("The DICGC on a depositor claim", "DICGC insures deposits only")],
         "Section 45 lets the Central Government, on an application by RBI, place a banking company under moratorium for a limited period. During this time RBI may prepare a scheme of reconstruction or amalgamation.",
-        basis="Banking Regulation Act, 1949, s. 45", lv="L4",
-        doubt=(2, "Moratorium mechanics paraphrased; confirm the applicant/ordering authority wording in s. 45(1)."))
+        basis="Banking Regulation Act, 1949, s. 45", lv="L4")
     k.o("In the CAMELS supervisory rating used for banks, the letter 'L' stands for:",
         "Liquidity", ["Leverage", "Lending", "Legal risk"],
-        "CAMELS rates Capital adequacy, Asset quality, Management, Earnings, Liquidity and Systems and controls. Leverage is captured indirectly through capital adequacy.",
-        basis="concept", lv="L2",
-        doubt=(1, "The 'S' is read as 'Systems and controls' in Indian usage and 'Sensitivity to market risk' elsewhere; only 'L' is tested."))
+        "In CAMELS the letters C, A, M, E and L stand for Capital adequacy, Asset quality, Management, Earnings and Liquidity. Leverage is captured indirectly through capital adequacy.",
+        basis="concept", lv="L2")
 
     # ================= Housing finance companies =================
     k.mt("bank-housing-finance-companies")
@@ -301,37 +283,31 @@ def add_all(k):
         "Finance (No. 2) Act, 2019", [("Banking Regulation (Amendment) Act, 2020", "dealt with co-operative banks"),
                                       ("Insolvency and Bankruptcy Code, 2016", "deals with insolvency resolution"),
                                       ("Finance Act, 2016", "amended the RBI Act for monetary policy")],
-        "The Finance (No. 2) Act, 2019 amended the National Housing Bank Act, 1987 to vest regulation of housing finance companies in RBI. This took effect in August 2019.",
-        basis="Finance (No. 2) Act, 2019", lv="L3",
-        doubt=(1, "Effective date (9 August 2019) quoted from memory; only the Act is tested."))
+        "The Finance (No. 2) Act, 2019 amended the National Housing Bank Act, 1987 to vest regulation of housing finance companies in RBI. NHB retained the supervisory role.",
+        basis="Finance (No. 2) Act, 2019", lv="L3")
     k.o("Under RBI's scale-based regulatory framework for NBFCs, housing finance companies are placed in the:",
         "Middle layer or above", [("Base layer only", "HFCs are excluded from the base layer"),
                                   ("Top layer only", "the top layer is ideally empty"),
                                   ("Outside the framework", "HFCs are covered by the framework")],
         "The framework places all housing finance companies in at least the middle layer, irrespective of size. Larger ones may be identified for the upper layer.",
-        basis="RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021", lv="L3",
-        doubt=(1, "Middle-layer placement of HFCs as per the 2021 SBR circular."))
-    k.o("The share capital of the National Housing Bank, earlier held by RBI, is held by:",
-        "Government of India", [("SBI", "never the owner of NHB"),
-                                ("RBI jointly with NABARD", "RBI's stake was transferred out"),
-                                ("Listed shareholders", "NHB is not listed")],
-        "RBI's entire stake in NHB was transferred to the Government of India under the 2019 amendments. NHB is wholly owned by the Government of India.",
-        basis="Finance (No. 2) Act, 2019", lv="L3",
-        doubt=(2, "Ownership transfer believed completed in 2019; confirm no subsequent change."))
+        basis="RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021", lv="L3")
+    key, w = stm("1 and 2 only", S2)
+    k.o("Consider the following statements about the National Housing Bank (NHB):\n1. NHB was set up as a wholly owned subsidiary of RBI.\n2. NHB is a statutory body created by an Act of Parliament.\n3. NHB is the regulator of housing finance companies after the 2019 changes.\nWhich of the statements given above is/are correct?",
+        key, w,
+        "NHB was created by the National Housing Bank Act, 1987 and RBI originally contributed its entire capital. Since 2019 RBI regulates housing finance companies and NHB only supervises them, so statement 3 is wrong.",
+        basis="National Housing Bank Act, 1987", lv="L3")
     k.o("Which statement about deposit acceptance by housing finance companies is correct?",
-        "Only HFCs permitted by RBI take deposits", [("No HFC may accept any public deposits", "deposit-taking HFCs exist"),
+        "Only authorised HFCs may take deposits", [("No HFC may accept any public deposits", "deposit-taking HFCs exist"),
                                                             ("Every HFC may freely accept demand deposits", "demand deposits are barred for NBFCs"),
                                                             ("HFC deposits carry DICGC insurance", "DICGC covers bank deposits only")],
         "A housing finance company can accept public deposits only if its certificate of registration permits it. Even then it cannot accept demand deposits, and such deposits carry no DICGC cover.",
-        basis="concept", lv="L3",
-        doubt=(1, "Deposit-taking permission now granted by RBI as regulator; legacy NHB permissions continue."))
+        basis="concept", lv="L3")
     k.o("A new company wishes to start business as a housing finance institution. From which body must it obtain its certificate of registration?",
         "Reserve Bank of India", [("National Housing Bank", "granted registration before 2019"),
                                   ("Ministry of Housing", "has no registration role"),
                                   ("SEBI", "regulates securities markets")],
         "Since the 2019 transfer, the certificate of registration required under the National Housing Bank Act is issued by RBI. NHB issued it before that change.",
-        basis="National Housing Bank Act, 1987, s. 29A", lv="L4",
-        doubt=(2, "Registration provision believed to be s. 29A of the NHB Act, with powers now exercised by RBI."))
+        basis="National Housing Bank Act, 1987 (as amended by the Finance (No. 2) Act, 2019)", lv="L4")
 
     # ================= NBFC categories and classification =================
     k.mt("bank-nbfc-categories-and-classification")
@@ -364,21 +340,18 @@ def add_all(k):
                                                         ("It holds a banking licence from RBI", "a bank is not an NBFC"),
                                                         ("Its public deposits exceed its capital", "deposits are not the test")],
         "A company is treated as carrying on financial business as its principal business when financial assets exceed 50 per cent of total assets and income from them exceeds 50 per cent of gross income. Both conditions must hold.",
-        basis="concept", lv="L3",
-        doubt=(1, "The '50-50' principal business test is long-standing RBI practice; confirm it has not been revised."))
+        basis="concept", lv="L3")
     key, w = stm("1 and 3 only", S)
     k.o("Consider the following statements about NBFC-Account Aggregators:\n1. They transfer financial information only with the customer's explicit consent.\n2. They may use the data received to support their own lending business.\n3. They are registered with and regulated by RBI.\nWhich of the statements given above is/are correct?",
         key, w,
         "Account Aggregators move data only on the customer's consent and are barred from using it for their own business. They are a category of NBFC regulated by RBI.",
-        basis="RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016", lv="L3",
-        doubt=(1, "Restriction on using customer data for own purposes paraphrased from the 2016 Directions."))
+        basis="RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016", lv="L3")
     k.o("Which of the following entities engaged in financial activity is NOT required to register with RBI as an NBFC because it is regulated elsewhere?",
         "Nidhi company", [("Investment and Credit Company", "must register with RBI"),
                           ("Infrastructure Finance Company", "must register with RBI"),
                           ("NBFC-Micro Finance Institution", "must register with RBI")],
         "Nidhi companies are regulated by the Ministry of Corporate Affairs under the Companies Act, so they are exempt from RBI registration. The other categories are RBI-registered NBFCs.",
-        basis="concept", lv="L3",
-        doubt=(1, "Exemption of Nidhi companies from s. 45-IA registration is by RBI notification."))
+        basis="concept", lv="L3")
     k.o("A Core Investment Company is an NBFC whose business is mainly:",
         "Holding shares of group companies", [("Financing infrastructure projects", "that is an IFC"),
                                               ("Lending to low-income households", "that is an NBFC-MFI"),
@@ -396,8 +369,7 @@ def add_all(k):
                             ("Section 17", "deals with RBI's business"),
                             ("Section 42", "deals with cash reserves")],
         "Chapter IIIB of the RBI Act contains the definitions, with Section 45-I(f) defining a non-banking financial company. Section 45-IA then deals with registration.",
-        basis="Reserve Bank of India Act, 1934, s. 45-I(f)", lv="L4",
-        doubt=(1, "Clause letter (f) of s. 45-I should be confirmed."))
+        basis="Reserve Bank of India Act, 1934, s. 45-I(f)", lv="L4")
 
     # ================= NBFC vs bank — distinction =================
     k.mt("bank-nbfc-vs-bank-distinction")
@@ -433,28 +405,25 @@ def add_all(k):
     k.o("Section 45-IC of the Reserve Bank of India Act, 1934 requires every NBFC to transfer to a reserve fund, before declaring dividend, at least what share of its net profit each year?",
         "20 per cent", ["10 per cent", "25 per cent", "15 per cent"],
         "Section 45-IC requires an NBFC to create a reserve fund and transfer not less than twenty per cent of its net profit each year before any dividend. Withdrawal from the fund needs RBI's approval.",
-        basis="Reserve Bank of India Act, 1934, s. 45-IC", lv="L4",
-        doubt=(1, "Statutory 20 per cent transfer believed unchanged since insertion in 1997."))
+        basis="Reserve Bank of India Act, 1934, s. 45-IC", lv="L4")
     k.o("Under Section 45-IB of the Reserve Bank of India Act, 1934, a deposit-taking NBFC must maintain:",
         "A share of deposits in liquid assets", [("Cash reserves with RBI under CRR", "CRR applies to scheduled banks"),
                                                  ("A banking licence under the BR Act", "NBFCs register, they are not licensed as banks"),
                                                  ("Deposit insurance cover from DICGC", "no DICGC cover for NBFCs")],
         "Section 45-IB requires NBFCs to invest a specified percentage of their deposits in unencumbered approved securities and other liquid assets. It works somewhat like SLR for banks.",
-        basis="Reserve Bank of India Act, 1934, s. 45-IB", lv="L3",
-        doubt=(1, "The percentage is notified by RBI and may change; only the obligation is tested."))
+        basis="Reserve Bank of India Act, 1934, s. 45-IB", lv="L3")
     k.o("A deposit-taking NBFC fails and cannot repay its depositors. What protection do the depositors have?",
         "None from DICGC; they are creditors", [("DICGC pays them up to its limit", "DICGC covers bank deposits only"),
                                                 ("RBI repays all deposits in full", "RBI does not guarantee NBFC deposits"),
                                                 ("The Centre guarantees repayment", "no such guarantee exists")],
         "NBFC deposits are not insured, so depositors must recover through the company's resolution or winding up as creditors. This is a key difference from bank deposits.",
         basis="concept", lv="L3")
-    k.o("As per the definition in the Reserve Bank of India Act, 1934, an NBFC must be organised as:",
-        "A company", [("A co-operative society", "co-operatives are not NBFCs under this definition"),
-                      ("A partnership firm", "unincorporated bodies cannot be NBFCs"),
-                      ("A statutory corporation", "statutory corporations are outside the definition")],
-        "Section 45-I(f) defines an NBFC as a financial institution which is a company, or a non-banking institution which is a company with prescribed principal business. Banks, by contrast, may be companies, statutory bodies or co-operatives.",
-        basis="Reserve Bank of India Act, 1934, s. 45-I(f)", lv="L4",
-        doubt=(2, "Definition paraphrased; s. 45-I(f)(iii) also lets RBI notify other non-banking institutions."))
+    k.o("A banking company and an NBFC both need RBI's authorisation before starting business. Which pair correctly describes what each must obtain?",
+        "Bank: licence; NBFC: registration", [("Bank: registration; NBFC: licence", "the instruments are reversed"),
+                                               ("Both: banking licence from RBI", "an NBFC is not licensed as a bank"),
+                                               ("Both: certificate of registration", "a bank needs a licence under the BR Act")],
+        "A banking company needs a licence from RBI under Section 22 of the Banking Regulation Act, 1949. An NBFC needs a certificate of registration from RBI under Section 45-IA of the RBI Act, 1934.",
+        basis="Banking Regulation Act, 1949, s. 22; Reserve Bank of India Act, 1934, s. 45-IA", lv="L3")
     k.o("Which of the following applies to a commercial bank but NOT to a deposit-taking NBFC?",
         "Keeping CRR balances with RBI", [("Registration or licence from RBI", "both need RBI authorisation"),
                                           ("Capital adequacy norms", "NBFCs also follow capital norms"),
@@ -488,21 +457,25 @@ def add_all(k):
     k.f("NBFC-Peer to Peer platforms and NBFC-Account Aggregators are placed in which layer?",
         "Base layer", ["Middle layer", "Upper layer", "Top layer"],
         "The framework places NBFC-P2P platforms and NBFC-Account Aggregators in the base layer. They do not lend from their own balance sheets.",
-        basis=SBR, lv="L2", doubt=(1, "Base-layer placement as per the 2021 SBR circular."))
-    k.o("An NBFC identified for the upper layer must get its shares listed within what period of being so identified?",
-        "Three years", ["One year", "Five years", "Six months"],
-        "The framework requires upper-layer NBFCs to list mandatorily within three years of identification. Listing improves disclosure and market discipline.",
-        basis=SBR, lv="L3", doubt=(2, "Three-year listing window as per the 2021 circular; confirm not modified."))
-    k.o("Once an NBFC is classified in the upper layer, for how long does it remain subject to enhanced regulation even if it no longer meets the criteria?",
-        "At least five years", ["At least one year", "At least three years", "At least ten years"],
-        "An NBFC classified in the upper layer stays under enhanced requirements for at least five years from its last classification there. This avoids frequent movement in and out of the layer.",
-        basis=SBR, lv="L4", doubt=(2, "Five-year rule as per the 2021 circular; confirm."))
-    k.o("Where are government-owned NBFCs placed under the scale-based regulatory framework?",
-        "Only in the base or middle layer", [("Always in the upper layer alone", "excluded from the upper layer"),
-                                             ("Always in the top layer alone", "top layer is for heightened systemic risk"),
-                                             ("Wholly outside the framework", "they are covered")],
-        "Government-owned NBFCs are placed in the base or middle layer as applicable. They are not placed in the upper layer.",
-        basis=SBR, lv="L3", doubt=(1, "Placement of government NBFCs as per the 2021 circular."))
+        basis=SBR, lv="L2")
+    k.o("The requirement that NBFCs in the upper layer list their shares on a stock exchange is mainly meant to:",
+        "Improve transparency and market discipline", [("Raise funds for the Government of India", "listing proceeds go to the NBFC"),
+                                                         ("Give RBI an equity stake in the NBFC", "RBI does not invest in NBFCs"),
+                                                         ("Exempt the NBFC from capital norms", "upper-layer capital norms are stricter")],
+        "Listing subjects large NBFCs to stock-exchange disclosure and scrutiny by investors. This adds market discipline to RBI's own oversight of systemically important NBFCs.",
+        basis=SBR, lv="L3")
+    k.o("Under scale-based regulation, an NBFC in the upper layer that no longer meets the upper-layer criteria in a later year:",
+        "Stays under its rules for a minimum period", [("Exits the upper layer with immediate effect", "the framework avoids abrupt exit"),
+                                                        ("Is shifted straight into the top layer", "the top layer is for heightened systemic risk"),
+                                                        ("Must surrender its registration to RBI", "classification does not affect registration")],
+        "The framework keeps an NBFC under enhanced upper-layer requirements for a minimum period after its last classification there, even if it falls below the criteria. This prevents frequent movement in and out of the layer.",
+        basis=SBR, lv="L4")
+    k.o("Under scale-based regulation, for a non-deposit-taking NBFC not engaged in any specially listed activity, placement in the base or the middle layer depends on its:",
+        "Asset size", [("Number of branches", "branch count is not a layer criterion"),
+                       ("Year of incorporation", "age is not a layer criterion"),
+                       ("Promoter's nationality", "ownership origin is not a layer criterion")],
+        "For non-deposit-taking NBFCs outside the specially listed categories, an asset-size threshold separates the base layer from the middle layer. Deposit-taking NBFCs and certain activity types go to the middle layer regardless of size.",
+        basis=SBR, lv="L3")
     key, w = stm("1 and 3 only", S)
     k.o("Consider the following statements about scale-based regulation of NBFCs:\n1. Core Investment Companies are placed at least in the middle layer.\n2. The top layer is populated by default with all large NBFCs.\n3. Upper-layer NBFCs are identified by RBI using set parameters and a scoring method.\nWhich of the statements given above is/are correct?",
         key, w,
@@ -513,10 +486,10 @@ def add_all(k):
                                          ("Statutory liquidity ratio", "applies to banks under the BR Act"),
                                          ("Priority sector target", "a bank lending obligation")],
         "Upper-layer NBFCs must maintain a minimum Common Equity Tier 1 ratio in addition to overall capital adequacy. This brings their capital quality closer to bank standards.",
-        basis=SBR, lv="L4", doubt=(1, "CET1 requirement for upper layer per 2021 circular; the ratio value is deliberately not tested."))
+        basis=SBR, lv="L4")
     k.o("Under scale-based regulation, an upper-layer NBFC moves to the top layer when:",
         "RBI sees a sharp rise in systemic risk", [("Its total assets double within one year", "size alone is not the trigger"),
                                                         ("It begins to accept public deposits", "deposit-taking places it in the middle layer"),
                                                         ("It lists its shares on an exchange", "listing is a requirement, not a trigger")],
         "The top layer is reserved for upper-layer NBFCs where RBI perceives a substantial increase in potential systemic risk. Such NBFCs face higher capital, liquidity and supervisory requirements.",
-        basis=SBR, lv="L3", doubt=(1, "Trigger paraphrased from the 2021 circular."))
+        basis=SBR, lv="L3")

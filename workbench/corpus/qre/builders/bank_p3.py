@@ -34,29 +34,28 @@ def add_all(k):
         "A token-based CBDC works like a bearer instrument, so whoever holds the token is presumed to own it. This mirrors how a physical banknote functions.",
         basis=CBDC_NOTE, lv="L2")
     k.o("Consider the following statements about India's digital rupee (e₹):\n1. It is legal tender issued by RBI.\n"
-        "2. It is shown as a liability on RBI's balance sheet.\n3. The retail e₹ pays interest to its holders.\n"
+        "2. It is shown as a liability on RBI's balance sheet.\n3. It is created by commercial banks when they lend.\n"
         "Which of the statements given above is/are correct?",
         "1 and 2 only",
         [("1 only", "statement 2 is also correct because e₹ is RBI's liability"),
-         ("2 and 3 only", "the retail e₹ is designed to be non-interest-bearing"),
+         ("2 and 3 only", "the e₹ is issued by RBI, not created by bank lending"),
          ("1, 2 and 3", "statement 3 is false")],
-        "The e₹ is sovereign currency and a liability of RBI, just like cash. RBI kept it non-interest-bearing so that it does not draw deposits away from banks.",
-        basis=CBDC_NOTE, doubt=(1, "non-interest-bearing design is stated in the 2022 concept note; policy could evolve"))
+        "The e₹ is sovereign currency and a liability of RBI, just like cash. Only RBI issues it; banks merely distribute it to users.",
+        basis=CBDC_NOTE)
     k.o("Which legal change enabled RBI to issue currency in digital form?",
         "Amendment of the RBI Act, 1934",
         [("Amendment of the Coinage Act, 2011", "the Coinage Act governs coins, not banknotes or CBDC"),
          ("Amendment of the BR Act, 1949", "the BR Act regulates banking companies, not note issue"),
          ("Amendment of the PSS Act, 2007", "the PSS Act regulates payment systems, not currency issue")],
-        "The Finance Act, 2022 amended the RBI Act, 1934 so that the definition of a bank note covers notes in digital form. This gave RBI the legal basis to issue the e₹.",
-        basis="Reserve Bank of India Act, 1934 (as amended by the Finance Act, 2022)",
-        doubt=(2, "exact sections amended (definition of bank note, s. 22) not cited"))
+        "The Finance Act, 2022 amended the RBI Act, 1934 to provide for bank notes in digital form. This gave RBI the legal basis to issue the e₹.",
+        basis="Reserve Bank of India Act, 1934 (as amended by the Finance Act, 2022)")
     k.o("The first use case tested in RBI's wholesale digital rupee pilot was the settlement of:",
         "Secondary market trades in G-secs",
         [("Overnight call money borrowings", "call money was not the first wholesale pilot use case"),
          ("Retail merchant QR payments", "merchant payments belong to the retail pilot"),
          ("Spot foreign exchange deals", "forex was not the first wholesale use case")],
         "The wholesale pilot that began in November 2022 used e₹-W to settle secondary market transactions in government securities. Settling in central bank money aimed to cut settlement costs and risk.",
-        basis=CBDC_NOTE, lv="L4", doubt=(2, "pilot use-case detail from RBI press release, not a statute"))
+        basis="RBI press release on the wholesale digital rupee (e₹-W) pilot, 2022", lv="L4")
     k.o("Under the two-tier model used for India's retail digital rupee, what role do banks play?",
         "They distribute e₹ to users",
         [("They create e₹ against reserves", "only RBI issues e₹; banks cannot create it"),
@@ -86,7 +85,7 @@ def add_all(k):
          ("2 and 3 only", "Bitcoin is privately created, not a CBDC"),
          ("1, 2 and 3", "statement 3 is false")],
         "Account-based systems rely on verifying who holds the account, while token-based systems rely on verifying the token itself. Bitcoin has no central bank issuer, so it is not a CBDC.",
-        basis=CBDC_NOTE, doubt=(1, "verification distinction as framed in the RBI concept note"))
+        basis=CBDC_NOTE)
 
     # ================= IMPS, NEFT and RTGS =================
     k.mt("bank-imps-neft-and-rtgs")
@@ -142,7 +141,7 @@ def add_all(k):
          ("Unsecured overdrafts to all banks", "RBI's intraday liquidity is collateralised"),
          ("Daily waiver of the CRR requirement", "CRR is not waived to fund RTGS payments")],
         "RBI extends Intraday Liquidity (ILF) to RTGS participants against eligible securities. The facility must be reversed by the end of the day.",
-        basis="concept", doubt=(1, "ILF terms (collateral, haircut, reversal) set by RBI and may be revised"))
+        basis="concept")
     k.o("Consider the following statements about IMPS:\n1. The beneficiary is credited instantly, but interbank settlement is on a deferred net basis.\n"
         "2. IMPS is operated by RBI.\n3. IMPS is available round the clock.\n"
         "Which of the statements given above is/are correct?",
@@ -151,7 +150,7 @@ def add_all(k):
          ("2 and 3 only", "NPCI, not RBI, operates IMPS"),
          ("1, 2 and 3", "statement 2 is false")],
         "IMPS credits the customer immediately while net positions between banks are settled later through RBI in cycles. It is run by NPCI and works 24x7.",
-        basis="concept", doubt=(1, "IMPS settlement cycles are DNS; cycle count is not tested"))
+        basis="concept")
     k.o("In NEFT, the message sent to the remitter confirming that the beneficiary's account has been credited is called:",
         "Positive confirmation",
         [("Pre-validation", "pre-validation checks details before sending"),
@@ -165,7 +164,7 @@ def add_all(k):
          ("NFS", "NFS is NPCI's ATM switch network"),
          ("CTS", "CTS is the cheque imaging and clearing system")],
         "The Structured Financial Messaging System (SFMS), developed by IDRBT, carries NEFT and RTGS messages. It is a domestic secure messaging standard for banks.",
-        basis="concept", doubt=(1, "SFMS role retained after NG-RTGS move to ISO 20022 messages"))
+        basis="concept")
 
     # ================= Payment system oversight and the PSS Act =================
     k.mt("bank-payment-system-oversight")
@@ -183,7 +182,7 @@ def add_all(k):
         "RBI's Central Board",
         ["The Union Cabinet", "NPCI's Board", "Indian Banks' Association"],
         "BPSS is a committee of RBI's Central Board constituted under the PSS Act. It exercises RBI's powers over payment systems.",
-        basis=f"{PSS}, s. 3", doubt=(1, "BPSS constitution provision assumed to be s. 3"))
+        basis=PSS)
     k.f("Under the PSS Act, a 'payment system' enables payment between a payer and a beneficiary through:",
         "clearing, payment or settlement",
         ["lending, deposit or investment", "insurance, pension or annuity", "broking, trading or custody"],
@@ -204,14 +203,14 @@ def add_all(k):
          ("2 and 3 only", "stock exchanges are excluded from the Act"),
          ("1, 2 and 3", "statement 3 is false")],
         "The Act requires RBI authorisation to operate a payment system and gives legal finality to settlement. Stock exchanges and their clearing corporations are kept outside its scope.",
-        basis=f"{PSS}, ss. 4, 23 and 34", doubt=(2, "section numbers for authorisation, finality and the stock-exchange exclusion"))
+        basis=PSS)
     k.o("The settlement finality provision of the PSS Act chiefly protects completed settlements against:",
         "unwinding on a member's failure",
         [("sudden rises in interest rates", "finality is a legal, not a pricing, protection"),
          ("customer card chargeback claims", "finality concerns interbank settlement, not card disputes"),
          ("adverse exchange-rate changes", "currency movements are unrelated to settlement finality")],
         "Finality ensures that a settlement already done cannot be reversed even if a participant becomes insolvent afterwards. This prevents one failure from cascading through the system.",
-        basis=f"{PSS}, s. 23", doubt=(1, "finality section number"))
+        basis=PSS)
     k.o("Which of the following requires RBI authorisation under the PSS Act, 2007?",
         "A non-bank wallet issuer",
         [("A retailer's own store card", "closed system PPIs are outside the Act"),
@@ -219,29 +218,29 @@ def add_all(k):
          ("A bank's internal branch ledger", "an internal ledger is not a payment system")],
         "A non-bank issuing semi-closed wallets operates a payment system and needs RBI authorisation. Closed-loop store cards and stock exchange clearing are outside the Act's authorisation regime.",
         basis=f"{PSS}, s. 4")
-    k.o("Consider the following statements:\n1. The PSS Act was enacted in 2007 and brought into force in 2008.\n"
+    k.o("Consider the following statements:\n1. The PSS Act designates RBI as the authority to regulate and supervise payment systems.\n"
         "2. NPCI operates retail payment systems under authorisation granted by RBI.\n"
         "3. RBI itself operates NEFT and RTGS.\nWhich of the statements given above is/are correct?",
         "1, 2 and 3",
         [("1 and 2 only", "statement 3 is also correct"),
          ("2 and 3 only", "statement 1 is also correct"),
          ("1 and 3 only", "statement 2 is also correct")],
-        "The Act came into force on 12 August 2008, and NPCI runs systems such as UPI and IMPS under PSS Act authorisation. RBI directly operates the NEFT and RTGS systems.",
-        basis=PSS, doubt=(1, "commencement date of 12 August 2008"))
+        "The PSS Act makes RBI the designated authority for payment systems, and NPCI runs systems such as UPI and IMPS under its authorisation. RBI directly operates the NEFT and RTGS systems.",
+        basis=PSS)
     k.o("The international standards that RBI applies to systemically important financial market infrastructures such as RTGS are:",
         "CPMI-IOSCO PFMI",
         [("Basel III LCR norms", "LCR is a bank liquidity standard"),
          ("FATF Recommendations", "FATF sets AML/CFT standards"),
          ("IFRS 9 standards", "IFRS 9 is an accounting standard")],
-        "The Principles for Financial Market Infrastructures, issued by CPMI and IOSCO in 2012, set standards for payment and settlement systems. RBI uses them in overseeing FMIs.",
-        basis="CPMI-IOSCO Principles for Financial Market Infrastructures, 2012", doubt=(1, "scope of RBI's adoption of PFMI"))
+        "The Principles for Financial Market Infrastructures, issued in 2012 by IOSCO and the committee now called CPMI, set standards for payment and settlement systems. RBI uses them in overseeing FMIs.",
+        basis="CPMI-IOSCO Principles for Financial Market Infrastructures, 2012")
     k.o("Under the PSS Act, RBI may revoke a payment system's authorisation mainly when the operator:",
         "breaches its authorisation terms",
         [("reports a loss in any single year", "a single year's loss is not a ground"),
          ("changes its statutory auditors", "auditor change is not a ground for revocation"),
          ("opens an office in a new city", "expansion does not trigger revocation")],
-        "RBI can revoke an authorisation if the operator fails to comply with the Act, its directions or the conditions of authorisation. The operator is given a chance to be heard first.",
-        basis=f"{PSS}, s. 8", doubt=(2, "revocation section number and exact grounds"))
+        "RBI can revoke an authorisation if the operator fails to comply with the Act, RBI's directions or the conditions of authorisation. Ordinary business events such as a loss, an auditor change or expansion are not grounds.",
+        basis=PSS)
     k.o("Payment system oversight by a central bank primarily aims to ensure that payment systems are:",
         "safe and efficient",
         [("profitable for operators", "profitability is not the oversight objective"),
@@ -271,29 +270,29 @@ def add_all(k):
         "Not reloadable",
         ["Usable for cash withdrawal", "Interest-bearing", "Linked to overdrafts"],
         "Gift PPIs carry a fixed loaded value and cannot be reloaded. Cash withdrawal from them is not permitted.",
-        basis=PPI_MD, lv="L2", doubt=(1, "gift PPI conditions may be revised in future directions"))
+        basis=PPI_MD, lv="L2")
     k.f("A non-bank PPI issuer must keep the money collected from wallet holders in:",
         "an escrow account with a bank",
         ["its own operating current account", "a fixed deposit with NPCI", "a reserve account with SEBI"],
         "Non-bank PPI issuers must park customer funds in an escrow account with a scheduled commercial bank. This protects holders' money from the issuer's own business risks.",
         basis=PPI_MD, lv="L2")
-    k.o("Consider the following statements about RBI's PPI directions of 2021:\n"
-        "1. PPIs are classified into small PPIs and full-KYC PPIs.\n"
-        "2. Closed system PPIs require RBI authorisation.\n"
-        "3. Small PPIs cannot be used for cash withdrawal.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about prepaid payment instruments:\n"
+        "1. The value in a PPI is paid for in advance by the holder.\n"
+        "2. A credit card is a type of PPI.\n"
+        "3. A PPI may be issued as a card or as a wallet.\nWhich of the statements given above is/are correct?",
         "1 and 3 only",
         [("1 only", "statement 3 is also correct"),
-         ("2 and 3 only", "closed system PPIs need no RBI authorisation"),
+         ("2 and 3 only", "a credit card gives credit, not stored value"),
          ("1, 2 and 3", "statement 2 is false")],
-        "The 2021 directions classify PPIs as small or full-KYC, replacing the older closed/semi-closed/open labels for regulated PPIs. Closed system PPIs are not payment systems and need no authorisation.",
-        basis=PPI_MD, doubt=(1, "classification as framed in the 2021 Master Direction"))
-    k.o("Under RBI's PPI framework, interoperability through card networks and UPI is mandatory for:",
-        "Full-KYC PPIs",
-        [("Gift PPIs", "gift PPIs are exempt from mandatory interoperability"),
-         ("Closed system PPIs", "these are outside RBI's PPI regulation"),
-         ("Small PPIs", "interoperability is not mandated for small PPIs")],
-        "RBI mandated interoperability for full-KYC PPIs so that wallets work across networks and UPI. Gift and mass transit PPIs are exempt.",
-        basis=PPI_MD, doubt=(2, "interoperability mandate details and exemptions"))
+        "A PPI stores value paid for upfront and can take the form of a card, a wallet or a similar instrument. A credit card lets the holder spend first and pay later, so it is not a PPI.",
+        basis=PPI_MD)
+    k.o("Making wallets interoperable through card networks and UPI chiefly benefits the PPI holder because:",
+        "one wallet can pay any accepting merchant",
+        [("wallet balances begin to earn interest", "interoperability does not change the interest position"),
+         ("the issuer no longer needs to do KYC", "KYC rules apply regardless of interoperability"),
+         ("wallet balances become insured deposits", "PPI balances do not become bank deposits")],
+        "Interoperability lets a wallet issued by one entity be used at merchants and with users served by other issuers and networks. It widens acceptance without changing the legal nature of the balance.",
+        basis="concept")
     k.o("Closed system PPIs are not treated as payment systems under the PSS Act because they:",
         "involve no third-party settlement",
         [("are always issued by scheduled banks", "closed PPIs are issued by merchants or entities"),
@@ -312,25 +311,25 @@ def add_all(k):
         basis=PPI_MD)
     k.o("Which is a correct distinction between a non-bank wallet balance and a savings deposit?",
         "The wallet balance is not a bank deposit",
-        [("Wallet balances earn savings interest", "PPI balances are non-interest-bearing"),
-         ("Wallet balances are RBI liabilities", "only currency and CBDC are RBI liabilities"),
-         ("Issuers may lend out wallet funds", "funds must be kept in escrow, not lent")],
-        "Money in a non-bank wallet is pre-loaded value held in escrow, not a deposit of a bank. It does not earn interest the way a savings deposit does.",
-        basis=PPI_MD, doubt=(2, "deposit insurance and interest treatment of PPI balances inferred from the framework"))
+        [("The wallet balance is an RBI liability", "only currency and CBDC are RBI liabilities"),
+         ("Issuers may lend out wallet funds", "funds must be kept in escrow, not lent"),
+         ("The wallet balance is issuer capital", "holders' money is not the issuer's own capital")],
+        "Money in a non-bank wallet is pre-loaded value that the issuer must keep in escrow; it is not a deposit taken by a bank. The issuer cannot use it for its own business such as lending.",
+        basis=PPI_MD)
     k.o("The PPI-MTS category in RBI's PPI directions is meant for:",
         "mass transit system fares",
         [("merchant terminal settlement", "MTS here does not refer to merchant terminals"),
          ("mobile top-up services", "MTS here does not refer to telecom recharges"),
          ("monthly salary transfers", "salary payments are not the PPI-MTS purpose")],
-        "PPI-MTS are PPIs issued by mass transit operators, such as metro cards, mainly to pay transit fares. They have relaxed KYC as they serve a narrow purpose.",
-        basis=PPI_MD, doubt=(2, "PPI-MTS category details in the 2021 directions"))
-    k.o("A small PPI holder wants to transfer wallet money to a bank account. What must happen first?",
-        "The PPI is upgraded to full KYC",
-        [("The issuer gets NPCI approval", "NPCI approval is not the requirement"),
-         ("The wallet links an RTGS account", "no RTGS link is required"),
-         ("The holder pays a GST deposit", "no such deposit exists")],
-        "Small PPIs are issued on minimal customer details and do not allow fund transfer to bank accounts. Completing full KYC unlocks such transfers.",
-        basis=PPI_MD, lv="L4", doubt=(2, "permitted uses of small PPIs could be revised"))
+        "PPI-MTS are PPIs issued by mass transit system operators, such as metro cards, mainly to pay transit fares. The letters MTS stand for mass transit system.",
+        basis=PPI_MD)
+    k.o("RBI's PPI rules allow wider uses, such as fund transfers, only on PPIs backed by full KYC. The main reason is to:",
+        "curb misuse for money laundering",
+        [("raise the issuer's fee income", "fee income is not a regulatory objective"),
+         ("reduce load on NPCI's switch", "network load is unrelated to KYC tiers"),
+         ("protect DICGC's insurance fund", "PPI balances are not insured deposits")],
+        "Risk-based KYC links what an instrument can do to how well its holder has been identified. Wider uses carry more risk of fraud and money laundering, so they need full KYC.",
+        basis=PPI_MD, lv="L4")
 
     # ================= UPI and its evolution =================
     k.mt("bank-upi-and-its-evolution")
@@ -369,13 +368,13 @@ def add_all(k):
          ("1, 2 and 3", "statement 3 is false")],
         "UPI lets one app access several bank accounts and supports both pay and collect flows. Interbank positions are settled on a deferred net basis, not one by one in RTGS.",
         basis="concept", lv="L2")
-    k.o("UPI Lite is designed for small-value payments using:",
-        "an on-device wallet balance",
-        [("a credit line from NPCI", "NPCI does not extend credit"),
-         ("the payer's RTGS account", "RTGS accounts are held only by banks"),
-         ("a prepaid gift card", "UPI Lite is not a gift instrument")],
-        "UPI Lite holds a small balance on the device so that low-value payments do not hit the bank's core system each time. This speeds up payments and reduces load on banks.",
-        basis="concept", doubt=(1, "UPI Lite design features may be extended by NPCI"))
+    k.o("The main design aim of UPI Lite is to:",
+        "speed up small-value payments",
+        [("extend small loans to UPI users", "UPI Lite is not a credit product"),
+         ("enable cross-border remittances", "UPI Lite is meant for small domestic payments"),
+         ("allow cash withdrawal at ATMs", "UPI Lite is meant for payments, not cash")],
+        "UPI Lite handles low-value payments from a small pre-funded balance, so each payment need not go through the bank's core banking system. This makes small payments faster and cuts failures and load on banks.",
+        basis="concept")
     k.o("The UPI feature that lets a customer set up recurring payments, such as subscriptions, is:",
         "UPI AutoPay",
         [("UPI Lite", "UPI Lite is for small-value payments"),
@@ -391,21 +390,21 @@ def add_all(k):
          ("2 and 3 only", "the UPI PIN was not removed"),
          ("1, 2 and 3", "statement 3 is false")],
         "UPI 2.0 added overdraft linking, one-time mandates, invoice in the inbox and signed intent and QR. Authorisation by UPI PIN remained essential.",
-        basis="concept", doubt=(1, "feature list of UPI 2.0 as announced by NPCI in 2018"))
+        basis="concept")
     k.o("When credit cards were first allowed to be linked to UPI, which cards were covered?",
         "RuPay credit cards",
         [("Visa credit cards", "Visa cards were not covered at the outset"),
          ("Mastercard cards", "Mastercard cards were not covered at the outset"),
          ("Corporate charge cards", "charge cards were not covered")],
         "RBI permitted linking of credit cards to UPI starting with RuPay credit cards in 2022. RuPay is NPCI's domestic card network.",
-        basis="concept", doubt=(1, "scope may have widened to other networks later"))
+        basis="concept")
     k.o("The international expansion of UPI and RuPay is handled by:",
         "NIPL, an NPCI subsidiary",
         [("EXIM Bank of India", "EXIM Bank finances trade, not payment networks"),
          ("IDRBT, a technology institute", "IDRBT is a banking technology institute"),
          ("SWIFT India, a messaging firm", "SWIFT India handles messaging, not UPI expansion")],
         "NPCI International Payments Limited (NIPL) is NPCI's subsidiary for taking UPI and RuPay abroad. It partners with foreign payment systems and central banks.",
-        basis="concept", doubt=(1, "subsidiary name and remit"))
+        basis="concept")
     k.o("UPI was built on top of which existing NPCI infrastructure?",
         "IMPS",
         [("NACH", "NACH handles bulk mandates"),
@@ -532,7 +531,7 @@ def add_all(k):
          ("2 and 3 only", "white label ATMs carry the operator's brand"),
          ("1, 2 and 3", "statement 3 is false")],
         "Brown Label ATMs are outsourced machines that carry the sponsor bank's brand, with the bank handling cash and network. White Label ATMs are run and branded by authorised non-banks.",
-        basis=PSS, doubt=(1, "branding conventions of brown label ATMs"))
+        basis=PSS)
     k.o("The main operational change brought by Core Banking Solutions is that:",
         "accounts are bank-wide, not branch-bound",
         [("branches stop keeping any records", "branches still access and update records"),
@@ -574,8 +573,7 @@ def add_all(k):
          ("Small finance bank", "AAs do not take deposits or lend"),
          ("Credit information company", "CICs are governed by a separate Act")],
         "Account Aggregators are NBFCs that move a customer's financial data between institutions with the customer's consent. They cannot see or store the data for their own use.",
-        basis="RBI Master Direction – Non-Banking Financial Company – Account Aggregator (Reserve Bank) Directions, 2016",
-        doubt=(1, "Master Direction title wording"))
+        basis="RBI Master Direction on NBFC – Account Aggregators, 2016")
 
     # ================= Cyber security in banking =================
     k.mt("bank-cyber-security-in-banking")
@@ -622,7 +620,7 @@ def add_all(k):
          ("2 and 3 only", "banks must report cyber incidents to RBI"),
          ("1, 2 and 3", "statement 3 is false")],
         "The 2016 framework asked banks to adopt a separate board-approved cyber security policy and set up a SOC for continuous monitoring. Cyber incidents must be reported to RBI.",
-        basis="RBI circular – Cyber Security Framework in Banks, 2 June 2016", doubt=(1, "circular date and SOC wording"))
+        basis="RBI circular – Cyber Security Framework in Banks, 2016")
     k.o("A fraudster obtains a duplicate SIM for a customer's mobile number to receive banking OTPs. This is:",
         "SIM swap fraud",
         [("Card skimming", "skimming copies card data at terminals"),
@@ -643,7 +641,7 @@ def add_all(k):
          ("blocking all online transactions", "tokenised cards are used online"),
          ("storing CVV with every merchant", "merchants may not store CVV")],
         "Tokenisation substitutes the actual card number with a unique token for a specific merchant or device. A breach at the merchant then does not expose real card details.",
-        basis="RBI framework on tokenisation of card transactions", doubt=(1, "framework circular names and dates not cited"))
+        basis="concept")
     k.o("Flooding a bank's internet banking servers with traffic from many compromised machines to make them unavailable is a:",
         "Distributed denial of service",
         [("Man-in-the-middle attack", "MITM intercepts communication"),
@@ -651,10 +649,10 @@ def add_all(k):
          ("Ransomware attack", "ransomware encrypts files for ransom")],
         "A DDoS attack overwhelms servers with traffic from many sources, typically a botnet. The aim is to disrupt service rather than steal data.",
         basis="concept")
-    k.o("The specialised cell set up by RBI in 2015 for cyber security and IT examination of banks is the:",
+    k.o("Within RBI, the specialised cell that examines banks' IT systems and cyber security is the:",
         "CSITE cell",
         [("CERT-Fin", "this is not RBI's examination cell"),
          ("NCIIPC", "NCIIPC is a national agency, not an RBI cell"),
          ("IDRBT", "IDRBT is a research institute")],
-        "RBI created the Cyber Security and IT Examination (CSITE) cell within its supervision department in 2015. It examines banks' IT and cyber resilience.",
-        basis="concept", doubt=(1, "year of CSITE set-up"))
+        "The Cyber Security and IT Examination (CSITE) cell works within RBI's supervision function. It examines banks' IT systems and cyber resilience.",
+        basis="concept")

@@ -40,8 +40,8 @@ def add_all(k):
     k.f("PM Vishwakarma, launched in 2023, is aimed at:",
         "Traditional artisans and craftspeople", ["Street vendors in urban areas", "Startups in deep technology fields",
         "Exporters of engineering goods"],
-        "PM Vishwakarma, launched in September 2023, supports artisans and craftspeople in traditional trades with recognition, skilling and collateral-free credit. The Ministry of MSME is its nodal ministry.",
-        basis="concept", lv="L2", doubt=(1, "Launch month and nodal ministry recalled."))
+        "PM Vishwakarma supports artisans and craftspeople who work with their hands and tools in traditional trades. It offers them recognition, skill upgradation and collateral-free credit.",
+        basis="concept", lv="L2")
     k.o("Consider the following statements about Stand-Up India:\n"
         "1. It supports greenfield enterprises.\n"
         "2. Each bank branch is expected to finance at least one SC/ST borrower and at least one woman borrower.\n"
@@ -53,19 +53,19 @@ def add_all(k):
     k.o("Which entity manages the Credit Guarantee Fund for Micro Units (CGFMU), which guarantees loans given under PMMY?",
         "NCGTC", [("CGTMSE", "CGTMSE runs its own trust for MSE loans"),
         ("DICGC", "DICGC insures bank deposits"), ("ECGC", "ECGC covers export credit risk")],
-        "The National Credit Guarantee Trustee Company, wholly owned by the Government of India, manages several guarantee funds such as CGFMU and the Stand-Up India loan guarantee fund. CGTMSE is a separate trust.",
-        basis="concept", lv="L4", doubt=(1, "NCGTC set up in 2014 under DFS; list of funds recalled."))
+        "The National Credit Guarantee Trustee Company, wholly owned by the Government of India, acts as trustee for several credit guarantee funds, including CGFMU. CGTMSE is a separate trust that guarantees loans to micro and small enterprises.",
+        basis="concept", lv="L4")
     k.o("The Emergency Credit Line Guarantee Scheme (ECLGS) of 2020 was announced as part of:",
         "The Aatmanirbhar Bharat package", [("The PM Garib Kalyan Package", "PMGKP gave food and cash support to the poor"),
         ("The Union Budget for 2019-20", "ECLGS followed the 2020 lockdown"),
         ("The National Infrastructure Pipeline", "NIP is an infrastructure investment plan")],
-        "ECLGS was announced in May 2020 under the Aatmanirbhar Bharat package to give a government guarantee on additional credit to businesses hit by the pandemic. The guarantees were provided through NCGTC.",
-        basis="concept", doubt=(1, "Scheme has closed; NCGTC role recalled."))
+        "ECLGS was announced in May 2020 as part of the Aatmanirbhar Bharat package. It gave a government guarantee on additional credit extended to businesses hit by the pandemic.",
+        basis="concept")
     k.o("PMEGP was formed by merging which two earlier schemes?",
         "PMRY and REGP", [("SGSY and SJSRY", "these were self-employment schemes later restructured into livelihood missions"),
         ("IRDP and TRYSEM", "these were merged into SGSY in 1999"), ("PMRY and SGSY", "SGSY was not part of the merger")],
-        "PMEGP was created in 2008-09 by merging the Prime Minister's Rozgar Yojana and the Rural Employment Generation Programme. It is administered by the Ministry of MSME.",
-        basis="concept", doubt=(1, "Year cited as 2008 or 2008-09 in different sources."))
+        "PMEGP was created by merging the Prime Minister's Rozgar Yojana and the Rural Employment Generation Programme. It is a credit-linked subsidy programme of the Ministry of MSME.",
+        basis="concept")
     k.o("Which of the following borrowers falls outside the target group of Pradhan Mantri MUDRA Yojana?",
         "A large corporate manufacturer", [("A proprietor running a tailoring shop", "a non-corporate micro unit"),
         ("A small partnership running a bakery", "a non-corporate small unit"),
@@ -73,12 +73,11 @@ def add_all(k):
         "PMMY serves non-corporate, non-farm small and micro enterprises in manufacturing, trading and services. Large corporate borrowers are outside it.",
         basis="concept", lv="L2")
     k.o("Under the MSMED Act framework as revised in 2020, enterprises are classified as micro, small or medium on the basis of:",
-        "Investment and turnover combined", [("Investment in plant and machinery only", "this was the pre-2020 criterion"),
+        "Investment and turnover combined", [("Investment in plant and machinery only", "the pre-2020 test rested on investment alone"),
         ("Number of employees only", "employment is not the statutory test"),
         ("Annual turnover only", "turnover is one of two criteria")],
-        "Since July 2020 a composite criterion of investment and turnover applies, and the separate thresholds for manufacturing and services were removed. The numerical limits are revised from time to time.",
-        basis="Micro, Small and Medium Enterprises Development Act, 2006, s. 7",
-        doubt=(1, "Section 7 recalled; criterion notified by MSME Ministry in 2020."))
+        "The 2020 revision replaced the investment-only test with a composite criterion of investment and turnover, and removed the separate thresholds for manufacturing and services. The numerical limits are revised from time to time.",
+        basis="Micro, Small and Medium Enterprises Development Act, 2006")
 
     # ================= Financial inclusion schemes =================
     k.mt("fawa-financial-inclusion")
@@ -105,8 +104,8 @@ def add_all(k):
         basis="concept")
     k.f("The Committee on Financial Inclusion that submitted its report in 2008 was chaired by:",
         "C. Rangarajan", ["Nachiket Mor", "Raghuram Rajan", "Deepak Mohanty"],
-        "The Rangarajan committee defined financial inclusion as access to financial services and timely, adequate credit for vulnerable groups at affordable cost. The Nachiket Mor committee reported in 2014 on financial services for small businesses and low-income households.",
-        basis="concept", lv="L2", doubt=(1, "Nachiket Mor report year (2013/2014) in explanation."))
+        "The Rangarajan committee defined financial inclusion as access to financial services and timely, adequate credit for vulnerable groups at affordable cost. The Nachiket Mor committee later dealt with comprehensive financial services for small businesses and low-income households.",
+        basis="concept", lv="L2")
     k.o("Consider the following statements about PMJDY accounts:\n"
         "1. A RuPay debit card is issued to account holders.\n"
         "2. An overdraft facility is available to eligible account holders.\n"
@@ -119,27 +118,28 @@ def add_all(k):
         "Access, Usage and Quality", [("Access, Cost and Coverage", "cost is not a separate sub-index"),
         ("Usage, Literacy and Penetration", "literacy is part of Quality"),
         ("Availability, Depth and Efficiency", "these are not the FI-Index parameters")],
-        "RBI introduced the FI-Index in 2021 as a single value between 0 and 100 built from Access, Usage and Quality sub-indices. It covers banking, investments, insurance, postal and pension services.",
-        basis="concept", doubt=(1, "Launch year 2021 and sector coverage recalled."))
+        "The FI-Index expresses the extent of financial inclusion as a single value between 0 and 100. It is built from Access, Usage and Quality sub-indices, with Quality capturing aspects such as financial literacy and consumer protection.",
+        basis="concept")
     k.o("The National Strategy for Financial Inclusion 2019-24 was prepared by:",
         "Reserve Bank of India", [("NITI Aayog", "NITI Aayog was not the author"),
         ("Department of Financial Services", "DFS gave inputs but did not prepare it"),
         ("NABARD", "NABARD focuses on rural credit")],
-        "The NSFI 2019-24 was prepared by the RBI under its Financial Inclusion Advisory Committee, with inputs from the government and other regulators. It set out a five-year roadmap for inclusion.",
-        basis="concept", doubt=(1, "Role of FIAC and other regulators recalled."))
-    k.o("In which year did RBI first permit banks to use business correspondents and business facilitators as intermediaries for financial inclusion?",
-        "2006", [("1999", "too early"), ("2010", "this is when Financial Inclusion Plans began"),
-        ("2014", "this is the PMJDY year")],
-        "RBI allowed the business correspondent and business facilitator model in January 2006. Banks then used agents to reach villages without branches.",
-        basis="concept", lv="L4", doubt=(1, "Year of the 2006 circular recalled."))
+        "The NSFI 2019-24 was prepared by the Reserve Bank of India, with inputs from the Government and other financial sector regulators. It set out a five-year roadmap for financial inclusion.",
+        basis="concept")
+    k.o("A business correspondent engaged by a bank to serve an unbanked village mishandles a customer's cash deposit. Under RBI's business correspondent model, who is responsible to the customer?",
+        "The bank that engaged the BC", [("The BC in its own capacity alone", "the bank cannot shift its liability to its agent"),
+        ("The Reserve Bank of India", "RBI regulates banks but is not liable for their agents"),
+        ("The village Gram Panchayat", "the Panchayat has no role in the banking relationship")],
+        "A business correspondent acts as the agent of the bank that engages it. The bank therefore remains fully responsible to customers for the acts and omissions of its BCs.",
+        basis="concept", lv="L4")
     k.o("Consider the following statements about PMJDY:\n"
         "1. Its initial aim was at least one basic bank account per household.\n"
-        "2. When it was extended in 2018, the focus shifted from every household to every unbanked adult.\n"
-        "3. It set a Guinness World Record for the most bank accounts opened in one week.\n"
+        "2. It set a Guinness World Record for the most bank accounts opened in one week.\n"
+        "3. It is a scheme of the Reserve Bank of India rather than of the Government of India.\n"
         "Which of the statements given above is/are correct?",
-        *st("1, 2 and 3"),
-        "PMJDY began with a household-coverage goal and was made open-ended in 2018 with a focus on every adult. Its first week of account opening was recognised by Guinness World Records.",
-        basis="concept", doubt=(2, "Details of the 2018 extension recalled."))
+        *st("1 and 2 only"),
+        "PMJDY began with the goal of at least one basic account for every household, and its first week of account opening was recognised by Guinness World Records. It is a national mission of the Government of India run by the Department of Financial Services, not an RBI scheme.",
+        basis="concept")
     k.o("Direct Benefit Transfer seeks to reduce leakages mainly by:",
         "Crediting benefits straight to bank accounts", [("Raising the issue price of subsidised goods", "pricing does not target leakages"),
         ("Routing benefits through state treasuries", "this adds intermediaries"),
@@ -171,7 +171,7 @@ def add_all(k):
     k.f("Pradhan Mantri Fasal Bima Yojana, launched in 2016, replaced:",
         "NAIS and Modified NAIS", ["PMSBY and PMJJBY", "Kisan Credit Card and RIDF", "RKVY and NFSM"],
         "PMFBY replaced the National Agricultural Insurance Scheme and the Modified NAIS. It is run by the Ministry of Agriculture and Farmers Welfare.",
-        basis="concept", lv="L2", doubt=(1, "Weather-based crop insurance was restructured separately."))
+        basis="concept", lv="L2")
     k.f("Which body implements Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)?",
         "National Health Authority", ["Employees' State Insurance Corporation", "General Insurance Corporation of India",
         "Insurance Regulatory and Development Authority"],
@@ -195,8 +195,8 @@ def add_all(k):
         "Swavalamban (NPS Lite)", [("Varishtha Pension Bima Yojana", "an annuity scheme for senior citizens"),
         ("National Old Age Pension Scheme", "a non-contributory social assistance pension"),
         ("PM Vaya Vandana Yojana", "an LIC pension plan for senior citizens")],
-        "Atal Pension Yojana replaced the Swavalamban scheme, and eligible Swavalamban subscribers were migrated to it. Both run on the NPS architecture under PFRDA.",
-        basis="concept", doubt=(1, "Migration of Swavalamban subscribers recalled."))
+        "Atal Pension Yojana took the place of the Swavalamban (NPS Lite) scheme for unorganised-sector workers. Both run on the NPS architecture under PFRDA.",
+        basis="concept")
     k.o("Consider the following statements about NPS accounts:\n"
         "1. Tier I is the pension account with restrictions on withdrawal.\n"
         "2. Tier II is a voluntary account with flexible withdrawals.\n"
@@ -216,8 +216,8 @@ def add_all(k):
         ("A health insurance scheme for organised-sector workers", "PM-SYM is a pension scheme"),
         ("A wage-guarantee scheme for rural households", "that describes MGNREGA"),
         ("A credit guarantee scheme for micro enterprises", "that describes CGTMSE or CGFMU")],
-        "PM-SYM, launched in 2019 under the Ministry of Labour and Employment, is a voluntary pension scheme in which the Centre matches the worker's contribution. LIC acts as fund manager.",
-        basis="concept", doubt=(1, "LIC as fund manager and 2019 launch recalled."))
+        "PM-SYM, run by the Ministry of Labour and Employment, is a voluntary, contributory pension scheme in which the Centre matches the worker's contribution. It promises a fixed monthly pension after the age of 60.",
+        basis="concept")
 
     # ================= Budget concepts and approach =================
     k.mt("fawa-budget-concepts")
@@ -252,9 +252,8 @@ def add_all(k):
         "Grants for creation of capital assets", [("Interest payments on the public debt", "that yields primary revenue deficit"),
         ("Recoveries of loans and advances", "these are capital receipts"),
         ("Proceeds from PSU disinvestment", "these are capital receipts")],
-        "Effective revenue deficit recognises that some revenue grants, such as those to states, finance capital assets. The concept was introduced in the Union Budget 2011-12 and added to the FRBM Act in 2012.",
-        basis="Fiscal Responsibility and Budget Management Act, 2003",
-        doubt=(1, "2011-12 introduction and 2012 FRBM amendment recalled; later amendment dropped its target."))
+        "Effective revenue deficit recognises that some revenue grants, such as those to states, finance the creation of capital assets. It is therefore the revenue deficit less grants for creation of capital assets.",
+        basis="concept")
     k.o("Consider the following transactions of the Union government:\n"
         "1. A loan given to a state government is capital expenditure.\n"
         "2. Recovery of a loan earlier given to a public sector enterprise is a capital receipt.\n"
@@ -284,14 +283,12 @@ def add_all(k):
         "Which of the statements given above is/are correct?",
         *st("1 and 2 only"),
         "The Fiscal Responsibility and Budget Management Act, 2003 requires fiscal policy statements to be laid with the annual Budget. It sets fiscal discipline rules but does not bar market borrowing.",
-        basis="Fiscal Responsibility and Budget Management Act, 2003, s. 3",
-        doubt=(1, "Section 3 for fiscal policy statements recalled."))
-    k.o("The FRBM Review Committee (report 2017) recommended which variable as the medium-term anchor of fiscal policy?",
-        "Debt-to-GDP ratio", [("Revenue deficit", "the committee wanted the revenue deficit target eased"),
+        basis="Fiscal Responsibility and Budget Management Act, 2003")
+    k.o("The FRBM Review Committee chaired by N. K. Singh recommended which variable as the medium-term anchor of fiscal policy?",
+        "Debt-to-GDP ratio", [("Revenue deficit", "it was not proposed as the anchor"),
         ("Primary deficit", "not the recommended anchor"), ("Inflation rate", "inflation is the RBI's target")],
-        "The committee chaired by NK Singh proposed debt as the medium-term anchor with fiscal deficit as the operational target. The 2018 amendment to the FRBM Act moved in this direction.",
-        basis="Fiscal Responsibility and Budget Management Act, 2003",
-        doubt=(1, "Report year 2017 and 2018 amendment details recalled."))
+        "The committee proposed the debt-to-GDP ratio as the medium-term anchor, with the fiscal deficit as the operational target. A later amendment to the FRBM Act moved in this direction.",
+        basis="concept")
 
     # ================= Budget documents and the budget process =================
     k.mt("fawa-budget-documents")
@@ -351,8 +348,8 @@ def add_all(k):
         ("Fiscal Responsibility and Budget Management Act, 2003", "that Act deals with fiscal targets"),
         ("Article 117 of the Constitution", "that Article deals with Financial Bills"),
         ("Contingency Fund of India Act, 1950", "that Act deals with unforeseen expenditure")],
-        "The 1931 Act lets declared tax provisions have immediate effect. The declaration lapses if the provision is not enacted within 75 days.",
-        basis="Provisional Collection of Taxes Act, 1931", lv="L4", doubt=(1, "75-day limit recalled."))
+        "The 1931 Act lets a declared provision of a Bill imposing or increasing a tax have immediate effect. The declaration has force only for a limited period and lapses if the provision is not enacted in time.",
+        basis="Provisional Collection of Taxes Act, 1931", lv="L4")
     k.o("A cut motion that seeks to reduce a demand by Rs 100 to ventilate a specific grievance is a:",
         "Token cut", [("Policy cut", "reduces the demand to Re 1 to disapprove a policy"),
         ("Economy cut", "reduces the demand by a specified amount for economy"),
@@ -380,10 +377,10 @@ def add_all(k):
         "Chief Statistician of India"],
         "The Chief Economic Adviser in the Ministry of Finance guides the Economic Division in drafting the Survey.",
         basis="concept")
-    k.f("The first Economic Survey of India was presented for:",
-        "1950-51", ["1947-48", "1960-61", "1964-65"],
-        "The first Economic Survey was presented for 1950-51. Until 1964 it was presented along with the Budget.",
-        basis="concept", lv="L2", doubt=(2, "1950-51 as first Survey is widely cited; verify."))
+    k.f("The detailed data tables that accompany the Economic Survey are published as its:",
+        "Statistical Appendix", ["Budget at a Glance", "Outcome Budget", "Annual Financial Statement"],
+        "The Economic Survey carries a Statistical Appendix of data tables on the economy. Budget at a Glance, the Outcome Budget and the Annual Financial Statement are budget documents.",
+        basis="concept", lv="L2")
     k.f("The Economic Survey mainly reviews:",
         "Economic performance in the past year", ["Tax proposals for the coming year",
         "Audit findings on government accounts", "The RBI's monetary policy stance"],
@@ -397,26 +394,26 @@ def add_all(k):
         *st("1 and 3 only", ST13),
         "The Finance Minister tables the Survey, but it is advisory and the government need not follow it. No constitutional provision requires it.",
         basis="concept")
-    k.o("Until 1964, the Economic Survey was presented:",
-        "Along with the Union Budget", [("Only in the Rajya Sabha", "it has always gone to both Houses"),
-        ("After the Budget was passed", "it was never presented after the Budget"),
-        ("As part of the Finance Bill", "the Survey is not a Bill")],
-        "The Survey was presented along with the Budget until 1964. It was then delinked and tabled ahead of the Budget.",
-        basis="concept", doubt=(2, "1964 delinking year widely cited; verify."))
-    k.o("Consider the following statements about the format of the Economic Survey:\n"
-        "1. From 2014-15, it was generally presented in two volumes for several years.\n"
-        "2. In that format, Volume I carried analytical, thematic chapters while Volume II reviewed sectors with data.\n"
-        "3. A statistical appendix accompanies the Survey.\n"
+    k.o("A member argues that the Union Budget cannot be presented until Parliament has approved the Economic Survey by a vote. Why is the argument wrong?",
+        "The Survey is laid, not voted on", [("Only the Rajya Sabha votes on it", "neither House votes on the Survey"),
+        ("The President approves it instead", "the Survey needs no approval from the President"),
+        ("The RBI board approves it instead", "the RBI has no role in approving the Survey")],
+        "The Economic Survey is a review document laid before Parliament, and there is no vote to approve it. Parliament votes on demands for grants and passes the Appropriation and Finance Bills, not the Survey.",
+        basis="concept")
+    k.o("Consider the following statements about the contents of the Economic Survey:\n"
+        "1. It reviews developments in sectors such as agriculture, industry, services and the external sector.\n"
+        "2. It carries the Budget estimates of receipts and expenditure for the coming year.\n"
+        "3. It reviews trends in prices and inflation over the year.\n"
         "Which of the statements given above is/are correct?",
-        *st("1, 2 and 3"),
-        "From 2014-15 the Survey adopted a two-volume format separating thematic analysis from the sector-wise review. A statistical appendix provides the data tables.",
-        basis="concept", lv="L4", doubt=(2, "Two-volume period and later reversion to a single volume recalled."))
-    k.o("In a general election year in which an interim budget is presented, the full Economic Survey is usually:",
-        "Presented with the full budget later", [("Presented with the interim budget", "the full Survey waits for the new government"),
-        ("Replaced by the RBI Annual Report", "the RBI report is a separate document"),
-        ("Tabled only in the Rajya Sabha", "the Survey goes to both Houses")],
-        "In election years such as 2019 and 2024, the full Survey was presented in July before the new government's full budget. This is a convention, not a rule.",
-        basis="concept", doubt=(2, "Convention recalled for 2019 and 2024."))
+        *st("1 and 3 only", ST13),
+        "The Survey reviews the economy sector by sector, including prices and inflation. The Budget estimates for the coming year are set out in the Annual Financial Statement, not in the Survey.",
+        basis="concept", lv="L4")
+    k.o("Why does an Economic Survey tabled in late January give an estimate, rather than a final figure, for growth in the financial year then ending?",
+        "The financial year is not yet over", [("The NSO does not publish GDP data", "the NSO compiles India's national accounts"),
+        ("The CAG must first audit the GDP figure", "the CAG audits government accounts, not GDP"),
+        ("GDP is measured only once in five years", "GDP is estimated every year and every quarter")],
+        "India's financial year runs from April to March, so a Survey tabled before the Budget reviews a year still in progress. Its figures for that year therefore rest on advance estimates of national income.",
+        basis="concept")
     k.o("Which of the following is a constitutionally mandated budget document, unlike the Economic Survey?",
         "Annual Financial Statement", [("Budget at a Glance", "an explanatory document"),
         ("Mid-Year Economic Analysis", "a Ministry of Finance review"),

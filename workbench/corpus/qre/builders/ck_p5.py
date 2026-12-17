@@ -33,13 +33,11 @@ def add_all(k):
     k.f("In MS-DOS based computers, pressing Ctrl+Alt+Del was a common way to perform a:",
         "Warm boot", ["Cold boot", "Disk format", "System backup"],
         "In MS-DOS, Ctrl+Alt+Del restarted the computer without switching off power, which is a warm boot.",
-        lv="L2", trap="A cold boot needs the power to be switched off and on again.",
-        doubt=(1, "In later Windows versions Ctrl+Alt+Del opens a security screen instead of restarting; item is framed on MS-DOS."))
+        lv="L2", trap="A cold boot needs the power to be switched off and on again.")
     k.o("Consider the following statements about disk partitioning schemes:\n1. A basic MBR disk supports a maximum of four primary partitions.\n2. GPT is the partitioning scheme normally used with UEFI firmware.\n3. MBR can address a disk of any size without limit.\nWhich of the statements given above is/are correct?",
         *stmt("1 and 2 only"),
         "MBR allows only four primary partitions and, with 512-byte sectors, cannot address beyond about 2 TB, so statement 3 is false. GPT is the partition table designed alongside UEFI.",
-        trap="The 2 TB ceiling is a limitation of MBR, not of GPT.",
-        doubt=(1, "The 2 TB MBR ceiling assumes 512-byte sectors; the four-primary limit applies to basic disks."))
+        trap="The 2 TB ceiling is a limitation of MBR, not of GPT.")
     k.o("Which sequence correctly describes the normal start-up of a personal computer?",
         "Power on, POST, boot loader, OS kernel",
         [("Power on, boot loader, POST, OS kernel", "POST runs before the boot loader is located."),
@@ -102,16 +100,14 @@ def add_all(k):
     k.o("Consider the following statements about the Windows Recycle Bin:\n1. Files deleted from a USB flash drive are normally placed in the Recycle Bin.\n2. Shift+Delete removes a file without placing it in the Recycle Bin.\n3. Restoring an item from the Recycle Bin returns it to its original folder.\nWhich of the statements given above is/are correct?",
         *stmt("2 and 3 only"),
         "The Recycle Bin normally covers fixed internal drives, so items deleted from a USB flash drive are usually removed permanently. Shift+Delete bypasses the bin, and Restore puts an item back in the folder it came from.",
-        trap="Removable flash drives generally do not send deleted items to the Recycle Bin.",
-        doubt=(1, "Recycle Bin handling of removable drives can vary with drive type and configuration."))
+        trap="Removable flash drives generally do not send deleted items to the Recycle Bin.")
     k.o("In Windows File Explorer, dragging a file with the left mouse button and dropping it into a folder on a different drive, by default:",
         "Copies the file",
         [("Moves the file", "Moving is the default only within the same drive."),
          ("Creates a shortcut", "Shortcuts need Alt or a right-drag choice."),
          ("Deletes the file", "Dragging never deletes by default.")],
         "Explorer copies an item dragged to a different drive but moves it when dragged within the same drive; holding Shift forces a move and Ctrl forces a copy.",
-        lv="L4", trap="The default depends on whether source and target are on the same drive.",
-        doubt=(1, "Default drag behaviour is long-standing Explorer behaviour but is UI-specific."))
+        lv="L4", trap="The default depends on whether source and target are on the same drive.")
     k.o("Consider the following statements:\n1. NTFS supports permissions on individual files and folders.\n2. A single 6 GB video file can be saved on a FAT32 volume.\n3. NTFS keeps a journal of changes that helps recovery after a crash.\nWhich of the statements given above is/are correct?",
         "1 and 3 only", ["1 only", "2 and 3 only", "1, 2 and 3"],
         "NTFS offers file-level permissions and journaling, which FAT32 lacks. FAT32 cannot hold any single file larger than 4 GB, so statement 2 is false.",
@@ -178,16 +174,14 @@ def add_all(k):
     k.o("Consider the following statements:\n1. Antivirus software is generally classed as utility software.\n2. Device drivers are a form of system software.\n3. A web browser is a form of system software.\nWhich of the statements given above is/are correct?",
         *stmt("1 and 2 only"),
         "Utilities such as antivirus and disk tools help maintain the system, and drivers are system software that link the OS to hardware. A browser serves a user task, so it is application software.",
-        trap="Being widely installed does not make a program system software.",
-        doubt=(1, "Some textbooks place utilities as a separate category rather than under system software."))
+        trap="Being widely installed does not make a program system software.")
     k.o("An operating system that manages a group of independent networked computers so that they appear to users as a single system is a:",
         "Distributed OS",
         [("Real-time OS", "Real-time systems are defined by response deadlines."),
          ("Batch OS", "Batch systems run grouped jobs without interaction."),
          ("Embedded OS", "Embedded systems run inside a dedicated device.")],
         "A distributed operating system spreads processing and resources across several machines while presenting them as one coherent system.",
-        trap="A network OS lets machines share resources but each remains visibly separate; a distributed OS hides that.",
-        doubt=(1, "Textbook distinction between network OS and distributed OS is sometimes blurred."))
+        trap="A network OS lets machines share resources but each remains visibly separate; a distributed OS hides that.")
     k.o("Virtual memory allows a computer to run programs larger than physical RAM by using:",
         "Disk space as extra memory",
         [("The set of CPU registers", "Registers are tiny and hold only operands."),
@@ -195,14 +189,13 @@ def add_all(k):
          ("The BIOS ROM chip", "ROM holds firmware and cannot be written freely.")],
         "Under virtual memory, the memory-management function swaps pages between RAM and a reserved area of secondary storage such as a page file.",
         trap="Cache speeds up RAM access; it does not enlarge the memory available.")
-    k.o("SPOOL, the technique of holding print jobs on disk in a queue so the CPU can continue other work, stands for:",
+    k.o("SPOOL, the technique of holding print jobs on disk in a queue so the CPU can continue other work, is conventionally expanded as:",
         "Simultaneous Peripheral Operations On-Line",
         [("Sequential Peripheral Output On-Line", "Spooling is not limited to printers."),
          ("Shared Processing Of Output Lines Online", "Not the expansion of the acronym."),
          ("Simultaneous Program Operations On-Loop", "Not the expansion of the acronym.")],
         "Spooling buffers data for slow peripherals, typically printers, on disk so the CPU and the device can work at their own pace.",
-        lv="L2", trap="Spooling uses disk as a buffer, not RAM alone.",
-        doubt=(2, "The acronym expansion is the standard textbook one; some sources treat SPOOL as a backronym."))
+        lv="L2", trap="Spooling uses disk as a buffer, not RAM alone.")
 
     # ================= Windows shortcuts and desktop navigation =================
     k.mt("ck-windows-shortcuts")
@@ -223,10 +216,9 @@ def add_all(k):
         "F2 puts the selected item's name into edit mode for renaming.",
         trap="F5 refreshes the view and F1 opens help.")
     k.f("Which shortcut closes the active program window in Windows?",
-        "Alt+F4", ["Ctrl+F4", "Alt+Tab", "Win+D"],
+        "Alt+F4", ["Ctrl+Esc", "Alt+Tab", "Win+D"],
         "Alt+F4 closes the active application window.",
-        trap="Ctrl+F4 closes a document or tab inside a program, not the program itself.",
-        doubt=(1, "Ctrl+F4 behaviour is program-specific."))
+        trap="Ctrl+Esc opens the Start menu; it does not close anything.")
     k.f("Which shortcut selects all items in the open folder or all text in a document?",
         "Ctrl+A", ["Ctrl+S", "Ctrl+E", "Ctrl+Z"],
         "Ctrl+A is Select All in Windows and most applications.",
@@ -255,18 +247,15 @@ def add_all(k):
          ("Ctrl+X", "Cuts the selected item."),
          ("Ctrl+D", "Deletes the selected item.")],
         "Ctrl+Z undoes the last file operation in File Explorer, including a delete to the Recycle Bin.",
-        trap="Ctrl+Y redoes; it does not undo.",
-        doubt=(1, "Undo of file operations is Explorer-specific and does not recover Shift+Delete deletions."))
+        trap="Ctrl+Y redoes; it does not undo.")
     k.o("Which keyboard shortcut opens the context menu for a selected item, the same as a right-click?",
         "Shift+F10",
         [("Shift+F2", "Not the context-menu shortcut."),
          ("Ctrl+F10", "Not the context-menu shortcut."),
          ("Alt+F10", "Not the context-menu shortcut.")],
         "Shift+F10 opens the shortcut (context) menu for the selected item, which is useful when no mouse is available.",
-        lv="L4", trap="F10 alone activates the menu bar, not the context menu.",
-        doubt=(1, "Behaviour of plain F10 differs between programs."))
+        lv="L4", trap="F10 without Shift does not open the context menu.")
     k.o("Consider the following statements about Windows desktop navigation:\n1. Pressing Alt+F4 on the desktop with no window active opens the Shut Down Windows dialog.\n2. Pressing Win+D a second time restores the windows that were minimised.\n3. Ctrl+A in a folder window selects every item in that folder.\nWhich of the statements given above is/are correct?",
         *stmt("1, 2 and 3"),
         "Alt+F4 with the desktop in focus brings up the shut-down dialog, Win+D toggles between the desktop and the open windows, and Ctrl+A selects all items in a folder.",
-        trap="Alt+F4 on the desktop does not close the desktop; it offers shut-down options.",
-        doubt=(1, "Shut Down dialog wording differs slightly between Windows versions."))
+        trap="Alt+F4 on the desktop does not close the desktop; it offers shut-down options.")

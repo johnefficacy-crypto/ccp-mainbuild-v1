@@ -45,13 +45,13 @@ def add_all(k):
          ("It also verifies the drawer's signature", "signature verification is a separate process")],
         "MICR characters are printed in magnetic ink, so the reader senses their magnetic signal even when pen marks or stamps lie over them. "
         "This makes it more tamper-resistant and accurate for high-volume cheque processing.")
-    k.o("The MICR code line on Indian cheques is printed in which standard font?",
-        "E-13B", [("CMC-7", "used in some European countries, not India"),
-                  ("OCR-A", "an optical font, not a magnetic-ink font"),
-                  ("Courier", "an ordinary typewriter font")],
-        "Indian cheques use the E-13B MICR font printed with magnetic ink. "
-        "CMC-7 is an alternative MICR font used mainly in parts of Europe and Latin America.",
-        basis="concept", lv="L3", doubt=(2, "font standard is settled but depends on cheque standard (CTS-2010) adopting E-13B"))
+    k.o("A bank kiosk screen displays menu options and also accepts the customer's taps on them. "
+        "A touchscreen used in this way is classed as a(n):",
+        "Input and output device", [("Input device only", "it also displays output"),
+                                    ("Output device only", "it also accepts touches as input"),
+                                    ("Storage device", "it does not store data")],
+        "A touchscreen shows output like a monitor and senses touches like a pointing device. "
+        "It is therefore treated as both an input and an output device.", lv="L2")
     k.o("Which touchscreen type detects a touch through the change in an electrostatic field caused by a finger?",
         "Capacitive", [("Resistive", "detects pressure joining two conductive layers"),
                        ("Infrared", "detects interruption of a grid of light beams"),
@@ -70,8 +70,7 @@ def add_all(k):
                               ("Tim Berners-Lee", "invented the World Wide Web"),
                               ("Alan Turing", "proposed the Turing machine")],
         "Douglas Engelbart developed the first mouse at the Stanford Research Institute in the 1960s. "
-        "He publicly demonstrated it in 1968.", lv="L2",
-        doubt=(1, "the exact year of invention (1963-64) versus demonstration (1968) varies by source"))
+        "He showed it publicly in a celebrated 1968 demonstration.", lv="L2")
     k.o("Which of the following is an example of a biometric input device?",
         "Fingerprint scanner", [("Barcode reader", "reads printed codes, not body traits"),
                                 ("Smart card reader", "reads data stored on a card"),
@@ -419,16 +418,15 @@ def add_all(k):
         "8", ["4", "16", "10"],
         "A byte is a group of 8 bits. "
         "Half a byte (4 bits) is called a nibble.")
-    k.f("In the traditional binary convention, 1 kilobyte is equal to",
+    k.f("Under the IEC binary prefixes, one kibibyte (KiB) is equal to",
         "1024 bytes", ["1000 bytes", "1024 bits", "1000 bits"],
-        "In the traditional binary convention 1 KB = 2^10 = 1024 bytes. "
-        "The IEC standard names this unit the kibibyte (KiB) and uses kB for 1000 bytes.",
-        basis="IEC binary prefixes", doubt=(2, "KB vs KiB: under SI/IEC usage 1 kB = 1000 bytes; the key follows the traditional exam convention"))
-    k.f("A standard CD-ROM can store approximately",
+        "The kibibyte is defined as 2^10 = 1024 bytes. "
+        "The IEC introduced it so that the SI-style kilobyte (kB) could mean exactly 1000 bytes.",
+        basis="IEC binary prefixes", lv="L2")
+    k.f("A standard 80-minute recordable CD can store approximately",
         "700 MB", ["4.7 GB", "1.44 MB", "25 GB"],
-        "A standard 80-minute CD holds about 700 MB. "
-        "4.7 GB is a single-layer DVD and 1.44 MB is a 3.5-inch floppy disk.",
-        doubt=(1, "older 74-minute CDs hold about 650 MB"))
+        "An 80-minute CD-R holds about 700 MB of data. "
+        "4.7 GB is a single-layer DVD and 1.44 MB is a 3.5-inch floppy disk.")
     k.f("A pen drive stores data using",
         "flash memory", ["magnetic tape", "optical discs", "DRAM chips"],
         "USB pen drives use non-volatile flash memory, which has no moving parts and keeps data without power.")
@@ -455,13 +453,12 @@ def add_all(k):
                    ("RAID 6", "stripes data with double parity")],
         "RAID 0 splits data across disks for speed but offers no fault tolerance, so one disk failure loses data. "
         "RAID 1 mirrors data and RAID 5 adds distributed parity.", basis="concept")
-    k.o("RAID 5 can survive the failure of how many disks in the array without data loss?",
+    k.o("RAID 5 is designed to tolerate the failure of how many disks in the array without data loss?",
         "One", [("None", "that describes RAID 0"),
                 ("Two", "that describes RAID 6"),
                 ("All but one", "parity does not cover multiple failures")],
         "RAID 5 stores parity distributed across all disks, which allows the data on any one failed disk to be rebuilt. "
-        "A second failure before rebuilding completes leads to data loss.", lv="L4",
-        doubt=(1, "conceptual; ignores rebuild-time unrecoverable read errors"))
+        "A second failure before rebuilding completes leads to data loss.", lv="L4")
     k.o("Magnetic tape is mainly used for backup and archiving because it",
         "is cheap per byte but sequential",
         [("gives the fastest random access", "tape access is sequential and slow"),
@@ -479,6 +476,5 @@ def add_all(k):
         "a shorter-wavelength laser", [("a longer-wavelength laser", "a longer wavelength gives larger pits"),
                                        ("magnetic recording", "Blu-ray is optical"),
                                        ("a larger disc diameter", "both are 12 cm discs")],
-        "Blu-ray uses a blue-violet laser of about 405 nm, shorter than the red laser of a DVD, so pits and tracks can be packed more densely. "
-        "This allows much higher capacity on a disc of the same size.", lv="L3",
-        doubt=(1, "wavelength figure (405 nm) and equal 12 cm diameter are standard but cited from memory"))
+        "Blu-ray uses a blue-violet laser with a shorter wavelength than the red laser of a DVD, so pits and tracks can be packed more densely. "
+        "This allows much higher capacity on a disc of the same size.", lv="L3")

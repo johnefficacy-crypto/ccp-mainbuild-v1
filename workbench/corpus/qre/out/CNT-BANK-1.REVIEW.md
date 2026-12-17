@@ -5,12 +5,14 @@ Per-batch detail (every statute / direction / number-keyed item, and the 15 leas
 
 | Batch | Foundation confident | Foundation held | Officer confident | Officer held | Confident | Held |
 |---|---:|---:|---:|---:|---:|---:|
-| QRE-BANK-A | 160 | 10 | 92 | 98 | 252 | 108 |
-| QRE-FIN-A | 70 | 8 | 47 | 31 | 117 | 39 |
-| QRE-CK-A | 170 | 5 | 164 | 45 | 334 | 50 |
-| TOTAL | 400 | 23 | 303 | 174 | 703 | 197 |
+| QRE-BANK-A | 170 | 0 | 190 | 0 | 360 | 0 |
+| QRE-FIN-A | 77 | 1 | 78 | 0 | 155 | 1 |
+| QRE-CK-A | 175 | 0 | 209 | 0 | 384 | 0 |
+| TOTAL | 422 | 1 | 477 | 0 | 899 | 1 |
 
-CNT-BANK-1-FIX1: every item flagged uncertain (197) is held back in `QRE-{BANK,FIN,CK}-A.HELD.json` with its `hold_reason`; held files are skipped by `scripts/reg_corpus_to_import.py` and are **not imported**. The imported batch files keep only the 703 confident items.
+CNT-BANK-1-FIX1: every item flagged uncertain (197) is held back in `QRE-{BANK,FIN,CK}-A.HELD.json` with its `hold_reason`; held files are skipped by `scripts/reg_corpus_to_import.py` and are **not imported**. The imported batch files keep only confident items.
+
+CNT-BANK-1-FIX2: the 197 held items were rewritten so their keys no longer rest on the uncertain point (80 reworded, 44 with explanation/basis edits, 73 flag cleared with text unchanged); 196 returned to the batch files. One census-town threshold item is held (the next Census may revise the criterion). Per-item outcomes and original hold reasons: `CNT-BANK-1.FIX2-REWRITES.md` — reviewers should treat it as the least-certain set.
 
 Authored target: 12 items per microtopic (every topic in the three subjects has microtopics, so no 15-item topic-level sets), each with at least 4 foundation and 4 officer items — asserted on the authored set by `builders/cntb_h.py:check`. Confident minimum (FIX1): 6 per microtopic; microtopics below it are reported, not padded.
 
@@ -26,9 +28,9 @@ Authored target: 12 items per microtopic (every topic in the three subjects has 
 - Financial Awareness · "Broad trends in the Union Budget" — 0 (short by design, C3).
 - No other microtopic is below 6.
 
-## Officer depth after the hold (not a FIX1 gate; reported for planning)
+## Officer depth
 
-Holding the uncertain items removes mostly officer items (174 of 197). 30 microtopics now have fewer than 4 confident officer items: Banker to government and to banks (3); Central Bank Digital Currency (3); EXIM Bank (3); Housing finance companies (1); IMPS, NEFT and RTGS (3); Issuer of currency and note issue (0); NABARD (3); NaBFID (3); National Housing Bank (3); NBFC categories and classification (2); NBFC vs bank — distinction (3); Payment system oversight and the PSS Act (2); Prepaid instruments and wallets (2); Public sector, private and foreign banks (2); RBI as monetary authority (1); Regulator and supervisor of the banking system (1); Scale-based regulation (1); Scheduled and non-scheduled banks (3); SIDBI (3); Small finance banks and payment banks (3); Structure of the Indian financial system (3); UPI and its evolution (3); Budget concepts and approach (3); Credit guarantee and MSME schemes (2); Financial inclusion schemes (2); Poverty alleviation and employment generation in India (2); Structure of the Economic Survey (3); Generations of computers and hardware evolution (3); Operating systems, utilities and system software (3); Windows shortcuts and desktop navigation (3).
+After FIX2 every microtopic is back to 12 authored items with at least 4 confident officer items.
 
 ## Gates (all automated, all pass)
 

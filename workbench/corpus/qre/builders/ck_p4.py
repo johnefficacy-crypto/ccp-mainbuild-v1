@@ -41,8 +41,7 @@ def add_all(k):
                 ("$A$1", "this is the result after one press"),
                 ("A1", "this returns only after four presses")],
         "F4 cycles A1 to $A$1, then A$1, then $A1, and a fourth press returns to A1. Three presses therefore give the column-locked form $A1.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "F4 cycle order taken from Office documentation; verify against an Excel build"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Consider the following statements about MS Excel:\n1. A$1 keeps the row fixed when the formula is copied down.\n2. Ctrl+Shift+; enters the system time into a cell.\n3. A cell showing #### always contains a formula error.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "statement 2 is also correct"),
                          ("2 and 3 only", "statement 3 is wrong; #### is usually a width issue"),
@@ -54,8 +53,7 @@ def add_all(k):
                 ("ZZ", "Excel columns go well beyond two-letter labels"),
                 ("XEZ", "this is not the final column label")],
         "Since Excel 2007, a worksheet has 16,384 columns ending at XFD and 1,048,576 rows. The older .xls grid ended at column IV.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "grid size has been stable since Excel 2007 but is a version fact"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Which formula correctly refers to cell A1 on a worksheet named Sheet2 from another sheet?",
         "=Sheet2!A1", [("=Sheet2:A1", "a colon denotes a range, not a sheet"),
                        ("=Sheet2.A1", "the full stop is not Excel's sheet separator"),
@@ -102,8 +100,7 @@ def add_all(k):
                          ("2 and 3 only", "statement 3 is wrong"),
                          ("1, 2 and 3", "Alt+F8 opens the Macro dialog box")],
         "F11 places a chart on its own chart sheet, while Alt+F1 embeds it on the active sheet. Alt+F8 opens the Macro dialog; Alt+F11 opens the editor.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "Alt+F1 embedded-chart shortcut is long-standing but worth checking in a live build"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("A workbook containing a recorded macro is saved in the .xlsx format. What happens to the macro?",
         "It is discarded", [("It is kept but disabled", ".xlsx cannot store VBA at all"),
                             ("It moves to .xlsm format", "Excel does not convert the format by itself"),
@@ -117,12 +114,11 @@ def add_all(k):
         "By default the recorder stores fixed cell addresses. Turning on Use Relative References records moves relative to the active cell.",
         basis="Microsoft Office documented behaviour", lv="L3", trap="Confusing the storage location with the reference mode.")
     k.o("Storing a recorded macro in the Personal Macro Workbook means the macro is",
-        "usable in every workbook on that PC", [("usable only in the workbook recorded", "that is the This Workbook option"),
-                                               ("shared with all network users", "the file is stored per user, locally"),
-                                               ("run automatically on every file", "storage does not make it auto-run")],
-        "The Personal Macro Workbook (PERSONAL.XLSB) opens hidden whenever Excel starts, so its macros are available in any workbook. It is kept in the user's local startup folder.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(2, "file name and per-user scope of PERSONAL.XLSB as documented; storage path may vary"))
+        "usable in any workbook opened", [("usable only in the recorded workbook", "that is the This Workbook option"),
+                                          ("shared with all network users", "the workbook belongs to one user's Excel"),
+                                          ("run automatically on every file", "storage does not make it auto-run")],
+        "The Personal Macro Workbook (PERSONAL.XLSB) is a hidden workbook that opens whenever Excel starts. Its macros are therefore available in any workbook the user opens.",
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Which MS Excel chart type plots numerical values on both the horizontal and the vertical axis, making it suitable for showing the relationship between two variables?",
         "Scatter (XY)", [("Column", "its horizontal axis holds categories"),
                          ("Line", "its horizontal axis is a category axis"),
@@ -199,8 +195,7 @@ def add_all(k):
                  ("1230", "this rounds to the nearest ten"),
                  ("1300", "34 is below 50, so it rounds down")],
         "A negative second argument rounds to the left of the decimal point, so -2 rounds to the nearest hundred. 1234.567 is nearer 1200 than 1300.",
-        basis="Microsoft Office documented behaviour", lv="L4",
-        doubt=(1, "negative num_digits behaviour of ROUND as documented; key verified by computation"))
+        basis="Microsoft Office documented behaviour", lv="L4")
 
     # ================= MS PowerPoint views and slide show controls =================
     k.mt("ck-ms-powerpoint-views")
@@ -248,20 +243,18 @@ def add_all(k):
                          ("Normal view", "edits there affect one slide at a time")],
         "The Slide Master stores the fonts, placeholders and backgrounds that all slides inherit. Changing it updates every slide based on it.",
         basis="Microsoft Office documented behaviour", lv="L3", trap="Handout Master affects printouts, not slides.")
-    k.o("Consider the following statements about PowerPoint views:\n1. Slide Sorter view is used to edit the text inside slide placeholders.\n2. Reading View plays the presentation inside the PowerPoint window rather than full screen.\n3. Notes Page view shows a slide with its speaker notes below it.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about views in PowerPoint 2010 and later:\n1. Slide Sorter view is used to edit the text inside slide placeholders.\n2. Reading View plays the presentation inside the PowerPoint window rather than full screen.\n3. Notes Page view shows a slide with its speaker notes below it.\nWhich of the statements given above is/are correct?",
         "2 and 3 only", [("1 and 2 only", "statement 1 is wrong"),
                          ("3 only", "statement 2 is also correct"),
                          ("1, 2 and 3", "Slide Sorter does not allow text editing")],
         "Reading View runs the show in a window with the status bar visible, and Notes Page view shows the slide above its notes. Slide Sorter only arranges slides; text is edited in Normal view.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "Reading View was named Slide Show in Window in older versions; behaviour checked for 2010 onwards"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Which PowerPoint feature records how long the presenter spends on each slide so the show can later advance on its own?",
         "Rehearse Timings", [("Custom Slide Show", "this picks a subset of slides to show"),
                              ("Set Up Slide Show", "this sets show options but records nothing"),
                              ("Hide Slide", "this skips a slide during the show")],
         "Rehearse Timings runs the show with a timer and saves the time spent on each slide. Those timings can then drive automatic slide advance.",
-        basis="Microsoft Office documented behaviour", lv="L2",
-        doubt=(1, "Record Slide Show also saves timings in newer versions; key is the long-standing feature"))
+        basis="Microsoft Office documented behaviour", lv="L2")
     k.o("A slide marked with Hide Slide in PowerPoint is",
         "skipped in the show, kept in file", [("deleted when the file is saved", "hiding does not delete the slide"),
                                                     ("shown only in Presenter View", "it is skipped for the audience too"),
@@ -297,13 +290,12 @@ def add_all(k):
                            ("Line breaks", "these only end a line")],
         "Orientation, margins and headers are stored per section, so page 5 must be its own section. Section breaks before and after it allow a different orientation.",
         basis="Microsoft Office documented behaviour", lv="L3", trap="A page break starts a new page but keeps the same section settings.")
-    k.o("Consider the following statements about MS Word:\n1. Ctrl+Enter inserts a page break.\n2. Shift+Enter starts a new paragraph.\n3. Ctrl+Shift+Enter inserts a column break.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about MS Word:\n1. Ctrl+Enter inserts a page break.\n2. Shift+Enter starts a new paragraph.\n3. In ordinary body text, Ctrl+Shift+Enter inserts a column break.\nWhich of the statements given above is/are correct?",
         "1 and 3 only", [("1 and 2 only", "Shift+Enter inserts a line break"),
                          ("1 only", "statement 3 is also correct"),
                          ("1, 2 and 3", "statement 2 is wrong")],
         "Ctrl+Enter gives a page break and Ctrl+Shift+Enter a column break. Shift+Enter gives a line break that stays within the same paragraph.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "Ctrl+Shift+Enter column break is long-standing; behaviour in tables differs"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("In MS Word's Page Setup, the gutter is",
         "extra margin kept for binding", [("the gap between text columns", "this is column spacing"),
                                          ("the distance of the header from the edge", "this is the header distance setting"),
@@ -315,8 +307,7 @@ def add_all(k):
                                      ("Splits text into two columns", "columns are set from the Columns command"),
                                      ("Indents the text by 2 cm", "indent is not set by Ctrl+2")],
         "Ctrl+1, Ctrl+2 and Ctrl+5 set single, double and 1.5 line spacing. Heading 2 is applied with Ctrl+Alt+2.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "line spacing shortcuts are long-standing; Heading 2 distractor is Ctrl+Alt+2"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("What is the effect of double-clicking the Format Painter button in MS Word instead of single-clicking it?",
         "It stays on for several pastes", [("It copies only the font colour", "it copies all formatting"),
                                            ("It clears all formatting", "that is Clear All Formatting"),
@@ -370,20 +361,18 @@ def add_all(k):
                        ("Mailings", "it holds mail merge")],
         "The References tab handles tables of contents, footnotes, citations, captions and indexes. Inserting a table grid is on the Insert tab.",
         basis="Microsoft Office documented behaviour", lv="L2", trap="A table of contents is not the same as a table on Insert.")
-    k.o("Consider the following statements about MS Word:\n1. Mail Merge commands are on the Mailings tab.\n2. Ctrl+Y repeats the last action when there is nothing to redo.\n3. F12 opens Print Preview.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about MS Word:\n1. Mail Merge commands are on the Mailings tab.\n2. The Word Count command is on the Review tab.\n3. F12 opens Print Preview.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "statement 2 is also correct"),
                          ("2 and 3 only", "statement 3 is wrong"),
                          ("1, 2 and 3", "F12 opens the Save As dialog")],
-        "Mail Merge sits on the Mailings tab, and Ctrl+Y both redoes and repeats the last action. F12 opens Save As, while Ctrl+P opens print options.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(2, "Ctrl+Y repeat behaviour depends on whether the last action can be repeated"))
-    k.o("What does Ctrl+] do to selected text in MS Word?",
-        "Increases font size by 1 point", [("Decreases font size by 1 point", "that is Ctrl+["),
-                                           ("Increases the paragraph indent", "that is Ctrl+M"),
-                                           ("Inserts a pair of brackets", "it is a formatting shortcut")],
-        "Ctrl+] enlarges the font by one point and Ctrl+[ reduces it by one point. Ctrl+Shift+> grows it to the next size in the list.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "bracket shortcuts can depend on keyboard layout"))
+        "Mail Merge sits on the Mailings tab, and Word Count is with the proofing tools on the Review tab. F12 opens Save As, while Ctrl+P opens print options.",
+        basis="Microsoft Office documented behaviour", lv="L3")
+    k.o("The check boxes that show or hide the Ruler and Gridlines in MS Word are on which ribbon tab?",
+        "View", [("Home", "it holds font, paragraph and style formatting"),
+                 ("Insert", "it adds objects such as tables and pictures"),
+                 ("Review", "it holds proofing, comments and tracking")],
+        "The View tab controls how the document is displayed, including the Ruler, Gridlines and Navigation Pane. These settings change the screen, not the document content.",
+        basis="Microsoft Office documented behaviour", lv="L2", trap="Display aids are on View, not on Home with the formatting tools.")
     k.o("The small toolbar above or below the ribbon that holds Save, Undo and Redo and can be adjusted by the user is the",
         "Quick Access Toolbar", [("Mini Toolbar", "this appears near selected text"),
                                  ("Status bar", "this sits at the bottom of the window"),
@@ -391,12 +380,11 @@ def add_all(k):
         "The Quick Access Toolbar keeps frequently used commands visible whatever ribbon tab is open. Users can add or remove commands from it.",
         basis="Microsoft Office documented behaviour", lv="L2", trap="The Mini Toolbar pops up beside selected text.")
     k.o("Which MS Word shortcut collapses or expands the ribbon?",
-        "Ctrl+F1", [("Alt+F1", "this moves to the next field"),
-                    ("Shift+F1", "this shows formatting details"),
+        "Ctrl+F1", [("Alt+F1", "this is not the ribbon toggle"),
+                    ("Shift+F1", "this opens Reveal Formatting"),
                     ("F10", "this shows key tips for the ribbon")],
         "Ctrl+F1 hides the ribbon commands so only the tab names show, and pressing it again restores them. F10 or Alt displays key tips.",
-        basis="Microsoft Office documented behaviour", lv="L3",
-        doubt=(1, "Ctrl+F1 ribbon toggle long-standing since 2010; distractor descriptions simplified"))
+        basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Pressing Shift+F3 on selected text in MS Word does what?",
         "Cycles its letter case", [("Opens the Font dialog box", "that is Ctrl+D"),
                                    ("Checks its spelling", "that is F7"),

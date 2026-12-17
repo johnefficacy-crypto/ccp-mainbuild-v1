@@ -40,11 +40,11 @@ def add_all(k):
     k.o("Consider the following statements about the Export-Import Bank of India:\n"
         "1. It was created by a statute passed in 1981.\n"
         "2. It is regulated by the Reserve Bank of India as an all-India financial institution.\n"
-        "3. It accepts savings deposits from the general public.\n"
+        "3. Its share capital is held by the Reserve Bank of India.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "EXIM Bank was set up under the 1981 Act and is supervised by the RBI as an all-India financial institution. It raises funds through bonds and borrowings, not retail savings deposits.",
-        basis="Export-Import Bank of India Act, 1981", doubt=(1, "Retail deposit point rests on EXIM's funding model rather than an express bar in the Act."))
+        "EXIM Bank was set up under the 1981 Act and is supervised by the RBI as an all-India financial institution. Its entire share capital is held by the Government of India, not the RBI.",
+        basis="Export-Import Bank of India Act, 1981")
     k.o("An Indian engineering firm wins a contract abroad and asks EXIM Bank for a loan to the firm itself so that it can allow deferred payment to its foreign client. This facility is best described as:",
         "Supplier's credit", [("Buyer's credit", "buyer's credit is lent to the foreign importer"),
         ("Line of Credit", "an LOC is extended to a foreign government or institution"),
@@ -57,25 +57,26 @@ def add_all(k):
         ("NHB for cover, SIDBI for finance", "NHB is a housing finance institution")],
         "ECGC provides export credit insurance and guarantees against buyer and country risk. EXIM Bank provides the actual project and trade finance.",
         basis="concept", lv="L3")
-    k.o("Government of India-supported Lines of Credit extended by EXIM Bank to developing countries are associated with which scheme?",
-        "Indian Development and Economic Assistance Scheme", [
-        ("Market Access Initiative Scheme", "MAI supports export marketing, not concessional LOCs"),
-        ("Remission of Duties and Taxes on Export Products", "RoDTEP refunds embedded taxes to exporters"),
-        ("Interest Equalisation Scheme", "this subsidises interest on pre- and post-shipment credit")],
-        "Under IDEAS the Government supports concessional LOCs channelled through EXIM Bank to partner countries. The other schemes are export incentives, not development assistance.",
-        basis="concept", lv="L3", doubt=(2, "IDEAS remains the umbrella for GoI-supported LOCs; check it has not been renamed or restructured."))
+    k.o("Consider the following statements about a Line of Credit (LOC) extended by EXIM Bank:\n"
+        "1. The borrower is an overseas government, bank or financial institution.\n"
+        "2. It lets the borrower import goods and services from India on deferred payment terms.\n"
+        "3. The Indian exporter bears the risk of the overseas borrower failing to repay.\n"
+        "Which of the statements given above is/are correct?",
+        *s3("1 and 2 only"),
+        "An LOC is lent to an overseas government or institution so that it can buy Indian goods and services on deferred terms. The Indian exporter is paid by EXIM Bank, so repayment risk rests with EXIM Bank, not the exporter.",
+        basis="concept", lv="L3")
     k.o("Which of the following is NOT a normal source of funds for the Export-Import Bank of India?",
         "Demand deposits from retail customers", [("Bonds issued in the domestic market", "EXIM routinely issues domestic bonds"),
         ("Borrowings in international markets", "EXIM raises foreign currency loans and bonds abroad"),
         ("Capital contributed by the Government", "the Government is its sole shareholder")],
         "EXIM Bank funds itself through capital, domestic and overseas bonds and borrowings. It does not run retail demand deposit accounts like a commercial bank.",
         basis="concept", lv="L3")
-    k.o("At its inception EXIM Bank took over the operations of which earlier entity?",
-        "International Finance Wing of IDBI", [("Export Promotion Council of India", "export promotion councils are trade bodies, not lenders"),
-        ("Foreign Department of the RBI", "the RBI's foreign exchange functions stayed with the RBI"),
-        ("Export Credit Guarantee Corporation", "ECGC continues as a separate insurer")],
-        "EXIM Bank was formed to take over the export finance operations of IDBI's International Finance Wing. This created a dedicated institution for foreign trade finance.",
-        basis="Export-Import Bank of India Act, 1981", lv="L4", doubt=(2, "Exact name of the IDBI division taken over should be confirmed."))
+    k.o("EXIM Bank was carved out to take over the export finance operations earlier handled by which all-India institution?",
+        "Industrial Development Bank of India", [("Industrial Finance Corporation of India", "IFCI was a term lender to industry, not the source of EXIM's operations"),
+        ("Export Credit Guarantee Corporation", "ECGC is an insurer and continues as a separate entity"),
+        ("Industrial Credit and Investment Corporation of India", "ICICI was a separate DFI, not EXIM's parent operation")],
+        "EXIM Bank took over the export finance operations that IDBI had been running. This created a dedicated institution for foreign trade finance.",
+        basis="Export-Import Bank of India Act, 1981", lv="L3")
 
     # ================= NABARD =================
     k.mt("bank-nabard")
@@ -96,11 +97,10 @@ def add_all(k):
         "Mumbai", ["New Delhi", "Lucknow", "Hyderabad"],
         "NABARD is headquartered in Mumbai. Lucknow is the head office of SIDBI.",
         basis="concept", trap="Lucknow is SIDBI's head office, not NABARD's.")
-    k.f("Which fund, created in 1995-96, is maintained by NABARD to finance rural infrastructure projects of state governments?",
-        "Rural Infrastructure Development Fund", ["National Investment and Infrastructure Fund",
-        "Rural Housing Fund", "Watershed Development Fund"],
-        "RIDF is maintained by NABARD and lends to state governments for rural roads, irrigation and similar projects. Banks' priority sector shortfalls are deposited into it.",
-        basis="concept", lv="L2", doubt=(1, "Year of RIDF creation (1995-96) is widely cited; confirm."))
+    k.f("The Rural Infrastructure Development Fund (RIDF) maintained by NABARD mainly lends to:",
+        "State governments", ["Individual farmers", "Foreign governments", "Housing finance companies"],
+        "RIDF loans go to state governments and state-owned bodies for rural roads, irrigation and similar projects. Individual farmers borrow from banks, not from RIDF.",
+        basis="concept", lv="L2")
     k.f("The Self-Help Group-Bank Linkage Programme was launched as a pilot in 1992 by:",
         "NABARD", ["SIDBI", "RBI", "NHB"],
         "NABARD launched the SHG-Bank Linkage Programme in 1992 to connect informal groups of the rural poor with formal banks. It grew into one of the largest microfinance programmes.",
@@ -113,12 +113,14 @@ def add_all(k):
         *s3("1 and 2 only"),
         "NABARD absorbed ARDC and the RBI's agricultural credit functions, and inspects RRBs and state and district cooperative banks. It does not take public deposits.",
         basis="National Bank for Agriculture and Rural Development Act, 1981")
-    k.o("Under which law is NABARD empowered to inspect Regional Rural Banks and cooperative banks on behalf of the RBI?",
-        "Banking Regulation Act, 1949", [("Regional Rural Banks Act, 1976", "this Act sets up RRBs but is not the inspection power"),
-        ("Deposit Insurance and Credit Guarantee Corporation Act, 1961", "DICGC Act deals with deposit insurance"),
-        ("Reserve Bank of India Act, 1934", "the RBI Act does not delegate inspection to NABARD")],
-        "The Banking Regulation Act, 1949 lets the RBI authorise NABARD to inspect RRBs and state and central cooperative banks. NABARD thus acts as the supervisor of these banks.",
-        basis="Banking Regulation Act, 1949", lv="L4", doubt=(2, "Inspection power is usually traced to s. 35(6) of the BR Act; section deliberately not cited."))
+    k.o("Consider the following banks:\n"
+        "1. Regional Rural Banks\n"
+        "2. State Cooperative Banks\n"
+        "3. Urban Cooperative Banks\n"
+        "Which of the above are supervised by NABARD?",
+        *s3("1 and 2 only"),
+        "NABARD supervises Regional Rural Banks and the rural cooperative banks, that is state and district central cooperative banks. Urban cooperative banks are supervised by the RBI itself.",
+        basis="concept", lv="L3")
     k.o("A farmer approaches NABARD's regional office for a crop loan. What is the most accurate response?",
         "Borrow from a bank, which NABARD refinances", [
         ("NABARD will sanction the crop loan itself directly", "NABARD does not normally lend to individual farmers"),
@@ -131,15 +133,15 @@ def add_all(k):
         ("NABFINS", "NABFINS is a microfinance NBFC"),
         ("NABVENTURES", "NABVENTURES manages venture capital funds")],
         "NABARD Consultancy Services (NABCONS) offers consultancy in agriculture, rural development and allied areas. The other subsidiaries are financing entities.",
-        basis="concept", lv="L3", doubt=(1, "Subsidiary list can grow; the NABCONS identification itself is stable."))
+        basis="concept", lv="L3")
     k.o("Consider the following statements:\n"
         "1. The Kisan Credit Card scheme was introduced in 1998.\n"
-        "2. The model KCC scheme was prepared by NABARD.\n"
+        "2. It gives farmers revolving credit for cultivation needs through a single window.\n"
         "3. KCCs are issued to farmers by NABARD directly.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "The KCC scheme was introduced in 1998 and NABARD prepared the model scheme. The cards are issued by commercial banks, RRBs and cooperative banks, not by NABARD.",
-        basis="concept", lv="L3", doubt=(1, "KCC model scheme authorship attributed to NABARD (R.V. Gupta Committee); confirm."))
+        "The KCC scheme was introduced in 1998 to give farmers timely, revolving credit for cultivation through a single window. The cards are issued by commercial banks, RRBs and cooperative banks, not by NABARD.",
+        basis="concept", lv="L3")
     k.o("A commercial bank falls short of its priority sector lending target. Into which NABARD-managed fund is it commonly required to deposit the shortfall?",
         "Rural Infrastructure Development Fund", [("Credit Guarantee Fund Trust for MSEs", "CGTMSE is a guarantee trust run with SIDBI"),
         ("Deposit Education and Awareness Fund", "DEA Fund holds unclaimed deposits with the RBI"),
@@ -168,31 +170,29 @@ def add_all(k):
         "Development financial institution", ["Small finance bank in the private sector", "Payments bank for retail users", "Housing finance company"],
         "NaBFID is a statutory development financial institution. It does not take retail deposits or provide payment services like small finance or payments banks.",
         basis="concept")
-    k.f("Where is NaBFID headquartered?",
-        "Mumbai", ["New Delhi", "Bengaluru", "Gandhinagar"],
-        "NaBFID has its head office in Mumbai. Gandhinagar hosts the GIFT City IFSC, not NaBFID.",
-        basis="concept", doubt=(1, "Head office location taken as Mumbai; confirm against the Act/website."))
+    k.f("In Indian banking, the abbreviation DFI, used for bodies such as NaBFID, stands for:",
+        "Development Financial Institution", ["Deposit Financing Institution", "Domestic Funding Intermediary",
+        "Direct Finance Instrument"],
+        "A DFI is a Development Financial Institution that provides long-term finance for sectors such as infrastructure. NaBFID is a statutory DFI.",
+        basis="concept")
     k.f("Which body regulates and supervises NaBFID?",
         "Reserve Bank of India", ["Securities and Exchange Board of India", "Ministry of Road Transport", "NITI Aayog"],
         "NaBFID is regulated and supervised by the RBI as an all-India financial institution. SEBI regulates securities markets, not DFIs.",
-        basis="National Bank for Financing Infrastructure and Development Act, 2021",
-        doubt=(1, "RBI's role is under the Act and RBI's AIFI notification; confirm wording."))
+        basis="concept")
     k.o("Consider the following statements about NaBFID:\n"
         "1. It has both financial and developmental objectives.\n"
-        "2. The Act requires the Government of India's shareholding not to fall below 26 per cent.\n"
+        "2. It is a statutory body created by an Act of Parliament.\n"
         "3. It was set up as a payments bank to serve infrastructure firms.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "The Act gives NaBFID financial and developmental objectives and keeps Government shareholding at no less than 26 per cent. It is a DFI, not a payments bank.",
-        basis="National Bank for Financing Infrastructure and Development Act, 2021",
-        doubt=(2, "26 per cent floor on GoI shareholding is from the Act; section not cited."))
+        "NaBFID is a statutory body created by the NaBFID Act, 2021, which gives it both financial and developmental objectives. It is a DFI, not a payments bank.",
+        basis="National Bank for Financing Infrastructure and Development Act, 2021")
     k.o("Which of the following falls under NaBFID's developmental objective rather than its financial objective?",
         "Building the market for infrastructure bonds", [("Lending directly to an infrastructure project", "direct lending is a financial objective"),
         ("Refinancing an existing project loan", "refinance is a financial objective"),
         ("Taking equity in an infrastructure company", "investment is part of the financial objective")],
         "The developmental objective covers developing bond and derivatives markets for infrastructure financing. Lending, refinancing and investing serve the financial objective.",
-        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L4",
-        doubt=(1, "Split of objectives paraphrased from the Act."))
+        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L4")
     k.o("Why is a dedicated DFI such as NaBFID considered necessary for infrastructure lending in India?",
         "Banks face asset-liability mismatch on long loans", [
         ("Banks are legally barred from infrastructure loans", "banks may lend to infrastructure"),
@@ -206,8 +206,7 @@ def add_all(k):
         ("Banks may no longer finance infrastructure", "banks continue to lend to infrastructure"),
         ("SEBI will license all future DFIs", "licensing of DFIs rests with the RBI")],
         "The Act allows any person to apply to the RBI for a licence to set up a development financial institution. This opens the field to private DFIs alongside NaBFID.",
-        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L4",
-        doubt=(2, "Private DFI licensing provision recalled from the Act; section not cited."))
+        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L4")
     k.o("Consider the following statements on India's earlier DFIs:\n"
         "1. IDBI was set up as a development bank and later became a commercial bank.\n"
         "2. ICICI Ltd merged with ICICI Bank in 2002.\n"
@@ -252,24 +251,24 @@ def add_all(k):
         basis="concept", lv="L2")
     k.o("Consider the following statements:\n"
         "1. In 2019 the regulation of housing finance companies was moved from NHB to the RBI.\n"
-        "2. NHB continues to supervise housing finance companies.\n"
+        "2. Housing finance companies are treated as a category of NBFC.\n"
         "3. NHB issues banking licences to housing finance companies.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "The Finance (No. 2) Act, 2019 shifted regulation of HFCs to the RBI while NHB retained supervision. HFCs are NBFCs and receive registration, not banking licences.",
-        basis="National Housing Bank Act, 1987", lv="L3", doubt=(2, "Supervisory role of NHB over HFCs after 2019 should be confirmed as unchanged."))
-    k.o("Who holds the entire share capital of the National Housing Bank?",
-        "Government of India", [("Reserve Bank of India", "the RBI's holding was transferred to the Government in 2019"),
-        ("State Bank of India", "SBI has never owned NHB"),
-        ("Housing and Urban Development Corporation", "HUDCO is a separate Government enterprise")],
-        "NHB was originally wholly owned by the RBI. Its shareholding was transferred to the Government of India in 2019.",
-        basis="National Housing Bank Act, 1987", lv="L3", doubt=(2, "Transfer of RBI's stake completed in 2019; confirm."))
-    k.o("Under the NHB Act, 1987, a housing finance company that wishes to take public deposits must first obtain:",
+        "The Finance (No. 2) Act, 2019 shifted regulation of HFCs to the RBI, which treats them as a category of NBFC. HFCs receive a certificate of registration, not a banking licence.",
+        basis="National Housing Bank Act, 1987", lv="L3")
+    k.o("When it was set up, the National Housing Bank was a wholly owned subsidiary of which institution?",
+        "Reserve Bank of India", [("State Bank of India", "SBI has never owned NHB"),
+        ("Housing and Urban Development Corporation", "HUDCO is a separate Government enterprise"),
+        ("Industrial Development Bank of India", "IDBI was the parent of SIDBI, not NHB")],
+        "NHB was set up as a wholly owned subsidiary of the RBI, which contributed its entire capital. The trap is IDBI, which was the original parent of SIDBI.",
+        basis="National Housing Bank Act, 1987", lv="L3")
+    k.o("Under the NHB Act, 1987, a company must hold which of the following before carrying on housing finance as its principal business?",
         "A certificate of registration", [("A universal banking licence", "HFCs are not banks"),
         ("A SEBI registration certificate", "SEBI does not register HFCs"),
         ("A DICGC deposit insurance cover", "DICGC insures bank deposits, not HFC deposits")],
         "The NHB Act requires a housing finance institution to hold a certificate of registration. Since 2019 such registration is granted by the RBI.",
-        basis="National Housing Bank Act, 1987", lv="L4", doubt=(2, "Registration requirement is s. 29A of the NHB Act; section not cited."))
+        basis="National Housing Bank Act, 1987", lv="L4")
     k.o("Consider the following statements about RESIDEX:\n"
         "1. It is compiled by the National Housing Bank.\n"
         "2. It tracks residential property prices across Indian cities.\n"
@@ -322,12 +321,12 @@ def add_all(k):
         basis="concept", lv="L2")
     k.o("Consider the following statements about SIDBI:\n"
         "1. It was originally set up as a wholly owned subsidiary of IDBI.\n"
-        "2. It was delinked from IDBI in 2000.\n"
+        "2. It was created by an Act of Parliament passed in 1989.\n"
         "3. Its head office is in Mumbai.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "SIDBI began as a wholly owned subsidiary of IDBI and was delinked by an amendment in 2000. Its head office is in Lucknow.",
-        basis="Small Industries Development Bank of India Act, 1989", doubt=(1, "Delinking year 2000 via SIDBI (Amendment) Act; confirm."))
+        "SIDBI was created by the SIDBI Act, 1989 and began as a wholly owned subsidiary of IDBI. Its head office is in Lucknow.",
+        basis="Small Industries Development Bank of India Act, 1989")
     k.o("Besides financing small industry, the SIDBI Act gives SIDBI which additional role?",
         "Coordinating institutions in small industry", [
         ("Regulating all NBFCs that lend to MSMEs", "NBFC regulation lies with the RBI"),
@@ -340,13 +339,13 @@ def add_all(k):
         ("EXIM Bank", "EXIM finances foreign trade"),
         ("NaBFID", "NaBFID finances infrastructure")],
         "SIDBI manages the Fund of Funds for Startups. The fund invests in AIFs, which in turn invest in startups.",
-        basis="concept", lv="L3", doubt=(1, "Manager of FFS assumed unchanged since inception."))
+        basis="concept", lv="L3")
     k.o("Receivables Exchange of India Ltd (RXIL), a TReDS platform, was promoted by SIDBI together with:",
         "National Stock Exchange", [("Bombay Stock Exchange", "BSE is not RXIL's co-promoter"),
         ("National Payments Corporation of India", "NPCI runs retail payment systems"),
         ("Clearing Corporation of India", "CCIL clears money market and G-Sec trades")],
         "RXIL was promoted by SIDBI and NSE as a platform for discounting MSME invoices. TReDS speeds up payment of MSME receivables.",
-        basis="concept", lv="L4", doubt=(1, "Promoter pair recalled; other institutions also hold stakes."))
+        basis="concept", lv="L4")
     k.o("A micro enterprise has a viable project but no collateral, and a bank is hesitant to lend. Which arrangement most directly addresses the bank's concern?",
         "A guarantee cover from CGTMSE", [("A refinance line from NHB", "NHB refinances housing loans"),
         ("Deposit insurance from DICGC", "DICGC protects depositors, not lenders"),
@@ -382,8 +381,8 @@ def add_all(k):
         basis="concept", lv="L2")
     k.f("During the 1991 balance of payments crisis, India raised foreign exchange by pledging which asset?",
         "Gold", ["Government bonds", "Oil reserves", "Rupee notes"],
-        "India pledged gold with the Bank of England and the Bank of Japan to raise funds in 1991. The crisis led to wide-ranging economic reforms.",
-        basis="concept", doubt=(1, "Pledgee banks stated from standard accounts of 1991."))
+        "India pledged part of its gold reserves abroad to raise foreign exchange in 1991. The crisis led to wide-ranging economic reforms.",
+        basis="concept")
     k.f("India's First International Financial Services Centre is located in:",
         "GIFT City, Gandhinagar", ["BKC, Mumbai", "Cyber City, Gurugram", "HITEC City, Hyderabad"],
         "GIFT City in Gandhinagar, Gujarat, hosts India's first IFSC. It allows financial services to be offered in foreign currency to non-residents and residents.",
@@ -403,21 +402,21 @@ def add_all(k):
         ("An automatic cut in India's policy rate", "the MPC sets rates independently")],
         "Higher US rates raise returns on dollar assets, so foreign portfolio investors pull money from emerging markets. This puts downward pressure on the rupee and may prompt RBI forex intervention.",
         basis="concept", lv="L3")
-    k.o("After LIBOR was discontinued, India's MIFOR benchmark, which depended on USD LIBOR, was replaced by:",
-        "Modified MIFOR based on SOFR", [("A rate based on SONIA", "SONIA is the sterling benchmark"),
-        ("The RBI's repo rate", "the repo rate is a policy rate, not a swap benchmark"),
-        ("The Mumbai Interbank Bid Rate", "MIBID is a deposit bid rate, not a MIFOR replacement")],
-        "MIFOR was built on USD LIBOR, so FBIL introduced a modified MIFOR that uses SOFR. This let Indian derivative contracts move off LIBOR.",
-        basis="concept", lv="L4", doubt=(2, "MMIFOR/SOFR transition detail recalled; confirm FBIL methodology."))
+    k.o("The global retirement of LIBOR forced Indian banks to reprice LIBOR-linked loans and derivatives. The main weakness for which regulators retired LIBOR was that it:",
+        "Rested on bank estimates, not actual trades", [
+        ("Was fixed each day by the US Federal Reserve", "LIBOR was compiled from panel bank submissions, not set by a central bank"),
+        ("Was a secured overnight repo-based rate", "that describes SOFR, LIBOR's replacement"),
+        ("Applied only to Indian rupee borrowing", "LIBOR covered major currencies such as the dollar and sterling")],
+        "LIBOR was compiled from panel banks' estimates of their borrowing costs, which proved open to manipulation and thin in underlying trades. Regulators moved markets to transaction-based rates such as SOFR.",
+        basis="concept", lv="L3")
     k.o("Consider the following statements:\n"
-        "1. Entities set up in an IFSC are treated as persons resident outside India for foreign exchange purposes.\n"
-        "2. The IFSC Authority is a unified regulator created under a 2019 Act.\n"
+        "1. The IFSC Authority was created under an Act passed in 2019.\n"
+        "2. The IFSC Authority is a single regulator for banking, capital market and insurance business in IFSCs.\n"
         "3. Transactions in an IFSC must be carried out only in Indian rupees.\n"
         "Which of the statements given above is/are correct?",
         *s3("1 and 2 only"),
-        "IFSC units are treated as non-residents under FEMA and are regulated by the IFSCA, set up under the IFSCA Act, 2019. IFSC business is conducted in foreign currency, not rupees.",
-        basis="International Financial Services Centres Authority Act, 2019", lv="L4",
-        doubt=(2, "Non-resident treatment rests on FEMA notifications; confirm wording."))
+        "The IFSCA, set up under the IFSCA Act, 2019, is a unified regulator for banking, capital market and insurance activity in IFSCs, replacing separate oversight by the RBI, SEBI and IRDAI. IFSC business is conducted in foreign currency, not rupees.",
+        basis="International Financial Services Centres Authority Act, 2019", lv="L4")
     k.o("Which feature is most often credited with India's relative insulation during the 1997 Asian financial crisis?",
         "Calibrated controls on the capital account", [
         ("A fully convertible capital account", "full convertibility would have increased exposure"),
@@ -474,12 +473,12 @@ def add_all(k):
         *s3("1 and 2 only"),
         "LCR addresses short-term liquidity over 30 days and NSFR addresses funding stability over one year. They are liquidity standards, not capital ratios.",
         basis="concept", lv="L3")
-    k.o("Which currency is NOT part of the SDR valuation basket?",
-        "Swiss franc", [("Chinese renminbi", "the renminbi was added in 2016"),
-        ("Japanese yen", "the yen is in the basket"),
-        ("Pound sterling", "sterling is in the basket")],
-        "The SDR basket consists of the US dollar, euro, renminbi, yen and pound sterling. The Swiss franc is not included.",
-        basis="concept", lv="L3", doubt=(1, "Basket composition is reviewed every five years; settled since 2016."))
+    k.o("Which currency was added to the SDR valuation basket with effect from 1 October 2016?",
+        "Chinese renminbi", [("Japanese yen", "the yen was in the basket long before 2016"),
+        ("Pound sterling", "sterling was in the basket long before 2016"),
+        ("Swiss franc", "the Swiss franc has not been an SDR basket currency")],
+        "The IMF added the Chinese renminbi to the SDR basket from 1 October 2016, alongside the dollar, euro, yen and sterling. It was the first emerging-market currency to join the basket.",
+        basis="concept", lv="L3")
     k.o("Consider the following statements about the Financial Stability Board:\n"
         "1. It was established in 2009 after the G20 London summit.\n"
         "2. It succeeded the Financial Stability Forum.\n"

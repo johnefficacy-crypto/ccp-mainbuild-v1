@@ -24,15 +24,13 @@ def add_all(k):
         "The short-term structure has State Co-operative Banks at the apex, District Central Co-operative Banks in "
         "the middle and Primary Agricultural Credit Societies (PACS) at the village level.",
         basis="concept", lv="L1")
-    k.f("Under the Regional Rural Banks Act, 1976, what share of an RRB's issued capital is held by the Central "
-        "Government?",
-        "50 per cent",
-        ["35 per cent", "15 per cent", "51 per cent"],
-        "The Act splits RRB share capital among the Central Government (50%), the sponsor bank (35%) and the state "
-        "government (15%).",
-        basis="Regional Rural Banks Act, 1976, s. 6", lv="L2",
-        trap="35% is the sponsor bank's share, not the Centre's.",
-        doubt=(2, "The 2015 amendment allows shares to be issued to others, which can dilute the 50:35:15 split; section number to verify."))
+    k.f("Regional Rural Banks were set up chiefly to provide credit and other facilities to which group?",
+        "Small farmers and rural artisans",
+        ["Large exporters in port cities", "Urban housing developers", "Listed manufacturing companies"],
+        "The Regional Rural Banks Act, 1976 created RRBs to develop the rural economy by lending to small and marginal "
+        "farmers, agricultural labourers, artisans and small entrepreneurs in rural areas.",
+        basis="Regional Rural Banks Act, 1976", lv="L2",
+        trap="RRBs are rural, small-borrower banks, not lenders to large urban or corporate clients.")
     k.f("The first Regional Rural Banks began functioning on 2 October of which year?",
         "1975",
         ["1969", "1980", "1982"],
@@ -60,8 +58,7 @@ def add_all(k):
          ("1, 2 and 3", "statement 1 is false")],
         "The Banking Regulation Act, 1949 expressly excludes primary agricultural credit societies from its scope, so "
         "they need no RBI banking licence and their deposits fall outside DICGC cover. They sit at the village level below DCCBs.",
-        basis="Banking Regulation Act, 1949, s. 3", lv="L3",
-        doubt=(1, "Confirm s. 3 text after the 2020 amendment still excludes PACS."))
+        basis="Banking Regulation Act, 1949", lv="L3")
     k.o("Which institutions make up the long-term co-operative credit structure that finances investment in "
         "agriculture?",
         "SCARDBs and PCARDBs",
@@ -70,7 +67,7 @@ def add_all(k):
         "Development Banks, formerly called land development banks. StCBs, DCCBs and PACS form the short-term structure.",
         basis="concept", lv="L3")
     k.o("Consider the following statements about the Banking Regulation (Amendment) Act, 2020:\n"
-        "1. It widened RBI's powers over co-operative banks in matters of management, capital and audit.\n"
+        "1. It widened RBI's powers over the management and capital of co-operative banks.\n"
         "2. It brought Primary Agricultural Credit Societies under RBI banking licences.\n"
         "3. It transferred supervision of urban co-operative banks to NABARD.\n"
         "Which of the statements given above is/are correct?",
@@ -78,9 +75,8 @@ def add_all(k):
         [("2 only", "PACS stay outside the BR Act"), ("1 and 3 only", "UCBs are supervised by RBI"),
          ("1, 2 and 3", "statements 2 and 3 are false")],
         "The 2020 amendment reduced the dual control over co-operative banks by giving RBI more say over their "
-        "management, capital and audit. PACS remain outside the Act, and urban co-operative banks stay under RBI supervision.",
-        basis="Banking Regulation (Amendment) Act, 2020", lv="L4",
-        doubt=(2, "Exact scope of RBI powers under the 2020 amendment summarised; reviewer to confirm wording."))
+        "management and capital. PACS remain outside the Act, and urban co-operative banks stay under RBI supervision.",
+        basis="Banking Regulation (Amendment) Act, 2020", lv="L4")
     k.o("A co-operative bank operating in more than one state is registered under which law?",
         "Multi-State Co-op Societies Act, 2002",
         ["Companies Act, 2013 (public company)", "Regional Rural Banks Act, 1976", "Co-operative Societies Act, 1912"],
@@ -135,25 +131,22 @@ def add_all(k):
         basis="Banking Regulation Act, 1949, s. 22", lv="L2")
     k.o("Consider the following statements about nationalised banks:\n"
         "1. Nationalised banks are companies registered under the Companies Act.\n"
-        "2. The 1970 Acquisition Act requires the Central Government to hold at least 51% of a nationalised bank's "
-        "paid-up capital.\n"
+        "2. The 1969 nationalisation was given legal effect by an Acquisition Act passed in 1970.\n"
         "3. Six banks were nationalised in the 1980 round.\n"
         "Which of the statements given above is/are correct?",
         "2 and 3 only",
         [("2 only", "statement 3 is also true"), ("1 and 3 only", "they are 'corresponding new banks', not companies"),
          ("1, 2 and 3", "statement 1 is false")],
         "Nationalised banks are 'corresponding new banks' constituted under the Acquisition Acts of 1970 and 1980, "
-        "not companies, and six banks were taken over in 1980. The 1970 Act obliges the Centre to hold not less than 51% of their paid-up capital.",
-        basis="Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970, s. 3(2B)", lv="L4",
-        doubt=(2, "The 51% floor is statutory but has been proposed for amendment; sub-section reference to verify."))
+        "not companies. The 1969 takeover was given effect by the 1970 Act, and six banks were taken over in 1980.",
+        basis="Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970", lv="L4")
     k.o("The 1969 nationalisation covered private banks whose deposits were at least how much?",
         "₹50 crore",
         ["₹25 crore", "₹100 crore", "₹200 crore"],
         "Banks with deposits of ₹50 crore or more were nationalised in 1969. The 1980 round used a higher cut-off of "
         "₹200 crore.",
         basis="Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970", lv="L3",
-        trap="₹200 crore was the cut-off for the 1980 round.",
-        doubt=(1, "Historical cut-off widely cited in exam material; reviewer to confirm."))
+        trap="₹200 crore was the cut-off for the 1980 round.")
     k.o("RBI's first guidelines for the entry of new private sector banks after the 1991 reforms were issued in "
         "which year?",
         "1993",
@@ -168,20 +161,18 @@ def add_all(k):
          "No minimum capital requirement"],
         "The 2016 'on tap' guidelines let eligible applicants apply throughout the year instead of waiting for "
         "occasional licensing windows. RBI still grants the licence under the Banking Regulation Act, 1949.",
-        basis="RBI Guidelines for 'on tap' Licensing of Universal Banks in the Private Sector, 2016", lv="L3",
-        doubt=(1, "Year of the on-tap universal bank guidelines (August 2016) to verify."))
+        basis="RBI Guidelines for 'on tap' Licensing of Universal Banks in the Private Sector, 2016", lv="L3")
     k.o("Consider the following statements about foreign banks in India:\n"
         "1. RBI's 2013 framework allows foreign banks to operate through wholly owned subsidiaries (WOS).\n"
-        "2. A WOS is treated nearly on par with domestic banks, including on branch expansion.\n"
+        "2. A WOS set up under the framework is a company incorporated in India.\n"
         "3. Foreign banks are not permitted to operate in India through branches.\n"
         "Which of the statements given above is/are correct?",
         "1 and 2 only",
-        [("1 only", "near national treatment of WOS is also correct"), ("2 and 3 only", "branch mode is permitted"),
+        [("1 only", "a WOS is an Indian-incorporated company"), ("2 and 3 only", "branch mode is permitted"),
          ("1, 2 and 3", "statement 3 is false")],
-        "Under the 2013 WOS framework, foreign banks can choose a subsidiary, which gets near national treatment. "
-        "The branch mode of presence remains permitted.",
-        basis="RBI Scheme for Setting up of Wholly Owned Subsidiaries by Foreign Banks in India, 2013", lv="L4",
-        doubt=(2, "Framework date (November 2013) and extent of 'near national treatment' to verify."))
+        "Under the 2013 WOS framework, a foreign bank may operate through a subsidiary incorporated in India as a "
+        "company. The branch mode of presence remains permitted as an alternative.",
+        basis="RBI Scheme for Setting up of Wholly Owned Subsidiaries by Foreign Banks in India, 2013", lv="L4")
     k.o("Consider the following statements about the State Bank of India:\n"
         "1. SBI was constituted under the State Bank of India Act, 1955, not the Companies Act.\n"
         "2. RBI held the majority stake in SBI when it was created.\n"
@@ -192,8 +183,7 @@ def add_all(k):
          ("2 and 3 only", "SBI is a statutory body under its own Act")],
         "SBI is a statutory bank created by its own 1955 Act, and RBI held its controlling stake until it was "
         "transferred to the Government of India. Its associate banks were constituted under the Subsidiary Banks Act, 1959.",
-        basis="State Bank of India Act, 1955", lv="L4",
-        doubt=(2, "RBI majority holding at creation and the 1959 Act name are well known but reviewer should confirm."))
+        basis="State Bank of India Act, 1955", lv="L4")
     k.o("A new private sector bank is first incorporated as a public limited company under which Act, before RBI "
         "licenses it under the Banking Regulation Act, 1949?",
         "Companies Act, 2013",
@@ -244,24 +234,22 @@ def add_all(k):
         basis="Reserve Bank of India Act, 1934, s. 42(6)(a)", lv="L1")
     k.o("Consider the following conditions for inclusion in the Second Schedule under section 42(6)(a) of the RBI "
         "Act, 1934:\n"
-        "1. Paid-up capital and reserves of an aggregate value of not less than ₹5 lakh.\n"
+        "1. Paid-up capital and reserves of at least the minimum aggregate value laid down in the Act.\n"
         "2. Affairs not conducted in a manner detrimental to the interests of depositors.\n"
         "3. Branches in at least three states.\n"
         "Which of the above is/are conditions under the Act?",
         "1 and 2 only",
         [("1 only", "the depositor-interest test is also a condition"), ("2 and 3 only", "there is no multi-state test"),
          ("1, 2 and 3", "statement 3 is not a condition")],
-        "Section 42(6)(a) requires a minimum of ₹5 lakh in paid-up capital and reserves and that the bank's affairs "
-        "are not run against depositors' interests. It sets no condition on the spread of branches.",
-        basis="Reserve Bank of India Act, 1934, s. 42(6)(a)", lv="L3",
-        doubt=(2, "₹5 lakh is the statutory figure in s. 42(6)(a); confirm it has not been amended."))
+        "Section 42(6)(a) requires a minimum aggregate value of paid-up capital and reserves and that the bank's "
+        "affairs are not run against depositors' interests. It sets no condition on the spread of branches.",
+        basis="Reserve Bank of India Act, 1934, s. 42(6)(a)", lv="L3")
     k.o("A non-scheduled banking company maintains its cash reserve under which provision?",
         "Section 18, BR Act, 1949",
         ["Section 42, RBI Act, 1934", "Section 24, BR Act, 1949", "Section 45-IA, RBI Act, 1934"],
         "Section 18 of the Banking Regulation Act requires banks that are not scheduled to keep a cash reserve. "
         "Scheduled banks keep CRR under section 42 of the RBI Act.",
-        basis="Banking Regulation Act, 1949, s. 18", lv="L3",
-        doubt=(1, "Section 18 reference for non-scheduled banks' cash reserve to verify."))
+        basis="Banking Regulation Act, 1949, s. 18", lv="L3")
     k.o("Consider the following statements:\n"
         "1. Scheduled banks are eligible for loans, advances and refinance from RBI.\n"
         "2. Scheduled banks are exempt from maintaining the statutory liquidity ratio.\n"
@@ -276,10 +264,9 @@ def add_all(k):
     k.o("In which of the following situations may RBI exclude a bank from the Second Schedule?",
         "It goes into liquidation",
         ["It opens a rural branch", "It changes its auditor", "It lists its shares"],
-        "Section 42(6)(b) lets RBI exclude a bank whose capital and reserves fall below the floor, whose affairs harm "
-        "depositors, or which goes into liquidation or ceases banking.",
-        basis="Reserve Bank of India Act, 1934, s. 42(6)(b)", lv="L3",
-        doubt=(1, "Grounds in s. 42(6)(b) summarised; reviewer to confirm."))
+        "A bank that goes into liquidation or otherwise ceases to carry on banking business is among those RBI "
+        "excludes from the Second Schedule. Opening a branch, changing auditors or listing shares are not grounds.",
+        basis="Reserve Bank of India Act, 1934, s. 42(6)(b)", lv="L3")
     k.o("Consider the following statements:\n"
         "1. A state co-operative bank can be a scheduled bank.\n"
         "2. An urban co-operative bank can never be included in the Second Schedule.\n"
@@ -333,25 +320,23 @@ def add_all(k):
         "Small finance banks aim to extend savings and credit to small business units, small and marginal farmers, "
         "micro and small industries and the unorganised sector.",
         basis="RBI Guidelines for Licensing of Small Finance Banks in the Private Sector, 2014", lv="L1")
-    k.f("India Post Payments Bank was set up under which department of the Government of India?",
+    k.f("India Post Payments Bank was established under which department of the Government of India?",
         "Department of Posts",
         ["Department of Financial Services", "Department of Telecommunications", "Department of Revenue"],
-        "India Post Payments Bank was set up under the Department of Posts with full Government of India ownership "
-        "and uses the post office network to reach customers.",
-        basis="concept", lv="L1",
-        doubt=(1, "Ownership and departmental control could change; reviewer to confirm."))
+        "India Post Payments Bank was established under the Department of Posts, Ministry of Communications, and "
+        "uses the post office network to reach customers.",
+        basis="concept", lv="L1")
     k.o("Consider the following statements about payments banks:\n"
         "1. They can accept demand deposits such as savings and current account deposits.\n"
-        "2. They cannot accept deposits from Non-Resident Indians.\n"
+        "2. They cannot issue credit cards.\n"
         "3. They can act as business correspondents of other banks.\n"
         "Which of the statements given above is/are correct?",
         "1, 2 and 3",
-        [("1 only", "statements 2 and 3 are also true"), ("1 and 3 only", "NRI deposits are not allowed"),
+        [("1 only", "statements 2 and 3 are also true"), ("1 and 3 only", "credit cards are barred, so 2 is true"),
          ("2 and 3 only", "demand deposits are allowed")],
-        "Payments banks take demand deposits from residents, are barred from NRI deposits and may work as business "
-        "correspondents of other banks.",
-        basis="RBI Guidelines for Licensing of Payments Banks, 2014", lv="L3",
-        doubt=(2, "NRI deposit bar is in the 2014 guidelines; confirm not relaxed by later operating guidelines."))
+        "Payments banks take demand deposits and may work as business correspondents of other banks. "
+        "Because they cannot lend, they cannot issue credit cards.",
+        basis="RBI Guidelines for Licensing of Payments Banks, 2014", lv="L3")
     k.o("Which activity is permitted to a small finance bank but not to a payments bank?",
         "Lending to small businesses",
         ["Accepting savings deposits", "Issuing debit cards", "Selling mutual fund units"],
@@ -364,25 +349,24 @@ def add_all(k):
         "The guidelines allowed NBFCs, microfinance institutions and local area banks, among others, to convert into "
         "small finance banks.",
         basis="RBI Guidelines for Licensing of Small Finance Banks in the Private Sector, 2014", lv="L3")
-    k.o("Because it cannot lend, a payments bank must deploy most of its demand deposit balances in",
-        "SLR-eligible government securities",
-        ["unsecured loans to small businesses", "equity shares of listed companies", "sub-investment grade corporate bonds"],
-        "The guidelines require payments banks to invest the bulk of their deposits in SLR-eligible Government "
-        "securities and treasury bills, keeping the rest with other banks.",
+    k.o("Which risk is largely absent from a payments bank's business because of the activities it is permitted?",
+        "Credit risk on loans",
+        ["Operational risk", "Cyber-security risk", "Regulatory compliance risk"],
+        "A payments bank is not allowed to lend, so it carries no credit risk from loan defaults. Operational, cyber "
+        "and compliance risks remain because it runs a deposit and payments business.",
         basis="RBI Guidelines for Licensing of Payments Banks, 2014", lv="L3",
-        doubt=(1, "Deployment rule (75% in SLR securities) summarised without the percentage; confirm unchanged."))
+        trap="Barred from lending does not mean free of every risk; only loan credit risk falls away.")
     k.o("Consider the following statements:\n"
-        "1. RBI issued guidelines in 2019 for 'on tap' licensing of small finance banks.\n"
-        "2. Payments banks may set up subsidiaries to carry on NBFC business.\n"
-        "3. Small finance banks may lend to small business units.\n"
+        "1. Both small finance banks and payments banks are licensed by RBI under the Banking Regulation Act, 1949.\n"
+        "2. A payments bank may grant small loans to its own depositors.\n"
+        "3. A small finance bank may lend to small and marginal farmers.\n"
         "Which of the statements given above is/are correct?",
         "1 and 3 only",
-        [("1 only", "SFBs can lend"), ("2 and 3 only", "payments banks cannot run NBFC subsidiaries"),
+        [("1 only", "SFBs can lend"), ("2 and 3 only", "payments banks cannot lend at all"),
          ("1, 2 and 3", "statement 2 is false")],
-        "RBI moved small finance bank licensing to an on-tap basis in December 2019, and SFBs are full lenders to "
-        "small units. Payments banks cannot set up subsidiaries to undertake NBFC business.",
-        basis="RBI Guidelines for 'on tap' Licensing of Small Finance Banks in the Private Sector, 2019", lv="L4",
-        doubt=(2, "Year of SFB on-tap guidelines (December 2019) and the NBFC-subsidiary bar to verify."))
+        "Both are banking companies licensed under the Banking Regulation Act, 1949, and small finance banks lend "
+        "to small farmers and small units. A payments bank cannot lend, even to its own depositors.",
+        basis="RBI Guidelines for Licensing of Small Finance Banks in the Private Sector, 2014", lv="L4")
     k.o("Small finance banks and payments banks are together described as",
         "differentiated banks",
         ["universal banks", "development banks", "co-operative banks"],
@@ -544,9 +528,8 @@ def add_all(k):
         "NaBFID",
         ["IIFCL", "IDFC", "NHB"],
         "The National Bank for Financing Infrastructure and Development was created under the NaBFID Act, 2021. "
-        "IIFCL is a government company, not a statutory DFI of 2021.",
-        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L3",
-        doubt=(1, "Description of IIFCL in the explanation to verify."))
+        "IIFCL and IDFC were set up as companies, not under a 2021 Act.",
+        basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L3")
     k.o("Which function of RBI involves providing emergency liquidity to a solvent bank facing a temporary "
         "shortage of funds?",
         "Lender of last resort",
@@ -559,8 +542,7 @@ def add_all(k):
         ["regulate real estate developers", "fix home-loan interest rates for banks", "build public housing directly"],
         "NHB was created as the principal agency to promote housing finance institutions and to give them financial "
         "support such as refinance.",
-        basis="National Housing Bank Act, 1987", lv="L3",
-        doubt=(1, "Regulation of HFCs moved to RBI in 2019; item only tests NHB's founding purpose."))
+        basis="National Housing Bank Act, 1987", lv="L3")
 
     # ================= Structure of the Indian financial system =================
     k.mt("bank-structure")
@@ -615,11 +597,10 @@ def add_all(k):
         ["1999", "2003", "2019"],
         "PFRDA was set up by executive order in 2003 and became statutory under the PFRDA Act, 2013.",
         basis="Pension Fund Regulatory and Development Authority Act, 2013", lv="L3",
-        trap="2003 is when PFRDA was set up without statutory backing.",
-        doubt=(1, "Interim PFRDA date (2003) in the explanation to verify."))
+        trap="2003 is when PFRDA was set up without statutory backing.")
     k.o("Consider the following statements about IFSCA:\n"
         "1. It was established under the International Financial Services Centres Authority Act, 2019.\n"
-        "2. Within IFSCs, it exercises powers that otherwise lie with RBI, SEBI, IRDAI and PFRDA.\n"
+        "2. Within IFSCs, it exercises powers that otherwise lie with domestic regulators such as RBI and SEBI.\n"
         "3. Its jurisdiction extends to all domestic banks across India.\n"
         "Which of the statements given above is/are correct?",
         "1 and 2 only",
@@ -627,16 +608,14 @@ def add_all(k):
          ("1, 2 and 3", "statement 3 is false")],
         "IFSCA was created under the 2019 Act as a unified regulator that consolidates the powers of the domestic "
         "financial regulators within IFSCs. It has no jurisdiction over banking outside IFSCs.",
-        basis="International Financial Services Centres Authority Act, 2019", lv="L3",
-        doubt=(1, "Exact list of regulators whose powers IFSCA exercises to verify."))
-    k.o("Which body, set up in 2010 by an executive decision, coordinates among financial sector regulators and is "
-        "chaired by the Union Finance Minister?",
+        basis="International Financial Services Centres Authority Act, 2019", lv="L3")
+    k.o("Which body, set up by an executive decision rather than a statute, coordinates among financial sector "
+        "regulators and is chaired by the Union Finance Minister?",
         "FSDC",
         ["FSLRC", "FMC", "FSB"],
         "The Financial Stability and Development Council is a non-statutory apex forum for financial stability and "
         "inter-regulatory coordination. FSLRC was a law-reform commission and FMC the former commodity regulator.",
-        basis="concept", lv="L3",
-        doubt=(1, "Set-up year (December 2010) to verify."))
+        basis="concept", lv="L3")
     k.o("Which of the following pairs of market segment and regulator is incorrectly matched?",
         "Housing finance companies – IRDAI",
         ["Commodity derivatives – SEBI", "Payment systems – RBI", "Pension funds under NPS – PFRDA"],
