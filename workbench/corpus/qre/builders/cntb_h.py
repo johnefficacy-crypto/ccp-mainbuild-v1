@@ -133,45 +133,87 @@ def check(B, short=None, only=None):
     assert not errs, "\n".join(errs)
 
 
-def review(B, path, short, title):
-    """Per-batch REVIEW.md: counts, short topics, every statute/number-basis item, 15 least-certain."""
-    topic_of = {}
+CONFIDENT_MIN = 6  # CNT-BANK-1-FIX1: per-microtopic minimum of confident (not held) items
+
+
+def split_held(B):
+    """FIX1: every doubt-flagged item is held back (``hold_reason`` = its REVIEW.md note)."""
+    held = [q for q in B.Q if q.get("doubt")]
+    for q in held:
+        q["hold_reason"] = q["doubt"]["reason"]
+    return [q for q in B.Q if not q.get("doubt")], held
+
+
+def below_min(B, confident):
+    c = Counter(q["microtopic_slug"] for q in confident)
+    return {s: c[s] for s in B.cat if c[s] < CONFIDENT_MIN}
+
+
+def review(B, path, short, title, confident, held, low):
+    """Per-batch REVIEW.md: confident vs held counts, microtopics below the confident minimum,
+    every statute/number-basis item, the 15 least-certain items and the full held list."""
     import csv
-    for r in csv.DictReader(open(B.list_file, encoding="utf-8"), delimiter="\t"):
-        topic_of[r["slug"]] = r["topic"]
+    topic_of = {r["slug"]: r["topic"] for r in csv.DictReader(open(B.list_file, encoding="utf-8"), delimiter="\t")}
+    hid = {q["id"] for q in held}
     by_topic = defaultdict(Counter)
     for q in B.Q:
-        by_topic[topic_of[q["microtopic_slug"]]][q["exam_tier"]] += 1
-    tiers = Counter(q["exam_tier"] for q in B.Q)
+        by_topic[topic_of[q["microtopic_slug"]]][(q["exam_tier"], q["id"] in hid)] += 1
+    ct = Counter(q["exam_tier"] for q in confident)
+    ht = Counter(q["exam_tier"] for q in held)
     md = [f"# {B.batch} — {title} — REVIEW", "",
-          f"Status: authored, `ai_drafted`, `draft`. Nothing here is live until the operator imports, verifies and activates it.", "",
-          f"**{len(B.Q)} items** · foundation {tiers['foundation']} · officer {tiers['officer']} · "
+          "Status: authored, `ai_drafted`, `draft`. Nothing here is live until the operator imports, verifies and activates it.",
+          f"Held items (every item flagged uncertain) are in `{B.batch}.HELD.json` and are **not imported**; "
+          f"`{B.batch}.json` keeps only the confident items.", "",
+          f"**{len(B.Q)} authored** · confident {len(confident)} (foundation {ct['foundation']}, officer {ct['officer']}) · "
+          f"held {len(held)} (foundation {ht['foundation']}, officer {ht['officer']}) · "
           f"microtopics {len({q['microtopic_slug'] for q in B.Q})}/{len(B.cat)}", "",
-          "## Items per topic", "", "| Topic | Foundation | Officer | Total |", "|---|---:|---:|---:|"]
+          "## Items per topic", "",
+          "| Topic | Foundation confident | Foundation held | Officer confident | Officer held | Confident total |",
+          "|---|---:|---:|---:|---:|---:|"]
     for t, c in by_topic.items():
-        md.append(f"| {t} | {c['foundation']} | {c['officer']} | {c['foundation'] + c['officer']} |")
-    md += ["", "## Short of target (12 per microtopic)", ""]
+        md.append(f"| {t} | {c[('foundation', False)]} | {c[('foundation', True)]} | {c[('officer', False)]} | "
+                  f"{c[('officer', True)]} | {c[('foundation', False)] + c[('officer', False)]} |")
+    md += ["", "## Short of target (12 authored per microtopic)", ""]
     md += [f"- `{s}` — {n} items: {why}" for s, (n, why) in short.items()] or ["- None."]
+    md += ["", f"## Microtopics below {CONFIDENT_MIN} confident items (not padded)", ""]
+    md += [f"- `{s}` — {n} confident" + (f" ({short[s][1]})" if s in short else "") for s, n in low.items()] or ["- None."]
     combo = re.compile(r"^(\d(, \d)*( and \d)?( only)?|\d only)$")  # statement-combination keys are not numbers
     stat = [q for q in B.Q if q["basis"].lower() != "concept"
             or (re.search(r"\d", q["_correct"]) and not combo.match(q["_correct"]))]
     md += ["", f"## Items whose basis is a statute / direction or whose key is a number ({len(stat)})", "",
-           "| ID | Microtopic | Tier | Basis | Key |", "|---|---|---|---|---|"]
+           "| ID | Microtopic | Tier | Basis | Key | Held |", "|---|---|---|---|---|---|"]
     for q in stat:
         k = q["_correct"].replace("|", "/")
-        md.append(f"| {q['id']} | {q['microtopic_name']} | {q['exam_tier']} | {q['basis'].replace('|', '/')} | {k} |")
-    doubt = sorted([q for q in B.Q if q.get("doubt")], key=lambda q: (-q["doubt"]["score"], q["id"]))[:15]
+        md.append(f"| {q['id']} | {q['microtopic_name']} | {q['exam_tier']} | {q['basis'].replace('|', '/')} | {k} | "
+                  f"{'held' if q['id'] in hid else ''} |")
+    doubt = sorted(held, key=lambda q: (-q["doubt"]["score"], q["id"]))
     md += ["", "## 15 least-certain items", "", "| ID | Microtopic | Why uncertain |", "|---|---|---|"]
-    md += [f"| {q['id']} | {q['microtopic_name']} | {q['doubt']['reason'].replace('|', '/')} |" for q in doubt]
+    md += [f"| {q['id']} | {q['microtopic_name']} | {q['doubt']['reason'].replace('|', '/')} |" for q in doubt[:15]]
+    md += ["", f"## Held items ({len(held)}) — `{B.batch}.HELD.json`", "", "| ID | Microtopic | Tier | Score | Hold reason |",
+           "|---|---|---|---:|---|"]
+    md += [f"| {q['id']} | {q['microtopic_name']} | {q['exam_tier']} | {q['doubt']['score']} | "
+           f"{q['hold_reason'].replace('|', '/')} |" for q in sorted(held, key=lambda q: q["id"])]
     open(path, "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 
 def build(B, parts, short, title):
+    """Authored set must pass C2 (12 per microtopic, tier minimums) and C3/C5; then FIX1 splits it into the
+    imported confident batch (``<batch>.json``) and the held batch (``<batch>.HELD.json``, never imported)."""
     import os
+    from reglib import Batch
     k = K(B)
     for p in parts:
         p.add_all(k)
     check(B, short)
+    confident, held = split_held(B)
+    low = below_min(B, confident)
+    for s, n in low.items():
+        print(f"{B.batch}: below {CONFIDENT_MIN} confident — {s}: {n}")
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    review(B, os.path.join(here, "out", f"{B.batch}.REVIEW.md"), short, title)
+    review(B, os.path.join(here, "out", f"{B.batch}.REVIEW.md"), short, title, confident, held, low)
+    B.Q = confident
     B.write()
+    H = Batch(f"{B.batch}.HELD", B.subject, B.prefix, list_file=B.list_file)
+    H.Q = held
+    H.write()
+    return low

@@ -1,6 +1,6 @@
-# QRE-CK-A — computer-knowledge — SME review sheet (384 Q)
+# QRE-CK-A — computer-knowledge — SME review sheet (334 Q)
 
-Levels {'L1': 159, 'L2': 98, 'L3': 121, 'L4': 6} · key positions {'B': 96, 'D': 96, 'C': 96, 'A': 96} · microtopics covered 32/32
+Levels {'L1': 155, 'L2': 91, 'L3': 86, 'L4': 2} · key positions {'C': 83, 'D': 83, 'B': 84, 'A': 84} · microtopics covered 32/32
 Status `ai_drafted` / `draft`. ⚠ = verify_fact (statute / rate / threshold — check against current official text).
 
 
@@ -11,8 +11,8 @@ Status `ai_drafted` / `draft`. ⚠ = verify_fact (statute / rate / threshold —
 Which component of a computer is commonly described as its 'brain'?
 
 - **A.** RAM  _(error: plausible confusion with a related concept)_
-- **B.** CPU ✅
-- **C.** Hard disk  _(error: plausible confusion with a related concept)_
+- **B.** Hard disk  _(error: plausible confusion with a related concept)_
+- **C.** CPU ✅
 - **D.** Monitor  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -53,8 +53,8 @@ What is the full form of ALU?
 The physical, tangible parts of a computer system, such as the keyboard and motherboard, are called:
 
 - **A.** Shareware  _(error: plausible confusion with a related concept)_
-- **B.** Freeware  _(error: plausible confusion with a related concept)_
-- **C.** Hardware ✅
+- **B.** Hardware ✅
+- **C.** Freeware  _(error: plausible confusion with a related concept)_
 - **D.** Software  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -75,8 +75,8 @@ Raw facts that have been processed into a meaningful and useful form are called:
 
 - **A.** Index  _(error: plausible confusion with a related concept)_
 - **B.** Instruction  _(error: plausible confusion with a related concept)_
-- **C.** Information ✅
-- **D.** Input  _(error: plausible confusion with a related concept)_
+- **C.** Input  _(error: plausible confusion with a related concept)_
+- **D.** Information ✅
 
 **Working**
 
@@ -94,8 +94,8 @@ Raw facts that have been processed into a meaningful and useful form are called:
 
 Software permanently stored on a ROM or flash chip to control a hardware device at a low level is called:
 
-- **A.** Firmware ✅
-- **B.** Malware  _(error: plausible confusion with a related concept)_
+- **A.** Malware  _(error: plausible confusion with a related concept)_
+- **B.** Firmware ✅
 - **C.** Middleware  _(error: plausible confusion with a related concept)_
 - **D.** Shareware  _(error: plausible confusion with a related concept)_
 
@@ -119,8 +119,8 @@ Consider the following statements about the CPU:
 3. The control unit directs the flow of data between the processor, memory and I/O devices.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only ✅
-- **B.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **A.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **B.** 2 and 3 only ✅
 - **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
@@ -140,8 +140,8 @@ Which of the statements given above is/are correct?
 
 A bank needs a machine that can process millions of account transactions reliably while serving thousands of terminals simultaneously. Which class of computer is designed primarily for this role?
 
-- **A.** Workstation  _(error: a powerful single-user machine)_
-- **B.** Mainframe ✅
+- **A.** Mainframe ✅
+- **B.** Workstation  _(error: a powerful single-user machine)_
 - **C.** Supercomputer  _(error: optimised for very fast numerical computation, such as weather modelling)_
 - **D.** Microcomputer  _(error: a personal computer for one user)_
 
@@ -157,27 +157,6 @@ A bank needs a machine that can process millions of account transactions reliabl
 
 ---
 
-## CKA-008 · L3 · hard · Computer fundamentals and basic terminology · officer
-
-An intensive-care monitor measures a patient's continuously varying signals and converts them into discrete values for computation and display. Such a machine is best classified as a:
-
-- **A.** Optical computer  _(error: plausible confusion with a related concept)_
-- **B.** Digital computer  _(error: plausible confusion with a related concept)_
-- **C.** Hybrid computer ✅
-- **D.** Analogue computer  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. A hybrid computer combines analogue measurement of continuous quantities with digital processing. Hospital ICU monitors are the standard textbook example of hybrid computers.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Analogue computer': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-009 · L3 · hard · Computer fundamentals and basic terminology · officer
 
 Consider the following statements:
@@ -187,8 +166,8 @@ Consider the following statements:
 Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: plausible confusion with a related concept)_
-- **B.** 1, 2 and 3 ✅
-- **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3 ✅
 - **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -228,10 +207,10 @@ The principle that a computer's output can be no more accurate than the input su
 
 A customer withdraws cash at an ATM and the account balance is debited at that very moment. This is an example of:
 
-- **A.** Real-time processing ✅
-- **B.** Deferred processing  _(error: plausible confusion with a related concept)_
-- **C.** Batch processing  _(error: plausible confusion with a related concept)_
-- **D.** Offline processing  _(error: plausible confusion with a related concept)_
+- **A.** Deferred processing  _(error: plausible confusion with a related concept)_
+- **B.** Batch processing  _(error: plausible confusion with a related concept)_
+- **C.** Offline processing  _(error: plausible confusion with a related concept)_
+- **D.** Real-time processing ✅
 
 **Working**
 
@@ -249,10 +228,10 @@ A customer withdraws cash at an ATM and the account balance is debited at that v
 
 A microcontroller-based system dedicated to a single fixed function inside a larger device, such as a washing machine controller, is called a(n):
 
-- **A.** Distributed system  _(error: plausible confusion with a related concept)_
-- **B.** Time-sharing system  _(error: plausible confusion with a related concept)_
-- **C.** Expert system  _(error: plausible confusion with a related concept)_
-- **D.** Embedded system ✅
+- **A.** Embedded system ✅
+- **B.** Distributed system  _(error: plausible confusion with a related concept)_
+- **C.** Time-sharing system  _(error: plausible confusion with a related concept)_
+- **D.** Expert system  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -291,9 +270,9 @@ Delivery of computing resources such as storage, servers and software over the i
 
 What is the full form of IoT?
 
-- **A.** Internet of Things ✅
-- **B.** Integration of Things  _(error: plausible confusion with a related concept)_
-- **C.** Interface of Tools  _(error: plausible confusion with a related concept)_
+- **A.** Integration of Things  _(error: plausible confusion with a related concept)_
+- **B.** Interface of Tools  _(error: plausible confusion with a related concept)_
+- **C.** Internet of Things ✅
 - **D.** Internet of Technology  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -314,8 +293,8 @@ In cloud computing, what does SaaS stand for?
 
 - **A.** Storage as a Service  _(error: plausible confusion with a related concept)_
 - **B.** Server as a Service  _(error: plausible confusion with a related concept)_
-- **C.** Software as a Service ✅
-- **D.** System as a Service  _(error: plausible confusion with a related concept)_
+- **C.** System as a Service  _(error: plausible confusion with a related concept)_
+- **D.** Software as a Service ✅
 
 **Working**
 
@@ -333,10 +312,10 @@ In cloud computing, what does SaaS stand for?
 
 A web-based email service that users open through a browser without installing anything is an example of which cloud service model?
 
-- **A.** DaaS  _(error: plausible confusion with a related concept)_
-- **B.** PaaS  _(error: plausible confusion with a related concept)_
-- **C.** IaaS  _(error: plausible confusion with a related concept)_
-- **D.** SaaS ✅
+- **A.** SaaS ✅
+- **B.** DaaS  _(error: plausible confusion with a related concept)_
+- **C.** PaaS  _(error: plausible confusion with a related concept)_
+- **D.** IaaS  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -355,8 +334,8 @@ A web-based email service that users open through a browser without installing a
 The basic unit of information in a quantum computer is the:
 
 - **A.** Pixel  _(error: plausible confusion with a related concept)_
-- **B.** Qubit ✅
-- **C.** Byte  _(error: plausible confusion with a related concept)_
+- **B.** Byte  _(error: plausible confusion with a related concept)_
+- **C.** Qubit ✅
 - **D.** Bit  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -379,10 +358,10 @@ Consider the following statements about cloud service models:
 3. In SaaS, the provider manages both the application and the infrastructure beneath it.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 3 only ✅
+- **A.** 1 and 3 only ✅
+- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -401,8 +380,8 @@ Which of the statements given above is/are correct?
 Analysing data from factory sensors on a nearby gateway, rather than sending it to a distant data centre, in order to reduce latency is called:
 
 - **A.** Grid computing  _(error: plausible confusion with a related concept)_
-- **B.** Utility computing  _(error: plausible confusion with a related concept)_
-- **C.** Edge computing ✅
+- **B.** Edge computing ✅
+- **C.** Utility computing  _(error: plausible confusion with a related concept)_
 - **D.** Cloud computing  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -417,35 +396,14 @@ Analysing data from factory sensors on a nearby gateway, rather than sending it 
 
 ---
 
-## CKA-020 · L3 · hard · Emerging computing paradigms · officer
-
-Pooling the idle resources of many geographically dispersed, loosely coupled computers belonging to different owners to work on one large problem is known as:
-
-- **A.** Serverless computing  _(error: a cloud execution model for running functions)_
-- **B.** Grid computing ✅
-- **C.** Cluster computing  _(error: uses tightly coupled machines, usually at one site under one owner)_
-- **D.** Edge computing  _(error: processes data near its source)_
-
-**Working**
-
-1. Grid computing links heterogeneous, distributed machines into a virtual supercomputer. Cluster computing, by contrast, uses tightly coupled, usually co-located nodes managed as one system.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Cluster computing': uses tightly coupled machines, usually at one site under one owner.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-021 · L3 · hard · Emerging computing paradigms ⚠ · officer
 
 A cloud infrastructure provisioned for exclusive use by several organisations that share common concerns, such as a group of banks with the same compliance needs, is a:
 
-- **A.** Private cloud  _(error: plausible confusion with a related concept)_
-- **B.** Public cloud  _(error: plausible confusion with a related concept)_
-- **C.** Hybrid cloud  _(error: plausible confusion with a related concept)_
-- **D.** Community cloud ✅
+- **A.** Community cloud ✅
+- **B.** Private cloud  _(error: plausible confusion with a related concept)_
+- **C.** Public cloud  _(error: plausible confusion with a related concept)_
+- **D.** Hybrid cloud  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -468,8 +426,8 @@ Consider the following as characteristics of cloud computing under the NIST defi
 Which of the statements given above is/are correct?
 
 - **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **C.** 1 and 2 only ✅
 - **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -488,8 +446,8 @@ Which of the statements given above is/are correct?
 
 The software layer that creates and runs virtual machines by abstracting the physical hardware is called a:
 
-- **A.** Bootloader  _(error: plausible confusion with a related concept)_
-- **B.** Hypervisor ✅
+- **A.** Hypervisor ✅
+- **B.** Bootloader  _(error: plausible confusion with a related concept)_
 - **C.** Assembler  _(error: plausible confusion with a related concept)_
 - **D.** Device driver  _(error: plausible confusion with a related concept)_
 
@@ -513,10 +471,10 @@ Consider the following statements about blockchain:
 3. Data written to a public blockchain can be freely edited later by any node.
 Which of the statements given above is/are correct?
 
-- **A.** 1 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1 only  _(error: plausible confusion with a related concept)_
+- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -536,8 +494,8 @@ First-generation computers used which electronic component?
 
 - **A.** Integrated circuits  _(error: plausible confusion with a related concept)_
 - **B.** Microprocessors  _(error: plausible confusion with a related concept)_
-- **C.** Vacuum tubes ✅
-- **D.** Transistors  _(error: plausible confusion with a related concept)_
+- **C.** Transistors  _(error: plausible confusion with a related concept)_
+- **D.** Vacuum tubes ✅
 
 **Working**
 
@@ -555,9 +513,9 @@ First-generation computers used which electronic component?
 
 Transistors replaced vacuum tubes in which generation of computers?
 
-- **A.** Second ✅
-- **B.** Third  _(error: plausible confusion with a related concept)_
-- **C.** Fourth  _(error: plausible confusion with a related concept)_
+- **A.** Third  _(error: plausible confusion with a related concept)_
+- **B.** Fourth  _(error: plausible confusion with a related concept)_
+- **C.** Second ✅
 - **D.** First  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -576,8 +534,8 @@ Transistors replaced vacuum tubes in which generation of computers?
 
 Third-generation computers are characterised by the use of:
 
-- **A.** Vacuum tubes  _(error: plausible confusion with a related concept)_
-- **B.** Integrated circuits ✅
+- **A.** Integrated circuits ✅
+- **B.** Vacuum tubes  _(error: plausible confusion with a related concept)_
 - **C.** Magnetic drums  _(error: plausible confusion with a related concept)_
 - **D.** Transistors only  _(error: plausible confusion with a related concept)_
 
@@ -597,9 +555,9 @@ Third-generation computers are characterised by the use of:
 
 The microprocessor, built using VLSI technology, is the hallmark of which generation of computers?
 
-- **A.** Fourth ✅
-- **B.** Third  _(error: plausible confusion with a related concept)_
-- **C.** Second  _(error: plausible confusion with a related concept)_
+- **A.** Third  _(error: plausible confusion with a related concept)_
+- **B.** Second  _(error: plausible confusion with a related concept)_
+- **C.** Fourth ✅
 - **D.** First  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -619,9 +577,9 @@ The microprocessor, built using VLSI technology, is the hallmark of which genera
 Fifth-generation computers are chiefly associated with:
 
 - **A.** Vacuum tubes  _(error: plausible confusion with a related concept)_
-- **B.** Artificial intelligence ✅
-- **C.** Punched cards  _(error: plausible confusion with a related concept)_
-- **D.** Magnetic drums  _(error: plausible confusion with a related concept)_
+- **B.** Punched cards  _(error: plausible confusion with a related concept)_
+- **C.** Magnetic drums  _(error: plausible confusion with a related concept)_
+- **D.** Artificial intelligence ✅
 
 **Working**
 
@@ -635,38 +593,13 @@ Fifth-generation computers are chiefly associated with:
 
 ---
 
-## CKA-030 · L2 · medium · Generations of computers and hardware evolution · officer
-
-Consider the following statements:
-1. First-generation computers were programmed mainly in machine language.
-2. High-level languages such as FORTRAN and COBOL came into use during the second generation.
-3. Third-generation computers introduced keyboards, monitors and operating systems that allowed multiprogramming.
-Which of the statements given above is/are correct?
-
-- **A.** 1, 2 and 3 ✅
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. All three are the standard descriptions of these generations. Machine language dominated the first generation, early high-level languages arrived with transistors, and ICs brought interactive terminals and operating systems.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 and 2 only': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-031 · L2 · medium · Generations of computers and hardware evolution · officer
 
 Which sequence correctly orders these switching technologies from oldest to newest?
 
-- **A.** Valve, transistor, IC, VLSI chip ✅
-- **B.** Valve, transistor, VLSI chip, IC  _(error: plausible confusion with a related concept)_
-- **C.** Transistor, valve, IC, VLSI chip  _(error: plausible confusion with a related concept)_
+- **A.** Valve, transistor, VLSI chip, IC  _(error: plausible confusion with a related concept)_
+- **B.** Transistor, valve, IC, VLSI chip  _(error: plausible confusion with a related concept)_
+- **C.** Valve, transistor, IC, VLSI chip ✅
 - **D.** Valve, IC, transistor, VLSI chip  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -685,10 +618,10 @@ Which sequence correctly orders these switching technologies from oldest to newe
 
 The transistor, which made second-generation computers possible, was invented in 1947 at:
 
-- **A.** Intel  _(error: plausible confusion with a related concept)_
-- **B.** Xerox PARC  _(error: plausible confusion with a related concept)_
-- **C.** IBM  _(error: plausible confusion with a related concept)_
-- **D.** Bell Laboratories ✅
+- **A.** Bell Laboratories ✅
+- **B.** Intel  _(error: plausible confusion with a related concept)_
+- **C.** Xerox PARC  _(error: plausible confusion with a related concept)_
+- **D.** IBM  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -702,76 +635,13 @@ The transistor, which made second-generation computers possible, was invented in
 
 ---
 
-## CKA-033 · L3 · hard · Generations of computers and hardware evolution · officer
-
-The integrated circuit is credited to two inventors who worked independently: Jack Kilby of Texas Instruments and:
-
-- **A.** Gordon Moore  _(error: plausible confusion with a related concept)_
-- **B.** Robert Noyce ✅
-- **C.** William Shockley  _(error: plausible confusion with a related concept)_
-- **D.** Ted Hoff  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Kilby built a germanium IC in 1958 and Noyce, at Fairchild Semiconductor, developed a practical silicon IC in 1959. Ted Hoff is associated with the Intel 4004 microprocessor.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Gordon Moore': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-034 · L3 · hard · Generations of computers and hardware evolution · officer
-
-Which is widely regarded as the first commercially available single-chip microprocessor?
-
-- **A.** Zilog Z80  _(error: plausible confusion with a related concept)_
-- **B.** Motorola 6800  _(error: plausible confusion with a related concept)_
-- **C.** Intel 4004 ✅
-- **D.** Intel 8086  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The 4-bit Intel 4004, released in 1971, placed a complete CPU on one chip. The 8086, Z80 and 6800 all came later in the 1970s.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Intel 8086': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-035 · L3 · hard · Generations of computers and hardware evolution · officer
-
-Moore's law, in its commonly cited form, predicts that roughly every two years the following approximately doubles:
-
-- **A.** Transistors per chip ✅
-- **B.** Processor clock speed  _(error: plausible confusion with a related concept)_
-- **C.** Hard disk capacity  _(error: plausible confusion with a related concept)_
-- **D.** Cost of a chip  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Gordon Moore observed that the number of transistors on an integrated circuit doubles about every two years. Clock speed is often confused with it but is not what the law describes.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Processor clock speed': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-036 · L2 · medium · Generations of computers and hardware evolution · officer
 
 Which sequence correctly orders scales of integration from the fewest to the most components per chip?
 
 - **A.** MSI, SSI, LSI, VLSI  _(error: plausible confusion with a related concept)_
-- **B.** SSI, LSI, MSI, VLSI  _(error: plausible confusion with a related concept)_
-- **C.** SSI, MSI, LSI, VLSI ✅
+- **B.** SSI, MSI, LSI, VLSI ✅
+- **C.** SSI, LSI, MSI, VLSI  _(error: plausible confusion with a related concept)_
 - **D.** SSI, MSI, VLSI, LSI  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -790,8 +660,8 @@ Which sequence correctly orders scales of integration from the fewest to the mos
 
 Who is popularly known as the 'Father of the Computer'?
 
-- **A.** Charles Babbage ✅
-- **B.** Alan Turing  _(error: plausible confusion with a related concept)_
+- **A.** Alan Turing  _(error: plausible confusion with a related concept)_
+- **B.** Charles Babbage ✅
 - **C.** Blaise Pascal  _(error: plausible confusion with a related concept)_
 - **D.** John von Neumann  _(error: plausible confusion with a related concept)_
 
@@ -807,35 +677,14 @@ Who is popularly known as the 'Father of the Computer'?
 
 ---
 
-## CKA-038 · L1 · easy · Pioneers and landmarks in computing history · foundation
-
-Who is widely regarded as the first computer programmer for her notes on the Analytical Engine?
-
-- **A.** Ada Lovelace ✅
-- **B.** Grace Hopper  _(error: plausible confusion with a related concept)_
-- **C.** Margaret Hamilton  _(error: plausible confusion with a related concept)_
-- **D.** Hedy Lamarr  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Ada Lovelace published an algorithm for computing Bernoulli numbers on Babbage's Analytical Engine in 1843.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Grace Hopper': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-039 · L1 · easy · Pioneers and landmarks in computing history · foundation
 
 The World Wide Web was invented by:
 
 - **A.** Vint Cerf  _(error: plausible confusion with a related concept)_
-- **B.** Tim Berners-Lee ✅
-- **C.** Ray Tomlinson  _(error: plausible confusion with a related concept)_
-- **D.** Bill Gates  _(error: plausible confusion with a related concept)_
+- **B.** Ray Tomlinson  _(error: plausible confusion with a related concept)_
+- **C.** Bill Gates  _(error: plausible confusion with a related concept)_
+- **D.** Tim Berners-Lee ✅
 
 **Working**
 
@@ -853,9 +702,9 @@ The World Wide Web was invented by:
 
 The 'Pascaline', an early mechanical adding machine, was invented by:
 
-- **A.** John Napier  _(error: plausible confusion with a related concept)_
-- **B.** Charles Babbage  _(error: plausible confusion with a related concept)_
-- **C.** Blaise Pascal ✅
+- **A.** Blaise Pascal ✅
+- **B.** John Napier  _(error: plausible confusion with a related concept)_
+- **C.** Charles Babbage  _(error: plausible confusion with a related concept)_
 - **D.** Gottfried Leibniz  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -920,10 +769,10 @@ Which of the statements given above is/are correct?
 
 The abstract model of computation described by Alan Turing in 1936, consisting of an unbounded tape and a read/write head following a table of rules, is the:
 
-- **A.** Turing machine ✅
-- **B.** Analytical engine  _(error: plausible confusion with a related concept)_
-- **C.** Von Neumann machine  _(error: plausible confusion with a related concept)_
-- **D.** Difference engine  _(error: plausible confusion with a related concept)_
+- **A.** Analytical engine  _(error: plausible confusion with a related concept)_
+- **B.** Von Neumann machine  _(error: plausible confusion with a related concept)_
+- **C.** Difference engine  _(error: plausible confusion with a related concept)_
+- **D.** Turing machine ✅
 
 **Working**
 
@@ -962,8 +811,8 @@ Dennis Ritchie developed the C programming language at Bell Labs and co-created 
 
 ENIAC, often cited as the first general-purpose electronic digital computer, was designed at the University of Pennsylvania by:
 
-- **A.** Eckert and Mauchly ✅
-- **B.** Hewlett and Packard  _(error: plausible confusion with a related concept)_
+- **A.** Hewlett and Packard  _(error: plausible confusion with a related concept)_
+- **B.** Eckert and Mauchly ✅
 - **C.** Aiken and Hopper  _(error: plausible confusion with a related concept)_
 - **D.** Wilkes and Turing  _(error: plausible confusion with a related concept)_
 
@@ -983,8 +832,8 @@ ENIAC, often cited as the first general-purpose electronic digital computer, was
 
 The Linux kernel was first released in 1991 by:
 
-- **A.** Linus Torvalds ✅
-- **B.** Richard Stallman  _(error: plausible confusion with a related concept)_
+- **A.** Richard Stallman  _(error: plausible confusion with a related concept)_
+- **B.** Linus Torvalds ✅
 - **C.** Andrew Tanenbaum  _(error: plausible confusion with a related concept)_
 - **D.** Ken Thompson  _(error: plausible confusion with a related concept)_
 
@@ -1025,35 +874,14 @@ Which of the pairs given above is/are correctly matched?
 
 ---
 
-## CKA-048 · L2 · medium · Pioneers and landmarks in computing history · officer
-
-PARAM, the indigenous supercomputer series that made India a supercomputing nation, was developed by:
-
-- **A.** BARC  _(error: plausible confusion with a related concept)_
-- **B.** DRDO  _(error: plausible confusion with a related concept)_
-- **C.** C-DAC ✅
-- **D.** ISRO  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The Centre for Development of Advanced Computing (C-DAC), Pune, built PARAM 8000 in 1991 after India was denied supercomputer imports.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'ISRO': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-049 · L1 · easy · Programming languages and their generations · foundation
 
 A language written entirely in binary digits (0s and 1s) that the CPU executes directly is called:
 
-- **A.** Scripting language  _(error: plausible confusion with a related concept)_
-- **B.** Assembly language  _(error: plausible confusion with a related concept)_
-- **C.** High-level language  _(error: plausible confusion with a related concept)_
-- **D.** Machine language ✅
+- **A.** Machine language ✅
+- **B.** Scripting language  _(error: plausible confusion with a related concept)_
+- **C.** Assembly language  _(error: plausible confusion with a related concept)_
+- **D.** High-level language  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1072,9 +900,9 @@ A language written entirely in binary digits (0s and 1s) that the CPU executes d
 Which program converts assembly language into machine code?
 
 - **A.** Linker  _(error: plausible confusion with a related concept)_
-- **B.** Compiler  _(error: plausible confusion with a related concept)_
-- **C.** Interpreter  _(error: plausible confusion with a related concept)_
-- **D.** Assembler ✅
+- **B.** Assembler ✅
+- **C.** Compiler  _(error: plausible confusion with a related concept)_
+- **D.** Interpreter  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1113,8 +941,8 @@ Which translator converts an entire high-level program into machine code in one 
 
 COBOL was designed primarily for:
 
-- **A.** Business data processing ✅
-- **B.** Scientific computation  _(error: plausible confusion with a related concept)_
+- **A.** Scientific computation  _(error: plausible confusion with a related concept)_
+- **B.** Business data processing ✅
 - **C.** Artificial intelligence  _(error: plausible confusion with a related concept)_
 - **D.** Systems programming  _(error: plausible confusion with a related concept)_
 
@@ -1135,8 +963,8 @@ COBOL was designed primarily for:
 FORTRAN, one of the earliest high-level languages, takes its name from:
 
 - **A.** Formal Translation  _(error: plausible confusion with a related concept)_
-- **B.** Formula Translation ✅
-- **C.** Function Translator  _(error: plausible confusion with a related concept)_
+- **B.** Function Translator  _(error: plausible confusion with a related concept)_
+- **C.** Formula Translation ✅
 - **D.** Format Transfer  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1176,56 +1004,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## CKA-055 · L3 · hard · Programming languages and their generations · officer
-
-SQL, in which the user states what data is wanted rather than how to retrieve it, is usually classed as a:
-
-- **A.** Third-generation language  _(error: plausible confusion with a related concept)_
-- **B.** Fourth-generation language ✅
-- **C.** Fifth-generation language  _(error: plausible confusion with a related concept)_
-- **D.** Second-generation language  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Fourth-generation languages are non-procedural and closer to human language, with query languages such as SQL the standard example.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Third-generation language': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-056 · L3 · hard · Programming languages and their generations · officer
-
-Prolog, a declarative logic-programming language used in artificial intelligence, is commonly classed as a:
-
-- **A.** Second-generation language  _(error: plausible confusion with a related concept)_
-- **B.** Third-generation language  _(error: plausible confusion with a related concept)_
-- **C.** Fifth-generation language ✅
-- **D.** Fourth-generation language  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Fifth-generation languages solve problems through constraints and logic rather than written algorithms, and Prolog is the usual example.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Fourth-generation language': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-057 · L3 · hard · Programming languages and their generations · officer
 
 Which program combines separately compiled object modules and library routines into a single executable file?
 
 - **A.** Loader  _(error: places an already-built executable into memory for running)_
 - **B.** Assembler  _(error: translates assembly code)_
-- **C.** Debugger  _(error: helps find errors)_
-- **D.** Linker ✅
+- **C.** Linker ✅
+- **D.** Debugger  _(error: helps find errors)_
 
 **Working**
 
@@ -1244,9 +1030,9 @@ Which program combines separately compiled object modules and library routines i
 Java source code is compiled into an intermediate, platform-independent form that the Java Virtual Machine executes. This intermediate form is called:
 
 - **A.** Assembly code  _(error: plausible confusion with a related concept)_
-- **B.** Bytecode ✅
-- **C.** Pseudocode  _(error: plausible confusion with a related concept)_
-- **D.** Machine code  _(error: plausible confusion with a related concept)_
+- **B.** Pseudocode  _(error: plausible confusion with a related concept)_
+- **C.** Machine code  _(error: plausible confusion with a related concept)_
+- **D.** Bytecode ✅
 
 **Working**
 
@@ -1290,8 +1076,8 @@ Which of the statements given above is/are correct?
 Which feature is characteristic of assembly language but NOT of a high-level language?
 
 - **A.** Portability across CPUs  _(error: plausible confusion with a related concept)_
-- **B.** Machine-specific mnemonics ✅
-- **C.** English-like statements  _(error: plausible confusion with a related concept)_
+- **B.** English-like statements  _(error: plausible confusion with a related concept)_
+- **C.** Machine-specific mnemonics ✅
 - **D.** Automatic memory handling  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1332,8 +1118,8 @@ What is the full form of ASCII?
 How many bits does standard ASCII use to represent each character?
 
 - **A.** 8  _(error: plausible confusion with a related concept)_
-- **B.** 16  _(error: plausible confusion with a related concept)_
-- **C.** 7 ✅
+- **B.** 7 ✅
+- **C.** 16  _(error: plausible confusion with a related concept)_
 - **D.** 32  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1352,10 +1138,10 @@ How many bits does standard ASCII use to represent each character?
 
 Which file extension denotes a compressed archive?
 
-- **A.** .zip ✅
-- **B.** .wav  _(error: plausible confusion with a related concept)_
-- **C.** .txt  _(error: plausible confusion with a related concept)_
-- **D.** .bmp  _(error: plausible confusion with a related concept)_
+- **A.** .wav  _(error: plausible confusion with a related concept)_
+- **B.** .txt  _(error: plausible confusion with a related concept)_
+- **C.** .bmp  _(error: plausible confusion with a related concept)_
+- **D.** .zip ✅
 
 **Working**
 
@@ -1375,8 +1161,8 @@ What is the full form of PDF?
 
 - **A.** Printable Document Format  _(error: plausible confusion with a related concept)_
 - **B.** Portable Data File  _(error: plausible confusion with a related concept)_
-- **C.** Portable Document Format ✅
-- **D.** Public Document Format  _(error: plausible confusion with a related concept)_
+- **C.** Public Document Format  _(error: plausible confusion with a related concept)_
+- **D.** Portable Document Format ✅
 
 **Working**
 
@@ -1395,9 +1181,9 @@ What is the full form of PDF?
 Which image format is commonly used for digital photographs and uses lossy compression?
 
 - **A.** PNG  _(error: plausible confusion with a related concept)_
-- **B.** BMP  _(error: plausible confusion with a related concept)_
-- **C.** GIF  _(error: plausible confusion with a related concept)_
-- **D.** JPEG ✅
+- **B.** JPEG ✅
+- **C.** BMP  _(error: plausible confusion with a related concept)_
+- **D.** GIF  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1411,38 +1197,13 @@ Which image format is commonly used for digital photographs and uses lossy compr
 
 ---
 
-## CKA-066 · L3 · hard · File formats, encoding standards and multimedia · officer
-
-Consider the following statements:
-1. PNG uses lossless compression.
-2. JPEG reduces file size by permanently discarding some image data.
-3. A GIF image can display millions of colours in a single frame.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. PNG is lossless and JPEG is lossy. GIF uses an 8-bit palette of at most 256 colours per frame, so statement 3 is wrong.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 only': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-067 · L2 · medium · File formats, encoding standards and multimedia ⚠ · officer
 
 Which encoding standard is designed to represent the characters of virtually all the world's writing systems, including Devanagari, in a single scheme?
 
 - **A.** EBCDIC  _(error: plausible confusion with a related concept)_
-- **B.** ASCII  _(error: plausible confusion with a related concept)_
-- **C.** Unicode ✅
+- **B.** Unicode ✅
+- **C.** ASCII  _(error: plausible confusion with a related concept)_
 - **D.** BCD  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1482,10 +1243,10 @@ Why is UTF-8 backward compatible with ASCII?
 
 EBCDIC, an 8-bit character encoding, is chiefly associated with:
 
-- **A.** IBM mainframes ✅
-- **B.** Apple Macintosh  _(error: plausible confusion with a related concept)_
-- **C.** Unix workstations  _(error: plausible confusion with a related concept)_
-- **D.** Android phones  _(error: plausible confusion with a related concept)_
+- **A.** Apple Macintosh  _(error: plausible confusion with a related concept)_
+- **B.** Unix workstations  _(error: plausible confusion with a related concept)_
+- **C.** Android phones  _(error: plausible confusion with a related concept)_
+- **D.** IBM mainframes ✅
 
 **Working**
 
@@ -1524,9 +1285,9 @@ A logo must be scaled from a visiting card to a billboard without any loss of sh
 
 A MIDI file differs from a WAV file mainly because a MIDI file stores:
 
-- **A.** Note events, not sound ✅
-- **B.** Lossy sampled audio  _(error: plausible confusion with a related concept)_
-- **C.** Raw sampled audio  _(error: plausible confusion with a related concept)_
+- **A.** Lossy sampled audio  _(error: plausible confusion with a related concept)_
+- **B.** Raw sampled audio  _(error: plausible confusion with a related concept)_
+- **C.** Note events, not sound ✅
 - **D.** Audio and video  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1567,8 +1328,8 @@ What is the uncompressed size of an 800 x 600 pixel image stored with 24-bit col
 The main function of a firewall is to:
 
 - **A.** Increase bandwidth  _(error: plausible confusion with a related concept)_
-- **B.** Filter network traffic ✅
-- **C.** Back up files  _(error: plausible confusion with a related concept)_
+- **B.** Back up files  _(error: plausible confusion with a related concept)_
+- **C.** Filter network traffic ✅
 - **D.** Defragment disks  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1587,8 +1348,8 @@ The main function of a firewall is to:
 
 A fraudulent email that imitates a bank in order to trick customers into revealing passwords is an example of:
 
-- **A.** Spamming  _(error: plausible confusion with a related concept)_
-- **B.** Phishing ✅
+- **A.** Phishing ✅
+- **B.** Spamming  _(error: plausible confusion with a related concept)_
 - **C.** Sniffing  _(error: plausible confusion with a related concept)_
 - **D.** Pharming  _(error: plausible confusion with a related concept)_
 
@@ -1608,8 +1369,8 @@ A fraudulent email that imitates a bank in order to trick customers into reveali
 
 Vishing is a form of phishing carried out through:
 
-- **A.** Voice calls ✅
-- **B.** SMS messages  _(error: plausible confusion with a related concept)_
+- **A.** SMS messages  _(error: plausible confusion with a related concept)_
+- **B.** Voice calls ✅
 - **C.** QR codes  _(error: plausible confusion with a related concept)_
 - **D.** Emails  _(error: plausible confusion with a related concept)_
 
@@ -1631,8 +1392,8 @@ Smishing is a form of phishing carried out through:
 
 - **A.** Emails  _(error: plausible confusion with a related concept)_
 - **B.** Voice calls  _(error: plausible confusion with a related concept)_
-- **C.** Social media posts  _(error: plausible confusion with a related concept)_
-- **D.** SMS messages ✅
+- **C.** SMS messages ✅
+- **D.** Social media posts  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1652,8 +1413,8 @@ A padlock icon with 'https' in a browser's address bar indicates that:
 
 - **A.** The site is free of malware  _(error: plausible confusion with a related concept)_
 - **B.** The page loads faster  _(error: plausible confusion with a related concept)_
-- **C.** The site is government-owned  _(error: plausible confusion with a related concept)_
-- **D.** The connection is encrypted ✅
+- **C.** The connection is encrypted ✅
+- **D.** The site is government-owned  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1671,9 +1432,9 @@ A padlock icon with 'https' in a browser's address bar indicates that:
 
 What is the full form of OTP in online banking security?
 
-- **A.** Original Token Pin  _(error: plausible confusion with a related concept)_
-- **B.** Online Transfer Password  _(error: plausible confusion with a related concept)_
-- **C.** One-Time Password ✅
+- **A.** One-Time Password ✅
+- **B.** Original Token Pin  _(error: plausible confusion with a related concept)_
+- **C.** Online Transfer Password  _(error: plausible confusion with a related concept)_
 - **D.** Online Transaction Protocol  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1718,8 +1479,8 @@ Which of the statements given above is/are correct?
 Which of the following combinations is genuine two-factor authentication?
 
 - **A.** Password and security question  _(error: both are things the user knows)_
-- **B.** Password and phone OTP ✅
-- **C.** PIN and password  _(error: both are knowledge factors)_
+- **B.** PIN and password  _(error: both are knowledge factors)_
+- **C.** Password and phone OTP ✅
 - **D.** Username and password  _(error: a username is an identifier, not a factor)_
 
 **Working**
@@ -1739,8 +1500,8 @@ Which of the following combinations is genuine two-factor authentication?
 Customers who type a bank's correct web address are silently redirected to a fake site because DNS records have been tampered with. This attack is called:
 
 - **A.** Spamming  _(error: plausible confusion with a related concept)_
-- **B.** Phishing  _(error: plausible confusion with a related concept)_
-- **C.** Pharming ✅
+- **B.** Pharming ✅
+- **C.** Phishing  _(error: plausible confusion with a related concept)_
 - **D.** Vishing  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1763,8 +1524,8 @@ Consider the following statements:
 3. AES is an asymmetric encryption algorithm.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **D.** 1 only  _(error: plausible confusion with a related concept)_
 
@@ -1784,8 +1545,8 @@ Which of the statements given above is/are correct?
 
 In a digital signature scheme, the sender signs a message using:
 
-- **A.** Receiver's private key  _(error: plausible confusion with a related concept)_
-- **B.** Own private key ✅
+- **A.** Own private key ✅
+- **B.** Receiver's private key  _(error: plausible confusion with a related concept)_
 - **C.** Own public key  _(error: plausible confusion with a related concept)_
 - **D.** Receiver's public key  _(error: plausible confusion with a related concept)_
 
@@ -1805,8 +1566,8 @@ In a digital signature scheme, the sender signs a message using:
 
 An attacker phones a branch employee, poses as the IT helpdesk and persuades the employee to reveal a password. This is an example of:
 
-- **A.** Denial of service  _(error: plausible confusion with a related concept)_
-- **B.** Social engineering ✅
+- **A.** Social engineering ✅
+- **B.** Denial of service  _(error: plausible confusion with a related concept)_
 - **C.** Brute-force attack  _(error: plausible confusion with a related concept)_
 - **D.** SQL injection  _(error: plausible confusion with a related concept)_
 
@@ -1826,10 +1587,10 @@ An attacker phones a branch employee, poses as the IT helpdesk and persuades the
 
 The term 'malware' is short for:
 
-- **A.** Malfunctioning software  _(error: plausible confusion with a related concept)_
-- **B.** Manual software  _(error: plausible confusion with a related concept)_
-- **C.** Mainframe software  _(error: plausible confusion with a related concept)_
-- **D.** Malicious software ✅
+- **A.** Malicious software ✅
+- **B.** Malfunctioning software  _(error: plausible confusion with a related concept)_
+- **C.** Manual software  _(error: plausible confusion with a related concept)_
+- **D.** Mainframe software  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1848,9 +1609,9 @@ The term 'malware' is short for:
 Malware that pretends to be useful software to trick a user into installing it, and does not replicate itself, is a:
 
 - **A.** Macro virus  _(error: plausible confusion with a related concept)_
-- **B.** Worm  _(error: plausible confusion with a related concept)_
-- **C.** File virus  _(error: plausible confusion with a related concept)_
-- **D.** Trojan horse ✅
+- **B.** Trojan horse ✅
+- **C.** Worm  _(error: plausible confusion with a related concept)_
+- **D.** File virus  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1868,10 +1629,10 @@ Malware that pretends to be useful software to trick a user into installing it, 
 
 Software that secretly gathers information about a user's activity and sends it to a third party is called:
 
-- **A.** Spyware ✅
-- **B.** Adware  _(error: plausible confusion with a related concept)_
-- **C.** Shareware  _(error: plausible confusion with a related concept)_
-- **D.** Firmware  _(error: plausible confusion with a related concept)_
+- **A.** Adware  _(error: plausible confusion with a related concept)_
+- **B.** Shareware  _(error: plausible confusion with a related concept)_
+- **C.** Firmware  _(error: plausible confusion with a related concept)_
+- **D.** Spyware ✅
 
 **Working**
 
@@ -1889,10 +1650,10 @@ Software that secretly gathers information about a user's activity and sends it 
 
 Malware that encrypts a victim's files and demands payment for the decryption key is called:
 
-- **A.** Ransomware ✅
-- **B.** Spyware  _(error: plausible confusion with a related concept)_
-- **C.** Adware  _(error: plausible confusion with a related concept)_
-- **D.** Rootkit  _(error: plausible confusion with a related concept)_
+- **A.** Spyware  _(error: plausible confusion with a related concept)_
+- **B.** Adware  _(error: plausible confusion with a related concept)_
+- **C.** Rootkit  _(error: plausible confusion with a related concept)_
+- **D.** Ransomware ✅
 
 **Working**
 
@@ -1910,9 +1671,9 @@ Malware that encrypts a victim's files and demands payment for the decryption ke
 
 Antivirus programs commonly identify known malware by matching files against stored:
 
-- **A.** Macros  _(error: plausible confusion with a related concept)_
-- **B.** Cookies  _(error: plausible confusion with a related concept)_
-- **C.** Signatures ✅
+- **A.** Signatures ✅
+- **B.** Macros  _(error: plausible confusion with a related concept)_
+- **C.** Cookies  _(error: plausible confusion with a related concept)_
 - **D.** Pixels  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1956,9 +1717,9 @@ Consider the following statements:
 3. A Trojan horse automatically replicates itself onto other computers.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **D.** 1 only  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1998,10 +1759,10 @@ A virus that changes its code each time it infects a new file in order to evade 
 
 Malware designed to obtain privileged access to a system while concealing its own presence, often by modifying the operating system, is a:
 
-- **A.** Rootkit ✅
-- **B.** Adware  _(error: plausible confusion with a related concept)_
-- **C.** Worm  _(error: plausible confusion with a related concept)_
-- **D.** Keylogger  _(error: plausible confusion with a related concept)_
+- **A.** Adware  _(error: plausible confusion with a related concept)_
+- **B.** Worm  _(error: plausible confusion with a related concept)_
+- **C.** Keylogger  _(error: plausible confusion with a related concept)_
+- **D.** Rootkit ✅
 
 **Working**
 
@@ -2019,8 +1780,8 @@ Malware designed to obtain privileged access to a system while concealing its ow
 
 Which antivirus technique can detect previously unknown malware by examining suspicious code patterns or behaviour?
 
-- **A.** Heuristic analysis ✅
-- **B.** Definition updates  _(error: plausible confusion with a related concept)_
+- **A.** Definition updates  _(error: plausible confusion with a related concept)_
+- **B.** Heuristic analysis ✅
 - **C.** Quarantining  _(error: plausible confusion with a related concept)_
 - **D.** Signature matching  _(error: plausible confusion with a related concept)_
 
@@ -2040,9 +1801,9 @@ Which antivirus technique can detect previously unknown malware by examining sus
 
 When an antivirus program quarantines a suspicious file, it:
 
-- **A.** Repairs the infected code  _(error: plausible confusion with a related concept)_
-- **B.** Sends it to all contacts  _(error: plausible confusion with a related concept)_
-- **C.** Isolates it so it cannot run ✅
+- **A.** Isolates it so it cannot run ✅
+- **B.** Repairs the infected code  _(error: plausible confusion with a related concept)_
+- **C.** Sends it to all contacts  _(error: plausible confusion with a related concept)_
 - **D.** Deletes it permanently  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2062,9 +1823,9 @@ When an antivirus program quarantines a suspicious file, it:
 A network of compromised computers that an attacker controls remotely, often used to launch distributed denial-of-service attacks, is called a:
 
 - **A.** Sandbox  _(error: plausible confusion with a related concept)_
-- **B.** Botnet ✅
-- **C.** Intranet  _(error: plausible confusion with a related concept)_
-- **D.** Honeypot  _(error: plausible confusion with a related concept)_
+- **B.** Intranet  _(error: plausible confusion with a related concept)_
+- **C.** Honeypot  _(error: plausible confusion with a related concept)_
+- **D.** Botnet ✅
 
 **Working**
 
@@ -2082,10 +1843,10 @@ A network of compromised computers that an attacker controls remotely, often use
 
 Which technology do banks use to read the characters printed at the bottom of a cheque?
 
-- **A.** MICR ✅
-- **B.** OMR  _(error: plausible confusion with a related concept)_
-- **C.** OCR  _(error: plausible confusion with a related concept)_
-- **D.** RFID  _(error: plausible confusion with a related concept)_
+- **A.** OMR  _(error: plausible confusion with a related concept)_
+- **B.** OCR  _(error: plausible confusion with a related concept)_
+- **C.** RFID  _(error: plausible confusion with a related concept)_
+- **D.** MICR ✅
 
 **Working**
 
@@ -2103,10 +1864,10 @@ Which technology do banks use to read the characters printed at the bottom of a 
 
 Which input device is commonly used to evaluate multiple-choice answer sheets in which candidates darken bubbles?
 
-- **A.** Barcode reader  _(error: plausible confusion with a related concept)_
-- **B.** MICR reader  _(error: plausible confusion with a related concept)_
-- **C.** Light pen  _(error: plausible confusion with a related concept)_
-- **D.** OMR reader ✅
+- **A.** OMR reader ✅
+- **B.** Barcode reader  _(error: plausible confusion with a related concept)_
+- **C.** MICR reader  _(error: plausible confusion with a related concept)_
+- **D.** Light pen  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2126,8 +1887,8 @@ Which of the following is a pointing device?
 
 - **A.** Scanner  _(error: plausible confusion with a related concept)_
 - **B.** Speaker  _(error: plausible confusion with a related concept)_
-- **C.** Trackball ✅
-- **D.** Plotter  _(error: plausible confusion with a related concept)_
+- **C.** Plotter  _(error: plausible confusion with a related concept)_
+- **D.** Trackball ✅
 
 **Working**
 
@@ -2145,8 +1906,8 @@ Which of the following is a pointing device?
 
 A pen-shaped input device used to select or draw directly on a display screen is called a
 
-- **A.** digital camera  _(error: plausible confusion with a related concept)_
-- **B.** light pen ✅
+- **A.** light pen ✅
+- **B.** digital camera  _(error: plausible confusion with a related concept)_
 - **C.** touchpad  _(error: plausible confusion with a related concept)_
 - **D.** joystick  _(error: plausible confusion with a related concept)_
 
@@ -2191,8 +1952,8 @@ Consider the following statements about input technologies:
 3. A barcode reader decodes data held in the pattern of bars and spaces.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only ✅
-- **B.** 2 and 3 only  _(error: OMR detects marks, not character shapes)_
+- **A.** 2 and 3 only  _(error: OMR detects marks, not character shapes)_
+- **B.** 1 and 3 only ✅
 - **C.** 1 only  _(error: statement 3 is also correct)_
 - **D.** 1, 2 and 3  _(error: statement 2 describes OCR, not OMR)_
 
@@ -2212,10 +1973,10 @@ Which of the statements given above is/are correct?
 
 Why is MICR preferred over OCR for processing cheques in banks?
 
-- **A.** It also verifies the drawer's signature  _(error: signature verification is a separate process)_
-- **B.** It can read any handwriting written on the cheque  _(error: MICR reads only the pre-printed code line)_
-- **C.** It needs no special magnetic ink or font  _(error: MICR requires magnetic ink and a standard font)_
-- **D.** It reads reliably despite smudges or overwriting ✅
+- **A.** It reads reliably despite smudges or overwriting ✅
+- **B.** It also verifies the drawer's signature  _(error: signature verification is a separate process)_
+- **C.** It can read any handwriting written on the cheque  _(error: MICR reads only the pre-printed code line)_
+- **D.** It needs no special magnetic ink or font  _(error: MICR requires magnetic ink and a standard font)_
 
 **Working**
 
@@ -2229,33 +1990,12 @@ Why is MICR preferred over OCR for processing cheques in banks?
 
 ---
 
-## CKA-104 · L3 · hard · Input devices and pointing hardware · officer
-
-The MICR code line on Indian cheques is printed in which standard font?
-
-- **A.** OCR-A  _(error: an optical font, not a magnetic-ink font)_
-- **B.** CMC-7  _(error: used in some European countries, not India)_
-- **C.** Courier  _(error: an ordinary typewriter font)_
-- **D.** E-13B ✅
-
-**Working**
-
-1. Indian cheques use the E-13B MICR font printed with magnetic ink. CMC-7 is an alternative MICR font used mainly in parts of Europe and Latin America.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'CMC-7': used in some European countries, not India.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-105 · L2 · medium · Input devices and pointing hardware · officer
 
 Which touchscreen type detects a touch through the change in an electrostatic field caused by a finger?
 
-- **A.** Capacitive ✅
-- **B.** Infrared  _(error: detects interruption of a grid of light beams)_
+- **A.** Infrared  _(error: detects interruption of a grid of light beams)_
+- **B.** Capacitive ✅
 - **C.** Surface acoustic wave  _(error: detects absorption of ultrasonic waves)_
 - **D.** Resistive  _(error: detects pressure joining two conductive layers)_
 
@@ -2292,34 +2032,13 @@ A graphics tablet (digitiser) used by designers is best described as
 
 ---
 
-## CKA-107 · L2 · medium · Input devices and pointing hardware · officer
-
-The computer mouse was invented by
-
-- **A.** Alan Turing  _(error: proposed the Turing machine)_
-- **B.** Charles Babbage  _(error: designed the Analytical Engine)_
-- **C.** Tim Berners-Lee  _(error: invented the World Wide Web)_
-- **D.** Douglas Engelbart ✅
-
-**Working**
-
-1. Douglas Engelbart developed the first mouse at the Stanford Research Institute in the 1960s. He publicly demonstrated it in 1968.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'Charles Babbage': designed the Analytical Engine.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-108 · L2 · medium · Input devices and pointing hardware · officer
 
 Which of the following is an example of a biometric input device?
 
-- **A.** Fingerprint scanner ✅
-- **B.** Smart card reader  _(error: reads data stored on a card)_
-- **C.** Magnetic stripe reader  _(error: reads data stored on a card stripe)_
+- **A.** Smart card reader  _(error: reads data stored on a card)_
+- **B.** Magnetic stripe reader  _(error: reads data stored on a card stripe)_
+- **C.** Fingerprint scanner ✅
 - **D.** Barcode reader  _(error: reads printed codes, not body traits)_
 
 **Working**
@@ -2340,8 +2059,8 @@ Which type of memory loses its contents when the power is switched off?
 
 - **A.** Hard disk  _(error: plausible confusion with a related concept)_
 - **B.** Flash memory  _(error: plausible confusion with a related concept)_
-- **C.** RAM ✅
-- **D.** ROM  _(error: plausible confusion with a related concept)_
+- **C.** ROM  _(error: plausible confusion with a related concept)_
+- **D.** RAM ✅
 
 **Working**
 
@@ -2360,9 +2079,9 @@ Which type of memory loses its contents when the power is switched off?
 The program that starts the computer when it is switched on (BIOS/firmware) is normally stored in
 
 - **A.** Cache  _(error: plausible confusion with a related concept)_
-- **B.** Registers  _(error: plausible confusion with a related concept)_
-- **C.** RAM  _(error: plausible confusion with a related concept)_
-- **D.** ROM ✅
+- **B.** ROM ✅
+- **C.** Registers  _(error: plausible confusion with a related concept)_
+- **D.** RAM  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2424,8 +2143,8 @@ Which type of ROM can be programmed only once by the user?
 
 - **A.** EEPROM  _(error: plausible confusion with a related concept)_
 - **B.** EPROM  _(error: plausible confusion with a related concept)_
-- **C.** Flash ROM  _(error: plausible confusion with a related concept)_
-- **D.** PROM ✅
+- **C.** PROM ✅
+- **D.** Flash ROM  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2449,8 +2168,8 @@ Which of the statements given above is/are correct?
 
 - **A.** 1, 2 and 3  _(error: statement 3 is wrong)_
 - **B.** 2 and 3 only  _(error: SRAM is costlier per bit, so 3 is wrong)_
-- **C.** 1 and 2 only ✅
-- **D.** 1 only  _(error: statement 2 is also correct)_
+- **C.** 1 only  _(error: statement 2 is also correct)_
+- **D.** 1 and 2 only ✅
 
 **Working**
 
@@ -2468,10 +2187,10 @@ Which of the statements given above is/are correct?
 
 EPROM and EEPROM differ mainly in
 
-- **A.** how their contents are erased ✅
-- **B.** whether they can be read  _(error: both can be read freely)_
-- **C.** whether they hold firmware  _(error: both can hold firmware)_
-- **D.** whether they are volatile  _(error: both are non-volatile)_
+- **A.** whether they can be read  _(error: both can be read freely)_
+- **B.** whether they hold firmware  _(error: both can hold firmware)_
+- **C.** whether they are volatile  _(error: both are non-volatile)_
+- **D.** how their contents are erased ✅
 
 **Working**
 
@@ -2490,8 +2209,8 @@ EPROM and EEPROM differ mainly in
 In a direct-mapped cache,
 
 - **A.** each block maps to any line of a set  _(error: that is set-associative mapping)_
-- **B.** each block maps to any cache line  _(error: that is fully associative mapping)_
-- **C.** each block maps to only one cache line ✅
+- **B.** each block maps to only one cache line ✅
+- **C.** each block maps to any cache line  _(error: that is fully associative mapping)_
 - **D.** blocks are kept only on the hard disk  _(error: cache holds blocks from main memory)_
 
 **Working**
@@ -2510,9 +2229,9 @@ In a direct-mapped cache,
 
 The technique that lets a program use more memory than the physical RAM by using part of the disk is called
 
-- **A.** virtual memory ✅
-- **B.** flash memory  _(error: flash is a type of non-volatile chip)_
-- **C.** buffer memory  _(error: a buffer is a temporary holding area for transfers)_
+- **A.** flash memory  _(error: flash is a type of non-volatile chip)_
+- **B.** buffer memory  _(error: a buffer is a temporary holding area for transfers)_
+- **C.** virtual memory ✅
 - **D.** cache memory  _(error: cache is a fast buffer, not disk-backed space)_
 
 **Working**
@@ -2531,9 +2250,9 @@ The technique that lets a program use more memory than the physical RAM by using
 
 Cache memory improves performance mainly because programs tend to access the same and nearby memory locations repeatedly. This property is called
 
-- **A.** locality of reference ✅
-- **B.** pipelining  _(error: overlapping instruction stages in the CPU)_
-- **C.** thrashing  _(error: excessive paging that slows a system)_
+- **A.** pipelining  _(error: overlapping instruction stages in the CPU)_
+- **B.** thrashing  _(error: excessive paging that slows a system)_
+- **C.** locality of reference ✅
 - **D.** memory interleaving  _(error: spreading addresses across memory banks)_
 
 **Working**
@@ -2552,8 +2271,8 @@ Cache memory improves performance mainly because programs tend to access the sam
 
 Arrange the following in increasing order of access speed (slowest first): 1. Cache  2. Magnetic tape  3. RAM  4. Hard disk
 
-- **A.** 2, 4, 1, 3  _(error: cache is faster than RAM)_
-- **B.** 2, 4, 3, 1 ✅
+- **A.** 2, 4, 3, 1 ✅
+- **B.** 2, 4, 1, 3  _(error: cache is faster than RAM)_
 - **C.** 4, 2, 3, 1  _(error: tape is slower than a hard disk)_
 - **D.** 2, 3, 4, 1  _(error: RAM is faster than a hard disk)_
 
@@ -2594,8 +2313,8 @@ If a CPU finds the requested data in the cache 90 times out of 100 memory access
 
 Which part of the CPU performs arithmetic and logical operations?
 
-- **A.** Program counter  _(error: plausible confusion with a related concept)_
-- **B.** ALU ✅
+- **A.** ALU ✅
+- **B.** Program counter  _(error: plausible confusion with a related concept)_
 - **C.** Control unit  _(error: plausible confusion with a related concept)_
 - **D.** Cache  _(error: plausible confusion with a related concept)_
 
@@ -2615,9 +2334,9 @@ Which part of the CPU performs arithmetic and logical operations?
 
 Which register holds the address of the next instruction to be executed?
 
-- **A.** Program counter ✅
-- **B.** Instruction register  _(error: plausible confusion with a related concept)_
-- **C.** Accumulator  _(error: plausible confusion with a related concept)_
+- **A.** Instruction register  _(error: plausible confusion with a related concept)_
+- **B.** Accumulator  _(error: plausible confusion with a related concept)_
+- **C.** Program counter ✅
 - **D.** Memory data register  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2636,10 +2355,10 @@ Which register holds the address of the next instruction to be executed?
 
 Which two logic gates are known as universal gates?
 
-- **A.** NOT and AND  _(error: plausible confusion with a related concept)_
-- **B.** AND and OR  _(error: plausible confusion with a related concept)_
-- **C.** XOR and XNOR  _(error: plausible confusion with a related concept)_
-- **D.** NAND and NOR ✅
+- **A.** NAND and NOR ✅
+- **B.** NOT and AND  _(error: plausible confusion with a related concept)_
+- **C.** AND and OR  _(error: plausible confusion with a related concept)_
+- **D.** XOR and XNOR  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2657,9 +2376,9 @@ Which two logic gates are known as universal gates?
 
 An AND gate gives an output of 1 only when
 
-- **A.** all its inputs are 1 ✅
-- **B.** its inputs differ  _(error: plausible confusion with a related concept)_
-- **C.** any one input is 1  _(error: plausible confusion with a related concept)_
+- **A.** its inputs differ  _(error: plausible confusion with a related concept)_
+- **B.** any one input is 1  _(error: plausible confusion with a related concept)_
+- **C.** all its inputs are 1 ✅
 - **D.** all its inputs are 0  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2720,10 +2439,10 @@ What is the output of a two-input NAND gate when both inputs are 1?
 
 What is the result of the bitwise XOR of 1100 and 1010?
 
-- **A.** 1000  _(error: this is the AND result)_
-- **B.** 0001  _(error: not a valid bitwise result here)_
-- **C.** 1110  _(error: this is the OR result)_
-- **D.** 0110 ✅
+- **A.** 0110 ✅
+- **B.** 1000  _(error: this is the AND result)_
+- **C.** 0001  _(error: not a valid bitwise result here)_
+- **D.** 1110  _(error: this is the OR result)_
 
 **Working**
 
@@ -2741,8 +2460,8 @@ What is the result of the bitwise XOR of 1100 and 1010?
 
 In a half adder, the sum and carry outputs are produced respectively by which gates?
 
-- **A.** XOR and AND ✅
-- **B.** XOR and OR  _(error: carry is 1 only when both inputs are 1)_
+- **A.** XOR and OR  _(error: carry is 1 only when both inputs are 1)_
+- **B.** XOR and AND ✅
 - **C.** AND and XOR  _(error: the order is reversed)_
 - **D.** OR and AND  _(error: OR gives 1 for 1+1, which is a wrong sum bit)_
 
@@ -2767,9 +2486,9 @@ Consider the following statements about CPU registers:
 Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: statements 2 and 3 are also correct)_
-- **B.** 1, 2 and 3 ✅
-- **C.** 1 and 2 only  _(error: statement 3 is also correct)_
-- **D.** 2 and 3 only  _(error: statement 1 is also correct)_
+- **B.** 1 and 2 only  _(error: statement 3 is also correct)_
+- **C.** 2 and 3 only  _(error: statement 1 is also correct)_
+- **D.** 1, 2 and 3 ✅
 
 **Working**
 
@@ -2788,8 +2507,8 @@ Which of the statements given above is/are correct?
 Which statement correctly distinguishes RISC from CISC processors?
 
 - **A.** RISC processors cannot use pipelining  _(error: RISC designs favour pipelining)_
-- **B.** RISC uses fewer, simpler instructions of fixed length ✅
-- **C.** RISC relies mainly on microcode for each instruction  _(error: heavy microcode is typical of CISC)_
+- **B.** RISC relies mainly on microcode for each instruction  _(error: heavy microcode is typical of CISC)_
+- **C.** RISC uses fewer, simpler instructions of fixed length ✅
 - **D.** RISC uses many complex, variable-length instructions  _(error: that describes CISC)_
 
 **Working**
@@ -2809,9 +2528,9 @@ Which statement correctly distinguishes RISC from CISC processors?
 A flip-flop is a basic digital circuit that
 
 - **A.** adds two binary numbers  _(error: that is an adder)_
-- **B.** selects one of many inputs  _(error: that is a multiplexer)_
-- **C.** converts analogue to digital  _(error: that is an ADC)_
-- **D.** stores one bit of data ✅
+- **B.** stores one bit of data ✅
+- **C.** selects one of many inputs  _(error: that is a multiplexer)_
+- **D.** converts analogue to digital  _(error: that is an ADC)_
 
 **Working**
 
@@ -2851,9 +2570,9 @@ In the instruction cycle, which step comes immediately after the instruction is 
 What is the binary equivalent of decimal 45?
 
 - **A.** 101011  _(error: plausible confusion with a related concept)_
-- **B.** 101101 ✅
-- **C.** 100111  _(error: plausible confusion with a related concept)_
-- **D.** 110101  _(error: plausible confusion with a related concept)_
+- **B.** 100111  _(error: plausible confusion with a related concept)_
+- **C.** 110101  _(error: plausible confusion with a related concept)_
+- **D.** 101101 ✅
 
 **Working**
 
@@ -2894,8 +2613,8 @@ What is the decimal value of the binary number 11011?
 
 - **A.** 23  _(error: plausible confusion with a related concept)_
 - **B.** 25  _(error: plausible confusion with a related concept)_
-- **C.** 27 ✅
-- **D.** 29  _(error: plausible confusion with a related concept)_
+- **C.** 29  _(error: plausible confusion with a related concept)_
+- **D.** 27 ✅
 
 **Working**
 
@@ -2978,8 +2697,8 @@ What is the 8-bit two's complement representation of -13?
 
 - **A.** 11110010  _(error: this is the one's complement of 13)_
 - **B.** 00001101  _(error: this is +13)_
-- **C.** 10001101  _(error: this is sign-magnitude form)_
-- **D.** 11110011 ✅
+- **C.** 11110011 ✅
+- **D.** 10001101  _(error: this is sign-magnitude form)_
 
 **Working**
 
@@ -3039,10 +2758,10 @@ What is the BCD (8421) representation of decimal 59?
 
 What range of integers can be represented in 8 bits using two's complement?
 
-- **A.** 0 to 255  _(error: this is the unsigned range)_
-- **B.** -128 to +128  _(error: +128 needs nine bits)_
-- **C.** -127 to +127  _(error: this is the sign-magnitude or one's complement range)_
-- **D.** -128 to +127 ✅
+- **A.** -128 to +127 ✅
+- **B.** 0 to 255  _(error: this is the unsigned range)_
+- **C.** -128 to +128  _(error: +128 needs nine bits)_
+- **D.** -127 to +127  _(error: this is the sign-magnitude or one's complement range)_
 
 **Working**
 
@@ -3081,10 +2800,10 @@ Hexadecimal A5 is equal to which octal number?
 
 What is the decimal value of the binary fraction 0.101?
 
-- **A.** 0.625 ✅
-- **B.** 0.75  _(error: treats the bits as 0.11)_
-- **C.** 0.101  _(error: treats binary as decimal)_
-- **D.** 0.5  _(error: ignores the third bit)_
+- **A.** 0.75  _(error: treats the bits as 0.11)_
+- **B.** 0.101  _(error: treats binary as decimal)_
+- **C.** 0.5  _(error: ignores the third bit)_
+- **D.** 0.625 ✅
 
 **Working**
 
@@ -3103,9 +2822,9 @@ What is the decimal value of the binary fraction 0.101?
 What does USB stand for?
 
 - **A.** Unified Serial Bus  _(error: plausible confusion with a related concept)_
-- **B.** Universal System Bus  _(error: plausible confusion with a related concept)_
-- **C.** Universal Storage Bus  _(error: plausible confusion with a related concept)_
-- **D.** Universal Serial Bus ✅
+- **B.** Universal Serial Bus ✅
+- **C.** Universal System Bus  _(error: plausible confusion with a related concept)_
+- **D.** Universal Storage Bus  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3123,10 +2842,10 @@ What does USB stand for?
 
 What does HDMI stand for?
 
-- **A.** High-Definition Multimedia Interface ✅
-- **B.** Hybrid Digital Multimedia Interface  _(error: plausible confusion with a related concept)_
-- **C.** High-Definition Media Input  _(error: plausible confusion with a related concept)_
-- **D.** High-Density Media Interface  _(error: plausible confusion with a related concept)_
+- **A.** Hybrid Digital Multimedia Interface  _(error: plausible confusion with a related concept)_
+- **B.** High-Definition Media Input  _(error: plausible confusion with a related concept)_
+- **C.** High-Density Media Interface  _(error: plausible confusion with a related concept)_
+- **D.** High-Definition Multimedia Interface ✅
 
 **Working**
 
@@ -3144,9 +2863,9 @@ What does HDMI stand for?
 
 Which connector is normally used for a wired Ethernet network cable?
 
-- **A.** RJ11  _(error: plausible confusion with a related concept)_
-- **B.** PS/2  _(error: plausible confusion with a related concept)_
-- **C.** RJ45 ✅
+- **A.** RJ45 ✅
+- **B.** RJ11  _(error: plausible confusion with a related concept)_
+- **C.** PS/2  _(error: plausible confusion with a related concept)_
 - **D.** VGA  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -3186,8 +2905,8 @@ The round PS/2 port was mainly used to connect
 
 The VGA port on a computer is used to connect
 
-- **A.** a modem  _(error: plausible confusion with a related concept)_
-- **B.** a monitor ✅
+- **A.** a monitor ✅
+- **B.** a modem  _(error: plausible confusion with a related concept)_
 - **C.** a printer  _(error: plausible confusion with a related concept)_
 - **D.** a microphone  _(error: plausible confusion with a related concept)_
 
@@ -3211,8 +2930,8 @@ Consider the following statements:
 3. DVI is mainly used to carry audio signals to speakers.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: DVI is a video interface)_
-- **B.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 2 and 3 only  _(error: DVI is a video interface)_
 - **C.** 1, 2 and 3  _(error: statement 3 is wrong)_
 - **D.** 1 only  _(error: statement 2 is also correct)_
 
@@ -3233,9 +2952,9 @@ Which of the statements given above is/are correct?
 The main difference between a serial port and a parallel port is that a serial port
 
 - **A.** carries only video signals  _(error: serial ports carry general data)_
-- **B.** cannot connect any devices  _(error: serial ports connect many devices)_
-- **C.** sends several bits at once  _(error: that describes a parallel port)_
-- **D.** sends data one bit at a time ✅
+- **B.** sends data one bit at a time ✅
+- **C.** cannot connect any devices  _(error: serial ports connect many devices)_
+- **D.** sends several bits at once  _(error: that describes a parallel port)_
 
 **Working**
 
@@ -3253,9 +2972,9 @@ The main difference between a serial port and a parallel port is that a serial p
 
 The ability to connect or disconnect a USB device without switching off the computer is called
 
-- **A.** hot swapping ✅
-- **B.** booting  _(error: starting up the computer)_
-- **C.** multiplexing  _(error: sharing one channel among signals)_
+- **A.** booting  _(error: starting up the computer)_
+- **B.** multiplexing  _(error: sharing one channel among signals)_
+- **C.** hot swapping ✅
 - **D.** daisy chaining  _(error: linking devices one after another)_
 
 **Working**
@@ -3276,8 +2995,8 @@ Which interface is commonly used to connect internal hard disks and SSDs to the 
 
 - **A.** HDMI  _(error: a display interface)_
 - **B.** PS/2  _(error: a keyboard and mouse port)_
-- **C.** SATA ✅
-- **D.** RJ45  _(error: a network connector)_
+- **C.** RJ45  _(error: a network connector)_
+- **D.** SATA ✅
 
 **Working**
 
@@ -3338,8 +3057,8 @@ Which feature distinguishes the USB Type-C connector from the older Type-A conne
 An RJ11 connector is mainly used for
 
 - **A.** monitor cables  _(error: that is VGA or HDMI)_
-- **B.** telephone lines ✅
-- **C.** printer cables  _(error: printers use USB or parallel ports)_
+- **B.** printer cables  _(error: printers use USB or parallel ports)_
+- **C.** telephone lines ✅
 - **D.** Ethernet LAN cables  _(error: that is RJ45)_
 
 **Working**
@@ -3379,10 +3098,10 @@ Which of the following is an impact printer?
 
 A laser printer uses which material to form the image on paper?
 
-- **A.** Toner ✅
-- **B.** Ink ribbon  _(error: plausible confusion with a related concept)_
-- **C.** Liquid ink cartridge  _(error: plausible confusion with a related concept)_
-- **D.** Wax crayon  _(error: plausible confusion with a related concept)_
+- **A.** Ink ribbon  _(error: plausible confusion with a related concept)_
+- **B.** Liquid ink cartridge  _(error: plausible confusion with a related concept)_
+- **C.** Wax crayon  _(error: plausible confusion with a related concept)_
+- **D.** Toner ✅
 
 **Working**
 
@@ -3443,9 +3162,9 @@ The smallest single point that makes up an image on a display screen is called a
 What does CRT stand for in the context of monitors?
 
 - **A.** Colour Ray Tube  _(error: plausible confusion with a related concept)_
-- **B.** Cathode Ray Tube ✅
-- **C.** Central Ray Terminal  _(error: plausible confusion with a related concept)_
-- **D.** Cathode Resolution Technology  _(error: plausible confusion with a related concept)_
+- **B.** Central Ray Terminal  _(error: plausible confusion with a related concept)_
+- **C.** Cathode Resolution Technology  _(error: plausible confusion with a related concept)_
+- **D.** Cathode Ray Tube ✅
 
 **Working**
 
@@ -3491,8 +3210,8 @@ Consider the following statements:
 Which of the statements given above is/are correct?
 
 - **A.** 2 and 3 only  _(error: CRTs are bulkier, so 3 is wrong)_
-- **B.** 1 only  _(error: statement 2 is also correct)_
-- **C.** 1 and 2 only ✅
+- **B.** 1 and 2 only ✅
+- **C.** 1 only  _(error: statement 2 is also correct)_
 - **D.** 1, 2 and 3  _(error: statement 3 is wrong)_
 
 **Working**
@@ -3534,8 +3253,8 @@ The refresh rate of a monitor refers to
 
 - **A.** the distance between adjacent pixels  _(error: that is dot or pixel pitch)_
 - **B.** the number of pixels across the screen  _(error: that is horizontal resolution)_
-- **C.** the ratio of screen width to height  _(error: that is aspect ratio)_
-- **D.** times per second the image is redrawn ✅
+- **C.** times per second the image is redrawn ✅
+- **D.** the ratio of screen width to height  _(error: that is aspect ratio)_
 
 **Working**
 
@@ -3553,8 +3272,8 @@ The refresh rate of a monitor refers to
 
 Which printer type is best suited to printing multi-part carbon copy forms in a single pass?
 
-- **A.** Laser  _(error: a non-impact printer cannot press through copies)_
-- **B.** Dot matrix ✅
+- **A.** Dot matrix ✅
+- **B.** Laser  _(error: a non-impact printer cannot press through copies)_
 - **C.** Thermal  _(error: needs heat-sensitive paper and does not strike)_
 - **D.** Inkjet  _(error: a non-impact printer cannot press through copies)_
 
@@ -3618,8 +3337,8 @@ How many bits make up one byte?
 
 - **A.** 16  _(error: plausible confusion with a related concept)_
 - **B.** 10  _(error: plausible confusion with a related concept)_
-- **C.** 4  _(error: plausible confusion with a related concept)_
-- **D.** 8 ✅
+- **C.** 8 ✅
+- **D.** 4  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3627,48 +3346,6 @@ How many bits make up one byte?
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with '4': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-170 · L1 · easy · Storage media, capacity and compression ⚠ · foundation
-
-In the traditional binary convention, 1 kilobyte is equal to
-
-- **A.** 1024 bytes ✅
-- **B.** 1024 bits  _(error: plausible confusion with a related concept)_
-- **C.** 1000 bits  _(error: plausible confusion with a related concept)_
-- **D.** 1000 bytes  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. In the traditional binary convention 1 KB = 2^10 = 1024 bytes. The IEC standard names this unit the kibibyte (KiB) and uses kB for 1000 bytes.
-
-**Formula:** Basis: IEC binary prefixes  
-**Trap:** Do not confuse the answer with '1000 bytes': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-171 · L1 · easy · Storage media, capacity and compression · foundation
-
-A standard CD-ROM can store approximately
-
-- **A.** 4.7 GB  _(error: plausible confusion with a related concept)_
-- **B.** 700 MB ✅
-- **C.** 25 GB  _(error: plausible confusion with a related concept)_
-- **D.** 1.44 MB  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. A standard 80-minute CD holds about 700 MB. 4.7 GB is a single-layer DVD and 1.44 MB is a 3.5-inch floppy disk.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '4.7 GB': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -3701,8 +3378,8 @@ A pen drive stores data using
 Which of the following is an optical storage medium?
 
 - **A.** Magnetic tape  _(error: plausible confusion with a related concept)_
-- **B.** Pen drive  _(error: plausible confusion with a related concept)_
-- **C.** DVD ✅
+- **B.** DVD ✅
+- **C.** Pen drive  _(error: plausible confusion with a related concept)_
 - **D.** Hard disk  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -3721,9 +3398,9 @@ Which of the following is an optical storage medium?
 
 Which of the following is the largest unit of storage?
 
-- **A.** Megabyte  _(error: plausible confusion with a related concept)_
-- **B.** Kilobyte  _(error: plausible confusion with a related concept)_
-- **C.** Terabyte ✅
+- **A.** Terabyte ✅
+- **B.** Megabyte  _(error: plausible confusion with a related concept)_
+- **C.** Kilobyte  _(error: plausible confusion with a related concept)_
 - **D.** Gigabyte  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -3746,9 +3423,9 @@ Consider the following statements about compression:
 3. ZIP archives use lossy compression.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 1 only  _(error: statement 2 is also correct)_
-- **C.** 2 and 3 only  _(error: ZIP is lossless)_
+- **A.** 1 only  _(error: statement 2 is also correct)_
+- **B.** 2 and 3 only  _(error: ZIP is lossless)_
+- **C.** 1 and 2 only ✅
 - **D.** 1, 2 and 3  _(error: statement 3 is wrong)_
 
 **Working**
@@ -3767,8 +3444,8 @@ Which of the statements given above is/are correct?
 
 Which RAID level stripes data across disks without any redundancy?
 
-- **A.** RAID 5  _(error: stripes data with distributed parity)_
-- **B.** RAID 0 ✅
+- **A.** RAID 0 ✅
+- **B.** RAID 5  _(error: stripes data with distributed parity)_
 - **C.** RAID 1  _(error: mirrors data on two disks)_
 - **D.** RAID 6  _(error: stripes data with double parity)_
 
@@ -3784,35 +3461,14 @@ Which RAID level stripes data across disks without any redundancy?
 
 ---
 
-## CKA-177 · L4 · hard · Storage media, capacity and compression · officer
-
-RAID 5 can survive the failure of how many disks in the array without data loss?
-
-- **A.** One ✅
-- **B.** Two  _(error: that describes RAID 6)_
-- **C.** All but one  _(error: parity does not cover multiple failures)_
-- **D.** None  _(error: that describes RAID 0)_
-
-**Working**
-
-1. RAID 5 stores parity distributed across all disks, which allows the data on any one failed disk to be rebuilt. A second failure before rebuilding completes leads to data loss.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'None': that describes RAID 0.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-178 · L2 · medium · Storage media, capacity and compression · officer
 
 Magnetic tape is mainly used for backup and archiving because it
 
 - **A.** is built into the CPU  _(error: tape is an external medium)_
-- **B.** gives the fastest random access  _(error: tape access is sequential and slow)_
-- **C.** is volatile and erases itself  _(error: tape is non-volatile)_
-- **D.** is cheap per byte but sequential ✅
+- **B.** is cheap per byte but sequential ✅
+- **C.** gives the fastest random access  _(error: tape access is sequential and slow)_
+- **D.** is volatile and erases itself  _(error: tape is non-volatile)_
 
 **Working**
 
@@ -3831,9 +3487,9 @@ Magnetic tape is mainly used for backup and archiving because it
 On a hard disk, the time taken for the read/write head to move to the required track is called
 
 - **A.** rotational latency  _(error: waiting for the sector to rotate under the head)_
-- **B.** access time  _(error: the total of seek, latency and transfer)_
-- **C.** transfer time  _(error: time to move the data once positioned)_
-- **D.** seek time ✅
+- **B.** seek time ✅
+- **C.** access time  _(error: the total of seek, latency and transfer)_
+- **D.** transfer time  _(error: time to move the data once positioned)_
 
 **Working**
 
@@ -3847,35 +3503,14 @@ On a hard disk, the time taken for the read/write head to move to the required t
 
 ---
 
-## CKA-180 · L3 · hard · Storage media, capacity and compression · officer
-
-Blu-ray discs hold more data than DVDs mainly because they use
-
-- **A.** magnetic recording  _(error: Blu-ray is optical)_
-- **B.** a larger disc diameter  _(error: both are 12 cm discs)_
-- **C.** a shorter-wavelength laser ✅
-- **D.** a longer-wavelength laser  _(error: a longer wavelength gives larger pits)_
-
-**Working**
-
-1. Blu-ray uses a blue-violet laser of about 405 nm, shorter than the red laser of a DVD, so pits and tracks can be packed more densely. This allows much higher capacity on a disc of the same size.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'a longer-wavelength laser': a longer wavelength gives larger pits.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-181 · L1 · easy · Email fields and conventions · foundation
 
 In email, what does the abbreviation BCC stand for?
 
 - **A.** Basic Carbon Copy  _(error: plausible confusion with a related concept)_
-- **B.** Blind Carbon Copy ✅
-- **C.** Bulk Carbon Copy  _(error: plausible confusion with a related concept)_
-- **D.** Blind Central Copy  _(error: plausible confusion with a related concept)_
+- **B.** Bulk Carbon Copy  _(error: plausible confusion with a related concept)_
+- **C.** Blind Central Copy  _(error: plausible confusion with a related concept)_
+- **D.** Blind Carbon Copy ✅
 
 **Working**
 
@@ -3895,8 +3530,8 @@ A manager wants to send a circular to fifty customers without revealing their ad
 
 - **A.** CC  _(error: plausible confusion with a related concept)_
 - **B.** Subject  _(error: plausible confusion with a related concept)_
-- **C.** To  _(error: plausible confusion with a related concept)_
-- **D.** BCC ✅
+- **C.** BCC ✅
+- **D.** To  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3916,8 +3551,8 @@ An email that has been written and saved but not yet sent is normally stored in 
 
 - **A.** Inbox  _(error: plausible confusion with a related concept)_
 - **B.** Sent  _(error: plausible confusion with a related concept)_
-- **C.** Spam  _(error: plausible confusion with a related concept)_
-- **D.** Drafts ✅
+- **C.** Drafts ✅
+- **D.** Spam  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3957,9 +3592,9 @@ Unsolicited bulk email, usually commercial and sent to many recipients at once, 
 In an email client, which folder temporarily holds outgoing messages that are waiting to be sent?
 
 - **A.** Trash  _(error: plausible confusion with a related concept)_
-- **B.** Outbox ✅
-- **C.** Inbox  _(error: plausible confusion with a related concept)_
-- **D.** Drafts  _(error: plausible confusion with a related concept)_
+- **B.** Inbox  _(error: plausible confusion with a related concept)_
+- **C.** Drafts  _(error: plausible confusion with a related concept)_
+- **D.** Outbox ✅
 
 **Working**
 
@@ -4024,8 +3659,8 @@ Which of the statements given above is/are correct?
 In the email address 'ravi.kumar@bankmail.co.in', the part after the '@' symbol identifies the:
 
 - **A.** Password of the account  _(error: Passwords never form part of an address.)_
-- **B.** Subject of the message  _(error: The subject is a separate field.)_
-- **C.** Domain of the mail server ✅
+- **B.** Domain of the mail server ✅
+- **C.** Subject of the message  _(error: The subject is a separate field.)_
 - **D.** User name of the account  _(error: The user name is the part before '@'.)_
 
 **Working**
@@ -4086,8 +3721,8 @@ An officer sets up a block of text containing her name, designation, branch and 
 
 By common business-email convention, a person who should be kept informed of a message but is not expected to act on it is placed in which field?
 
-- **A.** BCC  _(error: BCC hides the recipient; it is used for privacy, not for courtesy copies.)_
-- **B.** CC ✅
+- **A.** CC ✅
+- **B.** BCC  _(error: BCC hides the recipient; it is used for privacy, not for courtesy copies.)_
 - **C.** Subject  _(error: Subject is not an address field.)_
 - **D.** To  _(error: To is for the primary recipients expected to act or respond.)_
 
@@ -4103,39 +3738,14 @@ By common business-email convention, a person who should be kept informed of a m
 
 ---
 
-## CKA-192 · L3 · hard · Email fields and conventions · officer
-
-Consider the following statements about email folders:
-1. The Spam folder is also called the Junk folder in many email clients.
-2. The Sent folder keeps copies of messages that have been sent.
-3. Messages in the Drafts folder are delivered automatically after a fixed period.
-Which of the statements given above is/are correct?
-
-- **A.** 1 only  _(error: Statement 2 is also correct.)_
-- **B.** 1 and 2 only ✅
-- **C.** 2 and 3 only  _(error: Statement 3 is false; drafts are never sent automatically.)_
-- **D.** 1, 2 and 3  _(error: Statement 3 is false.)_
-
-**Working**
-
-1. Spam and Junk are two names for the folder of filtered unwanted mail, and Sent holds copies of sent messages. A draft is sent only when the user chooses to send it.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 only': Statement 2 is also correct..
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-193 · L1 · easy · Internet protocols and addressing · foundation
 
 What is the main function of the Domain Name System (DNS)?
 
 - **A.** Assigning IP addresses to new devices  _(error: plausible confusion with a related concept)_
 - **B.** Encrypting all web traffic end to end  _(error: plausible confusion with a related concept)_
-- **C.** Mapping domain names to IP addresses ✅
-- **D.** Transferring files between two computers  _(error: plausible confusion with a related concept)_
+- **C.** Transferring files between two computers  _(error: plausible confusion with a related concept)_
+- **D.** Mapping domain names to IP addresses ✅
 
 **Working**
 
@@ -4153,8 +3763,8 @@ What is the main function of the Domain Name System (DNS)?
 
 What is the full form of HTTP?
 
-- **A.** HyperText Transfer Protocol ✅
-- **B.** HyperText Transmission Process  _(error: plausible confusion with a related concept)_
+- **A.** HyperText Transmission Process  _(error: plausible confusion with a related concept)_
+- **B.** HyperText Transfer Protocol ✅
 - **C.** HyperText Terminal Protocol  _(error: plausible confusion with a related concept)_
 - **D.** High Transfer Text Protocol  _(error: plausible confusion with a related concept)_
 
@@ -4196,8 +3806,8 @@ Which protocol is used to send outgoing email from a client to a mail server?
 What is the default port number for HTTPS?
 
 - **A.** 25  _(error: plausible confusion with a related concept)_
-- **B.** 21  _(error: plausible confusion with a related concept)_
-- **C.** 443 ✅
+- **B.** 443 ✅
+- **C.** 21  _(error: plausible confusion with a related concept)_
 - **D.** 80  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -4216,9 +3826,9 @@ What is the default port number for HTTPS?
 
 Which protocol automatically assigns IP addresses to devices when they join a network?
 
-- **A.** SMTP  _(error: plausible confusion with a related concept)_
-- **B.** HTTP  _(error: plausible confusion with a related concept)_
-- **C.** DHCP ✅
+- **A.** DHCP ✅
+- **B.** SMTP  _(error: plausible confusion with a related concept)_
+- **C.** HTTP  _(error: plausible confusion with a related concept)_
 - **D.** DNS  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -4239,8 +3849,8 @@ Which protocol is primarily designed for transferring files between a client and
 
 - **A.** SMTP  _(error: plausible confusion with a related concept)_
 - **B.** DHCP  _(error: plausible confusion with a related concept)_
-- **C.** FTP ✅
-- **D.** DNS  _(error: plausible confusion with a related concept)_
+- **C.** DNS  _(error: plausible confusion with a related concept)_
+- **D.** FTP ✅
 
 **Working**
 
@@ -4262,10 +3872,10 @@ Consider the following statements:
 3. UDP retransmits lost packets automatically.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 1 only  _(error: Statement 2 is also correct.)_
-- **C.** 2 and 3 only  _(error: Statement 3 is false; UDP has no retransmission.)_
-- **D.** 1, 2 and 3  _(error: Statement 3 is false.)_
+- **A.** 1 only  _(error: Statement 2 is also correct.)_
+- **B.** 2 and 3 only  _(error: Statement 3 is false; UDP has no retransmission.)_
+- **C.** 1, 2 and 3  _(error: Statement 3 is false.)_
+- **D.** 1 and 2 only ✅
 
 **Working**
 
@@ -4284,8 +3894,8 @@ Which of the statements given above is/are correct?
 An IPv6 address is how many bits long?
 
 - **A.** 256  _(error: No IP version uses 256-bit addresses.)_
-- **B.** 128 ✅
-- **C.** 64  _(error: 64 bits is only the usual interface-identifier half.)_
+- **B.** 64  _(error: 64 bits is only the usual interface-identifier half.)_
+- **C.** 128 ✅
 - **D.** 32  _(error: That is the length of an IPv4 address.)_
 
 **Working**
@@ -4294,31 +3904,6 @@ An IPv6 address is how many bits long?
 
 **Formula:** Basis: RFC 8200 (IPv6)  
 **Trap:** Mixing up the IPv4 length (32 bits) with IPv6.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-201 · L3 · hard · Internet protocols and addressing · officer
-
-Consider the following statements about email retrieval protocols:
-1. IMAP keeps messages on the server so that the same mailbox can be viewed from several devices.
-2. POP3 typically downloads messages to one device and may delete them from the server.
-3. The default port for POP3 is 143.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only ✅
-- **B.** 1 only  _(error: Statement 2 is also correct.)_
-- **C.** 1, 2 and 3  _(error: Statement 3 is false; 143 is the IMAP port.)_
-- **D.** 2 and 3 only  _(error: Statement 3 is false.)_
-
-**Working**
-
-1. IMAP synchronises a server-side mailbox across devices, while POP3 traditionally downloads mail to a single device. POP3 uses port 110 and IMAP uses port 143.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 only': Statement 2 is also correct..
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -4350,9 +3935,9 @@ Which application protocol uses port 53 by default?
 
 A bank's video-conferencing service needs low delay and can tolerate the occasional lost packet. Which transport protocol is generally better suited to carry the live audio and video?
 
-- **A.** SMTP  _(error: SMTP is for email.)_
-- **B.** FTP  _(error: FTP is an application protocol for files.)_
-- **C.** UDP ✅
+- **A.** UDP ✅
+- **B.** SMTP  _(error: SMTP is for email.)_
+- **C.** FTP  _(error: FTP is an application protocol for files.)_
 - **D.** TCP  _(error: Retransmission and ordering add delay that hurts live media.)_
 
 **Working**
@@ -4367,35 +3952,14 @@ A bank's video-conferencing service needs low delay and can tolerate the occasio
 
 ---
 
-## CKA-204 · L3 · hard · Internet protocols and addressing · officer
-
-In FTP, port 21 is used for which purpose?
-
-- **A.** The control connection for commands ✅
-- **B.** Resolving the server's domain name  _(error: Name resolution is DNS on port 53.)_
-- **C.** Encrypting the transferred files  _(error: Plain FTP has no encryption.)_
-- **D.** The data connection for file contents  _(error: Port 20 is used for active-mode data.)_
-
-**Working**
-
-1. FTP uses separate connections: port 21 carries the control channel (commands and replies). In active mode, file data travels over port 20.
-
-**Formula:** Basis: concept  
-**Trap:** Assuming one FTP port carries both commands and data.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-205 · L1 · easy · Network topologies · foundation
 
 In which network topology are all devices connected to a single common cable called the backbone?
 
 - **A.** Star  _(error: plausible confusion with a related concept)_
 - **B.** Ring  _(error: plausible confusion with a related concept)_
-- **C.** Bus ✅
-- **D.** Mesh  _(error: plausible confusion with a related concept)_
+- **C.** Mesh  _(error: plausible confusion with a related concept)_
+- **D.** Bus ✅
 
 **Working**
 
@@ -4413,10 +3977,10 @@ In which network topology are all devices connected to a single common cable cal
 
 In which topology is every device connected to a central hub or switch?
 
-- **A.** Ring  _(error: plausible confusion with a related concept)_
-- **B.** Bus  _(error: plausible confusion with a related concept)_
-- **C.** Mesh  _(error: plausible confusion with a related concept)_
-- **D.** Star ✅
+- **A.** Star ✅
+- **B.** Ring  _(error: plausible confusion with a related concept)_
+- **C.** Bus  _(error: plausible confusion with a related concept)_
+- **D.** Mesh  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -4435,9 +3999,9 @@ In which topology is every device connected to a central hub or switch?
 A topology in which every device has a direct link to every other device is called:
 
 - **A.** Bus  _(error: plausible confusion with a related concept)_
-- **B.** Tree  _(error: plausible confusion with a related concept)_
-- **C.** Star  _(error: plausible confusion with a related concept)_
-- **D.** Full mesh ✅
+- **B.** Full mesh ✅
+- **C.** Tree  _(error: plausible confusion with a related concept)_
+- **D.** Star  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -4455,8 +4019,8 @@ A topology in which every device has a direct link to every other device is call
 
 In which topology is each device connected to exactly two neighbours, forming a closed loop?
 
-- **A.** Ring ✅
-- **B.** Bus  _(error: plausible confusion with a related concept)_
+- **A.** Bus  _(error: plausible confusion with a related concept)_
+- **B.** Ring ✅
 - **C.** Star  _(error: plausible confusion with a related concept)_
 - **D.** Tree  _(error: plausible confusion with a related concept)_
 
@@ -4497,9 +4061,9 @@ A hierarchical topology in which several star networks are linked to a main back
 
 A network that combines two or more different topologies, such as star and ring, is called a:
 
-- **A.** Hybrid topology ✅
-- **B.** Bus topology  _(error: plausible confusion with a related concept)_
-- **C.** Mesh topology  _(error: plausible confusion with a related concept)_
+- **A.** Bus topology  _(error: plausible confusion with a related concept)_
+- **B.** Mesh topology  _(error: plausible confusion with a related concept)_
+- **C.** Hybrid topology ✅
 - **D.** Ring topology  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -4543,8 +4107,8 @@ Consider the following statements about a star topology:
 3. A star topology requires no central device.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 1, 2 and 3  _(error: Statement 3 is false.)_
+- **A.** 1, 2 and 3  _(error: Statement 3 is false.)_
+- **B.** 1 and 2 only ✅
 - **C.** 2 and 3 only  _(error: Statement 3 is false; a star needs a hub or switch.)_
 - **D.** 1 only  _(error: Statement 2 is also correct.)_
 
@@ -4581,27 +4145,6 @@ In a bus topology, why are terminators fitted at both ends of the backbone cable
 
 ---
 
-## CKA-214 · L3 · hard · Network topologies ⚠ · officer
-
-Token passing as a method of controlling access to the medium is most closely associated with which topology?
-
-- **A.** Mesh  _(error: Mesh uses dedicated links, so no shared token is needed.)_
-- **B.** Star  _(error: A star relies on the central device, not a circulating token.)_
-- **C.** Ring ✅
-- **D.** Bus  _(error: Classic Ethernet bus used CSMA/CD, not tokens.)_
-
-**Working**
-
-1. In a Token Ring network a special frame called a token circulates around the ring, and only the holder may transmit. This avoids collisions on the shared medium.
-
-**Formula:** Basis: IEEE 802.5 (Token Ring)  
-**Trap:** Choosing bus because classic Ethernet shared a medium.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-215 · L3 · hard · Network topologies · officer
 
 In a full mesh network of 8 devices, how many network ports does each device need for its direct links?
@@ -4617,31 +4160,6 @@ In a full mesh network of 8 devices, how many network ports does each device nee
 
 **Formula:** Basis: concept  
 **Trap:** Confusing ports per device (n-1) with total links n(n-1)/2.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-216 · L3 · hard · Network topologies · officer
-
-Consider the following statements:
-1. A mesh topology offers high redundancy because there are multiple paths between nodes.
-2. A bus topology generally needs more cable than a star topology for the same devices.
-3. Faults are easier to isolate in a star topology than in a bus topology.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only  _(error: Statement 2 is false; bus usually needs the least cable.)_
-- **B.** 1 and 3 only ✅
-- **C.** 1 only  _(error: Statement 3 is also correct.)_
-- **D.** 1, 2 and 3  _(error: Statement 2 is false.)_
-
-**Working**
-
-1. Mesh networks are redundant because traffic can take alternative paths. A bus generally uses less cable than a star, but a fault on its shared cable is harder to locate than a fault on one star spoke.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 only': Statement 3 is also correct..
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -4674,8 +4192,8 @@ What is the full form of LAN?
 A network that spans a city or a large campus, larger than a LAN but smaller than a WAN, is called a:
 
 - **A.** LAN  _(error: plausible confusion with a related concept)_
-- **B.** MAN ✅
-- **C.** PAN  _(error: plausible confusion with a related concept)_
+- **B.** PAN  _(error: plausible confusion with a related concept)_
+- **C.** MAN ✅
 - **D.** SAN  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -4694,10 +4212,10 @@ A network that spans a city or a large campus, larger than a LAN but smaller tha
 
 The internet is the largest example of which type of network?
 
-- **A.** WAN ✅
-- **B.** LAN  _(error: plausible confusion with a related concept)_
-- **C.** MAN  _(error: plausible confusion with a related concept)_
-- **D.** PAN  _(error: plausible confusion with a related concept)_
+- **A.** LAN  _(error: plausible confusion with a related concept)_
+- **B.** MAN  _(error: plausible confusion with a related concept)_
+- **C.** PAN  _(error: plausible confusion with a related concept)_
+- **D.** WAN ✅
 
 **Working**
 
@@ -4717,8 +4235,8 @@ A mobile phone connected to wireless earbuds through Bluetooth forms which type 
 
 - **A.** MAN  _(error: plausible confusion with a related concept)_
 - **B.** WAN  _(error: plausible confusion with a related concept)_
-- **C.** LAN  _(error: plausible confusion with a related concept)_
-- **D.** PAN ✅
+- **C.** PAN ✅
+- **D.** LAN  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -4757,10 +4275,10 @@ Wi-Fi wireless LANs are based on which family of standards?
 
 A private network that uses internet technologies but is accessible only to an organisation's own staff is called a(n):
 
-- **A.** Intranet ✅
-- **B.** Ethernet  _(error: plausible confusion with a related concept)_
-- **C.** Extranet  _(error: plausible confusion with a related concept)_
-- **D.** Internet  _(error: plausible confusion with a related concept)_
+- **A.** Ethernet  _(error: plausible confusion with a related concept)_
+- **B.** Extranet  _(error: plausible confusion with a related concept)_
+- **C.** Internet  _(error: plausible confusion with a related concept)_
+- **D.** Intranet ✅
 
 **Working**
 
@@ -4778,10 +4296,10 @@ A private network that uses internet technologies but is accessible only to an o
 
 A bank allows selected vendors and partner agencies to log into part of its private network to update shared records. Such a network is best described as a(n):
 
-- **A.** PAN  _(error: A PAN covers one person's devices.)_
-- **B.** Intranet  _(error: An intranet is for internal staff only.)_
-- **C.** Internet  _(error: The internet is public, not restricted to partners.)_
-- **D.** Extranet ✅
+- **A.** Extranet ✅
+- **B.** PAN  _(error: A PAN covers one person's devices.)_
+- **C.** Intranet  _(error: An intranet is for internal staff only.)_
+- **D.** Internet  _(error: The internet is public, not restricted to partners.)_
 
 **Working**
 
@@ -4816,31 +4334,6 @@ Which of the following arranges network types in increasing order of geographic 
 
 ---
 
-## CKA-225 · L3 · hard · Network types and scale · officer
-
-Consider the following statements:
-1. A LAN is usually owned and managed by a single organisation.
-2. WANs often rely on leased lines or links from telecom carriers.
-3. LANs generally offer lower data rates than WANs.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only  _(error: Statement 3 is false; LANs are usually faster.)_
-- **B.** 1, 2 and 3  _(error: Statement 3 is false.)_
-- **C.** 1 and 2 only ✅
-- **D.** 1 only  _(error: Statement 2 is also correct.)_
-
-**Working**
-
-1. A LAN is typically privately owned and, being short-range, usually offers higher data rates than a WAN. WANs commonly use carrier-provided or leased links to span long distances.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 only': Statement 2 is also correct..
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-226 · L2 · medium · Network types and scale · officer
 
 In which network model does every computer act both as a client and as a server, sharing resources directly without a dedicated server?
@@ -4866,9 +4359,9 @@ In which network model does every computer act both as a client and as a server,
 
 A bank employee working from home needs secure access to the bank's internal systems over the public internet. Which technology creates an encrypted tunnel for this purpose?
 
-- **A.** VPN ✅
-- **B.** Hub  _(error: A hub is a physical device that repeats signals.)_
-- **C.** Proxy cache  _(error: Caching speeds up web access; it does not tunnel securely.)_
+- **A.** Hub  _(error: A hub is a physical device that repeats signals.)_
+- **B.** Proxy cache  _(error: Caching speeds up web access; it does not tunnel securely.)_
+- **C.** VPN ✅
 - **D.** Intranet  _(error: The intranet is the destination, not the secure link.)_
 
 **Working**
@@ -4930,9 +4423,9 @@ Which device forwards data packets between different networks using IP addresses
 The word 'modem' is short for:
 
 - **A.** Monitor-detector  _(error: plausible confusion with a related concept)_
-- **B.** Modulator-demodulator ✅
-- **C.** Mode emulator  _(error: plausible confusion with a related concept)_
-- **D.** Modular demultiplexer  _(error: plausible confusion with a related concept)_
+- **B.** Mode emulator  _(error: plausible confusion with a related concept)_
+- **C.** Modular demultiplexer  _(error: plausible confusion with a related concept)_
+- **D.** Modulator-demodulator ✅
 
 **Working**
 
@@ -4950,9 +4443,9 @@ The word 'modem' is short for:
 
 Which device sends incoming data out to every port, regardless of the destination?
 
-- **A.** Switch  _(error: plausible confusion with a related concept)_
-- **B.** Bridge  _(error: plausible confusion with a related concept)_
-- **C.** Hub ✅
+- **A.** Hub ✅
+- **B.** Switch  _(error: plausible confusion with a related concept)_
+- **C.** Bridge  _(error: plausible confusion with a related concept)_
 - **D.** Router  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -4992,8 +4485,8 @@ Which device uses MAC addresses to forward a frame only to the port where the de
 
 Which device regenerates a weakened signal so that it can travel a longer distance?
 
-- **A.** Repeater ✅
-- **B.** Firewall  _(error: plausible confusion with a related concept)_
+- **A.** Firewall  _(error: plausible confusion with a related concept)_
+- **B.** Repeater ✅
 - **C.** Gateway  _(error: plausible confusion with a related concept)_
 - **D.** Router  _(error: plausible confusion with a related concept)_
 
@@ -5013,10 +4506,10 @@ Which device regenerates a weakened signal so that it can travel a longer distan
 
 What is the full form of NIC?
 
-- **A.** Node Interface Connector  _(error: plausible confusion with a related concept)_
-- **B.** Network Integrated Chip  _(error: plausible confusion with a related concept)_
-- **C.** Network Internal Circuit  _(error: plausible confusion with a related concept)_
-- **D.** Network Interface Card ✅
+- **A.** Network Interface Card ✅
+- **B.** Node Interface Connector  _(error: plausible confusion with a related concept)_
+- **C.** Network Integrated Chip  _(error: plausible confusion with a related concept)_
+- **D.** Network Internal Circuit  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -5034,10 +4527,10 @@ What is the full form of NIC?
 
 Which device connects two networks that use different protocols by translating between them?
 
-- **A.** Gateway ✅
-- **B.** Switch  _(error: A switch forwards frames within one network type.)_
-- **C.** Repeater  _(error: A repeater only regenerates signals.)_
-- **D.** Hub  _(error: A hub only repeats signals to all ports.)_
+- **A.** Switch  _(error: A switch forwards frames within one network type.)_
+- **B.** Repeater  _(error: A repeater only regenerates signals.)_
+- **C.** Hub  _(error: A hub only repeats signals to all ports.)_
+- **D.** Gateway ✅
 
 **Working**
 
@@ -5045,27 +4538,6 @@ Which device connects two networks that use different protocols by translating b
 
 **Formula:** Basis: concept  
 **Trap:** Picking a switch because it also connects devices.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-236 · L3 · hard · Networking devices · officer
-
-Which device connects two LAN segments and filters traffic between them using MAC addresses, typically with only a few ports?
-
-- **A.** Router  _(error: A router uses IP addresses, not MAC filtering, to join networks.)_
-- **B.** Bridge ✅
-- **C.** Modem  _(error: A modem converts signals for a service line.)_
-- **D.** Hub  _(error: A hub does not filter traffic.)_
-
-**Working**
-
-1. A bridge links two LAN segments and passes a frame across only if its destination MAC address is on the other side. A switch is essentially a multi-port bridge.
-
-**Formula:** Basis: concept  
-**Trap:** Choosing router, which works with IP addresses.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -5080,9 +4552,9 @@ Consider the following statements:
 3. A router maintains a routing table to choose paths for packets.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3 ✅
-- **B.** 1 and 3 only  _(error: Statement 2 is also correct.)_
-- **C.** 1 and 2 only  _(error: Statement 3 is also correct.)_
+- **A.** 1 and 3 only  _(error: Statement 2 is also correct.)_
+- **B.** 1 and 2 only  _(error: Statement 3 is also correct.)_
+- **C.** 1, 2 and 3 ✅
 - **D.** 2 and 3 only  _(error: Statement 1 is also correct.)_
 
 **Working**
@@ -5102,8 +4574,8 @@ Which of the statements given above is/are correct?
 Which network security device or software monitors incoming and outgoing traffic and blocks it according to predefined rules?
 
 - **A.** Modem  _(error: A modem converts signals only.)_
-- **B.** Firewall ✅
-- **C.** Hub  _(error: A hub forwards everything to all ports.)_
+- **B.** Hub  _(error: A hub forwards everything to all ports.)_
+- **C.** Firewall ✅
 - **D.** Repeater  _(error: A repeater has no filtering function.)_
 
 **Working**
@@ -5164,9 +4636,9 @@ A branch LAN built on a hub suffers from frequent collisions and slow performanc
 
 How many layers does the OSI reference model have?
 
-- **A.** 5  _(error: plausible confusion with a related concept)_
-- **B.** 6  _(error: plausible confusion with a related concept)_
-- **C.** 7 ✅
+- **A.** 7 ✅
+- **B.** 5  _(error: plausible confusion with a related concept)_
+- **C.** 6  _(error: plausible confusion with a related concept)_
 - **D.** 4  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -5227,8 +4699,8 @@ An IPv4 address is how many bits long?
 
 Which OSI layer is responsible for logical addressing and routing packets between networks?
 
-- **A.** Transport layer  _(error: plausible confusion with a related concept)_
-- **B.** Network layer ✅
+- **A.** Network layer ✅
+- **B.** Transport layer  _(error: plausible confusion with a related concept)_
 - **C.** Data link layer  _(error: plausible confusion with a related concept)_
 - **D.** Session layer  _(error: plausible confusion with a related concept)_
 
@@ -5250,8 +4722,8 @@ Which OSI layer deals with the transmission of raw bits over cables or radio?
 
 - **A.** Presentation layer  _(error: plausible confusion with a related concept)_
 - **B.** Data link layer  _(error: plausible confusion with a related concept)_
-- **C.** Network layer  _(error: plausible confusion with a related concept)_
-- **D.** Physical layer ✅
+- **C.** Physical layer ✅
+- **D.** Network layer  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -5269,9 +4741,9 @@ Which OSI layer deals with the transmission of raw bits over cables or radio?
 
 Which of the following is a valid IPv4 address?
 
-- **A.** 192.168.300.1  _(error: plausible confusion with a related concept)_
-- **B.** 192.168.10  _(error: plausible confusion with a related concept)_
-- **C.** 192.168.10.25 ✅
+- **A.** 192.168.10.25 ✅
+- **B.** 192.168.300.1  _(error: plausible confusion with a related concept)_
+- **C.** 192.168.10  _(error: plausible confusion with a related concept)_
 - **D.** 192.168.1.1.5  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -5307,35 +4779,14 @@ Which of the following IPv4 addresses belongs to a private address range?
 
 ---
 
-## CKA-248 · L2 · medium · OSI model and IP addressing · officer
-
-In classful IPv4 addressing, an address whose first octet lies between 128 and 191 belongs to which class?
-
-- **A.** Class A  _(error: Class A covers first octets 1 to 126.)_
-- **B.** Class D  _(error: Class D (224 to 239) is for multicast.)_
-- **C.** Class B ✅
-- **D.** Class C  _(error: Class C covers 192 to 223.)_
-
-**Working**
-
-1. Class B addresses have a first octet from 128 to 191 and a default mask of 255.255.0.0. Classful addressing has largely been replaced by CIDR but remains a standard exam concept.
-
-**Formula:** Basis: concept  
-**Trap:** Mixing up the Class B and Class C ranges.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-249 · L3 · hard · OSI model and IP addressing · officer
 
 A network uses the subnet mask 255.255.255.0 (/24). How many usable host addresses does one such subnet provide?
 
 - **A.** 252  _(error: Only two addresses are reserved, not four.)_
 - **B.** 255  _(error: Both the network and broadcast addresses must be excluded.)_
-- **C.** 256  _(error: Two addresses are reserved for network and broadcast.)_
-- **D.** 254 ✅
+- **C.** 254 ✅
+- **D.** 256  _(error: Two addresses are reserved for network and broadcast.)_
 
 **Working**
 
@@ -5349,39 +4800,14 @@ A network uses the subnet mask 255.255.255.0 (/24). How many usable host address
 
 ---
 
-## CKA-250 · L3 · hard · OSI model and IP addressing ⚠ · officer
-
-Consider the following statements about the OSI layers at which devices mainly operate:
-1. A router operates at the Network layer.
-2. A switch operates at the Data link layer.
-3. A hub operates at the Transport layer.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only ✅
-- **B.** 1, 2 and 3  _(error: Statement 3 is false.)_
-- **C.** 1 only  _(error: Statement 2 is also correct.)_
-- **D.** 2 and 3 only  _(error: Statement 3 is false; a hub is a Physical layer device.)_
-
-**Working**
-
-1. Routers work at layer 3 using IP addresses and switches at layer 2 using MAC addresses. A hub only repeats signals, so it is a layer 1 (Physical) device.
-
-**Formula:** Basis: OSI reference model, ISO/IEC 7498-1  
-**Trap:** Placing the hub above the Physical layer.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-251 · L2 · medium · OSI model and IP addressing · officer
 
 The IPv4 address 127.0.0.1 is reserved for which purpose?
 
-- **A.** The default gateway  _(error: Gateways have no fixed reserved address.)_
-- **B.** Broadcast to all hosts  _(error: Limited broadcast is 255.255.255.255.)_
-- **C.** Multicast group traffic  _(error: Multicast uses 224.0.0.0 to 239.255.255.255.)_
-- **D.** Loopback to the local host ✅
+- **A.** Loopback to the local host ✅
+- **B.** The default gateway  _(error: Gateways have no fixed reserved address.)_
+- **C.** Broadcast to all hosts  _(error: Limited broadcast is 255.255.255.255.)_
+- **D.** Multicast group traffic  _(error: Multicast uses 224.0.0.0 to 239.255.255.255.)_
 
 **Working**
 
@@ -5400,8 +4826,8 @@ The IPv4 address 127.0.0.1 is reserved for which purpose?
 Data encryption, compression and translation between data formats are functions of which OSI layer?
 
 - **A.** Application layer  _(error: The Application layer offers services to user programs.)_
-- **B.** Session layer  _(error: The Session layer manages dialogues between applications.)_
-- **C.** Presentation layer ✅
+- **B.** Presentation layer ✅
+- **C.** Session layer  _(error: The Session layer manages dialogues between applications.)_
 - **D.** Transport layer  _(error: The Transport layer handles end-to-end delivery.)_
 
 **Working**
@@ -5421,9 +4847,9 @@ Data encryption, compression and translation between data formats are functions 
 A small text file that a website stores on a user's device to remember information such as login status or preferences is called a:
 
 - **A.** Bookmark  _(error: plausible confusion with a related concept)_
-- **B.** Plug-in  _(error: plausible confusion with a related concept)_
-- **C.** Firewall  _(error: plausible confusion with a related concept)_
-- **D.** Cookie ✅
+- **B.** Cookie ✅
+- **C.** Plug-in  _(error: plausible confusion with a related concept)_
+- **D.** Firewall  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -5441,10 +4867,10 @@ A small text file that a website stores on a user's device to remember informati
 
 The browser feature that stores copies of web page files such as images so that pages load faster on a later visit is the:
 
-- **A.** Address bar  _(error: plausible confusion with a related concept)_
-- **B.** Cookie  _(error: plausible confusion with a related concept)_
-- **C.** History  _(error: plausible confusion with a related concept)_
-- **D.** Cache ✅
+- **A.** Cache ✅
+- **B.** Address bar  _(error: plausible confusion with a related concept)_
+- **C.** Cookie  _(error: plausible confusion with a related concept)_
+- **D.** History  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -5462,8 +4888,8 @@ The browser feature that stores copies of web page files such as images so that 
 
 The list of web pages a user has visited, kept by the browser, is called the browsing:
 
-- **A.** History ✅
-- **B.** Cache  _(error: plausible confusion with a related concept)_
+- **A.** Cache  _(error: plausible confusion with a related concept)_
+- **B.** History ✅
 - **C.** Bookmark  _(error: plausible confusion with a related concept)_
 - **D.** Toolbar  _(error: plausible confusion with a related concept)_
 
@@ -5484,9 +4910,9 @@ The list of web pages a user has visited, kept by the browser, is called the bro
 Saving a web page's address in the browser for quick access later is called:
 
 - **A.** Browsing  _(error: plausible confusion with a related concept)_
-- **B.** Bookmarking ✅
-- **C.** Uploading  _(error: plausible confusion with a related concept)_
-- **D.** Caching  _(error: plausible confusion with a related concept)_
+- **B.** Uploading  _(error: plausible confusion with a related concept)_
+- **C.** Caching  _(error: plausible confusion with a related concept)_
+- **D.** Bookmarking ✅
 
 **Working**
 
@@ -5504,8 +4930,8 @@ Saving a web page's address in the browser for quick access later is called:
 
 What is the full form of URL?
 
-- **A.** Universal Resource Link  _(error: plausible confusion with a related concept)_
-- **B.** Uniform Resource Locator ✅
+- **A.** Uniform Resource Locator ✅
+- **B.** Universal Resource Link  _(error: plausible confusion with a related concept)_
 - **C.** Unified Resource Link  _(error: plausible confusion with a related concept)_
 - **D.** Uniform Reference Locator  _(error: plausible confusion with a related concept)_
 
@@ -5542,38 +4968,13 @@ A padlock icon in the browser's address bar indicates that:
 
 ---
 
-## CKA-259 · L3 · hard · Web browsers and browsing privacy · officer
-
-Consider the following statements about private or incognito browsing:
-1. The browser does not keep the history of the private session after the private window is closed.
-2. Private mode hides the user's browsing activity from the internet service provider and employer network.
-3. Files downloaded during a private session remain on the device after the window is closed.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only  _(error: Statement 2 is false; the network can still see the traffic.)_
-- **B.** 1 and 3 only ✅
-- **C.** 1 only  _(error: Statement 3 is also correct.)_
-- **D.** 1, 2 and 3  _(error: Statement 2 is false.)_
-
-**Working**
-
-1. Private mode stops the browser from saving local history, cookies and form data after the session ends, but downloaded files stay on the device. It does not hide activity from the network operator, the ISP or the websites visited.
-
-**Formula:** Basis: concept  
-**Trap:** Believing private mode makes the user anonymous on the network.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-260 · L3 · hard · Web browsers and browsing privacy · officer
 
 A customer sees the padlock icon on a website that imitates a bank's login page. What does the padlock actually guarantee?
 
-- **A.** The connection is encrypted ✅
-- **B.** The site is free of malware  _(error: Encryption says nothing about malware.)_
-- **C.** The site is RBI-approved  _(error: No such approval is implied.)_
+- **A.** The site is free of malware  _(error: Encryption says nothing about malware.)_
+- **B.** The site is RBI-approved  _(error: No such approval is implied.)_
+- **C.** The connection is encrypted ✅
 - **D.** The site belongs to the bank  _(error: Fraud sites can also obtain certificates.)_
 
 **Working**
@@ -5613,9 +5014,9 @@ Cookies set by a domain other than the one shown in the address bar, often used 
 
 A user keeps seeing an outdated version of a web page even after the site has been updated. Clearing which browser data is most likely to fix this?
 
-- **A.** Cache ✅
-- **B.** Download list  _(error: This only lists downloaded files.)_
-- **C.** Bookmarks  _(error: Bookmarks store links, not page content.)_
+- **A.** Download list  _(error: This only lists downloaded files.)_
+- **B.** Bookmarks  _(error: Bookmarks store links, not page content.)_
+- **C.** Cache ✅
 - **D.** Saved passwords  _(error: Passwords do not affect page content.)_
 
 **Working**
@@ -5635,8 +5036,8 @@ A user keeps seeing an outdated version of a web page even after the site has be
 How does a session cookie differ from a persistent cookie?
 
 - **A.** It never expires  _(error: That describes no standard cookie type.)_
-- **B.** It is kept on the web server  _(error: Cookies are stored by the browser.)_
-- **C.** It ends when the browser closes ✅
+- **B.** It ends when the browser closes ✅
+- **C.** It is kept on the web server  _(error: Cookies are stored by the browser.)_
 - **D.** It is always third-party  _(error: Session cookies are usually first-party.)_
 
 **Working**
@@ -5655,9 +5056,9 @@ How does a session cookie differ from a persistent cookie?
 
 In the URL 'https://www.examplebank.in/loans/home.html', which part is the path to the specific resource on the server?
 
-- **A.** www.examplebank.in  _(error: This is the domain (host) name.)_
-- **B.** .in  _(error: This is the top-level domain.)_
-- **C.** /loans/home.html ✅
+- **A.** /loans/home.html ✅
+- **B.** www.examplebank.in  _(error: This is the domain (host) name.)_
+- **C.** .in  _(error: This is the top-level domain.)_
 - **D.** https  _(error: This is the protocol (scheme).)_
 
 **Working**
@@ -5678,8 +5079,8 @@ In MS Excel, which cell reference stays fixed in both column and row when the fo
 
 - **A.** A1  _(error: plausible confusion with a related concept)_
 - **B.** $A1  _(error: plausible confusion with a related concept)_
-- **C.** $A$1 ✅
-- **D.** A$1  _(error: plausible confusion with a related concept)_
+- **C.** A$1  _(error: plausible confusion with a related concept)_
+- **D.** $A$1 ✅
 
 **Working**
 
@@ -5697,8 +5098,8 @@ In MS Excel, which cell reference stays fixed in both column and row when the fo
 
 While editing a formula in MS Excel, which key cycles a cell reference through absolute, mixed and relative forms?
 
-- **A.** F5  _(error: plausible confusion with a related concept)_
-- **B.** F4 ✅
+- **A.** F4 ✅
+- **B.** F5  _(error: plausible confusion with a related concept)_
 - **C.** F2  _(error: plausible confusion with a related concept)_
 - **D.** F9  _(error: plausible confusion with a related concept)_
 
@@ -5740,8 +5141,8 @@ Which MS Excel shortcut enters the system date into the active cell as a fixed v
 An MS Excel cell holding a valid date shows #### across its width. What is the most likely cause?
 
 - **A.** The cell is locked  _(error: plausible confusion with a related concept)_
-- **B.** The date is invalid text  _(error: plausible confusion with a related concept)_
-- **C.** The column is too narrow ✅
+- **B.** The column is too narrow ✅
+- **C.** The date is invalid text  _(error: plausible confusion with a related concept)_
 - **D.** The formula divides by zero  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -5761,9 +5162,9 @@ An MS Excel cell holding a valid date shows #### across its width. What is the m
 In an MS Excel worksheet, the intersection of a row and a column is called a
 
 - **A.** tab  _(error: plausible confusion with a related concept)_
-- **B.** cell ✅
-- **C.** range  _(error: plausible confusion with a related concept)_
-- **D.** field  _(error: plausible confusion with a related concept)_
+- **B.** range  _(error: plausible confusion with a related concept)_
+- **C.** field  _(error: plausible confusion with a related concept)_
+- **D.** cell ✅
 
 **Working**
 
@@ -5783,8 +5184,8 @@ Cell C1 holds =A1*$B$1. If C1 is copied to C3, which formula appears in C3?
 
 - **A.** =A1*$B$3  _(error: the relative part changes, the absolute part does not)_
 - **B.** =A3*$B$3  _(error: $B$1 is fully absolute and cannot shift)_
-- **C.** =A3*$B$1 ✅
-- **D.** =A1*$B$1  _(error: A1 is relative and moves down two rows)_
+- **C.** =A1*$B$1  _(error: A1 is relative and moves down two rows)_
+- **D.** =A3*$B$1 ✅
 
 **Working**
 
@@ -5802,9 +5203,9 @@ Cell C1 holds =A1*$B$1. If C1 is copied to C3, which formula appears in C3?
 
 Cell C2 holds =$A1+B$1. If C2 is copied to E5, which formula appears in E5?
 
-- **A.** =$A1+D$4  _(error: the row of $A1 is relative and the row of B$1 is fixed)_
-- **B.** =$C4+D$1  _(error: the column of $A1 is locked by the dollar sign)_
-- **C.** =$A4+D$1 ✅
+- **A.** =$A4+D$1 ✅
+- **B.** =$A1+D$4  _(error: the row of $A1 is relative and the row of B$1 is fixed)_
+- **C.** =$C4+D$1  _(error: the column of $A1 is locked by the dollar sign)_
 - **D.** =$A4+B$1  _(error: the column of B$1 is relative and moves two columns)_
 
 **Working**
@@ -5813,27 +5214,6 @@ Cell C2 holds =$A1+B$1. If C2 is copied to E5, which formula appears in E5?
 
 **Formula:** Basis: Microsoft Office documented behaviour  
 **Trap:** Moving the locked part of a mixed reference.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-272 · L3 · hard · MS Excel cell references, shortcuts and display behaviour ⚠ · officer
-
-With the cursor on the reference A1 in an MS Excel formula, F4 is pressed three times. What does the reference become?
-
-- **A.** A$1  _(error: this is the result after two presses)_
-- **B.** $A$1  _(error: this is the result after one press)_
-- **C.** A1  _(error: this returns only after four presses)_
-- **D.** $A1 ✅
-
-**Working**
-
-1. F4 cycles A1 to $A$1, then A$1, then $A1, and a fourth press returns to A1. Three presses therefore give the column-locked form $A1.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'A$1': this is the result after two presses.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -5849,8 +5229,8 @@ Consider the following statements about MS Excel:
 Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: statement 2 is also correct)_
-- **B.** 1, 2 and 3  _(error: statement 3 is wrong)_
-- **C.** 1 and 2 only ✅
+- **B.** 1 and 2 only ✅
+- **C.** 1, 2 and 3  _(error: statement 3 is wrong)_
 - **D.** 2 and 3 only  _(error: statement 3 is wrong; #### is usually a width issue)_
 
 **Working**
@@ -5865,34 +5245,13 @@ Which of the statements given above is/are correct?
 
 ---
 
-## CKA-274 · L3 · hard · MS Excel cell references, shortcuts and display behaviour ⚠ · officer
-
-In MS Excel 2010 and later (.xlsx format), what is the label of the last column of a worksheet?
-
-- **A.** ZZ  _(error: Excel columns go well beyond two-letter labels)_
-- **B.** IV  _(error: this was the last column in Excel 2003 and earlier)_
-- **C.** XEZ  _(error: this is not the final column label)_
-- **D.** XFD ✅
-
-**Working**
-
-1. Since Excel 2007, a worksheet has 16,384 columns ending at XFD and 1,048,576 rows. The older .xls grid ended at column IV.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'IV': this was the last column in Excel 2003 and earlier.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-275 · L2 · medium · MS Excel cell references, shortcuts and display behaviour ⚠ · officer
 
 Which formula correctly refers to cell A1 on a worksheet named Sheet2 from another sheet?
 
 - **A.** =Sheet2#A1  _(error: the hash sign is not a sheet separator)_
-- **B.** =Sheet2:A1  _(error: a colon denotes a range, not a sheet)_
-- **C.** =Sheet2!A1 ✅
+- **B.** =Sheet2!A1 ✅
+- **C.** =Sheet2:A1  _(error: a colon denotes a range, not a sheet)_
 - **D.** =Sheet2.A1  _(error: the full stop is not Excel's sheet separator)_
 
 **Working**
@@ -5911,10 +5270,10 @@ Which formula correctly refers to cell A1 on a worksheet named Sheet2 from anoth
 
 Which MS Excel shortcut selects the entire column of the active cell?
 
-- **A.** Ctrl+Space ✅
-- **B.** Alt+Space  _(error: this opens the window control menu)_
-- **C.** Shift+Space  _(error: this selects the entire row)_
-- **D.** Ctrl+A  _(error: this selects the data region or the whole sheet)_
+- **A.** Alt+Space  _(error: this opens the window control menu)_
+- **B.** Shift+Space  _(error: this selects the entire row)_
+- **C.** Ctrl+A  _(error: this selects the data region or the whole sheet)_
+- **D.** Ctrl+Space ✅
 
 **Working**
 
@@ -5933,8 +5292,8 @@ Which MS Excel shortcut selects the entire column of the active cell?
 Macros in MS Excel are recorded and written in which language?
 
 - **A.** Java  _(error: plausible confusion with a related concept)_
-- **B.** VBA ✅
-- **C.** SQL  _(error: plausible confusion with a related concept)_
+- **B.** SQL  _(error: plausible confusion with a related concept)_
+- **C.** VBA ✅
 - **D.** Python  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -5975,9 +5334,9 @@ Which file extension is used for a macro-enabled MS Excel workbook?
 Which MS Excel chart type is best suited to show each part's share of a whole?
 
 - **A.** Line chart  _(error: plausible confusion with a related concept)_
-- **B.** Pie chart ✅
-- **C.** Scatter chart  _(error: plausible confusion with a related concept)_
-- **D.** Stock chart  _(error: plausible confusion with a related concept)_
+- **B.** Scatter chart  _(error: plausible confusion with a related concept)_
+- **C.** Stock chart  _(error: plausible confusion with a related concept)_
+- **D.** Pie chart ✅
 
 **Working**
 
@@ -5996,9 +5355,9 @@ Which MS Excel chart type is best suited to show each part's share of a whole?
 Pressing F11 with data selected in MS Excel does what?
 
 - **A.** Saves the workbook as a copy  _(error: plausible confusion with a related concept)_
-- **B.** Opens the Visual Basic Editor  _(error: plausible confusion with a related concept)_
-- **C.** Checks spelling of the sheet  _(error: plausible confusion with a related concept)_
-- **D.** Makes a chart on a new sheet ✅
+- **B.** Makes a chart on a new sheet ✅
+- **C.** Opens the Visual Basic Editor  _(error: plausible confusion with a related concept)_
+- **D.** Checks spelling of the sheet  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -6054,39 +5413,14 @@ Which MS Excel shortcut opens the Visual Basic Editor?
 
 ---
 
-## CKA-283 · L3 · hard · MS Excel charts and macros ⚠ · officer
-
-Consider the following statements about MS Excel:
-1. F11 creates a chart of the selected data on a separate chart sheet.
-2. Alt+F1 creates an embedded chart on the active worksheet.
-3. Alt+F8 opens the Visual Basic Editor.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only ✅
-- **B.** 1 only  _(error: statement 2 is also correct)_
-- **C.** 2 and 3 only  _(error: statement 3 is wrong)_
-- **D.** 1, 2 and 3  _(error: Alt+F8 opens the Macro dialog box)_
-
-**Working**
-
-1. F11 places a chart on its own chart sheet, while Alt+F1 embeds it on the active sheet. Alt+F8 opens the Macro dialog; Alt+F11 opens the editor.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with '1 only': statement 2 is also correct.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-284 · L3 · hard · MS Excel charts and macros ⚠ · officer
 
 A workbook containing a recorded macro is saved in the .xlsx format. What happens to the macro?
 
-- **A.** It moves to .xlsm format  _(error: Excel does not convert the format by itself)_
-- **B.** It runs when the file opens  _(error: macros are not kept in .xlsx)_
-- **C.** It is kept but disabled  _(error: .xlsx cannot store VBA at all)_
-- **D.** It is discarded ✅
+- **A.** It is discarded ✅
+- **B.** It moves to .xlsm format  _(error: Excel does not convert the format by itself)_
+- **C.** It runs when the file opens  _(error: macros are not kept in .xlsx)_
+- **D.** It is kept but disabled  _(error: .xlsx cannot store VBA at all)_
 
 **Working**
 
@@ -6105,8 +5439,8 @@ A workbook containing a recorded macro is saved in the .xlsx format. What happen
 A user wants a recorded macro to act on cells relative to whichever cell is active when it runs. What should be switched on before recording?
 
 - **A.** Macro Security  _(error: this controls which macros may run)_
-- **B.** Use Relative References ✅
-- **C.** Personal Macro Workbook  _(error: this decides where the macro is stored)_
+- **B.** Personal Macro Workbook  _(error: this decides where the macro is stored)_
+- **C.** Use Relative References ✅
 - **D.** Absolute Mode  _(error: no such recorder setting exists)_
 
 **Working**
@@ -6121,34 +5455,13 @@ A user wants a recorded macro to act on cells relative to whichever cell is acti
 
 ---
 
-## CKA-286 · L3 · hard · MS Excel charts and macros ⚠ · officer
-
-Storing a recorded macro in the Personal Macro Workbook means the macro is
-
-- **A.** usable only in the workbook recorded  _(error: that is the This Workbook option)_
-- **B.** run automatically on every file  _(error: storage does not make it auto-run)_
-- **C.** shared with all network users  _(error: the file is stored per user, locally)_
-- **D.** usable in every workbook on that PC ✅
-
-**Working**
-
-1. The Personal Macro Workbook (PERSONAL.XLSB) opens hidden whenever Excel starts, so its macros are available in any workbook. It is kept in the user's local startup folder.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'usable only in the workbook recorded': that is the This Workbook option.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-287 · L3 · hard · MS Excel charts and macros · officer
 
 Which MS Excel chart type plots numerical values on both the horizontal and the vertical axis, making it suitable for showing the relationship between two variables?
 
 - **A.** Area  _(error: it shows magnitude over categories)_
-- **B.** Scatter (XY) ✅
-- **C.** Line  _(error: its horizontal axis is a category axis)_
+- **B.** Line  _(error: its horizontal axis is a category axis)_
+- **C.** Scatter (XY) ✅
 - **D.** Column  _(error: its horizontal axis holds categories)_
 
 **Working**
@@ -6168,8 +5481,8 @@ Which MS Excel chart type plots numerical values on both the horizontal and the 
 Tiny charts that sit inside a single worksheet cell to show a trend in a row of data are called
 
 - **A.** Micro Charts  _(error: this is not the Excel feature name)_
-- **B.** Thumbnails  _(error: this is not an Excel chart feature)_
-- **C.** Sparklines ✅
+- **B.** Sparklines ✅
+- **C.** Thumbnails  _(error: this is not an Excel chart feature)_
 - **D.** Data Bars  _(error: these are conditional formatting bars, not charts)_
 
 **Working**
@@ -6188,10 +5501,10 @@ Tiny charts that sit inside a single worksheet cell to show a trend in a row of 
 
 Every formula typed into an MS Excel cell must begin with which symbol?
 
-- **A.** = ✅
-- **B.** #  _(error: plausible confusion with a related concept)_
-- **C.** $  _(error: plausible confusion with a related concept)_
-- **D.** @  _(error: plausible confusion with a related concept)_
+- **A.** #  _(error: plausible confusion with a related concept)_
+- **B.** $  _(error: plausible confusion with a related concept)_
+- **C.** @  _(error: plausible confusion with a related concept)_
+- **D.** = ✅
 
 **Working**
 
@@ -6230,10 +5543,10 @@ Which MS Excel function counts only the cells in a range that contain numbers?
 
 Which shortcut inserts the AutoSum (SUM) formula in MS Excel?
 
-- **A.** Ctrl+=  _(error: plausible confusion with a related concept)_
-- **B.** Alt+S  _(error: plausible confusion with a related concept)_
-- **C.** Shift+=  _(error: plausible confusion with a related concept)_
-- **D.** Alt+= ✅
+- **A.** Alt+= ✅
+- **B.** Ctrl+=  _(error: plausible confusion with a related concept)_
+- **C.** Alt+S  _(error: plausible confusion with a related concept)_
+- **D.** Shift+=  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -6251,9 +5564,9 @@ Which shortcut inserts the AutoSum (SUM) formula in MS Excel?
 
 What does =ROUND(3.456,2) return in MS Excel?
 
-- **A.** 3.46 ✅
-- **B.** 3.4  _(error: plausible confusion with a related concept)_
-- **C.** 3.5  _(error: plausible confusion with a related concept)_
+- **A.** 3.4  _(error: plausible confusion with a related concept)_
+- **B.** 3.5  _(error: plausible confusion with a related concept)_
+- **C.** 3.46 ✅
 - **D.** 3.45  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6273,8 +5586,8 @@ What does =ROUND(3.456,2) return in MS Excel?
 Cell A1 holds 10 and cell B1 is empty. What does =A1/B1 show in MS Excel?
 
 - **A.** #VALUE!  _(error: plausible confusion with a related concept)_
-- **B.** #DIV/0! ✅
-- **C.** #N/A  _(error: plausible confusion with a related concept)_
+- **B.** #N/A  _(error: plausible confusion with a related concept)_
+- **C.** #DIV/0! ✅
 - **D.** #REF!  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6318,9 +5631,9 @@ Consider the following statements about =VLOOKUP(E2,A2:C50,3,FALSE) in MS Excel:
 3. E2 is searched for in the last column of the table.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: statement 3 is wrong)_
-- **B.** 1 only  _(error: statement 2 is also correct)_
-- **C.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1, 2 and 3  _(error: statement 3 is wrong)_
+- **C.** 1 only  _(error: statement 2 is also correct)_
 - **D.** 2 and 3 only  _(error: VLOOKUP searches the first column)_
 
 **Working**
@@ -6339,10 +5652,10 @@ Which of the statements given above is/are correct?
 
 A2:A6 hold North, South, North, East, North and B2:B6 hold 100, 250, 300, 150, 50. What does =SUMIF(A2:A6,"North",B2:B6) return?
 
-- **A.** 450 ✅
-- **B.** 400  _(error: this omits the last North row)_
-- **C.** 850  _(error: this is the total of all rows)_
-- **D.** 350  _(error: this omits the first North row)_
+- **A.** 400  _(error: this omits the last North row)_
+- **B.** 850  _(error: this is the total of all rows)_
+- **C.** 350  _(error: this omits the first North row)_
+- **D.** 450 ✅
 
 **Working**
 
@@ -6381,10 +5694,10 @@ A1 holds 55 and B1 holds 38. What does =IF(AND(A1>=40,B1>=40),"Pass","Fail") ret
 
 A user types =SUMM(A1:A3) by mistake. Which error does MS Excel display?
 
-- **A.** #NAME? ✅
-- **B.** #REF!  _(error: this arises from an invalid cell reference)_
-- **C.** #N/A  _(error: this arises when a lookup value is not found)_
-- **D.** #VALUE!  _(error: this arises from wrong data types, such as text in arithmetic)_
+- **A.** #REF!  _(error: this arises from an invalid cell reference)_
+- **B.** #N/A  _(error: this arises when a lookup value is not found)_
+- **C.** #VALUE!  _(error: this arises from wrong data types, such as text in arithmetic)_
+- **D.** #NAME? ✅
 
 **Working**
 
@@ -6406,9 +5719,9 @@ Consider the following statements about MS Excel error values:
 3. ="abc"+5 returns #VALUE!.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only ✅
-- **B.** 2 only  _(error: statement 3 is also correct)_
-- **C.** 1 and 2 only  _(error: statement 1 is wrong)_
+- **A.** 2 only  _(error: statement 3 is also correct)_
+- **B.** 1 and 2 only  _(error: statement 1 is wrong)_
+- **C.** 2 and 3 only ✅
 - **D.** 1, 2 and 3  _(error: #N/A means a value is not available)_
 
 **Working**
@@ -6423,35 +5736,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## CKA-300 · L4 · hard · MS Excel formulas and functions ⚠ · officer
-
-What does =ROUND(1234.567,-2) return in MS Excel?
-
-- **A.** 1234.57  _(error: this rounds to two decimal places, not hundreds)_
-- **B.** 1230  _(error: this rounds to the nearest ten)_
-- **C.** 1300  _(error: 34 is below 50, so it rounds down)_
-- **D.** 1200 ✅
-
-**Working**
-
-1. A negative second argument rounds to the left of the decimal point, so -2 rounds to the nearest hundred. 1234.567 is nearer 1200 than 1300.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with '1234.57': this rounds to two decimal places, not hundreds.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-301 · L1 · easy · MS PowerPoint views and slide show controls ⚠ · foundation
 
 Which key starts a PowerPoint slide show from the first slide?
 
 - **A.** F12  _(error: plausible confusion with a related concept)_
 - **B.** Shift+F5  _(error: plausible confusion with a related concept)_
-- **C.** F5 ✅
-- **D.** F7  _(error: plausible confusion with a related concept)_
+- **C.** F7  _(error: plausible confusion with a related concept)_
+- **D.** F5 ✅
 
 **Working**
 
@@ -6470,9 +5762,9 @@ Which key starts a PowerPoint slide show from the first slide?
 Which shortcut starts a PowerPoint slide show from the slide selected in Normal view?
 
 - **A.** F5  _(error: plausible confusion with a related concept)_
-- **B.** Ctrl+P  _(error: plausible confusion with a related concept)_
-- **C.** F7  _(error: plausible confusion with a related concept)_
-- **D.** Shift+F5 ✅
+- **B.** Shift+F5 ✅
+- **C.** Ctrl+P  _(error: plausible confusion with a related concept)_
+- **D.** F7  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -6491,8 +5783,8 @@ Which shortcut starts a PowerPoint slide show from the slide selected in Normal 
 Which key ends a running PowerPoint slide show?
 
 - **A.** Enter  _(error: plausible confusion with a related concept)_
-- **B.** Home  _(error: plausible confusion with a related concept)_
-- **C.** Esc ✅
+- **B.** Esc ✅
+- **C.** Home  _(error: plausible confusion with a related concept)_
 - **D.** Tab  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6513,8 +5805,8 @@ Which PowerPoint view shows all slides as thumbnails so they can be rearranged e
 
 - **A.** Notes Page  _(error: plausible confusion with a related concept)_
 - **B.** Normal  _(error: plausible confusion with a related concept)_
-- **C.** Slide Sorter ✅
-- **D.** Reading View  _(error: plausible confusion with a related concept)_
+- **C.** Reading View  _(error: plausible confusion with a related concept)_
+- **D.** Slide Sorter ✅
 
 **Working**
 
@@ -6534,8 +5826,8 @@ Which PowerPoint view is the default view used for creating and editing slides?
 
 - **A.** Reading View  _(error: plausible confusion with a related concept)_
 - **B.** Notes Page  _(error: plausible confusion with a related concept)_
-- **C.** Slide Sorter  _(error: plausible confusion with a related concept)_
-- **D.** Normal ✅
+- **C.** Normal ✅
+- **D.** Slide Sorter  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -6599,10 +5891,10 @@ During a running slide show, a presenter wants to jump straight to slide 7. What
 
 Which PowerPoint mode lets the speaker see notes, a timer and the next slide on one screen while the audience sees only the slide?
 
-- **A.** Notes Page view  _(error: it is an editing view, not a live presenting mode)_
-- **B.** Slide Master view  _(error: it edits the layouts of all slides)_
-- **C.** Reading View  _(error: it plays the show inside the PowerPoint window)_
-- **D.** Presenter View ✅
+- **A.** Presenter View ✅
+- **B.** Notes Page view  _(error: it is an editing view, not a live presenting mode)_
+- **C.** Slide Master view  _(error: it edits the layouts of all slides)_
+- **D.** Reading View  _(error: it plays the show inside the PowerPoint window)_
 
 **Working**
 
@@ -6620,10 +5912,10 @@ Which PowerPoint mode lets the speaker see notes, a timer and the next slide on 
 
 To change the title font on every slide of a presentation in one step, which should be edited?
 
-- **A.** Normal view  _(error: edits there affect one slide at a time)_
-- **B.** Slide Sorter  _(error: it only reorders slides)_
-- **C.** Handout Master  _(error: it controls printed handouts only)_
-- **D.** Slide Master ✅
+- **A.** Slide Master ✅
+- **B.** Normal view  _(error: edits there affect one slide at a time)_
+- **C.** Slide Sorter  _(error: it only reorders slides)_
+- **D.** Handout Master  _(error: it controls printed handouts only)_
 
 **Working**
 
@@ -6637,60 +5929,14 @@ To change the title font on every slide of a presentation in one step, which sho
 
 ---
 
-## CKA-310 · L3 · hard · MS PowerPoint views and slide show controls ⚠ · officer
-
-Consider the following statements about PowerPoint views:
-1. Slide Sorter view is used to edit the text inside slide placeholders.
-2. Reading View plays the presentation inside the PowerPoint window rather than full screen.
-3. Notes Page view shows a slide with its speaker notes below it.
-Which of the statements given above is/are correct?
-
-- **A.** 1, 2 and 3  _(error: Slide Sorter does not allow text editing)_
-- **B.** 3 only  _(error: statement 2 is also correct)_
-- **C.** 2 and 3 only ✅
-- **D.** 1 and 2 only  _(error: statement 1 is wrong)_
-
-**Working**
-
-1. Reading View runs the show in a window with the status bar visible, and Notes Page view shows the slide above its notes. Slide Sorter only arranges slides; text is edited in Normal view.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with '1 and 2 only': statement 1 is wrong.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-311 · L2 · medium · MS PowerPoint views and slide show controls ⚠ · officer
-
-Which PowerPoint feature records how long the presenter spends on each slide so the show can later advance on its own?
-
-- **A.** Hide Slide  _(error: this skips a slide during the show)_
-- **B.** Rehearse Timings ✅
-- **C.** Set Up Slide Show  _(error: this sets show options but records nothing)_
-- **D.** Custom Slide Show  _(error: this picks a subset of slides to show)_
-
-**Working**
-
-1. Rehearse Timings runs the show with a timer and saves the time spent on each slide. Those timings can then drive automatic slide advance.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'Custom Slide Show': this picks a subset of slides to show.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-312 · L2 · medium · MS PowerPoint views and slide show controls ⚠ · officer
 
 A slide marked with Hide Slide in PowerPoint is
 
 - **A.** shown only in Presenter View  _(error: it is skipped for the audience too)_
 - **B.** deleted when the file is saved  _(error: hiding does not delete the slide)_
-- **C.** skipped in the show, kept in file ✅
-- **D.** removed from Slide Sorter view  _(error: it still appears there, marked as hidden)_
+- **C.** removed from Slide Sorter view  _(error: it still appears there, marked as hidden)_
+- **D.** skipped in the show, kept in file ✅
 
 **Working**
 
@@ -6709,9 +5955,9 @@ A slide marked with Hide Slide in PowerPoint is
 Which MS Word shortcut centre-aligns the selected paragraph?
 
 - **A.** Ctrl+L  _(error: plausible confusion with a related concept)_
-- **B.** Ctrl+E ✅
-- **C.** Ctrl+J  _(error: plausible confusion with a related concept)_
-- **D.** Ctrl+R  _(error: plausible confusion with a related concept)_
+- **B.** Ctrl+J  _(error: plausible confusion with a related concept)_
+- **C.** Ctrl+R  _(error: plausible confusion with a related concept)_
+- **D.** Ctrl+E ✅
 
 **Working**
 
@@ -6751,8 +5997,8 @@ Which MS Word shortcut justifies the selected paragraph?
 Which MS Word shortcut inserts a manual page break?
 
 - **A.** Shift+Enter  _(error: plausible confusion with a related concept)_
-- **B.** Ctrl+Enter ✅
-- **C.** Tab+Enter  _(error: plausible confusion with a related concept)_
+- **B.** Tab+Enter  _(error: plausible confusion with a related concept)_
+- **C.** Ctrl+Enter ✅
 - **D.** Alt+Enter  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6771,10 +6017,10 @@ Which MS Word shortcut inserts a manual page break?
 
 In MS Word, the page orientation in which the page is wider than it is tall is called
 
-- **A.** Portrait  _(error: plausible confusion with a related concept)_
-- **B.** Panorama  _(error: plausible confusion with a related concept)_
-- **C.** Horizontal  _(error: plausible confusion with a related concept)_
-- **D.** Landscape ✅
+- **A.** Landscape ✅
+- **B.** Portrait  _(error: plausible confusion with a related concept)_
+- **C.** Panorama  _(error: plausible confusion with a related concept)_
+- **D.** Horizontal  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -6792,9 +6038,9 @@ In MS Word, the page orientation in which the page is wider than it is tall is c
 
 In MS Word, text that repeats at the top of every page, such as a document title, is placed in the
 
-- **A.** header ✅
-- **B.** footer  _(error: plausible confusion with a related concept)_
-- **C.** footnote  _(error: plausible confusion with a related concept)_
+- **A.** footer  _(error: plausible confusion with a related concept)_
+- **B.** footnote  _(error: plausible confusion with a related concept)_
+- **C.** header ✅
 - **D.** margin  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6813,9 +6059,9 @@ In MS Word, text that repeats at the top of every page, such as a document title
 
 In an MS Word document with portrait pages, only page 5 must be landscape. What must be inserted around page 5?
 
-- **A.** Section breaks ✅
-- **B.** Line breaks  _(error: these only end a line)_
-- **C.** Page breaks  _(error: page breaks cannot carry separate page setup)_
+- **A.** Line breaks  _(error: these only end a line)_
+- **B.** Page breaks  _(error: page breaks cannot carry separate page setup)_
+- **C.** Section breaks ✅
 - **D.** Column breaks  _(error: these move text to the next column)_
 
 **Working**
@@ -6830,39 +6076,14 @@ In an MS Word document with portrait pages, only page 5 must be landscape. What 
 
 ---
 
-## CKA-319 · L3 · hard · MS Word page setup and formatting ⚠ · officer
-
-Consider the following statements about MS Word:
-1. Ctrl+Enter inserts a page break.
-2. Shift+Enter starts a new paragraph.
-3. Ctrl+Shift+Enter inserts a column break.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only  _(error: Shift+Enter inserts a line break)_
-- **B.** 1 only  _(error: statement 3 is also correct)_
-- **C.** 1 and 3 only ✅
-- **D.** 1, 2 and 3  _(error: statement 2 is wrong)_
-
-**Working**
-
-1. Ctrl+Enter gives a page break and Ctrl+Shift+Enter a column break. Shift+Enter gives a line break that stays within the same paragraph.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with '1 and 2 only': Shift+Enter inserts a line break.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-320 · L3 · hard · MS Word page setup and formatting ⚠ · officer
 
 In MS Word's Page Setup, the gutter is
 
 - **A.** the gap between text columns  _(error: this is column spacing)_
 - **B.** the area reserved for footnotes  _(error: footnotes have no gutter setting)_
-- **C.** the distance of the header from the edge  _(error: this is the header distance setting)_
-- **D.** extra margin kept for binding ✅
+- **C.** extra margin kept for binding ✅
+- **D.** the distance of the header from the edge  _(error: this is the header distance setting)_
 
 **Working**
 
@@ -6876,33 +6097,12 @@ In MS Word's Page Setup, the gutter is
 
 ---
 
-## CKA-321 · L3 · hard · MS Word page setup and formatting ⚠ · officer
-
-Pressing Ctrl+2 with a paragraph selected in MS Word does what?
-
-- **A.** Splits text into two columns  _(error: columns are set from the Columns command)_
-- **B.** Indents the text by 2 cm  _(error: indent is not set by Ctrl+2)_
-- **C.** Applies the Heading 2 style  _(error: that is Ctrl+Alt+2)_
-- **D.** Sets double line spacing ✅
-
-**Working**
-
-1. Ctrl+1, Ctrl+2 and Ctrl+5 set single, double and 1.5 line spacing. Heading 2 is applied with Ctrl+Alt+2.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'Applies the Heading 2 style': that is Ctrl+Alt+2.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-322 · L2 · medium · MS Word page setup and formatting ⚠ · officer
 
 What is the effect of double-clicking the Format Painter button in MS Word instead of single-clicking it?
 
-- **A.** It stays on for several pastes ✅
-- **B.** It copies only the font colour  _(error: it copies all formatting)_
+- **A.** It copies only the font colour  _(error: it copies all formatting)_
+- **B.** It stays on for several pastes ✅
 - **C.** It clears all formatting  _(error: that is Clear All Formatting)_
 - **D.** It opens the Styles pane  _(error: that is a separate command)_
 
@@ -6943,9 +6143,9 @@ A paragraph whose first line starts at the left margin while every following lin
 
 Which MS Word Page Setup option makes the inside and outside margins of facing pages match for double-sided printing?
 
-- **A.** Mirror margins ✅
-- **B.** Different first page  _(error: this is a header and footer option)_
-- **C.** Landscape orientation  _(error: this changes page direction only)_
+- **A.** Different first page  _(error: this is a header and footer option)_
+- **B.** Landscape orientation  _(error: this changes page direction only)_
+- **C.** Mirror margins ✅
 - **D.** Vertical alignment  _(error: this positions text between top and bottom)_
 
 **Working**
@@ -6964,9 +6164,9 @@ Which MS Word Page Setup option makes the inside and outside margins of facing p
 
 What does Ctrl+I do to selected text in MS Word?
 
-- **A.** Indents it  _(error: plausible confusion with a related concept)_
-- **B.** Inserts a table  _(error: plausible confusion with a related concept)_
-- **C.** Makes it italic ✅
+- **A.** Makes it italic ✅
+- **B.** Indents it  _(error: plausible confusion with a related concept)_
+- **C.** Inserts a table  _(error: plausible confusion with a related concept)_
 - **D.** Inserts a hyperlink  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -6985,10 +6185,10 @@ What does Ctrl+I do to selected text in MS Word?
 
 Which MS Word shortcut reverses the last action?
 
-- **A.** Ctrl+R  _(error: plausible confusion with a related concept)_
-- **B.** Ctrl+Y  _(error: plausible confusion with a related concept)_
-- **C.** Ctrl+X  _(error: plausible confusion with a related concept)_
-- **D.** Ctrl+Z ✅
+- **A.** Ctrl+Z ✅
+- **B.** Ctrl+R  _(error: plausible confusion with a related concept)_
+- **C.** Ctrl+Y  _(error: plausible confusion with a related concept)_
+- **D.** Ctrl+X  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7008,8 +6208,8 @@ Which key starts the spelling and grammar check in MS Word?
 
 - **A.** F1  _(error: plausible confusion with a related concept)_
 - **B.** F12  _(error: plausible confusion with a related concept)_
-- **C.** F7 ✅
-- **D.** F5  _(error: plausible confusion with a related concept)_
+- **C.** F5  _(error: plausible confusion with a related concept)_
+- **D.** F7 ✅
 
 **Working**
 
@@ -7028,9 +6228,9 @@ Which key starts the spelling and grammar check in MS Word?
 The Font and Paragraph groups are found on which MS Word ribbon tab?
 
 - **A.** View  _(error: plausible confusion with a related concept)_
-- **B.** Review  _(error: plausible confusion with a related concept)_
-- **C.** Insert  _(error: plausible confusion with a related concept)_
-- **D.** Home ✅
+- **B.** Home ✅
+- **C.** Review  _(error: plausible confusion with a related concept)_
+- **D.** Insert  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7048,9 +6248,9 @@ The Font and Paragraph groups are found on which MS Word ribbon tab?
 
 Header, Footer and Page Number commands are found on which MS Word ribbon tab?
 
-- **A.** View  _(error: plausible confusion with a related concept)_
-- **B.** Home  _(error: plausible confusion with a related concept)_
-- **C.** Insert ✅
+- **A.** Insert ✅
+- **B.** View  _(error: plausible confusion with a related concept)_
+- **C.** Home  _(error: plausible confusion with a related concept)_
 - **D.** Review  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7069,8 +6269,8 @@ Header, Footer and Page Number commands are found on which MS Word ribbon tab?
 
 Track Changes and New Comment are found on which MS Word ribbon tab?
 
-- **A.** View  _(error: this holds document views and zoom)_
-- **B.** Review ✅
+- **A.** Review ✅
+- **B.** View  _(error: this holds document views and zoom)_
 - **C.** References  _(error: this holds citations and contents tables)_
 - **D.** Mailings  _(error: this holds mail merge tools)_
 
@@ -7090,9 +6290,9 @@ Track Changes and New Comment are found on which MS Word ribbon tab?
 
 Insert Footnote and Table of Contents are found on which MS Word ribbon tab?
 
-- **A.** Insert  _(error: it holds tables, pictures and headers)_
-- **B.** Review  _(error: it holds comments and tracking)_
-- **C.** References ✅
+- **A.** References ✅
+- **B.** Insert  _(error: it holds tables, pictures and headers)_
+- **C.** Review  _(error: it holds comments and tracking)_
 - **D.** Mailings  _(error: it holds mail merge)_
 
 **Working**
@@ -7101,52 +6301,6 @@ Insert Footnote and Table of Contents are found on which MS Word ribbon tab?
 
 **Formula:** Basis: Microsoft Office documented behaviour  
 **Trap:** A table of contents is not the same as a table on Insert.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-332 · L3 · hard · MS Word ribbon, tabs and shortcuts ⚠ · officer
-
-Consider the following statements about MS Word:
-1. Mail Merge commands are on the Mailings tab.
-2. Ctrl+Y repeats the last action when there is nothing to redo.
-3. F12 opens Print Preview.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only  _(error: statement 3 is wrong)_
-- **B.** 1 and 2 only ✅
-- **C.** 1, 2 and 3  _(error: F12 opens the Save As dialog)_
-- **D.** 1 only  _(error: statement 2 is also correct)_
-
-**Working**
-
-1. Mail Merge sits on the Mailings tab, and Ctrl+Y both redoes and repeats the last action. F12 opens Save As, while Ctrl+P opens print options.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with '1 only': statement 2 is also correct.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-333 · L3 · hard · MS Word ribbon, tabs and shortcuts ⚠ · officer
-
-What does Ctrl+] do to selected text in MS Word?
-
-- **A.** Increases font size by 1 point ✅
-- **B.** Increases the paragraph indent  _(error: that is Ctrl+M)_
-- **C.** Inserts a pair of brackets  _(error: it is a formatting shortcut)_
-- **D.** Decreases font size by 1 point  _(error: that is Ctrl+[)_
-
-**Working**
-
-1. Ctrl+] enlarges the font by one point and Ctrl+[ reduces it by one point. Ctrl+Shift+> grows it to the next size in the list.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'Decreases font size by 1 point': that is Ctrl+[.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -7174,33 +6328,12 @@ The small toolbar above or below the ribbon that holds Save, Undo and Redo and c
 
 ---
 
-## CKA-335 · L3 · hard · MS Word ribbon, tabs and shortcuts ⚠ · officer
-
-Which MS Word shortcut collapses or expands the ribbon?
-
-- **A.** Alt+F1  _(error: this moves to the next field)_
-- **B.** F10  _(error: this shows key tips for the ribbon)_
-- **C.** Shift+F1  _(error: this shows formatting details)_
-- **D.** Ctrl+F1 ✅
-
-**Working**
-
-1. Ctrl+F1 hides the ribbon commands so only the tab names show, and pressing it again restores them. F10 or Alt displays key tips.
-
-**Formula:** Basis: Microsoft Office documented behaviour  
-**Trap:** Do not confuse the answer with 'Alt+F1': this moves to the next field.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-336 · L3 · hard · MS Word ribbon, tabs and shortcuts ⚠ · officer
 
 Pressing Shift+F3 on selected text in MS Word does what?
 
-- **A.** Opens the Font dialog box  _(error: that is Ctrl+D)_
-- **B.** Cycles its letter case ✅
+- **A.** Cycles its letter case ✅
+- **B.** Opens the Font dialog box  _(error: that is Ctrl+D)_
 - **C.** Saves it as AutoText  _(error: that is Alt+F3)_
 - **D.** Checks its spelling  _(error: that is F7)_
 
@@ -7242,9 +6375,9 @@ In computer terminology, what does POST stand for?
 Starting a computer by switching it on from a completely powered-off state is called a:
 
 - **A.** Soft reset  _(error: plausible confusion with a related concept)_
-- **B.** Warm boot  _(error: plausible confusion with a related concept)_
-- **C.** Hibernation  _(error: plausible confusion with a related concept)_
-- **D.** Cold boot ✅
+- **B.** Cold boot ✅
+- **C.** Warm boot  _(error: plausible confusion with a related concept)_
+- **D.** Hibernation  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7262,8 +6395,8 @@ Starting a computer by switching it on from a completely powered-off state is ca
 
 The BIOS of a personal computer is stored in:
 
-- **A.** The main RAM modules  _(error: plausible confusion with a related concept)_
-- **B.** A motherboard firmware chip ✅
+- **A.** A motherboard firmware chip ✅
+- **B.** The main RAM modules  _(error: plausible confusion with a related concept)_
 - **C.** The CPU cache memory  _(error: plausible confusion with a related concept)_
 - **D.** The hard disk boot sector  _(error: plausible confusion with a related concept)_
 
@@ -7283,9 +6416,9 @@ The BIOS of a personal computer is stored in:
 
 The small program that loads the operating system into main memory when a computer starts is the:
 
-- **A.** Bootstrap loader ✅
-- **B.** Disk defragmenter  _(error: plausible confusion with a related concept)_
-- **C.** Compiler  _(error: plausible confusion with a related concept)_
+- **A.** Disk defragmenter  _(error: plausible confusion with a related concept)_
+- **B.** Compiler  _(error: plausible confusion with a related concept)_
+- **C.** Bootstrap loader ✅
 - **D.** Device driver  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7304,9 +6437,9 @@ The small program that loads the operating system into main memory when a comput
 
 Settings such as the system date, time and boot order kept by the BIOS are preserved when the PC is unplugged because of the:
 
-- **A.** CMOS battery ✅
-- **B.** Virtual memory  _(error: plausible confusion with a related concept)_
-- **C.** Hard disk cache  _(error: plausible confusion with a related concept)_
+- **A.** Virtual memory  _(error: plausible confusion with a related concept)_
+- **B.** Hard disk cache  _(error: plausible confusion with a related concept)_
+- **C.** CMOS battery ✅
 - **D.** Power supply fan  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7321,60 +6454,14 @@ Settings such as the system date, time and boot order kept by the BIOS are prese
 
 ---
 
-## CKA-342 · L2 · medium · Booting, BIOS and system startup · foundation
-
-In MS-DOS based computers, pressing Ctrl+Alt+Del was a common way to perform a:
-
-- **A.** Warm boot ✅
-- **B.** System backup  _(error: plausible confusion with a related concept)_
-- **C.** Cold boot  _(error: plausible confusion with a related concept)_
-- **D.** Disk format  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. In MS-DOS, Ctrl+Alt+Del restarted the computer without switching off power, which is a warm boot.
-
-**Formula:** Basis: concept  
-**Trap:** A cold boot needs the power to be switched off and on again.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-343 · L3 · hard · Booting, BIOS and system startup · officer
-
-Consider the following statements about disk partitioning schemes:
-1. A basic MBR disk supports a maximum of four primary partitions.
-2. GPT is the partitioning scheme normally used with UEFI firmware.
-3. MBR can address a disk of any size without limit.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only ✅
-
-**Working**
-
-1. MBR allows only four primary partitions and, with 512-byte sectors, cannot address beyond about 2 TB, so statement 3 is false. GPT is the partition table designed alongside UEFI.
-
-**Formula:** Basis: concept  
-**Trap:** The 2 TB ceiling is a limitation of MBR, not of GPT.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-344 · L2 · medium · Booting, BIOS and system startup · officer
 
 Which sequence correctly describes the normal start-up of a personal computer?
 
 - **A.** POST, power on, OS kernel, boot loader  _(error: Nothing can run before power is applied.)_
-- **B.** Power on, boot loader, POST, OS kernel  _(error: POST runs before the boot loader is located.)_
-- **C.** Power on, OS kernel, POST, boot loader  _(error: The kernel is loaded last, not before POST.)_
-- **D.** Power on, POST, boot loader, OS kernel ✅
+- **B.** Power on, POST, boot loader, OS kernel ✅
+- **C.** Power on, boot loader, POST, OS kernel  _(error: POST runs before the boot loader is located.)_
+- **D.** Power on, OS kernel, POST, boot loader  _(error: The kernel is loaded last, not before POST.)_
 
 **Working**
 
@@ -7392,8 +6479,8 @@ Which sequence correctly describes the normal start-up of a personal computer?
 
 On a disk using the MBR scheme, the Master Boot Record is located in the:
 
-- **A.** First sector of the disk ✅
-- **B.** Last sector of the disk  _(error: GPT keeps a backup header at the end, MBR does not.)_
+- **A.** Last sector of the disk  _(error: GPT keeps a backup header at the end, MBR does not.)_
+- **B.** First sector of the disk ✅
 - **C.** Root folder of drive C:  _(error: The MBR sits outside any file system.)_
 - **D.** CMOS memory chip  _(error: CMOS holds firmware settings, not the boot record.)_
 
@@ -7436,8 +6523,8 @@ Secure Boot, a feature associated with UEFI firmware, is mainly intended to:
 
 - **A.** Back up CMOS settings online  _(error: Secure Boot has no backup function.)_
 - **B.** Shorten POST by skipping tests  _(error: That describes fast-boot options, not Secure Boot.)_
-- **C.** Block unsigned start-up code ✅
-- **D.** Encrypt all files on the disk  _(error: That is disk encryption, a separate feature.)_
+- **C.** Encrypt all files on the disk  _(error: That is disk encryption, a separate feature.)_
+- **D.** Block unsigned start-up code ✅
 
 **Working**
 
@@ -7460,8 +6547,8 @@ Consider the following statements:
 Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
+- **B.** 1 and 2 only ✅
+- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7481,8 +6568,8 @@ Which of the statements given above is/are correct?
 What is the largest size of a single file that can be stored on a FAT32 volume?
 
 - **A.** 2 GB  _(error: plausible confusion with a related concept)_
-- **B.** 4 GB ✅
-- **C.** 2 TB  _(error: plausible confusion with a related concept)_
+- **B.** 2 TB  _(error: plausible confusion with a related concept)_
+- **C.** 4 GB ✅
 - **D.** 16 GB  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7501,8 +6588,8 @@ What is the largest size of a single file that can be stored on a FAT32 volume?
 
 In Windows, which key combination deletes a selected file without sending it to the Recycle Bin?
 
-- **A.** Ctrl+D  _(error: plausible confusion with a related concept)_
-- **B.** Shift+Delete ✅
+- **A.** Shift+Delete ✅
+- **B.** Ctrl+D  _(error: plausible confusion with a related concept)_
 - **C.** Ctrl+Delete  _(error: plausible confusion with a related concept)_
 - **D.** Alt+Delete  _(error: plausible confusion with a related concept)_
 
@@ -7543,10 +6630,10 @@ A file named setup.exe is most likely a:
 
 In the path C:\, the backslash after the drive letter represents the drive's:
 
-- **A.** Recycle Bin  _(error: plausible confusion with a related concept)_
-- **B.** System registry  _(error: plausible confusion with a related concept)_
-- **C.** Temporary folder  _(error: plausible confusion with a related concept)_
-- **D.** Root directory ✅
+- **A.** Root directory ✅
+- **B.** Recycle Bin  _(error: plausible confusion with a related concept)_
+- **C.** System registry  _(error: plausible confusion with a related concept)_
+- **D.** Temporary folder  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7565,8 +6652,8 @@ In the path C:\, the backslash after the drive letter represents the drive's:
 Selecting a file, pressing Ctrl+X and then pressing Ctrl+V inside another folder will:
 
 - **A.** Rename the file  _(error: plausible confusion with a related concept)_
-- **B.** Move the file ✅
-- **C.** Copy the file  _(error: plausible confusion with a related concept)_
+- **B.** Copy the file  _(error: plausible confusion with a related concept)_
+- **C.** Move the file ✅
 - **D.** Delete the file  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7586,8 +6673,8 @@ Selecting a file, pressing Ctrl+X and then pressing Ctrl+V inside another folder
 A file marked with the read-only attribute:
 
 - **A.** Is erased on restart  _(error: plausible confusion with a related concept)_
-- **B.** Cannot be opened at all  _(error: plausible confusion with a related concept)_
-- **C.** Can be read but not edited ✅
+- **B.** Can be read but not edited ✅
+- **C.** Cannot be opened at all  _(error: plausible confusion with a related concept)_
 - **D.** Is hidden from the user  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7602,52 +6689,6 @@ A file marked with the read-only attribute:
 
 ---
 
-## CKA-355 · L3 · hard · File and folder management · officer
-
-Consider the following statements about the Windows Recycle Bin:
-1. Files deleted from a USB flash drive are normally placed in the Recycle Bin.
-2. Shift+Delete removes a file without placing it in the Recycle Bin.
-3. Restoring an item from the Recycle Bin returns it to its original folder.
-Which of the statements given above is/are correct?
-
-- **A.** 2 and 3 only ✅
-- **B.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 only  _(error: plausible confusion with a related concept)_
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The Recycle Bin normally covers fixed internal drives, so items deleted from a USB flash drive are usually removed permanently. Shift+Delete bypasses the bin, and Restore puts an item back in the folder it came from.
-
-**Formula:** Basis: concept  
-**Trap:** Removable flash drives generally do not send deleted items to the Recycle Bin.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-356 · L4 · hard · File and folder management · officer
-
-In Windows File Explorer, dragging a file with the left mouse button and dropping it into a folder on a different drive, by default:
-
-- **A.** Moves the file  _(error: Moving is the default only within the same drive.)_
-- **B.** Creates a shortcut  _(error: Shortcuts need Alt or a right-drag choice.)_
-- **C.** Deletes the file  _(error: Dragging never deletes by default.)_
-- **D.** Copies the file ✅
-
-**Working**
-
-1. Explorer copies an item dragged to a different drive but moves it when dragged within the same drive; holding Shift forces a move and Ctrl forces a copy.
-
-**Formula:** Basis: concept  
-**Trap:** The default depends on whether source and target are on the same drive.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-357 · L3 · hard · File and folder management · officer
 
 Consider the following statements:
@@ -7656,10 +6697,10 @@ Consider the following statements:
 3. NTFS keeps a journal of changes that helps recovery after a crash.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only ✅
-- **B.** 1 only  _(error: plausible confusion with a related concept)_
-- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **A.** 1 only  _(error: plausible confusion with a related concept)_
+- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only ✅
 
 **Working**
 
@@ -7698,8 +6739,8 @@ Which of the following is an absolute path?
 
 Which statement about a file with the hidden attribute is correct?
 
-- **A.** It still occupies disk space ✅
-- **B.** It is moved to the Recycle Bin  _(error: Hiding does not delete or move a file.)_
+- **A.** It is moved to the Recycle Bin  _(error: Hiding does not delete or move a file.)_
+- **B.** It still occupies disk space ✅
 - **C.** It cannot be opened by any program  _(error: Hidden files open normally if the path is known.)_
 - **D.** It is stored in encrypted form  _(error: Hiding is not encryption; anyone can reveal it.)_
 
@@ -7720,8 +6761,8 @@ Which statement about a file with the hidden attribute is correct?
 Which of the following characters cannot be used in a Windows file name?
 
 - **A.** _  _(error: plausible confusion with a related concept)_
-- **B.** ? ✅
-- **C.** -  _(error: plausible confusion with a related concept)_
+- **B.** -  _(error: plausible confusion with a related concept)_
+- **C.** ? ✅
 - **D.** &  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -7763,8 +6804,8 @@ A device driver is a program that:
 
 - **A.** Loads web pages from a server  _(error: plausible confusion with a related concept)_
 - **B.** Converts source code to machine code  _(error: plausible confusion with a related concept)_
-- **C.** Lets the OS control a hardware device ✅
-- **D.** Removes viruses from the disk  _(error: plausible confusion with a related concept)_
+- **C.** Removes viruses from the disk  _(error: plausible confusion with a related concept)_
+- **D.** Lets the OS control a hardware device ✅
 
 **Working**
 
@@ -7784,8 +6825,8 @@ The Disk Defragmenter utility improves performance by:
 
 - **A.** Deleting duplicate photographs  _(error: plausible confusion with a related concept)_
 - **B.** Scanning files for viruses  _(error: plausible confusion with a related concept)_
-- **C.** Compressing every disk file  _(error: plausible confusion with a related concept)_
-- **D.** Storing file parts contiguously ✅
+- **C.** Storing file parts contiguously ✅
+- **D.** Compressing every disk file  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7805,8 +6846,8 @@ The part of an operating system that accepts user commands and passes them to th
 
 - **A.** Compiler  _(error: plausible confusion with a related concept)_
 - **B.** Cache  _(error: plausible confusion with a related concept)_
-- **C.** Shell ✅
-- **D.** BIOS  _(error: plausible confusion with a related concept)_
+- **C.** BIOS  _(error: plausible confusion with a related concept)_
+- **D.** Shell ✅
 
 **Working**
 
@@ -7846,9 +6887,9 @@ An operating system that must respond to inputs within strict time limits, such 
 The Windows Disk Cleanup utility is mainly used to:
 
 - **A.** Divide a disk into partitions  _(error: plausible confusion with a related concept)_
-- **B.** Install new device drivers  _(error: plausible confusion with a related concept)_
-- **C.** Repair the motherboard BIOS  _(error: plausible confusion with a related concept)_
-- **D.** Free space by removing junk files ✅
+- **B.** Free space by removing junk files ✅
+- **C.** Install new device drivers  _(error: plausible confusion with a related concept)_
+- **D.** Repair the motherboard BIOS  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -7872,8 +6913,8 @@ Which of the statements given above is/are correct?
 
 - **A.** 1 and 2 only  _(error: plausible confusion with a related concept)_
 - **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3 ✅
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 only  _(error: plausible confusion with a related concept)_
+- **D.** 1, 2 and 3 ✅
 
 **Working**
 
@@ -7893,8 +6934,8 @@ Deciding which ready process gets the CPU next is part of which operating-system
 
 - **A.** Security management  _(error: Security handles access control, not CPU allocation.)_
 - **B.** Device management  _(error: Device management handles I/O devices and drivers.)_
-- **C.** File management  _(error: File management deals with storing and naming files.)_
-- **D.** Process management ✅
+- **C.** Process management ✅
+- **D.** File management  _(error: File management deals with storing and naming files.)_
 
 **Working**
 
@@ -7908,59 +6949,13 @@ Deciding which ready process gets the CPU next is part of which operating-system
 
 ---
 
-## CKA-369 · L3 · hard · Operating systems, utilities and system software · officer
-
-Consider the following statements:
-1. Antivirus software is generally classed as utility software.
-2. Device drivers are a form of system software.
-3. A web browser is a form of system software.
-Which of the statements given above is/are correct?
-
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 1 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
-- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Utilities such as antivirus and disk tools help maintain the system, and drivers are system software that link the OS to hardware. A browser serves a user task, so it is application software.
-
-**Formula:** Basis: concept  
-**Trap:** Being widely installed does not make a program system software.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-370 · L3 · hard · Operating systems, utilities and system software · officer
-
-An operating system that manages a group of independent networked computers so that they appear to users as a single system is a:
-
-- **A.** Batch OS  _(error: Batch systems run grouped jobs without interaction.)_
-- **B.** Embedded OS  _(error: Embedded systems run inside a dedicated device.)_
-- **C.** Real-time OS  _(error: Real-time systems are defined by response deadlines.)_
-- **D.** Distributed OS ✅
-
-**Working**
-
-1. A distributed operating system spreads processing and resources across several machines while presenting them as one coherent system.
-
-**Formula:** Basis: concept  
-**Trap:** A network OS lets machines share resources but each remains visibly separate; a distributed OS hides that.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-371 · L3 · hard · Operating systems, utilities and system software · officer
 
 Virtual memory allows a computer to run programs larger than physical RAM by using:
 
-- **A.** Disk space as extra memory ✅
-- **B.** The BIOS ROM chip  _(error: ROM holds firmware and cannot be written freely.)_
-- **C.** The set of CPU registers  _(error: Registers are tiny and hold only operands.)_
+- **A.** The BIOS ROM chip  _(error: ROM holds firmware and cannot be written freely.)_
+- **B.** The set of CPU registers  _(error: Registers are tiny and hold only operands.)_
+- **C.** Disk space as extra memory ✅
 - **D.** The CPU cache memory  _(error: Cache is smaller and faster than RAM, not an extension of it.)_
 
 **Working**
@@ -7975,35 +6970,14 @@ Virtual memory allows a computer to run programs larger than physical RAM by usi
 
 ---
 
-## CKA-372 · L2 · medium · Operating systems, utilities and system software · officer
-
-SPOOL, the technique of holding print jobs on disk in a queue so the CPU can continue other work, stands for:
-
-- **A.** Shared Processing Of Output Lines Online  _(error: Not the expansion of the acronym.)_
-- **B.** Simultaneous Peripheral Operations On-Line ✅
-- **C.** Sequential Peripheral Output On-Line  _(error: Spooling is not limited to printers.)_
-- **D.** Simultaneous Program Operations On-Loop  _(error: Not the expansion of the acronym.)_
-
-**Working**
-
-1. Spooling buffers data for slow peripherals, typically printers, on disk so the CPU and the device can work at their own pace.
-
-**Formula:** Basis: concept  
-**Trap:** Spooling uses disk as a buffer, not RAM alone.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-373 · L1 · easy · Windows shortcuts and desktop navigation · foundation
 
 In Windows, which shortcut minimises all open windows to show the desktop?
 
 - **A.** Win+R  _(error: plausible confusion with a related concept)_
 - **B.** Win+E  _(error: plausible confusion with a related concept)_
-- **C.** Win+L  _(error: plausible confusion with a related concept)_
-- **D.** Win+D ✅
+- **C.** Win+D ✅
+- **D.** Win+L  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -8023,8 +6997,8 @@ Which shortcut opens File Explorer in Windows?
 
 - **A.** Win+D  _(error: plausible confusion with a related concept)_
 - **B.** Win+F1  _(error: plausible confusion with a related concept)_
-- **C.** Win+E ✅
-- **D.** Ctrl+E  _(error: plausible confusion with a related concept)_
+- **C.** Ctrl+E  _(error: plausible confusion with a related concept)_
+- **D.** Win+E ✅
 
 **Working**
 
@@ -8044,8 +7018,8 @@ A user leaving the desk wants to lock the Windows computer quickly. Which shortc
 
 - **A.** Win+D  _(error: plausible confusion with a related concept)_
 - **B.** Ctrl+L  _(error: plausible confusion with a related concept)_
-- **C.** Win+L ✅
-- **D.** Alt+F4  _(error: plausible confusion with a related concept)_
+- **C.** Alt+F4  _(error: plausible confusion with a related concept)_
+- **D.** Win+L ✅
 
 **Working**
 
@@ -8063,9 +7037,9 @@ A user leaving the desk wants to lock the Windows computer quickly. Which shortc
 
 In Windows File Explorer, which key renames a selected file?
 
-- **A.** F1  _(error: plausible confusion with a related concept)_
-- **B.** F5  _(error: plausible confusion with a related concept)_
-- **C.** F2 ✅
+- **A.** F2 ✅
+- **B.** F1  _(error: plausible confusion with a related concept)_
+- **C.** F5  _(error: plausible confusion with a related concept)_
 - **D.** F12  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -8080,35 +7054,14 @@ In Windows File Explorer, which key renames a selected file?
 
 ---
 
-## CKA-377 · L1 · easy · Windows shortcuts and desktop navigation · foundation
-
-Which shortcut closes the active program window in Windows?
-
-- **A.** Win+D  _(error: plausible confusion with a related concept)_
-- **B.** Alt+Tab  _(error: plausible confusion with a related concept)_
-- **C.** Ctrl+F4  _(error: plausible confusion with a related concept)_
-- **D.** Alt+F4 ✅
-
-**Working**
-
-1. Alt+F4 closes the active application window.
-
-**Formula:** Basis: concept  
-**Trap:** Ctrl+F4 closes a document or tab inside a program, not the program itself.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
 ## CKA-378 · L1 · easy · Windows shortcuts and desktop navigation · foundation
 
 Which shortcut selects all items in the open folder or all text in a document?
 
 - **A.** Ctrl+S  _(error: plausible confusion with a related concept)_
 - **B.** Ctrl+E  _(error: plausible confusion with a related concept)_
-- **C.** Ctrl+Z  _(error: plausible confusion with a related concept)_
-- **D.** Ctrl+A ✅
+- **C.** Ctrl+A ✅
+- **D.** Ctrl+Z  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -8153,8 +7106,8 @@ A user wants to open Notepad by typing its program name in a small command box. 
 
 - **A.** Ctrl+R  _(error: Refreshes in many programs.)_
 - **B.** Alt+R  _(error: Not a Windows-wide shortcut.)_
-- **C.** Win+R ✅
-- **D.** Win+E  _(error: Opens File Explorer, not the Run box.)_
+- **C.** Win+E  _(error: Opens File Explorer, not the Run box.)_
+- **D.** Win+R ✅
 
 **Working**
 
@@ -8173,8 +7126,8 @@ A user wants to open Notepad by typing its program name in a small command box. 
 To move between two open applications using only the keyboard, a user should press:
 
 - **A.** Ctrl+Tab  _(error: Switches tabs inside one program.)_
-- **B.** Shift+Tab  _(error: Moves focus backwards between controls.)_
-- **C.** Alt+Tab ✅
+- **B.** Alt+Tab ✅
+- **C.** Shift+Tab  _(error: Moves focus backwards between controls.)_
 - **D.** Alt+F4  _(error: Closes the active window.)_
 
 **Working**
@@ -8183,72 +7136,5 @@ To move between two open applications using only the keyboard, a user should pre
 
 **Formula:** Basis: concept  
 **Trap:** Ctrl+Tab and Alt+Tab are often confused.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-382 · L3 · hard · Windows shortcuts and desktop navigation · officer
-
-A file has just been deleted by mistake in File Explorer. Which shortcut, pressed immediately, reverses the deletion?
-
-- **A.** Ctrl+Z ✅
-- **B.** Ctrl+D  _(error: Deletes the selected item.)_
-- **C.** Ctrl+X  _(error: Cuts the selected item.)_
-- **D.** Ctrl+Y  _(error: Redoes an action, the opposite of undo.)_
-
-**Working**
-
-1. Ctrl+Z undoes the last file operation in File Explorer, including a delete to the Recycle Bin.
-
-**Formula:** Basis: concept  
-**Trap:** Ctrl+Y redoes; it does not undo.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-383 · L4 · hard · Windows shortcuts and desktop navigation · officer
-
-Which keyboard shortcut opens the context menu for a selected item, the same as a right-click?
-
-- **A.** Alt+F10  _(error: Not the context-menu shortcut.)_
-- **B.** Ctrl+F10  _(error: Not the context-menu shortcut.)_
-- **C.** Shift+F2  _(error: Not the context-menu shortcut.)_
-- **D.** Shift+F10 ✅
-
-**Working**
-
-1. Shift+F10 opens the shortcut (context) menu for the selected item, which is useful when no mouse is available.
-
-**Formula:** Basis: concept  
-**Trap:** F10 alone activates the menu bar, not the context menu.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## CKA-384 · L3 · hard · Windows shortcuts and desktop navigation · officer
-
-Consider the following statements about Windows desktop navigation:
-1. Pressing Alt+F4 on the desktop with no window active opens the Shut Down Windows dialog.
-2. Pressing Win+D a second time restores the windows that were minimised.
-3. Ctrl+A in a folder window selects every item in that folder.
-Which of the statements given above is/are correct?
-
-- **A.** 1 only  _(error: plausible confusion with a related concept)_
-- **B.** 1, 2 and 3 ✅
-- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. Alt+F4 with the desktop in focus brings up the shut-down dialog, Win+D toggles between the desktop and the open windows, and Ctrl+A selects all items in a folder.
-
-**Formula:** Basis: concept  
-**Trap:** Alt+F4 on the desktop does not close the desktop; it offers shut-down options.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
