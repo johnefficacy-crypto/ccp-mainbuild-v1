@@ -69,8 +69,8 @@ def add_all(k):
         "Douglas Engelbart", [("Charles Babbage", "designed the Analytical Engine"),
                               ("Tim Berners-Lee", "invented the World Wide Web"),
                               ("Alan Turing", "proposed the Turing machine")],
-        "Douglas Engelbart developed the first mouse at the Stanford Research Institute in the 1960s. "
-        "He showed it publicly in a celebrated 1968 demonstration.", lv="L2")
+        "Douglas Engelbart developed the first mouse at the Stanford Research Institute as part of his work on interactive computing. "
+        "The other three are known for different landmarks in computing.", lv="L2")
     k.o("Which of the following is an example of a biometric input device?",
         "Fingerprint scanner", [("Barcode reader", "reads printed codes, not body traits"),
                                 ("Smart card reader", "reads data stored on a card"),
@@ -425,8 +425,8 @@ def add_all(k):
         basis="IEC binary prefixes", lv="L2")
     k.f("A standard 80-minute recordable CD can store approximately",
         "700 MB", ["4.7 GB", "1.44 MB", "25 GB"],
-        "An 80-minute CD-R holds about 700 MB of data. "
-        "4.7 GB is a single-layer DVD and 1.44 MB is a 3.5-inch floppy disk.")
+        "A recordable data CD holds about 700 MB, while a data DVD holds about 4.7 GB. "
+        "The other options are far smaller or far larger than a CD's capacity.")
     k.f("A pen drive stores data using",
         "flash memory", ["magnetic tape", "optical discs", "DRAM chips"],
         "USB pen drives use non-volatile flash memory, which has no moving parts and keeps data without power.")
@@ -454,8 +454,8 @@ def add_all(k):
         "RAID 0 splits data across disks for speed but offers no fault tolerance, so one disk failure loses data. "
         "RAID 1 mirrors data and RAID 5 adds distributed parity.", basis="concept")
     k.o("RAID 5 is designed to tolerate the failure of how many disks in the array without data loss?",
-        "One", [("None", "that describes RAID 0"),
-                ("Two", "that describes RAID 6"),
+        "One", [("None", "RAID 5 is a fault-tolerant arrangement"),
+                ("Two", "parity can rebuild only one missing disk"),
                 ("All but one", "parity does not cover multiple failures")],
         "RAID 5 stores parity distributed across all disks, which allows the data on any one failed disk to be rebuilt. "
         "A second failure before rebuilding completes leads to data loss.", lv="L4")
@@ -475,6 +475,6 @@ def add_all(k):
     k.o("Blu-ray discs hold more data than DVDs mainly because they use",
         "a shorter-wavelength laser", [("a longer-wavelength laser", "a longer wavelength gives larger pits"),
                                        ("magnetic recording", "Blu-ray is optical"),
-                                       ("a larger disc diameter", "both are 12 cm discs")],
+                                       ("a larger disc diameter", "the two discs are the same size")],
         "Blu-ray uses a blue-violet laser with a shorter wavelength than the red laser of a DVD, so pits and tracks can be packed more densely. "
         "This allows much higher capacity on a disc of the same size.", lv="L3")

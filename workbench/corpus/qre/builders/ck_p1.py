@@ -174,12 +174,8 @@ def add_all(k):
         "Intel was founded only in 1968.", lv="L2")
     k.o("The integrated circuit is credited to two inventors who worked independently: Jack Kilby of Texas Instruments and:",
         "Robert Noyce", ["Gordon Moore", "William Shockley", "Ted Hoff"],
-        "Kilby at Texas Instruments and Noyce at Fairchild Semiconductor developed the integrated circuit independently at the end of the 1950s. "
+        "Kilby at Texas Instruments and Noyce at Fairchild Semiconductor developed the integrated circuit independently. "
         "Shockley co-invented the transistor, and Ted Hoff is associated with the Intel 4004 microprocessor.")
-    k.o("The Intel 4004 of 1971, which placed a complete CPU on a single integrated circuit, processed data in words of:",
-        "4 bits", ["8 bits", "16 bits", "32 bits"],
-        "The 4004 was a 4-bit microprocessor. "
-        "Its successor, the 8008, moved to 8 bits, and the later 8086 introduced 16-bit processing.", lv="L2")
     k.o("Moore's law is an observation about the steady, regular doubling over time of the:",
         "Transistors per chip", ["Processor clock speed", "Cost of a chip", "Hard disk capacity"],
         "Gordon Moore observed that the number of transistors that can be placed on an integrated circuit doubles at a regular interval. "

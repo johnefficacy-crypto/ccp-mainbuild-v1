@@ -36,11 +36,12 @@ def add_all(k):
                      ("=$A4+B$1", "the column of B$1 is relative and moves two columns")],
         "The copy moves two columns right and three rows down. In $A1 only the row moves (to 4); in B$1 only the column moves (to D).",
         basis="Microsoft Office documented behaviour", lv="L4", trap="Moving the locked part of a mixed reference.")
-    k.o("With the cursor on the reference A1 in an MS Excel formula, F4 is pressed three times. What does the reference become?",
-        "$A1", [("A$1", "this is the result after two presses"),
-                ("$A$1", "this is the result after one press"),
-                ("A1", "this returns only after four presses")],
-        "F4 cycles A1 to $A$1, then A$1, then $A1, and a fourth press returns to A1. Three presses therefore give the column-locked form $A1.",
+    k.o("In the MS Excel mixed reference $A1, which part stays fixed when the formula is copied to another cell?",
+        "The column only", [("The row only", "that is the behaviour of A$1"),
+                            ("Both the column and the row", "that is the behaviour of $A$1"),
+                            ("Neither the column nor the row", "that is the behaviour of A1")],
+        "A dollar sign fixes the part it precedes, so $A1 has an absolute column and a relative row. "
+        "Copied two cells down and two to the right, $A1 becomes $A3.",
         basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Consider the following statements about MS Excel:\n1. A$1 keeps the row fixed when the formula is copied down.\n2. Ctrl+Shift+; enters the system time into a cell.\n3. A cell showing #### always contains a formula error.\nWhich of the statements given above is/are correct?",
         "1 and 2 only", [("1 only", "statement 2 is also correct"),
@@ -48,11 +49,11 @@ def add_all(k):
                          ("1, 2 and 3", "statement 3 is wrong")],
         "The dollar before the row number locks the row, and Ctrl+Shift+; enters the time. A #### display normally means the column is too narrow for the value, not an error.",
         basis="Microsoft Office documented behaviour", lv="L3", trap="Treating #### as an error value.")
-    k.o("In MS Excel 2010 and later (.xlsx format), what is the label of the last column of a worksheet?",
-        "XFD", [("IV", "this was the last column in Excel 2003 and earlier"),
+    k.o("An MS Excel worksheet has 1,048,576 rows by 16,384 columns. What is the label of its last column?",
+        "XFD", [("IV", "this falls far short of the 16,384th column"),
                 ("ZZ", "Excel columns go well beyond two-letter labels"),
                 ("XEZ", "this is not the final column label")],
-        "Since Excel 2007, a worksheet has 16,384 columns ending at XFD and 1,048,576 rows. The older .xls grid ended at column IV.",
+        "Excel's specifications give a worksheet 1,048,576 rows by 16,384 columns. Counting column labels A to Z, then AA onwards, the 16,384th column is XFD.",
         basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Which formula correctly refers to cell A1 on a worksheet named Sheet2 from another sheet?",
         "=Sheet2!A1", [("=Sheet2:A1", "a colon denotes a range, not a sheet"),
@@ -243,11 +244,11 @@ def add_all(k):
                          ("Normal view", "edits there affect one slide at a time")],
         "The Slide Master stores the fonts, placeholders and backgrounds that all slides inherit. Changing it updates every slide based on it.",
         basis="Microsoft Office documented behaviour", lv="L3", trap="Handout Master affects printouts, not slides.")
-    k.o("Consider the following statements about views in PowerPoint 2010 and later:\n1. Slide Sorter view is used to edit the text inside slide placeholders.\n2. Reading View plays the presentation inside the PowerPoint window rather than full screen.\n3. Notes Page view shows a slide with its speaker notes below it.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about views in PowerPoint:\n1. Slide Sorter view is used to edit the text inside slide placeholders.\n2. Reading View is meant for someone reviewing a presentation without a presenter.\n3. Notes Page view shows a slide with its speaker notes below it.\nWhich of the statements given above is/are correct?",
         "2 and 3 only", [("1 and 2 only", "statement 1 is wrong"),
                          ("3 only", "statement 2 is also correct"),
                          ("1, 2 and 3", "Slide Sorter does not allow text editing")],
-        "Reading View runs the show in a window with the status bar visible, and Notes Page view shows the slide above its notes. Slide Sorter only arranges slides; text is edited in Normal view.",
+        "Reading View suits a person reviewing a deck alone, with simple controls to flip through slides, and Notes Page view shows the slide with its notes. Slide Sorter only arranges slides; text is edited in Normal view.",
         basis="Microsoft Office documented behaviour", lv="L3")
     k.o("Which PowerPoint feature records how long the presenter spends on each slide so the show can later advance on its own?",
         "Rehearse Timings", [("Custom Slide Show", "this picks a subset of slides to show"),

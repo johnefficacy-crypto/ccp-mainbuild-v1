@@ -176,13 +176,13 @@ def add_all(k):
     k.o("Consider the following statements about the State Bank of India:\n"
         "1. SBI was constituted under the State Bank of India Act, 1955, not the Companies Act.\n"
         "2. RBI held the majority stake in SBI when it was created.\n"
-        "3. SBI's associate banks were set up under the State Bank of India (Subsidiary Banks) Act, 1959.\n"
+        "3. SBI was constituted to take over the undertaking of the Imperial Bank.\n"
         "Which of the statements given above is/are correct?",
         "1, 2 and 3",
         [("1 only", "statements 2 and 3 are also true"), ("1 and 3 only", "RBI was the majority holder at first"),
          ("2 and 3 only", "SBI is a statutory body under its own Act")],
-        "SBI is a statutory bank created by its own 1955 Act, and RBI held its controlling stake until it was "
-        "transferred to the Government of India. Its associate banks were constituted under the Subsidiary Banks Act, 1959.",
+        "SBI is a statutory bank created by its own 1955 Act to take over the undertaking of the Imperial Bank. "
+        "Its entire issued capital was first allotted to RBI, whose stake later passed to the Government of India.",
         basis="State Bank of India Act, 1955", lv="L4")
     k.o("A new private sector bank is first incorporated as a public limited company under which Act, before RBI "
         "licenses it under the Banking Regulation Act, 1949?",
@@ -528,7 +528,7 @@ def add_all(k):
         "NaBFID",
         ["IIFCL", "IDFC", "NHB"],
         "The National Bank for Financing Infrastructure and Development was created under the NaBFID Act, 2021. "
-        "IIFCL and IDFC were set up as companies, not under a 2021 Act.",
+        "NHB was set up under the National Housing Bank Act, 1987, and neither IIFCL nor IDFC was created by the 2021 Act.",
         basis="National Bank for Financing Infrastructure and Development Act, 2021", lv="L3")
     k.o("Which function of RBI involves providing emergency liquidity to a solvent bank facing a temporary "
         "shortage of funds?",

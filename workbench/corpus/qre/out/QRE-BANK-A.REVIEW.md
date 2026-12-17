@@ -3,7 +3,7 @@
 Status: authored, `ai_drafted`, `draft`. Nothing here is live until the operator imports, verifies and activates it.
 Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are **not imported**; `QRE-BANK-A.json` keeps only the confident items.
 
-**360 authored** · confident 360 (foundation 170, officer 190) · held 0 (foundation 0, officer 0) · microtopics 30/30
+**359 authored** · confident 359 (foundation 170, officer 189) · held 0 (foundation 0, officer 0) · microtopics 30/30
 
 ## Items per topic
 
@@ -12,7 +12,7 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 | Banking System in India | 22 | 0 | 26 | 0 | 48 |
 | Structure & Functions of Financial Institutions | 17 | 0 | 19 | 0 | 36 |
 | Development Financial Institutions | 30 | 0 | 30 | 0 | 60 |
-| Global Financial System Developments | 12 | 0 | 12 | 0 | 24 |
+| Global Financial System Developments | 12 | 0 | 11 | 0 | 23 |
 | Developments in Digital Payments | 26 | 0 | 34 | 0 | 60 |
 | Role of Information Technology in Banking & Finance | 15 | 0 | 21 | 0 | 36 |
 | Functions of the Reserve Bank of India | 24 | 0 | 24 | 0 | 48 |
@@ -26,7 +26,7 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 
 - None.
 
-## Items whose basis is a statute / direction or whose key is a number (189)
+## Items whose basis is a statute / direction or whose key is a number (190)
 
 | ID | Microtopic | Tier | Basis | Key | Held |
 |---|---|---|---|---|---|
@@ -115,110 +115,111 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 | BKA-140 | SIDBI | officer | Small Industries Development Bank of India Act, 1989 | Coordinating institutions in small industry |  |
 | BKA-154 | Impact on the Indian financial system | officer | International Financial Services Centres Authority Act, 2019 | 1 and 2 only |  |
 | BKA-163 | Recent developments in the global financial system | officer | concept | 2.5% of RWAs in common equity |  |
-| BKA-169 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Central bank digital currency |  |
-| BKA-170 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | The issuing central bank |  |
-| BKA-171 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Wholesale CBDC |  |
-| BKA-172 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | e₹-R |  |
-| BKA-173 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Physical banknotes |  |
-| BKA-174 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | 1 and 2 only |  |
-| BKA-175 | Central Bank Digital Currency | officer | Reserve Bank of India Act, 1934 (as amended by the Finance Act, 2022) | Amendment of the RBI Act, 1934 |  |
-| BKA-176 | Central Bank Digital Currency | officer | RBI press release on the wholesale digital rupee (e₹-W) pilot, 2022 | Secondary market trades in G-secs |  |
-| BKA-177 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | They distribute e₹ to users |  |
-| BKA-179 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | limit deposit flight from banks |  |
-| BKA-180 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | 1 and 2 only |  |
-| BKA-185 | IMPS, NEFT and RTGS | foundation | concept | 11 |  |
-| BKA-193 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007 | 2007 |  |
-| BKA-194 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007, s. 3 | Reserve Bank of India |  |
-| BKA-195 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007 | RBI's Central Board |  |
-| BKA-196 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007, s. 2 | clearing, payment or settlement |  |
-| BKA-197 | Payment system oversight and the PSS Act | foundation | Reserve Bank – Integrated Ombudsman Scheme, 2021 | RBI Integrated Ombudsman Scheme |  |
-| BKA-198 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | 1 and 2 only |  |
-| BKA-199 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | unwinding on a member's failure |  |
-| BKA-200 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007, s. 4 | A non-bank wallet issuer |  |
-| BKA-201 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | 1, 2 and 3 |  |
-| BKA-202 | Payment system oversight and the PSS Act | officer | CPMI-IOSCO Principles for Financial Market Infrastructures, 2012 | CPMI-IOSCO PFMI |  |
-| BKA-203 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | breaches its authorisation terms |  |
-| BKA-205 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | let users spend value stored in advance |  |
-| BKA-206 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Prepaid payment instrument |  |
-| BKA-207 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Closed system PPI |  |
-| BKA-208 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Not reloadable |  |
-| BKA-209 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | an escrow account with a bank |  |
-| BKA-210 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | 1 and 3 only |  |
-| BKA-212 | Prepaid instruments and wallets | officer | Payment and Settlement Systems Act, 2007 | involve no third-party settlement |  |
-| BKA-213 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | 1 and 2 only |  |
-| BKA-214 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | The wallet balance is not a bank deposit |  |
-| BKA-215 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | mass transit system fares |  |
-| BKA-216 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | curb misuse for money laundering |  |
-| BKA-221 | UPI and its evolution | foundation | concept | 2016 |  |
-| BKA-245 | Core banking and digital channels | foundation | Payment and Settlement Systems Act, 2007 | an authorised non-bank entity |  |
-| BKA-246 | Core banking and digital channels | officer | Payment and Settlement Systems Act, 2007 | 1 and 2 only |  |
-| BKA-252 | Core banking and digital channels | officer | RBI Master Direction on NBFC – Account Aggregators, 2016 | Non-banking financial company |  |
-| BKA-257 | Cyber security in banking | foundation | Information Technology Act, 2000, s. 70B | CERT-In |  |
-| BKA-259 | Cyber security in banking | officer | RBI circular – Cyber Security Framework in Banks, 2016 | 1 and 2 only |  |
-| BKA-266 | Banker to government and to banks | foundation | Reserve Bank of India Act, 1934, s. 17(5) | Ways and Means Advances |  |
-| BKA-268 | Banker to government and to banks | foundation | Reserve Bank of India Act, 1934, s. 21 | Reserve Bank of India |  |
-| BKA-271 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 20 | Section 20 |  |
-| BKA-272 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 17(5) | Three months |  |
-| BKA-274 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 21A and s. 42 | 1 and 3 only |  |
-| BKA-277 | Issuer of currency and note issue | foundation | Reserve Bank of India Act, 1934, s. 22 | Section 22 |  |
-| BKA-278 | Issuer of currency and note issue | foundation | Coinage Act, 2011 | Government of India |  |
-| BKA-283 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 33 | ₹115 crore |  |
-| BKA-284 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 23 | Issue Department |  |
-| BKA-285 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, ss. 24 and 26(2) | 1 and 3 only |  |
-| BKA-287 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 24 | ₹10,000 |  |
-| BKA-288 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 26(1) | They are legal tender and guaranteed by the Centre |  |
-| BKA-291 | RBI as monetary authority | foundation | Reserve Bank of India Act, 1934, s. 45ZB | Governor of RBI |  |
-| BKA-293 | RBI as monetary authority | foundation | Reserve Bank of India Act, 1934, s. 45ZB | Six |  |
-| BKA-295 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45ZA | Centre, in consultation with RBI |  |
-| BKA-296 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45ZB | 1 and 2 only |  |
-| BKA-297 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, Chapter IIIF | Report reasons and remedies to Centre |  |
-| BKA-298 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 49 | Buys or rediscounts bills of exchange |  |
-| BKA-299 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, Preamble (as amended by the Finance Act, 2016) | Price stability with growth in mind |  |
-| BKA-300 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, Chapter IIIF | The Governor's casting vote |  |
-| BKA-301 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949, s. 22 | Reserve Bank of India |  |
-| BKA-302 | Regulator and supervisor of the banking system | foundation | concept | 1994 |  |
-| BKA-303 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949 | Banking Regulation Act, 1949 |  |
-| BKA-304 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949, s. 24 | Section 24, Banking Regulation Act |  |
-| BKA-306 | Regulator and supervisor of the banking system | foundation | Payment and Settlement Systems Act, 2007 | Reserve Bank of India |  |
-| BKA-307 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 35 | Section 35 |  |
-| BKA-308 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 35A | Section 35A |  |
-| BKA-309 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 5(b) | 1 and 2 only |  |
-| BKA-310 | Regulator and supervisor of the banking system | officer | Banking Regulation (Amendment) Act, 2020 | Co-operative banks |  |
-| BKA-311 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 45 | The Centre, on RBI's application |  |
-| BKA-313 | Housing finance companies | foundation | National Housing Bank Act, 1987 | 1988 |  |
-| BKA-314 | Housing finance companies | foundation | Finance (No. 2) Act, 2019 | 2019 |  |
-| BKA-317 | Housing finance companies | foundation | National Housing Bank Act, 1987 | National Housing Bank Act, 1987 |  |
-| BKA-319 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | 1 and 2 only |  |
-| BKA-320 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | Finance (No. 2) Act, 2019 |  |
-| BKA-321 | Housing finance companies | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Middle layer or above |  |
-| BKA-322 | Housing finance companies | officer | National Housing Bank Act, 1987 | 1 and 2 only |  |
-| BKA-324 | Housing finance companies | officer | National Housing Bank Act, 1987 (as amended by the Finance (No. 2) Act, 2019) | Reserve Bank of India |  |
-| BKA-326 | NBFC categories and classification | foundation | RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016 | Account Aggregator |  |
-| BKA-327 | NBFC categories and classification | foundation | RBI Master Direction – NBFC – Peer to Peer Lending Platform (Reserve Bank) Directions, 2017 | NBFC-P2P |  |
-| BKA-328 | NBFC categories and classification | foundation | Chit Funds Act, 1982 | State Governments |  |
-| BKA-329 | NBFC categories and classification | foundation | Factoring Regulation Act, 2011 | Factoring Regulation Act, 2011 |  |
-| BKA-331 | NBFC categories and classification | officer | concept | Financial assets and income each exceed 50% |  |
-| BKA-332 | NBFC categories and classification | officer | RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016 | 1 and 3 only |  |
-| BKA-335 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-IA | Section 45-IA |  |
-| BKA-336 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-I(f) | Section 45-I(f) |  |
-| BKA-340 | NBFC vs bank — distinction | foundation | Reserve Bank of India Act, 1934, Chapter IIIB | RBI Act, 1934 |  |
-| BKA-341 | NBFC vs bank — distinction | foundation | Reserve Bank of India Act, 1934, s. 42 | Scheduled banks |  |
-| BKA-344 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 45-IC | 20 per cent |  |
-| BKA-345 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 45-IB | A share of deposits in liquid assets |  |
-| BKA-347 | NBFC vs bank — distinction | officer | Banking Regulation Act, 1949, s. 22; Reserve Bank of India Act, 1934, s. 45-IA | Bank: licence; NBFC: registration |  |
-| BKA-348 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 42 | Keeping CRR balances with RBI |  |
-| BKA-349 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Four |  |
-| BKA-350 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Top layer |  |
-| BKA-351 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Base layer |  |
-| BKA-352 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Middle layer |  |
-| BKA-353 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Proportionate to size and risk |  |
-| BKA-354 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Base layer |  |
-| BKA-355 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Improve transparency and market discipline |  |
-| BKA-356 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Stays under its rules for a minimum period |  |
-| BKA-357 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Asset size |  |
-| BKA-358 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | 1 and 3 only |  |
-| BKA-359 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Common Equity Tier 1 capital |  |
-| BKA-360 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | RBI sees a sharp rise in systemic risk |  |
+| BKA-168 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Central bank digital currency |  |
+| BKA-169 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | The issuing central bank |  |
+| BKA-170 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Wholesale CBDC |  |
+| BKA-171 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | e₹-R |  |
+| BKA-172 | Central Bank Digital Currency | foundation | RBI Concept Note on Central Bank Digital Currency, 2022 | Physical banknotes |  |
+| BKA-173 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | 1 and 2 only |  |
+| BKA-174 | Central Bank Digital Currency | officer | Reserve Bank of India Act, 1934 (as amended by the Finance Act, 2022) | Amendment of the RBI Act, 1934 |  |
+| BKA-175 | Central Bank Digital Currency | officer | RBI press release on the wholesale digital rupee (e₹-W) pilot, 2022 | Secondary market trades in G-secs |  |
+| BKA-176 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | They distribute e₹ to users |  |
+| BKA-178 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | limit deposit flight from banks |  |
+| BKA-179 | Central Bank Digital Currency | officer | RBI Concept Note on Central Bank Digital Currency, 2022 | 1 and 2 only |  |
+| BKA-184 | IMPS, NEFT and RTGS | foundation | concept | 11 |  |
+| BKA-192 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007 | 2007 |  |
+| BKA-193 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007, s. 3 | Reserve Bank of India |  |
+| BKA-194 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007, s. 3 | Payments Regulatory Board |  |
+| BKA-195 | Payment system oversight and the PSS Act | foundation | Payment and Settlement Systems Act, 2007, s. 2 | clearing, payment or settlement |  |
+| BKA-196 | Payment system oversight and the PSS Act | foundation | Reserve Bank – Integrated Ombudsman Scheme, 2021 | RBI Integrated Ombudsman Scheme |  |
+| BKA-197 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | 1 and 2 only |  |
+| BKA-198 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | unwinding on a member's failure |  |
+| BKA-199 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007, s. 4 | A non-bank wallet issuer |  |
+| BKA-200 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | 1, 2 and 3 |  |
+| BKA-201 | Payment system oversight and the PSS Act | officer | CPMI-IOSCO Principles for Financial Market Infrastructures, 2012 | CPMI-IOSCO PFMI |  |
+| BKA-202 | Payment system oversight and the PSS Act | officer | Payment and Settlement Systems Act, 2007 | breaches its authorisation terms |  |
+| BKA-204 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | let users spend value stored in advance |  |
+| BKA-205 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Prepaid payment instrument |  |
+| BKA-206 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Closed system PPI |  |
+| BKA-207 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | Not reloadable |  |
+| BKA-208 | Prepaid instruments and wallets | foundation | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | an escrow account with a bank |  |
+| BKA-209 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | 1 and 3 only |  |
+| BKA-211 | Prepaid instruments and wallets | officer | Payment and Settlement Systems Act, 2007 | involve no third-party settlement |  |
+| BKA-212 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | 1 and 2 only |  |
+| BKA-213 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | The wallet balance is not a bank deposit |  |
+| BKA-214 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | mass transit system fares |  |
+| BKA-215 | Prepaid instruments and wallets | officer | RBI Master Direction on Prepaid Payment Instruments (PPIs), 2021 | curb misuse for money laundering |  |
+| BKA-220 | UPI and its evolution | foundation | concept | 2016 |  |
+| BKA-224 | UPI and its evolution | officer | RBI Governor's address at the launch of UPI 2.0, 2018 | 1 and 2 only |  |
+| BKA-244 | Core banking and digital channels | foundation | Payment and Settlement Systems Act, 2007 | an authorised non-bank entity |  |
+| BKA-245 | Core banking and digital channels | officer | Payment and Settlement Systems Act, 2007 | 1 and 2 only |  |
+| BKA-251 | Core banking and digital channels | officer | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 8(1) | Non-banking financial company |  |
+| BKA-256 | Cyber security in banking | foundation | Information Technology Act, 2000, s. 70B | CERT-In |  |
+| BKA-258 | Cyber security in banking | officer | RBI circular – Cyber Security Framework in Banks, 2016 | 1 and 2 only |  |
+| BKA-265 | Banker to government and to banks | foundation | Reserve Bank of India Act, 1934, s. 17(5) | Ways and Means Advances |  |
+| BKA-267 | Banker to government and to banks | foundation | Reserve Bank of India Act, 1934, s. 21 | Reserve Bank of India |  |
+| BKA-270 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 20 | Section 20 |  |
+| BKA-271 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 17(5) | Three months |  |
+| BKA-273 | Banker to government and to banks | officer | Reserve Bank of India Act, 1934, s. 21A and s. 42 | 1 and 3 only |  |
+| BKA-276 | Issuer of currency and note issue | foundation | Reserve Bank of India Act, 1934, s. 22 | Section 22 |  |
+| BKA-277 | Issuer of currency and note issue | foundation | Coinage Act, 2011 | Government of India |  |
+| BKA-282 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 33 | ₹115 crore |  |
+| BKA-283 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 23 | Issue Department |  |
+| BKA-284 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, ss. 24 and 26(2) | 1 and 3 only |  |
+| BKA-286 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 24 | ₹10,000 |  |
+| BKA-287 | Issuer of currency and note issue | officer | Reserve Bank of India Act, 1934, s. 26(1) | They are legal tender and guaranteed by the Centre |  |
+| BKA-290 | RBI as monetary authority | foundation | Reserve Bank of India Act, 1934, s. 45ZB | Governor of RBI |  |
+| BKA-292 | RBI as monetary authority | foundation | Reserve Bank of India Act, 1934, s. 45ZB | Six |  |
+| BKA-294 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45ZA | Centre, in consultation with RBI |  |
+| BKA-295 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45ZB | 1 and 2 only |  |
+| BKA-296 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45ZN | Report reasons and remedies to Centre |  |
+| BKA-297 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 49 | Buys or rediscounts bills of exchange |  |
+| BKA-298 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, Preamble (as amended by the Finance Act, 2016) | Price stability with growth in mind |  |
+| BKA-299 | RBI as monetary authority | officer | Reserve Bank of India Act, 1934, s. 45Z-I(8) | The Governor's casting vote |  |
+| BKA-300 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949, s. 22 | Reserve Bank of India |  |
+| BKA-301 | Regulator and supervisor of the banking system | foundation | concept | 1994 |  |
+| BKA-302 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949 | Banking Regulation Act, 1949 |  |
+| BKA-303 | Regulator and supervisor of the banking system | foundation | Banking Regulation Act, 1949, s. 24 | Section 24, Banking Regulation Act |  |
+| BKA-305 | Regulator and supervisor of the banking system | foundation | Payment and Settlement Systems Act, 2007 | Reserve Bank of India |  |
+| BKA-306 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 35 | Section 35 |  |
+| BKA-307 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 35A | Section 35A |  |
+| BKA-308 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 5(b) | 1 and 2 only |  |
+| BKA-309 | Regulator and supervisor of the banking system | officer | Banking Regulation (Amendment) Act, 2020, ss. 3 and 4 | Co-operative banks |  |
+| BKA-310 | Regulator and supervisor of the banking system | officer | Banking Regulation Act, 1949, s. 45 | The Centre, on RBI's application |  |
+| BKA-312 | Housing finance companies | foundation | National Housing Bank Act, 1987 | 1988 |  |
+| BKA-313 | Housing finance companies | foundation | Finance (No. 2) Act, 2019 | 2019 |  |
+| BKA-316 | Housing finance companies | foundation | National Housing Bank Act, 1987 | National Housing Bank Act, 1987 |  |
+| BKA-318 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | 1 and 2 only |  |
+| BKA-319 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | Finance (No. 2) Act, 2019 |  |
+| BKA-320 | Housing finance companies | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(2) | Middle layer or above |  |
+| BKA-321 | Housing finance companies | officer | National Housing Bank Act, 1987 | 1 and 2 only |  |
+| BKA-323 | Housing finance companies | officer | National Housing Bank Act, 1987 (as amended by the Finance (No. 2) Act, 2019) | Reserve Bank of India |  |
+| BKA-325 | NBFC categories and classification | foundation | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 15 | Account Aggregator |  |
+| BKA-326 | NBFC categories and classification | foundation | RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025, para 7(6) | NBFC-P2P |  |
+| BKA-327 | NBFC categories and classification | foundation | Chit Funds Act, 1982 | State Governments |  |
+| BKA-328 | NBFC categories and classification | foundation | Factoring Regulation Act, 2011 | Factoring Regulation Act, 2011 |  |
+| BKA-330 | NBFC categories and classification | officer | concept | Financial assets and income each exceed 50% |  |
+| BKA-331 | NBFC categories and classification | officer | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, paras 15 and 36 | 1 and 3 only |  |
+| BKA-334 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-IA | Section 45-IA |  |
+| BKA-335 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-I(f) | Section 45-I(f) |  |
+| BKA-339 | NBFC vs bank — distinction | foundation | Reserve Bank of India Act, 1934, Chapter IIIB | RBI Act, 1934 |  |
+| BKA-340 | NBFC vs bank — distinction | foundation | Reserve Bank of India Act, 1934, s. 42 | Scheduled banks |  |
+| BKA-343 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 45-IC | 20 per cent |  |
+| BKA-344 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 45-IB | Investments in approved securities |  |
+| BKA-346 | NBFC vs bank — distinction | officer | Banking Regulation Act, 1949, s. 22; Reserve Bank of India Act, 1934, s. 45-IA | Bank: licence; NBFC: registration |  |
+| BKA-347 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 42 | Keeping CRR balances with RBI |  |
+| BKA-348 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8 | Four |  |
+| BKA-349 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14 | Top layer |  |
+| BKA-350 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 8 and 10 | Base layer |  |
+| BKA-351 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 11 | Middle layer |  |
+| BKA-352 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8 | Proportionate to size and risk |  |
+| BKA-353 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(1) | Base layer |  |
+| BKA-354 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Governance) Directions, 2025, para 43 | Improve transparency and market discipline |  |
+| BKA-355 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 28-29 | Stays under its rules for a minimum period |  |
+| BKA-356 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 10-11 | Asset size |  |
+| BKA-357 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-15 | 1 and 3 only |  |
+| BKA-358 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025, para 6(4) | Common Equity Tier 1 capital |  |
+| BKA-359 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14 | RBI sees a sharp rise in systemic risk |  |
 
 ## 15 least-certain items
 

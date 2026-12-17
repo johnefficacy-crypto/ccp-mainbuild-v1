@@ -473,12 +473,6 @@ def add_all(k):
         *s3("1 and 2 only"),
         "LCR addresses short-term liquidity over 30 days and NSFR addresses funding stability over one year. They are liquidity standards, not capital ratios.",
         basis="concept", lv="L3")
-    k.o("Which currency was added to the SDR valuation basket with effect from 1 October 2016?",
-        "Chinese renminbi", [("Japanese yen", "the yen was in the basket long before 2016"),
-        ("Pound sterling", "sterling was in the basket long before 2016"),
-        ("Swiss franc", "the Swiss franc has not been an SDR basket currency")],
-        "The IMF added the Chinese renminbi to the SDR basket from 1 October 2016, alongside the dollar, euro, yen and sterling. It was the first emerging-market currency to join the basket.",
-        basis="concept", lv="L3")
     k.o("Consider the following statements about the Financial Stability Board:\n"
         "1. It was established in 2009 after the G20 London summit.\n"
         "2. It succeeded the Financial Stability Forum.\n"

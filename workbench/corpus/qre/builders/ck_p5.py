@@ -36,7 +36,7 @@ def add_all(k):
         lv="L2", trap="A cold boot needs the power to be switched off and on again.")
     k.o("Consider the following statements about disk partitioning schemes:\n1. A basic MBR disk supports a maximum of four primary partitions.\n2. GPT is the partitioning scheme normally used with UEFI firmware.\n3. MBR can address a disk of any size without limit.\nWhich of the statements given above is/are correct?",
         *stmt("1 and 2 only"),
-        "MBR allows only four primary partitions and, with 512-byte sectors, cannot address beyond about 2 TB, so statement 3 is false. GPT is the partition table designed alongside UEFI.",
+        "MBR allows only four primary partitions and is limited to disks of 2 TB or smaller, so statement 3 is false. GPT is the partition table designed alongside UEFI.",
         trap="The 2 TB ceiling is a limitation of MBR, not of GPT.")
     k.o("Which sequence correctly describes the normal start-up of a personal computer?",
         "Power on, POST, boot loader, OS kernel",

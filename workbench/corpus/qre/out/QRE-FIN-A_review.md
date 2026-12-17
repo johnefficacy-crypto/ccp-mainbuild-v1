@@ -1,6 +1,6 @@
-# QRE-FIN-A — financial-awareness — SME review sheet (155 Q)
+# QRE-FIN-A — financial-awareness — SME review sheet (153 Q)
 
-Levels {'L1': 63, 'L2': 31, 'L3': 52, 'L4': 9} · key positions {'A': 39, 'C': 39, 'B': 39, 'D': 38} · microtopics covered 13/15
+Levels {'L1': 63, 'L2': 31, 'L3': 50, 'L4': 9} · key positions {'A': 39, 'C': 38, 'D': 38, 'B': 38} · microtopics covered 13/15
 Status `ai_drafted` / `draft`. ⚠ = verify_fact (statute / rate / threshold — check against current official text).
 
 
@@ -73,8 +73,8 @@ What does CGTMSE stand for?
 
 PM SVANidhi, launched in 2020, provides collateral-free working capital loans to:
 
-- **A.** Inland fishermen  _(error: plausible confusion with a related concept)_
-- **B.** Urban street vendors ✅
+- **A.** Urban street vendors ✅
+- **B.** Inland fishermen  _(error: plausible confusion with a related concept)_
 - **C.** Handloom weavers  _(error: plausible confusion with a related concept)_
 - **D.** Marginal farmers  _(error: plausible confusion with a related concept)_
 
@@ -113,7 +113,7 @@ Which body is the national-level nodal agency for the Prime Minister's Employmen
 
 ## FNA-006 · L2 · medium · Credit guarantee and MSME schemes · foundation
 
-PM Vishwakarma, launched in 2023, is aimed at:
+PM Vishwakarma, announced in the Union Budget for 2023-24, is aimed at:
 
 - **A.** Exporters of engineering goods  _(error: plausible confusion with a related concept)_
 - **B.** Street vendors in urban areas  _(error: plausible confusion with a related concept)_
@@ -122,7 +122,7 @@ PM Vishwakarma, launched in 2023, is aimed at:
 
 **Working**
 
-1. PM Vishwakarma supports artisans and craftspeople who work with their hands and tools in traditional trades. It offers them recognition, skill upgradation and collateral-free credit.
+1. The Budget for 2023-24 announced the scheme for traditional artisans and craftspeople who work with their hands using tools. Its components include financial support, skill training, brand promotion and market linkage.
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with 'Street vendors in urban areas': plausible confusion with a related concept.
@@ -183,8 +183,8 @@ Which entity manages the Credit Guarantee Fund for Micro Units (CGFMU), which gu
 The Emergency Credit Line Guarantee Scheme (ECLGS) of 2020 was announced as part of:
 
 - **A.** The National Infrastructure Pipeline  _(error: NIP is an infrastructure investment plan)_
-- **B.** The PM Garib Kalyan Package  _(error: PMGKP gave food and cash support to the poor)_
-- **C.** The Aatmanirbhar Bharat package ✅
+- **B.** The Aatmanirbhar Bharat package ✅
+- **C.** The PM Garib Kalyan Package  _(error: PMGKP gave food and cash support to the poor)_
 - **D.** The Union Budget for 2019-20  _(error: ECLGS followed the 2020 lockdown)_
 
 **Working**
@@ -205,8 +205,8 @@ PMEGP was formed by merging which two earlier schemes?
 
 - **A.** SGSY and SJSRY  _(error: these were self-employment schemes later restructured into livelihood missions)_
 - **B.** PMRY and SGSY  _(error: SGSY was not part of the merger)_
-- **C.** IRDP and TRYSEM  _(error: these were merged into SGSY in 1999)_
-- **D.** PMRY and REGP ✅
+- **C.** PMRY and REGP ✅
+- **D.** IRDP and TRYSEM  _(error: these were merged into SGSY in 1999)_
 
 **Working**
 
@@ -243,19 +243,19 @@ Which of the following borrowers falls outside the target group of Pradhan Mantr
 
 ## FNA-012 · L3 · hard · Credit guarantee and MSME schemes ⚠ · officer
 
-Under the MSMED Act framework as revised in 2020, enterprises are classified as micro, small or medium on the basis of:
+Under the classification notified under the MSMED Act, enterprises are graded micro, small or medium on the basis of:
 
 - **A.** Annual turnover only  _(error: turnover is one of two criteria)_
-- **B.** Investment in plant and machinery only  _(error: the pre-2020 test rested on investment alone)_
-- **C.** Investment and turnover combined ✅
+- **B.** Investment and turnover combined ✅
+- **C.** Investment in plant and machinery only  _(error: the earlier test rested on investment alone)_
 - **D.** Number of employees only  _(error: employment is not the statutory test)_
 
 **Working**
 
-1. The 2020 revision replaced the investment-only test with a composite criterion of investment and turnover, and removed the separate thresholds for manufacturing and services. The numerical limits are revised from time to time.
+1. An enterprise is classified on a composite test of investment in plant and machinery or equipment and annual turnover. The numerical limits are set by notification and revised from time to time.
 
-**Formula:** Basis: Micro, Small and Medium Enterprises Development Act, 2006  
-**Trap:** Do not confuse the answer with 'Investment in plant and machinery only': the pre-2020 test rested on investment alone.
+**Formula:** Basis: Master Direction – Lending to Micro, Small & Medium Enterprises (MSME) Sector  
+**Trap:** Do not confuse the answer with 'Investment in plant and machinery only': the earlier test rested on investment alone.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -287,10 +287,10 @@ Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched in which year?
 
 Accounts under PMJDY can be opened with:
 
-- **A.** Zero initial balance ✅
-- **B.** An employer's certificate  _(error: plausible confusion with a related concept)_
-- **C.** A fixed minimum deposit  _(error: plausible confusion with a related concept)_
-- **D.** A guarantor's signature  _(error: plausible confusion with a related concept)_
+- **A.** An employer's certificate  _(error: plausible confusion with a related concept)_
+- **B.** A fixed minimum deposit  _(error: plausible confusion with a related concept)_
+- **C.** A guarantor's signature  _(error: plausible confusion with a related concept)_
+- **D.** Zero initial balance ✅
 
 **Working**
 
@@ -308,10 +308,10 @@ Accounts under PMJDY can be opened with:
 
 Which department of the Ministry of Finance implements PMJDY?
 
-- **A.** Department of Financial Services ✅
-- **B.** Department of Revenue  _(error: plausible confusion with a related concept)_
-- **C.** Department of Expenditure  _(error: plausible confusion with a related concept)_
-- **D.** Department of Economic Affairs  _(error: plausible confusion with a related concept)_
+- **A.** Department of Revenue  _(error: plausible confusion with a related concept)_
+- **B.** Department of Expenditure  _(error: plausible confusion with a related concept)_
+- **C.** Department of Economic Affairs  _(error: plausible confusion with a related concept)_
+- **D.** Department of Financial Services ✅
 
 **Working**
 
@@ -331,8 +331,8 @@ Direct Benefit Transfer (DBT) in India was launched on:
 
 - **A.** 1 April 2010  _(error: plausible confusion with a related concept)_
 - **B.** 1 July 2017  _(error: plausible confusion with a related concept)_
-- **C.** 1 January 2013 ✅
-- **D.** 15 August 2014  _(error: plausible confusion with a related concept)_
+- **C.** 15 August 2014  _(error: plausible confusion with a related concept)_
+- **D.** 1 January 2013 ✅
 
 **Working**
 
@@ -351,8 +351,8 @@ Direct Benefit Transfer (DBT) in India was launched on:
 Sukanya Samriddhi Yojana is a small savings scheme meant for:
 
 - **A.** Unorganised workers  _(error: plausible confusion with a related concept)_
-- **B.** Women entrepreneurs  _(error: plausible confusion with a related concept)_
-- **C.** A girl child ✅
+- **B.** A girl child ✅
+- **C.** Women entrepreneurs  _(error: plausible confusion with a related concept)_
 - **D.** Senior citizens  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -417,10 +417,10 @@ Which of the statements given above is/are correct?
 
 RBI's Financial Inclusion Index (FI-Index) is built from which three sub-indices?
 
-- **A.** Access, Usage and Quality ✅
-- **B.** Access, Cost and Coverage  _(error: cost is not a separate sub-index)_
-- **C.** Availability, Depth and Efficiency  _(error: these are not the FI-Index parameters)_
-- **D.** Usage, Literacy and Penetration  _(error: literacy is part of Quality)_
+- **A.** Access, Cost and Coverage  _(error: cost is not a separate sub-index)_
+- **B.** Availability, Depth and Efficiency  _(error: these are not the FI-Index parameters)_
+- **C.** Usage, Literacy and Penetration  _(error: literacy is part of Quality)_
+- **D.** Access, Usage and Quality ✅
 
 **Working**
 
@@ -438,8 +438,8 @@ RBI's Financial Inclusion Index (FI-Index) is built from which three sub-indices
 
 The National Strategy for Financial Inclusion 2019-24 was prepared by:
 
-- **A.** Department of Financial Services  _(error: DFS gave inputs but did not prepare it)_
-- **B.** Reserve Bank of India ✅
+- **A.** Reserve Bank of India ✅
+- **B.** Department of Financial Services  _(error: DFS gave inputs but did not prepare it)_
 - **C.** NITI Aayog  _(error: NITI Aayog was not the author)_
 - **D.** NABARD  _(error: NABARD focuses on rural credit)_
 
@@ -461,8 +461,8 @@ A business correspondent engaged by a bank to serve an unbanked village mishandl
 
 - **A.** The Reserve Bank of India  _(error: RBI regulates banks but is not liable for their agents)_
 - **B.** The village Gram Panchayat  _(error: the Panchayat has no role in the banking relationship)_
-- **C.** The BC in its own capacity alone  _(error: the bank cannot shift its liability to its agent)_
-- **D.** The bank that engaged the BC ✅
+- **C.** The bank that engaged the BC ✅
+- **D.** The BC in its own capacity alone  _(error: the bank cannot shift its liability to its agent)_
 
 **Working**
 
@@ -480,18 +480,18 @@ A business correspondent engaged by a bank to serve an unbanked village mishandl
 
 Consider the following statements about PMJDY:
 1. Its initial aim was at least one basic bank account per household.
-2. It set a Guinness World Record for the most bank accounts opened in one week.
+2. It supplies the Jan Dhan leg of the JAM trinity of Jan Dhan, Aadhaar and mobile.
 3. It is a scheme of the Reserve Bank of India rather than of the Government of India.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 2 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **A.** 2 only  _(error: plausible confusion with a related concept)_
+- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **C.** 1 and 2 only ✅
 - **D.** 1 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
-1. PMJDY began with the goal of at least one basic account for every household, and its first week of account opening was recognised by Guinness World Records. It is a national mission of the Government of India run by the Department of Financial Services, not an RBI scheme.
+1. PMJDY began with the goal of at least one basic account for every household and forms the Jan Dhan leg of the JAM trinity. It is a financial inclusion mission of the Government of India, not an RBI scheme.
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with '1 only': plausible confusion with a related concept.
@@ -507,8 +507,8 @@ Direct Benefit Transfer seeks to reduce leakages mainly by:
 
 - **A.** Raising the issue price of subsidised goods  _(error: pricing does not target leakages)_
 - **B.** Replacing cash subsidies with in-kind ones  _(error: DBT moves the other way)_
-- **C.** Routing benefits through state treasuries  _(error: this adds intermediaries)_
-- **D.** Crediting benefits straight to bank accounts ✅
+- **C.** Crediting benefits straight to bank accounts ✅
+- **D.** Routing benefits through state treasuries  _(error: this adds intermediaries)_
 
 **Working**
 
@@ -608,7 +608,7 @@ In the National Pension System, PRAN stands for:
 
 ## FNA-029 · L2 · medium · Insurance and pension schemes · foundation
 
-Pradhan Mantri Fasal Bima Yojana, launched in 2016, replaced:
+Pradhan Mantri Fasal Bima Yojana replaced which earlier crop insurance schemes?
 
 - **A.** NAIS and Modified NAIS ✅
 - **B.** Kisan Credit Card and RIDF  _(error: plausible confusion with a related concept)_
@@ -633,8 +633,8 @@ Which body implements Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB P
 
 - **A.** Insurance Regulatory and Development Authority  _(error: plausible confusion with a related concept)_
 - **B.** General Insurance Corporation of India  _(error: plausible confusion with a related concept)_
-- **C.** National Health Authority ✅
-- **D.** Employees' State Insurance Corporation  _(error: plausible confusion with a related concept)_
+- **C.** Employees' State Insurance Corporation  _(error: plausible confusion with a related concept)_
+- **D.** National Health Authority ✅
 
 **Working**
 
@@ -656,8 +656,8 @@ Consider the following statements:
 3. PMJJBY covers only death due to accident.
 Which of the statements given above is/are correct?
 
-- **A.** 1 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1 only  _(error: plausible confusion with a related concept)_
 - **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **D.** 2 only  _(error: plausible confusion with a related concept)_
 
@@ -678,8 +678,8 @@ Which of the statements given above is/are correct?
 The National Pension System was made mandatory for new entrants to central government service (other than the armed forces) joining on or after:
 
 - **A.** 1 May 2009  _(error: NPS was opened to all citizens from 2009)_
-- **B.** 1 April 2005  _(error: not the central government cut-off)_
-- **C.** 1 January 2004 ✅
+- **B.** 1 January 2004 ✅
+- **C.** 1 April 2005  _(error: not the central government cut-off)_
 - **D.** 1 April 2003  _(error: too early; the cut-off was January 2004)_
 
 **Working**
@@ -723,10 +723,10 @@ Consider the following statements about NPS accounts:
 3. A Tier II account can be opened without an active Tier I account.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **C.** 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 2 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 only  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 2 only ✅
 
 **Working**
 
@@ -765,14 +765,14 @@ Which feature distinguishes Atal Pension Yojana from the regular National Pensio
 
 Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) is best described as:
 
-- **A.** A voluntary contributory pension for unorganised workers ✅
-- **B.** A credit guarantee scheme for micro enterprises  _(error: that describes CGTMSE or CGFMU)_
-- **C.** A health insurance scheme for organised-sector workers  _(error: PM-SYM is a pension scheme)_
-- **D.** A wage-guarantee scheme for rural households  _(error: that describes MGNREGA)_
+- **A.** A credit guarantee scheme for micro enterprises  _(error: that describes CGTMSE or CGFMU)_
+- **B.** A health insurance scheme for organised-sector workers  _(error: PM-SYM is a pension scheme)_
+- **C.** A wage-guarantee scheme for rural households  _(error: that describes the rural employment guarantee under the VB-G RAM G Act, 2025)_
+- **D.** A voluntary contributory pension for unorganised workers ✅
 
 **Working**
 
-1. PM-SYM, run by the Ministry of Labour and Employment, is a voluntary, contributory pension scheme in which the Centre matches the worker's contribution. It promises a fixed monthly pension after the age of 60.
+1. PM-SYM is a contributory pension scheme that unorganised-sector workers choose to join, with the Government depositing an equal matching share every month. It provides an assured monthly pension from the age of 60.
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with 'A health insurance scheme for organised-sector workers': PM-SYM is a pension scheme.
@@ -850,9 +850,9 @@ Primary deficit equals fiscal deficit minus:
 Proceeds from disinvestment of government shares in public sector enterprises are classified as:
 
 - **A.** Tax revenue receipts  _(error: plausible confusion with a related concept)_
-- **B.** Debt capital receipts  _(error: plausible confusion with a related concept)_
-- **C.** Non-tax revenue receipts  _(error: plausible confusion with a related concept)_
-- **D.** Non-debt capital receipts ✅
+- **B.** Non-debt capital receipts ✅
+- **C.** Debt capital receipts  _(error: plausible confusion with a related concept)_
+- **D.** Non-tax revenue receipts  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -959,9 +959,9 @@ Which of the statements given above is/are correct?
 Which expression correctly gives the fiscal deficit?
 
 - **A.** Revenue expenditure - (revenue receipts + non-debt capital receipts)  _(error: capital expenditure must be included)_
-- **B.** Total expenditure - (revenue receipts + non-debt capital receipts) ✅
-- **C.** Total expenditure - revenue receipts - interest payments  _(error: subtracting interest gives a different measure)_
-- **D.** Total expenditure - (revenue receipts + all capital receipts)  _(error: all capital receipts include borrowings, so the gap would vanish)_
+- **B.** Total expenditure - revenue receipts - interest payments  _(error: subtracting interest gives a different measure)_
+- **C.** Total expenditure - (revenue receipts + all capital receipts)  _(error: all capital receipts include borrowings, so the gap would vanish)_
+- **D.** Total expenditure - (revenue receipts + non-debt capital receipts) ✅
 
 **Working**
 
@@ -981,8 +981,8 @@ Monetised deficit refers to:
 
 - **A.** Revenue deficit minus interest payments  _(error: this is not a standard deficit measure)_
 - **B.** Fiscal deficit financed by external borrowing  _(error: foreign loans are not monetisation)_
-- **C.** The rise in banks' holdings of G-secs  _(error: that is market borrowing, not monetisation)_
-- **D.** The rise in RBI's net credit to government ✅
+- **C.** The rise in RBI's net credit to government ✅
+- **D.** The rise in banks' holdings of G-secs  _(error: that is market borrowing, not monetisation)_
 
 **Working**
 
@@ -1006,8 +1006,8 @@ Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: plausible confusion with a related concept)_
 - **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **C.** 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only ✅
+- **C.** 1 and 2 only ✅
+- **D.** 2 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1023,7 +1023,7 @@ Which of the statements given above is/are correct?
 
 ## FNA-048 · L3 · hard · Budget concepts and approach · officer
 
-The FRBM Review Committee chaired by N. K. Singh recommended which variable as the medium-term anchor of fiscal policy?
+The FRBM Review Committee recommended which variable as the principal anchor of fiscal policy?
 
 - **A.** Primary deficit  _(error: not the recommended anchor)_
 - **B.** Revenue deficit  _(error: it was not proposed as the anchor)_
@@ -1032,7 +1032,7 @@ The FRBM Review Committee chaired by N. K. Singh recommended which variable as t
 
 **Working**
 
-1. The committee proposed the debt-to-GDP ratio as the medium-term anchor, with the fiscal deficit as the operational target. A later amendment to the FRBM Act moved in this direction.
+1. The committee recommended a sustainable debt path, expressed as a debt-to-GDP ratio, as the principal anchor of fiscal policy. The Government later adopted a debt rule with the fiscal deficit as the key operational parameter.
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with 'Revenue deficit': it was not proposed as the anchor.
@@ -1090,8 +1090,8 @@ The Contingency Fund of India is placed at the disposal of:
 
 - **A.** The Finance Minister  _(error: plausible confusion with a related concept)_
 - **B.** The CAG  _(error: plausible confusion with a related concept)_
-- **C.** The President ✅
-- **D.** The Speaker  _(error: plausible confusion with a related concept)_
+- **C.** The Speaker  _(error: plausible confusion with a related concept)_
+- **D.** The President ✅
 
 **Working**
 
@@ -1262,18 +1262,18 @@ Which of the statements given above is/are correct?
 
 ## FNA-059 · L4 · hard · Budget documents and the budget process ⚠ · officer
 
-Tax provisions in a Finance Bill can take effect from the date of introduction, before the Bill is passed, by virtue of the:
+A provision in a Bill that imposes or increases a duty of customs or excise can take effect before the Bill is passed, by virtue of the:
 
-- **A.** Provisional Collection of Taxes Act, 1931 ✅
-- **B.** Contingency Fund of India Act, 1950  _(error: that Act deals with unforeseen expenditure)_
-- **C.** Fiscal Responsibility and Budget Management Act, 2003  _(error: that Act deals with fiscal targets)_
-- **D.** Article 117 of the Constitution  _(error: that Article deals with Financial Bills)_
+- **A.** Contingency Fund of India Act, 1950  _(error: that Act deals with unforeseen expenditure)_
+- **B.** Fiscal Responsibility and Budget Management Act, 2003  _(error: that Act deals with fiscal targets)_
+- **C.** Article 117 of the Constitution  _(error: that Article deals with Financial Bills)_
+- **D.** Provisional Collection of Taxes Act, 2023 ✅
 
 **Working**
 
-1. The 1931 Act lets a declared provision of a Bill imposing or increasing a tax have immediate effect. The declaration has force only for a limited period and lapses if the provision is not enacted in time.
+1. The 2023 Act, which repealed the Provisional Collection of Taxes Act, 1931, gives a declared provision the force of law once the day of the Bill's introduction ends. It lapses on the seventy-fifth day after introduction unless enacted earlier.
 
-**Formula:** Basis: Provisional Collection of Taxes Act, 1931  
+**Formula:** Basis: Provisional Collection of Taxes Act, 2023, ss. 3-4  
 **Trap:** Do not confuse the answer with 'Fiscal Responsibility and Budget Management Act, 2003': that Act deals with fiscal targets.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -1350,8 +1350,8 @@ Under which Article of the Constitution is the Economic Survey presented?
 
 - **A.** Article 112  _(error: plausible confusion with a related concept)_
 - **B.** Article 280  _(error: plausible confusion with a related concept)_
-- **C.** Article 113  _(error: plausible confusion with a related concept)_
-- **D.** No Article requires it ✅
+- **C.** No Article requires it ✅
+- **D.** Article 113  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1436,10 +1436,10 @@ Consider the following statements about the Economic Survey:
 3. It is not required by the Constitution.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only ✅
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
+- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **C.** 1 only  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only ✅
 
 **Working**
 
@@ -1504,8 +1504,8 @@ Which of the statements given above is/are correct?
 Why does an Economic Survey tabled in late January give an estimate, rather than a final figure, for growth in the financial year then ending?
 
 - **A.** The CAG must first audit the GDP figure  _(error: the CAG audits government accounts, not GDP)_
-- **B.** GDP is measured only once in five years  _(error: GDP is estimated every year and every quarter)_
-- **C.** The financial year is not yet over ✅
+- **B.** The financial year is not yet over ✅
+- **C.** GDP is measured only once in five years  _(error: GDP is estimated every year and every quarter)_
 - **D.** The NSO does not publish GDP data  _(error: the NSO compiles India's national accounts)_
 
 **Working**
@@ -1525,8 +1525,8 @@ Why does an Economic Survey tabled in late January give an estimate, rather than
 Which of the following is a constitutionally mandated budget document, unlike the Economic Survey?
 
 - **A.** Mid-Year Economic Analysis  _(error: a Ministry of Finance review)_
-- **B.** Key to Budget Documents  _(error: a guide to the documents)_
-- **C.** Annual Financial Statement ✅
+- **B.** Annual Financial Statement ✅
+- **C.** Key to Budget Documents  _(error: a guide to the documents)_
 - **D.** Budget at a Glance  _(error: an explanatory document)_
 
 **Working**
@@ -1545,9 +1545,9 @@ Which of the following is a constitutionally mandated budget document, unlike th
 
 An analyst wants the government's own assessment of the economy's growth outlook and policy rationale, released ahead of the Budget. Which document should she consult?
 
-- **A.** Economic Survey ✅
-- **B.** Annual Financial Statement  _(error: it gives receipt and expenditure estimates)_
-- **C.** Appropriation Act  _(error: it authorises withdrawals)_
+- **A.** Annual Financial Statement  _(error: it gives receipt and expenditure estimates)_
+- **B.** Appropriation Act  _(error: it authorises withdrawals)_
+- **C.** Economic Survey ✅
 - **D.** Demands for Grants  _(error: these seek funds ministry by ministry)_
 
 **Working**
@@ -1587,8 +1587,8 @@ The total dependency ratio compares the combined population of which age groups 
 
 A total fertility rate (TFR) of about how many children per woman is generally treated as the replacement level of fertility?
 
-- **A.** 1.5  _(error: plausible confusion with a related concept)_
-- **B.** 2.1 ✅
+- **A.** 2.1 ✅
+- **B.** 1.5  _(error: plausible confusion with a related concept)_
 - **C.** 3.0  _(error: plausible confusion with a related concept)_
 - **D.** 2.8  _(error: plausible confusion with a related concept)_
 
@@ -1650,9 +1650,9 @@ Total fertility rate (TFR) is the average number of children a woman would bear 
 
 In the Census of India, the sex ratio is expressed as the number of:
 
-- **A.** Females per 1,000 males ✅
-- **B.** Births per 1,000 females  _(error: plausible confusion with a related concept)_
-- **C.** Females per 100 persons  _(error: plausible confusion with a related concept)_
+- **A.** Births per 1,000 females  _(error: plausible confusion with a related concept)_
+- **B.** Females per 100 persons  _(error: plausible confusion with a related concept)_
+- **C.** Females per 1,000 males ✅
 - **D.** Males per 1,000 females  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1743,9 +1743,9 @@ Consider the following statements about the demographic dividend:
 Which of the statements given above is/are correct?
 
 - **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 2 and 3 only ✅
+- **B.** 2 and 3 only ✅
+- **C.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1764,8 +1764,8 @@ Which of the statements given above is/are correct?
 A country's TFR has fallen below replacement level, yet its population keeps growing for several decades. This is best explained by:
 
 - **A.** Demographic dividend  _(error: plausible confusion with a related concept)_
-- **B.** Population momentum ✅
-- **C.** Malthusian trap  _(error: plausible confusion with a related concept)_
+- **B.** Malthusian trap  _(error: plausible confusion with a related concept)_
+- **C.** Population momentum ✅
 - **D.** Rising dependency ratio  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1780,39 +1780,14 @@ A country's TFR has fallen below replacement level, yet its population keeps gro
 
 ---
 
-## FNA-083 · L3 · hard · Demographic trends · officer
-
-Consider the following statements about the history of the Census in India:
-1. The first, non-synchronous, Census was conducted around 1872.
-2. The first synchronous Census was held in 1881.
-3. 1921 is called the 'year of the great divide' because population grew continuously after it.
-Which of the statements given above is/are correct?
-
-- **A.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3 ✅
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The Census of 1872 was not synchronous, while 1881 saw the first synchronous all-India enumeration. Population fell between 1911 and 1921 and has risen in every Census since, hence the term 'great divide' for 1921.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with '1 and 2 only': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## FNA-084 · L2 · medium · Demographic trends · officer
+## FNA-083 · L2 · medium · Demographic trends · officer
 
 Replacement-level fertility is set slightly above 2.0 children per woman mainly to allow for:
 
-- **A.** Mortality and sex ratio at birth ✅
-- **B.** A later age at marriage  _(error: plausible confusion with a related concept)_
-- **C.** Rising life expectancy  _(error: plausible confusion with a related concept)_
-- **D.** International migration flows  _(error: plausible confusion with a related concept)_
+- **A.** International migration flows  _(error: plausible confusion with a related concept)_
+- **B.** Rising life expectancy  _(error: plausible confusion with a related concept)_
+- **C.** Mortality and sex ratio at birth ✅
+- **D.** A later age at marriage  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1826,14 +1801,14 @@ Replacement-level fertility is set slightly above 2.0 children per woman mainly 
 
 ---
 
-## FNA-085 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-084 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 The Equal Remuneration Act, which required equal pay for men and women for the same work or work of a similar nature, was enacted in:
 
 - **A.** 2005  _(error: plausible confusion with a related concept)_
-- **B.** 1976 ✅
+- **B.** 1986  _(error: plausible confusion with a related concept)_
 - **C.** 1961  _(error: plausible confusion with a related concept)_
-- **D.** 1986  _(error: plausible confusion with a related concept)_
+- **D.** 1976 ✅
 
 **Working**
 
@@ -1847,14 +1822,14 @@ The Equal Remuneration Act, which required equal pay for men and women for the s
 
 ---
 
-## FNA-086 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-085 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 The Maternity Benefit Act, which regulates the employment of women for certain periods before and after childbirth, was enacted in:
 
 - **A.** 2005  _(error: plausible confusion with a related concept)_
-- **B.** 1961 ✅
+- **B.** 1948  _(error: plausible confusion with a related concept)_
 - **C.** 1976  _(error: plausible confusion with a related concept)_
-- **D.** 1948  _(error: plausible confusion with a related concept)_
+- **D.** 1961 ✅
 
 **Working**
 
@@ -1868,14 +1843,14 @@ The Maternity Benefit Act, which regulates the employment of women for certain p
 
 ---
 
-## FNA-087 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-086 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 The Protection of Women from Domestic Violence Act was enacted in which year?
 
 - **A.** 1961  _(error: plausible confusion with a related concept)_
-- **B.** 1995  _(error: plausible confusion with a related concept)_
+- **B.** 2005 ✅
 - **C.** 2013  _(error: plausible confusion with a related concept)_
-- **D.** 2005 ✅
+- **D.** 1995  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1889,14 +1864,14 @@ The Protection of Women from Domestic Violence Act was enacted in which year?
 
 ---
 
-## FNA-088 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-087 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, complaints from an establishment with fewer than how many workers go to the Local Committee because it has no internal committee?
 
 - **A.** 10 workers ✅
-- **B.** 20 workers  _(error: plausible confusion with a related concept)_
-- **C.** 50 workers  _(error: plausible confusion with a related concept)_
-- **D.** 5 workers  _(error: plausible confusion with a related concept)_
+- **B.** 50 workers  _(error: plausible confusion with a related concept)_
+- **C.** 5 workers  _(error: plausible confusion with a related concept)_
+- **D.** 20 workers  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1910,13 +1885,13 @@ Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and R
 
 ---
 
-## FNA-089 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-088 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 Which Article of the Constitution abolishes untouchability and forbids its practice in any form?
 
-- **A.** Article 17 ✅
-- **B.** Article 15  _(error: plausible confusion with a related concept)_
-- **C.** Article 18  _(error: plausible confusion with a related concept)_
+- **A.** Article 15  _(error: plausible confusion with a related concept)_
+- **B.** Article 18  _(error: plausible confusion with a related concept)_
+- **C.** Article 17 ✅
 - **D.** Article 14  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -1931,14 +1906,14 @@ Which Article of the Constitution abolishes untouchability and forbids its pract
 
 ---
 
-## FNA-090 · L1 · easy · Gender issues and social justice ⚠ · foundation
+## FNA-089 · L1 · easy · Gender issues and social justice ⚠ · foundation
 
 Article 243D provides that the seats reserved for women in every Panchayat shall be not less than:
 
-- **A.** One-fourth  _(error: plausible confusion with a related concept)_
+- **A.** One-half  _(error: plausible confusion with a related concept)_
 - **B.** One-third ✅
-- **C.** One-half  _(error: plausible confusion with a related concept)_
-- **D.** Two-fifths  _(error: plausible confusion with a related concept)_
+- **C.** Two-fifths  _(error: plausible confusion with a related concept)_
+- **D.** One-fourth  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -1952,7 +1927,7 @@ Article 243D provides that the seats reserved for women in every Panchayat shall
 
 ---
 
-## FNA-091 · L3 · hard · Gender issues and social justice ⚠ · officer
+## FNA-090 · L3 · hard · Gender issues and social justice ⚠ · officer
 
 Consider the following statements:
 1. Article 39(d) directs the State to secure equal pay for equal work for both men and women.
@@ -1960,10 +1935,10 @@ Consider the following statements:
 3. Article 46 directs the State to promote the educational and economic interests of Scheduled Castes, Scheduled Tribes and other weaker sections.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only ✅
-- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only ✅
 
 **Working**
 
@@ -1977,14 +1952,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-092 · L2 · medium · Gender issues and social justice ⚠ · officer
+## FNA-091 · L2 · medium · Gender issues and social justice ⚠ · officer
 
 Which Article of the Constitution prohibits traffic in human beings and begar or other similar forms of forced labour?
 
-- **A.** Article 24  _(error: bars employment of children below 14 in factories, mines and hazardous work)_
-- **B.** Article 19  _(error: guarantees six freedoms to citizens)_
-- **C.** Article 21  _(error: protects life and personal liberty)_
-- **D.** Article 23 ✅
+- **A.** Article 19  _(error: guarantees six freedoms to citizens)_
+- **B.** Article 23 ✅
+- **C.** Article 24  _(error: bars employment of children below 14 in factories, mines and hazardous work)_
+- **D.** Article 21  _(error: protects life and personal liberty)_
 
 **Working**
 
@@ -1998,7 +1973,7 @@ Which Article of the Constitution prohibits traffic in human beings and begar or
 
 ---
 
-## FNA-093 · L3 · hard · Gender issues and social justice ⚠ · officer
+## FNA-092 · L3 · hard · Gender issues and social justice ⚠ · officer
 
 Consider the following statements about the Protection of Women from Domestic Violence Act, 2005:
 1. Its definition of domestic violence covers economic abuse.
@@ -2006,9 +1981,9 @@ Consider the following statements about the Protection of Women from Domestic Vi
 3. It provides only criminal punishment and no civil reliefs such as residence orders.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
+- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 2 only ✅
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2023,7 +1998,7 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-094 · L3 · hard · Gender issues and social justice ⚠ · officer
+## FNA-093 · L3 · hard · Gender issues and social justice ⚠ · officer
 
 Consider the following statements:
 1. Article 243T provides for reservation of seats for women in Municipalities.
@@ -2031,10 +2006,10 @@ Consider the following statements:
 3. Seats reserved for women in Panchayats must remain fixed to the same constituencies permanently.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1 and 2 only ✅
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 2 only ✅
+- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2048,14 +2023,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-095 · L3 · hard · Gender issues and social justice ⚠ · officer
+## FNA-094 · L3 · hard · Gender issues and social justice ⚠ · officer
 
 The constitutional basis that allows the State to make special provisions for women and children, despite the bar on sex-based discrimination, is:
 
-- **A.** Article 19(1)  _(error: plausible confusion with a related concept)_
-- **B.** Article 16(4)  _(error: plausible confusion with a related concept)_
-- **C.** Article 15(3) ✅
-- **D.** Article 14  _(error: plausible confusion with a related concept)_
+- **A.** Article 14  _(error: plausible confusion with a related concept)_
+- **B.** Article 15(3) ✅
+- **C.** Article 16(4)  _(error: plausible confusion with a related concept)_
+- **D.** Article 19(1)  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2069,7 +2044,7 @@ The constitutional basis that allows the State to make special provisions for wo
 
 ---
 
-## FNA-096 · L4 · hard · Gender issues and social justice ⚠ · officer
+## FNA-095 · L4 · hard · Gender issues and social justice ⚠ · officer
 
 Consider the following statements:
 1. Article 42 directs the State to make provision for just and humane conditions of work and for maternity relief.
@@ -2077,10 +2052,10 @@ Consider the following statements:
 3. A woman can approach the Supreme Court under Article 32 to enforce Article 42 directly.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only ✅
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 and 2 only ✅
+- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2094,12 +2069,12 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-097 · L1 · easy · Measurement of growth — national income and per capita income · foundation
+## FNA-096 · L1 · easy · Measurement of growth — national income and per capita income · foundation
 
 Gross National Product (GNP) is equal to Gross Domestic Product (GDP) plus:
 
-- **A.** Consumption of fixed capital  _(error: plausible confusion with a related concept)_
-- **B.** Net factor income from abroad ✅
+- **A.** Net factor income from abroad ✅
+- **B.** Consumption of fixed capital  _(error: plausible confusion with a related concept)_
 - **C.** Net indirect taxes on products  _(error: plausible confusion with a related concept)_
 - **D.** Net exports of goods and services  _(error: plausible confusion with a related concept)_
 
@@ -2115,14 +2090,14 @@ Gross National Product (GNP) is equal to Gross Domestic Product (GDP) plus:
 
 ---
 
-## FNA-098 · L1 · easy · Measurement of growth — national income and per capita income · foundation
+## FNA-097 · L1 · easy · Measurement of growth — national income and per capita income · foundation
 
 Net National Product (NNP) is obtained from GNP by deducting:
 
 - **A.** Subsidies  _(error: plausible confusion with a related concept)_
-- **B.** Net factor income from abroad  _(error: plausible confusion with a related concept)_
-- **C.** Net indirect taxes  _(error: plausible confusion with a related concept)_
-- **D.** Depreciation ✅
+- **B.** Net indirect taxes  _(error: plausible confusion with a related concept)_
+- **C.** Depreciation ✅
+- **D.** Net factor income from abroad  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2136,12 +2111,12 @@ Net National Product (NNP) is obtained from GNP by deducting:
 
 ---
 
-## FNA-099 · L1 · easy · Measurement of growth — national income and per capita income · foundation
+## FNA-098 · L1 · easy · Measurement of growth — national income and per capita income · foundation
 
 Per capita income of a country is calculated by dividing its national income by its:
 
-- **A.** Labour force  _(error: plausible confusion with a related concept)_
-- **B.** Number of households  _(error: plausible confusion with a related concept)_
+- **A.** Number of households  _(error: plausible confusion with a related concept)_
+- **B.** Labour force  _(error: plausible confusion with a related concept)_
 - **C.** Total population ✅
 - **D.** Working population  _(error: plausible confusion with a related concept)_
 
@@ -2157,14 +2132,14 @@ Per capita income of a country is calculated by dividing its national income by 
 
 ---
 
-## FNA-100 · L1 · easy · Measurement of growth — national income and per capita income · foundation
+## FNA-099 · L1 · easy · Measurement of growth — national income and per capita income · foundation
 
 GDP measured at constant (base-year) prices is known as:
 
-- **A.** Potential GDP  _(error: plausible confusion with a related concept)_
-- **B.** Nominal GDP  _(error: plausible confusion with a related concept)_
+- **A.** Per capita GDP  _(error: plausible confusion with a related concept)_
+- **B.** Potential GDP  _(error: plausible confusion with a related concept)_
 - **C.** Real GDP ✅
-- **D.** Per capita GDP  _(error: plausible confusion with a related concept)_
+- **D.** Nominal GDP  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2178,14 +2153,14 @@ GDP measured at constant (base-year) prices is known as:
 
 ---
 
-## FNA-101 · L1 · easy · Measurement of growth — national income and per capita income · foundation
+## FNA-100 · L1 · easy · Measurement of growth — national income and per capita income · foundation
 
 The GDP deflator is calculated as:
 
-- **A.** Real GDP / Population x 100  _(error: plausible confusion with a related concept)_
-- **B.** Nominal GDP / Real GDP x 100 ✅
+- **A.** Nominal GDP / Real GDP x 100 ✅
+- **B.** Nominal GDP - Real GDP  _(error: plausible confusion with a related concept)_
 - **C.** Real GDP / Nominal GDP x 100  _(error: plausible confusion with a related concept)_
-- **D.** Nominal GDP - Real GDP  _(error: plausible confusion with a related concept)_
+- **D.** Real GDP / Population x 100  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2199,14 +2174,14 @@ The GDP deflator is calculated as:
 
 ---
 
-## FNA-102 · L2 · medium · Measurement of growth — national income and per capita income · foundation
+## FNA-101 · L2 · medium · Measurement of growth — national income and per capita income · foundation
 
 GDP at factor cost is obtained from GDP at market prices by:
 
-- **A.** Subtracting depreciation  _(error: plausible confusion with a related concept)_
+- **A.** Subtracting net factor income  _(error: plausible confusion with a related concept)_
 - **B.** Subtracting net indirect taxes ✅
-- **C.** Subtracting net factor income  _(error: plausible confusion with a related concept)_
-- **D.** Adding net indirect taxes  _(error: plausible confusion with a related concept)_
+- **C.** Adding net indirect taxes  _(error: plausible confusion with a related concept)_
+- **D.** Subtracting depreciation  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2220,7 +2195,7 @@ GDP at factor cost is obtained from GDP at market prices by:
 
 ---
 
-## FNA-103 · L3 · hard · Measurement of growth — national income and per capita income · officer
+## FNA-102 · L3 · hard · Measurement of growth — national income and per capita income · officer
 
 Consider the following statements about valuation in national accounts:
 1. GVA at basic prices = GVA at factor cost + production taxes - production subsidies.
@@ -2228,9 +2203,9 @@ Consider the following statements about valuation in national accounts:
 3. Land revenue is an example of a product tax.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
-- **C.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 1 and 2 only ✅
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2245,13 +2220,13 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-104 · L2 · medium · Measurement of growth — national income and per capita income · officer
+## FNA-103 · L2 · medium · Measurement of growth — national income and per capita income · officer
 
 In a year, an economy's nominal GDP is 220 and its real GDP is 200. What is the GDP deflator?
 
-- **A.** 120  _(error: plausible confusion with a related concept)_
+- **A.** 100  _(error: plausible confusion with a related concept)_
 - **B.** 110 ✅
-- **C.** 100  _(error: plausible confusion with a related concept)_
+- **C.** 120  _(error: plausible confusion with a related concept)_
 - **D.** 90.9  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2266,13 +2241,13 @@ In a year, an economy's nominal GDP is 220 and its real GDP is 200. What is the 
 
 ---
 
-## FNA-105 · L3 · hard · Measurement of growth — national income and per capita income · officer
+## FNA-104 · L3 · hard · Measurement of growth — national income and per capita income · officer
 
 In conventional national accounting, the term 'national income' refers to:
 
 - **A.** NNP at factor cost ✅
-- **B.** NDP at factor cost  _(error: plausible confusion with a related concept)_
-- **C.** GNP at market prices  _(error: plausible confusion with a related concept)_
+- **B.** GNP at market prices  _(error: plausible confusion with a related concept)_
+- **C.** NDP at factor cost  _(error: plausible confusion with a related concept)_
 - **D.** GDP at market prices  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -2287,14 +2262,14 @@ In conventional national accounting, the term 'national income' refers to:
 
 ---
 
-## FNA-106 · L2 · medium · Measurement of growth — national income and per capita income · officer
+## FNA-105 · L2 · medium · Measurement of growth — national income and per capita income · officer
 
 A farmer sells wheat worth 100 to a miller, the miller sells flour worth 150 to a baker, and the baker sells bread worth 200 to consumers. With no other activity, how much do these transactions add to GDP?
 
-- **A.** 450  _(error: plausible confusion with a related concept)_
+- **A.** 150  _(error: plausible confusion with a related concept)_
 - **B.** 200 ✅
 - **C.** 350  _(error: plausible confusion with a related concept)_
-- **D.** 150  _(error: plausible confusion with a related concept)_
+- **D.** 450  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2308,7 +2283,7 @@ A farmer sells wheat worth 100 to a miller, the miller sells flour worth 150 to 
 
 ---
 
-## FNA-107 · L3 · hard · Measurement of growth — national income and per capita income · officer
+## FNA-106 · L3 · hard · Measurement of growth — national income and per capita income · officer
 
 Consider the following statements about what is counted in GDP:
 1. Old-age pensions paid by the government are excluded because they are transfer payments.
@@ -2316,8 +2291,8 @@ Consider the following statements about what is counted in GDP:
 3. The full sale value of a second-hand car is included in the year of resale.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 - **C.** 1 and 2 only ✅
 - **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
@@ -2333,13 +2308,13 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-108 · L3 · hard · Measurement of growth — national income and per capita income · officer
+## FNA-107 · L3 · hard · Measurement of growth — national income and per capita income · officer
 
 Statisticians periodically revise the base year of national accounts series mainly to:
 
-- **A.** Align with the fiscal calendar  _(error: plausible confusion with a related concept)_
-- **B.** Remove the effect of inflation  _(error: plausible confusion with a related concept)_
-- **C.** Raise the reported growth rate  _(error: plausible confusion with a related concept)_
+- **A.** Remove the effect of inflation  _(error: plausible confusion with a related concept)_
+- **B.** Raise the reported growth rate  _(error: plausible confusion with a related concept)_
+- **C.** Align with the fiscal calendar  _(error: plausible confusion with a related concept)_
 - **D.** Reflect structural change ✅
 
 **Working**
@@ -2354,14 +2329,14 @@ Statisticians periodically revise the base year of national accounts series main
 
 ---
 
-## FNA-109 · L1 · easy · Multiculturalism ⚠ · foundation
+## FNA-108 · L1 · easy · Multiculturalism ⚠ · foundation
 
 Which Article grants religious and linguistic minorities the right to establish and administer educational institutions of their choice?
 
-- **A.** Article 29  _(error: plausible confusion with a related concept)_
-- **B.** Article 30 ✅
-- **C.** Article 32  _(error: plausible confusion with a related concept)_
-- **D.** Article 25  _(error: plausible confusion with a related concept)_
+- **A.** Article 30 ✅
+- **B.** Article 32  _(error: plausible confusion with a related concept)_
+- **C.** Article 25  _(error: plausible confusion with a related concept)_
+- **D.** Article 29  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2375,12 +2350,12 @@ Which Article grants religious and linguistic minorities the right to establish 
 
 ---
 
-## FNA-110 · L1 · easy · Multiculturalism ⚠ · foundation
+## FNA-109 · L1 · easy · Multiculturalism ⚠ · foundation
 
 Article 29(1) protects the right of any section of citizens to conserve its distinct:
 
-- **A.** Dress, diet or customs  _(error: plausible confusion with a related concept)_
-- **B.** Caste, creed or clan  _(error: plausible confusion with a related concept)_
+- **A.** Caste, creed or clan  _(error: plausible confusion with a related concept)_
+- **B.** Dress, diet or customs  _(error: plausible confusion with a related concept)_
 - **C.** Language, script or culture ✅
 - **D.** Property, trade or occupation  _(error: plausible confusion with a related concept)_
 
@@ -2396,14 +2371,14 @@ Article 29(1) protects the right of any section of citizens to conserve its dist
 
 ---
 
-## FNA-111 · L1 · easy · Multiculturalism ⚠ · foundation
+## FNA-110 · L1 · easy · Multiculturalism ⚠ · foundation
 
 Article 350A of the Constitution relates to:
 
 - **A.** Language of the Supreme Court  _(error: plausible confusion with a related concept)_
-- **B.** Instruction in the mother tongue at primary stage ✅
-- **C.** Appointment of the Special Officer for minorities  _(error: plausible confusion with a related concept)_
-- **D.** Official language of the Union  _(error: plausible confusion with a related concept)_
+- **B.** Appointment of the Special Officer for minorities  _(error: plausible confusion with a related concept)_
+- **C.** Official language of the Union  _(error: plausible confusion with a related concept)_
+- **D.** Instruction in the mother tongue at primary stage ✅
 
 **Working**
 
@@ -2417,14 +2392,14 @@ Article 350A of the Constitution relates to:
 
 ---
 
-## FNA-112 · L1 · easy · Multiculturalism ⚠ · foundation
+## FNA-111 · L1 · easy · Multiculturalism ⚠ · foundation
 
 Which constitutional provision creates the office of the Special Officer for Linguistic Minorities?
 
 - **A.** Article 338  _(error: plausible confusion with a related concept)_
-- **B.** Article 343  _(error: plausible confusion with a related concept)_
-- **C.** Article 350B ✅
-- **D.** Article 350A  _(error: plausible confusion with a related concept)_
+- **B.** Article 350B ✅
+- **C.** Article 350A  _(error: plausible confusion with a related concept)_
+- **D.** Article 343  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2438,14 +2413,14 @@ Which constitutional provision creates the office of the Special Officer for Lin
 
 ---
 
-## FNA-113 · L1 · easy · Multiculturalism ⚠ · foundation
+## FNA-112 · L1 · easy · Multiculturalism ⚠ · foundation
 
 The Eighth Schedule of the Constitution deals with:
 
 - **A.** Tribal area administration  _(error: plausible confusion with a related concept)_
 - **B.** Languages ✅
-- **C.** Anti-defection law  _(error: plausible confusion with a related concept)_
-- **D.** Union and State Lists  _(error: plausible confusion with a related concept)_
+- **C.** Union and State Lists  _(error: plausible confusion with a related concept)_
+- **D.** Anti-defection law  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2459,14 +2434,14 @@ The Eighth Schedule of the Constitution deals with:
 
 ---
 
-## FNA-114 · L1 · easy · Multiculturalism · foundation
+## FNA-113 · L1 · easy · Multiculturalism · foundation
 
 The 'salad bowl' metaphor for a multicultural society suggests that cultural groups:
 
 - **A.** Coexist yet keep distinct identities ✅
 - **B.** Adopt the majority culture entirely  _(error: plausible confusion with a related concept)_
-- **C.** Live in complete isolation  _(error: plausible confusion with a related concept)_
-- **D.** Merge into one uniform culture  _(error: plausible confusion with a related concept)_
+- **C.** Merge into one uniform culture  _(error: plausible confusion with a related concept)_
+- **D.** Live in complete isolation  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2480,7 +2455,7 @@ The 'salad bowl' metaphor for a multicultural society suggests that cultural gro
 
 ---
 
-## FNA-115 · L3 · hard · Multiculturalism ⚠ · officer
+## FNA-114 · L3 · hard · Multiculturalism ⚠ · officer
 
 Consider the following statements:
 1. Article 29(1) is available to any section of citizens having a distinct language, script or culture.
@@ -2488,8 +2463,8 @@ Consider the following statements:
 3. Article 29(2) bars denial of admission to a State-maintained or State-aided institution on grounds only of religion, race, caste or language.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **C.** 1 and 3 only ✅
 - **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
 
@@ -2505,7 +2480,7 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-116 · L3 · hard · Multiculturalism ⚠ · officer
+## FNA-115 · L3 · hard · Multiculturalism ⚠ · officer
 
 Consider the following statements about the Special Officer for Linguistic Minorities:
 1. The officer is appointed by the President.
@@ -2515,8 +2490,8 @@ Which of the statements given above is/are correct?
 
 - **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **B.** 1, 2 and 3 ✅
-- **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 only  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2530,14 +2505,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-117 · L2 · medium · Multiculturalism ⚠ · officer
+## FNA-116 · L2 · medium · Multiculturalism ⚠ · officer
 
 The fundamental duty to value and preserve the rich heritage of the country's composite culture is found in:
 
-- **A.** Article 48A  _(error: plausible confusion with a related concept)_
-- **B.** Article 51A ✅
-- **C.** Article 29  _(error: plausible confusion with a related concept)_
-- **D.** Article 49  _(error: plausible confusion with a related concept)_
+- **A.** Article 51A ✅
+- **B.** Article 49  _(error: plausible confusion with a related concept)_
+- **C.** Article 48A  _(error: plausible confusion with a related concept)_
+- **D.** Article 29  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2551,14 +2526,14 @@ The fundamental duty to value and preserve the rich heritage of the country's co
 
 ---
 
-## FNA-118 · L2 · medium · Multiculturalism · officer
+## FNA-117 · L2 · medium · Multiculturalism · officer
 
 A government requires immigrant communities to give up their own languages and customs and adopt those of the majority. This policy reflects:
 
-- **A.** Cultural pluralism  _(error: plausible confusion with a related concept)_
+- **A.** Assimilation ✅
 - **B.** Multiculturalism  _(error: plausible confusion with a related concept)_
-- **C.** Assimilation ✅
-- **D.** Secularism  _(error: plausible confusion with a related concept)_
+- **C.** Secularism  _(error: plausible confusion with a related concept)_
+- **D.** Cultural pluralism  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2572,7 +2547,7 @@ A government requires immigrant communities to give up their own languages and c
 
 ---
 
-## FNA-119 · L3 · hard · Multiculturalism ⚠ · officer
+## FNA-118 · L3 · hard · Multiculturalism ⚠ · officer
 
 Consider the following statements:
 1. Under Article 343, the official language of the Union is Hindi in Devanagari script.
@@ -2580,8 +2555,8 @@ Consider the following statements:
 3. Every language in the Eighth Schedule automatically becomes an official language of every State.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
+- **A.** 1 and 2 only ✅
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 - **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 - **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
@@ -2597,18 +2572,18 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-120 · L2 · medium · Multiculturalism · officer
+## FNA-119 · L2 · medium · Multiculturalism · officer
 
-The States Reorganisation Commission, whose report led to the reorganisation of States largely along linguistic lines in 1956, was chaired by:
+The States Reorganisation Commission, whose report led to the reorganisation of States largely along linguistic lines, was chaired by:
 
-- **A.** K. M. Panikkar  _(error: plausible confusion with a related concept)_
-- **B.** H. N. Kunzru  _(error: plausible confusion with a related concept)_
+- **A.** Fazl Ali ✅
+- **B.** K. M. Panikkar  _(error: plausible confusion with a related concept)_
 - **C.** S. K. Dhar  _(error: plausible confusion with a related concept)_
-- **D.** Fazl Ali ✅
+- **D.** H. N. Kunzru  _(error: plausible confusion with a related concept)_
 
 **Working**
 
-1. The Commission was headed by Justice Fazl Ali, with Panikkar and Kunzru as members. Its report formed the basis of the States Reorganisation Act, 1956.
+1. The Commission was headed by Justice Fazl Ali, with Panikkar and Kunzru as members. Its report formed the basis of the States Reorganisation Act.
 
 **Formula:** Basis: concept  
 **Trap:** Do not confuse the answer with 'S. K. Dhar': plausible confusion with a related concept.
@@ -2618,56 +2593,56 @@ The States Reorganisation Commission, whose report led to the reorganisation of 
 
 ---
 
+## FNA-120 · L1 · easy · Poverty alleviation and employment generation in India ⚠ · foundation
+
+The Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 guarantees each rural household whose adult members volunteer for unskilled manual work not less than how many days of employment in a financial year?
+
+- **A.** 150 days  _(error: plausible confusion with a related concept)_
+- **B.** 125 days ✅
+- **C.** 200 days  _(error: plausible confusion with a related concept)_
+- **D.** 100 days  _(error: plausible confusion with a related concept)_
+
+**Working**
+
+1. Section 5(1) guarantees not less than one hundred and twenty-five days of employment in a financial year to every such household; the Act describes this as an enhanced guarantee and provides for the repeal of MGNREGA. Governments may provide work beyond the guaranteed period.
+
+**Formula:** Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5  
+**Trap:** Do not confuse the answer with '100 days': plausible confusion with a related concept.
+
+**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
+
+
+---
+
 ## FNA-121 · L1 · easy · Poverty alleviation and employment generation in India ⚠ · foundation
 
-The Mahatma Gandhi National Rural Employment Guarantee Act guarantees each rural household at least how many days of wage employment in a financial year?
+Under the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, States notify in advance a pause on works during peak sowing and harvesting seasons aggregating to how many days in a financial year?
 
-- **A.** 200 days  _(error: plausible confusion with a related concept)_
-- **B.** 100 days ✅
-- **C.** 150 days  _(error: plausible confusion with a related concept)_
-- **D.** 50 days  _(error: plausible confusion with a related concept)_
+- **A.** 90 days  _(error: plausible confusion with a related concept)_
+- **B.** 60 days ✅
+- **C.** 45 days  _(error: plausible confusion with a related concept)_
+- **D.** 30 days  _(error: plausible confusion with a related concept)_
 
 **Working**
 
-1. The Act guarantees at least one hundred days of unskilled manual wage employment per rural household in a financial year. States may provide more days from their own resources.
+1. Section 6 requires State Governments to notify in advance a period aggregating to sixty days in a financial year, covering peak agricultural seasons, during which no works are undertaken. This is meant to keep agricultural labour available at sowing and harvest.
 
-**Formula:** Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3  
-**Trap:** Do not confuse the answer with '50 days': plausible confusion with a related concept.
+**Formula:** Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6  
+**Trap:** Do not confuse the answer with '30 days': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
 
 ---
 
-## FNA-122 · L1 · easy · Poverty alleviation and employment generation in India ⚠ · foundation
-
-The National Rural Employment Guarantee Act, later renamed after Mahatma Gandhi, was enacted in:
-
-- **A.** 2009  _(error: plausible confusion with a related concept)_
-- **B.** 2005 ✅
-- **C.** 2001  _(error: plausible confusion with a related concept)_
-- **D.** 1999  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The Act was passed in 2005 and its implementation began in 2006 in selected districts. The words 'Mahatma Gandhi' were added to its name in 2009.
-
-**Formula:** Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005  
-**Trap:** Do not confuse the answer with '2001': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## FNA-123 · L1 · easy · Poverty alleviation and employment generation in India · foundation
+## FNA-122 · L1 · easy · Poverty alleviation and employment generation in India · foundation
 
 A poverty measure based on a fixed minimum consumption basket, irrespective of other people's incomes, measures:
 
 - **A.** Absolute poverty ✅
-- **B.** Relative poverty  _(error: plausible confusion with a related concept)_
-- **C.** Transient poverty  _(error: plausible confusion with a related concept)_
-- **D.** Income inequality  _(error: plausible confusion with a related concept)_
+- **B.** Income inequality  _(error: plausible confusion with a related concept)_
+- **C.** Relative poverty  _(error: plausible confusion with a related concept)_
+- **D.** Transient poverty  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2681,7 +2656,7 @@ A poverty measure based on a fixed minimum consumption basket, irrespective of o
 
 ---
 
-## FNA-124 · L1 · easy · Poverty alleviation and employment generation in India · foundation
+## FNA-123 · L1 · easy · Poverty alleviation and employment generation in India · foundation
 
 The global Multidimensional Poverty Index (MPI) covers which three dimensions?
 
@@ -2702,14 +2677,14 @@ The global Multidimensional Poverty Index (MPI) covers which three dimensions?
 
 ---
 
-## FNA-125 · L1 · easy · Poverty alleviation and employment generation in India · foundation
+## FNA-124 · L1 · easy · Poverty alleviation and employment generation in India · foundation
 
 The head-count ratio as a measure of poverty shows the:
 
-- **A.** Income distribution among the poor  _(error: plausible confusion with a related concept)_
+- **A.** Average income gap of the poor  _(error: plausible confusion with a related concept)_
 - **B.** Share of population below poverty line ✅
-- **C.** Number of households owning land  _(error: plausible confusion with a related concept)_
-- **D.** Average income gap of the poor  _(error: plausible confusion with a related concept)_
+- **C.** Income distribution among the poor  _(error: plausible confusion with a related concept)_
+- **D.** Number of households owning land  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2723,20 +2698,20 @@ The head-count ratio as a measure of poverty shows the:
 
 ---
 
-## FNA-126 · L2 · medium · Poverty alleviation and employment generation in India ⚠ · foundation
+## FNA-125 · L2 · medium · Poverty alleviation and employment generation in India ⚠ · foundation
 
-Under MGNREGA, if a registered applicant is not given work within how many days of applying, a daily unemployment allowance becomes payable?
+Under the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, if an applicant is not given work within how many days of applying, a daily unemployment allowance becomes payable?
 
-- **A.** 7 days  _(error: plausible confusion with a related concept)_
-- **B.** 30 days  _(error: plausible confusion with a related concept)_
-- **C.** 45 days  _(error: plausible confusion with a related concept)_
-- **D.** 15 days ✅
+- **A.** 45 days  _(error: plausible confusion with a related concept)_
+- **B.** 15 days ✅
+- **C.** 30 days  _(error: plausible confusion with a related concept)_
+- **D.** 7 days  _(error: plausible confusion with a related concept)_
 
 **Working**
 
-1. Work must be provided within fifteen days of the application or of the date from which work is sought. Otherwise the applicant is entitled to an unemployment allowance.
+1. Section 11 entitles an applicant to a daily unemployment allowance if work is not provided within fifteen days of the application, or of the date from which work is sought in an advance application. The Act provides for the repeal of MGNREGA, which it replaces.
 
-**Formula:** Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005  
+**Formula:** Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 11  
 **Trap:** Do not confuse the answer with '7 days': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -2744,7 +2719,7 @@ Under MGNREGA, if a registered applicant is not given work within how many days 
 
 ---
 
-## FNA-127 · L3 · hard · Poverty alleviation and employment generation in India · officer
+## FNA-126 · L3 · hard · Poverty alleviation and employment generation in India · officer
 
 Consider the following statements about poverty estimation in India:
 1. The Tendulkar Expert Group used a common poverty line basket, earlier applied to urban areas, for both rural and urban areas.
@@ -2752,10 +2727,10 @@ Consider the following statements about poverty estimation in India:
 3. The Rangarajan Expert Group simply reverted to the Lakdawala methodology without change.
 Which of the statements given above is/are correct?
 
-- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 - **C.** 1 and 2 only ✅
-- **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2769,7 +2744,7 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-128 · L3 · hard · Poverty alleviation and employment generation in India · officer
+## FNA-127 · L3 · hard · Poverty alleviation and employment generation in India · officer
 
 Consider the following statements about the Rangarajan Expert Group on poverty measurement:
 1. It considered protein and fat requirements in addition to calories.
@@ -2778,9 +2753,9 @@ Consider the following statements about the Rangarajan Expert Group on poverty m
 Which of the statements given above is/are correct?
 
 - **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 3 only ✅
-- **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 2 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 and 3 only ✅
+- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2794,24 +2769,24 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-129 · L3 · hard · Poverty alleviation and employment generation in India ⚠ · officer
+## FNA-128 · L3 · hard · Poverty alleviation and employment generation in India ⚠ · officer
 
-Consider the following statements about MGNREGA:
-1. Work is provided on demand to adult members of rural households willing to do unskilled manual work.
+Consider the following statements about the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, which replaces MGNREGA:
+1. It guarantees wage employment to rural households whose adult members volunteer to do unskilled manual work.
 2. Priority is given to women so that at least one-third of beneficiaries are women.
 3. Use of contractors and labour-displacing machinery is encouraged to speed up works.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 - **C.** 1 and 2 only ✅
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
-1. The scheme is demand-driven and the Act requires that at least one-third of beneficiaries be women. Contractors are prohibited and machinery that displaces labour is to be avoided, so statement 3 is wrong.
+1. Section 5 guarantees wage employment to such households, and Schedule II requires that at least one-third of beneficiaries be women. Schedule I bars contractors and labour-displacing machines, so statement 3 is wrong.
 
-**Formula:** Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005  
+**Formula:** Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5 and Schedules I-II  
 **Trap:** Do not confuse the answer with '2 and 3 only': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -2819,35 +2794,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-130 · L3 · hard · Poverty alleviation and employment generation in India · officer
-
-Under the Alkire-Foster method used in the global MPI, a person is identified as multidimensionally poor when deprived in at least:
-
-- **A.** One-half of weighted indicators  _(error: plausible confusion with a related concept)_
-- **B.** Two-thirds of weighted indicators  _(error: plausible confusion with a related concept)_
-- **C.** One-third of weighted indicators ✅
-- **D.** One-fourth of weighted indicators  _(error: plausible confusion with a related concept)_
-
-**Working**
-
-1. The global MPI uses a cut-off of one-third of the weighted indicators to identify the poor. Those deprived in 20 to 33 per cent are classed as vulnerable to poverty.
-
-**Formula:** Basis: concept  
-**Trap:** Do not confuse the answer with 'One-half of weighted indicators': plausible confusion with a related concept.
-
-**Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
-
-
----
-
-## FNA-131 · L2 · medium · Poverty alleviation and employment generation in India · officer
+## FNA-129 · L2 · medium · Poverty alleviation and employment generation in India · officer
 
 In agriculture, when withdrawing some workers from a family farm leaves total output unchanged, the situation is called:
 
-- **A.** Structural unemployment  _(error: plausible confusion with a related concept)_
-- **B.** Cyclical unemployment  _(error: plausible confusion with a related concept)_
-- **C.** Disguised unemployment ✅
-- **D.** Frictional unemployment  _(error: plausible confusion with a related concept)_
+- **A.** Disguised unemployment ✅
+- **B.** Structural unemployment  _(error: plausible confusion with a related concept)_
+- **C.** Frictional unemployment  _(error: plausible confusion with a related concept)_
+- **D.** Cyclical unemployment  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2861,7 +2815,7 @@ In agriculture, when withdrawing some workers from a family farm leaves total ou
 
 ---
 
-## FNA-132 · L4 · hard · Poverty alleviation and employment generation in India · officer
+## FNA-130 · L4 · hard · Poverty alleviation and employment generation in India · officer
 
 Consider the following statements about poverty measures:
 1. The head-count ratio does not change when an already poor person becomes poorer.
@@ -2870,9 +2824,9 @@ Consider the following statements about poverty measures:
 Which of the statements given above is/are correct?
 
 - **A.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 only  _(error: plausible confusion with a related concept)_
 - **C.** 1, 2 and 3 ✅
-- **D.** 1 only  _(error: plausible confusion with a related concept)_
+- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2886,14 +2840,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-133 · L1 · easy · Sustainable development and environmental issues · foundation
+## FNA-131 · L1 · easy · Sustainable development and environmental issues · foundation
 
 The widely used definition of sustainable development as development that meets the needs of the present without compromising the ability of future generations to meet their own needs comes from the:
 
 - **A.** Club of Rome report  _(error: plausible confusion with a related concept)_
 - **B.** Rio Declaration  _(error: plausible confusion with a related concept)_
-- **C.** Stern Review  _(error: plausible confusion with a related concept)_
-- **D.** Brundtland Report ✅
+- **C.** Brundtland Report ✅
+- **D.** Stern Review  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2907,14 +2861,14 @@ The widely used definition of sustainable development as development that meets 
 
 ---
 
-## FNA-134 · L1 · easy · Sustainable development and environmental issues · foundation
+## FNA-132 · L1 · easy · Sustainable development and environmental issues · foundation
 
 How many Sustainable Development Goals form part of the 2030 Agenda adopted by the United Nations in 2015?
 
-- **A.** 17 ✅
-- **B.** 21  _(error: plausible confusion with a related concept)_
-- **C.** 8  _(error: plausible confusion with a related concept)_
-- **D.** 12  _(error: plausible confusion with a related concept)_
+- **A.** 8  _(error: plausible confusion with a related concept)_
+- **B.** 12  _(error: plausible confusion with a related concept)_
+- **C.** 21  _(error: plausible confusion with a related concept)_
+- **D.** 17 ✅
 
 **Working**
 
@@ -2928,14 +2882,14 @@ How many Sustainable Development Goals form part of the 2030 Agenda adopted by t
 
 ---
 
-## FNA-135 · L1 · easy · Sustainable development and environmental issues ⚠ · foundation
+## FNA-133 · L1 · easy · Sustainable development and environmental issues ⚠ · foundation
 
 The Environment (Protection) Act, enacted after the Bhopal gas tragedy, was passed in:
 
 - **A.** 1986 ✅
-- **B.** 1972  _(error: plausible confusion with a related concept)_
-- **C.** 1980  _(error: plausible confusion with a related concept)_
-- **D.** 1991  _(error: plausible confusion with a related concept)_
+- **B.** 1980  _(error: plausible confusion with a related concept)_
+- **C.** 1991  _(error: plausible confusion with a related concept)_
+- **D.** 1972  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -2949,12 +2903,12 @@ The Environment (Protection) Act, enacted after the Bhopal gas tragedy, was pass
 
 ---
 
-## FNA-136 · L1 · easy · Sustainable development and environmental issues ⚠ · foundation
+## FNA-134 · L1 · easy · Sustainable development and environmental issues ⚠ · foundation
 
 The Wildlife (Protection) Act, which provides for protected areas and schedules of protected species, was enacted in:
 
-- **A.** 2002  _(error: plausible confusion with a related concept)_
-- **B.** 1972 ✅
+- **A.** 1972 ✅
+- **B.** 2002  _(error: plausible confusion with a related concept)_
 - **C.** 1980  _(error: plausible confusion with a related concept)_
 - **D.** 1986  _(error: plausible confusion with a related concept)_
 
@@ -2970,12 +2924,12 @@ The Wildlife (Protection) Act, which provides for protected areas and schedules 
 
 ---
 
-## FNA-137 · L1 · easy · Sustainable development and environmental issues · foundation
+## FNA-135 · L1 · easy · Sustainable development and environmental issues · foundation
 
 The Kyoto Protocol is chiefly associated with:
 
-- **A.** Greenhouse gas emission cuts ✅
-- **B.** Protection of the ozone layer  _(error: plausible confusion with a related concept)_
+- **A.** Protection of the ozone layer  _(error: plausible confusion with a related concept)_
+- **B.** Greenhouse gas emission cuts ✅
 - **C.** Trade in endangered species  _(error: plausible confusion with a related concept)_
 - **D.** Conservation of wetlands  _(error: plausible confusion with a related concept)_
 
@@ -2991,14 +2945,14 @@ The Kyoto Protocol is chiefly associated with:
 
 ---
 
-## FNA-138 · L1 · easy · Sustainable development and environmental issues · foundation
+## FNA-136 · L1 · easy · Sustainable development and environmental issues · foundation
 
 One carbon credit generally represents the reduction or removal of:
 
-- **A.** One kilogram of CO2  _(error: plausible confusion with a related concept)_
-- **B.** One hundred tonnes of CO2  _(error: plausible confusion with a related concept)_
-- **C.** One tonne of CO2 equivalent ✅
-- **D.** One barrel of oil equivalent  _(error: plausible confusion with a related concept)_
+- **A.** One tonne of CO2 equivalent ✅
+- **B.** One barrel of oil equivalent  _(error: plausible confusion with a related concept)_
+- **C.** One kilogram of CO2  _(error: plausible confusion with a related concept)_
+- **D.** One hundred tonnes of CO2  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3012,7 +2966,7 @@ One carbon credit generally represents the reduction or removal of:
 
 ---
 
-## FNA-139 · L3 · hard · Sustainable development and environmental issues · officer
+## FNA-137 · L3 · hard · Sustainable development and environmental issues · officer
 
 Consider the following statements about the Paris Agreement:
 1. Each party prepares and communicates its own nationally determined contribution.
@@ -3020,10 +2974,10 @@ Consider the following statements about the Paris Agreement:
 3. Like the Kyoto Protocol, it imposes top-down binding emission targets only on developed countries.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 2 only ✅
-- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
-- **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **B.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1 and 2 only ✅
+- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3037,14 +2991,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-140 · L2 · medium · Sustainable development and environmental issues · officer
+## FNA-138 · L2 · medium · Sustainable development and environmental issues · officer
 
 Which of the following is NOT a flexibility mechanism under the Kyoto Protocol?
 
 - **A.** Green Climate Fund ✅
-- **B.** International Emissions Trading  _(error: plausible confusion with a related concept)_
+- **B.** Clean Development Mechanism  _(error: plausible confusion with a related concept)_
 - **C.** Joint Implementation  _(error: plausible confusion with a related concept)_
-- **D.** Clean Development Mechanism  _(error: plausible confusion with a related concept)_
+- **D.** International Emissions Trading  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3058,7 +3012,7 @@ Which of the following is NOT a flexibility mechanism under the Kyoto Protocol?
 
 ---
 
-## FNA-141 · L3 · hard · Sustainable development and environmental issues ⚠ · officer
+## FNA-139 · L3 · hard · Sustainable development and environmental issues ⚠ · officer
 
 Consider the following statements about the Forest Rights Act, 2006:
 1. It recognises both individual and community forest rights.
@@ -3066,10 +3020,10 @@ Consider the following statements about the Forest Rights Act, 2006:
 3. It applies only to Scheduled Tribes and not to other traditional forest dwellers.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **B.** 1 and 2 only ✅
-- **C.** 1 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **A.** 1 and 2 only ✅
+- **B.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **C.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3083,14 +3037,14 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-142 · L4 · hard · Sustainable development and environmental issues ⚠ · officer
+## FNA-140 · L4 · hard · Sustainable development and environmental issues ⚠ · officer
 
 Parliament enacted the Environment (Protection) Act, 1986 drawing on Article 253, which relates to:
 
-- **A.** Implementing international agreements ✅
-- **B.** Residuary legislative powers  _(error: plausible confusion with a related concept)_
-- **C.** Protection of forests and wildlife  _(error: plausible confusion with a related concept)_
-- **D.** Concurrent List legislation  _(error: plausible confusion with a related concept)_
+- **A.** Residuary legislative powers  _(error: plausible confusion with a related concept)_
+- **B.** Implementing international agreements ✅
+- **C.** Concurrent List legislation  _(error: plausible confusion with a related concept)_
+- **D.** Protection of forests and wildlife  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3104,14 +3058,14 @@ Parliament enacted the Environment (Protection) Act, 1986 drawing on Article 253
 
 ---
 
-## FNA-143 · L2 · medium · Sustainable development and environmental issues · officer
+## FNA-141 · L2 · medium · Sustainable development and environmental issues · officer
 
 Which measure adjusts conventional GDP for the depletion of natural resources and environmental degradation?
 
 - **A.** Green GDP ✅
-- **B.** Potential GDP  _(error: plausible confusion with a related concept)_
-- **C.** GDP deflator  _(error: plausible confusion with a related concept)_
-- **D.** Real GDP  _(error: plausible confusion with a related concept)_
+- **B.** Real GDP  _(error: plausible confusion with a related concept)_
+- **C.** Potential GDP  _(error: plausible confusion with a related concept)_
+- **D.** GDP deflator  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3125,7 +3079,7 @@ Which measure adjusts conventional GDP for the depletion of natural resources an
 
 ---
 
-## FNA-144 · L3 · hard · Sustainable development and environmental issues ⚠ · officer
+## FNA-142 · L3 · hard · Sustainable development and environmental issues ⚠ · officer
 
 Consider the following statements:
 1. Article 48A directs the State to protect and improve the environment and safeguard forests and wildlife.
@@ -3133,10 +3087,10 @@ Consider the following statements:
 3. Both provisions were inserted by the Constitution (Forty-second Amendment) Act, 1976.
 Which of the statements given above is/are correct?
 
-- **A.** 2 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3 ✅
 - **B.** 1 only  _(error: plausible confusion with a related concept)_
 - **C.** 1 and 2 only  _(error: plausible confusion with a related concept)_
-- **D.** 1, 2 and 3 ✅
+- **D.** 2 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3150,13 +3104,13 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-145 · L1 · easy · Urbanisation and migration · foundation
+## FNA-143 · L1 · easy · Urbanisation and migration · foundation
 
 A place with no municipality or other urban local body that still meets the Census tests of population size, density and non-farm work is classified as a:
 
-- **A.** Notified area  _(error: plausible confusion with a related concept)_
+- **A.** Urban outgrowth  _(error: plausible confusion with a related concept)_
 - **B.** Census town ✅
-- **C.** Urban outgrowth  _(error: plausible confusion with a related concept)_
+- **C.** Notified area  _(error: plausible confusion with a related concept)_
 - **D.** Statutory town  _(error: plausible confusion with a related concept)_
 
 **Working**
@@ -3171,14 +3125,14 @@ A place with no municipality or other urban local body that still meets the Cens
 
 ---
 
-## FNA-146 · L1 · easy · Urbanisation and migration · foundation
+## FNA-144 · L1 · easy · Urbanisation and migration · foundation
 
 In Census terminology, a 'statutory town' is a place that:
 
 - **A.** Has a notified urban local body ✅
 - **B.** Lies near a metropolitan city  _(error: plausible confusion with a related concept)_
-- **C.** Meets population tests alone  _(error: plausible confusion with a related concept)_
-- **D.** Has over one lakh people  _(error: plausible confusion with a related concept)_
+- **C.** Has over one lakh people  _(error: plausible confusion with a related concept)_
+- **D.** Meets population tests alone  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3192,14 +3146,14 @@ In Census terminology, a 'statutory town' is a place that:
 
 ---
 
-## FNA-148 · L1 · easy · Urbanisation and migration · foundation
+## FNA-146 · L1 · easy · Urbanisation and migration · foundation
 
 Agricultural labourers who move to towns during the lean farm season and return home for the harvest are an example of:
 
 - **A.** International migration  _(error: plausible confusion with a related concept)_
-- **B.** Forced migration  _(error: plausible confusion with a related concept)_
+- **B.** Permanent migration  _(error: plausible confusion with a related concept)_
 - **C.** Seasonal migration ✅
-- **D.** Permanent migration  _(error: plausible confusion with a related concept)_
+- **D.** Forced migration  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3213,12 +3167,12 @@ Agricultural labourers who move to towns during the lean farm season and return 
 
 ---
 
-## FNA-149 · L1 · easy · Urbanisation and migration · foundation
+## FNA-147 · L1 · easy · Urbanisation and migration · foundation
 
 Which of the following is a 'pull' factor for rural-to-urban migration?
 
-- **A.** Drought in the home village  _(error: plausible confusion with a related concept)_
-- **B.** Caste conflict in the village  _(error: plausible confusion with a related concept)_
+- **A.** Caste conflict in the village  _(error: plausible confusion with a related concept)_
+- **B.** Drought in the home village  _(error: plausible confusion with a related concept)_
 - **C.** Lack of farmland in the village  _(error: plausible confusion with a related concept)_
 - **D.** Better job opportunities in cities ✅
 
@@ -3234,14 +3188,14 @@ Which of the following is a 'pull' factor for rural-to-urban migration?
 
 ---
 
-## FNA-150 · L2 · medium · Urbanisation and migration · foundation
+## FNA-148 · L2 · medium · Urbanisation and migration · foundation
 
 In Census of India size classification, a Class I town has a population of at least:
 
 - **A.** 1,00,000 ✅
-- **B.** 10,00,000  _(error: plausible confusion with a related concept)_
-- **C.** 50,000  _(error: plausible confusion with a related concept)_
-- **D.** 20,000  _(error: plausible confusion with a related concept)_
+- **B.** 20,000  _(error: plausible confusion with a related concept)_
+- **C.** 10,00,000  _(error: plausible confusion with a related concept)_
+- **D.** 50,000  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3255,7 +3209,7 @@ In Census of India size classification, a Class I town has a population of at le
 
 ---
 
-## FNA-151 · L3 · hard · Urbanisation and migration · officer
+## FNA-149 · L3 · hard · Urbanisation and migration · officer
 
 According to the Harris-Todaro model, rural-urban migration is driven mainly by the difference between:
 
@@ -3276,7 +3230,7 @@ According to the Harris-Todaro model, rural-urban migration is driven mainly by 
 
 ---
 
-## FNA-152 · L4 · hard · Urbanisation and migration · officer
+## FNA-150 · L4 · hard · Urbanisation and migration · officer
 
 Consider the following statements about the Harris-Todaro model:
 1. It explains why migration to cities can continue despite high urban unemployment.
@@ -3284,10 +3238,10 @@ Consider the following statements about the Harris-Todaro model:
 3. It assumes migrants respond only to actual wages and ignore the chance of finding a job.
 Which of the statements given above is/are correct?
 
-- **A.** 1 and 3 only  _(error: plausible confusion with a related concept)_
+- **A.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
 - **B.** 1 and 2 only ✅
 - **C.** 2 and 3 only  _(error: plausible confusion with a related concept)_
-- **D.** 1, 2 and 3  _(error: plausible confusion with a related concept)_
+- **D.** 1 and 3 only  _(error: plausible confusion with a related concept)_
 
 **Working**
 
@@ -3301,7 +3255,7 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-153 · L3 · hard · Urbanisation and migration · officer
+## FNA-151 · L3 · hard · Urbanisation and migration · officer
 
 Consider the following statements about census towns in India:
 1. They are identified by the Census on demographic and economic tests, not by a state notification.
@@ -3326,13 +3280,13 @@ Which of the statements given above is/are correct?
 
 ---
 
-## FNA-154 · L3 · hard · Urbanisation and migration · officer
+## FNA-152 · L3 · hard · Urbanisation and migration · officer
 
 In the Census, a person whose previous usual residence differs from the place of enumeration is counted as a migrant on the basis of:
 
-- **A.** Place of birth  _(error: plausible confusion with a related concept)_
-- **B.** Place of registration  _(error: plausible confusion with a related concept)_
-- **C.** Place of work  _(error: plausible confusion with a related concept)_
+- **A.** Place of work  _(error: plausible confusion with a related concept)_
+- **B.** Place of birth  _(error: plausible confusion with a related concept)_
+- **C.** Place of registration  _(error: plausible confusion with a related concept)_
 - **D.** Place of last residence ✅
 
 **Working**
@@ -3347,7 +3301,7 @@ In the Census, a person whose previous usual residence differs from the place of
 
 ---
 
-## FNA-155 · L2 · medium · Urbanisation and migration · officer
+## FNA-153 · L2 · medium · Urbanisation and migration · officer
 
 Urban population growth that outpaces the growth of industrial jobs and urban infrastructure is termed:
 
@@ -3368,14 +3322,14 @@ Urban population growth that outpaces the growth of industrial jobs and urban in
 
 ---
 
-## FNA-156 · L3 · hard · Urbanisation and migration · officer
+## FNA-154 · L3 · hard · Urbanisation and migration · officer
 
 In the Lewis dual-sector model, development proceeds as surplus labour moves from the:
 
-- **A.** Urban to rural informal sector  _(error: plausible confusion with a related concept)_
-- **B.** Capitalist to subsistence sector  _(error: plausible confusion with a related concept)_
+- **A.** Capitalist to subsistence sector  _(error: plausible confusion with a related concept)_
+- **B.** Industry to services sector  _(error: plausible confusion with a related concept)_
 - **C.** Subsistence to capitalist sector ✅
-- **D.** Industry to services sector  _(error: plausible confusion with a related concept)_
+- **D.** Urban to rural informal sector  _(error: plausible confusion with a related concept)_
 
 **Working**
 
