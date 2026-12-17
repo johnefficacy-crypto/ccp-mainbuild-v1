@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-bsi-cooperative-banks-and-rrbs",
+  "title": "Co-operative banks and Regional Rural Banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Banking System in India",
+    "topic_id": "71ae9af8-b769-4049-b89c-b63fc6d065f9",
+    "microtopic_id": "f9621775-9204-4c09-a0ee-429147ec688e",
+    "microtopic_name": "Cooperative and regional rural banks"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Regional Rural Banks Act, 1976 (as amended in 2015)",
+    "Banking Regulation Act, 1949 (as amended), Section 56 and the Banking Regulation (Amendment) Act, 2020",
+    "RBI Revised Regulatory Framework for Urban Co-operative Banks, 1 December 2022",
+    "NABARD Annual Report"
+  ],
+  "one_line": "Co-operative banks are owned by members and regulated jointly by RBI and the State Registrar; Regional Rural Banks, set up in 1975, are owned 50:15:35 by the Centre, State and sponsor bank.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tiers",
+      "prompt": "What is the short-term rural co-operative credit structure?",
+      "answer": "Three tiers: State Co-operative Bank, District Central Co-operative Bank, Primary Agricultural Credit Society (PACS).",
+      "section_key": "coop"
+    },
+    {
+      "key": "dual",
+      "prompt": "What is 'dual control' of co-operative banks?",
+      "answer": "RBI regulates banking functions; the State Registrar of Co-operative Societies controls registration, management and elections.",
+      "section_key": "coop"
+    },
+    {
+      "key": "ucb-tier",
+      "prompt": "How are urban co-operative banks tiered since December 2022?",
+      "answer": "Four tiers by deposits: up to ₹100 crore, ₹100–1,000 crore, ₹1,000–10,000 crore, above ₹10,000 crore.",
+      "section_key": "coop"
+    },
+    {
+      "key": "first-rrb",
+      "prompt": "Which was the first RRB?",
+      "answer": "Prathama Bank, Moradabad, sponsored by Syndicate Bank, opened on 2 October 1975.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-own",
+      "prompt": "What is the shareholding pattern of an RRB?",
+      "answer": "Central Government 50%, State Government 15%, sponsor bank 35%.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-psl",
+      "prompt": "What is the priority sector target for RRBs?",
+      "answer": "75% of adjusted net bank credit.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "narasimham",
+      "prompt": "Which group recommended RRBs?",
+      "answer": "The Working Group on Rural Banks under M. Narasimham, 1975.",
+      "section_key": "rrb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Banks for rural and small borrowers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Commercial banks were slow to reach villages and small borrowers. Two answers grew up: **co-operative banks**, owned by their borrower-members, and **Regional Rural Banks**, which combine local feel with commercial-bank management. Both lend mainly to farmers, artisans and small traders, and both are refinanced and inspected by **NABARD** in rural areas."
+        }
+      ]
+    },
+    {
+      "key": "coop",
+      "title": "Co-operative banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Rural short-term",
+              "**State Co-operative Bank** → **District Central Co-operative Bank** → **PACS** (PACS are societies, not banks)"
+            ],
+            [
+              "Rural long-term",
+              "State Co-operative Agriculture and Rural Development Bank → Primary CARDB"
+            ],
+            [
+              "Urban",
+              "**Urban co-operative banks** (UCBs), single-tier; some are scheduled, some multi-State"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Registered under State Co-operative Societies Acts or the **Multi-State Co-operative Societies Act, 2002**; the BR Act applies through **Section 56** (since 1966)."
+            },
+            {
+              "label": "Dual control",
+              "text": "RBI controls banking (licence, capital, lending); the **Registrar** controls incorporation, management and audit. The **Banking Regulation (Amendment) Act, 2020** narrowed this split by giving RBI powers over boards and capital."
+            },
+            {
+              "label": "UCB tiers",
+              "text": "From **December 2022**: Tier 1 deposits up to ₹100 crore; Tier 2 ₹100–1,000 crore; Tier 3 ₹1,000–10,000 crore; Tier 4 above ₹10,000 crore."
+            },
+            {
+              "label": "Supervision",
+              "text": "UCBs by RBI; StCBs and DCCBs by **NABARD**. The **Ministry of Co-operation** was created in **July 2021**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rrb",
+      "title": "Regional Rural Banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "**Narasimham Working Group**, 1975; Ordinance of 26 September 1975; **RRB Act, 1976**"
+            ],
+            [
+              "First RRB",
+              "**Prathama Bank**, Moradabad (UP), 2 October 1975, sponsored by Syndicate Bank"
+            ],
+            [
+              "Ownership",
+              "Centre **50%** : State **15%** : sponsor bank **35%**"
+            ],
+            [
+              "Capital",
+              "Authorised capital raised to **₹2,000 crore** by the RRB (Amendment) Act, 2015"
+            ],
+            [
+              "Priority sector",
+              "**75%** of adjusted net bank credit"
+            ],
+            [
+              "Regulated / supervised by",
+              "RBI / NABARD"
+            ],
+            [
+              "Consolidation",
+              "196 RRBs at peak; amalgamated in phases; **One State, One RRB** from **1 May 2025**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rrb-num",
+              "claim": "Number of Regional Rural Banks",
+              "value": "28 (from 43) after amalgamation effective 1 May 2025",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services, Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An RRB has share capital of ₹600 crore. How much does each owner hold, and who inspects it?",
+          "steps": [
+            "Central Government 50% = ₹300 crore.",
+            "State Government 15% = ₹90 crore.",
+            "Sponsor bank 35% = ₹210 crore.",
+            "Inspection is by NABARD; regulation by RBI."
+          ],
+          "answer": "₹300 crore, ₹90 crore and ₹210 crore; inspected by NABARD."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PACS",
+            "definition": "A village credit society lending to members; not a bank, not licensed by RBI."
+          },
+          "b": {
+            "term": "Urban co-operative bank",
+            "definition": "A licensed co-operative bank taking public deposits in towns."
+          },
+          "difference": "One is a society, the other a licensed bank.",
+          "test": "Ask whether it holds an RBI banking licence.",
+          "common_error": "Calling PACS the lowest tier of co-operative 'banks' regulated by RBI."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What has changed for co-operative banks since 2020?",
+              "a": "Three things. The **2020 amendment** lets RBI supersede boards and approve chief executives of co-operative banks. RBI recognised an **umbrella organisation** for UCBs, the **National Urban Co-operative Finance and Development Corporation (NUCFDC)**, to give them liquidity, capital and IT support. And the Ministry of Co-operation began **computerising PACS** and issued model bye-laws that let PACS take up more than 25 activities, such as dairy, fisheries, LPG and common service centres."
+            },
+            {
+              "q": "What happens when a co-operative bank fails?",
+              "a": "RBI may impose directions under Section 35A limiting withdrawals. Since the **DICGC (Amendment) Act, 2021**, insured depositors can be paid up to ₹5 lakh within **90 days** of such restrictions. The **PMC Bank** failure (2019) ended with its takeover by **Unity Small Finance Bank** in 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "RRB shareholding Centre : State : sponsor = 50:15:35 (distractors: 50:35:15, 51:15:34)."
+            },
+            {
+              "angle": "First RRB: Prathama Bank, 2 October 1975, Moradabad."
+            },
+            {
+              "angle": "Which body supervises RRBs and rural co-operative banks: NABARD (distractors: RBI, SIDBI, the Registrar)."
+            },
+            {
+              "angle": "Which is not a bank: Primary Agricultural Credit Society."
+            },
+            {
+              "angle": "UCB tiers by deposit size, four tiers from December 2022."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

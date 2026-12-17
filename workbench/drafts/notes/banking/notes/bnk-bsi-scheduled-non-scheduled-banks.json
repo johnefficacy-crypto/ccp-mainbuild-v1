@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-bsi-scheduled-non-scheduled-banks",
+  "title": "Scheduled and non-scheduled banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Banking System in India",
+    "topic_id": "71ae9af8-b769-4049-b89c-b63fc6d065f9",
+    "microtopic_id": "92bea86e-002f-444a-acc0-4c7df5a60bd4",
+    "microtopic_name": "Scheduled and non-scheduled banks"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934 (as amended), Section 42 and the Second Schedule",
+    "Banking Regulation Act, 1949 (as amended), Section 18",
+    "RBI, Report on Trend and Progress of Banking in India (latest)",
+    "RBI, list of scheduled banks and banks in India (rbi.org.in)"
+  ],
+  "one_line": "A scheduled bank is one listed in the Second Schedule of the RBI Act; to be included it needs paid-up capital and reserves of at least ₹5 lakh and sound affairs under Section 42(6).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "second",
+      "prompt": "Which schedule of the RBI Act lists scheduled banks?",
+      "answer": "The Second Schedule.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "s42-6",
+      "prompt": "Which provision sets the conditions for inclusion?",
+      "answer": "Section 42(6) of the RBI Act.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "capital",
+      "prompt": "What minimum paid-up capital and reserves must a scheduled bank have?",
+      "answer": "At least ₹5 lakh in aggregate value.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "crr-ns",
+      "prompt": "Under which law does a non-scheduled bank keep cash reserves?",
+      "answer": "Section 18 of the Banking Regulation Act, 1949.",
+      "section_key": "compare"
+    },
+    {
+      "key": "benefit",
+      "prompt": "Name two benefits of scheduled status.",
+      "answer": "Access to RBI liquidity windows and refinance, and membership of clearing; also eligibility for some government business.",
+      "section_key": "compare"
+    },
+    {
+      "key": "types",
+      "prompt": "Which commercial banks are scheduled?",
+      "answer": "All public sector, private sector and foreign banks, RRBs, small finance banks and payments banks now operating.",
+      "section_key": "types"
+    },
+    {
+      "key": "ns-eg",
+      "prompt": "Give an example of non-scheduled banks.",
+      "answer": "Most urban co-operative banks and district central co-operative banks.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What 'scheduled' means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The RBI Act has a **Second Schedule**: a list of banks. A bank on it is a **scheduled bank**. Under **Section 42(6)** the RBI includes a bank that (a) has **paid-up capital and reserves of at least ₹5 lakh**, (b) satisfies the RBI that its affairs are **not conducted in a manner detrimental to depositors**, and (c) is a company, a co-operative bank or an institution notified by the Government. The RBI can **exclude** a bank that fails these tests or goes into liquidation. The ₹5 lakh figure dates from the 1960s and is trivial today; the second test is the real one."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Scheduled versus non-scheduled",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Scheduled bank",
+            "Non-scheduled bank"
+          ],
+          "rows": [
+            [
+              "Listed in Second Schedule",
+              "Yes",
+              "No"
+            ],
+            [
+              "Cash reserve kept",
+              "With RBI under **Section 42**, RBI Act",
+              "Under **Section 18**, BR Act (may be with itself or RBI)"
+            ],
+            [
+              "Access to RBI liquidity",
+              "Repo, MSF and refinance",
+              "Not normally"
+            ],
+            [
+              "Returns to RBI",
+              "Fortnightly return under Section 42(2)",
+              "Under the BR Act"
+            ],
+            [
+              "Deposit insurance",
+              "Yes (DICGC)",
+              "Yes, if an insured bank"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both kinds need a **licence under Section 22** of the BR Act; scheduled status is a separate step that brings privileges and duties."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "How the banks are grouped",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Members"
+          ],
+          "rows": [
+            [
+              "Scheduled commercial banks",
+              "Public sector, private sector, foreign, regional rural, small finance and payments banks"
+            ],
+            [
+              "Scheduled co-operative banks",
+              "Scheduled urban co-operative banks and state co-operative banks"
+            ],
+            [
+              "Non-scheduled banks",
+              "Most urban co-operative banks, district central co-operative banks and some local area banks"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bank-count",
+              "claim": "Scheduled commercial banks by type (excluding RRBs)",
+              "value": "12 public sector, 21 private sector, about 44 foreign, 11 small finance, 6 payments banks",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "rrb-count",
+              "claim": "Number of Regional Rural Banks",
+              "value": "28, after the 'One State, One RRB' amalgamation from 1 May 2025",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services; NABARD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An urban co-operative bank has capital and reserves of ₹80 crore and a clean inspection record, but is not in the Second Schedule. A question asks where it keeps its cash reserve and whether it can use the repo window.",
+          "steps": [
+            "It is not listed, so it is a non-scheduled bank whatever its size.",
+            "Its cash reserve is governed by Section 18 of the BR Act (as applied to co-operative societies), not Section 42 of the RBI Act.",
+            "Repo and MSF are for scheduled banks, so it has no normal access."
+          ],
+          "answer": "Section 18 BR Act reserve; no access to the repo window until scheduled."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scheduled bank",
+            "definition": "A bank listed in the RBI Act's Second Schedule under Section 42(6)."
+          },
+          "b": {
+            "term": "Scheduled commercial bank",
+            "definition": "A commercial bank (not co-operative) that is scheduled."
+          },
+          "difference": "Scheduled co-operative banks are scheduled but not commercial.",
+          "test": "Check whether the bank is a co-operative.",
+          "common_error": "Treating 'scheduled' and 'commercial' as the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How does a bank become scheduled?",
+              "a": "It applies to the RBI after meeting the Section 42(6) conditions. The RBI then includes it in the Second Schedule by a notification in the Gazette of India. A new small finance bank or payments bank usually becomes scheduled within a year or two of starting business."
+            },
+            {
+              "q": "Is a scheduled bank safer for depositors?",
+              "a": "Not by definition. Deposit insurance of ₹5 lakh per depositor per bank applies to insured banks, scheduled or not; scheduled status mainly brings access to RBI liquidity and stricter reporting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scheduled banks are listed in the Second Schedule of the RBI Act (distractors: First Schedule, Fifth Schedule of the BR Act)."
+            },
+            {
+              "angle": "Minimum paid-up capital and reserves: ₹5 lakh (distractors: ₹5 crore, ₹500 crore)."
+            },
+            {
+              "angle": "CRR of non-scheduled banks: Section 18 of the BR Act."
+            },
+            {
+              "angle": "Which is not a scheduled commercial bank: a district central co-operative bank."
+            },
+            {
+              "angle": "Provision for inclusion and exclusion: Section 42(6) of the RBI Act."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

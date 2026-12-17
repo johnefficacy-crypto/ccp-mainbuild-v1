@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-rbi-regulator-supervisor-banking",
+  "title": "RBI as regulator and supervisor of banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Functions of the Reserve Bank of India",
+    "topic_id": "4579b694-0a1e-437d-b85c-4bd7b2da78dd",
+    "microtopic_id": "9f346d77-0424-4f95-aaaa-8c72f7e278b1",
+    "microtopic_name": "Regulator and supervisor of the banking system"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Regulation Act, 1949 (as amended), Sections 5, 6, 22, 35, 35A, 36AA and 45",
+    "RBI Prompt Corrective Action Framework for Scheduled Commercial Banks, 2 November 2021",
+    "Reserve Bank – Integrated Ombudsman Scheme, 2021",
+    "Banking Laws (Amendment) Act, 2025"
+  ],
+  "one_line": "RBI licenses, regulates and inspects banks under the Banking Regulation Act, 1949; its Board for Financial Supervision oversees supervision and the PCA framework restrains weak banks.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "licence",
+      "prompt": "Under which section of the BR Act must a bank get an RBI licence?",
+      "answer": "Section 22.",
+      "section_key": "law"
+    },
+    {
+      "key": "inspect",
+      "prompt": "Which section empowers RBI to inspect a bank?",
+      "answer": "Section 35.",
+      "section_key": "law"
+    },
+    {
+      "key": "direct",
+      "prompt": "Which section lets RBI issue binding directions to banks?",
+      "answer": "Section 35A.",
+      "section_key": "law"
+    },
+    {
+      "key": "bfs",
+      "prompt": "When was the Board for Financial Supervision set up?",
+      "answer": "November 1994, as a committee of RBI's Central Board chaired by the Governor.",
+      "section_key": "how"
+    },
+    {
+      "key": "pca",
+      "prompt": "Which three indicators trigger PCA for banks?",
+      "answer": "Capital (CRAR and CET1), asset quality (net NPA ratio) and leverage ratio.",
+      "section_key": "pca"
+    },
+    {
+      "key": "rbios",
+      "prompt": "When did the Integrated Ombudsman Scheme begin?",
+      "answer": "12 November 2021, merging three earlier ombudsman schemes into one: 'One Nation, One Ombudsman'.",
+      "section_key": "how"
+    },
+    {
+      "key": "coop-2020",
+      "prompt": "Which amendment widened RBI's control over co-operative banks?",
+      "answer": "The Banking Regulation (Amendment) Act, 2020.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why RBI regulates banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Banks hold the public's deposits and run the payment system, so their failure hurts depositors and the economy. The **Banking Regulation Act, 1949** gives the RBI powers over entry, business, governance and exit of banks. Regulation means writing the rules (capital, exposure, KYC); supervision means checking that each bank follows them. The RBI's **Department of Regulation** writes rules and the **Department of Supervision** inspects; both were unified across banks, NBFCs and co-operatives in **2019**."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Key powers under the BR Act",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Power"
+          ],
+          "rows": [
+            [
+              "5(b)",
+              "Defines **banking**: accepting deposits repayable on demand or otherwise and withdrawable by cheque, draft or order"
+            ],
+            [
+              "6",
+              "Lists the business a bank may do"
+            ],
+            [
+              "22",
+              "**Licence** from RBI to carry on banking"
+            ],
+            [
+              "35",
+              "**Inspection** of any bank's books and accounts"
+            ],
+            [
+              "35A",
+              "**Directions** to banks in public or depositors' interest"
+            ],
+            [
+              "36AA",
+              "Removal of managerial persons"
+            ],
+            [
+              "45",
+              "**Moratorium** and scheme of amalgamation or reconstruction of a bank"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Co-operative banks",
+              "text": "The **Banking Regulation (Amendment) Act, 2020** extended RBI's powers over management, capital and resolution of co-operative banks."
+            },
+            {
+              "label": "2025 amendment",
+              "text": "The **Banking Laws (Amendment) Act, 2025** allows up to **four nominees** for a deposit account and raises the 'substantial interest' limit from ₹5 lakh to **₹2 crore**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How supervision works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Board for Financial Supervision",
+              "text": "Set up in **November 1994**; chaired by the Governor; oversees banks, AIFIs, NBFCs and co-operative banks."
+            },
+            {
+              "label": "Risk-based supervision",
+              "text": "Banks are rated on risk; the supervisory cycle and intensity follow the rating. The older **CAMELS** rating (capital, assets, management, earnings, liquidity, systems) is still the classic exam answer."
+            },
+            {
+              "label": "Off-site monitoring",
+              "text": "Returns, the **CRILC** database of large credits (₹5 crore and above) and RBI's SupTech system **DAKSH**."
+            },
+            {
+              "label": "Customer protection",
+              "text": "**Reserve Bank – Integrated Ombudsman Scheme, 2021**, from **12 November 2021**, for banks, NBFCs and payment system participants."
+            },
+            {
+              "label": "Deposit insurance",
+              "text": "**DICGC**, an RBI subsidiary, insures deposits up to **₹5 lakh** per depositor per bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pca",
+      "title": "Prompt Corrective Action",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The revised **PCA framework** (2 November 2021, effective **1 January 2022**) applies to banks operating in India, except payments banks, small finance banks and RRBs. A breach of any risk threshold, based on audited annual results, triggers restrictions: on dividends, branch expansion, management pay and, at higher thresholds, on fresh lending."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "Threshold 1 begins at"
+          ],
+          "rows": [
+            [
+              "CRAR",
+              "Below **11.5%** (regulatory minimum with buffer)"
+            ],
+            [
+              "CET1 ratio",
+              "Below **8%**"
+            ],
+            [
+              "Net NPA ratio",
+              "**6%** or more"
+            ],
+            [
+              "Tier 1 leverage ratio",
+              "Below the regulatory minimum"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "di-cover",
+              "claim": "Deposit insurance cover per depositor per bank",
+              "value": "₹5 lakh, principal and interest",
+              "as_of": "2020-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "DICGC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Bank X reports CRAR 12.4%, CET1 8.6% and net NPA 6.8%. Does PCA apply?",
+          "steps": [
+            "CRAR 12.4% is above 11.5%: no breach.",
+            "CET1 8.6% is above 8%: no breach.",
+            "Net NPA 6.8% is above 6%: Threshold 1 is breached.",
+            "One breach is enough."
+          ],
+          "answer": "Yes: Bank X enters PCA on asset quality."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Regulation",
+            "definition": "Writing rules that all banks must follow, such as capital and KYC norms."
+          },
+          "b": {
+            "term": "Supervision",
+            "definition": "Checking each bank's compliance and risk through inspection and monitoring."
+          },
+          "difference": "Rules for all versus oversight of each.",
+          "test": "A circular is regulation; an inspection is supervision.",
+          "common_error": "Using the two words as synonyms."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who supervises rural co-operative banks and RRBs?",
+              "a": "RBI regulates them, but on-site inspection of State and District Central Co-operative Banks and Regional Rural Banks is done by **NABARD**. Urban co-operative banks are supervised by RBI directly; their registration and elections stay with the State Registrar of Co-operative Societies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section 22 of the BR Act: licensing; Section 35: inspection; Section 35A: directions."
+            },
+            {
+              "angle": "Board for Financial Supervision: 1994, chaired by the Governor."
+            },
+            {
+              "angle": "PCA indicators: capital, asset quality, leverage (distractor: profitability, dropped in 2021)."
+            },
+            {
+              "angle": "Which is not covered by PCA: payments banks and small finance banks."
+            },
+            {
+              "angle": "Integrated Ombudsman Scheme: 12 November 2021, 'One Nation, One Ombudsman'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

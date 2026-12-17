@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-bsi-small-finance-and-payments-banks",
+  "title": "Small finance banks and payments banks: who they are and what they may do",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Banking System in India",
+    "topic_id": "71ae9af8-b769-4049-b89c-b63fc6d065f9",
+    "microtopic_id": "2ea7e518-e193-4bdc-ad24-ac7f7c48c7d5",
+    "microtopic_name": "Small finance banks and payment banks"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Guidelines for Licensing of Payments Banks and of Small Finance Banks, 27 November 2014",
+    "RBI Guidelines for 'on tap' Licensing of Small Finance Banks, 5 December 2019",
+    "RBI press releases on in-principle approvals, 19 August 2015 and 16 September 2015",
+    "RBI, Report on Trend and Progress of Banking in India (latest)"
+  ],
+  "one_line": "Payments banks take deposits up to ₹2 lakh a customer but cannot lend; small finance banks lend mainly to small borrowers. RBI licensed both in 2015 after the Nachiket Mor Committee.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "mor",
+      "prompt": "Which committee proposed payments banks and small finance banks?",
+      "answer": "The Nachiket Mor Committee on Comprehensive Financial Services for Small Businesses and Low Income Households (report January 2014).",
+      "section_key": "origin"
+    },
+    {
+      "key": "ip-2015",
+      "prompt": "How many in-principle approvals did RBI give in 2015?",
+      "answer": "11 for payments banks (19 August 2015) and 10 for small finance banks (16 September 2015).",
+      "section_key": "origin"
+    },
+    {
+      "key": "first-sfb",
+      "prompt": "Which was the first small finance bank to start business?",
+      "answer": "Capital Small Finance Bank, Jalandhar, on 24 April 2016.",
+      "section_key": "banks"
+    },
+    {
+      "key": "pb-limit",
+      "prompt": "What is the maximum balance per customer in a payments bank?",
+      "answer": "₹2 lakh at end of day (raised from ₹1 lakh in April 2021).",
+      "section_key": "rules"
+    },
+    {
+      "key": "pb-cannot",
+      "prompt": "Name two things a payments bank cannot do.",
+      "answer": "Lend money and issue credit cards (also accept NRI or time deposits).",
+      "section_key": "rules"
+    },
+    {
+      "key": "ippb",
+      "prompt": "When was India Post Payments Bank launched?",
+      "answer": "1 September 2018; it is owned by the Department of Posts.",
+      "section_key": "banks"
+    },
+    {
+      "key": "sfb-to-ub",
+      "prompt": "Which small finance bank got in-principle approval to become a universal bank?",
+      "answer": "AU Small Finance Bank, in August 2025.",
+      "section_key": "banks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Why differentiated banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A universal bank does everything. The **Nachiket Mor Committee** (January 2014) argued that narrow, low-cost banks would reach small savers and borrowers faster. RBI issued guidelines for **payments banks** and **small finance banks** on **27 November 2014**, gave **11** payments bank approvals on **19 August 2015** and **10** small finance bank approvals on **16 September 2015**. Several payments bank applicants later dropped out. Both are licensed under **Section 22** of the BR Act, are scheduled once eligible and are covered by DICGC deposit insurance. The finance note on differentiated banks carries the capital and investment rules in detail; this note is about the players and the exam favourites."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "What each may do",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Payments bank",
+            "Small finance bank"
+          ],
+          "rows": [
+            [
+              "Deposits",
+              "Savings and current only; **₹2 lakh** cap per customer",
+              "All kinds, no cap"
+            ],
+            [
+              "Lending",
+              "**Not allowed**",
+              "Yes; at least **50%** of loans up to ₹25 lakh"
+            ],
+            [
+              "Cards",
+              "Debit cards only",
+              "Debit and credit cards"
+            ],
+            [
+              "Minimum capital",
+              "₹100 crore",
+              "₹200 crore (on-tap, 2019)"
+            ],
+            [
+              "Priority sector target",
+              "Not applicable",
+              "**60%** of ANBC (75% earlier)"
+            ],
+            [
+              "Can convert to",
+              "Small finance bank after five years",
+              "Universal bank after meeting 2024 criteria"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pb-bal",
+              "claim": "Maximum end-of-day balance per payments bank customer",
+              "value": "₹2 lakh",
+              "as_of": "2021-04-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "sfb-psl",
+              "claim": "Priority sector target for small finance banks",
+              "value": "60% of ANBC",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "The banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Banks"
+          ],
+          "rows": [
+            [
+              "Payments banks",
+              "Airtel, India Post, Fino, Paytm, Jio, NSDL"
+            ],
+            [
+              "Small finance banks",
+              "AU, Equitas, Ujjivan, Jana, Suryoday, ESAF, Utkarsh, Capital, North East, Unity, Shivalik"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Firsts",
+              "text": "**Capital Small Finance Bank** was the first SFB to start (**24 April 2016**); **Airtel Payments Bank** was the first payments bank to launch (pilot from November 2016). **India Post Payments Bank** began on **1 September 2018**."
+            },
+            {
+              "label": "Unity SFB",
+              "text": "Set up in **2021** to take over the failed Punjab and Maharashtra Co-operative Bank; the first such resolution by a new SFB."
+            },
+            {
+              "label": "Paytm Payments Bank",
+              "text": "Barred by RBI from taking fresh deposits or credits after **15 March 2024** for persistent non-compliance."
+            },
+            {
+              "label": "Path upward",
+              "text": "**AU Small Finance Bank** received in-principle approval in **August 2025** to become a universal bank; Fino Payments Bank has applied to become an SFB."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sfb-pb-count",
+              "claim": "Small finance banks and payments banks in operation",
+              "value": "11 small finance banks; 6 payments banks",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A customer has ₹1.8 lakh in a payments bank and receives ₹50,000. She also asks the bank for a ₹20,000 personal loan. What happens?",
+          "steps": [
+            "The balance would become ₹2.3 lakh, above the ₹2 lakh end-of-day cap.",
+            "The excess ₹30,000 is swept to a partner bank account with her consent.",
+            "The loan cannot be given: payments banks cannot lend. The bank may refer her to a lender as a business correspondent or distributor."
+          ],
+          "answer": "₹30,000 is swept out; no loan from the payments bank."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Payments bank",
+            "definition": "Deposit and payments bank with a ₹2 lakh cap per customer; cannot lend."
+          },
+          "b": {
+            "term": "Small finance bank",
+            "definition": "Full bank for small customers; takes all deposits and lends."
+          },
+          "difference": "Only the small finance bank carries credit risk.",
+          "test": "A loan, credit card or PSL target means SFB.",
+          "common_error": "Saying payments banks are exempt from CRR or deposit insurance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Committee behind differentiated banks: Nachiket Mor (distractors: Narasimham, Rangarajan, Raghuram Rajan)."
+            },
+            {
+              "angle": "Maximum deposit per customer in a payments bank: ₹2 lakh (distractors: ₹1 lakh, ₹5 lakh)."
+            },
+            {
+              "angle": "Which is not a payments bank: AU (it is an SFB)."
+            },
+            {
+              "angle": "First SFB to commence business: Capital Small Finance Bank, 2016."
+            },
+            {
+              "angle": "Minimum capital: payments bank ₹100 crore; SFB ₹200 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

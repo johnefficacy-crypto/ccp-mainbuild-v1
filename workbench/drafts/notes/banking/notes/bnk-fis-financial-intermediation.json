@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-fis-financial-intermediation",
+  "title": "Financial intermediation",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Structure & Functions of Financial Institutions",
+    "topic_id": "6788adfe-fc50-48c0-9a5a-7fbf0fab0c65",
+    "microtopic_id": "f13a2d53-15d9-4b39-8eca-7196c17dfbfc",
+    "microtopic_name": "Financial intermediation"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "J.G. Gurley and E.S. Shaw, Money in a Theory of Finance (1960)",
+    "RBI Report on Trend and Progress of Banking in India (latest)",
+    "RBI Financial Stability Report",
+    "RBI Basic Statistical Returns of Scheduled Commercial Banks"
+  ],
+  "one_line": "Financial intermediaries pool savers' money and lend or invest it, transforming maturity, size and risk and cutting information costs; a bank's earnings from this show up as its net interest margin.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is financial intermediation?",
+      "answer": "Channelling funds from savers to borrowers through an institution that takes the savers' money and lends or invests it on its own account.",
+      "section_key": "idea"
+    },
+    {
+      "key": "direct",
+      "prompt": "How does direct finance differ from indirect finance?",
+      "answer": "In direct finance the borrower issues securities to savers; in indirect finance an intermediary stands between them.",
+      "section_key": "idea"
+    },
+    {
+      "key": "maturity",
+      "prompt": "What is maturity transformation?",
+      "answer": "Funding long-term loans with short-term deposits.",
+      "section_key": "what"
+    },
+    {
+      "key": "adverse",
+      "prompt": "What is adverse selection?",
+      "answer": "The risk, before lending, that the riskiest borrowers are the keenest to borrow.",
+      "section_key": "what"
+    },
+    {
+      "key": "moral",
+      "prompt": "What is moral hazard?",
+      "answer": "The risk, after lending, that the borrower takes more risk with the money than agreed.",
+      "section_key": "what"
+    },
+    {
+      "key": "nim",
+      "prompt": "How is net interest margin calculated?",
+      "answer": "(Interest earned − interest paid) ÷ average earning assets, as a percentage.",
+      "section_key": "measure"
+    },
+    {
+      "key": "disinter",
+      "prompt": "What is disintermediation?",
+      "answer": "Savers and borrowers dealing directly, through bonds, shares or platforms, bypassing banks.",
+      "section_key": "trends"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Savers want safety, liquidity and small amounts; borrowers want large sums for long periods. A **financial intermediary** reconciles them. In **direct finance** a company sells shares or bonds to investors. In **indirect finance** a bank, insurer or mutual fund collects savings and lends or invests them on its own account. **Gurley and Shaw** (1960) explained intermediaries as firms that issue their own claims (deposits, policies, units) to buy borrowers' claims (loans, bonds)."
+        }
+      ]
+    },
+    {
+      "key": "what",
+      "title": "What intermediaries do",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Maturity transformation**",
+              "Short-term deposits fund long-term loans"
+            ],
+            [
+              "**Size (denomination) transformation**",
+              "Many small deposits make one large loan"
+            ],
+            [
+              "**Risk transformation**",
+              "Lending to many borrowers diversifies risk; the depositor holds a safe claim"
+            ],
+            [
+              "**Liquidity transformation**",
+              "Depositors can withdraw on demand though loans are illiquid"
+            ],
+            [
+              "**Lower transaction costs**",
+              "Economies of scale in documentation, recovery and payments"
+            ],
+            [
+              "**Information production**",
+              "Screening reduces **adverse selection**; monitoring reduces **moral hazard**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maturity and liquidity transformation also create the main risk: if many depositors withdraw at once, a sound bank can still face a **run**. Deposit insurance, the lender of last resort and liquidity rules exist for this reason."
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring a bank's intermediation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Net interest margin",
+          "latex": "\\text{NIM} = \\frac{\\text{Interest earned} - \\text{Interest expended}}{\\text{Average earning assets}} \\times 100"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Spread",
+              "text": "Average lending rate minus average deposit rate."
+            },
+            {
+              "label": "Credit–deposit ratio",
+              "text": "Loans ÷ deposits; shows how much of the deposits is lent out."
+            },
+            {
+              "label": "Financial deepening",
+              "text": "Bank credit or financial assets as a share of GDP; rising shares mean more intermediation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Intermediaries in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Intermediary",
+            "Claim it issues to savers",
+            "Asset it buys"
+          ],
+          "rows": [
+            [
+              "Commercial bank",
+              "Deposits",
+              "Loans, government securities"
+            ],
+            [
+              "Insurance company",
+              "Policies",
+              "Government securities, bonds, equity"
+            ],
+            [
+              "Mutual fund",
+              "Units",
+              "Shares, bonds, money market instruments"
+            ],
+            [
+              "Pension fund (NPS, EPFO)",
+              "Pension accounts",
+              "Government securities, corporate bonds, equity"
+            ],
+            [
+              "NBFC",
+              "Bonds, commercial paper, term deposits (if permitted)",
+              "Loans"
+            ],
+            [
+              "DFI",
+              "Bonds, refinance from Government and RBI",
+              "Long-term loans, refinance to banks"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Banks remain the largest intermediaries in India, though the share of mutual funds, insurers and NBFCs in the flow of funds to companies has risen. Each type is regulated by the body that oversees its claim: RBI for deposits, SEBI for units, IRDAI for policies, PFRDA for NPS."
+        }
+      ]
+    },
+    {
+      "key": "trends",
+      "title": "Disintermediation and new intermediaries",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disintermediation",
+              "text": "Large companies borrow through commercial paper and bonds; savers buy mutual funds and shares directly."
+            },
+            {
+              "label": "New intermediaries",
+              "text": "Fintech lenders, P2P platforms and Account Aggregators either lend or match parties using data."
+            },
+            {
+              "label": "Re-intermediation",
+              "text": "Mutual funds and insurers are intermediaries too; the money still passes through an institution, only not a bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bank earns interest of ₹9,000 crore and pays ₹5,400 crore on deposits and borrowings. Its average earning assets are ₹1,20,000 crore. Find its NIM.",
+          "steps": [
+            "Net interest income = 9,000 − 5,400 = ₹3,600 crore.",
+            "NIM = 3,600 ÷ 1,20,000 × 100.",
+            "NIM = 3%."
+          ],
+          "answer": "3%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adverse selection",
+            "definition": "Hidden information before the loan: risky borrowers are most eager to borrow."
+          },
+          "b": {
+            "term": "Moral hazard",
+            "definition": "Hidden action after the loan: the borrower takes extra risk."
+          },
+          "difference": "Before the deal versus after it.",
+          "test": "Screening fights adverse selection; monitoring and covenants fight moral hazard.",
+          "common_error": "Using moral hazard for both problems."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If intermediation spreads risk, why must banks hold capital?",
+              "a": "Diversification lowers risk but does not remove it. A recession can make many loans go bad together, so banks keep **capital** to absorb losses and **liquid assets** to meet withdrawals; Basel III rules set the minimum levels."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Funding long-term loans with short-term deposits: maturity transformation (distractors: securitisation, leverage)."
+            },
+            {
+              "angle": "Which is direct finance: a company issuing bonds to the public."
+            },
+            {
+              "angle": "Problem before lending: adverse selection; after lending: moral hazard."
+            },
+            {
+              "angle": "NIM formula: net interest income ÷ average earning assets."
+            },
+            {
+              "angle": "Disintermediation: borrowers bypass banks through markets."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

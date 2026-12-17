@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-it-core-banking-digital-channels",
+  "title": "Core banking and digital delivery channels",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Role of Information Technology in Banking & Finance",
+    "topic_id": "6e5ea19f-182d-4f4c-9777-8cda01b2d460",
+    "microtopic_id": "5712cf90-ec73-4fb5-a149-8f2e8163d3bd",
+    "microtopic_name": "Core banking and digital channels"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction – Know Your Customer Directions, 2016 (V-CIP provisions, January 2020)",
+    "RBI guidelines on White Label ATMs (June 2012) and circulars on ATM interchange and customer charges",
+    "Reports of the Committees on Mechanisation (1984) and Computerisation (1989) in the Banking Industry (C. Rangarajan)",
+    "Institute for Development and Research in Banking Technology (IDRBT), annual report"
+  ],
+  "one_line": "Core banking puts every branch's accounts on one central server, so a customer banks with the bank, not the branch; ATMs, internet, mobile, UPI and business correspondents are channels on top of it.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "cbs",
+      "prompt": "What does CBS stand for, and what does CORE expand to?",
+      "answer": "Core Banking Solution; CORE is commonly expanded as Centralised Online Real-time Exchange.",
+      "section_key": "cbs"
+    },
+    {
+      "key": "rangarajan",
+      "prompt": "Who chaired the committees on mechanisation and computerisation of banks?",
+      "answer": "C. Rangarajan, in 1984 and 1989.",
+      "section_key": "cbs"
+    },
+    {
+      "key": "idrbt",
+      "prompt": "What is IDRBT and where is it?",
+      "answer": "The Institute for Development and Research in Banking Technology, set up by RBI in 1996 at Hyderabad; it runs INFINET and SFMS.",
+      "section_key": "cbs"
+    },
+    {
+      "key": "first-atm",
+      "prompt": "Which bank installed India's first ATM?",
+      "answer": "HSBC, in Mumbai, in 1987.",
+      "section_key": "channels"
+    },
+    {
+      "key": "wla",
+      "prompt": "What is a White Label ATM?",
+      "answer": "An ATM owned and operated by a non-bank company authorised by RBI under the PSS Act.",
+      "section_key": "atm"
+    },
+    {
+      "key": "vcip",
+      "prompt": "When did RBI permit Video-based Customer Identification Process?",
+      "answer": "January 2020, as an alternative to in-person KYC.",
+      "section_key": "channels"
+    },
+    {
+      "key": "dbu",
+      "prompt": "How many Digital Banking Units were dedicated in October 2022?",
+      "answer": "75, in 75 districts, on 16 October 2022.",
+      "section_key": "channels"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cbs",
+      "title": "Core banking",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before core banking each branch kept its own books, so a customer could transact only at the home branch. A **Core Banking Solution (CBS)** keeps all accounts on a **central database** updated in **real time**; any branch, ATM or app reaches the same record. The term **CORE** is usually expanded as **Centralised Online Real-time Exchange**. Indian banks moved to CBS in the 2000s; by the 2010s all scheduled commercial banks and most RRBs and co-operative banks were on it. Widely used products are **Finacle** (Infosys), **Flexcube** (Oracle) and **BaNCS** (TCS). The RBI's own core banking system is **e-Kuber**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "1984, 1989",
+              "**C. Rangarajan** committees on mechanisation and computerisation"
+            ],
+            [
+              "1996",
+              "**IDRBT** set up by RBI at **Hyderabad**"
+            ],
+            [
+              "1999",
+              "**INFINET**, the closed network for banks and RBI"
+            ],
+            [
+              "2001",
+              "**SFMS**, the Structured Financial Messaging System, carrying NEFT and RTGS messages"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "channels",
+      "title": "Delivery channels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Channel",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "ATM",
+              "First ATM: **HSBC, Mumbai, 1987**; shared through NPCI's **National Financial Switch**"
+            ],
+            [
+              "Internet banking",
+              "Pioneered by **ICICI Bank** in the late 1990s"
+            ],
+            [
+              "Mobile banking and *99#",
+              "App-based banking; the *99# USSD service for basic phones"
+            ],
+            [
+              "Business correspondent and micro-ATM",
+              "Agents with hand-held devices; **AePS** uses Aadhaar and fingerprint"
+            ],
+            [
+              "Bill payments",
+              "**Bharat Bill Payment System** (Bharat Connect), run by an NPCI subsidiary"
+            ],
+            [
+              "V-CIP",
+              "Video KYC allowed from **January 2020**"
+            ],
+            [
+              "Digital Banking Units",
+              "**75 DBUs** in 75 districts dedicated on **16 October 2022**"
+            ],
+            [
+              "Cardless cash",
+              "Interoperable card-less cash withdrawal at ATMs using **UPI**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "atm",
+      "title": "ATMs: types and charges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "White Label ATM (WLA)",
+              "text": "Owned and run by a **non-bank** authorised by RBI under the PSS Act; allowed from **June 2012**. **Indicash** (Tata Communications Payment Solutions) was the first."
+            },
+            {
+              "label": "Brown Label ATM",
+              "text": "Hardware and site owned by a service provider; a **sponsor bank's brand**, cash and network connection."
+            },
+            {
+              "label": "Free transactions",
+              "text": "Five a month at own-bank ATMs; at other banks' ATMs, three in the six metro centres and five elsewhere."
+            },
+            {
+              "label": "Beyond free limit",
+              "text": "Banks may charge up to **₹23** a transaction from **1 May 2025** (₹21 earlier)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "atm-chg",
+              "claim": "Maximum customer charge per ATM transaction beyond free limits",
+              "value": "₹23 (from ₹21), with interchange of ₹19 for cash and ₹7 for non-cash transactions",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India; NPCI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Delhi customer uses other banks' ATMs eight times and her own bank's ATM four times in a month. How many transactions can be charged, and at most how much?",
+          "steps": [
+            "Own-bank ATM: 4 uses, within the free five; nothing charged.",
+            "Other banks' ATMs in a metro: three free; 8 − 3 = 5 chargeable.",
+            "Maximum charge = 5 × ₹23 = ₹115, plus GST."
+          ],
+          "answer": "Five transactions; up to ₹115 plus GST."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "White Label ATM",
+            "definition": "ATM owned and run by an RBI-authorised non-bank, carrying its own brand."
+          },
+          "b": {
+            "term": "Brown Label ATM",
+            "definition": "ATM owned by a service provider but branded and supplied with cash by a sponsor bank."
+          },
+          "difference": "Whose brand is on the machine.",
+          "test": "Non-bank brand means white label; bank brand means brown.",
+          "common_error": "Saying white label ATMs are run by banks."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is core banking the same as internet banking?",
+              "a": "No. Core banking is the bank's back-end ledger that all branches share. Internet banking, mobile apps and ATMs are front-end channels that read and update that ledger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Expansion of CORE in CBS: Centralised Online Real-time Exchange."
+            },
+            {
+              "angle": "First ATM in India: HSBC, Mumbai, 1987 (distractors: SBI, ICICI)."
+            },
+            {
+              "angle": "Who may own a White Label ATM: an RBI-authorised non-bank."
+            },
+            {
+              "angle": "IDRBT location: Hyderabad (distractors: Mumbai, Pune, Bengaluru)."
+            },
+            {
+              "angle": "Match software to vendor: Finacle – Infosys; BaNCS – TCS; Flexcube – Oracle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

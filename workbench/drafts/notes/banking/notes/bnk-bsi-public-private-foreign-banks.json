@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-bsi-public-private-foreign-banks",
+  "title": "Public sector, private and foreign banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Banking System in India",
+    "topic_id": "71ae9af8-b769-4049-b89c-b63fc6d065f9",
+    "microtopic_id": "7b1597fa-987e-4ed6-868e-2ffeb25a8283",
+    "microtopic_name": "Public sector, private and foreign banks"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Companies (Acquisition and Transfer of Undertakings) Acts, 1970 and 1980",
+    "State Bank of India Act, 1955",
+    "RBI Guidelines for 'on tap' Licensing of Universal Banks in the Private Sector, 1 August 2016",
+    "RBI Framework for setting up of Wholly Owned Subsidiaries by Foreign Banks in India, 6 November 2013"
+  ],
+  "one_line": "Commercial banks are grouped by ownership: public sector banks (Government holds over 50%), private banks, and foreign banks operating through branches or wholly owned subsidiaries.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nat-1969",
+      "prompt": "How many banks were nationalised on 19 July 1969?",
+      "answer": "14 banks, each with deposits of ₹50 crore or more.",
+      "section_key": "psb"
+    },
+    {
+      "key": "nat-1980",
+      "prompt": "How many banks were nationalised on 15 April 1980?",
+      "answer": "Six banks with deposits of ₹200 crore or more.",
+      "section_key": "psb"
+    },
+    {
+      "key": "sbi",
+      "prompt": "When was SBI formed and from what?",
+      "answer": "1 July 1955, from the Imperial Bank of India, under the SBI Act, 1955.",
+      "section_key": "psb"
+    },
+    {
+      "key": "merger",
+      "prompt": "Which mega-merger took effect on 1 April 2020?",
+      "answer": "Ten PSBs into four: PNB, Canara, Union and Indian Bank absorbed six others, leaving 12 PSBs.",
+      "section_key": "psb"
+    },
+    {
+      "key": "idbi",
+      "prompt": "How is IDBI Bank categorised now?",
+      "answer": "As a private sector bank from 21 January 2019, after LIC took a majority stake.",
+      "section_key": "pvt"
+    },
+    {
+      "key": "ontap",
+      "prompt": "Minimum capital for a new universal bank under on-tap licensing?",
+      "answer": "Paid-up voting equity capital of ₹500 crore (2016 guidelines).",
+      "section_key": "pvt"
+    },
+    {
+      "key": "wos",
+      "prompt": "Which was the first foreign bank to convert to a wholly owned subsidiary in India?",
+      "answer": "SBM Bank (Mauritius), as SBM Bank (India) Ltd, from 1 December 2018.",
+      "section_key": "foreign"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three ownership groups",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian commercial banking was mostly private until the **State Bank of India** was formed on **1 July 1955** from the Imperial Bank of India, on the recommendation of the **All India Rural Credit Survey Committee** (A.D. Gorwala). **Nationalisation** in 1969 and 1980 put most deposits in public hands. Liberalisation from **1993** let new private banks in, and foreign banks have operated since colonial times. Ownership decides who appoints the board, who recapitalises the bank and which rules on foreign investment apply."
+        }
+      ]
+    },
+    {
+      "key": "psb",
+      "title": "Public sector banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "19 July 1969",
+              "**14 banks** with deposits of ₹50 crore or more nationalised"
+            ],
+            [
+              "15 April 1980",
+              "**6 banks** with deposits of ₹200 crore or more nationalised"
+            ],
+            [
+              "1 April 2017",
+              "Five associate banks and Bharatiya Mahila Bank merged into SBI"
+            ],
+            [
+              "1 April 2019",
+              "Vijaya Bank and Dena Bank merged into Bank of Baroda"
+            ],
+            [
+              "1 April 2020",
+              "OBC and United Bank into **PNB**; Syndicate into **Canara**; Andhra and Corporation into **Union Bank**; Allahabad into **Indian Bank**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ownership",
+              "text": "The Government must hold at least **51%** of a nationalised bank's capital; FDI is limited to **20%**, with approval."
+            },
+            {
+              "label": "The 12 PSBs",
+              "text": "SBI, PNB, Bank of Baroda, Canara Bank, Union Bank of India, Bank of India, Indian Bank, Central Bank of India, Indian Overseas Bank, UCO Bank, Bank of Maharashtra and Punjab & Sind Bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pvt",
+      "title": "Private sector banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Old private banks",
+              "text": "Banks that were too small to be nationalised, such as Federal Bank, South Indian Bank, Karur Vysya Bank and City Union Bank."
+            },
+            {
+              "label": "New private banks",
+              "text": "Licensed from **1993**: UTI Bank (now Axis), ICICI Bank, HDFC Bank and others; Kotak Mahindra and Yes Bank under the 2001 guidelines; IDFC and Bandhan in 2014–15."
+            },
+            {
+              "label": "On-tap licensing",
+              "text": "Since **1 August 2016** a universal bank licence is available on tap; minimum paid-up voting capital **₹500 crore**; promoters hold at least 40% for five years."
+            },
+            {
+              "label": "Foreign investment",
+              "text": "Up to **74%** in private banks; up to 49% under the automatic route."
+            },
+            {
+              "label": "Reclassified",
+              "text": "**IDBI Bank** became a private sector bank from **21 January 2019** after LIC bought a controlling stake."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pvt-count",
+              "claim": "Number of private sector banks",
+              "value": "21",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "psb-count",
+              "claim": "Number of public sector banks",
+              "value": "12, including SBI",
+              "as_of": "2020-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "foreign",
+      "title": "Foreign banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Branch mode",
+              "text": "Most foreign banks work as branches of the parent; they follow the same PSL target of **40%** as domestic banks if they have 20 or more branches."
+            },
+            {
+              "label": "Wholly owned subsidiary",
+              "text": "Under the **November 2013** framework a foreign bank may set up a WOS, which is treated almost like a domestic bank. **SBM Bank (India)** (December 2018) and **DBS Bank India** (March 2019) were the first two."
+            },
+            {
+              "label": "Oldest",
+              "text": "Standard Chartered and HSBC are among the oldest foreign banks operating in India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) IDBI Bank, (b) Bank of Maharashtra, (c) DBS Bank India Ltd, (d) Federal Bank.",
+          "steps": [
+            "IDBI Bank: private sector bank since January 2019, although Government and LIC together own most of it.",
+            "Bank of Maharashtra: public sector bank, one of the 12.",
+            "DBS Bank India: foreign bank operating as a wholly owned subsidiary.",
+            "Federal Bank: old private sector bank."
+          ],
+          "answer": "(a) private, (b) public, (c) foreign (WOS), (d) private."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nationalised bank",
+            "definition": "A bank taken over under the 1970 or 1980 Acquisition Acts."
+          },
+          "b": {
+            "term": "Public sector bank",
+            "definition": "Any bank in which the Government holds a majority, including SBI."
+          },
+          "difference": "SBI is a PSB but was never nationalised under those Acts.",
+          "test": "Ask which Act created the bank.",
+          "common_error": "Calling SBI a nationalised bank."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Banks nationalised in 1969: 14; in 1980: 6 (distractors: 20, 12)."
+            },
+            {
+              "angle": "Number of PSBs after the 2020 merger: 12 (distractors: 10, 19, 27)."
+            },
+            {
+              "angle": "Match anchor to merged bank: Canara – Syndicate; Union – Andhra and Corporation; Indian – Allahabad."
+            },
+            {
+              "angle": "Which is not a public sector bank: IDBI Bank (now private)."
+            },
+            {
+              "angle": "First foreign bank WOS in India: SBM Bank (India); FDI cap in private banks: 74%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
