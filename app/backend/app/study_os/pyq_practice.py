@@ -328,6 +328,39 @@ def _authored_rows_for_targets(
     ]
 
 
+def authored_topic_counts(
+    sb, *, exam_id: str | None, topic_ids: list[str], same_tier_only: bool = True,
+) -> dict[str, int]:
+    """``{topic_id: n}``: authored rows a topic-practice launch would serve for
+    each of ``topic_ids`` in ``exam_id`` (CAT-ENG-3, CE3-b).
+
+    Uses the launch's own read (:func:`_authored_rows_for_targets`): the same
+    selectable statuses, MCQ-only, validity, topic-exam key / body-agnostic
+    eligibility, and tier rule (``same_tier_only`` defaults to the launch's
+    default, the exam's own tier). One batched read for all ids, never one per
+    topic. A topic absent from the result has 0. Fails closed: any failure is
+    logged and yields ``{}`` (every count 0), like the ``strict=False`` topic
+    read. The launch cap (``limit``) is not applied: this is the pool size.
+    """
+    ids = [str(t) for t in topic_ids if t]
+    if not exam_id or not ids:
+        return {}
+    try:
+        rows = _authored_rows_for_targets(
+            sb, exam_id=exam_id, target_ids=ids, now_iso=_now_iso(),
+            same_tier_only=same_tier_only,
+        )
+    except Exception:  # a count must never break the topic list
+        logger.warning("pyq_practice: authored topic counts read failed (exam=%s)", exam_id, exc_info=True)
+        return {}
+    counts: dict[str, int] = {}
+    for r in rows:
+        lid = _row_level_id(r)
+        if lid:
+            counts[str(lid)] = counts.get(str(lid), 0) + 1
+    return counts
+
+
 def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
     """Sort anchors that keep a PYQ stimulus set contiguous (IPL-3, IPL-c).
 

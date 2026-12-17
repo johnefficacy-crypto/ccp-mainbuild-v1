@@ -1,12 +1,15 @@
 /**
- * EnglishDrills — verbal-ability drills over the verified PYQ corpus.
+ * EnglishDrills — verbal-ability drills over the reviewed question corpus
+ * (verified PYQs plus the published authored rows the topic launch serves for
+ * the learner's exam and tier, CAT-ENG-3). The learner sees one count; the page
+ * never says which kind a question is (CE3-c).
  *
  * Every question comes from the corpus through the EXISTING topic-practice path;
  * this page adds no endpoint and ships no questions of its own:
  *
  *   scope    GET  /api/study/topics?subject_id=<English>  — the caller's current
  *            exam's LOCKED coverage (load_scoped_coverage), with verified PYQ
- *            count + account mastery per topic. Modules are narrowed to it.
+ *            count, authored_count and account mastery per topic. Modules are narrowed to it.
  *   launch   POST /api/study/subjects/<English>/practice/start
  *            {interactive_practice, presentation_mode: learn|practise} —
  *            server resolves the exam, re-checks the topic is locked for this
@@ -153,7 +156,7 @@ export default function EnglishDrills() {
           <span className="ed-brand-tag">English</span>
         </button>
         <div className="ed-stats">
-          <Stat label="Verified PYQs" value={topics.status === "live" ? String(verifiedTotal) : "—"} testId="ed-verified" />
+          <Stat label="Questions" value={topics.status === "live" ? String(verifiedTotal) : "—"} testId="ed-verified" />
           <Stat label="Mastery" value={masteryAvg == null ? "—" : `${masteryAvg}%`} testId="ed-mastery" />
           <button type="button" className="ed-btn ed-btn--sm" aria-pressed={sound} onClick={() => setSound((x) => !x)}>
             {sound ? "♪ Sound on" : "♪ Sound off"}
@@ -241,10 +244,10 @@ function Home({ scoped, lockedCount, go }) {
   return (
     <div className="ed-stack" style={{ gap: 32 }}>
       <div>
-        <div className="ed-kicker">Verbal ability · past-paper questions from your exam</div>
+        <div className="ed-kicker">Verbal ability · reviewed questions for your exam</div>
         <h1 className="ed-hero-title">The English section, drilled daily.</h1>
         <p className="ed-lede">
-          Every question here is a verified past-paper question from your current exam. Answer a set, check it, and
+          Every question here is reviewed and set for your current exam. Answer a set, check it, and
           each miss buzzes and shows the correct answer with its explanation. Progress is saved to your account.
         </p>
         <p className="ed-kicker ed-num" style={{ marginTop: 12 }} data-testid="ed-scope-line">
@@ -274,7 +277,7 @@ function Home({ scoped, lockedCount, go }) {
             const foot = !s.locked.length
               ? "Not in your exam"
               : !s.practiceable.length
-                ? "No verified questions yet"
+                ? "No reviewed questions yet"
                 : s.mastery == null
                   ? "Not started"
                   : `${s.mastery}% mastery`;
@@ -339,7 +342,7 @@ function ModuleView({ scope, tab, setTab, sound, onChecked }) {
       )}
       {active && active.verified === 0 && (
         <Note testId="ed-topic-empty">
-          No verified past-paper questions yet for “{active.label}” in your exam.
+          No reviewed questions yet for “{active.label}” in your exam.
         </Note>
       )}
       {active && active.verified > 0 && (
@@ -545,10 +548,10 @@ function DrillSet({ topic, module, sound, onChecked }) {
       <div className="ed-card" data-testid="ed-set-start">
         <div className="ed-kicker ed-kicker--acc">{topic.label}</div>
         <h3 style={{ fontWeight: 600, fontSize: 28, margin: "6px 0 8px" }}>
-          {topic.verified} verified past-paper question{topic.verified === 1 ? "" : "s"}
+          {topic.verified} reviewed question{topic.verified === 1 ? "" : "s"}
         </h3>
         <p style={{ margin: "0 0 16px", fontSize: 15 }}>
-          Newest papers first. Check each answer as you go, or answer them all and finish the set to see every verdict.
+          Check each answer as you go, or answer them all and finish the set to see every verdict.
         </p>
         {INTERACTIVE_PRACTICE_ENABLED && (
           <div className="ed-stack" style={{ gap: 8, marginBottom: 8 }}>
@@ -575,8 +578,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
         )}
         {phase === "empty" && (
           <Note testId="ed-set-empty">
-            No verified practice set is ready for “{topic.label}” in your exam yet — its questions are not projected
-            for practice.
+            No practice set is ready for “{topic.label}” in your exam yet.
           </Note>
         )}
         {phase === "error" && <Note tone="bad" testId="ed-set-error">Couldn’t open this set. Please try again.</Note>}

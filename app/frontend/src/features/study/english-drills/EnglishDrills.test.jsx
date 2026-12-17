@@ -104,12 +104,12 @@ function scope(items) {
 
 // ── the declared mapping ────────────────────────────────────────────────────
 
-test("mapping accounts for all 71 English microtopics exactly once, with no parts-of-speech module", () => {
+test("mapping accounts for all 72 English microtopics exactly once, with no parts-of-speech module", () => {
   const mapped = MODULES.flatMap((m) => m.topics.map((t) => t.id));
   const excluded = EXCLUDED_TOPICS.map((t) => t.id);
-  expect(mapped).toHaveLength(47);
-  expect(new Set([...mapped, ...excluded]).size).toBe(71);
-  expect(mapped.length + excluded.length).toBe(71);
+  expect(mapped).toHaveLength(48);
+  expect(new Set([...mapped, ...excluded]).size).toBe(72);
+  expect(mapped.length + excluded.length).toBe(72);
   expect(MODULES.map((m) => m.id)).toEqual(["pj", "err", "imp", "cloze", "rc", "voc", "ce", "sc"]);
   expect(MODULES.find((m) => /parts of speech/i.test(m.name))).toBeUndefined();
   // narration is a topic inside sentence construction, not a module
@@ -151,6 +151,46 @@ test("scopeModules narrows to locked topics and separates the unpractiseable", (
   expect(s.find((x) => x.module.id === "pj").locked).toHaveLength(0);
 });
 
+// ── CAT-ENG-3: authored questions count as drillable (one number) ──────────
+
+const QUANT = "90dc72e9-64e2-4107-8ffc-5f4c3d609cbe";
+const PREP_ART = "f9c12eec-a497-4d10-b219-2da6b28a92f7";
+
+test("Quantifiers sits in Common Errors right after Prepositions & articles (CE3-a)", () => {
+  const ce = MODULE_BY_ID.ce.topics;
+  const i = ce.findIndex((t) => t.id === PREP_ART);
+  expect(ce[i + 1]).toEqual({ id: QUANT, label: "Quantifiers" });
+  expect(MODULES.filter((m) => m.topics.some((t) => t.id === QUANT)).map((m) => m.id)).toEqual(["ce"]);
+});
+
+test("a topic with only authored questions is practiceable from authored_count alone", () => {
+  const s = scopeModules([{ ...topicRow(QUANT, 0), authored_count: 32 }]);
+  const ce = s.find((x) => x.module.id === "ce");
+  expect(ce.practiceable.map((t) => t.id)).toEqual([QUANT]);
+  expect(ce.practiceable[0].verified).toBe(32);
+  expect(ce.verified).toBe(32);
+});
+
+test("module totals sum verified PYQs and authored rows; a PYQ-only topic is unchanged", () => {
+  const s = scopeModules([topicRow(SYN, 12, 40), { ...topicRow(ANT, 3), authored_count: 5 }]);
+  const voc = s.find((x) => x.module.id === "voc");
+  expect(voc.practiceable.map((t) => [t.id, t.verified])).toEqual([[SYN, 12], [ANT, 8]]);
+  expect(voc.verified).toBe(20);
+});
+
+test("the drills page shows one count and never says PYQ or authored (CE3-c)", async () => {
+  scope([{ ...topicRow(QUANT, 0), authored_count: 32 }]);
+  render(<EnglishDrills />);
+  const card = await screen.findByTestId("ed-module-ce");
+  expect(card).toHaveTextContent("32 questions");
+  expect(screen.getByTestId("ed-verified")).toHaveTextContent("32");
+  expect(document.body.textContent).not.toMatch(/PYQ|authored|past-paper/i);
+  fireEvent.click(card);
+  expect(screen.queryByTestId("ed-topic-empty")).toBeNull();
+  expect(await screen.findByTestId("ed-set-start")).toHaveTextContent("32 reviewed questions");
+  expect(document.body.textContent).not.toMatch(/PYQ|authored|past-paper/i);
+});
+
 test("arrangement matching is by the option's reviewed order, not by text", () => {
   expect(matchArrangement(SEQ.option_orders, ["B", "A", "D", "C", "E"])).toBe("p1");
   expect(matchArrangement(SEQ.option_orders, ["B", "A", "C", "D", "E"])).toBeNull();
@@ -179,7 +219,7 @@ test("a locked topic with zero verified questions says so", async () => {
   scope([topicRow(ANT, 0)]);
   render(<EnglishDrills />);
   fireEvent.click(await screen.findByTestId("ed-module-voc"));
-  expect(screen.getByTestId("ed-topic-empty")).toHaveTextContent("No verified past-paper questions yet for “Antonyms”");
+  expect(screen.getByTestId("ed-topic-empty")).toHaveTextContent("No reviewed questions yet for “Antonyms”");
   expect(screen.getByTestId("ed-not-locked")).toHaveTextContent("Synonyms");
 });
 
