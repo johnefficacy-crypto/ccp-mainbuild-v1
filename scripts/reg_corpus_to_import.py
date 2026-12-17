@@ -51,7 +51,7 @@ FACTCHECK_CSVS = (FACTCHECK_CSV, QRE / "factcheck" / "QRE-FACTCHECK-GK_results.c
 BATCH_PATTERNS = ("REG-CORPUS-*.json", "QRE-*.json")
 DEFAULT_OUT = REG / "import"
 #: batch-name prefix -> metadata.corpus_version
-CORPUS_VERSIONS = {"REG-CORPUS-": "v1.1", "QRE-": "v1"}
+CORPUS_VERSIONS = {"REG-CORPUS-": "v1.1", "QRE-": "v1"}  # "QRE-" covers QRE-ENG-RULES (CNT-ENG-1)
 CORPUS_VERSION = CORPUS_VERSIONS["REG-CORPUS-"]
 FACTCHECK_VERDICTS = ("confirmed", "fix_needed", "wrong_key", "unverifiable")
 NOT_FLAGGED = "not_flagged"
@@ -244,6 +244,9 @@ def to_import_row(
             "verify_fact": bool(q.get("verify_fact")),
             "factcheck_verdict": factcheck_verdict,
             **({"exam_tier": q["exam_tier"]} if q.get("exam_tier") else {}),
+            # CNT-ENG-1: the rule-card section that teaches this item, copied unchanged;
+            # scripts/link_topic_note_questions.py turns it into a pending card link.
+            **({"source_note": q["source_note"]} if "source_note" in q else {}),
         },
         "source_kind": "authored",
         "subject_id": subject_id,
