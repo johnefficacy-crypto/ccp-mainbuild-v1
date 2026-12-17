@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-fis-structure-indian-financial-system",
+  "title": "Structure of the Indian financial system",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Structure & Functions of Financial Institutions",
+    "topic_id": "6788adfe-fc50-48c0-9a5a-7fbf0fab0c65",
+    "microtopic_id": "49c9d54f-46bb-4d22-9035-b88ed046f581",
+    "microtopic_name": "Structure of the Indian financial system"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934; SEBI Act, 1992; IRDA Act, 1999; PFRDA Act, 2013; IFSCA Act, 2019",
+    "Ministry of Finance resolution setting up the Financial Stability and Development Council, December 2010",
+    "RBI Financial Stability Report (half-yearly)",
+    "Economic Survey, chapter on monetary management and financial intermediation"
+  ],
+  "one_line": "India's financial system has four parts: institutions, markets, instruments and services; five sector regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA) oversee it, co-ordinated by the FSDC.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "What are the four components of a financial system?",
+      "answer": "Financial institutions, financial markets, financial instruments and financial services.",
+      "section_key": "parts"
+    },
+    {
+      "key": "mm-cm",
+      "prompt": "What separates the money market from the capital market?",
+      "answer": "Maturity: the money market deals in funds for up to one year; the capital market in longer-term funds.",
+      "section_key": "markets"
+    },
+    {
+      "key": "sebi",
+      "prompt": "When did SEBI get statutory powers?",
+      "answer": "In 1992, under the SEBI Act; it had been set up as a non-statutory body in 1988.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "ifsca",
+      "prompt": "Which regulator oversees GIFT City's international financial services centre?",
+      "answer": "IFSCA, set up in 2020 under the IFSCA Act, 2019, at Gandhinagar.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "fsdc",
+      "prompt": "Who chairs the Financial Stability and Development Council?",
+      "answer": "The Union Finance Minister; the FSDC was set up in December 2010.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "commodity",
+      "prompt": "Who regulates commodity derivatives markets?",
+      "answer": "SEBI, since the Forward Markets Commission merged into it on 28 September 2015.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "unorg",
+      "prompt": "Give two examples of the unorganised financial sector.",
+      "answer": "Moneylenders and indigenous bankers (also unregistered chit funds).",
+      "section_key": "parts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "parts",
+      "title": "Four parts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Institutions**",
+              "Banks, NBFCs, DFIs, insurers, mutual funds, pension funds"
+            ],
+            [
+              "**Markets**",
+              "Money, capital (equity and debt), foreign exchange, insurance, commodity derivatives"
+            ],
+            [
+              "**Instruments**",
+              "Deposits, loans, Treasury bills, commercial paper, shares, bonds, units, policies"
+            ],
+            [
+              "**Services**",
+              "Payments, merchant banking, credit rating, depository, advisory, leasing"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A second split is **organised** (regulated institutions and markets) versus **unorganised** (moneylenders, indigenous bankers such as Shroffs and Multanis, unregistered chit funds). Financial inclusion policy aims to move borrowers from the second to the first."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Members"
+          ],
+          "rows": [
+            [
+              "Banking",
+              "Scheduled commercial banks, small finance and payments banks, RRBs, co-operative banks"
+            ],
+            [
+              "Non-banking",
+              "NBFCs (including HFCs and MFIs), asset reconstruction companies"
+            ],
+            [
+              "Development finance",
+              "NABARD, SIDBI, EXIM Bank, NHB, NaBFID (the All India Financial Institutions)"
+            ],
+            [
+              "Insurance and pensions",
+              "LIC and other life insurers, general insurers, NPS and EPFO"
+            ],
+            [
+              "Capital market",
+              "Mutual funds, stock exchanges, clearing corporations, depositories (NSDL, CDSL)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "markets",
+      "title": "Markets",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Money market",
+              "text": "Funds for **up to one year**: call money, Treasury bills, commercial paper, certificates of deposit, repo."
+            },
+            {
+              "label": "Capital market",
+              "text": "Long-term funds: **primary** market (new issues) and **secondary** market (trading), in equity and debt."
+            },
+            {
+              "label": "Foreign exchange market",
+              "text": "Rupee and other currencies; regulated by RBI under FEMA, 1999."
+            },
+            {
+              "label": "Government securities market",
+              "text": "Dated securities and T-bills, managed by RBI for the Government."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "Regulators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Regulator",
+            "Since",
+            "Covers"
+          ],
+          "rows": [
+            [
+              "**RBI**",
+              "1935",
+              "Banks, NBFCs, AIFIs, payment systems, money, G-sec and forex markets"
+            ],
+            [
+              "**SEBI**",
+              "1988 (statutory 1992)",
+              "Securities and commodity derivatives markets, mutual funds"
+            ],
+            [
+              "**IRDAI**",
+              "1999 Act; set up 2000",
+              "Insurance"
+            ],
+            [
+              "**PFRDA**",
+              "2003 (statutory 2014 under the 2013 Act)",
+              "National Pension System, Atal Pension Yojana"
+            ],
+            [
+              "**IFSCA**",
+              "2020",
+              "All financial services in International Financial Services Centres (GIFT City)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Financial Stability and Development Council (FSDC)**, set up in **December 2010** and chaired by the **Finance Minister**, co-ordinates regulators on stability, inter-regulatory issues and financial literacy. A sub-committee chaired by the **RBI Governor** handles day-to-day co-ordination."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "heads",
+              "claim": "Heads of the main financial regulators",
+              "value": "RBI: Sanjay Malhotra; SEBI: Tuhin Kanta Pandey; IRDAI: Ajay Seth",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify each item by component of the financial system: (a) a 91-day Treasury bill, (b) NSDL, (c) SIDBI, (d) the call money market, (e) credit rating.",
+          "steps": [
+            "(a) A Treasury bill is an **instrument** traded in the money market.",
+            "(b) NSDL is a depository: an **institution** providing depository **services**.",
+            "(c) SIDBI is an **institution** (a DFI).",
+            "(d) The call money market is a **market** (money market segment).",
+            "(e) Credit rating is a financial **service**."
+          ],
+          "answer": "Instrument, institution/service, institution, market, service."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Money market",
+            "definition": "Market for funds of up to one year, such as call money, T-bills, CP and CDs."
+          },
+          "b": {
+            "term": "Capital market",
+            "definition": "Market for long-term funds: shares and bonds, primary and secondary."
+          },
+          "difference": "Maturity of one year is the dividing line.",
+          "test": "Ask how long the money is borrowed for.",
+          "common_error": "Putting Treasury bills in the capital market."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is NABARD or NHB a regulator?",
+              "a": "No. They are development finance institutions. NABARD and NHB **supervise** some entities (rural co-operative banks and RRBs; housing finance companies) on behalf of the RBI, but the rules are written by the RBI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which is not a regulator: NABARD (a DFI); regulators are RBI, SEBI, IRDAI, PFRDA, IFSCA."
+            },
+            {
+              "angle": "FSDC chaired by the Finance Minister; set up December 2010."
+            },
+            {
+              "angle": "Money market maturity: up to one year."
+            },
+            {
+              "angle": "Regulator of commodity derivatives: SEBI (FMC merged 2015)."
+            },
+            {
+              "angle": "Abbreviations: IRDAI, PFRDA, IFSCA, FSDC."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

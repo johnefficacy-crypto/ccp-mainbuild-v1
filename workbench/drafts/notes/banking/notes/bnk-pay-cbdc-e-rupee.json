@@ -1,0 +1,260 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-pay-cbdc-e-rupee",
+  "title": "Central Bank Digital Currency: the e-rupee",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Developments in Digital Payments",
+    "topic_id": "ad00e134-2f88-45b2-9965-b04b43476d19",
+    "microtopic_id": "377a51c1-d980-4551-adc0-b099030bd5c5",
+    "microtopic_name": "Central Bank Digital Currency"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Concept Note on Central Bank Digital Currency, 7 October 2022",
+    "Finance Act, 2022 (amendments to the RBI Act, 1934)",
+    "RBI press releases on e₹-W (31 October 2022) and e₹-R (29 November 2022) pilots",
+    "RBI Annual Report, chapter on currency management"
+  ],
+  "one_line": "The e-rupee (e₹) is RBI-issued legal tender in digital form; the wholesale pilot began on 1 November 2022 and the retail pilot on 1 December 2022, with banks distributing it.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is CBDC?",
+      "answer": "Legal tender issued by a central bank in digital form; a direct liability of the central bank.",
+      "section_key": "basics"
+    },
+    {
+      "key": "law",
+      "prompt": "Which Act amended the RBI Act to allow CBDC?",
+      "answer": "The Finance Act, 2022, which widened 'bank note' to include the digital form.",
+      "section_key": "basics"
+    },
+    {
+      "key": "wpilot",
+      "prompt": "When did the wholesale e-rupee pilot begin, and for what?",
+      "answer": "1 November 2022, for settling secondary market trades in government securities; nine banks took part.",
+      "section_key": "pilots"
+    },
+    {
+      "key": "rpilot",
+      "prompt": "When and where did the retail e-rupee pilot begin?",
+      "answer": "1 December 2022, in Mumbai, New Delhi, Bengaluru and Bhubaneswar, with four banks.",
+      "section_key": "pilots"
+    },
+    {
+      "key": "token",
+      "prompt": "Is the retail e-rupee token-based or account-based?",
+      "answer": "Token-based; the wholesale e-rupee is account-based.",
+      "section_key": "basics"
+    },
+    {
+      "key": "interest",
+      "prompt": "Does the e-rupee earn interest?",
+      "answer": "No; like cash, it pays no interest.",
+      "section_key": "basics"
+    },
+    {
+      "key": "upi-qr",
+      "prompt": "Can retail e-rupee be paid through UPI QR codes?",
+      "answer": "Yes; e₹ wallets were made interoperable with UPI QR codes in 2023.",
+      "section_key": "pilots"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What the e-rupee is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **Central Bank Digital Currency (CBDC)** is money issued by a central bank in digital form. In India it is the **e-rupee (e₹)**. The **Finance Act, 2022** amended the RBI Act so that 'bank note' includes the digital form. RBI published its **Concept Note** on **7 October 2022**. The e₹ is **legal tender**, a **liability of the RBI**, carries **no interest**, and is issued in the same denominations as paper notes. RBI issues it, and **banks distribute** it to the public (a two-tier model)."
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why issue a CBDC",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Aims in the Concept Note",
+              "text": "Cut the cost of printing and handling cash, add a resilient payment option, support innovation such as programmable payments, make cross-border payments faster, and give the public a safe digital form of central bank money as private crypto assets spread."
+            },
+            {
+              "label": "Risks",
+              "text": "If people move deposits into e₹, banks lose funds to lend (**disintermediation**); hence no interest and wallet limits. Privacy has to be balanced with anti-money-laundering checks."
+            },
+            {
+              "label": "Offline and programmable",
+              "text": "Offline payments help where networks are weak; programmability lets a government or company limit spending to set purposes, such as farm inputs or travel allowances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "forms",
+      "title": "Forms of CBDC",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Meaning",
+            "In India"
+          ],
+          "rows": [
+            [
+              "**Retail (CBDC-R)**",
+              "For everyone, for daily payments",
+              "e₹-R, held in a bank-provided wallet"
+            ],
+            [
+              "**Wholesale (CBDC-W)**",
+              "For banks and institutions, for interbank settlement",
+              "e₹-W"
+            ],
+            [
+              "**Token-based**",
+              "Whoever holds the token owns it, like a note",
+              "Retail e₹"
+            ],
+            [
+              "**Account-based**",
+              "Ownership recorded in an account with identity checks",
+              "Wholesale e₹"
+            ],
+            [
+              "**Two-tier (indirect)**",
+              "Central bank issues; intermediaries distribute",
+              "RBI and banks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pilots",
+      "title": "Pilots and features",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1 November 2022",
+              "**e₹-W** pilot for secondary-market settlement of government securities; nine banks"
+            ],
+            [
+              "1 December 2022",
+              "**e₹-R** pilot in Mumbai, New Delhi, Bengaluru and Bhubaneswar; SBI, ICICI Bank, Yes Bank, IDFC First Bank"
+            ],
+            [
+              "2023",
+              "Interoperability with **UPI QR codes**; more banks and cities"
+            ],
+            [
+              "2024",
+              "**Programmability** (money that can be spent only on set uses), **offline** payments, and wallets from non-bank payment firms"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "erupee-circ",
+              "claim": "e-rupee in circulation",
+              "value": "About ₹1,016 crore at end-March 2025 (₹234 crore a year earlier)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A user pays ₹500 at a shop using (a) e₹ from a bank wallet and (b) UPI from her savings account. Whose liability is the money in each case?",
+          "steps": [
+            "(a) e₹ is a token issued by the RBI; the shop receives a claim on the **RBI**, like a currency note.",
+            "(b) UPI moves a **bank deposit**; the shop receives a claim on its own bank.",
+            "Only (a) is central bank money; (b) is commercial bank money."
+          ],
+          "answer": "e₹ is an RBI liability; a UPI payment moves a bank's liability."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "e-rupee",
+            "definition": "Digital legal tender issued by the RBI; a central bank liability."
+          },
+          "b": {
+            "term": "UPI balance",
+            "definition": "A bank deposit moved through NPCI's UPI; a commercial bank liability."
+          },
+          "difference": "e₹ is money itself; UPI is a way to move deposits.",
+          "test": "Ask who owes the holder: RBI or a bank.",
+          "common_error": "Calling UPI India's digital currency."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is cryptocurrency the same as CBDC?",
+              "a": "No. Crypto assets such as Bitcoin are private, have no issuer backing and are not legal tender in India. CBDC is issued and guaranteed by the RBI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "e₹ retail pilot began 1 December 2022; wholesale pilot 1 November 2022."
+            },
+            {
+              "angle": "Retail e₹ is token-based; wholesale is account-based."
+            },
+            {
+              "angle": "Which is true of e₹: legal tender, no interest (distractor: earns interest like a deposit)."
+            },
+            {
+              "angle": "Law that enabled CBDC: Finance Act, 2022 amending the RBI Act."
+            },
+            {
+              "angle": "First four cities of the retail pilot: Mumbai, New Delhi, Bengaluru, Bhubaneswar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-pay-prepaid-payment-instruments-wallets",
+  "title": "Prepaid payment instruments and wallets",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Developments in Digital Payments",
+    "topic_id": "ad00e134-2f88-45b2-9965-b04b43476d19",
+    "microtopic_id": "7928e95f-bc53-4369-8e0c-398396cdd432",
+    "microtopic_name": "Prepaid instruments and wallets"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction on Prepaid Payment Instruments, 27 August 2021 (as updated)",
+    "Payment and Settlement Systems Act, 2007 (as amended), Section 4",
+    "RBI circular on interoperability of PPIs, 2021",
+    "NPCI circular on interchange for PPI merchant transactions on UPI, March 2023"
+  ],
+  "one_line": "Prepaid payment instruments store value in advance; RBI's 2021 Master Direction allows small PPIs (balance up to ₹10,000) and full-KYC PPIs (up to ₹2 lakh), issued by banks and authorised non-banks.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is a PPI?",
+      "answer": "An instrument such as a wallet or prepaid card that stores value paid in advance and can be used to buy goods and services.",
+      "section_key": "types"
+    },
+    {
+      "key": "small",
+      "prompt": "What is the maximum balance in a small PPI?",
+      "answer": "₹10,000 at any time; loading up to ₹10,000 a month and ₹1,20,000 a year.",
+      "section_key": "types"
+    },
+    {
+      "key": "full",
+      "prompt": "What is the maximum balance in a full-KYC PPI?",
+      "answer": "₹2 lakh.",
+      "section_key": "types"
+    },
+    {
+      "key": "closed",
+      "prompt": "Does a closed-system PPI need RBI authorisation?",
+      "answer": "No; it is issued by an entity for its own goods and services, with no cash withdrawal.",
+      "section_key": "types"
+    },
+    {
+      "key": "gift",
+      "prompt": "What are the limits on a gift PPI?",
+      "answer": "Up to ₹10,000, not reloadable.",
+      "section_key": "types"
+    },
+    {
+      "key": "nof",
+      "prompt": "What net worth must a non-bank PPI issuer have?",
+      "answer": "₹5 crore when applying and ₹15 crore by the end of the third year.",
+      "section_key": "issuers"
+    },
+    {
+      "key": "cash",
+      "prompt": "Can a full-KYC PPI of a non-bank be used to withdraw cash?",
+      "answer": "Yes, up to ₹2,000 a transaction and ₹10,000 a month, at ATMs and card machines.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What a PPI is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **prepaid payment instrument (PPI)** holds money paid in advance: mobile wallets, prepaid cards, gift cards and transit cards. Issuing one is running a payment system, so a non-bank needs authorisation under **Section 4 of the PSS Act**. The rules are in the **Master Direction on PPIs** of **27 August 2021**. Well-known issuers include **Paytm, PhonePe, Amazon Pay and Mobikwik** (non-banks) and several banks."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Kinds of PPIs and their limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "KYC",
+            "Balance limit",
+            "Use"
+          ],
+          "rows": [
+            [
+              "**Small PPI**",
+              "Minimum details; OTP-verified mobile and self-declaration",
+              "**₹10,000**; loading ₹10,000 a month, ₹1.2 lakh a year",
+              "Purchases only; no cash or funds transfer; must be upgraded to full KYC within 24 months"
+            ],
+            [
+              "**Full-KYC PPI**",
+              "Full KYC",
+              "**₹2 lakh**",
+              "Purchases, funds transfer, cash withdrawal (non-bank: ₹2,000 a transaction, ₹10,000 a month)"
+            ],
+            [
+              "**Gift PPI**",
+              "As per issuer",
+              "**₹10,000**, not reloadable",
+              "Purchases"
+            ],
+            [
+              "**PPI-MTS** (transit)",
+              "Exempt",
+              "**₹3,000**",
+              "Metro, bus and other mass transit, plus specified merchants"
+            ],
+            [
+              "**Closed system**",
+              "—",
+              "—",
+              "Only the issuer's own goods; no RBI authorisation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ppi-limits",
+              "claim": "Balance limits for PPIs",
+              "value": "Small PPI ₹10,000; full-KYC PPI ₹2 lakh; gift PPI ₹10,000; transit PPI ₹3,000",
+              "as_of": "2021-08-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issuers",
+      "title": "Issuers and safeguards",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Banks",
+              "text": "May issue PPIs with RBI approval."
+            },
+            {
+              "label": "Non-banks",
+              "text": "Need authorisation; net worth of **₹5 crore** at application and **₹15 crore** by the end of the **third year**."
+            },
+            {
+              "label": "Escrow",
+              "text": "A non-bank issuer keeps customers' money in an **escrow account** with a scheduled commercial bank."
+            },
+            {
+              "label": "Interoperability",
+              "text": "Full-KYC PPIs must be interoperable through **UPI** (wallets) and **card networks** (cards); mass transit PPIs are exempt."
+            },
+            {
+              "label": "Validity",
+              "text": "At least **one year** from the last load; the customer is warned before expiry and the balance is refundable."
+            },
+            {
+              "label": "Recent changes",
+              "text": "From **December 2024** full-KYC PPI holders may make UPI payments through **third-party UPI apps**. NPCI allows an interchange of up to **1.1%** on merchant UPI payments above ₹2,000 made from a PPI; customers pay nothing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Anu has a small PPI with ₹7,500 in it. She wants to load ₹5,000 more and send ₹3,000 to a friend. What can she do?",
+          "steps": [
+            "Loading ₹5,000 would take the balance to ₹12,500, above the ₹10,000 cap; she can load only ₹2,500.",
+            "A small PPI cannot be used for funds transfer to another person.",
+            "To do both, she must complete full KYC, which lifts the cap to ₹2 lakh and allows transfers."
+          ],
+          "answer": "Load at most ₹2,500; no transfer until she upgrades to full KYC."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prepaid wallet (PPI)",
+            "definition": "Stores value loaded in advance with the issuer; a balance sits in the wallet."
+          },
+          "b": {
+            "term": "UPI app",
+            "definition": "Moves money straight from a linked bank account; holds no balance of its own."
+          },
+          "difference": "A wallet holds money; a UPI app only instructs the bank.",
+          "test": "Ask where the balance sits: issuer's escrow or customer's bank.",
+          "common_error": "Calling Google Pay or PhonePe's UPI service a wallet."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is money in a wallet covered by deposit insurance?",
+              "a": "No. A PPI balance is not a bank deposit, so DICGC cover does not apply. The protection is the escrow account: a non-bank issuer must keep customers' money there and may use it only to settle their payments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum balance in a full-KYC PPI: ₹2 lakh (distractors: ₹1 lakh, ₹10,000)."
+            },
+            {
+              "angle": "Which PPI needs no RBI authorisation: closed-system PPI."
+            },
+            {
+              "angle": "Small PPI: no cash withdrawal or funds transfer."
+            },
+            {
+              "angle": "Net worth for non-bank PPI issuer: ₹5 crore, rising to ₹15 crore by year three."
+            },
+            {
+              "angle": "Master Direction on PPIs: 27 August 2021."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

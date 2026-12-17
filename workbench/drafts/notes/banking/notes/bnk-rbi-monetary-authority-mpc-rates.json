@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-rbi-monetary-authority-mpc-rates",
+  "title": "RBI as monetary authority: the MPC, policy rates and tools",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Functions of the Reserve Bank of India",
+    "topic_id": "4579b694-0a1e-437d-b85c-4bd7b2da78dd",
+    "microtopic_id": "15085ba6-68f0-4229-aa47-310d9e56dda6",
+    "microtopic_name": "RBI as monetary authority"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934 (as amended), Sections 45ZA to 45ZO (inserted by the Finance Act, 2016)",
+    "Banking Regulation Act, 1949 (as amended), Section 24 (SLR)",
+    "RBI Monetary Policy Statements and MPC resolutions",
+    "Monetary Policy Framework Agreement, 20 February 2015"
+  ],
+  "one_line": "RBI conducts monetary policy to keep CPI inflation at 4% ± 2% while minding growth; a six-member Monetary Policy Committee sets the repo rate, the policy rate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What inflation target does RBI follow?",
+      "answer": "CPI inflation of 4% with a tolerance band of 2% to 6%, set by the Central Government every five years.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "mpc-size",
+      "prompt": "How is the Monetary Policy Committee made up?",
+      "answer": "Six members: Governor (chair), Deputy Governor for monetary policy, one RBI officer, and three outside experts appointed by the Government.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "casting",
+      "prompt": "Who has the casting vote in the MPC?",
+      "answer": "The Governor, when votes are tied.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "meet",
+      "prompt": "How often must the MPC meet?",
+      "answer": "At least four times a year; in practice six. Quorum is four, including the Governor or his nominee.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "failure",
+      "prompt": "When has RBI failed the target?",
+      "answer": "When average inflation stays above 6% or below 2% for three consecutive quarters; it must then report to the Government.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "sdf",
+      "prompt": "What is the floor of the policy corridor?",
+      "answer": "The Standing Deposit Facility (SDF), introduced in April 2022, at 0.25 percentage point below repo.",
+      "section_key": "tools"
+    },
+    {
+      "key": "qual",
+      "prompt": "Name two qualitative tools of monetary policy.",
+      "answer": "Moral suasion and selective credit control (also margin requirements and direct action).",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Monetary policy and the law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Urjit Patel Committee** (2014) recommended inflation targeting. The Government and RBI signed a **Monetary Policy Framework Agreement** on **20 February 2015**, and the **Finance Act, 2016** wrote it into the RBI Act as **Sections 45ZA to 45ZO**. The objective is **price stability while keeping in mind the objective of growth**. This note is the banking-exam view: who decides, the numbers and the tools. The economics notes on the inflation targeting framework and on monetary transmission cover the theory."
+        }
+      ]
+    },
+    {
+      "key": "mpc",
+      "title": "Target and Monetary Policy Committee",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Target (Section 45ZA)",
+              "CPI inflation **4%**, band **2%–6%**; set by the Centre in consultation with RBI for five years"
+            ],
+            [
+              "Members (Section 45ZB)",
+              "**Six**: Governor (chair), Deputy Governor in charge of monetary policy, one RBI officer nominated by the Central Board, **three external members** appointed by the Centre"
+            ],
+            [
+              "External members",
+              "Term of **four years**; not eligible for reappointment"
+            ],
+            [
+              "Meetings",
+              "At least **four** a year; quorum **four**"
+            ],
+            [
+              "Voting",
+              "One vote each; Governor has a **casting vote** on a tie"
+            ],
+            [
+              "Publication",
+              "Resolution after each meeting; minutes on the **14th day**"
+            ],
+            [
+              "Failure (Section 45ZN)",
+              "Inflation outside the band for **three consecutive quarters**: report to the Government with reasons and remedies"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-rates",
+              "claim": "RBI policy rates and reserve ratios after the December 2026 policy",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; CRR 3%; SLR 18%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India (MPC resolution)"
+            },
+            {
+              "key": "mpc-ext",
+              "claim": "External members of the MPC (appointed October 2024)",
+              "value": "Ram Singh, Saugata Bhattacharya, Nagesh Kumar",
+              "as_of": "2024-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Government of India; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools of monetary policy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Repo rate",
+              "Rate at which RBI lends overnight to banks against government securities; the **policy rate**"
+            ],
+            [
+              "Standing Deposit Facility",
+              "Floor of the corridor; banks park funds **without collateral**; replaced fixed-rate reverse repo as floor in April 2022"
+            ],
+            [
+              "Marginal Standing Facility",
+              "Ceiling of the corridor; banks borrow overnight, even by dipping into SLR securities"
+            ],
+            [
+              "Bank Rate",
+              "Rate for rediscounting bills (Section 49); now aligned to MSF and used for penal rates"
+            ],
+            [
+              "CRR",
+              "Share of net demand and time liabilities kept as cash with RBI (Section 42, RBI Act)"
+            ],
+            [
+              "SLR",
+              "Share of NDTL kept in cash, gold or approved securities (Section 24, BR Act)"
+            ],
+            [
+              "Open market operations",
+              "Outright purchase or sale of government securities to add or drain durable liquidity"
+            ],
+            [
+              "Market Stabilisation Scheme",
+              "Government securities issued to absorb surplus liquidity, usually from capital inflows"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These are **quantitative** tools. **Qualitative** tools act on the direction of credit: **margin requirements** on loans against goods, **selective credit control**, **moral suasion** and **direct action**."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bank has net demand and time liabilities of ₹50,000 crore. With CRR at 3% and SLR at 18%, how much must it keep with RBI and in approved securities?",
+          "steps": [
+            "CRR = 3% × ₹50,000 crore = ₹1,500 crore as cash balance with RBI.",
+            "SLR = 18% × ₹50,000 crore = ₹9,000 crore in cash, gold or approved securities held by the bank.",
+            "A one-point CRR cut would release ₹500 crore for lending."
+          ],
+          "answer": "₹1,500 crore with RBI and ₹9,000 crore in SLR assets."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Repo rate",
+            "definition": "Rate at which RBI lends overnight to banks against collateral; the policy rate."
+          },
+          "b": {
+            "term": "Bank Rate",
+            "definition": "Rate for RBI's rediscounting of bills; now equal to MSF and used for penalties."
+          },
+          "difference": "Repo signals policy; Bank Rate is a penal benchmark.",
+          "test": "Ask which rate the MPC votes on: only the repo.",
+          "common_error": "Calling the Bank Rate the policy rate."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Members of the MPC: six (distractors: five, seven); three external."
+            },
+            {
+              "angle": "Inflation target: 4% ± 2% for five years (distractors: 3% ± 1%, 5% ± 1%)."
+            },
+            {
+              "angle": "Floor of the LAF corridor: SDF (distractor: reverse repo, which is no longer the floor)."
+            },
+            {
+              "angle": "Which is a qualitative tool: moral suasion (distractors: CRR, OMO, repo)."
+            },
+            {
+              "angle": "Section 45ZB: MPC; Section 42: CRR; Section 24 of BR Act: SLR."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

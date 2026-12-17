@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-nbs-nbfc-vs-bank",
+  "title": "NBFC versus bank: what an NBFC cannot do",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Non-Banking System",
+    "topic_id": "17c9e81a-fd60-4769-9c48-5f3caaf659b0",
+    "microtopic_id": "43af1e60-ef5e-43aa-b06b-fd7aa0878edc",
+    "microtopic_name": "NBFC vs bank — distinction"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, Chapter IIIB (Sections 45H to 45QB)",
+    "Banking Regulation Act, 1949, Sections 5(b) and 22",
+    "RBI Master Direction – Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 2016",
+    "RBI FAQs on NBFCs (rbi.org.in)"
+  ],
+  "one_line": "An NBFC lends and invests like a bank but cannot take demand deposits, cannot issue cheques drawn on itself, and its depositors get no DICGC insurance.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Which section of the RBI Act defines an NBFC?",
+      "answer": "Section 45I(f), read with the definition of 'financial institution' in Section 45I(c).",
+      "section_key": "what"
+    },
+    {
+      "key": "reg",
+      "prompt": "Under which section must an NBFC register with RBI?",
+      "answer": "Section 45-IA; it needs a certificate of registration and the minimum net owned fund.",
+      "section_key": "what"
+    },
+    {
+      "key": "test",
+      "prompt": "What is the principal business (50-50) test?",
+      "answer": "Financial assets are more than 50% of total assets and income from them is more than 50% of gross income.",
+      "section_key": "what"
+    },
+    {
+      "key": "demand",
+      "prompt": "Can an NBFC accept demand deposits?",
+      "answer": "No. Only banks can accept deposits repayable on demand.",
+      "section_key": "diff"
+    },
+    {
+      "key": "dicgc",
+      "prompt": "Are NBFC deposits insured by DICGC?",
+      "answer": "No. DICGC insures bank deposits only.",
+      "section_key": "diff"
+    },
+    {
+      "key": "reserve",
+      "prompt": "What share of profit must an NBFC put to reserve under Section 45-IC?",
+      "answer": "At least 20% of net profit every year.",
+      "section_key": "rules"
+    },
+    {
+      "key": "tenure",
+      "prompt": "For what period can a deposit-taking NBFC accept public deposits?",
+      "answer": "Not less than 12 months and not more than 60 months.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What an NBFC is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **non-banking financial company** is a company registered under the Companies Act that lends, invests in securities, leases, hires out assets or runs chit and similar schemes, but holds **no banking licence**. The RBI regulates it under **Chapter IIIB of the RBI Act** (Sections **45H to 45QB**), not under the BR Act. It must **register** under **Section 45-IA** and meet a minimum **net owned fund**. A company is treated as an NBFC when it passes the **principal business** test: **financial assets above 50% of total assets** and **financial income above 50% of gross income**."
+        }
+      ]
+    },
+    {
+      "key": "diff",
+      "title": "NBFC versus bank",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Bank",
+            "NBFC"
+          ],
+          "rows": [
+            [
+              "Law and licence",
+              "BR Act licence under **Section 22**",
+              "RBI Act registration under **Section 45-IA**"
+            ],
+            [
+              "Demand deposits",
+              "Yes (savings, current)",
+              "**No**; only term deposits, and only if permitted"
+            ],
+            [
+              "Cheques drawn on itself",
+              "Yes; part of the payment system",
+              "**No**"
+            ],
+            [
+              "Deposit insurance",
+              "DICGC up to ₹5 lakh",
+              "**None**"
+            ],
+            [
+              "CRR",
+              "Yes",
+              "No"
+            ],
+            [
+              "SLR-type requirement",
+              "SLR on NDTL",
+              "Deposit-taking NBFCs keep **15%** of public deposits in liquid assets (Section 45-IB)"
+            ],
+            [
+              "Foreign investment",
+              "Caps: 74% private, 20% PSB",
+              "Up to **100%** under the automatic route"
+            ],
+            [
+              "Priority sector target",
+              "Yes",
+              "No"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules on deposits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who may take deposits",
+              "text": "Only NBFCs specifically permitted by RBI (**NBFC-D**) with an **investment-grade credit rating**; most NBFCs are non-deposit-taking (**NBFC-ND**)."
+            },
+            {
+              "label": "Tenure",
+              "text": "**12 to 60 months**; no demand or recurring-at-will deposits."
+            },
+            {
+              "label": "Ceiling",
+              "text": "Public deposits up to **1.5 times** net owned fund; interest capped by RBI."
+            },
+            {
+              "label": "Reserve fund",
+              "text": "At least **20%** of net profit each year to a reserve fund (**Section 45-IC**)."
+            },
+            {
+              "label": "Unincorporated bodies",
+              "text": "Individuals, firms and other unincorporated bodies carrying on financial business may not accept public deposits (**Section 45S**)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nbfc-dep",
+              "claim": "Ceiling on public deposits of a deposit-taking NBFC",
+              "value": "1.5 times net owned fund; tenure 12 to 60 months",
+              "as_of": "2016-08-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "outside",
+      "title": "Financial companies RBI does not regulate as NBFCs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Regulator"
+          ],
+          "rows": [
+            [
+              "Insurance companies",
+              "IRDAI"
+            ],
+            [
+              "Stock brokers, merchant bankers, mutual funds, venture funds",
+              "SEBI"
+            ],
+            [
+              "Chit funds",
+              "State Governments"
+            ],
+            [
+              "Nidhi companies",
+              "Ministry of Corporate Affairs"
+            ],
+            [
+              "Pension funds",
+              "PFRDA"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Housing finance companies were moved from NHB to RBI regulation in 2019 and are now NBFCs for regulatory purposes."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "XYZ Ltd has total assets of ₹800 crore, of which loans are ₹380 crore, and gross income of ₹100 crore, of which interest is ₹55 crore. Must it register as an NBFC?",
+          "steps": [
+            "Financial assets share = 380 ÷ 800 = 47.5%: below 50%.",
+            "Financial income share = 55 ÷ 100 = 55%: above 50%.",
+            "The test needs both limbs above 50%; the asset limb fails.",
+            "It is not an NBFC on these numbers, though RBI watches companies near the line."
+          ],
+          "answer": "No: it fails the asset limb of the 50-50 test."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bank deposit",
+            "definition": "Repayable on demand or at term; insured by DICGC up to ₹5 lakh."
+          },
+          "b": {
+            "term": "NBFC deposit",
+            "definition": "Term deposit of 12–60 months only; not insured."
+          },
+          "difference": "Only bank deposits are insured and may be on demand.",
+          "test": "Ask whether DICGC cover applies.",
+          "common_error": "Assuming a rated NBFC deposit has deposit insurance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which cannot be done by an NBFC: accept demand deposits / issue cheques drawn on itself."
+            },
+            {
+              "angle": "NBFCs are registered under Section 45-IA of the RBI Act (distractors: Section 22 of the BR Act, Companies Act alone)."
+            },
+            {
+              "angle": "Deposit insurance: available for banks, not NBFCs."
+            },
+            {
+              "angle": "Principal business test: 50% of assets and 50% of income."
+            },
+            {
+              "angle": "Which is not regulated by RBI: chit funds (State Governments) and nidhis (MCA)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

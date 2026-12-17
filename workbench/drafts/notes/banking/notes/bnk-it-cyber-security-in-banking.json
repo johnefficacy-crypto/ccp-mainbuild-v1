@@ -1,0 +1,274 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-it-cyber-security-in-banking",
+  "title": "Cyber security in banking",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Role of Information Technology in Banking & Finance",
+    "topic_id": "6e5ea19f-182d-4f4c-9777-8cda01b2d460",
+    "microtopic_id": "e6a40283-f365-4c96-aee9-07b9d1e8b316",
+    "microtopic_name": "Cyber security in banking"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI circular, Cyber Security Framework in Banks, 2 June 2016",
+    "RBI Master Direction on Information Technology Governance, Risk, Controls and Assurance Practices, 7 November 2023",
+    "RBI circular, Customer Protection – Limiting Liability of Customers in Unauthorised Electronic Banking Transactions, 6 July 2017",
+    "Information Technology Act, 2000, Section 70B, and CERT-In Directions of 28 April 2022"
+  ],
+  "one_line": "RBI's 2016 framework requires every bank to have a board-approved cyber security policy and to report incidents quickly; customers bear zero liability for third-party fraud reported within three working days.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s-2016",
+      "prompt": "When did RBI issue its cyber security framework for banks?",
+      "answer": "2 June 2016.",
+      "section_key": "framework"
+    },
+    {
+      "key": "policy",
+      "prompt": "What must a bank's cyber security policy be kept separate from?",
+      "answer": "Its broader IT and information security policy; it must be approved by the board.",
+      "section_key": "framework"
+    },
+    {
+      "key": "csite",
+      "prompt": "What is RBI's CSITE cell?",
+      "answer": "The Cyber Security and IT Examination cell in RBI's Department of Supervision, set up in 2015.",
+      "section_key": "framework"
+    },
+    {
+      "key": "zero",
+      "prompt": "When does a customer have zero liability for an unauthorised e-transaction?",
+      "answer": "When the bank is at fault, or for a third-party breach reported within three working days.",
+      "section_key": "liability"
+    },
+    {
+      "key": "shadow",
+      "prompt": "Within how many working days must the bank credit the disputed amount?",
+      "answer": "Ten working days from the customer's report (shadow reversal).",
+      "section_key": "liability"
+    },
+    {
+      "key": "certin",
+      "prompt": "Within how many hours must cyber incidents be reported to CERT-In?",
+      "answer": "Six hours, under CERT-In's directions of 28 April 2022.",
+      "section_key": "framework"
+    },
+    {
+      "key": "s-1930",
+      "prompt": "What is the national helpline for reporting cyber financial fraud?",
+      "answer": "1930, with the portal cybercrime.gov.in.",
+      "section_key": "threats"
+    }
+  ],
+  "sections": [
+    {
+      "key": "framework",
+      "title": "The regulatory framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "What it requires"
+          ],
+          "rows": [
+            [
+              "**Cyber Security Framework in Banks** (2 June 2016)",
+              "Board-approved **cyber security policy** separate from the IT policy; **Cyber Crisis Management Plan**; Security Operations Centre; report unusual incidents to RBI within **2 to 6 hours**"
+            ],
+            [
+              "**CSITE cell** (2015)",
+              "RBI's specialist cell for IT and cyber examination of banks"
+            ],
+            [
+              "Digital Payment Security Controls (18 February 2021)",
+              "Controls for internet and mobile banking and card payments"
+            ],
+            [
+              "**IT Governance Master Direction** (7 November 2023, effective **1 April 2024**)",
+              "Board IT Strategy Committee, a **Chief Information Security Officer**, business continuity and disaster recovery, incident reporting to RBI within **six hours**"
+            ],
+            [
+              "**CERT-In** (IT Act Section 70B)",
+              "National agency for cyber incidents; reporting within **six hours** (directions of 28 April 2022)"
+            ],
+            [
+              "Card tokenisation",
+              "Merchants may not store card numbers; card-on-file tokenisation from **1 October 2022**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "auth-dir",
+              "claim": "RBI directions on authentication for digital payments",
+              "value": "Two factors still needed; alternatives to SMS OTP allowed, effective 1 April 2026",
+              "as_of": "2025-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liability",
+      "title": "Customer liability for unauthorised transactions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Customer's liability"
+          ],
+          "rows": [
+            [
+              "Fraud due to the bank's negligence",
+              "**Zero**, whether or not reported"
+            ],
+            [
+              "Third-party breach, reported within **3 working days**",
+              "**Zero**"
+            ],
+            [
+              "Third-party breach, reported in **4–7 working days**",
+              "Limited: the lower of the transaction value and a cap of **₹5,000 to ₹25,000** by account type"
+            ],
+            [
+              "Reported after **7 working days**",
+              "As per the bank's board-approved policy"
+            ],
+            [
+              "Customer's negligence (shared PIN or OTP)",
+              "Full loss until reported; zero after reporting"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The bank must **credit the amount (shadow reversal) within 10 working days** of notification and settle the complaint within **90 days**. The burden of proving customer liability lies on the bank."
+        }
+      ]
+    },
+    {
+      "key": "threats",
+      "title": "Common threats",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Phishing",
+              "definition": "Fake e-mails or websites that trick a customer into giving login details."
+            },
+            {
+              "term": "Vishing / smishing",
+              "definition": "The same trick by voice call / by SMS."
+            },
+            {
+              "term": "SIM swap",
+              "definition": "A fraudster gets a duplicate SIM to receive the victim's OTPs."
+            },
+            {
+              "term": "Ransomware",
+              "definition": "Malware that encrypts systems and demands payment to unlock them."
+            },
+            {
+              "term": "Money mule",
+              "definition": "An account used to receive and pass on stolen money; RBI's innovation hub built **MuleHunter.AI** to detect such accounts."
+            },
+            {
+              "term": "Reporting",
+              "definition": "Victims call **1930** or use **cybercrime.gov.in**, run by the Indian Cyber Crime Coordination Centre (I4C) of the Home Ministry."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bank-in",
+              "claim": "Exclusive internet domain for Indian banks",
+              "value": "'.bank.in', run by IDRBT as registrar; banks told to migrate by 31 October 2025",
+              "as_of": "2025-04-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India; IDRBT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Meena's debit card is cloned at a shop and ₹18,000 is withdrawn. She reports it to her bank on the fifth working day. Her savings account limit for 4–7 day reports is ₹10,000. What is her liability?",
+          "steps": [
+            "It is a third-party breach, not her negligence.",
+            "Reported on day 5: falls in the 4–7 working-day band, so limited liability applies.",
+            "Liability = lower of ₹18,000 and the ₹10,000 cap = ₹10,000.",
+            "The bank must shadow-credit ₹18,000 within 10 working days and settle within 90 days; her final loss is ₹10,000."
+          ],
+          "answer": "₹10,000; had she reported within three working days, zero."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Zero liability",
+            "definition": "Customer bears no loss: bank's fault, or third-party breach reported within three working days."
+          },
+          "b": {
+            "term": "Limited liability",
+            "definition": "Customer bears loss up to a cap: third-party breach reported in four to seven working days."
+          },
+          "difference": "The reporting delay decides which applies.",
+          "test": "Count working days from the bank's alert.",
+          "common_error": "Thinking the customer always bears the full loss."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "RBI Cyber Security Framework for banks: 2 June 2016."
+            },
+            {
+              "angle": "Zero liability if a third-party breach is reported within 3 working days (distractors: 7 days, 24 hours)."
+            },
+            {
+              "angle": "Shadow reversal within 10 working days; resolution within 90 days."
+            },
+            {
+              "angle": "Which is a voice-call fraud: vishing (distractors: phishing, smishing, skimming)."
+            },
+            {
+              "angle": "Cyber fraud helpline: 1930; CERT-In works under the IT Act, Section 70B."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

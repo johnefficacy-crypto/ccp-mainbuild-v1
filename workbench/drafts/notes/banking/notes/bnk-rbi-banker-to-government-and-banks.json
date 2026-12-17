@@ -1,0 +1,253 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-rbi-banker-to-government-and-banks",
+  "title": "RBI as banker to the government and banker to banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Functions of the Reserve Bank of India",
+    "topic_id": "4579b694-0a1e-437d-b85c-4bd7b2da78dd",
+    "microtopic_id": "8002af44-9424-46d0-8021-abcd3e3a817e",
+    "microtopic_name": "Banker to government and to banks"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934 (as amended), Sections 17, 18, 20, 21, 21A, 42 and 45",
+    "RBI Master Circular on Ways and Means Advances and Overdraft for State Governments",
+    "Government Securities Act, 2006",
+    "RBI Annual Report, chapter on Government and Bank Accounts"
+  ],
+  "one_line": "RBI keeps the Centre's accounts by law (Sections 20–21) and States' accounts by agreement (Section 21A), manages public debt, and holds banks' reserves as lender of last resort.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s20",
+      "prompt": "Which section obliges RBI to act as banker to the Central Government?",
+      "answer": "Section 20, read with Section 21, which requires the Centre to entrust its money and banking to RBI.",
+      "section_key": "govt"
+    },
+    {
+      "key": "s21a",
+      "prompt": "On what basis is RBI banker to State Governments?",
+      "answer": "By agreement with each State under Section 21A.",
+      "section_key": "govt"
+    },
+    {
+      "key": "wma",
+      "prompt": "What are Ways and Means Advances?",
+      "answer": "Temporary loans from RBI to the Centre or a State to cover short mismatches between receipts and payments; borrowing beyond the limit is an overdraft.",
+      "section_key": "govt"
+    },
+    {
+      "key": "agency",
+      "prompt": "Under which section does RBI appoint agency banks?",
+      "answer": "Section 45: scheduled banks act as RBI's agents for government receipts and payments.",
+      "section_key": "govt"
+    },
+    {
+      "key": "lolr",
+      "prompt": "What does 'lender of last resort' mean?",
+      "answer": "RBI lends to a solvent bank facing a sudden liquidity shortage when no one else will, to stop a run spreading.",
+      "section_key": "banks"
+    },
+    {
+      "key": "ekuber",
+      "prompt": "What is e-Kuber?",
+      "answer": "RBI's core banking system, in which banks and governments hold their current accounts with the RBI.",
+      "section_key": "banks"
+    },
+    {
+      "key": "s42",
+      "prompt": "Which section makes scheduled banks keep cash reserves with RBI?",
+      "answer": "Section 42 of the RBI Act (the cash reserve ratio).",
+      "section_key": "banks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two banking roles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Like any bank, the RBI keeps accounts, receives and pays money and lends short term. Its two customers are **governments** and **banks**. For the Centre the role is a **statutory obligation**; for the States it rests on **agreement**. For banks it is the bank where their reserves sit and where they settle with each other. The RBI's **Department of Government and Bank Accounts** runs both roles on **e-Kuber**, the RBI's core banking system. The economics notes on monetary instruments cover how the repo and CRR steer liquidity; this note is about the banking relationship itself."
+        }
+      ]
+    },
+    {
+      "key": "govt",
+      "title": "Banker to the government",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Accounts",
+              "Receives and pays money for the Centre (**Sections 20, 21**) and for States by agreement (**Section 21A**)"
+            ],
+            [
+              "Agency banks",
+              "Scheduled banks appointed under **Section 45** collect taxes and pay pensions; they earn agency commission"
+            ],
+            [
+              "Public debt",
+              "Issues and manages government securities and Treasury bills; the law is the **Government Securities Act, 2006**"
+            ],
+            [
+              "Ways and Means Advances",
+              "Short loans for timing gaps; limits fixed for each half-year with the Government"
+            ],
+            [
+              "Overdraft",
+              "Drawing beyond the WMA limit; a State cannot stay in overdraft beyond a fixed number of consecutive days"
+            ],
+            [
+              "Investment of surplus",
+              "Invests States' surplus cash in Treasury bills (Intermediate Treasury Bills)"
+            ],
+            [
+              "Adviser",
+              "Advises on borrowing timing, amount and terms"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "state-od",
+              "claim": "Maximum period a State may remain in overdraft with RBI",
+              "value": "14 consecutive working days",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "Banker to banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Custodian of reserves",
+              "text": "Scheduled banks keep the **cash reserve ratio** with RBI under **Section 42**; no interest is paid on it."
+            },
+            {
+              "label": "Settlement bank",
+              "text": "Banks settle interbank obligations across their current accounts with RBI, including RTGS and clearing."
+            },
+            {
+              "label": "Liquidity",
+              "text": "Banks borrow overnight through the repo window and the Marginal Standing Facility, and park funds at the Standing Deposit Facility."
+            },
+            {
+              "label": "Lender of last resort",
+              "text": "**Section 17** allows loans against eligible securities; **Section 18** allows emergency lending when the Bank thinks it necessary."
+            },
+            {
+              "label": "Supervision link",
+              "text": "The same accounts let RBI see each bank's liquidity daily."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-rates",
+              "claim": "RBI policy rates and reserve ratios after the December 2026 policy",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; CRR 3%; SLR 18%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India (MPC resolution)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A State's WMA limit is ₹2,000 crore. It draws ₹2,600 crore to pay salaries before tax receipts arrive. What has happened?",
+          "steps": [
+            "The first ₹2,000 crore is a Ways and Means Advance, charged at the repo rate.",
+            "The extra ₹600 crore is an overdraft, charged at a higher rate.",
+            "If the overdraft runs past the permitted consecutive days, RBI stops payments on the State's account until it is cleared."
+          ],
+          "answer": "₹2,000 crore WMA plus ₹600 crore overdraft; payments stop if the overdraft runs too long."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ways and Means Advance",
+            "definition": "A short loan from RBI to a government within a pre-agreed limit."
+          },
+          "b": {
+            "term": "Lender of last resort",
+            "definition": "Emergency lending by RBI to a solvent bank short of liquidity."
+          },
+          "difference": "WMA is for governments; lender of last resort is for banks.",
+          "test": "Ask who the borrower is: a government or a bank.",
+          "common_error": "Treating WMA as monetisation without limit; it is capped and temporary."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does RBI lend directly to the Centre to fund the deficit?",
+              "a": "Not as standing practice. Automatic monetisation through ad hoc Treasury bills ended on 1 April 1997, when WMA replaced it. The FRBM Act bars RBI from subscribing to primary issues of government securities except in specified circumstances."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Banker to the Central Government: obligatory under Sections 20 and 21; to States by agreement under Section 21A."
+            },
+            {
+              "angle": "Ad hoc Treasury bills were replaced by Ways and Means Advances from 1 April 1997."
+            },
+            {
+              "angle": "Section 42 of the RBI Act: CRR balances of scheduled banks (distractor: SLR under Section 24 of the BR Act)."
+            },
+            {
+              "angle": "Which is not a banker-to-banks function: issuing currency (that is a separate function)."
+            },
+            {
+              "angle": "e-Kuber is RBI's core banking solution (distractors: Finacle, NDS-OM, SFMS)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

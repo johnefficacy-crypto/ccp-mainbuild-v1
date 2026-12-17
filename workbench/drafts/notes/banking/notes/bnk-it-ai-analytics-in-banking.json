@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-it-ai-analytics-in-banking",
+  "title": "Artificial intelligence and analytics in banking",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Role of Information Technology in Banking & Finance",
+    "topic_id": "6e5ea19f-182d-4f4c-9777-8cda01b2d460",
+    "microtopic_id": "bfcd3438-2dde-4371-8006-165ec2f5f8a2",
+    "microtopic_name": "Artificial intelligence and analytics in banking"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Report of the Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI), August 2025",
+    "Credit Information Companies (Regulation) Act, 2005",
+    "Digital Personal Data Protection Act, 2023",
+    "Reserve Bank Innovation Hub (RBIH), annual report and product releases"
+  ],
+  "one_line": "Banks use AI and analytics for chatbots, credit scoring, fraud and mule-account detection and KYC; RBI's FREE-AI framework (August 2025) sets principles for using AI responsibly.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "free-ai",
+      "prompt": "What is FREE-AI?",
+      "answer": "RBI's Framework for Responsible and Ethical Enablement of AI in the financial sector; the committee's report came out in August 2025.",
+      "section_key": "rbi"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chaired the FREE-AI committee?",
+      "answer": "Dr Pushpak Bhattacharyya of IIT Bombay.",
+      "section_key": "rbi"
+    },
+    {
+      "key": "rbih",
+      "prompt": "What is RBIH?",
+      "answer": "Reserve Bank Innovation Hub, Bengaluru, a wholly owned RBI subsidiary for financial innovation.",
+      "section_key": "rbi"
+    },
+    {
+      "key": "mule",
+      "prompt": "What is MuleHunter.AI?",
+      "answer": "An RBIH machine-learning model that helps banks find mule accounts used to route fraud money.",
+      "section_key": "uses"
+    },
+    {
+      "key": "daksh",
+      "prompt": "What is DAKSH?",
+      "answer": "RBI's supervisory monitoring system, launched in 2022, a SupTech tool.",
+      "section_key": "rbi"
+    },
+    {
+      "key": "cics",
+      "prompt": "How many credit information companies operate in India?",
+      "answer": "Four: TransUnion CIBIL, Experian, Equifax and CRIF High Mark, under the CIC (Regulation) Act, 2005.",
+      "section_key": "data"
+    },
+    {
+      "key": "risk",
+      "prompt": "Name two risks of AI in lending.",
+      "answer": "Bias that discriminates against groups, and lack of explainability ('black box' decisions).",
+      "section_key": "risks"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From analytics to AI",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Banks hold huge transaction data. **Analytics** turns it into information: **descriptive** (what happened), **predictive** (what will happen, such as default) and **prescriptive** (what to do). **Artificial intelligence** adds models that learn from data, including **machine learning** and **generative AI**. Rule-based **robotic process automation (RPA)** is automation, not AI. This note covers uses, RBI's approach and the risks; the general-knowledge note on computing and AI covers the technology itself."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Where banks use AI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Customer service",
+              "Chatbots and virtual assistants, such as SBI's **SIA** and HDFC Bank's **EVA** (2017)"
+            ],
+            [
+              "Credit",
+              "Scoring with alternative data such as GST returns and cash flows; faster MSME loans through consented data via Account Aggregators"
+            ],
+            [
+              "Fraud and AML",
+              "Real-time transaction monitoring; **MuleHunter.AI** from RBIH (December 2024) to flag mule accounts"
+            ],
+            [
+              "KYC",
+              "Optical character recognition, face match and liveness checks in video KYC"
+            ],
+            [
+              "Collections and sales",
+              "Predicting which borrowers need early contact; product recommendations"
+            ],
+            [
+              "Operations",
+              "Document reading, reconciliation and generative-AI assistants for staff"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "title": "Data that feeds the models",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit bureaus",
+              "text": "Four **credit information companies** under the **CIC (Regulation) Act, 2005**: **TransUnion CIBIL**, **Experian**, **Equifax**, **CRIF High Mark**. Banks must report credit data to all four."
+            },
+            {
+              "label": "CRILC",
+              "text": "RBI's Central Repository of Information on Large Credits, for exposures of **₹5 crore** and above."
+            },
+            {
+              "label": "Consent-based data",
+              "text": "**Account Aggregators** and the Unified Lending Interface move data with the customer's consent."
+            },
+            {
+              "label": "Privacy law",
+              "text": "The **Digital Personal Data Protection Act, 2023** requires consent, purpose limitation and security of personal data."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rbi",
+      "title": "RBI's approach",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FREE-AI",
+              "text": "RBI set up a committee under **Dr Pushpak Bhattacharyya**; its **FREE-AI** report (**August 2025**) set out guiding principles ('sutras'), such as trust, fairness, accountability and explainability, and recommendations on board-approved AI policies, model governance, disclosure to customers and shared AI infrastructure."
+            },
+            {
+              "label": "RBIH",
+              "text": "The **Reserve Bank Innovation Hub**, Bengaluru, an RBI subsidiary, builds shared tools such as MuleHunter.AI and runs the Unified Lending Interface pilot."
+            },
+            {
+              "label": "SupTech",
+              "text": "RBI uses analytics for supervision: **DAKSH** (2022) tracks compliance, and the Centralised Information Management System handles returns from regulated entities."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "free-ai",
+              "claim": "RBI framework for AI in the financial sector",
+              "value": "FREE-AI committee report released August 2025; principles and recommendations for regulated entities",
+              "as_of": "2025-08-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Risks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bias",
+              "text": "A model trained on past lending can repeat past exclusion of women, rural or thin-file borrowers."
+            },
+            {
+              "label": "Explainability",
+              "text": "A borrower refused a loan is entitled to a reason; a 'black box' model makes that hard."
+            },
+            {
+              "label": "Model risk",
+              "text": "Models drift as conditions change and must be validated and monitored."
+            },
+            {
+              "label": "Data and cyber",
+              "text": "AI systems need large data sets, which raises privacy and attack risks; generative AI can produce false answers ('hallucination')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bank's AI model rejects a small trader's loan. Using RBI's principles, what should the bank be able to do?",
+          "steps": [
+            "Tell the customer the loan was decided with the help of an AI model.",
+            "Give the main reasons for rejection in plain language (explainability).",
+            "Offer a human review if the customer disputes it (accountability).",
+            "Check that the model is not unfairly rejecting a group (fairness)."
+          ],
+          "answer": "Disclose AI use, explain the reasons, allow human review and test for bias."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Robotic process automation",
+            "definition": "Software bots following fixed rules to repeat clerical steps."
+          },
+          "b": {
+            "term": "Machine learning",
+            "definition": "Models that learn patterns from data and make predictions."
+          },
+          "difference": "RPA follows rules; ML learns from data.",
+          "test": "Ask whether the system improves from data.",
+          "common_error": "Calling every automated bank process 'AI'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "FREE-AI framework: RBI, August 2025 (distractors: SEBI, NITI Aayog)."
+            },
+            {
+              "angle": "MuleHunter.AI was developed by RBIH to detect mule accounts."
+            },
+            {
+              "angle": "Which is not a credit information company: CRISIL (it is a rating agency)."
+            },
+            {
+              "angle": "SupTech tool of RBI: DAKSH."
+            },
+            {
+              "angle": "Match: SIA – SBI; EVA – HDFC Bank."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

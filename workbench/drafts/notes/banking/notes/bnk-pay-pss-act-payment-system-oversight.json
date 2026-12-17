@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-pay-pss-act-payment-system-oversight",
+  "title": "Payment system oversight: the PSS Act and who runs what",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Developments in Digital Payments",
+    "topic_id": "ad00e134-2f88-45b2-9965-b04b43476d19",
+    "microtopic_id": "9085a196-842c-4077-9c62-479c0d5d468f",
+    "microtopic_name": "Payment system oversight and the PSS Act"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Payment and Settlement Systems Act, 2007 (as amended), Sections 3, 4, 10A, 17, 23, 23A and 25",
+    "RBI Payments Vision 2025 (17 June 2022)",
+    "RBI Guidelines on Regulation of Payment Aggregators and Payment Gateways, 17 March 2020",
+    "RBI Annual Report, chapter on payment and settlement systems"
+  ],
+  "one_line": "Under the Payment and Settlement Systems Act, 2007 no one may run a payment system without RBI authorisation; RBI oversees operators such as NPCI, CCIL, card networks and wallet issuers.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "When did the PSS Act come into force?",
+      "answer": "12 August 2008.",
+      "section_key": "law"
+    },
+    {
+      "key": "s4",
+      "prompt": "Which section bars running a payment system without RBI authorisation?",
+      "answer": "Section 4 of the PSS Act.",
+      "section_key": "law"
+    },
+    {
+      "key": "da",
+      "prompt": "Who is the designated authority under the PSS Act?",
+      "answer": "The Reserve Bank of India (Section 3), acting through a board: earlier the BPSS, now the Payments Regulatory Board.",
+      "section_key": "law"
+    },
+    {
+      "key": "finality",
+      "prompt": "What does Section 23 provide?",
+      "answer": "Settlement finality: a settlement once done is final and irrevocable, even if a participant later becomes insolvent.",
+      "section_key": "law"
+    },
+    {
+      "key": "s25",
+      "prompt": "What is the punishment for dishonour of an electronic funds transfer under Section 25?",
+      "answer": "Imprisonment up to two years, or fine up to twice the amount, or both.",
+      "section_key": "law"
+    },
+    {
+      "key": "npci",
+      "prompt": "Who promoted NPCI and when?",
+      "answer": "RBI and the Indian Banks' Association, in December 2008, as a not-for-profit company owned by banks.",
+      "section_key": "who"
+    },
+    {
+      "key": "ccil",
+      "prompt": "What does CCIL settle?",
+      "answer": "Government securities, money market and foreign exchange trades; it was set up in 2001.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why a separate law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Payment systems move money between banks and people; one failure can freeze the system. The **Payment and Settlement Systems Act, 2007** came into force on **12 August 2008** and made the **RBI** the **designated authority** (Section 3) to regulate and supervise them. Stock exchanges and their clearing corporations are outside the Act; SEBI covers them. The financial-sector-acts notes on the PSS Act go section by section; this note is the map of operators and RBI's oversight tools."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The provisions a bank exam asks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "3",
+              "RBI is the designated authority; it acts through a **Board** (the **BPSS**, replaced by the **Payments Regulatory Board** chaired by the Governor)"
+            ],
+            [
+              "4",
+              "**Authorisation** from RBI needed to start or run a payment system; RBI itself is exempt"
+            ],
+            [
+              "10A",
+              "No charge on payer or payee for prescribed electronic modes (basis of **zero MDR** on RuPay debit cards and UPI from 1 January 2020)"
+            ],
+            [
+              "17",
+              "RBI may issue **directions** to system providers"
+            ],
+            [
+              "23",
+              "**Settlement finality** and netting"
+            ],
+            [
+              "23A",
+              "Funds collected from customers by a non-bank operator are protected from its creditors"
+            ],
+            [
+              "25",
+              "**Dishonour of an electronic funds transfer** for insufficient funds is an offence: up to **two years**, or fine up to **twice the amount**, or both"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "prb",
+              "claim": "Board through which RBI regulates payment systems",
+              "value": "Payments Regulatory Board of six members, chaired by the Governor, replacing the BPSS from 9 May 2025",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who runs what",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operator",
+            "Systems"
+          ],
+          "rows": [
+            [
+              "**RBI**",
+              "RTGS, NEFT"
+            ],
+            [
+              "**NPCI** (December 2008)",
+              "UPI, IMPS, RuPay, NACH, AePS, NFS (ATM network), CTS, NETC FASTag, Bharat Connect (BBPS)"
+            ],
+            [
+              "**CCIL** (2001)",
+              "Government securities, forex and money market settlement"
+            ],
+            [
+              "Card networks",
+              "Visa, Mastercard, RuPay, American Express, Diners Club"
+            ],
+            [
+              "Non-bank PPI issuers",
+              "Wallets and prepaid cards"
+            ],
+            [
+              "Others authorised",
+              "White-label ATM operators, cross-border money transfer operators, TReDS platforms, Bharat Bill Payment Operating Units"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Payment aggregators",
+              "text": "Online and, since 2025, offline aggregators need RBI authorisation; the framework began with the **17 March 2020** guidelines."
+            },
+            {
+              "label": "Self-regulation",
+              "text": "RBI issued a framework for **self-regulatory organisations** of payment system operators in **October 2020**."
+            },
+            {
+              "label": "Vision documents",
+              "text": "**Payments Vision 2025** (June 2022), theme 'E-Payments for Everyone, Everywhere, Everytime'."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "The **Payments Infrastructure Development Fund** (January 2021) subsidises card machines and QR codes in tier-3 to tier-6 centres and the north-east."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A fintech starts collecting merchants' payments online and settling them two days later, without RBI approval. A customer's transfer from her account to a landlord also bounces for want of funds. What does the PSS Act say?",
+          "steps": [
+            "The fintech is a payment aggregator, which is a payment system needing authorisation under **Section 4**.",
+            "Running it without authorisation is an offence under **Section 26**.",
+            "The customer's failed transfer for insufficient funds is a dishonour under **Section 25**, if the conditions (notice, time limits) are met, like a bounced cheque under the NI Act."
+          ],
+          "answer": "The fintech needs Section 4 authorisation; the bounced transfer falls under Section 25."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Authorisation (Section 4)",
+            "definition": "RBI permission needed by any non-RBI entity to run a payment system."
+          },
+          "b": {
+            "term": "Licence (BR Act Section 22)",
+            "definition": "RBI permission to carry on banking business."
+          },
+          "difference": "A payment system needs authorisation; a bank needs a licence.",
+          "test": "Ask which Act the permission comes from.",
+          "common_error": "Saying payment aggregators need a banking licence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PSS Act in force: 12 August 2008 (distractors: 2005, 2007 enactment year)."
+            },
+            {
+              "angle": "Match system to operator: NEFT and RTGS – RBI; UPI and IMPS – NPCI; G-sec settlement – CCIL."
+            },
+            {
+              "angle": "Which is outside the PSS Act: stock exchanges and their clearing corporations."
+            },
+            {
+              "angle": "Settlement finality: Section 23; dishonour of e-transfer: Section 25."
+            },
+            {
+              "angle": "NPCI was promoted by RBI and IBA in 2008 (distractor: Ministry of Finance)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

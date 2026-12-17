@@ -1,0 +1,274 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-pay-imps-neft-rtgs-timelines-charges",
+  "title": "IMPS, NEFT and RTGS: limits, timelines, charges and failed transfers",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Developments in Digital Payments",
+    "topic_id": "ad00e134-2f88-45b2-9965-b04b43476d19",
+    "microtopic_id": "c1eba886-99a9-4852-8fb6-20fc4969c572",
+    "microtopic_name": "IMPS, NEFT and RTGS"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI circular on Harmonisation of Turn Around Time and customer compensation for failed transactions, 20 September 2019",
+    "RBI NEFT Procedural Guidelines and RTGS System Regulations, 2013",
+    "NPCI IMPS product page and circulars",
+    "RBI circulars on 24x7 NEFT (December 2019) and RTGS (December 2020)"
+  ],
+  "one_line": "RBI runs RTGS (minimum ₹2 lakh) and NEFT (half-hourly batches); NPCI runs IMPS (up to ₹5 lakh). A failed IMPS debit must be reversed by T+1, or the bank pays ₹100 a day.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "rtgs-min",
+      "prompt": "What is the minimum amount for RTGS?",
+      "answer": "₹2 lakh; there is no upper limit.",
+      "section_key": "compare"
+    },
+    {
+      "key": "imps-max",
+      "prompt": "What is the IMPS per-transaction limit?",
+      "answer": "₹5 lakh (raised from ₹2 lakh in October 2021).",
+      "section_key": "compare"
+    },
+    {
+      "key": "neft-batch",
+      "prompt": "How many NEFT settlement batches run in a day?",
+      "answer": "48 half-hourly batches, every day of the year.",
+      "section_key": "compare"
+    },
+    {
+      "key": "tat-imps",
+      "prompt": "By when must a failed IMPS or UPI debit be reversed?",
+      "answer": "By T+1 (the day after the transaction); after that the bank pays ₹100 a day.",
+      "section_key": "failed"
+    },
+    {
+      "key": "tat-atm",
+      "prompt": "By when must a failed ATM withdrawal be reversed?",
+      "answer": "Within T+5 days; ₹100 a day is payable for delay after that.",
+      "section_key": "failed"
+    },
+    {
+      "key": "rtgs-credit",
+      "prompt": "Within what time must a beneficiary bank credit an RTGS transfer?",
+      "answer": "Within 30 minutes of receiving it; otherwise return it within an hour.",
+      "section_key": "failed"
+    },
+    {
+      "key": "ifsc",
+      "prompt": "How many characters does an IFSC have?",
+      "answer": "11: four letters for the bank, a zero, and six characters for the branch.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three ways to send money from an account",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bank customers send money account to account through three systems. **RTGS** (from **26 March 2004**) and **NEFT** (from **November 2005**) are owned and run by the **RBI**; **IMPS** (from **22 November 2010**) is run by **NPCI**. All three work **24x7**: NEFT from **16 December 2019** and RTGS from **14 December 2020**. The finance note on UPI, IMPS, NEFT and RTGS compares their design; this note covers what the customer and the branch see: limits, charges, timelines and compensation when a transfer fails."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "What the customer needs to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "NEFT",
+            "RTGS",
+            "IMPS"
+          ],
+          "rows": [
+            [
+              "Minimum",
+              "None",
+              "**₹2 lakh**",
+              "None"
+            ],
+            [
+              "Maximum",
+              "None (cash-based remittance up to ₹50,000)",
+              "None",
+              "**₹5 lakh**"
+            ],
+            [
+              "Settlement",
+              "Deferred net, **48 half-hourly batches**",
+              "Real time, gross",
+              "Instant to customer; net between banks"
+            ],
+            [
+              "Details needed",
+              "Account number and IFSC",
+              "Account number and IFSC",
+              "Account and IFSC, or mobile number and MMID"
+            ],
+            [
+              "Customer charges",
+              "Free online from savings accounts",
+              "Capped by RBI; free online at many banks",
+              "Set by banks"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "IFSC",
+              "text": "Indian Financial System Code: **11 characters** — first four letters identify the bank, the fifth is **0**, the last six identify the branch."
+            },
+            {
+              "label": "UTR",
+              "text": "Unique Transaction Reference number given to each NEFT or RTGS transfer, used to trace it."
+            },
+            {
+              "label": "Name check",
+              "text": "Banks must show the beneficiary's account name before an NEFT or RTGS transfer is sent, as already done in UPI and IMPS."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rtgs-chg",
+              "claim": "Maximum charges banks may levy on branch-initiated RTGS",
+              "value": "₹2–5 lakh: up to ₹24.50; above ₹5 lakh: up to ₹49.50 (plus GST)",
+              "as_of": "2019-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "imps-lim",
+              "claim": "IMPS per-transaction limit",
+              "value": "₹5 lakh",
+              "as_of": "2021-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India; NPCI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "failed",
+      "title": "When a transfer fails",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Bank's deadline",
+            "Compensation for delay"
+          ],
+          "rows": [
+            [
+              "IMPS, UPI (debited, not credited)",
+              "Auto-reversal by **T+1**",
+              "**₹100 per day** after T+1"
+            ],
+            [
+              "ATM, micro-ATM (cash not given)",
+              "Reversal within **T+5**",
+              "**₹100 per day** after T+5"
+            ],
+            [
+              "Card payment at PoS (debited, no confirmation)",
+              "Reversal within **T+5**",
+              "₹100 per day after T+5"
+            ],
+            [
+              "NEFT",
+              "Credit within **two hours** of the batch, or return within two hours",
+              "Penal interest at **repo rate + 2%**"
+            ],
+            [
+              "RTGS",
+              "Credit within **30 minutes** of receipt, or return within **one hour**",
+              "Penal interest at **repo rate + 2%**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compensation under the **20 September 2019** circular is paid to the customer **without a claim**. If the bank does not pay, the customer can complain to the bank and then to the RBI Ombudsman."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Ravi sends ₹40,000 by IMPS on Monday; his account is debited but the money never reaches the payee. The bank reverses it on Friday. What compensation is due?",
+          "steps": [
+            "T = Monday; the deadline for reversal is T+1 = Tuesday.",
+            "Delay runs Wednesday, Thursday and Friday: three days.",
+            "Compensation = 3 × ₹100 = ₹300, credited automatically."
+          ],
+          "answer": "₹300, payable without Ravi having to claim it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NEFT",
+            "definition": "RBI system settling transfers in half-hourly batches, no minimum amount."
+          },
+          "b": {
+            "term": "RTGS",
+            "definition": "RBI system settling each transfer at once; minimum ₹2 lakh."
+          },
+          "difference": "Batch net versus real-time gross.",
+          "test": "Any limit of ₹2 lakh minimum means RTGS.",
+          "common_error": "Saying NEFT has a ₹2 lakh minimum or RTGS a maximum."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum for RTGS: ₹2 lakh; maximum for IMPS: ₹5 lakh (distractors: ₹1 lakh, ₹10 lakh)."
+            },
+            {
+              "angle": "Which is not run by RBI: IMPS (NPCI)."
+            },
+            {
+              "angle": "IFSC length: 11 characters; fifth character is zero."
+            },
+            {
+              "angle": "Failed IMPS/UPI reversal deadline: T+1; ATM: T+5; compensation ₹100 a day."
+            },
+            {
+              "angle": "24x7 NEFT from 16 December 2019; 24x7 RTGS from 14 December 2020."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

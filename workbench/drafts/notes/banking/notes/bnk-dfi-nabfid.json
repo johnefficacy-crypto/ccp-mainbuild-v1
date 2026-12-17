@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-dfi-nabfid",
+  "title": "NaBFID: the development finance institution for infrastructure",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Development Financial Institutions",
+    "topic_id": "485378a3-8fad-422c-96b8-7e5ebc08b951",
+    "microtopic_id": "d20510d1-ae14-48a4-8fe6-2a062ccaa30d",
+    "microtopic_name": "NaBFID"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Bank for Financing Infrastructure and Development Act, 2021",
+    "Union Budget 2021-22, Budget Speech",
+    "Report of the Task Force on National Infrastructure Pipeline, 2019-20",
+    "RBI Master Direction – Reserve Bank of India (All India Financial Institutions) directions and FAQs"
+  ],
+  "one_line": "NaBFID, created by the NaBFID Act, 2021, is a Government-owned development finance institution for long-term infrastructure lending, with initial capital of ₹20,000 crore and RBI regulation as an AIFI.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which Act created NaBFID?",
+      "answer": "The National Bank for Financing Infrastructure and Development Act, 2021.",
+      "section_key": "law"
+    },
+    {
+      "key": "capital",
+      "prompt": "What was NaBFID's initial capital?",
+      "answer": "₹20,000 crore paid-up from the Government, plus a ₹5,000 crore grant.",
+      "section_key": "law"
+    },
+    {
+      "key": "auth",
+      "prompt": "What is NaBFID's authorised capital?",
+      "answer": "₹1 lakh crore.",
+      "section_key": "law"
+    },
+    {
+      "key": "govt",
+      "prompt": "What minimum stake must the Government keep?",
+      "answer": "26%; it starts with 100%.",
+      "section_key": "law"
+    },
+    {
+      "key": "two-obj",
+      "prompt": "What are NaBFID's two objectives?",
+      "answer": "Financial: lend and invest in infrastructure. Developmental: deepen bond and derivatives markets for infrastructure finance.",
+      "section_key": "law"
+    },
+    {
+      "key": "first",
+      "prompt": "Who were NaBFID's first Chairperson and Managing Director?",
+      "answer": "K.V. Kamath (Chairperson) and Rajkiran Rai G. (MD), appointed in 2021.",
+      "section_key": "law"
+    },
+    {
+      "key": "past",
+      "prompt": "Name two old DFIs that became banks.",
+      "answer": "ICICI (merged into ICICI Bank, 2002) and IDBI (became IDBI Bank, 2004).",
+      "section_key": "history"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Why a new DFI",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's first DFI was **IFCI** (1948), followed by **ICICI** (1955) and **IDBI** (1964). After 1991 they lost cheap Government funds and converted into banks: **ICICI** merged into ICICI Bank in **2002** and **IDBI** became IDBI Bank in **2004**. Banks then funded infrastructure from short-term deposits, an asset–liability mismatch that fed the bad-loan problem of the 2010s. The **National Infrastructure Pipeline** (2019) needed about ₹111 lakh crore of investment over 2020-25, so the **Budget 2021-22** announced a new DFI."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The NaBFID Act, 2021",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Status",
+              "Body corporate; principal DFI for infrastructure; regulated by RBI as an **AIFI**"
+            ],
+            [
+              "Capital",
+              "Authorised **₹1 lakh crore**; initial paid-up **₹20,000 crore** from the Government; grant of **₹5,000 crore**"
+            ],
+            [
+              "Ownership",
+              "Government **100%** at start; may fall but never below **26%**"
+            ],
+            [
+              "Objectives",
+              "**Financial**: lend, invest and attract investment to infrastructure; **developmental**: develop bond and derivatives markets"
+            ],
+            [
+              "Funding",
+              "Loans and bonds in rupees and foreign currency; Government guarantee on multilateral borrowing at a concessional fee"
+            ],
+            [
+              "Board",
+              "Chairperson appointed by the Government in consultation with RBI; MD; Government and independent directors"
+            ],
+            [
+              "Other DFIs",
+              "The Act lets others apply to RBI for a licence to set up private DFIs"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nabfid-lead",
+              "claim": "First Chairperson and Managing Director of NaBFID",
+              "value": "K.V. Kamath (Chairperson); Rajkiran Rai G. (Managing Director)",
+              "as_of": "2021-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services; NaBFID"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A toll road needs a 20-year loan of ₹3,000 crore. Why is NaBFID better placed than a commercial bank?",
+          "steps": [
+            "Banks fund themselves mostly with deposits of one to three years, so a 20-year loan creates an asset–liability mismatch.",
+            "NaBFID raises long-term bonds and Government-guaranteed multilateral loans, matching the tenure.",
+            "Its developmental mandate lets it take construction-period risk and later sell down to bond investors."
+          ],
+          "answer": "Long-tenure funding matches the long-tenure asset; banks face a mismatch."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NaBFID",
+            "definition": "Statutory DFI (2021) that lends and develops markets for infrastructure."
+          },
+          "b": {
+            "term": "IIFCL",
+            "definition": "Government company (2006) that lends to infrastructure projects; not created by its own Act."
+          },
+          "difference": "NaBFID has a statute and a market-development role.",
+          "test": "Ask which was created by an Act of 2021.",
+          "common_error": "Calling IIFCL the new infrastructure DFI."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How does NaBFID differ from a bank?",
+              "a": "It holds no banking licence under the BR Act and does not offer savings or current accounts to the public. It funds itself through bonds, loans from banks and multilateral lenders, and Government support, and the RBI regulates it under the AIFI framework rather than as a bank."
+            },
+            {
+              "q": "Does the Act allow other DFIs?",
+              "a": "Yes. Any person may apply to the RBI to set up a development finance institution for infrastructure or other sectors; the RBI licenses and regulates it. The Government's own NaBFID was the first under the Act."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "landscape",
+      "title": "Where NaBFID sits among infrastructure lenders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Type",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "**NaBFID**",
+              "Statutory DFI (2021)",
+              "All infrastructure sectors; long-term loans and market development"
+            ],
+            [
+              "IIFCL",
+              "Government company (2006)",
+              "Long-term loans and take-out finance for infrastructure"
+            ],
+            [
+              "PFC and REC",
+              "Government NBFCs (infrastructure finance companies)",
+              "Power sector"
+            ],
+            [
+              "IREDA",
+              "Government NBFC (1987)",
+              "Renewable energy"
+            ],
+            [
+              "NIIF",
+              "Government-anchored fund manager (2015)",
+              "Equity in infrastructure, with foreign co-investors"
+            ],
+            [
+              "InvITs",
+              "SEBI-registered trusts",
+              "Hold operating infrastructure assets and pay out cash flows to unitholders"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NaBFID's edge is its statute: tax benefits, a Government guarantee on multilateral borrowing, and the power to build an infrastructure bond and credit-derivatives market that the others only use."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NaBFID Act: 2021 (distractors: 2019, 2023)."
+            },
+            {
+              "angle": "Initial paid-up capital ₹20,000 crore; grant ₹5,000 crore; authorised capital ₹1 lakh crore."
+            },
+            {
+              "angle": "Minimum Government stake: 26% (distractors: 51%, 74%)."
+            },
+            {
+              "angle": "First Chairperson: K.V. Kamath."
+            },
+            {
+              "angle": "Which of these is not an AIFI regulated by RBI: IFCI (AIFIs are NABARD, SIDBI, EXIM Bank, NHB and NaBFID)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

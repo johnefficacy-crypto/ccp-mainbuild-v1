@@ -1,0 +1,241 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-nbs-housing-finance-companies",
+  "title": "Housing finance companies",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Non-Banking System",
+    "topic_id": "17c9e81a-fd60-4769-9c48-5f3caaf659b0",
+    "microtopic_id": "0f211030-66de-4568-a9ad-54efc37df2f3",
+    "microtopic_name": "Housing finance companies"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) Directions, 2021",
+    "National Housing Bank Act, 1987, as amended by the Finance (No. 2) Act, 2019",
+    "RBI circular, Review of Regulatory Framework for HFCs and harmonisation with NBFCs, 12 August 2024",
+    "RBI Scale Based Regulation: A Revised Regulatory Framework for NBFCs, 22 October 2021, and Master Direction – NBFC – Scale Based Regulation, 19 October 2023"
+  ],
+  "one_line": "A housing finance company is an NBFC with at least 60% of its assets in housing finance; RBI regulates HFCs since August 2019, NHB supervises them, and minimum net owned fund is ₹20 crore.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is the principal business test for an HFC?",
+      "answer": "At least 60% of total assets in housing finance, with at least 50% of net assets in housing loans to individuals.",
+      "section_key": "what"
+    },
+    {
+      "key": "nof",
+      "prompt": "What is the minimum net owned fund for an HFC?",
+      "answer": "₹20 crore (raised from ₹10 crore in stages to March 2023).",
+      "section_key": "rules"
+    },
+    {
+      "key": "reg",
+      "prompt": "Who regulates and who supervises HFCs?",
+      "answer": "RBI regulates them (from 9 August 2019); NHB supervises them.",
+      "section_key": "what"
+    },
+    {
+      "key": "ltv",
+      "prompt": "What is the maximum loan-to-value ratio for a home loan up to ₹30 lakh?",
+      "answer": "90%.",
+      "section_key": "rules"
+    },
+    {
+      "key": "layer",
+      "prompt": "In which minimum layer of scale-based regulation is every HFC placed?",
+      "answer": "The Middle Layer, whatever its size.",
+      "section_key": "rules"
+    },
+    {
+      "key": "hdfc",
+      "prompt": "Which was India's first HFC and what happened to it?",
+      "answer": "HDFC Ltd (1977); it merged into HDFC Bank on 1 July 2023.",
+      "section_key": "players"
+    },
+    {
+      "key": "prepay",
+      "prompt": "Can a lender charge foreclosure fees on a floating-rate home loan to an individual?",
+      "answer": "No. Banks and HFCs may not levy foreclosure or prepayment charges on such loans.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What an HFC is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **housing finance company** is an NBFC whose principal business is home loans. Under the RBI's **HFC Directions, 2021**, at least **60% of total assets** (net of intangibles) must be housing finance, and at least **50% of net assets** must be housing loans to **individuals**. Until **2019** the **National Housing Bank** registered and regulated HFCs. The **Finance (No. 2) Act, 2019** moved regulation to the **RBI** from **9 August 2019**; NHB still **supervises** them and refinances them. The DFI note on NHB in this subject covers the institution; this note covers the companies."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules that matter",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Net owned fund",
+              "**₹20 crore** (₹10 crore earlier; ₹15 crore by March 2022, ₹20 crore by March 2023)"
+            ],
+            [
+              "Layer under SBR",
+              "At least **Middle Layer**; Upper Layer if identified"
+            ],
+            [
+              "Loan-to-value",
+              "Loans up to ₹30 lakh: **90%**; ₹30–75 lakh: **80%**; above ₹75 lakh: **75%**"
+            ],
+            [
+              "Prepayment",
+              "No foreclosure charges on floating-rate home loans to individuals"
+            ],
+            [
+              "Public deposits",
+              "Only with RBI permission and an investment-grade rating; ceiling **1.5 times NOF** and liquid assets of **15%** of deposits after August 2024 harmonisation"
+            ],
+            [
+              "Grievances",
+              "Integrated Ombudsman Scheme and NHB's complaint system"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hfc-nof",
+              "claim": "Minimum net owned fund for an HFC",
+              "value": "₹20 crore",
+              "as_of": "2023-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "hfc-dep",
+              "claim": "Deposit rules for deposit-taking HFCs after harmonisation",
+              "value": "Ceiling 1.5 times NOF; liquid assets 15% of public deposits; tenure 12–60 months",
+              "as_of": "2024-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "players",
+      "title": "The players",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pioneer",
+              "text": "**HDFC Ltd**, founded in **1977** by H.T. Parekh, was India's first HFC; it merged into **HDFC Bank** on **1 July 2023**."
+            },
+            {
+              "label": "Large HFCs",
+              "text": "**LIC Housing Finance**, **Bajaj Housing Finance**, **PNB Housing Finance** and others; several are in the Upper Layer list."
+            },
+            {
+              "label": "Affordable-housing HFCs",
+              "text": "Smaller HFCs that lend to self-employed and lower-income borrowers in smaller towns."
+            },
+            {
+              "label": "Refinance",
+              "text": "NHB refinances HFCs; HFCs also borrow from banks, issue bonds and sell loan pools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A buyer wants a home loan for a ₹60 lakh flat. What is the most an HFC can lend, and can it charge her for repaying early if the rate is floating?",
+          "steps": [
+            "If the loan is above ₹30 lakh and up to ₹75 lakh, the LTV cap is 80%.",
+            "80% × ₹60 lakh = ₹48 lakh, which lies in the ₹30–75 lakh band, so 80% applies.",
+            "She funds ₹12 lakh herself.",
+            "No foreclosure charge may be levied on a floating-rate home loan to an individual."
+          ],
+          "answer": "Up to ₹48 lakh; no prepayment charge."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HFC",
+            "definition": "NBFC lending mainly for housing; RBI-regulated, NHB-supervised."
+          },
+          "b": {
+            "term": "National Housing Bank",
+            "definition": "Statutory apex body that refinances housing lenders and supervises HFCs."
+          },
+          "difference": "An HFC lends to buyers; NHB lends to lenders.",
+          "test": "Ask who the borrower is.",
+          "common_error": "Answering 'NHB' when asked who regulates HFCs."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why did RBI take over HFC regulation?",
+              "a": "The **IL&FS** default (2018) and the **DHFL** collapse (2019) showed large HFCs could spread stress through the financial system. A single regulator for all NBFCs, including HFCs, was the answer announced in the **Budget 2019-20**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulator of HFCs since 2019: RBI (distractors: NHB, SEBI, Ministry of Housing)."
+            },
+            {
+              "angle": "Minimum NOF of an HFC: ₹20 crore (distractors: ₹2 crore, ₹10 crore, ₹100 crore)."
+            },
+            {
+              "angle": "Housing finance share needed: 60% of total assets."
+            },
+            {
+              "angle": "LTV for loans up to ₹30 lakh: 90%."
+            },
+            {
+              "angle": "First HFC: HDFC (1977); merged into HDFC Bank, July 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

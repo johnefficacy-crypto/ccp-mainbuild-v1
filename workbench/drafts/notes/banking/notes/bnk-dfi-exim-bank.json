@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-dfi-exim-bank",
+  "title": "EXIM Bank: financing India's international trade",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Development Financial Institutions",
+    "topic_id": "485378a3-8fad-422c-96b8-7e5ebc08b951",
+    "microtopic_id": "c5da761e-c526-4a50-aedf-fc606beacb14",
+    "microtopic_name": "EXIM Bank"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Export-Import Bank of India Act, 1981",
+    "EXIM Bank Annual Report",
+    "Ministry of External Affairs and Department of Economic Affairs, Indian Development and Economic Assistance Scheme (IDEAS) guidelines",
+    "RBI Master Direction – Reserve Bank of India (All India Financial Institutions) directions and FAQs"
+  ],
+  "one_line": "The Export-Import Bank of India, set up under the EXIM Bank Act, 1981 and wholly owned by the Government, finances exports, imports and overseas investment and extends Government lines of credit abroad.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Under which Act was EXIM Bank set up?",
+      "answer": "The Export-Import Bank of India Act, 1981; it began business in 1982.",
+      "section_key": "origin"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who owns EXIM Bank?",
+      "answer": "The Government of India, wholly.",
+      "section_key": "origin"
+    },
+    {
+      "key": "hq",
+      "prompt": "Where is EXIM Bank headquartered?",
+      "answer": "Mumbai.",
+      "section_key": "origin"
+    },
+    {
+      "key": "loc",
+      "prompt": "What is a Line of Credit in EXIM Bank's work?",
+      "answer": "A loan to a foreign government or bank to buy Indian goods and services; Government-supported ones run under IDEAS.",
+      "section_key": "work"
+    },
+    {
+      "key": "bc",
+      "prompt": "What is buyer's credit?",
+      "answer": "A loan to an overseas buyer to pay an Indian exporter, so the exporter is paid at once.",
+      "section_key": "work"
+    },
+    {
+      "key": "ecgc",
+      "prompt": "How does ECGC differ from EXIM Bank?",
+      "answer": "ECGC (1957) insures exporters and banks against non-payment; EXIM Bank lends.",
+      "section_key": "apply"
+    },
+    {
+      "key": "purpose",
+      "prompt": "What is EXIM Bank's statutory purpose?",
+      "answer": "To finance, facilitate and promote India's foreign trade.",
+      "section_key": "origin"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and status",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Export finance was handled by **IDBI** until Parliament passed the **Export-Import Bank of India Act, 1981**. EXIM Bank began business in **1982** with headquarters in **Mumbai** and is **wholly owned by the Government of India**. It is the **principal financial institution** for co-ordinating the work of institutions that finance exports and imports. It is an AIFI regulated by the RBI and raises funds through bonds in India and abroad. The finance note on export credit and trade finance covers bank-side instruments (packing credit, LCs); this note is about the institution."
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "What EXIM Bank does",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "**Lines of Credit (LoCs)**",
+              "Loans to foreign governments or their banks to buy Indian goods and projects; Government-supported LoCs run under **IDEAS** with interest equalisation"
+            ],
+            [
+              "Buyer's credit",
+              "Credit to overseas buyers of Indian goods and projects; **BC-NEIA** covers project exports backed by the National Export Insurance Account"
+            ],
+            [
+              "Supplier's credit and project finance",
+              "Finance to Indian exporters executing overseas projects"
+            ],
+            [
+              "Overseas investment finance",
+              "Loans to Indian companies for joint ventures and subsidiaries abroad"
+            ],
+            [
+              "Export-capacity finance",
+              "Term loans to export-oriented units; the **Ubharte Sitaare** programme for small exporters with potential"
+            ],
+            [
+              "Research",
+              "Studies on trade and country risk"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "exim-md",
+              "claim": "Managing Director of EXIM Bank",
+              "value": "Harsha Bangari's term ended in 2026; DMD Tarun Sharma holds additional charge until 9 March 2027",
+              "as_of": "2026-11-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Export-Import Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Kenyan state utility wants to buy Indian power-transmission equipment worth US$ 50 million but has no funds now. How can the deal be financed?",
+          "steps": [
+            "The Government of India may approve a concessional **Line of Credit** under IDEAS.",
+            "EXIM Bank lends US$ 50 million to the Government of Kenya on the Government's behalf.",
+            "Kenya pays the Indian supplier out of the LoC; the supplier is paid in full on shipment.",
+            "Kenya repays EXIM Bank over the agreed years; the Government of India pays interest equalisation to keep the rate concessional."
+          ],
+          "answer": "A Government-supported EXIM Bank Line of Credit under IDEAS."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "EXIM Bank",
+            "definition": "Government-owned lender that finances exports, imports and overseas investment."
+          },
+          "b": {
+            "term": "ECGC",
+            "definition": "Government-owned insurer covering exporters and banks against buyer and country risk."
+          },
+          "difference": "EXIM lends money; ECGC insures against non-payment.",
+          "test": "Ask whether the product is a loan or a cover.",
+          "common_error": "Saying EXIM Bank insures export receivables."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is EXIM Bank a commercial bank?",
+              "a": "No. It takes no deposits from the public and holds no banking licence under Section 22 of the BR Act. It is a statutory development finance institution regulated by the RBI as an AIFI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "title": "The export-finance family",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Set up",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**EXIM Bank**",
+              "1982",
+              "Lends for exports, imports, overseas investment and LoCs"
+            ],
+            [
+              "**ECGC Ltd**",
+              "1957",
+              "Export credit insurance to exporters and export credit guarantees to banks; Government company, Mumbai"
+            ],
+            [
+              "National Export Insurance Account (NEIA)",
+              "2006",
+              "Government trust that covers medium- and long-term project exports that ECGC cannot carry alone"
+            ],
+            [
+              "Directorate General of Foreign Trade",
+              "—",
+              "Frames and administers the Foreign Trade Policy; issues the Importer-Exporter Code"
+            ],
+            [
+              "Export Promotion Councils",
+              "—",
+              "Product-wise industry bodies, such as EEPC India for engineering goods"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Exporters often meet all of these in one deal: a bank gives **packing credit**, ECGC covers the bank's risk, and for a large overseas project EXIM Bank and NEIA step in with buyer's credit and cover."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EXIM Bank Act: 1981; began business 1982 (distractors: 1964, 1990)."
+            },
+            {
+              "angle": "Owner: Government of India 100% (distractors: RBI, IDBI, SBI)."
+            },
+            {
+              "angle": "Lines of Credit to foreign governments are extended by EXIM Bank under IDEAS."
+            },
+            {
+              "angle": "Which is an export insurer, not a lender: ECGC."
+            },
+            {
+              "angle": "Match: Lucknow – SIDBI; Mumbai – EXIM Bank and NABARD; New Delhi – NHB."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-dfi-sidbi",
+  "title": "SIDBI: principal financial institution for MSMEs",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Development Financial Institutions",
+    "topic_id": "485378a3-8fad-422c-96b8-7e5ebc08b951",
+    "microtopic_id": "eebda368-5528-43fb-98ed-3e8133db2e3c",
+    "microtopic_name": "SIDBI"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Small Industries Development Bank of India Act, 1989 (as amended in 2000)",
+    "SIDBI Annual Report",
+    "Ministry of MSME notification revising MSME classification, effective 1 April 2025",
+    "RBI Master Direction – Reserve Bank of India (All India Financial Institutions) directions and FAQs"
+  ],
+  "one_line": "SIDBI, set up on 2 April 1990 under the SIDBI Act, 1989 and headquartered in Lucknow, is the principal financial institution for promoting, financing and developing micro, small and medium enterprises.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When and under which Act was SIDBI set up?",
+      "answer": "2 April 1990, under the SIDBI Act, 1989.",
+      "section_key": "origin"
+    },
+    {
+      "key": "hq",
+      "prompt": "Where is SIDBI's head office?",
+      "answer": "Lucknow.",
+      "section_key": "origin"
+    },
+    {
+      "key": "idbi",
+      "prompt": "What was SIDBI's original relationship with IDBI?",
+      "answer": "It began as a wholly owned subsidiary of IDBI; the 2000 amendment delinked it.",
+      "section_key": "origin"
+    },
+    {
+      "key": "mudra",
+      "prompt": "What is MUDRA's relationship with SIDBI?",
+      "answer": "MUDRA, set up on 8 April 2015, is a wholly owned subsidiary of SIDBI that refinances micro loans.",
+      "section_key": "family"
+    },
+    {
+      "key": "cgtmse",
+      "prompt": "Who set up CGTMSE?",
+      "answer": "The Government of India and SIDBI, in 2000, to guarantee collateral-free MSME loans.",
+      "section_key": "family"
+    },
+    {
+      "key": "ffs",
+      "prompt": "Which fund does SIDBI manage for start-ups?",
+      "answer": "The Fund of Funds for Startups (2016), which invests in SEBI-registered alternative investment funds.",
+      "section_key": "family"
+    },
+    {
+      "key": "micro",
+      "prompt": "What are the limits for a micro enterprise from April 2025?",
+      "answer": "Investment up to ₹2.5 crore and turnover up to ₹10 crore.",
+      "section_key": "work"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "MSME finance was once a department of **IDBI**. The **SIDBI Act, 1989** created a separate body, which opened on **2 April 1990** in **Lucknow** as a wholly owned subsidiary of IDBI. The **SIDBI (Amendment) Act, 2000** ended that link; its shares are now held by the Government of India, public sector banks, insurance companies and other financial institutions. Its statutory role is the **principal financial institution** for the **promotion, financing and development** of the MSME sector and **co-ordination** of institutions doing the same. It is an AIFI regulated by the RBI."
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "What SIDBI does",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Refinance",
+              "text": "Most of SIDBI's lending is indirect: refinance to banks, small finance banks and NBFCs that lend to MSMEs."
+            },
+            {
+              "label": "Direct lending",
+              "text": "Term loans and working capital to MSMEs, often for green and energy-efficient projects."
+            },
+            {
+              "label": "Fund manager",
+              "text": "Runs funds for the Government: **Fund of Funds for Startups**, the MSE Refinance Fund and priority sector shortfall deposits."
+            },
+            {
+              "label": "Development",
+              "text": "Udyam Assist and Udyami Mitra portals, cluster programmes, credit-plus support, the MSME Pulse report with TransUnion CIBIL."
+            },
+            {
+              "label": "Stand-Up India",
+              "text": "SIDBI runs the **Stand-Up Mitra** portal for the Stand-Up India scheme (5 April 2016): bank loans of ₹10 lakh to ₹1 crore for a greenfield enterprise set up by an SC, ST or woman entrepreneur."
+            },
+            {
+              "label": "Shortfall funds",
+              "text": "Banks that miss priority sector sub-targets for micro enterprises deposit the shortfall with SIDBI, which lends it on as refinance."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msme-def",
+              "claim": "MSME classification (investment / turnover)",
+              "value": "Micro ₹2.5 cr / ₹10 cr; Small ₹25 cr / ₹100 cr; Medium ₹125 cr / ₹500 cr",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Ministry of Micro, Small and Medium Enterprises"
+            },
+            {
+              "key": "sidbi-cmd",
+              "claim": "Chairman and Managing Director of SIDBI",
+              "value": "Manoj Mittal, from 27 July 2024",
+              "as_of": "2024-07-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "SIDBI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "title": "The SIDBI family",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Entity",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**MUDRA** Ltd",
+              "2015",
+              "Refinances micro loans; Shishu, Kishore, Tarun and Tarun Plus categories up to ₹20 lakh"
+            ],
+            [
+              "**CGTMSE**",
+              "2000",
+              "Trust of the Government and SIDBI guaranteeing collateral-free MSE loans"
+            ],
+            [
+              "**Fund of Funds for Startups**",
+              "2016",
+              "₹10,000 crore corpus invested through AIFs; managed by SIDBI"
+            ],
+            [
+              "SIDBI Venture Capital",
+              "1999",
+              "Venture capital fund manager"
+            ],
+            [
+              "**RXIL**",
+              "2016",
+              "Receivables Exchange of India, a SIDBI–NSE venture; India's first **TReDS** platform for invoice discounting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A unit has plant and machinery worth ₹20 crore and turnover of ₹90 crore. How is it classified, and which SIDBI arm could guarantee a collateral-free loan to it?",
+          "steps": [
+            "Investment ₹20 crore is above ₹2.5 crore (micro) but within ₹25 crore (small).",
+            "Turnover ₹90 crore is within ₹100 crore (small).",
+            "Both tests point to a small enterprise.",
+            "CGTMSE guarantees collateral-free loans to micro and small enterprises."
+          ],
+          "answer": "A small enterprise; CGTMSE can guarantee the loan."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DFI (development finance)",
+            "definition": "Lends long term to a priority sector, often refinancing banks, with a development mandate set by statute."
+          },
+          "b": {
+            "term": "MUDRA",
+            "definition": "A SIDBI subsidiary that refinances micro loans; it does not lend to borrowers itself."
+          },
+          "difference": "A DFI has a development mandate; the other does not.",
+          "test": "Look for the founding Act and refinance role.",
+          "common_error": "Treating every lender with 'Bank' in its name as a commercial bank."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is SIDBI a bank?",
+              "a": "Not in the BR Act sense. It has no banking licence and takes no deposits from the public, though it may raise term deposits and bonds from institutions. It is a statutory DFI regulated by the RBI as an AIFI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "SIDBI: 1990, Lucknow (distractors: 1982 Mumbai, 1988 New Delhi)."
+            },
+            {
+              "angle": "SIDBI was originally a subsidiary of IDBI (distractors: RBI, NABARD, SBI)."
+            },
+            {
+              "angle": "MUDRA is a subsidiary of SIDBI, launched 8 April 2015."
+            },
+            {
+              "angle": "Which fund is managed by SIDBI: Fund of Funds for Startups (distractor: RIDF, which is NABARD)."
+            },
+            {
+              "angle": "First TReDS platform: RXIL, promoted by SIDBI and NSE."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
