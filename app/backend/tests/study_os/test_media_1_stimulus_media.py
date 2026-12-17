@@ -23,6 +23,7 @@ from app.api import mock_engine as mock_engine_api
 from app.core.auth import get_current_user
 from app.study_os import mock_engine as svc
 from app.study_os import pyq_practice
+from app.study_os import interaction_meta as im
 from app.study_os import stimulus_media
 from tests.persona_questions._stub import SBStub
 from tests.study_os.test_authored_pool_scope import SEBI, SUBJ_COST, T_COST, _db, _pyq
@@ -401,3 +402,76 @@ def test_trap_drill_check_keeps_media_public_and_insights_a_sibling():
     assert checked["trap_insights"] == insights
     assert checked["question_snapshot"]["stimuli"][0]["media"]["ref"] == STIM_REF
     assert "trap_insights" not in json.dumps(svc.get_attempt(sb, "user-1", attempt_id))
+
+
+# ── evidence pins never target media (IPL-5 × MEDIA-1) ───────────────────────
+
+_CAPTION = "Exports rose every year from 2019 to 2023."
+
+
+def test_pin_refused_types_match_the_media_types():
+    assert im.PIN_REFUSED_STIMULUS_TYPES == stimulus_media.MEDIA_STIMULUS_TYPES
+
+
+@pytest.mark.parametrize("stimulus_type", sorted(stimulus_media.MEDIA_STIMULUS_TYPES))
+def test_evidence_pin_on_a_media_stimulus_is_refused(stimulus_type):
+    q = {"options": [], "stimuli": [
+        {"id": "st-1", "pyq_stimulus_id": "pst-1", "stimulus_type": stimulus_type,
+         "content_text": _CAPTION, "display_order": 1},
+    ]}
+    pin = {"kind": "evidence_pin", "stimulus_id": "0", "spans": [{"start": 0, "end": 7}]}
+    assert im.validate(pin) is True                # well-shaped
+    assert im.validate(pin, q) is False            # but not on media
+    assert im.freeze(pin, q) is None
+    assert "does not agree" in im.cross_check_error(pin, q)
+
+
+@pytest.mark.parametrize("stimulus_type", ["passage", "caselet", "table", None])
+def test_evidence_pin_on_a_text_stimulus_is_unchanged(stimulus_type):
+    q = {"options": [], "stimuli": [
+        {"id": "st-1", "pyq_stimulus_id": "pst-1", "stimulus_type": stimulus_type,
+         "content_text": _CAPTION, "display_order": 1},
+    ]}
+    pin = {"kind": "evidence_pin", "stimulus_id": "0", "spans": [{"start": 0, "end": 7}]}
+    assert im.freeze(pin, q) == {"kind": "evidence_pin", "stimulus_id": "st-1",
+                                 "spans": [{"start": 0, "end": 7}]}
+
+
+def _pin_launch(stimulus_type: str) -> tuple[SBStub, str, str]:
+    """Interactive practice over one projected PYQ whose evidence_pin record
+    names its only stimulus. Returns (sb, attempt id, question id)."""
+    row = _pyq("p-pin", SEBI, "c0510000-0000-0000-0000-0000000000f0", 2024)
+    row.update(subject_id=SUBJ_COST, microtopic_id=T_COST, metadata={
+        "interaction": {"kind": "evidence_pin", "stimulus_id": "0", "spans": [{"start": 0, "end": 7}]},
+    })
+    sb = _db([row], stimuli=[{
+        "id": STIM_REF, "mock_question_id": "p-pin", "pyq_stimulus_id": PYQ_STIM,
+        "stimulus_type": stimulus_type, "content_text": _CAPTION, "language": "en", "display_order": 1,
+    }])
+    sb.db["pyq_stimuli"] = [_pyq_stimulus(stimulus_type=stimulus_type)]
+    sb.db["document_assets"] = [_asset()]
+    res = pyq_practice.start_pyq_practice(
+        sb, user_id="u1", mode="topic", target_id=T_COST, exam_id=SEBI, presentation_mode="practise",
+    )
+    assert res["outcome"] == "ready", res
+    return sb, res["attempt_id"], "p-pin"
+
+
+def test_media_pin_is_not_frozen_and_the_media_is_served():
+    sb, aid, qid = _pin_launch("chart")
+    snap = next(r["question_snapshot"] for r in sb.db["mock_attempt_responses"]
+                if r["attempt_id"] == aid and r["question_id"] == qid)
+    assert "interaction" not in snap
+    assert snap["stimuli"][0]["stimulus_media"]["kind"] == "chart"
+
+    served = next(q for q in svc.get_attempt(sb, "u1", aid)["questions"] if q["question_id"] == qid)
+    assert "interaction" not in served
+    assert served["stimuli"][0]["media"] == {"ref": STIM_REF, "alt_text": ALT, "kind": "chart"}
+    _assert_public(served)
+
+
+def test_text_passage_pin_still_freezes_in_the_same_launch_path():
+    sb, aid, qid = _pin_launch("passage")
+    served = next(q for q in svc.get_attempt(sb, "u1", aid)["questions"] if q["question_id"] == qid)
+    assert served["interaction"] == {"kind": "evidence_pin", "stimulus_id": STIM_REF}
+    assert "media" not in served["stimuli"][0]

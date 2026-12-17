@@ -340,7 +340,9 @@ the caller's own attempt, re-checks the source row live, and returns a signed UR
 most 600 seconds; it accepts no asset id (MD-c). The alt text is always the `<img alt>` and is
 shown as text when the image cannot load (MD-d). A stimulus is the question, not a hint, so
 mocks and practice both show it (MD-e). Region locators, authored-question media and media in
-options are not served yet.
+options are not served yet. An IPL-5 `evidence_pin` record never targets an image,
+chart or diagram stimulus: `interaction_meta` refuses it, the item stays a plain MCQ, and the media
+renders normally.
 
 ---
 

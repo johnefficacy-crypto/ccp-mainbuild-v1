@@ -29,7 +29,8 @@ References inside a record are resolved against the question:
   written as a string (what an author sees at import time);
 * a stimulus reference (``evidence_pin.stimulus_id``) is the stimulus ``id``,
   its ``pyq_stimulus_id`` lineage, or the 0-based position (as a string or int)
-  in the question's stimuli in display order.
+  in the question's stimuli in display order. A pin on an image, chart or
+  diagram stimulus is refused (MEDIA-1): the item stays a plain MCQ.
 
 Stdlib only.
 """
@@ -271,9 +272,19 @@ def _pin_shape(r: dict) -> bool:
     return True
 
 
+#: Stimulus types an evidence pin never targets (MEDIA-1). A pin highlights
+#: spans of ``content_text``; on an image, chart or diagram that text is at most
+#: a caption, and the practice panel would show it in place of the image. The
+#: record is refused, so the item falls back to a plain MCQ and the media
+#: renders normally. Same set as ``stimulus_media.MEDIA_STIMULUS_TYPES``.
+PIN_REFUSED_STIMULUS_TYPES = frozenset({"image", "chart", "diagram"})
+
+
 def _pin_cross(r: dict, q: dict) -> bool:
     stim = _stimulus_ref(q, r["stimulus_id"])
     if stim is None:
+        return False
+    if str(stim.get("stimulus_type") or "").strip().lower() in PIN_REFUSED_STIMULUS_TYPES:
         return False
     text = stim.get("content_text")
     if not _nonempty_str(text):
