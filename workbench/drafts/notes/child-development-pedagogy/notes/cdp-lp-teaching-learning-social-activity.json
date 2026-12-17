@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-teaching-learning-social-activity",
+  "title": "Basic processes of teaching and learning; learning as a social activity",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "e1a55815-0e5d-412e-a1d6-30eb9df77437",
+    "microtopic_name": "Basic processes of teaching and learning; learning as a social activity"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "L. S. Vygotsky, Mind in Society (1978)",
+    "D. W. Johnson and R. T. Johnson, cooperative learning research; E. Aronson, jigsaw classroom (1971)"
+  ],
+  "one_line": "Teaching and learning involve attention, perception, memory, thinking and practice; learning is social because knowledge is built through talk, collaboration and participation with others.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "processes",
+      "prompt": "Name the basic cognitive processes of learning.",
+      "answer": "Attention, perception, memory, thinking and reasoning, and transfer to new situations.",
+      "section_key": "processes"
+    },
+    {
+      "key": "strategies",
+      "prompt": "What are learning strategies?",
+      "answer": "Techniques learners use to learn, such as rehearsal, elaboration, organisation and self-monitoring.",
+      "section_key": "processes"
+    },
+    {
+      "key": "social",
+      "prompt": "Why is learning a social activity?",
+      "answer": "Ideas are tested, explained and refined through talk and collaboration; cultural tools like language are social.",
+      "section_key": "social"
+    },
+    {
+      "key": "coop",
+      "prompt": "Name two elements of cooperative learning.",
+      "answer": "Positive interdependence and individual accountability (Johnson and Johnson).",
+      "section_key": "social"
+    },
+    {
+      "key": "jigsaw",
+      "prompt": "What is the jigsaw technique?",
+      "answer": "Each member of a group becomes expert on one part, then teaches it to the group (Aronson, 1971).",
+      "section_key": "social"
+    },
+    {
+      "key": "meta",
+      "prompt": "What is metacognition?",
+      "answer": "Thinking about one's own thinking: planning, monitoring and evaluating one's learning.",
+      "section_key": "processes"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What is the teacher's role in social learning?",
+      "answer": "Designing tasks that need cooperation, forming mixed groups and guiding discussion.",
+      "section_key": "social"
+    }
+  ],
+  "sections": [
+    {
+      "key": "processes",
+      "title": "Basic processes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Process",
+            "What happens",
+            "Teacher's move"
+          ],
+          "rows": [
+            [
+              "Attention",
+              "Selecting what to focus on",
+              "Novelty, questions, varied activity"
+            ],
+            [
+              "Perception",
+              "Making sense of sensory input",
+              "Clear presentation, real objects"
+            ],
+            [
+              "Memory",
+              "Encoding, storing, retrieving",
+              "Link to prior knowledge, revisit, practise"
+            ],
+            [
+              "Thinking and reasoning",
+              "Comparing, classifying, inferring",
+              "Open questions, problems"
+            ],
+            [
+              "Transfer",
+              "Using learning in new contexts",
+              "Varied examples, real applications"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Rehearsal",
+              "definition": "Repeating information to hold it in memory."
+            },
+            {
+              "term": "Elaboration",
+              "definition": "Linking new information to known ideas, examples and images."
+            },
+            {
+              "term": "Organisation",
+              "definition": "Grouping and structuring information, as in concept maps."
+            },
+            {
+              "term": "Metacognition",
+              "definition": "Knowing and regulating one's own thinking: 'Do I understand this?'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Learning as a social activity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For **Vygotsky**, higher mental functions appear first **between people** and then **within the child**. Talk, argument and shared work are not breaks from learning; they are how learning happens. NCF 2005 asks for classrooms where children discuss, question and work together."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Pair work",
+              "Think–pair–share: think alone, discuss with a partner, share with class"
+            ],
+            [
+              "Cooperative groups",
+              "Shared goal, roles, positive interdependence, individual accountability"
+            ],
+            [
+              "Jigsaw",
+              "Expert groups learn parts and teach home groups"
+            ],
+            [
+              "Peer tutoring",
+              "One child teaches another; both gain"
+            ],
+            [
+              "Whole-class discussion",
+              "Teacher orchestrates ideas from many children"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cooperative learning",
+            "definition": "Structured group work with roles, interdependence and individual accountability."
+          },
+          "b": {
+            "term": "Collaborative learning",
+            "definition": "Looser joint inquiry where learners co-construct knowledge with less teacher structure."
+          },
+          "difference": "Cooperative is more teacher-structured; collaborative more open.",
+          "test": "Are roles and tasks assigned by the teacher? Then cooperative.",
+          "common_error": "Thinking any seating in groups is cooperative learning."
+        }
+      ]
+    },
+    {
+      "key": "teaching",
+      "title": "Teaching as a process",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planning",
+              "text": "Objectives, prior knowledge, activities, assessment."
+            },
+            {
+              "label": "Engaging",
+              "text": "Start with a question, story or problem from children's lives."
+            },
+            {
+              "label": "Exploring and explaining",
+              "text": "Children try, talk and explain; the teacher clarifies."
+            },
+            {
+              "label": "Practising and applying",
+              "text": "Varied tasks in new contexts."
+            },
+            {
+              "label": "Reflecting and assessing",
+              "text": "Feedback for children and for the teacher's next plan."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher wants Class 7 to learn about four types of soil. How can she make learning social?",
+          "steps": [
+            "Form four expert groups, each studying one soil sample and its text.",
+            "Regroup so each new group has one expert per soil.",
+            "Experts teach the group; the group compares soils and records differences.",
+            "Each child answers a short quiz, keeping individual accountability."
+          ],
+          "answer": "A jigsaw: children build and share knowledge through interdependent roles."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does group work let weak students hide?",
+              "a": "Not if well designed: individual accountability (each child answers or contributes) and clear roles prevent social loafing."
+            },
+            {
+              "q": "Is the teacher less important in social learning?",
+              "a": "No. The teacher designs tasks, forms groups, models discussion and intervenes with scaffolding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Think–pair–share",
+              "definition": "A child thinks alone, discusses with a partner, then shares with the class."
+            },
+            {
+              "term": "Positive interdependence",
+              "definition": "Group members need each other to succeed."
+            },
+            {
+              "term": "Individual accountability",
+              "definition": "Each member's contribution is assessed."
+            },
+            {
+              "term": "Social loafing",
+              "definition": "Reduced effort by individuals in a group when contributions are not visible."
+            },
+            {
+              "term": "Community of learners",
+              "definition": "A class where children and teacher learn together and build knowledge jointly."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How large should a group be?",
+              "a": "Small groups of about four to six allow everyone to talk and contribute; roles keep all involved."
+            },
+            {
+              "q": "What roles can children take in a group?",
+              "a": "Reader, recorder, materials manager, timekeeper and presenter, rotated so each child practises every role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Learning is social: best option uses discussion and group work; distractor 'silent individual seatwork'."
+            },
+            {
+              "angle": "Jigsaw: each child becomes an expert and teaches; distractor 'teacher explains each part'."
+            },
+            {
+              "angle": "Metacognition = thinking about one's thinking; distractor 'memorising'."
+            },
+            {
+              "angle": "Cooperative learning needs positive interdependence and individual accountability."
+            },
+            {
+              "angle": "Vygotsky: higher functions appear first between people, then within the child."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

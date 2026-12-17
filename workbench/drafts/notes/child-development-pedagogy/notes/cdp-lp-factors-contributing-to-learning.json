@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-factors-contributing-to-learning",
+  "title": "Factors contributing to learning: personal and environmental",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "595f27d1-01e3-45bf-b510-f41e72abba74",
+    "microtopic_name": "Factors contributing to learning - personal & environmental"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "National Education Policy 2020 (Ministry of Education)",
+    "S. K. Mangal, Advanced Educational Psychology"
+  ],
+  "one_line": "Learning depends on personal factors (maturation, health, ability, motivation, prior knowledge, emotions) and environmental ones (home, school climate, teacher, peers, method, physical setting, culture).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "personal",
+      "prompt": "Name four personal factors in learning.",
+      "answer": "Maturation and age, physical and mental health, intelligence and aptitude, motivation and interest.",
+      "section_key": "personal"
+    },
+    {
+      "key": "environmental",
+      "prompt": "Name four environmental factors in learning.",
+      "answer": "Home and family, school climate, teacher and method, peers and the physical setting.",
+      "section_key": "environment"
+    },
+    {
+      "key": "prior",
+      "prompt": "Why does prior knowledge matter?",
+      "answer": "New learning is built on what children already know; gaps or alternative ideas shape understanding.",
+      "section_key": "personal"
+    },
+    {
+      "key": "plateau",
+      "prompt": "What is a learning plateau?",
+      "answer": "A flat stretch in a learning curve where progress seems to stop before rising again.",
+      "section_key": "curve"
+    },
+    {
+      "key": "fatigue",
+      "prompt": "How does fatigue affect learning?",
+      "answer": "It lowers attention and memory; short varied activities and breaks help.",
+      "section_key": "personal"
+    },
+    {
+      "key": "teacher",
+      "prompt": "Which environmental factor can a teacher change most?",
+      "answer": "The classroom: method, climate, relationships, grouping and materials.",
+      "section_key": "environment"
+    },
+    {
+      "key": "ses",
+      "prompt": "How does socio-economic status affect learning?",
+      "answer": "Through nutrition, home resources, language exposure and time available for study.",
+      "section_key": "environment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "personal",
+      "title": "Personal factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Effect on learning"
+          ],
+          "rows": [
+            [
+              "Maturation and age",
+              "Sets readiness for tasks"
+            ],
+            [
+              "Physical health and nutrition",
+              "Energy, attention, attendance"
+            ],
+            [
+              "Sensory abilities",
+              "Vision and hearing problems block learning unless addressed"
+            ],
+            [
+              "Intelligence and aptitude",
+              "Speed and ease of learning certain things"
+            ],
+            [
+              "Motivation and interest",
+              "Effort and persistence"
+            ],
+            [
+              "Prior knowledge",
+              "Foundation and possible alternative conceptions"
+            ],
+            [
+              "Emotions and self-concept",
+              "Anxiety blocks; confidence supports"
+            ],
+            [
+              "Learning strategies",
+              "Rehearsal, elaboration, organisation, self-monitoring"
+            ],
+            [
+              "Fatigue",
+              "Lowers attention and memory"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "title": "Environmental factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Effect on learning"
+          ],
+          "rows": [
+            [
+              "Home and family",
+              "Language, support, expectations, resources"
+            ],
+            [
+              "Socio-economic status",
+              "Nutrition, books, time, stress"
+            ],
+            [
+              "School climate",
+              "Safety, belonging, fairness"
+            ],
+            [
+              "Teacher",
+              "Methods, expectations, relationships"
+            ],
+            [
+              "Method and materials",
+              "Activity-based and contextual methods aid understanding"
+            ],
+            [
+              "Peers",
+              "Cooperation, competition, norms"
+            ],
+            [
+              "Physical setting",
+              "Light, ventilation, seating, noise"
+            ],
+            [
+              "Culture and language",
+              "Match or mismatch between home and school"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A teacher cannot change a child's home, but controls a great deal: **the method, the climate, expectations, grouping and materials**. CTET answers usually turn on these."
+        }
+      ]
+    },
+    {
+      "key": "curve",
+      "title": "Learning curve and plateau",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plotting performance against practice gives a **learning curve**. It may be steep at first, then flatten into a **plateau**, where progress seems to stop, before rising again. Plateaus may come from fatigue, loss of interest, or a shift to a more complex level of skill."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Learning curve",
+              "definition": "Graph of performance against trials or time."
+            },
+            {
+              "term": "Plateau",
+              "definition": "Temporary flat stretch on the curve."
+            },
+            {
+              "term": "Transfer of learning",
+              "definition": "Effect of past learning on new learning; positive if it helps, negative if it hinders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Personal factor",
+            "definition": "A characteristic within the learner, such as health, motivation or prior knowledge."
+          },
+          "b": {
+            "term": "Environmental factor",
+            "definition": "An influence outside the learner, such as home, teacher, method or classroom."
+          },
+          "difference": "Personal is inside the child; environmental is around the child.",
+          "test": "Would it travel with the child to another school? Then it is personal.",
+          "common_error": "Classifying 'teaching method' as a personal factor."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 2 child is inattentive after lunch, squints at the board and does not respond when called from behind. What should the teacher do first?",
+          "steps": [
+            "Note possible personal factors: vision and hearing problems.",
+            "Move the child to the front and inform parents and the school health programme for check-up.",
+            "Vary activities after lunch to manage fatigue."
+          ],
+          "answer": "Address the sensory issue first (seating and screening), then the classroom routine."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which matters more, personal or environmental factors?",
+              "a": "They interact. A motivated child in a poor environment and a capable child in a hostile class both struggle; the teacher's job is to arrange the environment to bring out each child's potential."
+            },
+            {
+              "q": "How can a teacher learn about home factors?",
+              "a": "Through conversations with parents, home visits where possible, school management committee meetings and children's own stories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher-factors",
+      "title": "Teacher-related factors in detail",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mastery of subject",
+              "text": "A teacher who understands the concept can explain it in several ways."
+            },
+            {
+              "label": "Methods",
+              "text": "Activity, discussion and real examples aid understanding more than lecture alone."
+            },
+            {
+              "label": "Expectations",
+              "text": "High, fair expectations raise performance (Pygmalion effect)."
+            },
+            {
+              "label": "Relationship",
+              "text": "Warmth, respect and fairness build security and willingness to try."
+            },
+            {
+              "label": "Feedback",
+              "text": "Timely, specific feedback guides improvement."
+            },
+            {
+              "label": "Inclusiveness",
+              "text": "Equal attention to all children regardless of gender, caste, language or ability; no favourites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify factor: motivation is personal; teaching method is environmental."
+            },
+            {
+              "angle": "Scenario of an inattentive child: check health and senses before labelling."
+            },
+            {
+              "angle": "Teacher can most change the classroom environment; trap 'the child's heredity'."
+            },
+            {
+              "angle": "Plateau: temporary flat stage; distractor 'end of learning'."
+            },
+            {
+              "angle": "Prior knowledge as a key factor: start from what children know."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

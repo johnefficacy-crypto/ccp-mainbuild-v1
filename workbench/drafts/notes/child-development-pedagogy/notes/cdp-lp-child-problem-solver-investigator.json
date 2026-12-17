@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-child-problem-solver-investigator",
+  "title": "The child as a problem solver and a scientific investigator",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "6104026d-e8ae-4474-87f3-e3c850fac3a7",
+    "microtopic_name": "Child as a problem solver and a scientific investigator"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT) (Position Paper on Teaching of Science)",
+    "John Dewey, How We Think (1910)",
+    "J. Bruner, The Act of Discovery (1961)"
+  ],
+  "one_line": "Children naturally question, hypothesise and test ideas; teachers nurture this by posing real problems, encouraging guesses, letting children investigate and discuss, and treating wrong ideas as steps.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "dewey-steps",
+      "prompt": "Name Dewey's steps of reflective thinking.",
+      "answer": "Felt difficulty, defining the problem, suggesting solutions, reasoning out implications, and testing by action.",
+      "section_key": "steps"
+    },
+    {
+      "key": "little-sci",
+      "prompt": "Who called the child a 'little scientist'?",
+      "answer": "Jean Piaget, describing children's active experimenting to understand the world.",
+      "section_key": "child"
+    },
+    {
+      "key": "discovery",
+      "prompt": "What is discovery learning?",
+      "answer": "Learners find principles themselves through exploration and problems, with the teacher guiding (Bruner).",
+      "section_key": "methods"
+    },
+    {
+      "key": "inquiry",
+      "prompt": "What are the steps of an inquiry lesson?",
+      "answer": "Question, predict, investigate, record, explain and share findings.",
+      "section_key": "methods"
+    },
+    {
+      "key": "heuristic",
+      "prompt": "Who introduced the heuristic method?",
+      "answer": "H. E. Armstrong: the learner is put in the position of a discoverer.",
+      "section_key": "methods"
+    },
+    {
+      "key": "insight",
+      "prompt": "What is insight in problem solving?",
+      "answer": "Sudden understanding of relations in a problem, shown by Köhler's chimpanzees.",
+      "section_key": "steps"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What should a teacher do with a child's wrong hypothesis?",
+      "answer": "Ask the child to test it and discuss the evidence, not simply give the right answer.",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "child",
+      "title": "Children as natural investigators",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Young children keep asking **why** and **what if**, take things apart, and test ideas: dropping objects, mixing colours, floating paper boats. Piaget called them **little scientists**. School should strengthen, not stifle, this curiosity. NCF 2005 wants children to **observe, question, hypothesise and verify**."
+        }
+      ]
+    },
+    {
+      "key": "steps",
+      "title": "Problem solving",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dewey's reflective thinking (How We Think, 1910)",
+            "Classroom example: 'Why did our plant die?'"
+          ],
+          "rows": [
+            [
+              "Felt difficulty",
+              "The class plant has wilted"
+            ],
+            [
+              "Locating and defining the problem",
+              "Was it water, sunlight or soil?"
+            ],
+            [
+              "Suggesting possible solutions",
+              "Too little water; too much sun"
+            ],
+            [
+              "Reasoning out implications",
+              "If water is the cause, a watered plant should recover"
+            ],
+            [
+              "Testing by action",
+              "Set up two pots and observe for a week"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Trial and error",
+              "definition": "Trying responses until one works (Thorndike)."
+            },
+            {
+              "term": "Insight",
+              "definition": "Sudden grasp of the solution's structure (Köhler)."
+            },
+            {
+              "term": "Functional fixedness",
+              "definition": "Seeing an object only in its usual use, which blocks solutions."
+            },
+            {
+              "term": "Algorithm",
+              "definition": "Step-by-step procedure that guarantees a solution."
+            },
+            {
+              "term": "Heuristic",
+              "definition": "Rule of thumb or shortcut that often but not always works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Teaching for inquiry",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Teacher's role",
+            "Child's role"
+          ],
+          "rows": [
+            [
+              "Discovery (Bruner)",
+              "Sets up the situation, guides",
+              "Finds the principle"
+            ],
+            [
+              "Inquiry",
+              "Poses or accepts a question",
+              "Predicts, investigates, explains"
+            ],
+            [
+              "Heuristic (Armstrong)",
+              "Places child as discoverer",
+              "Finds out by self"
+            ],
+            [
+              "Project (Kilpatrick, 1918)",
+              "Facilitates a purposeful task",
+              "Plans and executes"
+            ],
+            [
+              "Problem solving",
+              "Presents real problems",
+              "Generates and tests solutions"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Ask open questions; wait; accept guesses; ask 'How can we find out?'"
+            },
+            {
+              "text": "Provide materials and time; let children record and compare results."
+            },
+            {
+              "text": "Treat unexpected results as puzzles to explore, not failures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 child says, 'Heavy things sink and light things float.' What should the teacher do?",
+          "steps": [
+            "Treat it as a hypothesis, not a wrong answer.",
+            "Ask the class to predict and test: a heavy log, a light pin, a steel bowl, a steel spoon.",
+            "Children record results and discuss why the heavy log floats and the light pin sinks.",
+            "Guide them to think about shape and material, not weight alone."
+          ],
+          "answer": "Let children test their own idea and revise it from evidence."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Discovery learning",
+            "definition": "Learners uncover a principle themselves from structured experiences."
+          },
+          "b": {
+            "term": "Expository teaching",
+            "definition": "Teacher presents the principle directly, then gives examples."
+          },
+          "difference": "Discovery is inductive and learner-led; exposition is deductive and teacher-led.",
+          "test": "Who states the principle first: the child or the teacher?",
+          "common_error": "Thinking discovery means no teacher guidance at all."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does inquiry take too much time?",
+              "a": "It is slower per topic but builds lasting understanding and skills that transfer; NCF 2005 favours depth over coverage."
+            },
+            {
+              "q": "Can young children really investigate?",
+              "a": "Yes, at their level: sorting, predicting, comparing, simple fair tests and recording with pictures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "A classroom that nurtures investigation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Questions from children are welcomed and recorded on a 'question wall' to explore later."
+            },
+            {
+              "text": "Wrong predictions are discussed, not marked wrong; the evidence decides."
+            },
+            {
+              "text": "Children keep simple notebooks with drawings, observations and their own explanations."
+            },
+            {
+              "text": "Local problems (a leaking tap, a dry pond, insects on crops) become investigations."
+            },
+            {
+              "text": "The teacher models 'I don't know; let us find out', showing that adults also investigate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Child's wrong idea: right option lets the child test it; trap 'tell the correct answer'."
+            },
+            {
+              "angle": "Child as little scientist is Piaget; discovery learning is Bruner."
+            },
+            {
+              "angle": "Order Dewey's steps; first is felt difficulty."
+            },
+            {
+              "angle": "Best way to nurture problem solving: open-ended, real problems; distractor drill of solved examples."
+            },
+            {
+              "angle": "Heuristic method: learner as discoverer (Armstrong)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

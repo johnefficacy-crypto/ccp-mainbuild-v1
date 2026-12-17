@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-cognition-and-emotions",
+  "title": "Cognition and emotions",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "bd556fcf-2d2c-4aa6-861b-b4d8fb83e52b",
+    "microtopic_name": "Cognition & Emotions"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Sections 17 and 29(2)(g)",
+    "R. M. Yerkes and J. D. Dodson (1908)",
+    "D. R. Krathwohl, B. S. Bloom and B. B. Masia, Taxonomy: Affective Domain (1964)"
+  ],
+  "one_line": "Emotions and thinking are inseparable: moderate arousal and positive feelings aid attention and memory, while fear and anxiety block learning, so the RTE Act requires classrooms free of fear and trauma.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "cognition",
+      "prompt": "What is cognition?",
+      "answer": "Mental processes of knowing: attention, perception, memory, thinking, reasoning, problem solving and language.",
+      "section_key": "terms"
+    },
+    {
+      "key": "emotion",
+      "prompt": "What is an emotion?",
+      "answer": "A state of feeling with physical arousal, thoughts and an urge to act, such as joy, fear or anger.",
+      "section_key": "terms"
+    },
+    {
+      "key": "yd",
+      "prompt": "What does the Yerkes–Dodson law state?",
+      "answer": "Performance rises with arousal up to an optimal level, then falls; the optimum is lower for complex tasks.",
+      "section_key": "link"
+    },
+    {
+      "key": "anxiety",
+      "prompt": "How does anxiety affect learning?",
+      "answer": "It narrows attention, uses working memory for worry and lowers performance.",
+      "section_key": "link"
+    },
+    {
+      "key": "rte-17",
+      "prompt": "What does RTE Section 17 prohibit?",
+      "answer": "Physical punishment and mental harassment of children.",
+      "section_key": "classroom"
+    },
+    {
+      "key": "affective",
+      "prompt": "Name the levels of Krathwohl's affective domain.",
+      "answer": "Receiving, responding, valuing, organisation and characterisation by a value.",
+      "section_key": "classroom"
+    },
+    {
+      "key": "regulation",
+      "prompt": "What is emotional regulation?",
+      "answer": "The ability to recognise, understand and manage one's emotions in a situation.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Cognition and emotion",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cognition",
+              "definition": "All processes of knowing: attention, perception, memory, reasoning, language and problem solving."
+            },
+            {
+              "term": "Emotion",
+              "definition": "A complex reaction involving feelings, bodily changes, thoughts and an urge to act."
+            },
+            {
+              "term": "Emotional regulation",
+              "definition": "Managing the intensity and expression of emotions."
+            },
+            {
+              "term": "Emotional intelligence",
+              "definition": "Perceiving, understanding and managing one's own and others' emotions (Salovey and Mayer, 1990)."
+            },
+            {
+              "term": "Self-concept",
+              "definition": "A child's beliefs about who he or she is, including as a learner."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Emotions develop from basic ones present early (joy, fear, anger, sadness) to self-conscious ones (shame, pride, guilt) as children become aware of others' judgements, usually by age two to three."
+        }
+      ]
+    },
+    {
+      "key": "link",
+      "title": "How emotions affect thinking",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Emotional state",
+            "Effect on cognition"
+          ],
+          "rows": [
+            [
+              "Interest, curiosity, joy",
+              "Wider attention, better memory, creative thinking"
+            ],
+            [
+              "Moderate challenge",
+              "Focus and effort (optimal arousal)"
+            ],
+            [
+              "Fear, anxiety",
+              "Narrow attention, memory blocks, avoidance"
+            ],
+            [
+              "Boredom",
+              "Low attention, off-task behaviour"
+            ],
+            [
+              "Shame, humiliation",
+              "Withdrawal, low self-esteem, dislike of subject"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Yerkes–Dodson law (1908)**: performance improves with arousal up to an **optimal point**, then declines. For complex tasks the optimal arousal is **lower**. Test anxiety and fear of the teacher push children beyond it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cognitive domain",
+            "definition": "Knowledge and intellectual skills: remembering, understanding, applying and beyond."
+          },
+          "b": {
+            "term": "Affective domain",
+            "definition": "Feelings, attitudes, interests and values: receiving to characterisation."
+          },
+          "difference": "Cognitive is about knowing; affective is about feeling and valuing.",
+          "test": "Is the objective about attitude or appreciation? Then affective.",
+          "common_error": "Treating 'appreciates nature' as a cognitive objective."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "Implications for the classroom",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fear-free climate",
+              "text": "RTE Section 17 bans physical punishment and mental harassment; Section 29(2)(g) asks for learning free of fear, trauma and anxiety."
+            },
+            {
+              "label": "Positive relationships",
+              "text": "Warm, respectful teacher–child bonds support attention and risk-taking."
+            },
+            {
+              "label": "Emotion talk",
+              "text": "Help children name and discuss feelings through stories and circle time."
+            },
+            {
+              "label": "Manage challenge",
+              "text": "Tasks neither too easy (boredom) nor too hard (anxiety)."
+            },
+            {
+              "label": "Affective objectives",
+              "text": "Plan for interest, appreciation and values, using Krathwohl's levels."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Affective level (Krathwohl, 1964)",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Receiving",
+              "Listens to a talk on trees"
+            ],
+            [
+              "Responding",
+              "Joins in the class planting drive"
+            ],
+            [
+              "Valuing",
+              "Shows commitment by watering plants daily"
+            ],
+            [
+              "Organisation",
+              "Fits care for nature into own value system"
+            ],
+            [
+              "Characterisation",
+              "Consistently acts as a nature-lover"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 child freezes and cries whenever asked to read aloud. What should the teacher do?",
+          "steps": [
+            "Recognise that anxiety is blocking reading performance.",
+            "Do not force or shame; let the child read to the teacher or a friend first.",
+            "Praise effort, build success with familiar texts, and gradually widen the audience."
+          ],
+          "answer": "Reduce anxiety and build confidence step by step; do not force public reading."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is some stress useful?",
+              "a": "Yes. Mild challenge raises alertness and effort. Problems arise with high or prolonged stress, which harms memory and health."
+            },
+            {
+              "q": "Can a teacher teach emotional skills?",
+              "a": "Yes, through modelling, stories, role play, discussion of feelings and fair, predictable routines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How do emotions help memory?",
+              "a": "Events with emotional significance are remembered better; a lively, meaningful lesson is recalled longer than a dull one, while intense fear disrupts recall."
+            },
+            {
+              "q": "What is circle time?",
+              "a": "A regular session in which children sit in a circle and take turns to share feelings and experiences, building listening and emotional vocabulary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Emotions and cognition are interlinked; distractor 'emotions have no role in learning'."
+            },
+            {
+              "angle": "Yerkes–Dodson: performance best at moderate arousal; distractor 'highest arousal'."
+            },
+            {
+              "angle": "RTE Section 17 bans physical punishment and mental harassment."
+            },
+            {
+              "angle": "Scenario of an anxious child: right option reduces fear and builds success; trap 'make the child practise in front of class'."
+            },
+            {
+              "angle": "Order the affective levels: receiving, responding, valuing, organisation, characterisation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
