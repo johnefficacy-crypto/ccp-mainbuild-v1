@@ -914,6 +914,9 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             # already-saved question acknowledged as a duplicate and dropped.
             "client_seq": int((r or {}).get("client_seq") or 0),
             "section_index": _question_section_index(snapshot, qid),
+            # IPL-2: the answer was checked (and is locked). The verdict is
+            # fetched by calling check again; no key is exposed here.
+            "checked": bool((r or {}).get("checked_at")),
         })
 
     time_remaining = _practice_aware_time_remaining_sec(attempt, snapshot)
@@ -1133,6 +1136,12 @@ def save_answer(
       - attempt is not in_progress
       - attempt has expired
       - incoming client_seq ≤ stored client_seq (stale/duplicate)
+
+    Raises ``AnswerLockedError`` (IPL-b) when the row was checked
+    (``checked_at`` set) — a checked answer is final. The write itself is
+    conditional on ``checked_at IS NULL``, so a check that lands between the
+    read below and the update cannot be overwritten. An idempotent replay
+    (``client_seq`` not newer) still acknowledges as ``already_recorded``.
     """
     attempt = _fetch_attempt(supabase, user_id, attempt_id)
     if attempt["status"] != "in_progress":
@@ -1160,7 +1169,7 @@ def save_answer(
 
     existing = _safe(
         lambda: supabase.table("mock_attempt_responses")
-        .select("id,client_seq,time_spent_sec")
+        .select("id,client_seq,time_spent_sec,checked_at")
         .eq("attempt_id", attempt_id)
         .eq("question_id", question_id)
         .limit(1)
@@ -1176,6 +1185,9 @@ def save_answer(
             # event already emitted) on the first call, so we acknowledge without
             # re-processing — no duplicate row, no duplicate side effect.
             return {"ok": True, "idempotent": True, "status": "already_recorded"}
+        if existing_rows[0].get("checked_at"):
+            # IPL-b: a checked answer is locked.
+            raise AnswerLockedError(question_id)
 
     # TIME-1: time_spent_sec is the client's cumulative active seconds on the
     # question. Store the latest cumulative value but never let it decrease — a
@@ -1202,6 +1214,9 @@ def save_answer(
             .update(payload)
             .eq("attempt_id", attempt_id)
             .eq("question_id", question_id)
+            # IPL-b: never overwrite a checked (locked) answer, even when the
+            # check lands after the read above.
+            .is_("checked_at", None)
             .execute()
         )
     except Exception as exc:
@@ -1210,6 +1225,8 @@ def save_answer(
         ) from exc
     updated_rows = getattr(result, "data", None) or []
     if not updated_rows:
+        if existing_rows and _response_checked_at(supabase, attempt_id, question_id):
+            raise AnswerLockedError(question_id)
         raise AnswerPersistenceError(
             f"answer update affected 0 rows: attempt={attempt_id} question={question_id}"
         )
@@ -1848,6 +1865,66 @@ def _explanation_for_snapshot(explanation: dict | None, snap: dict) -> dict | No
     return {**explanation, "option_rationales": fitted}
 
 
+def _review_explanation_lookup(supabase: Any, snaps_by_qid: dict[str, dict]):
+    """``qid -> fitted verified explanation | None`` for the given questions.
+
+    Verified-only structured PYQ explanations (EXPL-READ-01), read ONCE for the
+    whole set: a LIVE read, NOT frozen into question_snapshot, so an explanation
+    later unverified disappears from subsequent reads and a newly verified one
+    reaches attempts already taken. Keyed on pyq_questions.id, so bank ids are
+    mapped through the snapshot's frozen pyq_question_id. REG-CORPUS-02:
+    authored rows (no PYQ lineage) carry theirs keyed by the bank id itself —
+    same table, same verified-only gate, same DTO. Fail-soft inside the readers.
+    Shared by ``get_review`` (all questions) and ``check_answer`` (one)."""
+    pyq_id_by_qid = {qid: snap.get("pyq_question_id") for qid, snap in snaps_by_qid.items()}
+    explanations_by_pyq_id = explanations_for_pyq_questions(
+        supabase, [pid for pid in pyq_id_by_qid.values() if pid]
+    )
+    explanations_by_mock_id = explanations_for_mock_questions(
+        supabase, [qid for qid, pid in pyq_id_by_qid.items() if not pid]
+    )
+
+    def lookup(qid: str) -> dict | None:
+        return _explanation_for_snapshot(
+            explanations_by_pyq_id.get(pyq_id_by_qid.get(qid))
+            or explanations_by_mock_id.get(qid),
+            snaps_by_qid.get(qid) or {},
+        )
+
+    return lookup
+
+
+def _review_question_block(
+    r: dict,
+    snap: dict,
+    *,
+    error_type: str | None,
+    solution_strategies: list,
+    pyq_explanation: dict | None,
+) -> dict:
+    """The per-question review fields, in review order. One builder for
+    ``get_review`` and ``check_answer`` so the two cannot drift. Reads only
+    this question's own response row and frozen snapshot."""
+    return {
+        "question_snapshot": snap,
+        "selected_option_id": r.get("selected_option_id"),
+        # Learner's numeric answer for integer/numerical review; the correct
+        # value + tolerance are available to the UI from question_snapshot.numeric_answer.
+        "numeric_answer": r.get("numeric_answer"),
+        "is_correct": r.get("is_correct"),
+        "error_type": error_type,
+        "explanation": snap.get("explanation"),
+        "common_trap": snap.get("common_trap"),
+        # Sibling of question_snapshot (never merged into it — it's a live read).
+        "solution_strategies": solution_strategies,
+        # Same contract: a live, verified-only sibling. None when the question
+        # is authored, has no PYQ lineage, or has no verified explanation —
+        # in which case nothing about this row changes from before.
+        "pyq_explanation": pyq_explanation,
+        "time_spent_sec": int(r.get("time_spent_sec") or 0),
+    }
+
+
 def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
     attempt = _fetch_attempt(supabase, user_id, attempt_id)
     if attempt.get("status") != "submitted":
@@ -1885,18 +1962,9 @@ def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
     # already taken. Keyed on pyq_questions.id, so bank ids are mapped through the
     # snapshot's frozen pyq_question_id; authored questions carry none and are
     # simply absent. Fail-soft inside explanations_for_pyq_questions.
-    pyq_id_by_qid = {
-        qid: (by_qid[qid].get("question_snapshot") or {}).get("pyq_question_id")
-        for qid in ordered_ids
-    }
-    explanations_by_pyq_id = explanations_for_pyq_questions(
-        supabase, [pid for pid in pyq_id_by_qid.values() if pid]
-    )
-    # REG-CORPUS-02: authored rows (no PYQ lineage) carry their structured
-    # explanation keyed by the bank id itself — same table, same verified-only
-    # gate, same DTO. A PYQ row never takes this path.
-    explanations_by_mock_id = explanations_for_mock_questions(
-        supabase, [qid for qid, pid in pyq_id_by_qid.items() if not pid]
+    pyq_explanation_for = _review_explanation_lookup(
+        supabase,
+        {qid: by_qid[qid].get("question_snapshot") or {} for qid in ordered_ids},
     )
 
     # Set-aware strategies are keyed by canonical pyq_stimuli.id retained in each
@@ -1939,26 +2007,12 @@ def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
         questions.append({
             "question_id": qid,
             "attempt_order": i + 1,
-            "question_snapshot": snap,
-            "selected_option_id": r.get("selected_option_id"),
-            # Learner's numeric answer for integer/numerical review; the correct
-            # value + tolerance are available to the UI from question_snapshot.numeric_answer.
-            "numeric_answer": r.get("numeric_answer"),
-            "is_correct": r.get("is_correct"),
-            "error_type": cls.get(qid),
-            "explanation": snap.get("explanation"),
-            "common_trap": snap.get("common_trap"),
-            # Sibling of question_snapshot (never merged into it — it's a live read).
-            "solution_strategies": strategies.get(qid, []),
-            # Same contract: a live, verified-only sibling. None when the question
-            # is authored, has no PYQ lineage, or has no verified explanation —
-            # in which case nothing about this row changes from before.
-            "pyq_explanation": _explanation_for_snapshot(
-                explanations_by_pyq_id.get(pyq_id_by_qid.get(qid))
-                or explanations_by_mock_id.get(qid),
-                snap,
+            **_review_question_block(
+                r, snap,
+                error_type=cls.get(qid),
+                solution_strategies=strategies.get(qid, []),
+                pyq_explanation=pyq_explanation_for(qid),
             ),
-            "time_spent_sec": int(r.get("time_spent_sec") or 0),
         })
     strategy_groups = [
         {
@@ -1976,6 +2030,149 @@ def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
         "questions": questions,
         "stimulus_solution_strategies": strategy_groups,
     }
+
+# ── IPL-2: practice check ─────────────────────────────────────────────────────
+
+# Presentation modes in which a learner may check one answer before submit
+# (IPL-a). Never ``timed``; never a non-interactive attempt or a mock.
+_CHECKABLE_PRESENTATION_MODES = frozenset({"learn", "practise"})
+_INTERACTIVE_PRACTICE_RUNTIME = "interactive_practice"
+_CHECK_ROW_COLUMNS = (
+    "id,question_id,selected_option_id,numeric_answer,is_correct,"
+    "time_spent_sec,question_snapshot,checked_at"
+)
+
+
+def _response_checked_at(supabase: Any, attempt_id: str, question_id: str) -> str | None:
+    """``checked_at`` of one response row (None when unset or unreadable)."""
+    res = _safe(
+        lambda: supabase.table("mock_attempt_responses")
+        .select("checked_at")
+        .eq("attempt_id", attempt_id)
+        .eq("question_id", question_id)
+        .limit(1)
+        .execute(),
+        default=None,
+    )
+    rows = getattr(res, "data", None) or []
+    return rows[0].get("checked_at") if rows else None
+
+
+def _read_check_row(supabase: Any, attempt_id: str, question_id: str) -> dict | None:
+    """The single response row ``(attempt_id, question_id)``. Never reads any
+    other question's row."""
+    try:
+        res = (
+            supabase.table("mock_attempt_responses")
+            .select(_CHECK_ROW_COLUMNS)
+            .eq("attempt_id", attempt_id)
+            .eq("question_id", question_id)
+            .limit(1)
+            .execute()
+        )
+    except Exception as exc:  # noqa: BLE001 — a read failure is not "no row"
+        raise RuntimeError(f"mock_engine.check_answer.read_row failed: {exc}") from exc
+    rows = getattr(res, "data", None) or []
+    return rows[0] if rows else None
+
+
+def _has_answer(row: dict) -> bool:
+    return row.get("selected_option_id") is not None or row.get("numeric_answer") is not None
+
+
+def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str) -> dict:
+    """Check one answer of an interactive practice attempt (IPL-b).
+
+    Locks the answer (``checked_at``, conditional on it being unset) and
+    returns this question's verdict and review fields only. Writes no score:
+    submit re-grades every row from the frozen snapshot. A repeat check
+    returns the same payload and leaves ``checked_at`` unchanged.
+
+    Raises ``LookupError`` (404) for a missing/foreign attempt or a question
+    not in it; ``CheckNotAllowedError`` for every other refusal.
+    """
+    attempt = _fetch_attempt(supabase, user_id, attempt_id)
+    if attempt.get("status") != "in_progress" or _time_remaining_sec(attempt) <= 0:
+        raise CheckNotAllowedError("not_in_progress", 409)
+    snapshot = attempt.get("template_snapshot") or {}
+    if (
+        snapshot.get("runtime_mode") != _INTERACTIVE_PRACTICE_RUNTIME
+        or snapshot.get("presentation_mode") not in _CHECKABLE_PRESENTATION_MODES
+    ):
+        raise CheckNotAllowedError("check_not_available", 403)
+
+    row = _read_check_row(supabase, attempt_id, question_id)
+    if row is None:
+        raise LookupError("question not found in attempt")
+    if not _has_answer(row):
+        # A check must never reveal the key for free.
+        raise CheckNotAllowedError("no_answer", 422)
+
+    if not row.get("checked_at"):
+        try:
+            res = (
+                supabase.table("mock_attempt_responses")
+                .update({"checked_at": _now_iso()})
+                .eq("attempt_id", attempt_id)
+                .eq("question_id", question_id)
+                .is_("checked_at", None)
+                .execute()
+            )
+        except Exception as exc:
+            raise AnswerPersistenceError(
+                f"check lock rejected for attempt={attempt_id} question={question_id}: {exc}"
+            ) from exc
+        # Grade what is now locked: a save landing between the read above and
+        # this update changed the answer, so re-read the row whichever way the
+        # conditional update went (a concurrent check may have won it).
+        row = _read_check_row(supabase, attempt_id, question_id) or row
+        if not row.get("checked_at"):
+            raise AnswerPersistenceError(
+                f"check lock not recorded: attempt={attempt_id} question={question_id} "
+                f"(updated={len(getattr(res, 'data', None) or [])})"
+            )
+
+    snap = row.get("question_snapshot") or {}
+    _bucket, is_correct = _grade_response(snap, row)
+    block = _review_question_block(
+        row, snap,
+        error_type=None,
+        solution_strategies=strategies_for_questions(supabase, [question_id]).get(question_id, []),
+        pyq_explanation=_review_explanation_lookup(supabase, {question_id: snap})(question_id),
+    )
+    # Not classified until submit; the verdict comes from the frozen snapshot.
+    block.pop("error_type")
+    block["is_correct"] = is_correct
+
+    # Set-aware strategies for this question's OWN stimuli only, scoped to its
+    # own topic — never another question's.
+    stimulus_ids = [
+        s["pyq_stimulus_id"]
+        for s in (snap.get("stimuli") or [])
+        if isinstance(s, dict) and s.get("pyq_stimulus_id")
+    ]
+    scope = {"topic_id": snap.get("topic_id"), "microtopic_id": snap.get("microtopic_id")}
+    by_stimulus = (
+        strategies_for_stimuli(supabase, {sid: [scope] for sid in dict.fromkeys(stimulus_ids)})
+        if stimulus_ids else {}
+    )
+    sequence = snap.get("sequence") if isinstance(snap.get("sequence"), dict) else None
+    return {
+        "attempt_id": attempt_id,
+        "question_id": question_id,
+        "checked": True,
+        "checked_at": row.get("checked_at"),
+        "correct_option_id": snap.get("correct_option_id"),
+        "numeric_answer_spec": snap.get("numeric_answer"),
+        "correct_order": sequence.get("correct_order") if sequence else None,
+        **block,
+        "stimulus_solution_strategies": [
+            {"pyq_stimulus_id": sid, "strategies": by_stimulus.get(sid, [])}
+            for sid in dict.fromkeys(stimulus_ids)
+            if by_stimulus.get(sid)
+        ],
+    }
+
 
 def _emit_mock_tests_row(
     supabase: Any,
@@ -2087,6 +2284,27 @@ def _retry_emit_mock_tests_row(supabase: Any, attempt_id: str) -> None:
 
 class ConflictError(Exception):
     pass
+
+
+class CheckNotAllowedError(Exception):
+    """IPL-2: a refused practice check. ``code`` and ``status`` map 1:1 to the
+    route's HTTP response."""
+
+    def __init__(self, code: str, status: int):
+        super().__init__(code)
+        self.code = code
+        self.status = status
+
+
+class AnswerLockedError(Exception):
+    """IPL-b: the answer was checked in interactive practice and is final.
+
+    Mapped to 409 ``{"code": "answer_locked"}`` by the answer route. Not a
+    ``ValueError``, so it can never fall into the route's 422 branch."""
+
+    def __init__(self, question_id: str):
+        super().__init__(f"answer is locked after check: question={question_id}")
+        self.question_id = question_id
 
 
 class AnswerPersistenceError(RuntimeError):

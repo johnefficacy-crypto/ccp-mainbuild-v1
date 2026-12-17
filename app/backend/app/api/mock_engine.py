@@ -3,7 +3,12 @@
 Routes (all under /api/study/mocks):
   POST /attempts/start          -> start or 409 active conflict
   GET  /attempts/:id            -> current attempt state
-  POST /attempts/:id/answer     -> idempotent upsert, reject if expired
+  POST /attempts/:id/answer     -> idempotent upsert, reject if expired;
+                                   409 answer_locked once checked (IPL-2)
+  POST /attempts/:id/questions/:qid/check
+                                -> interactive practice only (IPL-2): lock the
+                                   answer, return this question's verdict and
+                                   review fields
   POST /attempts/:id/submit     -> score + finalise, idempotent
   GET  /attempts/:id/result     -> score summary + per-question breakdown
   POST /attempts/:id/blocks/advance -> close the open timing block early and
@@ -30,7 +35,10 @@ from app.study_os.mastery_writer import (
     MasteryWriter,
 )
 from app.study_os.mock_engine import (
+    AnswerLockedError,
     AnswerPersistenceError,
+    CheckNotAllowedError,
+    check_answer,
     AttemptFinalizationError,
     BlockClosedError,
     advance_block,
@@ -216,10 +224,38 @@ async def answer(
             status_code=409,
             detail={"code": "block_closed", "current_block_index": exc.current_block_index},
         )
+    except AnswerLockedError:
+        # IPL-b: the answer was checked in interactive practice and is final.
+        raise HTTPException(status_code=409, detail={"code": "answer_locked"})
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
     except AnswerPersistenceError as exc:
         logger.error("answer persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/check")
+async def check(
+    attempt_id: str,
+    question_id: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-2: check one answer of an interactive practice attempt (learn /
+    practise). Locks the answer and returns this question's verdict and review
+    fields only. 404 not the owner / no such question; 409 not_in_progress;
+    403 check_not_available; 422 no_answer."""
+    try:
+        return check_answer(get_supabase_admin(), user["id"], attempt_id, question_id)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except CheckNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("check persistence failed attempt=%s", attempt_id, exc_info=exc)
         raise HTTPException(
             status_code=503,
             detail={"error": "persistence_failed", "detail": str(exc)},

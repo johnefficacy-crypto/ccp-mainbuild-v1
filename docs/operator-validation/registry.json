@@ -797,6 +797,38 @@
           ],
           "blockers": [],
           "depends_on": []
+        },
+        {
+          "id": "sec-fix-1d",
+          "title": "SEC-FIX-1d mock attempt client write lockdown (migration 344)",
+          "status": "operator_pending",
+          "summary": "SEC-FIX-1d (migration 344) replaces migration 135's FOR ALL owner policies mock_attempts_user_own and mock_attempt_responses_user_own with the owner SELECT policies production already carries (LPC-1 census, 2026-12-01). Fresh, CI and local databases could let a client rewrite its own attempts and responses through PostgREST; production could not. Prerequisite for IPL-2's server-owned checked_at/assisted columns. All writers use the service role; grants are untouched. Code landed; not yet applied on production.",
+          "updated_at": "2026-12-16",
+          "review_by": "2026-12-30T18:00:00Z",
+          "next_action": "Apply migration 344 with db push --remote, run validate_sec_fix_1d.sql (A1-A4) and the three HTTP smoke checks per docs/runbooks/sec-fix-1d.md, and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/344_sec_fix_1d_mock_attempt_owner_lockdown.sql",
+            "app/supabase/validation/validate_sec_fix_1d.sql"
+          ],
+          "runbook": "docs/runbooks/sec-fix-1d.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "sec-fix-1d-mock-attempt-owner-write",
+              "summary": "mock_attempts_user_own and mock_attempt_responses_user_own (135, FOR ALL, role PUBLIC, no WITH CHECK) let a client with the anon key and a user JWT update, insert or delete its own attempt and response rows directly through PostgREST on any database built from the migrations."
+            },
+            {
+              "id": "sec-fix-1d-mock-attempt-policy-drift",
+              "summary": "Production carries mock_attempts_owner_select and mock_attempt_responses_owner_select (SELECT, authenticated), which no migration creates; the repo's 135 FOR ALL policies are absent there."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 344 is operator-only."
+          ],
+          "depends_on": [
+            "sec-fix-1c"
+          ]
         }
       ]
     },
