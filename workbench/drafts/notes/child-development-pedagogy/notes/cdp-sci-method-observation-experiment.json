@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-method-observation-experiment",
+  "title": "Method of science: observation, experiment and discovery",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "1b6bd8e7-868b-4e97-a5e3-f5a4de90a227",
+    "microtopic_name": "Observation/Experiment/Discovery (Method of Science)"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "J. Bruner, The Act of Discovery (1961)"
+  ],
+  "one_line": "The method of science moves from observation and questions to hypotheses, controlled experiments, analysis and conclusions that are shared and tested again; school science should let children practise these steps, not memorise them.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "steps",
+      "prompt": "List the steps of the scientific method.",
+      "answer": "Observation, question, hypothesis, experiment, analysis of data, conclusion, communication.",
+      "section_key": "steps"
+    },
+    {
+      "key": "hyp",
+      "prompt": "What makes a good hypothesis?",
+      "answer": "It is testable, specific and based on observation or prior knowledge.",
+      "section_key": "steps"
+    },
+    {
+      "key": "variables",
+      "prompt": "What are independent and dependent variables?",
+      "answer": "The factor deliberately changed, and the factor measured to see the effect.",
+      "section_key": "experiment"
+    },
+    {
+      "key": "control",
+      "prompt": "What is a control in an experiment?",
+      "answer": "A setup kept without the changed factor, for comparison.",
+      "section_key": "experiment"
+    },
+    {
+      "key": "discovery",
+      "prompt": "What is discovery learning?",
+      "answer": "Learners find concepts or principles themselves through guided exploration (Bruner).",
+      "section_key": "discovery"
+    },
+    {
+      "key": "serendipity",
+      "prompt": "What is serendipity in science?",
+      "answer": "An accidental discovery noticed by a prepared mind, as with Fleming's penicillin (1928).",
+      "section_key": "discovery"
+    },
+    {
+      "key": "induct",
+      "prompt": "Which reasoning moves from observations to a general rule?",
+      "answer": "Inductive reasoning; testing predictions from a rule is deductive.",
+      "section_key": "steps"
+    }
+  ],
+  "sections": [
+    {
+      "key": "steps",
+      "title": "Steps of the method",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Example: rusting"
+          ],
+          "rows": [
+            [
+              "Observation",
+              "Iron gate rusts in the rainy season"
+            ],
+            [
+              "Question",
+              "What makes iron rust?"
+            ],
+            [
+              "Hypothesis",
+              "Iron rusts only when both air and water are present"
+            ],
+            [
+              "Experiment",
+              "Nails in dry air, in boiled water with oil layer, and in air plus water"
+            ],
+            [
+              "Analysis",
+              "Only the nail with air and water rusts"
+            ],
+            [
+              "Conclusion",
+              "Both air and moisture are needed"
+            ],
+            [
+              "Communication",
+              "Report and discuss; others repeat"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Real science is less tidy than this list; scientists move back and forth between steps. School science should present the method as **a set of practices** rather than a fixed recipe."
+        }
+      ]
+    },
+    {
+      "key": "experiment",
+      "title": "Designing experiments",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Independent variable",
+              "definition": "The factor deliberately changed."
+            },
+            {
+              "term": "Dependent variable",
+              "definition": "The factor measured to see the effect."
+            },
+            {
+              "term": "Controlled variables",
+              "definition": "Factors kept the same so the test is fair."
+            },
+            {
+              "term": "Control setup",
+              "definition": "The arrangement without the change, for comparison."
+            },
+            {
+              "term": "Replication",
+              "definition": "Repeating an experiment to check reliability."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Observation",
+            "definition": "Gathering information through the senses or instruments without changing conditions."
+          },
+          "b": {
+            "term": "Experiment",
+            "definition": "Deliberately changing one factor under controlled conditions to test a hypothesis."
+          },
+          "difference": "Observation watches; experiment intervenes.",
+          "test": "Did anyone change a condition on purpose? Then it is an experiment.",
+          "common_error": "Calling watching a plant grow an experiment without any controlled change."
+        }
+      ]
+    },
+    {
+      "key": "discovery",
+      "title": "Discovery",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Discovery learning** (Bruner) asks learners to find principles themselves through structured exploration. In history, discoveries often came from careful observation and prepared minds: **Alexander Fleming** noticed mould killing bacteria in **1928**, leading to penicillin. Children can rediscover simple principles, such as that a pendulum's time depends on length, not weight."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Class 7 investigates whether the mass of a pendulum bob changes its time period. How should they design it?",
+          "steps": [
+            "Independent variable: mass of bob.",
+            "Dependent variable: time for 10 swings.",
+            "Controlled: length of string, angle of release.",
+            "Repeat three times and average.",
+            "Conclusion from data: mass does not change the period; length does (tested separately)."
+          ],
+          "answer": "A fair test changing only mass, with repeated measurements."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Begin with children's observations and questions, not the textbook's conclusion."
+            },
+            {
+              "text": "Ask for predictions with reasons before any experiment."
+            },
+            {
+              "text": "Let children plan and run fair tests in groups."
+            },
+            {
+              "text": "Record data in tables; look for patterns."
+            },
+            {
+              "text": "Discuss unexpected results; repeat if needed."
+            },
+            {
+              "text": "Share findings and compare between groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Must every science lesson follow all steps?",
+              "a": "No. Lessons may focus on one practice, such as observing carefully or designing a fair test."
+            },
+            {
+              "q": "Is an experiment that disproves a hypothesis a failure?",
+              "a": "No. A disproved hypothesis is useful knowledge and is how science advances."
+            },
+            {
+              "q": "Why repeat experiments?",
+              "a": "To check that results are reliable and not due to chance or error."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "attitude",
+      "title": "Attitudes the method builds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Practising the method builds more than skills. Children learn to **wait for evidence** before concluding, to **report results honestly** even when they disagree with their prediction, to **repeat tests** before trusting them, and to **listen to other groups' findings**. These are the habits of scientific temper that Article 51A(h) and NCF 2005 seek."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the difference between a hypothesis and a prediction?",
+              "a": "A hypothesis is a tentative explanation; a prediction states what should happen in a specific test if the hypothesis is right."
+            },
+            {
+              "q": "Can observation alone be scientific?",
+              "a": "Yes. Systematic, recorded observation, as in astronomy or bird watching, is a core scientific method."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Order steps of scientific method; first is observation."
+            },
+            {
+              "angle": "Identify variables from a description."
+            },
+            {
+              "angle": "Observation vs experiment: experiment changes a condition."
+            },
+            {
+              "angle": "Discovery learning: Bruner."
+            },
+            {
+              "angle": "Best practice: children plan fair tests; trap 'read the procedure and the result'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
