@@ -307,6 +307,33 @@ test("without Check (no presentation mode), answers save; checking the set submi
   expect(screen.getByTestId("ed-score")).toHaveTextContent("0");
 });
 
+test("answer saves send increasing cumulative active seconds, not 0 (IPL-9)", async () => {
+  let clock = Date.parse("2026-12-17T10:00:00Z");
+  const nowSpy = jest.spyOn(Date, "now").mockImplementation(() => clock);
+  try {
+    scope([topicRow(SYN, 1, 20)]);
+    routes.post["/api/study/subjects/"] = { kind: "pyq_practice", route: "/x", attempt_id: "att-1" };
+    routes.get["/api/study/mocks/attempts/att-1"] = MCQ_ATTEMPT;
+    render(<EnglishDrills />);
+    fireEvent.click(await screen.findByTestId("ed-module-voc"));
+    fireEvent.click(screen.getByText("Start set →"));
+    expect(await screen.findByTestId("ed-answering")).toBeInTheDocument();
+
+    const saves = () =>
+      api.post.mock.calls
+        .filter(([url]) => url === "/api/study/mocks/attempts/att-1/answer")
+        .map(([, body]) => body.time_spent_sec);
+    clock += 7000;
+    fireEvent.click(screen.getByTestId("ed-opt-1"));
+    await waitFor(() => expect(saves()).toEqual([7]));
+    clock += 5000;
+    fireEvent.click(screen.getByTestId("ed-opt-0"));
+    await waitFor(() => expect(saves()).toEqual([7, 12]));
+  } finally {
+    nowSpy.mockRestore();
+  }
+});
+
 // ── parajumbles: N segments from the data ───────────────────────────────────
 
 test("a reviewed parajumble renders all N segments and submits the option naming the order", async () => {

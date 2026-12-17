@@ -348,6 +348,20 @@ Planner mapping (after shadow validation): `concept_gap → concept learning`, `
 guided topic practice`, `speed_gap → heuristic drill`, `calculation_gap → calculation gym`,
 `stable → normal revision`.
 
+**IPL-9 (Reasoning speed signal, practice time, practice exposure).** Under the locked IPL-i
+decision, `study_os/quant_signals.py` takes a `family` (`quant` | `reasoning`). Reasoning has its
+own shadow policy (`REASONING_SIGNAL_POLICY`, version `rsp_v1`, no `calculation_gap` band) and
+writes to the same `quant_performance_signals` table, kept apart by `policy_version` in the unique
+key, so no migration is needed. Quant output is byte-identical (`qsp_v1`, same fingerprint). It
+stays shadow and is never mastery; the per-response `error_type` CHECK is untouched, and nothing
+calls `derive_signals` / `persist_signals` yet. Practice attempts now carry real active time: the
+mock shell's TIME-1 measurement is the shared hook `useActiveQuestionTime`, used by
+`PracticeShell`, so drill saves send cumulative visible seconds instead of `0`. Under IPL-l, the
+EXPO-1 cooldown (same 7/30-day windows and oldest-first refill as mocks) applies only to
+recommended practice sets: today that is the planner-task launch
+(`POST /api/study/tasks/{id}/launch-pyq-practice`, `start_pyq_practice(exposure_cooldown=True)`).
+Learner-picked topic, rollup, interactive, paper and section launches never read the seen-set.
+
 ---
 
 ## 4. Reasoning (text runtime)

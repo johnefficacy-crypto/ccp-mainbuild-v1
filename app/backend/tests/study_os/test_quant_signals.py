@@ -1,6 +1,8 @@
 """GQR-Q8 — quant performance signal derivation (shadow) + exclusions + labels."""
 from __future__ import annotations
 
+import pytest
+
 from app.study_os import quant_signals as qs
 from tests.persona_questions._stub import SBStub
 
@@ -135,3 +137,87 @@ def test_persist_upserts_and_touches_no_mastery():
     assert len(sb.db["quant_performance_signals"]) == 1
     # the sibling signal must never write mastery
     assert sb.db["user_topic_mastery"] == []
+
+
+# ── IPL-9: families (IPL-i) — quant byte-identical, Reasoning shadow ─────────
+
+# Golden output computed with the pre-IPL-9 module (origin/main 0f760b05):
+# the family parameter must not move a single quant byte.
+_GOLDEN_ROWS = (
+    [{"topic_id": "t1", "microtopic_id": None, "is_correct": i != 0, "attempted": True,
+      "expected_time_sec": 10, "actual_time_sec": 10 + i * 2} for i in range(7)]
+    + [{"topic_id": "t2", "microtopic_id": "m2", "is_correct": True, "attempted": True,
+        "expected_time_sec": 20, "actual_time_sec": 45} for _ in range(6)]
+)
+_GOLDEN_QUANT = [
+    {"topic_id": "t1", "microtopic_id": None, "signal_type": "speed_gap", "sample_count": 7,
+     "accuracy_pct": 85.71, "median_time_ratio": 1.6, "p75_time_ratio": 2.0, "confidence": 0.35,
+     "policy_version": "qsp_v1",
+     "input_fingerprint": "d18528876e36924e04798bfed3d2b4f73e8bf6384eaefece9f984838e705a729"},
+    {"topic_id": "t2", "microtopic_id": "m2", "signal_type": "calculation_gap", "sample_count": 6,
+     "accuracy_pct": 100.0, "median_time_ratio": 2.25, "p75_time_ratio": 2.25, "confidence": 0.3,
+     "policy_version": "qsp_v1",
+     "input_fingerprint": "a00bea256cf524e5808a498705ab9e4636fdccc64587ba6e7e37a281864e0a33"},
+]
+
+
+def test_quant_output_byte_identical_default_and_explicit_family():
+    kw = {"attempt_trusted": True, "attempt_complete": True}
+    assert qs.derive_signals(_GOLDEN_ROWS, **kw) == _GOLDEN_QUANT
+    assert qs.derive_signals(_GOLDEN_ROWS, family="quant", **kw) == _GOLDEN_QUANT
+    assert qs.QUANT_SIGNAL_POLICY["version"] == "qsp_v1"
+
+
+def test_reasoning_has_its_own_version_and_fingerprint():
+    out = qs.derive_signals(_GOLDEN_ROWS, family="reasoning", attempt_trusted=True, attempt_complete=True)
+    assert {s["policy_version"] for s in out} == {"rsp_v1"}
+    assert qs.REASONING_SIGNAL_POLICY["version"] != qs.QUANT_SIGNAL_POLICY["version"]
+    q_fps = {s["input_fingerprint"] for s in _GOLDEN_QUANT}
+    assert not q_fps & {s["input_fingerprint"] for s in out}
+
+
+def test_reasoning_labels_slow_accurate_as_speed_gap_never_calculation_gap():
+    # ratio 2.25 is calculation_gap for quant; Reasoning has no arithmetic band.
+    rows = [_row(correct=True, exp=20, act=45) for _ in range(6)]
+    sig = qs.derive_signals(rows, family="reasoning", attempt_trusted=True, attempt_complete=True)[0]
+    assert sig["signal_type"] == "speed_gap"
+    # Reasoning's own speed threshold (1.25) labels a ratio quant calls stable-adjacent.
+    rows = [_row(correct=True, exp=100, act=127) for _ in range(6)]
+    r = qs.derive_signals(rows, family="reasoning", attempt_trusted=True, attempt_complete=True)[0]
+    q = qs.derive_signals(rows, family="quant", attempt_trusted=True, attempt_complete=True)[0]
+    assert (r["signal_type"], q["signal_type"]) == ("speed_gap", "stable")
+
+
+def test_reasoning_concept_and_application_gaps_and_gates():
+    kw = {"family": "reasoning", "attempt_trusted": True, "attempt_complete": True}
+    assert qs.derive_signals([_row(correct=(i == 0)) for i in range(6)], **kw)[0]["signal_type"] == "concept_gap"
+    assert qs.derive_signals([_row(correct=(i < 3)) for i in range(5)], **kw)[0]["signal_type"] == "application_gap"
+    assert qs.derive_signals([_row() for _ in range(3)], **kw)[0]["signal_type"] == "insufficient_evidence"
+    assert qs.derive_signals([_row()] * 6, family="reasoning", attempt_trusted=True) == []
+
+
+def test_unknown_family_refused():
+    with pytest.raises(ValueError):
+        qs.derive_signals([_row()], family="english", attempt_trusted=True, attempt_complete=True)
+    with pytest.raises(ValueError):
+        qs.persist_signals(SBStub({"quant_performance_signals": []}), user_id="u1", signals=[], family="gk")
+
+
+def test_persist_reasoning_writes_shadow_rows_only():
+    sb = SBStub({"quant_performance_signals": [], "user_topic_mastery": []})
+    rows = [_row(correct=True, exp=20, act=45) for _ in range(6)]
+    signals = qs.derive_signals(rows, family="reasoning", attempt_trusted=True, attempt_complete=True)
+    n = qs.persist_signals(sb, user_id="u1", signals=signals, exam_id="e1", family="reasoning")
+    assert n == 1
+    stored = sb.db["quant_performance_signals"]
+    assert [(r["policy_version"], r["signal_type"]) for r in stored] == [("rsp_v1", "speed_gap")]
+    assert sb.db["user_topic_mastery"] == []
+    assert set(sb.db) == {"quant_performance_signals", "user_topic_mastery"}
+
+
+def test_persist_refuses_cross_family_signals():
+    sb = SBStub({"quant_performance_signals": []})
+    quant = qs.derive_signals([_row()] * 6, attempt_trusted=True, attempt_complete=True)
+    with pytest.raises(ValueError):
+        qs.persist_signals(sb, user_id="u1", signals=quant, family="reasoning")
+    assert sb.db["quant_performance_signals"] == []

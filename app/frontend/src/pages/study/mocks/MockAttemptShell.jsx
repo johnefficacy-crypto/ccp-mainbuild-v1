@@ -13,6 +13,7 @@ import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLab
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { formatOptionLabel } from "./optionLabels";
 import { createActiveTimeTracker } from "./activeTimeTracker";
+import useActiveQuestionTime from "./useActiveQuestionTime";
 import { blockNoun, blockOfQuestion } from "./timingBlocks";
 
 const DEBOUNCE_MS = 600;
@@ -179,29 +180,19 @@ export default function MockAttemptShell() {
 
   // Point the active-time clock at the current question (pausing the previous
   // one) and run it while the tab is visible and the attempt is not submitting.
-  useEffect(() => {
-    const tracker = timeTrackerRef.current;
-    const cq = attempt?.questions?.[currentIdx];
-    const qid = cq?.question_id || null;
-    tracker.focus(qid);
-    const visible = typeof document === "undefined" || document.visibilityState !== "hidden";
-    // A question in a closed block is read-only: no active time accrues there.
-    const readOnly = Boolean(attempt?.blocks_locked) && blockOfQuestion(attempt.blocks, cq) !== currentBlock;
-    if (qid && visible && !submitting && !transitioning && !readOnly) tracker.resume();
-    else tracker.pause();
-  }, [attempt, currentIdx, submitting, transitioning, currentBlock]);
-
-  // Tab hidden → pause the clock; visible again → resume on the same question.
-  useEffect(() => {
-    if (typeof document === "undefined") return undefined;
-    const onVisibility = () => {
-      const tracker = timeTrackerRef.current;
-      if (document.visibilityState === "hidden") tracker.pause();
-      else if (!submittingRef.current) tracker.resume();
-    };
-    document.addEventListener("visibilitychange", onVisibility);
-    return () => document.removeEventListener("visibilitychange", onVisibility);
-  }, []);
+  // Tab hidden → pause; visible again → resume on the same question unless
+  // submitting. Shared with the practice shell (IPL-9, useActiveQuestionTime).
+  const timedQuestion = attempt?.questions?.[currentIdx];
+  // A question in a closed block is read-only: no active time accrues there.
+  const timedReadOnly =
+    Boolean(attempt?.blocks_locked) && blockOfQuestion(attempt.blocks, timedQuestion) !== currentBlock;
+  useActiveQuestionTime({
+    tracker: timeTrackerRef.current,
+    questionId: timedQuestion?.question_id || null,
+    active: !submitting && !transitioning && !timedReadOnly,
+    syncDeps: [attempt, currentIdx, submitting, transitioning, currentBlock],
+    resumeOnVisible: () => !submittingRef.current,
+  });
 
   // Keep ref in sync so eventBus heartbeat can read without a closure over stale state.
   useEffect(() => { timeRemainingRef.current = timeRemaining; }, [timeRemaining]);

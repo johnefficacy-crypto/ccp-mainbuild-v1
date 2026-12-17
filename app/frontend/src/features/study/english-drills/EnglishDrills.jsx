@@ -449,15 +449,30 @@ function DrillSet({ topic, module, sound, onChecked }) {
     });
   };
 
-  const choose = (qid, optionId) => {
+  // `seconds`: the question's cumulative active seconds from PracticeShell
+  // (TIME-1 parity, IPL-9). The server keeps the max, so it never decreases.
+  const choose = (qid, optionId, seconds) => {
     if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
     setAnswers((a) => ({ ...a, [qid]: optionId }));
-    sync.queueSave(qid, { question_id: qid, selected_option_id: optionId, is_marked_for_review: false, time_spent_sec: 0 });
+    sync.queueSave(qid, {
+      question_id: qid,
+      selected_option_id: optionId,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
   };
 
   // Before a Check: the server grades what it holds, so this question's save
-  // must have landed.
-  const beforeCheck = async (qid) => {
+  // must have landed. The save carries the latest active seconds.
+  const beforeCheck = async (qid, seconds) => {
+    if (answers[qid] != null && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        selected_option_id: answers[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    }
     const { failedIds } = await sync.flushAll();
     return !failedIds.includes(qid);
   };
@@ -571,12 +586,12 @@ function DrillSet({ topic, module, sound, onChecked }) {
             {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
           </span>
         }
-        renderQuestion={(q, { locked, verdict }) => (
+        renderQuestion={(q, { locked, verdict, secondsSpent }) => (
           <>
             <QuestionBody
               q={q}
               selected={answers[q.question_id]}
-              onChoose={(opt) => choose(q.question_id, opt)}
+              onChoose={(opt) => choose(q.question_id, opt, secondsSpent())}
               sequenceModule={!!module.sequence}
               locked={locked}
               verdict={verdict}
