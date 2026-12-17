@@ -8,7 +8,8 @@ shapes. Nothing here publishes: bank rows are born ``draft``, explanation rows
 Shapes
 ------
 ``metadata``        ``{"rubric_level": "L1".."L4", "stimulus_group": str,
-                    "exam_tier"?: "foundation"|"officer"}`` —
+                    "exam_tier"?: "foundation"|"officer",
+                    "interaction"?: {"kind": ...}, "stretch"?: bool}`` —
                     stored on ``mock_question_bank.metadata`` (migration 309).
 ``stimuli``         ``[{"stimulus_type": "passage"|"table", "content_text": str,
                     "language"?: str}]`` — written to ``mock_question_stimuli``
@@ -30,6 +31,7 @@ import logging
 from typing import Any
 
 from app.exam_intelligence.authored_scope import EXAM_TIER_VALUES
+from app.study_os import interaction_meta
 
 logger = logging.getLogger("career_copilot.admin.authored_content")
 
@@ -39,9 +41,41 @@ EXAM_TIERS = EXAM_TIER_VALUES  # metadata.exam_tier (REG-CORPUS-04)
 _MAX_STIMULI = 5
 
 
-def normalise_metadata(rubric_level: Any = None, stimulus_group: Any = None, base: Any = None) -> dict:
-    """Validated ``mock_question_bank.metadata``. Raises ``ValueError``."""
+_UNSET: Any = object()
+
+
+def normalise_metadata(
+    rubric_level: Any = None,
+    stimulus_group: Any = None,
+    base: Any = None,
+    *,
+    interaction: Any = _UNSET,
+    stretch: Any = _UNSET,
+) -> dict:
+    """Validated ``mock_question_bank.metadata``. Raises ``ValueError``.
+
+    IPL-4: ``interaction`` and ``stretch`` are validated whichever way they
+    arrive (in ``base`` or as arguments). ``interaction=None`` / ``stretch=None``
+    removes the key. A row without either is returned exactly as before."""
     meta: dict[str, Any] = dict(base) if isinstance(base, dict) else {}
+    if interaction is not _UNSET:
+        if interaction is None:
+            meta.pop(interaction_meta.METADATA_KEY, None)
+        else:
+            meta[interaction_meta.METADATA_KEY] = interaction
+    if stretch is not _UNSET:
+        if stretch is None:
+            meta.pop(interaction_meta.STRETCH_KEY, None)
+        else:
+            meta[interaction_meta.STRETCH_KEY] = stretch
+    if interaction_meta.METADATA_KEY in meta:
+        err = interaction_meta.shape_error(meta[interaction_meta.METADATA_KEY])
+        if err:
+            raise ValueError(err)
+    if interaction_meta.STRETCH_KEY in meta:
+        err = interaction_meta.stretch_error(meta[interaction_meta.STRETCH_KEY])
+        if err:
+            raise ValueError(err)
     if rubric_level not in (None, ""):
         level = str(rubric_level).strip().upper()
         if level not in RUBRIC_LEVELS:
@@ -55,6 +89,32 @@ def normalise_metadata(rubric_level: Any = None, stimulus_group: Any = None, bas
     if "exam_tier" in meta and meta["exam_tier"] not in EXAM_TIERS:
         raise ValueError(f"exam_tier must be one of {'|'.join(EXAM_TIERS)}; got {meta['exam_tier']!r}")
     return meta
+
+
+def check_interaction(meta: dict, *, options: list[dict], correct_index: int | None, stimuli: list[dict]) -> None:
+    """Cross-check ``meta.interaction`` against the row being written (IPL-4).
+
+    ``options`` are the author's options in index order and ``stimuli`` the
+    row's normalised stimuli. Records reference them by 0-based index here,
+    since no ids exist yet. Raises ``ValueError`` on disagreement, so an
+    author learns at import what the freeze would otherwise silently drop."""
+    record = (meta or {}).get(interaction_meta.METADATA_KEY)
+    if record is None:
+        return
+    question = {
+        "options": [
+            {"id": f"option:{i}", "option_index": i, "option_text": o.get("option_text")}
+            for i, o in enumerate(options or [])
+        ],
+        "correct_option_id": f"option:{correct_index}" if correct_index is not None else None,
+        "stimuli": [
+            {"content_text": s.get("content_text"), "display_order": i}
+            for i, s in enumerate(stimuli or [])
+        ],
+    }
+    err = interaction_meta.cross_check_error(record, question)
+    if err:
+        raise ValueError(err)
 
 
 def stimulus_fingerprint_suffix(stimuli: Any) -> str:

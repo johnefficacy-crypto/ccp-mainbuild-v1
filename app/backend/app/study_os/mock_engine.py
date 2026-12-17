@@ -16,6 +16,7 @@ from decimal import Decimal
 from typing import Any
 
 from app.study_os.mock_trend_mode import attempt_mode
+from app.study_os import interaction_meta
 from app.study_os.sequence_order import freeze_sequence, public_sequence
 from app.study_os.attempt_events import record_server_event
 from app.study_os.solution_strategies import strategies_for_questions, strategies_for_stimuli
@@ -274,6 +275,7 @@ def _question_snapshot(
     marks_per_wrong: float,
     section_index: int | None = None,
     section_name: str | None = None,
+    freeze_interaction: bool = False,
 ) -> dict:
     """Frozen copy of a question + its options, stored in mock_attempt_responses.
 
@@ -290,8 +292,13 @@ def _question_snapshot(
     exam_id, subject_id, source_kind) are frozen here so mastery write-back and
     diagnostic tooling can re-derive PYQ lineage from the frozen attempt record
     without reading the live bank.
+
+    ``freeze_interaction`` (IPL-4): practice launches pass True to freeze a
+    validated ``metadata.interaction`` record (:mod:`interaction_meta`) as
+    ``interaction``. Mocks never pass it, so their snapshots stay plain and
+    byte-identical; an invalid record leaves the key absent (plain MCQ).
     """
-    return {
+    snap = {
         "id": q["id"],
         "question_text": q["question_text"],
         "question_type": q["question_type"],
@@ -375,6 +382,19 @@ def _question_snapshot(
             correct_option_id=q.get("correct_option_id"),
         ) if q.get("pyq_sequence_record") else None,
     }
+    if freeze_interaction:
+        frozen = interaction_meta.freeze(_interaction_record(q), snap)
+        if frozen is not None:
+            snap["interaction"] = frozen
+    return snap
+
+
+def _interaction_record(q: dict) -> Any:
+    """The row's own ``metadata.interaction``; for a projected PYQ without one,
+    the source ``pyq_questions.metadata.interaction`` loaded alongside it."""
+    meta = q.get("metadata") if isinstance(q.get("metadata"), dict) else {}
+    record = meta.get(interaction_meta.METADATA_KEY)
+    return record if record is not None else q.get("pyq_interaction_record")
 
 
 def _criteria_difficulty_targets(mix: dict, total: int) -> dict[str, int]:
@@ -921,6 +941,11 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             # under one stimulus. Frozen by interactive practice; None otherwise.
             "stimulus_set_key": snap.get("stimulus_set_key"),
         })
+        # IPL-4 (IPL-d): the widget's pre-check view, never its key. Absent for
+        # a plain MCQ, so those questions read exactly as before.
+        public_interaction = interaction_meta.public(snap.get("interaction"))
+        if public_interaction is not None:
+            questions_out[-1]["interaction"] = public_interaction
 
     time_remaining = _practice_aware_time_remaining_sec(attempt, snapshot)
 
@@ -1911,8 +1936,16 @@ def _review_question_block(
 ) -> dict:
     """The per-question review fields, in review order. One builder for
     ``get_review`` and ``check_answer`` so the two cannot drift. Reads only
-    this question's own response row and frozen snapshot."""
-    return {
+    this question's own response row and frozen snapshot.
+
+    IPL-4: the frozen ``interaction`` block is private (e.g. every accepted
+    type-in spelling), so it never leaves inside ``question_snapshot``; its
+    keyed view is the sibling ``interaction_reveal``, present only when the
+    question froze one."""
+    frozen_interaction = snap.get("interaction")
+    if "interaction" in snap:
+        snap = {k: v for k, v in snap.items() if k != "interaction"}
+    block = {
         "question_snapshot": snap,
         "selected_option_id": r.get("selected_option_id"),
         # Learner's numeric answer for integer/numerical review; the correct
@@ -1930,6 +1963,10 @@ def _review_question_block(
         "pyq_explanation": pyq_explanation,
         "time_spent_sec": int(r.get("time_spent_sec") or 0),
     }
+    revealed = interaction_meta.reveal(frozen_interaction)
+    if revealed is not None:
+        block["interaction_reveal"] = revealed
+    return block
 
 
 def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:

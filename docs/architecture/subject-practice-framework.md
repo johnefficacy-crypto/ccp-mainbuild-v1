@@ -245,6 +245,20 @@ announcement, with no dependency. A sequence question whose frozen record does n
 still renders as a plain MCQ. English drills is the first tenant, with a Learn | Practise choice
 remembered per device. Stimulus media (images and charts) is not yet carried on the snapshot.
 
+**Interaction metadata (IPL-4).** An item may carry `metadata.interaction`, a
+`{"kind": ...}` record on `mock_question_bank` (or, for a projected PYQ without one,
+`pyq_questions.metadata.interaction`) (IPL-d). `study_os/interaction_meta.py` holds the kind
+registry: `token_select`, `text_entry`, `reasoned_elimination` and `evidence_pin`. Each kind
+has a validator that also cross-checks the record against the item's MCQ key and stimuli.
+The authored import and CRUD create refuse a record that fails, and CRUD update checks its
+shape. Topic, section and roll-up practice freeze a valid record into the snapshot as
+`interaction`; an invalid one leaves the item a plain MCQ. Paper replay and every mock freeze
+none. `get_attempt` serves only `public(...)`, which never holds a key. `check_answer` and
+`get_review` add `interaction_reveal`, and never send the private block inside
+`question_snapshot`. Grading still uses the MCQ key. `metadata.stretch` is a strict boolean
+that is never serialised (IPL-e). The topic cap never splits a PYQ or authored set: a set that
+would cross it is left out whole, and a first set larger than the cap is served whole.
+
 ---
 
 ## 3. Quant
