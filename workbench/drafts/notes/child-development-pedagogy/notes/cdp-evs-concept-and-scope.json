@@ -1,0 +1,248 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-concept-and-scope",
+  "title": "Concept and scope of environmental studies",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "bb710fe7-24bb-491b-b7f0-2543d9fc2f25",
+    "microtopic_name": "Concept and scope of EVS"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "EVS in Classes III–V is one integrated area covering science, social science and environmental education, organised around six themes drawn from children's lives; in Classes I–II it is woven into language and mathematics.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "concept",
+      "prompt": "What is EVS at the primary stage?",
+      "answer": "An integrated study of the child's natural, social and cultural environment, combining science, social science and environmental education.",
+      "section_key": "concept"
+    },
+    {
+      "key": "classes",
+      "prompt": "For which classes does NCF 2005 make EVS a separate subject?",
+      "answer": "Classes III–V; in Classes I–II it is integrated with language and mathematics.",
+      "section_key": "concept"
+    },
+    {
+      "key": "themes",
+      "prompt": "Name the six themes of the NCERT EVS syllabus.",
+      "answer": "Family and Friends; Food; Shelter; Water; Travel; Things We Make and Do.",
+      "section_key": "scope"
+    },
+    {
+      "key": "fam-sub",
+      "prompt": "What sub-themes does 'Family and Friends' have?",
+      "answer": "Relationships; Work and Play; Animals; Plants.",
+      "section_key": "scope"
+    },
+    {
+      "key": "textbook",
+      "prompt": "What are NCERT's EVS textbooks for Classes III–V called?",
+      "answer": "Looking Around.",
+      "section_key": "concept"
+    },
+    {
+      "key": "child-env",
+      "prompt": "What does 'environment' include in EVS?",
+      "answer": "Natural (plants, animals, water, air), social (family, community) and cultural (festivals, crafts, food) surroundings.",
+      "section_key": "concept"
+    },
+    {
+      "key": "why-themes",
+      "prompt": "Why are themes used instead of subject chapters?",
+      "answer": "Themes link ideas from science and social science to children's real experiences in a connected way.",
+      "section_key": "scope"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "What EVS is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Environmental Studies (EVS)** is the area through which primary children study their surroundings: plants, animals, water, food, homes, travel, family, work and community. **NCF 2005** treats it as a single **integrated** area that brings together concerns of **science**, **social science** and **environmental education**. It is taught as a separate subject in **Classes III–V** through NCERT's **Looking Around** textbooks; in **Classes I–II**, EVS concerns are integrated with **language and mathematics** and there is no separate EVS book."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Natural environment",
+              "definition": "Living and non-living surroundings: plants, animals, soil, water, air."
+            },
+            {
+              "term": "Social environment",
+              "definition": "Family, neighbours, community, institutions and the work people do."
+            },
+            {
+              "term": "Cultural environment",
+              "definition": "Customs, festivals, foods, crafts, languages and arts of a community."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scope",
+      "title": "Scope: the six themes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theme",
+            "What children explore"
+          ],
+          "rows": [
+            [
+              "Family and Friends",
+              "Relationships; work and play; animals; plants"
+            ],
+            [
+              "Food",
+              "Sources, cooking, eating habits, sharing, hunger"
+            ],
+            [
+              "Shelter",
+              "Kinds of houses, materials, who builds them, animals' homes"
+            ],
+            [
+              "Water",
+              "Sources, uses, scarcity, sharing, pollution"
+            ],
+            [
+              "Travel",
+              "Means of transport, journeys, maps, directions"
+            ],
+            [
+              "Things We Make and Do",
+              "Crafts, work, tools, skills, making things"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The themes are **not separate chapters to cover**. Each is a lens through which children look at their own lives and then wider ones, with **sensitivity to gender, caste, class and disability** built in. The content knowledge for each theme is covered in the separate **environmental-studies** subject notes; this note covers its pedagogy."
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Objectives (NCERT EVS syllabus)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Help children connect natural, social and cultural environments."
+            },
+            {
+              "text": "Build understanding from **observation** and **lived experience**, not definitions."
+            },
+            {
+              "text": "Arouse **curiosity and creativity**, especially about the natural world."
+            },
+            {
+              "text": "Develop awareness of environmental issues and concern for others."
+            },
+            {
+              "text": "Build skills: observing, classifying, measuring, estimating, inferring, recording, expressing."
+            },
+            {
+              "text": "Develop sensitivity to differences of gender, caste, class and disability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 teacher asks children to memorise the definition of 'environment'. A colleague suggests another way. What fits NCF 2005?",
+          "steps": [
+            "A definition alone builds no understanding at this age.",
+            "Take children around the school; list living and non-living things, people at work, and things people made.",
+            "Discuss how these depend on each other; children draw 'my surroundings'."
+          ],
+          "answer": "Build the idea of environment from observation and discussion, not a memorised definition."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Integrated EVS",
+            "definition": "One area combining science, social science and environmental education through themes."
+          },
+          "b": {
+            "term": "Separate subjects",
+            "definition": "Science and social science taught as distinct subjects with their own textbooks."
+          },
+          "difference": "Integrated EVS joins them at primary; separation comes from Class VI.",
+          "test": "Is the class III–V or VI onwards?",
+          "common_error": "Teaching EVS as 'mini-science' plus 'mini-history'."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is there no separate EVS book in Classes I and II?",
+              "a": "NCF 2005 holds that young children learn about surroundings best through language and mathematics activities, without another subject load."
+            },
+            {
+              "q": "Is EVS the same as environmental education?",
+              "a": "No. Environmental education is one concern within EVS; EVS also covers social and cultural life and early science ideas."
+            },
+            {
+              "q": "Where does EVS go after Class V?",
+              "a": "From Class VI it branches into science and social science as separate subjects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EVS integrates science, social science and environmental education; trap 'only science'."
+            },
+            {
+              "angle": "Separate EVS in Classes III–V; integrated with language and maths in I–II."
+            },
+            {
+              "angle": "Six themes; distractor adds 'Health' or 'Our Country'."
+            },
+            {
+              "angle": "Best teaching: from observation and experience; trap 'memorise definitions'."
+            },
+            {
+              "angle": "Scope covers natural, social and cultural environment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

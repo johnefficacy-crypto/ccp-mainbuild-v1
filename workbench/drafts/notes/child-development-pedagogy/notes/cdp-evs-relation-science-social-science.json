@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-relation-science-social-science",
+  "title": "Scope of EVS and its relation to science and social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "81ddb295-97f6-4bdd-998a-ca7d0bf4d1bf",
+    "microtopic_name": "Scope & relation to Science & Social Science"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "EVS lays the experiential base for both science and social science: it draws early concepts from each through themes, so that from Class VI children can study them as separate disciplines.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "base",
+      "prompt": "How does EVS relate to later science and social science?",
+      "answer": "It builds the experiential and conceptual foundation from which they emerge as separate subjects from Class VI.",
+      "section_key": "relation"
+    },
+    {
+      "key": "sci-ideas",
+      "prompt": "Give two science ideas in EVS.",
+      "answer": "Living and non-living things, plant parts, floating and sinking, states of water, food sources.",
+      "section_key": "relation"
+    },
+    {
+      "key": "ss-ideas",
+      "prompt": "Give two social science ideas in EVS.",
+      "answer": "Family and community, occupations, maps and directions, shelter, transport, festivals.",
+      "section_key": "relation"
+    },
+    {
+      "key": "process",
+      "prompt": "Name a process skill common to science and EVS.",
+      "answer": "Observation, classification, prediction or experimentation.",
+      "section_key": "skills"
+    },
+    {
+      "key": "ss-skill",
+      "prompt": "Name a skill common to social science and EVS.",
+      "answer": "Reading simple maps, interviewing elders, comparing past and present.",
+      "section_key": "skills"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What does NCF 2005 say about EVS content?",
+      "answer": "It should not be a mini version of science and social science textbooks, but a study of the child's world.",
+      "section_key": "relation"
+    },
+    {
+      "key": "sensitivity",
+      "prompt": "Which cross-cutting concerns are built into EVS?",
+      "answer": "Gender, caste, class, disability and environment.",
+      "section_key": "relation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "relation",
+      "title": "How EVS relates to the two disciplines",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Science side",
+            "Social science side"
+          ],
+          "rows": [
+            [
+              "Content",
+              "Plants, animals, water, air, materials, the body",
+              "Family, community, work, shelter, travel, maps, history of a place"
+            ],
+            [
+              "Methods",
+              "Observation, experiment, measurement",
+              "Interviews, surveys, maps, comparison of past and present"
+            ],
+            [
+              "Attitudes",
+              "Curiosity, objectivity, evidence",
+              "Empathy, respect for diversity, fairness"
+            ],
+            [
+              "Later subject",
+              "Science from Class VI",
+              "History, geography, political science from Class VI"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NCF 2005** warns against treating EVS as **mini-science plus mini-social science**. EVS begins from the child's world and draws on both disciplines as needed. Its scope includes **cross-cutting concerns**: gender, caste, class, disability and the environment."
+        }
+      ]
+    },
+    {
+      "key": "skills",
+      "title": "Shared skills",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Observation",
+              "definition": "Using the senses carefully to notice details."
+            },
+            {
+              "term": "Classification",
+              "definition": "Grouping things by common features."
+            },
+            {
+              "term": "Mapping",
+              "definition": "Representing places and routes on paper."
+            },
+            {
+              "term": "Interviewing",
+              "definition": "Asking elders or workers questions to gather information."
+            },
+            {
+              "term": "Comparison over time",
+              "definition": "Seeing how things such as houses or travel have changed."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "EVS",
+            "definition": "Integrated primary study of the child's surroundings through themes."
+          },
+          "b": {
+            "term": "Science (Class VI+)",
+            "definition": "A discipline with its own concepts, methods and structure."
+          },
+          "difference": "EVS is integrated and experiential; science is disciplinary.",
+          "test": "Is the content organised around themes from life? Then EVS.",
+          "common_error": "Teaching EVS through definitions and laws as in a science textbook."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lesson on **'Shelter'** shows the relation. Children compare houses in their area (social science: materials, who builds, cost), notice why roofs slope in rainy areas (science and geography), and discuss who has no house (society, justice). The teacher does not label parts as 'science' or 'social science'; children experience the connection."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 5 EVS chapter on 'Travel' mentions maps, fuel and a train journey. How can the teacher use both disciplines?",
+          "steps": [
+            "Children draw a map from home to school, with landmarks (social science: mapping).",
+            "They compare travel time by foot, cycle and bus (science and maths: speed, measurement).",
+            "They interview grandparents on how travel has changed (history).",
+            "They discuss fuel and pollution (environment)."
+          ],
+          "answer": "Use one theme to draw on several disciplines through activities."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should EVS teachers be science or social science graduates?",
+              "a": "Primary teachers teach EVS as generalists; the key is pedagogical understanding of children and themes."
+            },
+            {
+              "q": "Why not start separate subjects earlier?",
+              "a": "Young children learn best through connected, concrete experience; disciplinary abstraction suits older learners."
+            },
+            {
+              "q": "Is history taught in EVS?",
+              "a": "Informally, through changes in families, homes, travel and work over generations, not through dates and dynasties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "misread",
+      "title": "Common misreadings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'EVS is general knowledge': it is a structured study of the child's world with skills and concepts, not a list of facts."
+            },
+            {
+              "text": "'EVS should finish the basics of physics and history': it builds experiences and ideas, not formal disciplinary content."
+            },
+            {
+              "text": "'Social science in EVS means memorising State capitals': it means understanding family, work, community and place through children's lives."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CTET rewards answers in which EVS is **integrated**, **experiential** and **rooted in the child's context**, and in which disciplinary formality waits for the upper primary stage."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can geography be taught in EVS?",
+              "a": "Yes, informally: directions, maps of the school and village, and landforms and weather children can see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EVS is a foundation for science and social science; trap 'replacement' or 'mini versions'."
+            },
+            {
+              "angle": "Identify the discipline of an activity: interviewing elders is social science; testing floating is science."
+            },
+            {
+              "angle": "NCF 2005 warns against mini-science approach."
+            },
+            {
+              "angle": "Cross-cutting concerns: gender, caste, class, disability."
+            },
+            {
+              "angle": "Best approach: theme-based, from child's world."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-activities",
+  "title": "Activities in EVS teaching",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "941f44c8-f666-4e49-a3b4-b952f91041a9",
+    "microtopic_name": "Activities"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "Activities such as observation, sorting, drawing, games, role play, surveys, field visits and making things are the core of EVS learning, provided each has a clear purpose and is followed by discussion and reflection.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "why",
+      "prompt": "Why are activities central in EVS?",
+      "answer": "Children learn through doing, observing and talking; activities make concepts concrete and engaging.",
+      "section_key": "why"
+    },
+    {
+      "key": "types",
+      "prompt": "Name four types of EVS activity.",
+      "answer": "Observation walks, sorting and classifying, drawing and mapping, role play, surveys, making models.",
+      "section_key": "types"
+    },
+    {
+      "key": "purpose",
+      "prompt": "What must every activity have?",
+      "answer": "A clear learning purpose linked to the concept, and follow-up discussion.",
+      "section_key": "plan"
+    },
+    {
+      "key": "follow",
+      "prompt": "Why is discussion after an activity important?",
+      "answer": "It helps children reflect, share findings and connect the activity to concepts.",
+      "section_key": "plan"
+    },
+    {
+      "key": "inclusive",
+      "prompt": "How can activities be made inclusive?",
+      "answer": "Adapt roles and materials so children with disabilities and all genders participate fully.",
+      "section_key": "plan"
+    },
+    {
+      "key": "roleplay",
+      "prompt": "What can role play teach in EVS?",
+      "answer": "Perspectives of different people, such as a shopkeeper, a farmer or a person with disability.",
+      "section_key": "types"
+    },
+    {
+      "key": "risk",
+      "prompt": "What is the main risk with activities?",
+      "answer": "Doing them as fun or ritual without learning purpose or reflection.",
+      "section_key": "plan"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why activities",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "EVS concepts are best built through **first-hand experience**. NCF 2005 asks for **hands-on, exploratory activities** through which children develop skills such as observing, classifying, estimating, measuring, inferring and expressing. Activities also bring in children who do not learn well from text alone."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of activity",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Activity",
+            "Example",
+            "Skill"
+          ],
+          "rows": [
+            [
+              "Observation walk",
+              "Note trees, birds and insects around school",
+              "Observation"
+            ],
+            [
+              "Sorting",
+              "Group leaves by shape or size",
+              "Classification"
+            ],
+            [
+              "Drawing and mapping",
+              "Map of the classroom or route to school",
+              "Spatial thinking"
+            ],
+            [
+              "Survey",
+              "Ask families about water sources",
+              "Data collection"
+            ],
+            [
+              "Role play",
+              "A day in a farmer's life",
+              "Empathy"
+            ],
+            [
+              "Making things",
+              "Clay pots, paper bags, a bird feeder",
+              "Design and fabrication"
+            ],
+            [
+              "Games",
+              "Animal sounds, food chains",
+              "Recall, relationships"
+            ],
+            [
+              "Experiments",
+              "Seeds germinating in wet and dry cotton",
+              "Prediction and testing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "plan",
+      "title": "Planning good activities",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Clear purpose",
+              "text": "What concept or skill will children gain?"
+            },
+            {
+              "label": "Child participation",
+              "text": "Every child has a role; avoid demonstrations watched by all."
+            },
+            {
+              "label": "Local materials",
+              "text": "Leaves, stones, seeds, waste material."
+            },
+            {
+              "label": "Safety",
+              "text": "Check plants, tools and sites."
+            },
+            {
+              "label": "Inclusive design",
+              "text": "Tactile materials, buddy support, varied roles."
+            },
+            {
+              "label": "Follow-up discussion",
+              "text": "What did we see? Why? What does it tell us?"
+            },
+            {
+              "label": "Record and assess",
+              "text": "Drawings, notes, observations by teacher."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Activity-based learning",
+            "definition": "Purposeful activities with reflection that build concepts and skills."
+          },
+          "b": {
+            "term": "Activity for its own sake",
+            "definition": "Activities done for fun or display without linking to learning."
+          },
+          "difference": "Purpose and reflection make the difference.",
+          "test": "Is there a learning goal and discussion afterwards?",
+          "common_error": "Assuming any activity automatically leads to learning."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A good EVS activity has three parts: **before** (a question or prediction), **during** (children doing and observing), and **after** (discussion, recording and connecting to the concept). Without the 'after', children remember the fun but not the idea."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 teacher plans a leaf-collection activity. How can she make it purposeful?",
+          "steps": [
+            "Before: ask 'Are all leaves alike?' and let children predict.",
+            "During: children collect fallen leaves and sort them by shape, edge and size.",
+            "After: groups explain their sorting rules; the class discusses differences and similarities; children make a leaf album."
+          ],
+          "answer": "Question, sorting with reasons, and discussion turn collection into learning."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do activities waste time needed to finish the syllabus?",
+              "a": "Well-chosen activities build deep understanding that makes later learning faster; NCF 2005 prefers depth over coverage."
+            },
+            {
+              "q": "How can a teacher manage noise?",
+              "a": "Clear instructions, roles and time limits; purposeful noise during group work is normal."
+            },
+            {
+              "q": "How can a child with low vision take part in a sorting activity?",
+              "a": "Use textures, sizes and smells; pair with a buddy; give larger objects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hands-on activity",
+              "definition": "Children physically handle materials to explore an idea."
+            },
+            {
+              "term": "Minds-on activity",
+              "definition": "An activity that also requires thinking, explaining and reasoning."
+            },
+            {
+              "term": "Design and fabrication",
+              "definition": "Making simple objects or models, a skill the NCERT EVS syllabus emphasises."
+            },
+            {
+              "term": "Exploratory activity",
+              "definition": "Open activity where children investigate without a fixed answer."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CTET favours activities that are both **hands-on and minds-on**: doing something and thinking about it."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How should a teacher choose between two activities for the same concept?",
+              "a": "Pick the one in which more children act and think for themselves, that uses local materials, and that leads naturally to discussion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Activities need purpose and discussion; trap 'activities are a break from learning'."
+            },
+            {
+              "angle": "Identify skill from activity: sorting leaves is classification."
+            },
+            {
+              "angle": "Inclusive activity: adapt materials and roles; trap 'excuse the child'."
+            },
+            {
+              "angle": "Best EVS activity uses local materials and real experience."
+            },
+            {
+              "angle": "Follow-up discussion is essential."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

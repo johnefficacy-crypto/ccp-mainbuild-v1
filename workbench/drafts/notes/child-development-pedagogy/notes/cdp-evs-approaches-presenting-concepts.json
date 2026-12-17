@@ -1,0 +1,255 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-approaches-presenting-concepts",
+  "title": "Approaches to presenting concepts in EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "5339fedf-a1e9-44c4-b19d-baeaa345299c",
+    "microtopic_name": "Approaches of presenting concepts"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "EVS concepts are presented through themes, narratives, real-life cases, questions, activities, fieldwork and projects, so children build ideas from experience; definitions and lectures are the approaches CTET marks wrong.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "thematic",
+      "prompt": "What is the thematic approach?",
+      "answer": "Organising learning around themes from life that link several concepts and subjects.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "narrative",
+      "prompt": "Why does Looking Around use narratives?",
+      "answer": "Stories and real accounts engage children, give context and invite empathy and discussion.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "inquiry",
+      "prompt": "What is the inquiry approach?",
+      "answer": "Children ask questions, investigate and find answers through observation and activity.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "field",
+      "prompt": "What is the value of a field trip?",
+      "answer": "Direct experience of the environment: observation, data collection and connection with real life.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "survey",
+      "prompt": "What is a survey in EVS?",
+      "answer": "Children collect information from people or places, such as water sources used by families.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "question",
+      "prompt": "What kind of questions do NCERT EVS books ask?",
+      "answer": "Open questions on children's own experiences and opinions, often with no single right answer.",
+      "section_key": "textbook"
+    },
+    {
+      "key": "avoid",
+      "prompt": "Which approach should be avoided in EVS?",
+      "answer": "Giving definitions and lecturing for memorisation.",
+      "section_key": "approaches"
+    }
+  ],
+  "sections": [
+    {
+      "key": "approaches",
+      "title": "Approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "What it looks like"
+          ],
+          "rows": [
+            [
+              "Thematic",
+              "Units on Water, Food, Shelter linking many ideas"
+            ],
+            [
+              "Narrative and storytelling",
+              "Real accounts and stories, such as a child's journey or a family's water problem"
+            ],
+            [
+              "Activity-based",
+              "Sorting, making, drawing, measuring"
+            ],
+            [
+              "Inquiry and discovery",
+              "Children ask questions and find answers"
+            ],
+            [
+              "Field trips and surveys",
+              "Visits to a pond, market, post office; surveys of families"
+            ],
+            [
+              "Projects",
+              "Extended investigations, such as growing plants and recording growth"
+            ],
+            [
+              "Discussion and role play",
+              "Exploring issues and viewpoints"
+            ],
+            [
+              "Experiments",
+              "Floating and sinking, germination, dissolving"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NCERT's EVS syllabus avoids **definitions and technical terms** at this stage and presents concepts through **experiences, stories and questions**."
+        }
+      ]
+    },
+    {
+      "key": "textbook",
+      "title": "How Looking Around presents concepts",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Chapters often begin with a **story, poem or real account** of a child or family."
+            },
+            {
+              "text": "Boxes such as **Find out**, **Discuss**, **Write**, **Draw**, **Do** and **Tell** prompt activity."
+            },
+            {
+              "text": "Questions ask about **children's own experiences** and opinions."
+            },
+            {
+              "text": "Cases show **diversity**: different regions, communities, abilities and occupations."
+            },
+            {
+              "text": "Children are asked to talk to elders, observe surroundings and record."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inquiry approach",
+            "definition": "Children pose questions and investigate to construct answers."
+          },
+          "b": {
+            "term": "Lecture approach",
+            "definition": "Teacher explains content; children listen and note."
+          },
+          "difference": "Inquiry is learner-driven; lecture is teacher-driven.",
+          "test": "Who asks and answers: the children through investigation, or the teacher?",
+          "common_error": "Thinking EVS concepts can be 'covered' faster by lecture with the same learning."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a concept such as **'plants need water'**, an inquiry approach lets children set up two pots, water one, observe for a week and explain. A narrative approach might start with a story of a farmer during a dry year. A survey might ask families which plants they water and how often. Several approaches together reach more children and deepen understanding."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which is the best way to present the concept of 'interdependence' in Class 5?",
+          "steps": [
+            "Option A: define interdependence and give examples to copy.",
+            "Option B: tell a story of a village where cutting a forest dried a stream and affected farmers and animals; children map who depends on whom and discuss.",
+            "Option B uses narrative, discussion and a concept web."
+          ],
+          "answer": "Option B: narrative and discussion build the concept from a real context."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is any one approach best?",
+              "a": "No. Teachers mix approaches by purpose; what matters is that children are active and connected to real life."
+            },
+            {
+              "q": "Why avoid definitions?",
+              "a": "Definitions given before experience are memorised without meaning; terms can be introduced after children understand the idea."
+            },
+            {
+              "q": "How can field trips work in large classes?",
+              "a": "Short local walks around the school, clear tasks for groups, and help from colleagues or parents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Examples from Looking Around",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NCERT's Looking Around books present concepts through real-life accounts. **The Story of Amrita** (Class IV) tells of the Bishnoi community protecting khejri trees, opening discussion of forests and people. **Chuskit Goes to School** (Class IV) follows a girl in Ladakh who uses a wheelchair, opening discussion of inclusion. **Every Drop Counts** (Class V) traces traditional water harvesting. Each chapter invites children to talk, find out and relate the story to their own lives."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Where do technical terms come in?",
+              "a": "After children have the experience and the idea; the term then names something they already understand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best presentation: narrative, activity or inquiry; trap 'definition and lecture'."
+            },
+            {
+              "angle": "Looking Around uses stories and open questions."
+            },
+            {
+              "angle": "Field trip purpose: first-hand observation; trap 'picnic or reward'."
+            },
+            {
+              "angle": "Survey as a method: collecting information from people."
+            },
+            {
+              "angle": "Thematic approach links many concepts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

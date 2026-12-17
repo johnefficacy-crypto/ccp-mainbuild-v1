@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-problems-of-teaching",
+  "title": "Problems in teaching EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "f8d0ddd2-73bf-4c9c-bfb4-1ece2a0c1f33",
+    "microtopic_name": "Problems"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Position Paper on Habitat and Learning (2006)"
+  ],
+  "one_line": "EVS teaching often fails because it is treated as mini-science and mini-history, taught from the textbook by definitions, without fieldwork, local links, discussion or activity-based assessment; teacher preparation and resources are also limited.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "mini",
+      "prompt": "What is the 'mini-subjects' problem?",
+      "answer": "Teaching EVS as small doses of science and social science, losing integration and the child's context.",
+      "section_key": "problems"
+    },
+    {
+      "key": "textbook",
+      "prompt": "What problem arises from textbook-centred teaching?",
+      "answer": "Reading and memorising replace observation, activity and discussion.",
+      "section_key": "problems"
+    },
+    {
+      "key": "rote",
+      "prompt": "Why is rote assessment a problem in EVS?",
+      "answer": "It pushes teachers and children to memorise answers rather than develop skills and understanding.",
+      "section_key": "problems"
+    },
+    {
+      "key": "local",
+      "prompt": "Why is ignoring local context a problem?",
+      "answer": "Children cannot link learning to their own surroundings, so it stays abstract.",
+      "section_key": "problems"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What teacher-related problems affect EVS?",
+      "answer": "Limited training in integrated, activity-based teaching and reluctance to deal with sensitive issues.",
+      "section_key": "problems"
+    },
+    {
+      "key": "solution",
+      "prompt": "Name two solutions.",
+      "answer": "Theme-based, activity-led teaching using the local environment; CCE with indicators.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "sensitive",
+      "prompt": "How should teachers handle sensitive topics such as caste or gender?",
+      "answer": "Through respectful discussion with real cases, not by avoiding them.",
+      "section_key": "solutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "problems",
+      "title": "The problems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Problem",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Treated as mini-science and mini-history",
+              "Integration lost; content becomes abstract"
+            ],
+            [
+              "Textbook-centred teaching",
+              "Reading aloud and question–answer copying"
+            ],
+            [
+              "Definitions and rote",
+              "Children memorise without understanding"
+            ],
+            [
+              "No fieldwork or activities",
+              "Lack of first-hand experience"
+            ],
+            [
+              "Ignoring local context",
+              "Examples from elsewhere; children's world unused"
+            ],
+            [
+              "Recall-based assessment",
+              "Skills and attitudes not assessed"
+            ],
+            [
+              "Large classes, few resources",
+              "Activities seen as hard to manage"
+            ],
+            [
+              "Limited teacher preparation",
+              "Unease with integrated themes and open questions"
+            ],
+            [
+              "Avoiding sensitive issues",
+              "Gender, caste and disability discussions skipped"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "solutions",
+      "title": "What helps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Theme-based planning",
+              "text": "Use theme webs; teach across boundaries."
+            },
+            {
+              "label": "Local environment as resource",
+              "text": "Walks, surveys, community visitors."
+            },
+            {
+              "label": "Activities and discussion",
+              "text": "Every lesson includes doing and talking."
+            },
+            {
+              "label": "CCE with indicators",
+              "text": "Assess observation, expression, cooperation and more."
+            },
+            {
+              "label": "Group work in large classes",
+              "text": "Roles, rotation, simple materials."
+            },
+            {
+              "label": "Teacher development",
+              "text": "Training and peer sharing on integrated teaching."
+            },
+            {
+              "label": "Courage with sensitive topics",
+              "text": "Use Looking Around's cases for respectful discussion."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Textbook-centred teaching",
+            "definition": "Lessons follow the book page by page; reading and answers dominate."
+          },
+          "b": {
+            "term": "Textbook as resource",
+            "definition": "Book used to support activity, discussion and inquiry."
+          },
+          "difference": "One makes the book the curriculum; the other uses it as a tool.",
+          "test": "Does the lesson start from the book or from children's experience?",
+          "common_error": "Thinking 'completing the textbook' equals completing the curriculum."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Consider a teacher who reads the chapter 'Mangoes round the year' aloud and dictates answers. Children copy, memorise and forget. The same chapter can begin with children bringing preserved foods from home, discussing how families store food, trying to dry a fruit slice in the sun, and then reading the text. The second approach addresses almost every problem in the table above."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher says, 'Field trips are impossible; I have 50 children.' What is a practical response?",
+          "steps": [
+            "Use the school campus and the street outside for short, focused walks.",
+            "Divide children into groups with specific tasks and leaders.",
+            "Invite community members to class instead of always going out."
+          ],
+          "answer": "Small, local, organised fieldwork and visitors overcome the constraint."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the EVS syllabus too light, since it has few definitions?",
+              "a": "No. It is designed to build skills and understanding; depth comes from activity and discussion, not from term counts."
+            },
+            {
+              "q": "How can parents be convinced that activity-based EVS is learning?",
+              "a": "Show portfolios, projects and children's explanations, and invite parents to class events."
+            },
+            {
+              "q": "What if a sensitive discussion upsets a child?",
+              "a": "Handle it privately with care, keep the class discussion respectful and general, and never single out a child's background."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mini-science approach",
+              "definition": "Teaching EVS as a scaled-down science textbook with definitions and laws."
+            },
+            {
+              "term": "Textbook culture",
+              "definition": "Treating the textbook as the whole curriculum and the only source of knowledge."
+            },
+            {
+              "term": "Theme web",
+              "definition": "Planning map linking a theme to concepts, activities and subjects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do teachers fall back on the textbook?",
+              "a": "Pressure to finish the syllabus, large classes, little training in activity methods and exams that reward recall."
+            },
+            {
+              "q": "Who can support a teacher in changing this?",
+              "a": "School heads, cluster and block resource persons, DIETs, peer teachers and School Management Committees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Main problem: textbook-centred, rote teaching; trap 'too many activities'."
+            },
+            {
+              "angle": "Mini-science approach is a problem; integration is the remedy."
+            },
+            {
+              "angle": "Large class constraint: group work and local resources; trap 'skip activities'."
+            },
+            {
+              "angle": "Sensitive topics: discuss respectfully; trap 'avoid them'."
+            },
+            {
+              "angle": "Assessment problem: recall tests; remedy: indicator-based CCE."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
