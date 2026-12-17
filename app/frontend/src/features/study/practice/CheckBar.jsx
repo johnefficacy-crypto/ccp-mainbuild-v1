@@ -6,7 +6,8 @@
  *   - unanswered: nothing (a check never reveals the key for free);
  *   - answered: a Check button;
  *   - checked: the verdict with the correct answer, then the explanation and
- *     strategies through the existing review panels in `mode="review"`.
+ *     strategies through the shared panels in `mode="checked"` (IPL-7:
+ *     steps reveal one at a time; two or more methods show as tabs).
  * The answer is locked server-side once checked; the shell disables the
  * question's controls.
  */
@@ -100,10 +101,10 @@ export default function CheckBar({ question, presentationMode, answered, check, 
           <span className="ps-kicker">Watch out</span> {result.common_trap}
         </p>
       )}
-      <PyqExplanationPanel mode="review" explanation={result.pyq_explanation} options={snap.options || question.options} />
-      <SolutionStrategyPanel mode="review" strategies={result.solution_strategies} />
+      <PyqExplanationPanel mode="checked" explanation={result.pyq_explanation} options={snap.options || question.options} />
+      <SolutionStrategyPanel mode="checked" strategies={result.solution_strategies} />
       <SolutionStrategyPanel
-        mode="review"
+        mode="checked"
         strategies={setStrategies(result)}
         title="Strategy for this set"
         ariaLabel="Strategies for this set"
