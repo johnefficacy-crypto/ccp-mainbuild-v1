@@ -2395,6 +2395,31 @@ def _add_hint_state(supabase: Any, attempt_id: str, snapshot: dict, questions_ou
             q["hints_remaining"] = len(ladder) - n
 
 
+def mark_assisted_before_check(supabase: Any, attempt_id: str, question_id: str) -> None:
+    """Set ``mock_attempt_responses.assisted`` for one question (IPL-f/g).
+
+    The single writer of the flag mastery reads. Conditional on
+    ``checked_at IS NULL``: idempotent, and a no-op once the answer is checked,
+    so an aid used after a check never marks the item. Shared by every
+    pre-check aid (IPL-6 hints, IPL-8 board check). A write failure raises
+    ``AnswerPersistenceError`` (the routes answer 503) rather than serving the
+    aid unrecorded.
+    """
+    try:
+        (
+            supabase.table("mock_attempt_responses")
+            .update({"assisted": True})
+            .eq("attempt_id", attempt_id)
+            .eq("question_id", question_id)
+            .is_("checked_at", None)
+            .execute()
+        )
+    except Exception as exc:
+        raise AnswerPersistenceError(
+            f"assisted flag not recorded: attempt={attempt_id} question={question_id}: {exc}"
+        ) from exc
+
+
 def reveal_hint(supabase: Any, user_id: str, attempt_id: str, question_id: str) -> dict:
     """Reveal the next hint of one question's reviewed ladder (IPL-6, IPL-f/g).
 
@@ -2430,19 +2455,7 @@ def reveal_hint(supabase: Any, user_id: str, attempt_id: str, question_id: str) 
     index = shown + 1
 
     if not row.get("checked_at"):
-        try:
-            (
-                supabase.table("mock_attempt_responses")
-                .update({"assisted": True})
-                .eq("attempt_id", attempt_id)
-                .eq("question_id", question_id)
-                .is_("checked_at", None)
-                .execute()
-            )
-        except Exception as exc:
-            raise AnswerPersistenceError(
-                f"assisted flag not recorded: attempt={attempt_id} question={question_id}: {exc}"
-            ) from exc
+        mark_assisted_before_check(supabase, attempt_id, question_id)
     try:
         supabase.table("mock_attempt_events").insert({
             "attempt_id": attempt_id,
