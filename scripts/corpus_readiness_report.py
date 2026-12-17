@@ -447,7 +447,7 @@ topics          select id, subject_id, parent_topic_id, level, is_active from to
                   where is_active is not false
 papers          select id, exam_id, trust_status, source_type, source_url,
                        source_document_id, metadata from pyq_papers
-questions       select id, pyq_paper_id, exam_id, reviewer_status, question_type,
+questions       select id, pyq_paper_id, reviewer_status, question_type,
                        metadata from pyq_questions
 tags            select question_id, topic_id, tag_role, reviewer_status
                   from pyq_question_topic_tags
@@ -709,7 +709,7 @@ async def _run_live(source: str) -> dict[str, Any]:  # pragma: no cover - operat
                 " where is_active is not false"),
             "papers": papers,
             "questions": await page_all(
-                "select id, pyq_paper_id, exam_id, reviewer_status, question_type,"
+                "select id, pyq_paper_id, reviewer_status, question_type,"
                 " metadata from public.pyq_questions"),
             "tags": await page_all(
                 "select question_id, topic_id, tag_role, reviewer_status"
