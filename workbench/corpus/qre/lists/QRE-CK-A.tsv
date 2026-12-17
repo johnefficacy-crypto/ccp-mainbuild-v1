@@ -1,0 +1,33 @@
+slug	exams	name	topic
+ck-computer-fundamentals-and-basic-terminology-d30552ba		Computer fundamentals and basic terminology	Computer Fundamentals and Evolution
+ck-emerging-computing-paradigms-7430a4af		Emerging computing paradigms	Computer Fundamentals and Evolution
+ck-generations-of-computers-and-hardware-evolution-c0d1c6dd		Generations of computers and hardware evolution	Computer Fundamentals and Evolution
+ck-pioneers-and-landmarks-in-computing-history-7da86b59		Pioneers and landmarks in computing history	Computer Fundamentals and Evolution
+ck-programming-languages-and-their-generations-82dc1184		Programming languages and their generations	Computer Fundamentals and Evolution
+ck-file-formats-encoding-standards-and-multimedia-19b41cd1		File formats, encoding standards and multimedia	Cyber Security and Digital Literacy
+ck-firewalls-phishing-and-safe-computing-624a87e3		Firewalls, phishing and safe computing	Cyber Security and Digital Literacy
+ck-malware-types-and-antivirus-software-05eb4896		Malware types and antivirus software	Cyber Security and Digital Literacy
+ck-input-devices-and-pointing-hardware-29b27c37		Input devices and pointing hardware	Hardware, Peripherals and Storage
+ck-memory-types-and-the-memory-hierarchy-dbad8600		Memory types and the memory hierarchy	Hardware, Peripherals and Storage
+ck-microprocessors-registers-and-digital-logic-abc4b913		Microprocessors, registers and digital logic	Hardware, Peripherals and Storage
+ck-number-systems-and-binary-arithmetic-9f34a429		Number systems and binary arithmetic	Hardware, Peripherals and Storage
+ck-ports-connectors-and-expansion-interfaces-2f979e79		Ports, connectors and expansion interfaces	Hardware, Peripherals and Storage
+ck-printers-printing-metrics-and-display-hardware-67bde690		Printers, printing metrics and display hardware	Hardware, Peripherals and Storage
+ck-storage-media-capacity-and-compression-6859be60		Storage media, capacity and compression	Hardware, Peripherals and Storage
+ck-email-fields-and-conventions-a8a98e6b		Email fields and conventions	Networking and the Internet
+ck-internet-protocols-and-addressing-d6583563		Internet protocols and addressing	Networking and the Internet
+ck-network-topologies-0b6b1ec5		Network topologies	Networking and the Internet
+ck-network-types-and-scale-dbf6bf7d		Network types and scale	Networking and the Internet
+ck-networking-devices-3e223e93		Networking devices	Networking and the Internet
+ck-osi-model-and-ip-addressing-15b04d54		OSI model and IP addressing	Networking and the Internet
+ck-web-browsers-and-browsing-privacy-dc79e064		Web browsers and browsing privacy	Networking and the Internet
+ck-ms-excel-cell-references-shortcuts-and-display-behaviour-125ece4e		MS Excel cell references, shortcuts and display behaviour	Office Productivity Software
+ck-ms-excel-charts-and-macros-81d631a7		MS Excel charts and macros	Office Productivity Software
+ck-ms-excel-formulas-and-functions-4bfb4eef		MS Excel formulas and functions	Office Productivity Software
+ck-ms-powerpoint-views-and-slide-show-controls-be71eae2		MS PowerPoint views and slide show controls	Office Productivity Software
+ck-ms-word-page-setup-and-formatting-d552a60e		MS Word page setup and formatting	Office Productivity Software
+ck-ms-word-ribbon-tabs-and-shortcuts-c27848f8		MS Word ribbon, tabs and shortcuts	Office Productivity Software
+ck-booting-bios-and-system-startup-77819ad1		Booting, BIOS and system startup	Operating Systems and File Management
+ck-file-and-folder-management-da299b46		File and folder management	Operating Systems and File Management
+ck-operating-systems-utilities-and-system-software-97034c9c		Operating systems, utilities and system software	Operating Systems and File Management
+ck-windows-shortcuts-and-desktop-navigation-030741a2		Windows shortcuts and desktop navigation	Operating Systems and File Management

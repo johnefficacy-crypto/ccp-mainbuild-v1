@@ -84,9 +84,10 @@ def _cst(corpus) -> list[dict]:
 def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     rows, errors = conv.build(corpus, topics=_topics(catalogue), catalogue=catalogue, factcheck=factcheck)
     assert all(not e for e in errors.values()), errors
-    # 1,850 REG + 3,423 QRE (3,315 + 108 QRE-ENG-RULES); 16 + 9 batches
-    assert sum(len(r) for r in rows.values()) == 5273
-    assert len(rows) == 25
+    # 1,850 REG + 4,322 QRE (3,315 + 108 QRE-ENG-RULES + 899 CNT-BANK-1 confident: BANK-A 360, FIN-A 155,
+    # CK-A 384; the 1 held item in QRE-FIN-A.HELD.json is not imported); 16 + 12 batches
+    assert sum(len(r) for r in rows.values()) == 6172
+    assert len(rows) == 28
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]
     assert verdicts.count("confirmed") == 931 + 820
@@ -464,3 +465,11 @@ def test_qre_eng_rules_rows_carry_a_valid_source_note(corpus, catalogue, factche
         assert set(sn) == {"card_code", "section_key"}
         assert sn["section_key"] in sections[sn["card_code"]]
         assert sn["section_key"] != "how-asked"
+
+
+def test_held_batches_are_never_loaded(tmp_path):
+    """CNT-BANK-1-FIX1: items held back as uncertain (``<batch>.HELD.json``) never reach the import."""
+    for name, batch in (("QRE-X-A.json", "QRE-X-A"), ("QRE-X-A.HELD.json", "QRE-X-A.HELD")):
+        (tmp_path / name).write_text(json.dumps({"batch": batch, "questions": [{"id": batch}]}), encoding="utf-8")
+    assert list(conv.load_corpus(tmp_path)) == ["QRE-X-A"]
+    assert not [b for b in conv.load_corpus() if b.endswith(".HELD")]
