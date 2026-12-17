@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-things-we-make-and-do",
+  "title": "Things We Make and Do: pots, cloth, crafts and reuse",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Things We Make and Do",
+    "topic_id": "a4adf1c7-2fa9-40e7-a56a-9a3d7f6190db"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "Ministry of Textiles, notification of National Handloom Day (7 August, from 2015)"
+  ],
+  "one_line": "Pottery, weaving, dyeing and building are skills passed down in families; EVS traces how clay becomes a pot and fibre becomes cloth, and why we reuse things.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "matka",
+      "prompt": "Why does water stay cool in a matka?",
+      "answer": "Water seeps through tiny pores to the outside and evaporates, taking heat from the pot.",
+      "section_key": "pottery"
+    },
+    {
+      "key": "kiln",
+      "prompt": "Why are clay pots baked in a kiln?",
+      "answer": "Firing hardens the clay so the pot holds water without melting back into mud.",
+      "section_key": "pottery"
+    },
+    {
+      "key": "warp",
+      "prompt": "What are warp and weft?",
+      "answer": "Warp: threads stretched lengthwise on the loom. Weft: threads passed across them, over and under.",
+      "section_key": "cloth"
+    },
+    {
+      "key": "ikat",
+      "prompt": "What is special about Pochampalli ikat?",
+      "answer": "Threads are tie-dyed before weaving, so the pattern appears as the cloth is woven; Pochampalli is in Telangana.",
+      "section_key": "cloth"
+    },
+    {
+      "key": "silk",
+      "prompt": "From which stage of the silkworm is silk obtained?",
+      "answer": "The cocoon spun by the caterpillar; cocoons are boiled and the thread is unwound (reeling).",
+      "section_key": "fibres"
+    },
+    {
+      "key": "pashmina",
+      "prompt": "Which animal gives pashmina wool?",
+      "answer": "The Changthangi (pashmina) goat reared by Changpa herders in Ladakh.",
+      "section_key": "fibres"
+    },
+    {
+      "key": "handloom",
+      "prompt": "Why is 7 August National Handloom Day?",
+      "answer": "It marks the Swadeshi Movement launched on 7 August 1905; the day was first observed in 2015.",
+      "section_key": "cloth"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the theme covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Things We Make and Do** is about the things people make with their hands and the skills behind them. NCERT chapters include *Making Pots* and *A Beautiful Cloth* (Class III), *Pochampalli* (Class IV) and *Walls Tell Stories* (Class V, on Golconda fort). Children see that crafts are knowledge, that crafts people are skilled workers, and that most things can be repaired or reused."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Related note",
+              "text": "The general-knowledge note 'Geographical indication tags and crafts' covers GI law and listed products; this note covers how things are made."
+            },
+            {
+              "label": "In class",
+              "text": "Invite a potter, weaver or tailor to demonstrate; children ask prepared questions (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pottery",
+      "title": "From clay to pot",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Steps",
+              "text": "Dig and soak clay, knead it, shape it on a **potter's wheel** or by hand, dry it in shade, decorate, then **fire** it in a kiln."
+            },
+            {
+              "label": "Matka",
+              "text": "Unglazed pots have tiny pores; water seeps out and **evaporates**, cooling the rest."
+            },
+            {
+              "label": "History",
+              "text": "Harappan potters made red pots with black designs; pots tell archaeologists how people lived."
+            },
+            {
+              "label": "In class",
+              "text": "Children shape clay with their hands and compare a sun-dried pot with a fired one in water."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Put these pottery steps in order: (a) firing in a kiln, (b) kneading clay, (c) shaping on the wheel, (d) drying in shade, (e) soaking clay.",
+          "steps": [
+            "Clay is first soaked: (e).",
+            "Then kneaded to remove air and lumps: (b).",
+            "Shaped on the wheel: (c).",
+            "Dried slowly in shade so it does not crack: (d).",
+            "Fired to harden: (a)."
+          ],
+          "answer": "e, b, c, d, a."
+        }
+      ]
+    },
+    {
+      "key": "fibres",
+      "title": "Fibres and where they come from",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fibre",
+            "Source",
+            "Key step"
+          ],
+          "rows": [
+            [
+              "Cotton",
+              "Cotton plant bolls",
+              "Ginning removes seeds"
+            ],
+            [
+              "Jute",
+              "Stem of the jute plant",
+              "Retting in water loosens fibres"
+            ],
+            [
+              "Silk",
+              "Cocoon of the silkworm on mulberry leaves",
+              "Boiling and reeling"
+            ],
+            [
+              "Wool",
+              "Sheep, goat, yak, camel",
+              "Shearing, washing, carding, spinning"
+            ],
+            [
+              "Pashmina",
+              "Changthangi goat, Ladakh",
+              "Fine undercoat combed in spring"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Silkworm life cycle",
+              "text": "Egg, caterpillar (larva), cocoon (pupa), moth; rearing silkworms is **sericulture**."
+            },
+            {
+              "label": "In class",
+              "text": "Children feel and burn-test fabric scraps only as a teacher demonstration; touch and sort by feel first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cloth",
+      "title": "Weaving, dyeing and printing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Loom",
+              "text": "Warp threads are stretched lengthwise; the weft is passed across, over and under."
+            },
+            {
+              "label": "Sari",
+              "text": "An unstitched length of cloth draped in many regional styles; Class III 'A Beautiful Cloth' compares them."
+            },
+            {
+              "label": "Tie and dye",
+              "text": "**Bandhani** in Gujarat and Rajasthan: cloth is tied in small knots before dyeing."
+            },
+            {
+              "label": "Ikat",
+              "text": "Yarn is tie-dyed **before** weaving; **Pochampalli** (Telangana) is the Class IV example."
+            },
+            {
+              "label": "Block printing",
+              "text": "Carved wooden blocks stamp colour on cloth, as at Sanganer and Bagru in Rajasthan."
+            },
+            {
+              "label": "Khadi",
+              "text": "Hand-spun, hand-woven cloth; the **charkha** became a symbol of the freedom movement."
+            },
+            {
+              "label": "Handloom Day",
+              "text": "**7 August**, recalling the Swadeshi Movement of **1905**; first observed in **2015**."
+            },
+            {
+              "label": "In class",
+              "text": "Weave strips of paper on a cardboard loom to see warp and weft."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ikat",
+            "definition": "Threads are tie-dyed before weaving; the pattern forms on the loom."
+          },
+          "b": {
+            "term": "Bandhani",
+            "definition": "Finished cloth is tied in knots and then dyed."
+          },
+          "difference": "Dyeing the yarn versus dyeing the cloth.",
+          "test": "Ask whether colour went on before or after weaving.",
+          "common_error": "Calling Pochampalli ikat a printed fabric."
+        }
+      ]
+    },
+    {
+      "key": "building",
+      "title": "Building, repairing and reusing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Walls Tell Stories",
+              "text": "Class V explores **Golconda fort**, Hyderabad: its clapping portico echo, water channels and cannons."
+            },
+            {
+              "label": "Other crafts",
+              "text": "Bamboo and cane work in the North-East, kite making, toy making, paper making."
+            },
+            {
+              "label": "Reuse",
+              "text": "**Reduce, reuse, recycle**; the kabadiwala buys old paper, metal and plastic for recycling; worn clothes become quilts and dusters."
+            },
+            {
+              "label": "In class",
+              "text": "Children make a useful object from waste and explain its use; marks go to the idea, not the finish (see 'CCE')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Matka cooling: evaporation through pores; distractors say clay is a cold material or water absorbs coolness."
+            },
+            {
+              "angle": "Craft to place: Pochampalli–Telangana, bandhani–Gujarat and Rajasthan, Sanganer–Rajasthan; distractor puts Pochampalli in Odisha."
+            },
+            {
+              "angle": "Fibre to source: silk–cocoon, jute–stem, pashmina–goat; distractor names sheep for pashmina."
+            },
+            {
+              "angle": "Sequencing steps of pottery or wool processing; drying before firing is the trap."
+            },
+            {
+              "angle": "Scenario: a teacher invites a local weaver; the right option values community knowledge over a textbook-only lesson."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

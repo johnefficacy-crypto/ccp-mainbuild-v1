@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-shelter",
+  "title": "Shelter: houses, materials, climate and animal homes",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Shelter",
+    "topic_id": "d3ecf4ca-3f42-40c4-b3a1-e0f2036ebe1e"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "CBSE, CTET information bulletin: Paper I syllabus, Environmental Studies content themes"
+  ],
+  "one_line": "People build homes to suit climate, terrain and local materials, from Ladakh's flat-roofed stone houses to Assam's stilt houses; animals and birds build homes too.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "igloo",
+      "prompt": "What is an igloo made of, and why is it warm?",
+      "answer": "Blocks of hard snow; snow traps air, which keeps the inside warmer than outside.",
+      "section_key": "climate"
+    },
+    {
+      "key": "stilt",
+      "prompt": "Why are houses in Assam built on stilts?",
+      "answer": "Heavy rain and floods; the raised floor keeps the house dry and safe from water and animals.",
+      "section_key": "climate"
+    },
+    {
+      "key": "ladakh",
+      "prompt": "Why do Ladakhi houses have flat roofs and thick walls?",
+      "answer": "Little rain falls, so flat roofs are safe and used for drying crops; thick stone and mud walls keep out the cold.",
+      "section_key": "climate"
+    },
+    {
+      "key": "bhunga",
+      "prompt": "What is a bhunga?",
+      "answer": "A round mud house with a conical thatched roof, from Kutch, Gujarat; many withstood the 26 January 2001 earthquake.",
+      "section_key": "climate"
+    },
+    {
+      "key": "rebo",
+      "prompt": "What is the Changpa tent called and what is it made of?",
+      "answer": "Rebo, made of yak hair; the Changpa are herders of the Changthang plateau, Ladakh.",
+      "section_key": "climate"
+    },
+    {
+      "key": "weaver",
+      "prompt": "Who builds the weaver bird's nest?",
+      "answer": "The male weaver bird, weaving strips of grass and leaves into a hanging nest.",
+      "section_key": "animals"
+    },
+    {
+      "key": "kutcha",
+      "prompt": "What is a kutcha house?",
+      "answer": "One built of mud, thatch, bamboo or wood that needs frequent repair.",
+      "section_key": "materials"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What the theme covers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Shelter** asks why people and animals need homes, why homes differ from place to place, and who builds them. NCERT chapters include *Chhotu's House* and *A House Like This* (Class III), *Changing Times* (Class IV), and *A Shelter so High!* and *When the Earth Shook!* (Class V). The thread running through them: a house is shaped by climate, terrain, available material and the family's means."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Children draw their own home, then compare materials and roofs across the class (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "Homes shaped by climate and place",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Home",
+            "Place",
+            "Feature and reason"
+          ],
+          "rows": [
+            [
+              "Stilt house",
+              "Assam and the North-East",
+              "Raised on bamboo or wooden poles against floods and rain"
+            ],
+            [
+              "Sloping roof",
+              "Kerala, hills, high-rainfall areas",
+              "Rain and snow slide off"
+            ],
+            [
+              "Flat roof, thick walls",
+              "Ladakh, Rajasthan",
+              "Little rain; thick walls keep heat or cold out"
+            ],
+            [
+              "Bhunga",
+              "Kutch, Gujarat",
+              "Round mud walls, conical roof; stands up well to earthquakes"
+            ],
+            [
+              "Houseboat",
+              "Dal Lake, Srinagar",
+              "Wooden house on water; shikaras ferry people"
+            ],
+            [
+              "Igloo",
+              "Arctic regions",
+              "Snow blocks; temporary hunting shelter"
+            ],
+            [
+              "Tent (rebo)",
+              "Changthang, Ladakh",
+              "Yak-hair tent of Changpa herders, moved with flocks"
+            ],
+            [
+              "Caravan or trailer",
+              "Nomadic families",
+              "Home that moves with the family"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Earthquake",
+              "text": "Class V 'When the Earth Shook!' is set in Gujarat after the **26 January 2001** earthquake; children learn drop, cover and hold."
+            },
+            {
+              "label": "In class",
+              "text": "Show photographs and ask children to guess the weather of each place from the house (see 'Approaches of presenting concepts')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "materials",
+      "title": "Materials and builders",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Traditional",
+              "text": "Mud, stone, bamboo, wood, thatch, cow dung for floors; cheap, local and cool in summer."
+            },
+            {
+              "label": "Modern",
+              "text": "Brick, cement, steel, glass; durable but often hotter and costlier."
+            },
+            {
+              "label": "Changing times",
+              "text": "Class IV 'Changing Times' shows a family rebuilding a kutcha house as pucca; materials and costs change, and older skills fade."
+            },
+            {
+              "label": "Builders",
+              "text": "Masons, labourers, carpenters, plumbers and electricians; many are migrant workers who live in temporary shelters on site."
+            },
+            {
+              "label": "Laurie Baker",
+              "text": "British-born architect (1917–2007) who worked in Kerala, known for low-cost brick homes using local materials."
+            },
+            {
+              "label": "In class",
+              "text": "A visit to a construction site or an interview with a mason."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kutcha house",
+            "definition": "Built of mud, thatch, bamboo or wood; needs frequent repair."
+          },
+          "b": {
+            "term": "Pucca house",
+            "definition": "Built of brick, cement, stone or concrete; lasts longer."
+          },
+          "difference": "Temporary materials versus durable materials.",
+          "test": "Ask what the walls and roof are made of.",
+          "common_error": "Assuming kutcha means unsafe; bhungas outlasted many pucca buildings in 2001."
+        }
+      ]
+    },
+    {
+      "key": "animals",
+      "title": "Animal and bird homes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Animal",
+            "Home"
+          ],
+          "rows": [
+            [
+              "Weaver bird",
+              "Hanging woven grass nest, built by the male"
+            ],
+            [
+              "Tailorbird",
+              "Stitches leaves together with plant fibre"
+            ],
+            [
+              "Koel (cuckoo)",
+              "Builds no nest; lays eggs in a crow's nest"
+            ],
+            [
+              "Termite",
+              "Mound (anthill-like) of soil and saliva"
+            ],
+            [
+              "Rabbit, rat",
+              "Burrow in the ground"
+            ],
+            [
+              "Honeybee",
+              "Hive of wax cells"
+            ],
+            [
+              "Spider",
+              "Web of silk"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Children observe a nest from a distance and record its materials; nests are never disturbed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "access",
+      "title": "Who has a home",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Homelessness",
+              "text": "Pavement dwellers, migrant workers and families displaced by dams or disasters; Class V 'No Place for Us?' tells of a family displaced by a dam."
+            },
+            {
+              "label": "Housing schemes",
+              "text": "**Pradhan Mantri Awas Yojana – Gramin** (from 1 April 2016) gives money to rural families to build a pucca house."
+            },
+            {
+              "label": "Clean surroundings",
+              "text": "A home needs clean water, toilets, drainage and waste disposal."
+            },
+            {
+              "label": "In class",
+              "text": "Discuss what makes a house a home, avoiding judgement of children's housing."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmayg-assistance",
+              "claim": "PMAY-G unit assistance for building a house",
+              "value": "₹1.20 lakh in plain areas; ₹1.30 lakh in hilly and difficult areas",
+              "as_of": "2016-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match each house to the problem it solves: (1) stilt house, (2) bhunga, (3) flat-roofed stone house, (4) sloping tiled roof. Problems: (a) earthquakes, (b) floods, (c) heavy rain, (d) extreme cold with little rain.",
+          "steps": [
+            "Stilt house keeps the floor above water: (b).",
+            "Bhunga's round mud walls resist shaking: (a).",
+            "Flat-roofed thick stone house suits cold, dry Ladakh: (d).",
+            "Sloping roof sheds heavy rain: (c)."
+          ],
+          "answer": "1-b, 2-a, 3-d, 4-c."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "House-to-region matching: stilt–Assam, houseboat–Srinagar, bhunga–Kutch, flat roof–Ladakh; distractor puts sloping roofs in Rajasthan."
+            },
+            {
+              "angle": "Reason for a feature: stilts for floods, thick walls for cold; distractor cites 'tradition' or 'decoration'."
+            },
+            {
+              "angle": "Bird nests: koel uses a crow's nest; weaver male builds; tailorbird stitches leaves."
+            },
+            {
+              "angle": "Scenario: children from a slum are teased; the right option builds respect for all homes through discussion."
+            },
+            {
+              "angle": "Teaching shelter: compare houses with local climate using pictures and visits, not memorising lists."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
