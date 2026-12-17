@@ -158,8 +158,8 @@
             {
               "key": "bank-count",
               "claim": "Scheduled commercial banks by type (excluding RRBs)",
-              "value": "12 public sector, 21 private sector, about 44 foreign, 11 small finance, 6 payments banks",
-              "as_of": "2025-03-31",
+              "value": "12 public sector, 21 private sector, 44 foreign, 11 small finance, 5 payments banks",
+              "as_of": "2026-10-07",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"

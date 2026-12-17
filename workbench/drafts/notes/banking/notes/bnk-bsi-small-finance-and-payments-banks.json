@@ -26,7 +26,7 @@
     "RBI, Report on Trend and Progress of Banking in India (latest)"
   ],
   "one_line": "Payments banks take deposits up to ₹2 lakh a customer but cannot lend; small finance banks lend mainly to small borrowers. RBI licensed both in 2015 after the Nachiket Mor Committee.",
-  "est_minutes": 5,
+  "est_minutes": 6,
   "remember": [
     {
       "key": "mor",
@@ -164,7 +164,7 @@
           "rows": [
             [
               "Payments banks",
-              "Airtel, India Post, Fino, Paytm, Jio, NSDL"
+              "Airtel, India Post, Fino, Jio, NSDL"
             ],
             [
               "Small finance banks",
@@ -185,11 +185,11 @@
             },
             {
               "label": "Paytm Payments Bank",
-              "text": "Barred by RBI from taking fresh deposits or credits after **15 March 2024** for persistent non-compliance."
+              "text": "Barred from fresh deposits after **15 March 2024**; RBI **cancelled its licence on 24 April 2026**, the first payments bank to lose one."
             },
             {
               "label": "Path upward",
-              "text": "**AU Small Finance Bank** received in-principle approval in **August 2025** to become a universal bank; Fino Payments Bank has applied to become an SFB."
+              "text": "**AU Small Finance Bank** got in-principle approval in **August 2025** to become a universal bank and applied for the final licence in 2026. **Fino Payments Bank** got in-principle approval on **5 December 2025** to become an SFB."
             }
           ]
         },
@@ -199,8 +199,8 @@
             {
               "key": "sfb-pb-count",
               "claim": "Small finance banks and payments banks in operation",
-              "value": "11 small finance banks; 6 payments banks",
-              "as_of": "2025-03-31",
+              "value": "11 small finance banks; 5 payments banks (Paytm Payments Bank's licence cancelled in April 2026)",
+              "as_of": "2026-10-07",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"

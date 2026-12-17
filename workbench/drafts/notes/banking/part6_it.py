@@ -201,7 +201,7 @@ N("bnk-it-ai-analytics-in-banking", "Artificial intelligence and analytics in ba
       "Which is not a credit information company: CRISIL (it is a rating agency).",
       "SupTech tool of RBI: DAKSH.",
       "Match: SIA – SBI; EVA – HDFC Bank.")],
-  verify=[("FREE-AI report: release date (13 August 2025), chair, number of sutras and recommendations", "RBI press release and report, August 2025"),
+  verify=[("Chair of the FREE-AI committee (Dr Pushpak Bhattacharyya)", "FREE-AI report, letter of transmittal"),
           ("MuleHunter.AI launch date and uptake", "RBIH press releases; RBI Governor's statements, December 2024"),
           ("Chatbot names (SIA, EVA) and launch years", "SBI and HDFC Bank press releases, 2017")],
   overlap=[("general-knowledge: Computing and artificial intelligence (gk-sci-computing-and-artificial-intelligence); finance: Account Aggregator framework and Unified Lending Interface (fin-pay-*)",

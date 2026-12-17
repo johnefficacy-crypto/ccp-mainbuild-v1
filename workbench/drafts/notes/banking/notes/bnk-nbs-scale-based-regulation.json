@@ -24,8 +24,8 @@
     "RBI press releases listing NBFCs in the Upper Layer (annual)",
     "RBI Discussion Paper on Revised Regulatory Framework for NBFCs – A Scale-Based Approach, 22 January 2021"
   ],
-  "one_line": "Since 1 October 2022 RBI regulates NBFCs in four layers by size and risk: Base, Middle, Upper and Top; the ten largest NBFCs by assets are always in the Upper Layer.",
-  "est_minutes": 5,
+  "one_line": "Since 1 October 2022 RBI regulates NBFCs in four layers: Base, Middle, Upper and Top; since June 2026 every NBFC with assets of ₹1 lakh crore or more is in the Upper Layer.",
+  "est_minutes": 6,
   "remember": [
     {
       "key": "start",
@@ -47,8 +47,8 @@
     },
     {
       "key": "upper",
-      "prompt": "Which NBFCs always go to the Upper Layer?",
-      "answer": "The top ten NBFCs by asset size, plus others identified by RBI's parametric scoring.",
+      "prompt": "Which NBFCs go to the Upper Layer since June 2026?",
+      "answer": "Every NBFC with assets of ₹1,00,000 crore or more, government-owned ones included; the old top-ten-plus-scoring test was dropped.",
       "section_key": "layers"
     },
     {
@@ -102,7 +102,7 @@
             ],
             [
               "**Upper (NBFC-UL)**",
-              "**Top ten** NBFCs by assets, plus those RBI names using a **parametric scoring** of size, interconnectedness, complexity and other factors"
+              "NBFCs with assets of **₹1,00,000 crore** or more (since **24 June 2026**; earlier the top ten by assets plus a parametric score); government-owned NBFCs included"
             ],
             [
               "**Top (NBFC-TL)**",
@@ -116,8 +116,8 @@
             {
               "key": "ul-list",
               "claim": "NBFCs in the Upper Layer list",
-              "value": "15 NBFCs in the list for 2024-25",
-              "as_of": "2025-01-16",
+              "value": "17 NBFCs in the 2026-27 list, including REC, PFC, IRFC and HUDCO; no list was issued for 2025-26",
+              "as_of": "2026-08-06",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"
@@ -143,7 +143,7 @@
             },
             {
               "label": "Upper Layer adds",
-              "text": "**Common Equity Tier 1** of at least **9%**, a large-exposure framework, differential standard-asset provisioning, and mandatory **listing within three years** of being identified."
+              "text": "**Common Equity Tier 1** of at least **9%**, a large-exposure framework, differential standard-asset provisioning, and mandatory **listing within three years** of being identified (government-owned NBFCs are exempt from listing)."
             },
             {
               "label": "Stickiness",
@@ -159,12 +159,12 @@
       "blocks": [
         {
           "type": "worked_example",
-          "prompt": "Place each NBFC: (a) a non-deposit gold-loan company with assets of ₹800 crore; (b) a deposit-taking NBFC with assets of ₹300 crore; (c) an HFC with assets of ₹200 crore; (d) the fifth-largest NBFC in the country.",
+          "prompt": "Place each NBFC: (a) a non-deposit gold-loan company with assets of ₹800 crore; (b) a deposit-taking NBFC with assets of ₹300 crore; (c) an HFC with assets of ₹200 crore; (d) an NBFC with assets of ₹1.4 lakh crore.",
           "steps": [
             "(a) Non-deposit, below ₹1,000 crore: **Base Layer**.",
             "(b) Deposit-taking NBFCs are Middle Layer at any size: **Middle Layer**.",
             "(c) HFCs are Middle Layer at any size: **Middle Layer**.",
-            "(d) Top ten by assets: **Upper Layer**, and must list within three years."
+            "(d) Assets above ₹1 lakh crore: **Upper Layer**, and must list within three years unless government-owned."
           ],
           "answer": "Base, Middle, Middle, Upper."
         },
@@ -211,7 +211,7 @@
               "angle": "Asset threshold separating Base and Middle Layers: ₹1,000 crore (distractors: ₹500 crore, ₹100 crore)."
             },
             {
-              "angle": "Always in Upper Layer: the top ten NBFCs by asset size."
+              "angle": "Upper Layer threshold since June 2026: assets of ₹1 lakh crore (distractors: top ten by assets, ₹50,000 crore)."
             },
             {
               "angle": "Upper Layer NBFCs must list within three years; CET1 at least 9%."

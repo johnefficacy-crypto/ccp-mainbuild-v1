@@ -50,8 +50,8 @@ N("bnk-bsi-scheduled-non-scheduled-banks", "Scheduled and non-scheduled banks",
         ["Scheduled commercial banks", "Public sector, private sector, foreign, regional rural, small finance and payments banks"],
         ["Scheduled co-operative banks", "Scheduled urban co-operative banks and state co-operative banks"],
         ["Non-scheduled banks", "Most urban co-operative banks, district central co-operative banks and some local area banks"]]),
-     FIG(fig("bank-count", "Scheduled commercial banks by type (excluding RRBs)", "12 public sector, 21 private sector, about 44 foreign, 11 small finance, 6 payments banks",
-             as_of="2025-03-31", stale_by=SOON, inst="Reserve Bank of India"),
+     FIG(fig("bank-count", "Scheduled commercial banks by type (excluding RRBs)", "12 public sector, 21 private sector, 44 foreign, 11 small finance, 5 payments banks",
+             as_of="2026-10-07", stale_by=SOON, inst="Reserve Bank of India"),
          fig("rrb-count", "Number of Regional Rural Banks", "28, after the 'One State, One RRB' amalgamation from 1 May 2025",
              as_of="2025-05-01", stale_by=SOON, inst="Department of Financial Services; NABARD"))),
    S("apply", "Applying it",
@@ -72,8 +72,7 @@ N("bnk-bsi-scheduled-non-scheduled-banks", "Scheduled and non-scheduled banks",
       "CRR of non-scheduled banks: Section 18 of the BR Act.",
       "Which is not a scheduled commercial bank: a district central co-operative bank.",
       "Provision for inclusion and exclusion: Section 42(6) of the RBI Act.")],
-  verify=[("Counts of scheduled commercial banks by type (12 PSBs, 21 private, about 44 foreign, 11 SFBs, 6 payments banks)", "RBI list of banks in India; Report on Trend and Progress of Banking 2025-26"),
-          ("28 RRBs after the 2025 amalgamation", "DFS notification of April 2025; NABARD RRB list")],
+  verify=[],
   overlap=[("finance and financial-sector-acts: no note on scheduled status (checked)", "Written from the RBI Act text for a clerk-level reader.")])
 
 # 2 ── Public, private and foreign ─────────────────────────────────────────
@@ -130,8 +129,7 @@ N("bnk-bsi-public-private-foreign-banks", "Public sector, private and foreign ba
       "Match anchor to merged bank: Canara – Syndicate; Union – Andhra and Corporation; Indian – Allahabad.",
       "Which is not a public sector bank: IDBI Bank (now private).",
       "First foreign bank WOS in India: SBM Bank (India); FDI cap in private banks: 74%.")],
-  verify=[("21 private sector banks; foreign bank count", "RBI list of banks in India (latest)"),
-          ("IDBI Bank strategic sale status (any change of control after June 2026 would change nothing in classification but may be asked)", "DIPAM and RBI press releases on IDBI Bank disinvestment")],
+  verify=[("IDBI Bank strategic sale status (any change of control after June 2026 would change nothing in classification but may be asked)", "DIPAM and RBI press releases on IDBI Bank disinvestment")],
   overlap=[("finance: no ownership-structure note (checked); general-knowledge economy notes touch nationalisation only in passing", "This note carries the ownership history and the 2017–2020 mergers.")])
 
 # 3 ── Co-operative and RRBs ───────────────────────────────────────────────
@@ -188,8 +186,7 @@ N("bnk-bsi-cooperative-banks-and-rrbs", "Co-operative banks and Regional Rural B
       "Which body supervises RRBs and rural co-operative banks: NABARD (distractors: RBI, SIDBI, the Registrar).",
       "Which is not a bank: Primary Agricultural Credit Society.",
       "UCB tiers by deposit size, four tiers from December 2022.")],
-  verify=[("28 RRBs after the fourth amalgamation phase, effective 1 May 2025", "DFS Gazette notifications, April 2025; NABARD list of RRBs"),
-          ("UCB tier thresholds (₹100 crore, ₹1,000 crore, ₹10,000 crore)", "RBI circular on revised regulatory framework for UCBs, 1 December 2022"),
+  verify=[("UCB tier thresholds (₹100 crore, ₹1,000 crore, ₹10,000 crore)", "RBI circular on revised regulatory framework for UCBs, 1 December 2022"),
           ("NUCFDC as RBI-recognised umbrella organisation; PACS model bye-laws allowing more than 25 activities", "RBI press release on NUCFDC; Ministry of Co-operation (cooperation.gov.in) PACS pages")],
   overlap=[("finance: Payments banks and other differentiated banks (fin-bank-payments-banks-differentiated-banks)",
             "That note gives RRBs one bullet; this one covers the co-operative structure, dual control and RRB origin in full.")])
@@ -222,14 +219,14 @@ N("bnk-bsi-small-finance-and-payments-banks", "Small finance banks and payments 
          fig("sfb-psl", "Priority sector target for small finance banks", "60% of ANBC", as_of="2025-04-01", stale_by=YEAR, inst="Reserve Bank of India"))),
    S("banks", "The banks",
      T(["Type", "Banks"], [
-        ["Payments banks", "Airtel, India Post, Fino, Paytm, Jio, NSDL"],
+        ["Payments banks", "Airtel, India Post, Fino, Jio, NSDL"],
         ["Small finance banks", "AU, Equitas, Ujjivan, Jana, Suryoday, ESAF, Utkarsh, Capital, North East, Unity, Shivalik"]]),
      B(("Firsts", "**Capital Small Finance Bank** was the first SFB to start (**24 April 2016**); **Airtel Payments Bank** was the first payments bank to launch (pilot from November 2016). **India Post Payments Bank** began on **1 September 2018**."),
        ("Unity SFB", "Set up in **2021** to take over the failed Punjab and Maharashtra Co-operative Bank; the first such resolution by a new SFB."),
-       ("Paytm Payments Bank", "Barred by RBI from taking fresh deposits or credits after **15 March 2024** for persistent non-compliance."),
-       ("Path upward", "**AU Small Finance Bank** received in-principle approval in **August 2025** to become a universal bank; Fino Payments Bank has applied to become an SFB.")),
-     FIG(fig("sfb-pb-count", "Small finance banks and payments banks in operation", "11 small finance banks; 6 payments banks",
-             as_of="2025-03-31", stale_by=SOON, inst="Reserve Bank of India"))),
+       ("Paytm Payments Bank", "Barred from fresh deposits after **15 March 2024**; RBI **cancelled its licence on 24 April 2026**, the first payments bank to lose one."),
+       ("Path upward", "**AU Small Finance Bank** got in-principle approval in **August 2025** to become a universal bank and applied for the final licence in 2026. **Fino Payments Bank** got in-principle approval on **5 December 2025** to become an SFB.")),
+     FIG(fig("sfb-pb-count", "Small finance banks and payments banks in operation", "11 small finance banks; 5 payments banks (Paytm Payments Bank's licence cancelled in April 2026)",
+             as_of="2026-10-07", stale_by=SOON, inst="Reserve Bank of India"))),
    S("apply", "Applying it",
      WE("A customer has ₹1.8 lakh in a payments bank and receives ₹50,000. She also asks the bank for a ₹20,000 personal loan. What happens?",
         ["The balance would become ₹2.3 lakh, above the ₹2 lakh end-of-day cap.",
@@ -246,8 +243,7 @@ N("bnk-bsi-small-finance-and-payments-banks", "Small finance banks and payments 
       "Which is not a payments bank: AU (it is an SFB).",
       "First SFB to commence business: Capital Small Finance Bank, 2016.",
       "Minimum capital: payments bank ₹100 crore; SFB ₹200 crore.")],
-  verify=[("Lists and counts of SFBs (11) and payments banks (6), including any exit or conversion after June 2026", "RBI list of banks; RBI press releases on AU SFB transition and Fino conversion"),
-          ("AU SFB in-principle approval to convert to a universal bank, August 2025; final licence status", "RBI press release, August 2025, and later")],
+  verify=[],
   overlap=[("finance: Payments banks and other differentiated banks (fin-bank-payments-banks-differentiated-banks)",
             "That note covers capital, investment and conversion criteria; this one lists the banks, the firsts and the exam traps, repeating only the headline limits.")])
 

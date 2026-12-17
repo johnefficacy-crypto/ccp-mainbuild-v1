@@ -80,7 +80,7 @@ N("bnk-fis-structure-indian-financial-system", "Structure of the Indian financia
       "Money market maturity: up to one year.",
       "Regulator of commodity derivatives: SEBI (FMC merged 2015).",
       "Abbreviations: IRDAI, PFRDA, IFSCA, FSDC.")],
-  verify=[("Heads of RBI, SEBI and IRDAI", "rbi.org.in, sebi.gov.in, irdai.gov.in (About / Chairperson pages)")],
+  verify=[],
   overlap=[("financial-sector-acts: SEBI, IRDA, PFRDA and IFSCA Act notes (fsa-*); finance: money market notes (fin-mm-*)",
             "Those notes cover each law and instrument in depth; this note is the one-page map of components and regulators.")])
 

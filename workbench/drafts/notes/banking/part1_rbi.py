@@ -62,8 +62,8 @@ N("bnk-rbi-issuer-of-currency-note-issue", "RBI as issuer of currency: note issu
      B(("Demonetisation, 2016", "Old **₹500 and ₹1,000** notes stopped being legal tender from midnight of **8 November 2016**. New ₹2,000 and ₹500 notes of the Mahatma Gandhi (New) Series followed."),
        ("₹2,000 withdrawal, 2023", "On **19 May 2023** RBI withdrew ₹2,000 notes from circulation under its Clean Note Policy. They **remain legal tender**; this was not demonetisation."),
        ("Digital rupee", "The Finance Act, 2022 widened 'bank note' in the RBI Act to include the digital form; the e-rupee is covered in the digital payments note.")),
-     FIG(fig("rs2000", "Status of ₹2,000 banknotes", "Withdrawn from circulation from 19 May 2023; still legal tender, exchangeable at RBI issue offices",
-             as_of="2023-05-19", stale_by=SOON, inst="Reserve Bank of India"))),
+     FIG(fig("rs2000", "Status of ₹2,000 banknotes", "Withdrawn from 19 May 2023; 98.47% returned by 30 April 2026; still legal tender, exchangeable at RBI issue offices",
+             as_of="2026-04-30", stale_by=SOON, inst="Reserve Bank of India"))),
    S("apply", "Applying it",
      WE("A question lists four statements: (1) RBI issues ₹1 notes; (2) coins are issued by the Government; (3) ₹2,000 notes ceased to be legal tender in 2023; (4) the RBI Act allows notes up to ₹10,000. Which are correct?",
         ["(1) Wrong: the ₹1 note is a Government of India note signed by the Finance Secretary.",
@@ -81,7 +81,7 @@ N("bnk-rbi-issuer-of-currency-note-issue", "RBI as issuer of currency: note issu
       "Signature on the ₹1 note: Finance Secretary; on other notes: RBI Governor.",
       "Match press to place: BRBNMPL – Mysuru, Salboni; SPMCIL – Nashik, Dewas.",
       "Minimum reserve: ₹200 crore, gold ₹115 crore (distractors: 40% proportional reserve, ₹85 crore).")],
-  verify=[("₹2,000 notes remain legal tender and exchangeable at RBI issue offices", "RBI press releases on ₹2000 withdrawal status (rbi.org.in, latest monthly update)")],
+  verify=[],
   overlap=[("finance: RBI Act 1934 — constitution, note issue, functions (fin-bank-rbi-act-constitution-note-issue-functions)",
             "That note maps the Act's sections; this one covers who issues, prints and distributes currency and the 2016 and 2023 episodes.")])
 
@@ -137,7 +137,7 @@ N("bnk-rbi-banker-to-government-and-banks", "RBI as banker to the government and
       "Which is not a banker-to-banks function: issuing currency (that is a separate function).",
       "e-Kuber is RBI's core banking solution (distractors: Finacle, NDS-OM, SFMS).")],
   verify=[("A State may stay in overdraft for at most 14 consecutive working days", "RBI Master Circular on WMA and Overdraft for State Governments (latest)"),
-          ("Policy rates in the figures block (repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, CRR 3%, SLR 18%) taken from the guide's December 2026 flag", "RBI Monetary Policy Statement, December 2026")],
+          ],
   overlap=[("economics: Direct vs indirect monetary instruments (eco-money-direct-indirect-instruments)",
             "That note explains instruments; this one covers the account-keeping, debt management and lender-of-last-resort roles."),
            ("finance: RBI Act 1934 overview (fin-bank-rbi-act-constitution-note-issue-functions)", "Sections are only named here; the finance note maps them.")])
@@ -196,8 +196,7 @@ N("bnk-rbi-monetary-authority-mpc-rates", "RBI as monetary authority: the MPC, p
       "Floor of the LAF corridor: SDF (distractor: reverse repo, which is no longer the floor).",
       "Which is a qualitative tool: moral suasion (distractors: CRR, OMO, repo).",
       "Section 45ZB: MPC; Section 42: CRR; Section 24 of BR Act: SLR.")],
-  verify=[("Policy rates from the guide's December 2026 flag", "RBI Monetary Policy Statement and MPC resolution, December 2026"),
-          ("External MPC members (Ram Singh, Saugata Bhattacharya, Nagesh Kumar)", "RBI MPC page; Gazette notification of appointment")],
+  verify=[],
   overlap=[("economics: Inflation targeting framework and the MPC (eco-mp-inflation-targeting-framework-mpc)",
             "That note explains why and how targeting works; this one gives the exam facts on members, rates and tools."),
            ("economics: Direct vs indirect monetary instruments (eco-money-direct-indirect-instruments)", "Instruments are listed in one table here; the classification and reasoning stay there.")])

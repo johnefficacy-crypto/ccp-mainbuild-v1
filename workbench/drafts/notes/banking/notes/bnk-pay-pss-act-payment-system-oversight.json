@@ -129,8 +129,8 @@
             {
               "key": "prb",
               "claim": "Board through which RBI regulates payment systems",
-              "value": "Payments Regulatory Board of six members, chaired by the Governor, replacing the BPSS",
-              "as_of": "2025-05-01",
+              "value": "Payments Regulatory Board of six members, chaired by the Governor, replacing the BPSS from 9 May 2025",
+              "as_of": "2025-09-30",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"

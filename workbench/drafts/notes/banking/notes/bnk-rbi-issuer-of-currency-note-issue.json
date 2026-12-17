@@ -200,8 +200,8 @@
             {
               "key": "rs2000",
               "claim": "Status of ₹2,000 banknotes",
-              "value": "Withdrawn from circulation from 19 May 2023; still legal tender, exchangeable at RBI issue offices",
-              "as_of": "2023-05-19",
+              "value": "Withdrawn from 19 May 2023; 98.47% returned by 30 April 2026; still legal tender, exchangeable at RBI issue offices",
+              "as_of": "2026-04-30",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"

@@ -18,6 +18,24 @@ LEAST_SURE = [
      "Counts of banks by type move every year (mergers, SFB to universal bank, RRB amalgamation, payments bank exits); the figures block carries the drafter's mid-2026 counts."),
 ]
 
+VERIFICATION_PASS = [
+    "## Verification pass (2026-12-18, web search)", "",
+    "Checked in chat against RBI press releases, DFS/NSE filings and news reports. Rows above are what is still open.", "",
+    "**Corrected in the notes:**", "",
+    "- Payments banks: 6 → **5**. RBI cancelled Paytm Payments Bank's licence on 24 April 2026 and dropped it from the Second Schedule in October 2026 (bank counts, SFB/PB note, list of payments banks).",
+    "- Fino Payments Bank: in-principle approval to convert into an SFB on 5 December 2025 (was 'has applied'). AU SFB: applied for the final universal-bank licence in 2026; none granted as of September 2026.",
+    "- EXIM Bank: Harsha Bangari's extended term ended in September 2026; DMD Tarun Sharma holds additional charge until 9 March 2027; FSIB invited applications (closing 21 December 2026).",
+    "- **NBFC Upper Layer:** from 24 June 2026 the test is assets of ₹1,00,000 crore or more, replacing top-ten-plus-parametric-scoring; government-owned NBFCs included and exempt from listing. The 2026-27 list (6 August 2026) has 17 NBFCs; no 2025-26 list was issued. One-line, remember item, table, figure, example and how-asked line rewritten.",
+    "- UPI volume: 24.72 billion in November 2026, record 25.47 billion in October 2026 (was about 20 billion, August 2025).",
+    "- Forex reserves record: US$ 785.71 billion, week ended 4 September 2026 (was US$ 704.89 billion, September 2024).",
+    "- SIDBI CMD Manoj Mittal: from 27 July 2024 (figure date was 2023).",
+    "",
+    "**Confirmed as drafted:** policy rates after the 4 December 2026 hike; external MPC members (Ram Singh, Saugata Bhattacharya, Nagesh Kumar); ₹2,000 notes still legal tender (98.47% returned by 30 April 2026); 12 PSBs, 21 private, 44 foreign, 11 SFBs, 28 RRBs; NABARD Chairman Shaji K.V.; Payments Regulatory Board (in force 9 May 2025, six members, first meeting 5 January 2026); FREE-AI report of 13 August 2025 with 7 sutras and 26 recommendations; IRDAI Chairman Ajay Seth; RBI Governor Sanjay Malhotra.",
+    "",
+    "**Live neighbour to fix separately:** `fin-bank-scale-based-regulation-nbfc` (finance, live) still gives the old top-ten Upper Layer test.",
+    "",
+]
+
 notes, VERIFY, OVERLAP, ORDER = [], [], [], []
 for f in sorted(BASE.glob('part*.py')):
     m = importlib.import_module(f.stem)
@@ -65,8 +83,9 @@ def review(out):
         L.append("None. Every row of `units('banking')` has a note.")
     L += ["", "## Least sure", "", *[f"- **{c}**: {why}" for c, why in LEAST_SURE], "",
           "## Notes on the kit", "",
-          "- Policy rates are quoted as the guide's §5 standing flag states them (repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, CRR 3%, SLR 18%, December 2026 policy). The drafter could not confirm them independently.",
+          "- Policy rates (repo 6.00%, SDF 5.75%, MSF and Bank Rate 6.25%, after the 50 bp hike of 4 December 2026) confirmed in the verification pass below.",
           "- `revised_at` on every figure is the kit's fixed `REV` (2026-12-13); figures therefore carry `as_of` dates no later than that.", ""]
+    L += VERIFICATION_PASS
     (BASE / 'REVIEW.md').write_text('\n'.join(L), encoding='utf-8')
     return total
 
