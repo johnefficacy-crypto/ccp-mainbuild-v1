@@ -133,3 +133,40 @@ Many units are politically contested (communalism, secularism, reservation, fede
 - `upsc-cse-mains-gs1`, Modern Indian History, id `5fbcda9e-…`: the unit name is cut off ("East India Company's administrative expansions (Regulating Act 1773"). Cover the Regulating Act 1773 through the Charter Acts to 1853.
 - `upsc-cse-mains-gs2`, Union and State Executive…: two units named "Constitutional bodies" (`a2c93b38-…`) and "Constitutional Bodies" (`e957f7b7-…`). Write the first on the Election Commission, UPSC and State PSCs, and Finance Commission; the second on the CAG, Attorney General and Advocate General, the National Commissions for SCs, STs and Backward Classes, and the GST Council. Flag both in `REVIEW.md`.
 - `upsc-cse-mains-gs3`, Internal Security: "Data protection, trafficking and the credit cycle" mixes three subjects; cover data protection and human/drug trafficking as security issues and treat the credit cycle in one short section. Flag it.
+
+## 10. Wave 3 subjects (decision C11): banking, teaching aptitude, CTET
+
+Four subjects: `banking` (30 units), `teaching-research-aptitude` (48), `child-development-pedagogy` (70), `environmental-studies` (9). `units('<subject-slug>')` lists them.
+
+**Topic-level units.** Six units are topics with no microtopics (five in `environmental-studies`, "Comprehension" in `teaching-research-aptitude`). Their catalogue row has an empty `microtopic_id`. Pass `unit_id(row)` to `note()` for every unit; for these it is the topic id, and the note's `topic_ref` carries the topic only (C1). Record the same id in `done.csv`.
+
+**card_code prefixes.** `bnk-`, `tra-`, `cdp-`, `evs-`, then a short topic tag and the slug: `bnk-dfi-nabfid`, `tra-res-research-ethics`, `cdp-ped-lang-remedial-teaching`, `evs-water`. Unique in the repo, ≤ 60 chars.
+
+### 10.1 Banking (`banking`)
+
+- Reader: an IBPS / SBI / RBI Assistant aspirant. Pitch below the regulatory notes: what an institution is, who owns and regulates it, what it does, the two or three numbers a question can turn on.
+- Sources: RBI Act 1934 and Banking Regulation Act 1949 (sections), Payment and Settlement Systems Act 2007, RBI master directions and FAQs, NPCI product pages, the Acts setting up NABARD, SIDBI, EXIM Bank, NHB and NaBFID, RBI Annual Report and Report on Trend and Progress of Banking.
+- **Overlap first (§6).** Before each unit, check `financial-sector-acts`, `financial-awareness`, `finance` and `economics` in `done.csv` (RBI functions, PSS Act, NBFC scale-based regulation, DFIs and digital payments are all partly covered there). Take the exam-awareness angle (what the institution is and does, recent changes, how it is asked) and name the neighbour in one sentence. Never restate a section-by-section law note.
+- Dated figures (repo and other policy rates, UPI volumes, number of banks by type, NBFC layer thresholds) go in `figures` with `stale_by` ≤ 6 months and a line in `REVIEW.md` "Facts to verify".
+- `how-asked`: banking-exam MCQ styles — direct fact, "which of the following is not", matching institution to function, abbreviation expansion.
+
+### 10.2 Teaching and research aptitude (`teaching-research-aptitude`, UGC NET Paper 1)
+
+- Follows the ten-unit UGC NET Paper 1 syllabus. Sources: UGC NET Paper 1 syllabus (NTA), NEP 2020, UGC regulations and schemes (named), the Environment (Protection) Act 1986 and NAPCC, SDG texts, standard research-methods references.
+- Logical reasoning (Indian logic: pramanas, anumana, structure of arguments) gets full concept notes with Sanskrit terms in `key_terms`.
+- **Mathematical aptitude, series and data interpretation units are concept notes only**: what is tested, the method in steps, one `worked_example`. No drill sets; practice lives in Interactive Practice (C8 spirit).
+- `how-asked`: NTA styles — statement sets, assertion–reason, matching lists (List I / List II), arrange-in-sequence, and passage-based sets.
+- Overlap: environment units may draw on `upsc-prelims-geo-env`, ICT units on `computer-knowledge`. Different angle, one-sentence cross-reference.
+
+### 10.3 Child development and pedagogy (`child-development-pedagogy`, CTET Paper I and II)
+
+- Follows the CTET syllabus wording. Sources: CTET information bulletin syllabus, NCF 2005 and NCF-SE 2023, NEP 2020, RTE Act 2009 (sections), RPwD Act 2016 (for inclusion), NCERT and CBSE CCE material, primary works of Piaget, Vygotsky, Kohlberg, Gardner (theory names, stages, key terms).
+- Theory units: thinker, core idea, stages or constructs in a table, classroom implication, common misreading. `confusion_pair` blocks are expected (assimilation vs accommodation; assessment for vs of learning; ZPD vs scaffolding).
+- Pedagogy-of-subject units (Language, Mathematics, EVS, Science, Social Studies): principle → what it looks like in a primary or upper-primary classroom → what CTET rewards (child-centred, constructivist option) and the distractor it uses.
+- `how-asked`: CTET is scenario-led — "A teacher notices … what should she do?" Give the pattern of the right option and the trap.
+- These notes are not visible to any learner until CTET's syllabus rows are placed (CTET 2026 (II) pack); write them anyway.
+
+### 10.4 Environmental studies (`environmental-studies`, CTET Paper I EVS content)
+
+- Six CTET themes (Family and Friends, Food, Shelter, Water, Travel, Things We Make and Do) at the level of NCERT EVS for classes III–V. Content knowledge a primary teacher needs, plus one line per section on how the theme is taught (link to the EVS pedagogy units in `child-development-pedagogy`).
+- Five of the nine units are topic-level (one note per theme); keep each within 1,100 words by choosing the facts CTET actually asks.
