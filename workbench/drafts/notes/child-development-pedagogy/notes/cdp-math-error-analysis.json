@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-error-analysis",
+  "title": "Error analysis in mathematics learning and teaching",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "3c3e09cb-ccca-476c-8f32-28f914d88e17",
+    "microtopic_name": "Error analysis and related aspects of learning and teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "J. S. Brown and R. R. Burton, diagnostic models for procedural 'bugs' in arithmetic (1978)"
+  ],
+  "one_line": "Error analysis studies children's mistakes to find the faulty rule or concept behind them; most mathematics errors are systematic, not careless, and guide what to reteach.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "defn",
+      "prompt": "What is error analysis?",
+      "answer": "Examining children's errors to find their pattern and the misconception or faulty procedure that causes them.",
+      "section_key": "what"
+    },
+    {
+      "key": "types",
+      "prompt": "Name four types of mathematics errors.",
+      "answer": "Careless slips, factual errors, procedural errors and conceptual errors.",
+      "section_key": "types"
+    },
+    {
+      "key": "smaller",
+      "prompt": "What error is 52 − 27 = 35?",
+      "answer": "Subtracting the smaller digit from the larger in each column instead of regrouping.",
+      "section_key": "examples"
+    },
+    {
+      "key": "fraction",
+      "prompt": "What error is 1/2 + 1/3 = 2/5?",
+      "answer": "Adding numerators and denominators separately: whole-number thinking applied to fractions.",
+      "section_key": "examples"
+    },
+    {
+      "key": "decimal",
+      "prompt": "What misconception lies behind 0.25 > 0.5?",
+      "answer": "Treating decimals as whole numbers: 25 is more than 5.",
+      "section_key": "examples"
+    },
+    {
+      "key": "bug",
+      "prompt": "What is a 'buggy' procedure?",
+      "answer": "A systematic but faulty rule a child applies consistently (Brown and Burton, 1978).",
+      "section_key": "what"
+    },
+    {
+      "key": "use",
+      "prompt": "How should a teacher use errors?",
+      "answer": "Diagnose the cause, discuss it with children, and reteach with models that challenge the misconception.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What error analysis is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Children's wrong answers are rarely random. They usually follow a **rule** that the child believes is correct. **Error analysis** looks across a child's answers to find that rule. **Brown and Burton (1978)** called such consistent faulty procedures **bugs**. NCF 2005 treats errors as windows into children's thinking."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of error",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Description",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Careless slip",
+              "Random; child corrects when pointed out",
+              "Copies 47 as 74 once"
+            ],
+            [
+              "Factual",
+              "Wrong recall of a fact",
+              "7 × 8 = 54"
+            ],
+            [
+              "Procedural",
+              "Wrong steps in an algorithm",
+              "Forgets to carry"
+            ],
+            [
+              "Conceptual",
+              "Wrong understanding of an idea",
+              "Thinks a longer decimal is larger"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Common systematic errors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Error",
+            "Faulty rule"
+          ],
+          "rows": [
+            [
+              "52 − 27 = 35",
+              "Subtract smaller digit from larger in each column"
+            ],
+            [
+              "1/2 + 1/3 = 2/5",
+              "Add tops and bottoms"
+            ],
+            [
+              "0.25 > 0.5",
+              "Longer decimal is bigger"
+            ],
+            [
+              "305 read as 'thirty-five'",
+              "Zero as placeholder not understood"
+            ],
+            [
+              "Area = perimeter",
+              "Confuses measuring the inside with the boundary"
+            ],
+            [
+              "3 × 0.5 > 3",
+              "Multiplication always makes bigger"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Slip",
+            "definition": "Random, careless error the child corrects when noticed."
+          },
+          "b": {
+            "term": "Systematic error",
+            "definition": "Consistent error from a faulty rule or concept."
+          },
+          "difference": "Slips are random; systematic errors repeat in a pattern.",
+          "test": "Does the same error recur across similar items?",
+          "common_error": "Calling every wrong answer careless and ordering more practice."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Using errors in teaching",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Collect and sort errors across the class to see common patterns."
+            },
+            {
+              "text": "Ask the child to explain the method aloud: the rule becomes visible."
+            },
+            {
+              "text": "Create **cognitive conflict**: 'If 1/2 + 1/3 = 2/5, is 2/5 more or less than 1/2?'"
+            },
+            {
+              "text": "Reteach the concept with materials: base-ten blocks for regrouping, fraction strips for fractions."
+            },
+            {
+              "text": "Discuss errors openly in class without shame; 'my favourite mistake' routines normalise errors."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 child's answers: 63 − 28 = 45, 71 − 36 = 45, 54 − 17 = 43. Analyse.",
+          "steps": [
+            "In each, the child subtracts smaller from larger digit in the ones column (8 − 3, 6 − 1, 7 − 4).",
+            "The tens are subtracted correctly; no regrouping is done.",
+            "Concept gap: place value and regrouping.",
+            "Reteach with bundles of ten sticks: open a bundle to get ten ones."
+          ],
+          "answer": "Systematic 'smaller from larger' bug; reteach regrouping with concrete materials."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should errors be marked with a red cross and corrected?",
+              "a": "Marking alone does not change the faulty rule. Diagnose and discuss; let the child see why the rule fails."
+            },
+            {
+              "q": "Can errors be useful to the whole class?",
+              "a": "Yes. Discussing an anonymous common error helps many children who hold the same idea."
+            },
+            {
+              "q": "Why do children cling to wrong rules?",
+              "a": "The rules often worked in earlier contexts (whole numbers), so children over-apply them until shown why they fail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "record",
+      "title": "Recording and acting on errors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A teacher can keep an **error log**: the item, the wrong answer, the likely rule, and the planned response. Patterns across the class decide whole-class reteaching; individual patterns decide small-group work. Errors seen again after reteaching show that the misconception was not addressed at its root, so a different model or material is needed."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a factual error such as 7 × 8 = 54 worth analysing?",
+              "a": "Yes, briefly: it may show weak recall strategies; patterns and derived facts (7 × 8 = 7 × 4 × 2) help more than repetition alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Errors are systematic and show thinking; trap 'errors are due to carelessness'."
+            },
+            {
+              "angle": "Identify the faulty rule from a set of answers."
+            },
+            {
+              "angle": "Best response: diagnose and reteach the concept; trap 'more drill of the same sums'."
+            },
+            {
+              "angle": "1/2 + 1/3 = 2/5 shows whole-number thinking."
+            },
+            {
+              "angle": "Classify error: conceptual vs procedural vs slip."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -18,3 +18,12 @@ NCFSE = "National Curriculum Framework for School Education 2023 (NCERT)"
 NEP = "National Education Policy 2020 (Ministry of Education)"
 RTE = "Right of Children to Free and Compulsory Education Act, 2009"
 RPWD = "Rights of Persons with Disabilities Act, 2016"
+
+
+def add_extra(notes, *extras):
+    """Insert extra sections (dicts keyed by card_code) just before each note's final how-asked section."""
+    for n in notes:
+        add = [sec for ex in extras for sec in ex.get(n['card_code'], [])]
+        if add:
+            n['sections'][-1:-1] = add
+    return notes

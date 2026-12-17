@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-evaluation-formal-informal",
+  "title": "Evaluation in mathematics: formal and informal methods",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "291c4f7c-2b9f-4192-9ca0-f2386c8e1369",
+    "microtopic_name": "Evaluation through formal and informal methods"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "NCERT, Continuous and Comprehensive Evaluation: exemplar package in mathematics (primary)"
+  ],
+  "one_line": "Formal methods (tests, written tasks) and informal methods (observation, conversation, journals, projects) together show how children think in mathematics; NCF 2005 asks evaluation to test reasoning, not only answers.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "formal",
+      "prompt": "Give examples of formal evaluation in mathematics.",
+      "answer": "Unit tests, term examinations, written assignments, quizzes.",
+      "section_key": "methods"
+    },
+    {
+      "key": "informal",
+      "prompt": "Give examples of informal evaluation.",
+      "answer": "Observation during activities, oral questions, interviews, maths journals, games and projects.",
+      "section_key": "methods"
+    },
+    {
+      "key": "process",
+      "prompt": "What should maths evaluation look at besides the answer?",
+      "answer": "The process: strategy, reasoning, representation and explanation.",
+      "section_key": "principles"
+    },
+    {
+      "key": "open",
+      "prompt": "Why include open-ended items?",
+      "answer": "They allow multiple solutions and show depth of understanding and creativity.",
+      "section_key": "principles"
+    },
+    {
+      "key": "journal",
+      "prompt": "What is a maths journal?",
+      "answer": "A notebook where children write or draw how they solved problems and what they learnt or found hard.",
+      "section_key": "methods"
+    },
+    {
+      "key": "crude",
+      "prompt": "What did NCF 2005 criticise in maths assessment?",
+      "answer": "Crude tests that reward mechanical computation and recall.",
+      "section_key": "principles"
+    },
+    {
+      "key": "interview",
+      "prompt": "What is a clinical interview in maths?",
+      "answer": "One-to-one questioning that probes how a child thinks about a problem, as Piaget did.",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "methods",
+      "title": "Formal and informal methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Formal",
+            "Informal"
+          ],
+          "rows": [
+            [
+              "Planned tests and examinations",
+              "Observation during activities and games"
+            ],
+            [
+              "Written tasks with marks",
+              "Oral questions and discussion"
+            ],
+            [
+              "Fixed time and format",
+              "Ongoing, flexible"
+            ],
+            [
+              "Results recorded and reported",
+              "Notes, checklists, anecdotal records"
+            ],
+            [
+              "Mostly summative",
+              "Mostly formative"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Maths journal",
+              "definition": "Children write or draw how they solved problems and what they found difficult."
+            },
+            {
+              "term": "Portfolio",
+              "definition": "Collection of children's mathematical work over time."
+            },
+            {
+              "term": "Clinical interview",
+              "definition": "One-to-one probing of a child's thinking, following up on answers."
+            },
+            {
+              "term": "Project",
+              "definition": "Extended task, such as surveying shop prices and making a graph."
+            },
+            {
+              "term": "Rubric",
+              "definition": "Criteria and levels for judging problem solving or explanation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assess understanding, not only procedure",
+              "text": "Ask 'Why does it work?' and 'Show it another way.'"
+            },
+            {
+              "label": "Look at process",
+              "text": "Credit strategy, reasoning and representation as well as the answer."
+            },
+            {
+              "label": "Use open-ended items",
+              "text": "'Make three different sums whose answer is 24.'"
+            },
+            {
+              "label": "Use errors",
+              "text": "Analyse wrong answers to diagnose thinking."
+            },
+            {
+              "label": "Be continuous",
+              "text": "Part of daily teaching (CCE), not only term tests."
+            },
+            {
+              "label": "Reduce fear",
+              "text": "Time pressure and public ranking increase anxiety."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Closed item",
+            "definition": "One correct answer by one expected method: 'Find 24 ÷ 6.'"
+          },
+          "b": {
+            "term": "Open-ended item",
+            "definition": "Many correct answers or methods: 'Make a story for 24 ÷ 6.'"
+          },
+          "difference": "Closed checks a skill; open reveals understanding.",
+          "test": "Could two children give different correct answers?",
+          "common_error": "Thinking open items cannot be scored fairly."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "To assess understanding of area in Class 5, which task is best? (a) Find the area of a 6 cm × 4 cm rectangle. (b) Draw two different shapes on squared paper, each with area 12 square units, and explain how you know.",
+          "steps": [
+            "(a) tests recall of the formula and multiplication.",
+            "(b) tests the concept of area as covering, allows several answers, and asks for explanation.",
+            "(b) also shows whether the child confuses area with perimeter."
+          ],
+          "answer": "(b): it is open-ended and reveals understanding."
+        },
+        {
+          "type": "paragraph",
+          "text": "An informal check during the lesson, such as watching how children count squares, often tells the teacher more than a written test. Combining both gives a fuller picture."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is informal evaluation less reliable?",
+              "a": "It is less standardised but gives richer evidence about thinking; recording observations systematically makes it dependable."
+            },
+            {
+              "q": "Should marks be given for the method if the answer is wrong?",
+              "a": "Yes. Credit for correct reasoning encourages thinking and shows exactly where the error occurred."
+            },
+            {
+              "q": "How can children assess themselves in maths?",
+              "a": "Through checklists ('I can…'), journals and by checking answers using another method."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "records",
+      "title": "Keeping records of informal evaluation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Informal evaluation becomes useful when it is **recorded**. A simple class checklist with skills down the side and names across the top, ticked during activities, shows who needs help. Short anecdotal notes ('Asha counted on from 8 instead of from 1') capture strategies. Portfolios with dated samples show growth over a term. These records inform both teaching and reporting to parents."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Checklist",
+              "definition": "List of skills or behaviours marked as observed or not."
+            },
+            {
+              "term": "Anecdotal record",
+              "definition": "Brief, dated note of a significant observation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What does a good maths test item look like?",
+              "a": "It is clear, set in a meaningful context, tests one idea at a time, and lets the child show reasoning, such as 'Explain how you know'."
+            },
+            {
+              "q": "Should children be told the marking criteria?",
+              "a": "Yes. Sharing criteria helps them understand what quality work looks like and supports self-assessment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best maths assessment: tests understanding and process; trap 'speed tests of tables'."
+            },
+            {
+              "angle": "Identify informal method: observation during a game."
+            },
+            {
+              "angle": "Open-ended item from a list: 'make different sums with answer 24'."
+            },
+            {
+              "angle": "NCF 2005 criticised crude assessment based on computation."
+            },
+            {
+              "angle": "Maths journal records children's thinking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
