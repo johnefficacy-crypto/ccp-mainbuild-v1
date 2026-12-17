@@ -79,7 +79,10 @@ function initialHints(questions) {
   return out;
 }
 
-const STIMULUS_CAPTION = { passage: "Passage", caselet: "Caselet", table: "Table" };
+const STIMULUS_CAPTION = {
+  passage: "Passage", caselet: "Caselet", table: "Table",
+  image: "Image", chart: "Chart", diagram: "Diagram",
+};
 
 function stimulusCaption(unit) {
   const type = (unit.stimuli || [])[0]?.stimulus_type;
@@ -307,7 +310,7 @@ export default function PracticeShell({
         data-testid={isSet ? "ps-set" : "ps-single"}
         aria-label={unitLabel(unit, questions.length)}
       >
-        {hasStimulus && <StimulusPanel stimuli={unit.stimuli} caption={stimulusCaption(unit)} pin={pinCfg} />}
+        {hasStimulus && <StimulusPanel stimuli={unit.stimuli} caption={stimulusCaption(unit)} pin={pinCfg} attemptId={attemptId || undefined} />}
         <div className="ps-questions">
           {unit.questions.map((q, k) => {
             const c = checks[q.question_id];

@@ -1,6 +1,8 @@
 import React from "react";
 import PropTypes from "prop-types";
+import { useParams } from "react-router-dom";
 import MathRenderer from "./MathRenderer";
+import StimulusMedia, { MediaAltText } from "./StimulusMedia";
 
 const TYPE_LABEL = {
   passage: "Passage",
@@ -20,18 +22,24 @@ const MEDIA_TYPES = new Set(["image", "chart", "diagram"]);
  * projected questions with no linked stimulus.
  *
  * Text stimuli (passage/caselet/table) render their `content_text` (PYQ v2
- * PR-5/6). Media stimuli (image/chart/diagram, PYQ v2 PR-11) render the linked
- * asset via `asset_url` with `alt_text` as the accessibility text; when no asset
- * URL is present the `alt_text` is shown as a text fallback so the item is never
+ * PR-5/6). A media stimulus (image/chart/diagram) that froze a reference
+ * arrives with `media: { ref, alt_text, kind }` (MEDIA-1); `StimulusMedia`
+ * exchanges the ref for a short-lived signed URL of this attempt and shows the
+ * image. A media stimulus without one shows its alt text, so the item is never
  * blank or inaccessible.
+ *
+ * `attemptId` names the attempt the refs belong to. The mock player and the
+ * review page carry it in their route; the practice shell passes it.
  */
-export default function QuestionStimuli({ stimuli = [] }) {
+export default function QuestionStimuli({ stimuli = [], attemptId }) {
+  const params = useParams();
+  const mediaAttemptId = attemptId || params?.attemptId || null;
   if (!Array.isArray(stimuli) || stimuli.length === 0) return null;
   return (
     <div className="question-stimuli" data-testid="question-stimuli">
       {stimuli.map((s, i) => {
         const isMedia = MEDIA_TYPES.has(s.stimulus_type);
-        const altText = s.alt_text || "";
+        const altText = s.media?.alt_text || s.alt_text || "";
         return (
           <figure
             key={s.id || i}
@@ -42,7 +50,9 @@ export default function QuestionStimuli({ stimuli = [] }) {
             <figcaption className="text-xs font-medium uppercase tracking-wide text-gray-500">
               {TYPE_LABEL[s.stimulus_type] || "Reference"}
             </figcaption>
-            {isMedia && s.asset_url ? (
+            {isMedia && s.media?.ref && mediaAttemptId ? (
+              <StimulusMedia attemptId={mediaAttemptId} mediaRef={s.media.ref} alt={altText} index={i} />
+            ) : isMedia && s.asset_url ? (
               <img
                 src={s.asset_url}
                 alt={altText}
@@ -51,16 +61,9 @@ export default function QuestionStimuli({ stimuli = [] }) {
                 loading="lazy"
               />
             ) : isMedia ? (
-              // Media stimulus with no resolvable asset URL: show the alt text so
+              // Media stimulus with no resolvable asset: show the alt text so
               // the reference is never blank or unreadable by assistive tech.
-              <div
-                className="mt-1 text-sm italic text-gray-600"
-                data-testid={`question-stimulus-media-fallback-${i}`}
-                role="img"
-                aria-label={altText}
-              >
-                {altText}
-              </div>
+              <MediaAltText alt={altText} index={i} />
             ) : (
               <div className="mt-1 text-sm text-gray-800">
                 <MathRenderer text={s.content_text || ""} />
@@ -81,7 +84,13 @@ QuestionStimuli.propTypes = {
       content_text: PropTypes.string,
       asset_url: PropTypes.string,
       alt_text: PropTypes.string,
+      media: PropTypes.shape({
+        ref: PropTypes.string,
+        alt_text: PropTypes.string,
+        kind: PropTypes.string,
+      }),
       display_order: PropTypes.number,
     })
   ),
+  attemptId: PropTypes.string,
 };

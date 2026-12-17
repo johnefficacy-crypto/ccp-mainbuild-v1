@@ -325,6 +325,25 @@ are offered in a trap drill as in any `practise` attempt; an answer checked afte
 `GET /trap-drill` is now a keyless summary, and the client-graded `POST /trap-drill/attempts`
 answers 410.
 
+**Media stimuli (MEDIA-1).** Image, chart and diagram stimuli render in mocks, paper replay,
+practice and review through one path (`study_os/stimulus_media.py`). Media is served only for a
+`pyq_stimuli` row that is `reviewer_status='verified'`, has `alt_text`, and whose
+`document_asset_id` names a live `admin_exam_intelligence` image asset, the scope rule of
+migration 233; today that means a whole raster file (PNG, JPEG, WebP) with an empty
+`asset_locator`, and anything else renders as it did before (MD-a). At attempt start each such
+stimulus freezes a reference, `stimulus_media: {asset_id, locator, alt_text, kind}`, read from
+`pyq_stimuli` through `mock_question_stimuli.pyq_stimulus_id` in one batched, fail-soft read; a
+URL is never frozen (MD-b). Learner payloads carry `media: {ref, alt_text, kind}` per stimulus
+and never the asset id or storage path. `GET
+/api/study/mocks/attempts/{attempt_id}/stimuli/{stimulus_ref}/media` resolves the ref only inside
+the caller's own attempt, re-checks the source row live, and returns a signed URL that lives at
+most 600 seconds; it accepts no asset id (MD-c). The alt text is always the `<img alt>` and is
+shown as text when the image cannot load (MD-d). A stimulus is the question, not a hint, so
+mocks and practice both show it (MD-e). Region locators, authored-question media and media in
+options are not served yet. An IPL-5 `evidence_pin` record never targets an image,
+chart or diagram stimulus: `interaction_meta` refuses it, the item stays a plain MCQ, and the media
+renders normally.
+
 ---
 
 ## 3. Quant

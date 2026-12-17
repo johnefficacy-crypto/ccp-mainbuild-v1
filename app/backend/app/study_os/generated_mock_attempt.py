@@ -38,6 +38,7 @@ from app.exam_intelligence.diagnostics import section_subject_ids
 from app.study_os import adaptive_signals, mock_exposure, mock_modes
 from app.study_os.mock_blueprint import PERSONALIZED
 from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
+from app.study_os import stimulus_media
 from app.study_os.mock_engine import _question_snapshot
 from app.study_os.interaction_meta import METADATA_KEY as INTERACTION_METADATA_KEY
 from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
@@ -214,6 +215,10 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     seq_by_pyq = _metadata_records(pyq_meta, SEQUENCE_METADATA_KEY)
     interaction_by_pyq = _metadata_records(pyq_meta, INTERACTION_METADATA_KEY)
     paper_source = _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows])
+    # MEDIA-1: one batched, fail-soft read attaches a media reference to each
+    # stimulus whose source row is a verified image/chart/diagram. Every freeze
+    # through this loader (generated mock, paper replay, practice) inherits it.
+    stimulus_media.attach(sb, [{"stimuli": rows} for rows in stim_by_q.values()])
     return {
         r["id"]: {
             **r,
