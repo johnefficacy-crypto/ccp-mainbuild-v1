@@ -39,7 +39,9 @@ from app.study_os.mock_engine import (
     AnswerLockedError,
     AnswerPersistenceError,
     CheckNotAllowedError,
+    BoardCheckNotAllowedError,
     HintNotAllowedError,
+    board_check,
     check_answer,
     reveal_hint,
     AttemptFinalizationError,
@@ -72,6 +74,12 @@ router = APIRouter(prefix="/study/mocks", tags=["mock-engine"])
 
 
 # ── request bodies ─────────────────────────────────────────────────────────────
+
+class BoardCheckBody(BaseModel):
+    # The learner's board, shaped per kind (interaction_boards). Validated by
+    # the service; a malformed board is a 422 and writes nothing.
+    board: dict[str, Any]
+
 
 class StartAttemptBody(BaseModel):
     template_slug: str
@@ -302,6 +310,32 @@ async def hint(
         raise HTTPException(status_code=exc.status, detail={"code": exc.code})
     except AnswerPersistenceError as exc:
         logger.error("hint persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check")
+async def board_check_route(
+    attempt_id: str,
+    question_id: str,
+    body: BoardCheckBody,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-8 "Check my board": ``{"complete_and_correct": bool}`` and nothing
+    else. Learn / practise only. Before a check this marks the set's unchecked
+    answers assisted (IPL-f). 404 not the owner / no such question / no_board;
+    409 not_in_progress; 403 board_check_not_available; 422 invalid_board."""
+    try:
+        return board_check(get_supabase_admin(), user["id"], attempt_id, question_id, body.board)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except BoardCheckNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("board check persistence failed attempt=%s", attempt_id, exc_info=exc)
         raise HTTPException(
             status_code=503,
             detail={"error": "persistence_failed", "detail": str(exc)},

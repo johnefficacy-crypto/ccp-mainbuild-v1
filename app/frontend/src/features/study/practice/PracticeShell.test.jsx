@@ -358,3 +358,70 @@ describe("hints (IPL-6)", () => {
     expect(await screen.findByTestId("ps-hint-error-q1")).toHaveTextContent("No hints for this question.");
   });
 });
+
+// ── IPL-8: reasoning boards ──────────────────────────────────────────────────
+
+describe("boards (IPL-8)", () => {
+  const SEAT = {
+    kind: "board_seating",
+    layout: "linear_one_side",
+    seat_count: 3,
+    entities: ["X", "Y", "Z"],
+    clues: ["X sits at an end."],
+    facing: false,
+    facing_values: [],
+  };
+  const withBoard = (mode, interaction = SEAT) => {
+    const data = attempt(mode);
+    data.questions[0] = { ...data.questions[0], interaction };
+    return data;
+  };
+
+  test("a set board draws once beside the set and checks on the server", async () => {
+    api.post.mockImplementation((url) =>
+      /board-check$/.test(url) ? Promise.resolve({ complete_and_correct: false }) : Promise.resolve({ ok: true }),
+    );
+    render(<Tenant data={withBoard("practise")} />);
+    const panel = await screen.findByTestId("bd-panel-q1");
+    expect(within(screen.getByTestId("ps-set")).getAllByTestId(/^bd-panel-/)).toHaveLength(1);
+    expect(within(panel).getByTestId("bd-warning-q1")).toBeInTheDocument();
+    fireEvent.click(within(panel).getByTestId("bd-entity-X"));
+    fireEvent.click(within(panel).getByTestId("bd-seat-1"));
+    fireEvent.click(within(panel).getByTestId("bd-check-q1"));
+    expect(await screen.findByTestId("bd-result-q1")).toHaveTextContent("Not yet");
+    expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-9/questions/q1/board-check", {
+      board: { seats: { 1: "X" } },
+    });
+    // The question itself still answers as an MCQ.
+    expect(screen.getByTestId("opt-q1-o1")).toBeInTheDocument();
+  });
+
+  test.each([["timed"], [null]])("presentation %s: no board", async (mode) => {
+    render(<Tenant data={withBoard(mode)} />);
+    await act(async () => {});
+    expect(screen.queryByTestId("bd-panel-q1")).toBeNull();
+  });
+
+  test("an invalid board record leaves a plain MCQ", async () => {
+    render(<Tenant data={withBoard("practise", { ...SEAT, layout: "hexagon" })} />);
+    await act(async () => {});
+    expect(screen.queryByTestId("bd-panel-q1")).toBeNull();
+    expect(screen.getByTestId("opt-q1-o1")).toBeInTheDocument();
+  });
+
+  test("an item tool draws under its own question", async () => {
+    const SYL = {
+      kind: "syllogism",
+      statements: [{ q: "all", a: "A", b: "B" }],
+      conclusions: [{ q: "some", a: "B", b: "A" }],
+      verdict_values: ["follows", "does_not_follow", "possible"],
+    };
+    const data = attempt("learn");
+    data.questions[3] = { ...data.questions[3], interaction: SYL };
+    render(<Tenant data={data} />);
+    fireEvent.click(screen.getByText("Next →"));
+    const q4 = screen.getByTestId("ps-question-q4");
+    expect(await within(q4).findByTestId("bd-panel-q4")).toBeInTheDocument();
+    expect(within(q4).queryByTestId("bd-check-q4")).toBeNull();
+  });
+});

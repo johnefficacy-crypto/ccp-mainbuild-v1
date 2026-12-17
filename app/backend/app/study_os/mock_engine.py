@@ -2299,6 +2299,7 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
         strategies_for_stimuli(supabase, {sid: [scope] for sid in dict.fromkeys(stimulus_ids)})
         if stimulus_ids else {}
     )
+    _gate_set_board_reveal(supabase, attempt_id, snap, block)
     sequence = snap.get("sequence") if isinstance(snap.get("sequence"), dict) else None
     return {
         "attempt_id": attempt_id,
@@ -2315,6 +2316,95 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
             if by_stimulus.get(sid)
         ],
     }
+
+
+def _set_member_rows(supabase: Any, attempt_id: str, set_key: str, columns: str) -> list[dict]:
+    """``columns`` of the response rows in one set of an attempt, by the frozen
+    ``stimulus_set_key``. Never the snapshot: no other question's record is
+    read (raises on failure)."""
+    res = (
+        supabase.table("mock_attempt_responses")
+        .select(columns)
+        .eq("attempt_id", attempt_id)
+        .eq("question_snapshot->>stimulus_set_key", set_key)
+        .execute()
+    )
+    return getattr(res, "data", None) or []
+
+
+def _gate_set_board_reveal(supabase: Any, attempt_id: str, snap: dict, block: dict) -> None:
+    """IPL-8: a set's board solution answers every question in the set, so a
+    check reveals it only once every question of the set is checked. Until
+    then ``interaction_reveal`` is withheld (review always shows it). Fails
+    closed: an unreadable set withholds it."""
+    revealed = block.get("interaction_reveal")
+    if not isinstance(revealed, dict) or revealed.get("kind") not in interaction_meta.SET_LEVEL_KINDS:
+        return
+    key = snap.get("stimulus_set_key")
+    if not key:
+        return
+    rows = _safe(lambda: _set_member_rows(supabase, attempt_id, key, "question_id,checked_at"), default=None)
+    if not rows or any(not r.get("checked_at") for r in rows):
+        block.pop("interaction_reveal", None)
+
+
+# ── IPL-8: "Check my board" ───────────────────────────────────────────────────
+
+
+class BoardCheckNotAllowedError(Exception):
+    """IPL-8: a refused board check. ``code`` and ``status`` map 1:1 to the
+    route's HTTP response."""
+
+    def __init__(self, code: str, status: int):
+        super().__init__(code)
+        self.code = code
+        self.status = status
+
+
+def board_check(supabase: Any, user_id: str, attempt_id: str, question_id: str, board: Any) -> dict:
+    """Compare the learner's board with the frozen solution (IPL-8).
+
+    Answers only ``{"complete_and_correct": bool}``: never which cell is
+    wrong, never a count. Reads only this question's own snapshot.
+
+    A board is a pre-check aid (IPL-f/g): before the question is checked,
+    ``assisted`` is set through :func:`mark_assisted_before_check`. A set's
+    board serves every question of the set, so each unchecked question of the
+    set is marked; checked ones are left as they are (the helper is
+    conditional on ``checked_at IS NULL``).
+
+    Refusals: ``LookupError`` (404) missing / foreign attempt or question;
+    ``BoardCheckNotAllowedError`` 409 ``not_in_progress``, 403
+    ``board_check_not_available`` (timed, mocks, non-interactive), 404
+    ``no_board``, 422 ``invalid_board`` (malformed; no flag is written).
+    """
+    attempt = _fetch_attempt(supabase, user_id, attempt_id)
+    if attempt.get("status") != "in_progress" or _time_remaining_sec(attempt) <= 0:
+        raise BoardCheckNotAllowedError("not_in_progress", 409)
+    if not _hints_enabled(attempt.get("template_snapshot") or {}):
+        raise BoardCheckNotAllowedError("board_check_not_available", 403)
+    row = _read_check_row(supabase, attempt_id, question_id)
+    if row is None:
+        raise LookupError("question not found in attempt")
+    snap = row.get("question_snapshot") or {}
+    frozen = snap.get("interaction")
+    if not isinstance(frozen, dict) or frozen.get("kind") not in interaction_meta.BOARD_CHECK_KINDS:
+        raise BoardCheckNotAllowedError("no_board", 404)
+    result = interaction_meta.board_check(frozen, board)
+    if result is None:
+        raise BoardCheckNotAllowedError("invalid_board", 422)
+
+    targets = [question_id]
+    key = snap.get("stimulus_set_key")
+    if key:
+        try:
+            members = _set_member_rows(supabase, attempt_id, key, "question_id")
+        except Exception as exc:
+            raise AnswerPersistenceError(f"board check set read failed: attempt={attempt_id}: {exc}") from exc
+        targets += [m["question_id"] for m in members if m.get("question_id") and m["question_id"] != question_id]
+    for qid in targets:
+        mark_assisted_before_check(supabase, attempt_id, qid)
+    return {"complete_and_correct": bool(result)}
 
 
 # ── IPL-6: hint ladder ────────────────────────────────────────────────────────

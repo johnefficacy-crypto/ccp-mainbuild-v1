@@ -38,13 +38,14 @@
  * in any prop before a check. Rule-outs and pins are telemetry
  * (`mock_attempt_events`, IPL-g): never saved as answers, never scored.
  */
-import React, { useCallback, useEffect, useMemo, useState } from "react";
+import React, { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import PropTypes from "prop-types";
 
 import { api } from "../../../lib/api";
 import useApiAction from "../../../lib/hooks/useApiAction";
 import CheckBar from "./CheckBar";
 import HintPanel from "./HintPanel";
+import { SET_BOARDS, resolveTool } from "./boards/boardKinds";
 import StimulusPanel from "./StimulusPanel";
 import useActiveQuestionTime from "../../../pages/study/mocks/useActiveQuestionTime";
 import { canCheck, groupQuestions, unitLabel } from "./practiceSets";
@@ -54,7 +55,16 @@ import TokenSelect from "./primitives/TokenSelect";
 import { KINDS, MAX_PINS, postPracticeEvent, resolveInteraction, revealFor } from "./primitives/interaction";
 import "./practiceShell.css";
 
+// IPL-8: boards load only when a question carries a usable board record.
+const BoardPanel = lazy(() => import("./boards/BoardPanel"));
+
 const ATTEMPTS = "/api/study/mocks/attempts";
+
+const BOARD_ERRORS = {
+  not_in_progress: "This set is closed. Submit it to see the review.",
+  board_check_not_available: "Board checks aren’t available for this set.",
+  invalid_board: "This board couldn’t be read. Clear a seat or cell and try again.",
+};
 
 const CHECK_ERRORS = {
   not_in_progress: "This set is closed. Submit it to see the review.",
@@ -124,6 +134,18 @@ export default function PracticeShell({
     });
     return out;
   }, [questions]);
+
+  // IPL-8: the board / reasoning tool each question carries (null: plain MCQ).
+  const tools = useMemo(() => {
+    const out = {};
+    if (!checkable) return out;
+    questions.forEach((q) => {
+      const t = resolveTool(q);
+      if (t) out[q.question_id] = t;
+    });
+    return out;
+  }, [questions, checkable]);
+  const [boardChecks, setBoardChecks] = useState({}); // qid -> { status, result, error, done }
 
   const unitNow = units[Math.min(unitIdx, Math.max(0, units.length - 1))] || null;
   const [timedQid, setTimedQid] = useState(null);
@@ -200,6 +222,45 @@ export default function PracticeShell({
       const code = out?.error?.code || out?.error?.detail?.code;
       if (code === "hints_exhausted") setHint(qid, { status: "idle", remaining: 0, error: null });
       else setHint(qid, { status: "idle", error: HINT_ERRORS[code] || "Couldn’t load a hint. Try again." });
+    }
+  };
+
+  // IPL-8: a set's board solution is revealed only once every question of the
+  // set is checked. The lead's verdict was fetched before that, so read it
+  // again (a repeat check changes nothing) once the last one is checked.
+  const boardRefetched = useRef(new Set());
+  useEffect(() => {
+    if (!attemptId || !checkable) return;
+    units.forEach((u) => {
+      const lead = u.questions.find((q) => SET_BOARDS.has(tools[q.question_id]?.kind));
+      if (!lead) return;
+      const qid = lead.question_id;
+      const r = checks[qid]?.result;
+      if (!r || r.interaction_reveal || boardRefetched.current.has(qid)) return;
+      if (!u.questions.every((q) => checks[q.question_id]?.result || q.checked)) return;
+      boardRefetched.current.add(qid);
+      api
+        .post(checkUrl(qid))
+        .then((result) => setCheck(qid, { status: "done", result, error: null }))
+        .catch(() => {});
+    });
+  }, [attemptId, checkable, units, tools, checks, setCheck]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // IPL-8 "Check my board": the server answers complete-and-correct or not.
+  const setBoardCheck = useCallback(
+    (qid, patch) => setBoardChecks((b) => ({ ...b, [qid]: { ...b[qid], ...patch } })),
+    [],
+  );
+  const boardCheck = async (qid, board) => {
+    setBoardCheck(qid, { status: "checking", error: null });
+    const out = await run({
+      action: () => api.post(`${ATTEMPTS}/${attemptId}/questions/${encodeURIComponent(qid)}/board-check`, { board }),
+      onSuccess: (res) => setBoardCheck(qid, { status: "idle", result: res?.complete_and_correct === true, done: true }),
+      errorMessage: "Couldn’t check this board.",
+    });
+    if (!out?.ok) {
+      const code = out?.error?.code || out?.error?.detail?.code;
+      setBoardCheck(qid, { status: "idle", error: BOARD_ERRORS[code] || "Couldn’t check this board. Try again." });
     }
   };
 
@@ -293,6 +354,12 @@ export default function PracticeShell({
       }
     : null;
 
+  // IPL-8: a seating / grid board belongs to the set and draws once, beside
+  // the stimulus, from the first question that carries it.
+  const boardQ = unit.questions.find((q) => SET_BOARDS.has(tools[q.question_id]?.kind)) || null;
+  const boardTool = boardQ ? tools[boardQ.question_id] : null;
+  const setOpen = unit.questions.some((q) => !isLocked(q));
+
   return (
     <div className="ps-shell" data-testid="ps-shell" data-presentation={presentationMode || "none"}>
       <div className="ps-top">
@@ -311,6 +378,19 @@ export default function PracticeShell({
         aria-label={unitLabel(unit, questions.length)}
       >
         {hasStimulus && <StimulusPanel stimuli={unit.stimuli} caption={stimulusCaption(unit)} pin={pinCfg} attemptId={attemptId || undefined} />}
+        {boardTool && (
+          <Suspense fallback={null}>
+            <BoardPanel
+              tool={boardTool}
+              qid={boardQ.question_id}
+              revealed={revealFor(checks[boardQ.question_id]?.result, boardTool.kind)}
+              presentationMode={presentationMode}
+              setOpen={setOpen}
+              boardCheck={boardChecks[boardQ.question_id]}
+              onBoardCheck={boardCheck}
+            />
+          </Suspense>
+        )}
         <div className="ps-questions">
           {unit.questions.map((q, k) => {
             const c = checks[q.question_id];
@@ -330,6 +410,17 @@ export default function PracticeShell({
                   verdict: c?.result ? { correct: c.result.correct_option_id, isCorrect: c.result.is_correct } : null,
                   primitive: primitiveFor(q, locked, c?.result),
                 })}
+                {tools[q.question_id] && !SET_BOARDS.has(tools[q.question_id].kind) && (
+                  <Suspense fallback={null}>
+                    <BoardPanel
+                      tool={tools[q.question_id]}
+                      qid={q.question_id}
+                      revealed={revealFor(c?.result, tools[q.question_id].kind)}
+                      disabled={locked}
+                      presentationMode={presentationMode}
+                    />
+                  </Suspense>
+                )}
                 <HintPanel
                   question={q}
                   presentationMode={presentationMode}
