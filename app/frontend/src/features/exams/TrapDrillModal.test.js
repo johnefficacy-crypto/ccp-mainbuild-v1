@@ -1,5 +1,9 @@
 import React from "react";
-import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import fs from "fs";
+import path from "path";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { api } from "../../lib/api";
+import TrapDrillModal from "./TrapDrillModal";
 
 jest.mock("../../lib/api", () => {
   const get = jest.fn();
@@ -7,220 +11,152 @@ jest.mock("../../lib/api", () => {
   return { __esModule: true, api: { get, post } };
 });
 
-import { api } from "../../lib/api";
-import TrapDrillModal from "./TrapDrillModal";
-
-beforeEach(() => {
-  // Re-install the default impl every test — some tests expect the
-  // promise to resolve, and ``mockClear`` between tests preserves
-  // calls but not impl in some Jest 27 setups.
-  api.post.mockImplementation(() => Promise.resolve({}));
+jest.mock("../../shared/ui/core", () => {
+  const actual = jest.requireActual("../../shared/ui/core");
+  const toast = { success: jest.fn(), error: jest.fn() };
+  return { ...actual, useToast: () => toast };
 });
+
+const START = "/api/exam-intelligence/exams/upsc-cse/trap-drill/start";
+const ATTEMPT_URL = "/api/study/mocks/attempts/att-1";
+const CHECK_URL = `${ATTEMPT_URL}/questions/bq1/check`;
+
+const OPTIONS = [
+  { id: "bo1", option_text: "1 only", display_order: 1, source_label: "(a)" },
+  { id: "bo2", option_text: "Both 1 and 2", display_order: 2, source_label: "(b)" },
+];
+
+// What get_attempt returns: no key, no insights.
+const ATTEMPT = {
+  attempt_id: "att-1",
+  status: "in_progress",
+  presentation_mode: "practise",
+  duration_sec: 0,
+  questions: [
+    {
+      question_id: "bq1",
+      question_text: "Consider the following statements…",
+      options: OPTIONS,
+      checked: false,
+      time_spent_sec: 0,
+    },
+  ],
+};
+
+// What the server's check route returns for a trap-drill question.
+const CHECKED = {
+  attempt_id: "att-1",
+  question_id: "bq1",
+  checked: true,
+  correct_option_id: "bo1",
+  is_correct: false,
+  question_snapshot: { options: OPTIONS },
+  explanation: "Statement 2 is wrong.",
+  solution_strategies: [],
+  pyq_explanation: null,
+  stimulus_solution_strategies: [],
+  trap_insights: [
+    { option_id: "bo2", pattern_type: "elimination_pattern", note: "Structural elimination marker. (Both X and Y)" },
+  ],
+};
+
+function routes({ startError = null } = {}) {
+  api.get.mockImplementation((p) => (p === ATTEMPT_URL ? Promise.resolve(ATTEMPT) : Promise.resolve({})));
+  api.post.mockImplementation((p) => {
+    if (p === START) {
+      return startError
+        ? Promise.reject(startError)
+        : Promise.resolve({ attempt_id: "att-1", question_count: 1, drill_seed: 4242 });
+    }
+    if (p === CHECK_URL) return Promise.resolve(CHECKED);
+    return Promise.resolve({ ok: true });
+  });
+}
 
 afterEach(() => {
   api.get.mockReset();
   api.post.mockReset();
 });
 
-function _drillPayload({ withInsights = true } = {}) {
-  return {
-    verified_only: true,
-    total_pool_size: 3,
-    trap_annotated_pool_size: 2,
-    drill_seed: 4242,
-    questions: [
-      {
-        id: "q1",
-        question_text: "Pick the right one.",
-        year: 2023,
-        correct_option_id: "o-q1-A",
-        options: [
-          { id: "o-q1-A", label: "A", text: "Correct answer" },
-          { id: "o-q1-B", label: "B", text: "Wrong answer" },
-        ],
-        trap_insights: withInsights
-          ? [
-              {
-                option_id: "o-q1-B",
-                pattern_type: "common_trap",
-                note: "Commonly-chosen wrong answer. Reused ×4 across PYQs.",
-              },
-            ]
-          : [],
-      },
-      {
-        id: "q2",
-        question_text: "Second question.",
-        year: 2024,
-        correct_option_id: "o-q2-A",
-        options: [
-          { id: "o-q2-A", label: "A", text: "Right pick" },
-          { id: "o-q2-B", label: "B", text: "Distractor" },
-        ],
-        trap_insights: [],
-      },
-    ],
-  };
-}
-
 test("does not render when closed", () => {
-  const { container } = render(
-    <TrapDrillModal open={false} onClose={() => {}} examSlug="upsc-cse" />
-  );
+  routes();
+  const { container } = render(<TrapDrillModal open={false} onClose={() => {}} examSlug="upsc-cse" />);
   expect(container.firstChild).toBeNull();
-  expect(api.get).not.toHaveBeenCalled();
+  expect(api.post).not.toHaveBeenCalled();
 });
 
-test("opens, loads, and plays through to summary", async () => {
-  api.get.mockResolvedValueOnce(_drillPayload());
+test("opening starts the server attempt and plays it in the practice shell", async () => {
+  routes();
+  const onSeedChange = jest.fn();
   render(
-    <TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" size={2} />
+    <TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" topicId="t1" size={3} initialSeed={7} onSeedChange={onSeedChange} />
   );
-
-  // Loading first, then question 1.
-  await waitFor(() => screen.getByTestId("trap-drill-question"));
-  expect(screen.getByText("Pick the right one.")).toBeTruthy();
-  expect(screen.getByText(/Question 1 of 2/)).toBeTruthy();
-
-  // Pick the wrong answer — trap insight should surface.
-  fireEvent.click(screen.getByTestId("drill-option-B"));
-  expect(screen.getByText(/Commonly-chosen wrong answer/)).toBeTruthy();
-
-  // Advance to question 2.
-  fireEvent.click(screen.getByTestId("trap-drill-next"));
-  expect(screen.getByText("Second question.")).toBeTruthy();
-
-  // Pick correctly, finish.
-  fireEvent.click(screen.getByTestId("drill-option-A"));
-  fireEvent.click(screen.getByTestId("trap-drill-next"));
-  await waitFor(() => screen.getByTestId("trap-drill-summary"));
-  expect(screen.getByText(/1 of 2 correct/)).toBeTruthy();
+  await waitFor(() => screen.getByTestId("trap-drill-shell"));
+  expect(api.post).toHaveBeenCalledWith(START, { topic_id: "t1", size: 3, seed: 7 });
+  expect(api.get).toHaveBeenCalledWith(ATTEMPT_URL);
+  expect(onSeedChange).toHaveBeenCalledWith(4242);
+  // Nothing keyed before a check.
+  expect(screen.queryByTestId("ps-trap-insights-bq1")).toBeNull();
+  expect(screen.queryByTestId("ps-verdict-bq1")).toBeNull();
 });
 
-test("renders empty summary when no questions returned", async () => {
-  api.get.mockResolvedValueOnce({
-    verified_only: true,
-    questions: [],
-    total_pool_size: 0,
-    trap_annotated_pool_size: 0,
-  });
+test("a check shows the server's verdict, the explanation and the trap insights", async () => {
+  routes();
+  render(<TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" />);
+  await waitFor(() => screen.getByTestId("trap-drill-shell"));
+  fireEvent.click(screen.getByTestId("trap-drill-option-bo2"));
+  fireEvent.click(await screen.findByTestId("ps-check-bq1"));
+  const verdict = await screen.findByTestId("ps-verdict-bq1");
+  expect(verdict).toHaveAttribute("data-verdict", "incorrect");
+  expect(screen.getByTestId("ps-explanation-bq1")).toHaveTextContent("Statement 2 is wrong.");
+  const insights = screen.getByTestId("ps-trap-insights-bq1");
+  expect(insights).toHaveTextContent("Why this trap");
+  expect(insights).toHaveTextContent("Option (b)");
+  expect(insights).toHaveTextContent("Structural elimination marker");
+  // The answer was saved to the server before the check; no result was posted.
+  const paths = api.post.mock.calls.map((c) => c[0]);
+  expect(paths).toContain(`${ATTEMPT_URL}/answer`);
+  expect(paths).toContain(CHECK_URL);
+  expect(paths.some((p) => p.includes("/trap-drill/attempts"))).toBe(false);
+});
+
+test("an exam with nothing projected shows the empty state", async () => {
+  routes({ startError: Object.assign(new Error("none"), { status: 409 }) });
   render(<TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" />);
   await waitFor(() => screen.getByTestId("trap-drill-empty"));
-  expect(
-    screen.getByText(/doesn't have verified PYQs ready for a drill yet/i)
-  ).toBeTruthy();
 });
 
-test("surfaces error state when api rejects", async () => {
-  api.get.mockRejectedValueOnce(new Error("boom"));
+test("a failed start shows the error state", async () => {
+  routes({ startError: Object.assign(new Error("boom"), { status: 500 }) });
   render(<TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" />);
   await waitFor(() => screen.getByTestId("trap-drill-error"));
-  expect(screen.getByText(/Couldn't load the drill/i)).toBeTruthy();
-});
-
-test("passes topic_id and size as query params", async () => {
-  api.get.mockResolvedValueOnce(_drillPayload());
-  render(
-    <TrapDrillModal
-      open
-      onClose={() => {}}
-      examSlug="upsc-cse"
-      topicId="t-polity"
-      size={3}
-    />
-  );
-  await waitFor(() =>
-    expect(api.get).toHaveBeenCalledWith(
-      "/api/exam-intelligence/exams/upsc-cse/trap-drill?topic_id=t-polity&size=3"
-    )
-  );
 });
 
 test("Escape key closes the modal", async () => {
+  routes();
   const onClose = jest.fn();
-  api.get.mockResolvedValueOnce(_drillPayload());
   render(<TrapDrillModal open onClose={onClose} examSlug="upsc-cse" />);
-  await waitFor(() => screen.getByTestId("trap-drill-question"));
-  act(() => {
-    fireEvent.keyDown(document, { key: "Escape" });
-  });
+  await waitFor(() => screen.getByTestId("trap-drill-shell"));
+  fireEvent.keyDown(document, { key: "Escape" });
   expect(onClose).toHaveBeenCalled();
 });
 
 test("backdrop click closes the modal but inner click does not", async () => {
+  routes();
   const onClose = jest.fn();
-  api.get.mockResolvedValueOnce(_drillPayload());
   render(<TrapDrillModal open onClose={onClose} examSlug="upsc-cse" />);
-  await waitFor(() => screen.getByTestId("trap-drill-question"));
+  await waitFor(() => screen.getByTestId("trap-drill-shell"));
+  fireEvent.click(screen.getByTestId("trap-drill-stem"));
+  expect(onClose).not.toHaveBeenCalled();
   fireEvent.click(screen.getByTestId("trap-drill-modal"));
-  expect(onClose).toHaveBeenCalledTimes(1);
-  fireEvent.click(screen.getByTestId("trap-drill-question"));
-  expect(onClose).toHaveBeenCalledTimes(1);
+  expect(onClose).toHaveBeenCalled();
 });
 
-test("forwards initialSeed in the drill request", async () => {
-  api.get.mockResolvedValueOnce(_drillPayload());
-  render(
-    <TrapDrillModal
-      open
-      onClose={() => {}}
-      examSlug="upsc-cse"
-      initialSeed={777}
-    />
-  );
-  await waitFor(() =>
-    expect(api.get).toHaveBeenCalledWith(
-      "/api/exam-intelligence/exams/upsc-cse/trap-drill?size=5&seed=777"
-    )
-  );
-});
-
-test("emits onSeedChange after the server echoes back the effective seed", async () => {
-  const onSeedChange = jest.fn();
-  api.get.mockResolvedValueOnce(_drillPayload());
-  render(
-    <TrapDrillModal
-      open
-      onClose={() => {}}
-      examSlug="upsc-cse"
-      onSeedChange={onSeedChange}
-    />
-  );
-  await waitFor(() => screen.getByTestId("trap-drill-question"));
-  expect(onSeedChange).toHaveBeenCalledWith(4242);
-});
-
-test("posts attempts when the drill reaches done", async () => {
-  api.get.mockResolvedValueOnce(_drillPayload());
-  render(<TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" size={2} />);
-  await waitFor(() => screen.getByTestId("trap-drill-question"));
-  fireEvent.click(screen.getByTestId("drill-option-B"));
-  fireEvent.click(screen.getByTestId("trap-drill-next"));
-  fireEvent.click(screen.getByTestId("drill-option-A"));
-  fireEvent.click(screen.getByTestId("trap-drill-next"));
-  await waitFor(() => screen.getByTestId("trap-drill-summary"));
-  expect(api.post).toHaveBeenCalledTimes(1);
-  expect(api.post).toHaveBeenCalledWith(
-    "/api/exam-intelligence/exams/upsc-cse/trap-drill/attempts",
-    expect.objectContaining({
-      drill_seed: 4242,
-      attempts: [
-        expect.objectContaining({ question_id: "q1", is_correct: false }),
-        expect.objectContaining({ question_id: "q2", is_correct: true }),
-      ],
-    })
-  );
-});
-
-test("does not post attempts when no questions were answered", async () => {
-  api.get.mockResolvedValueOnce({
-    verified_only: true,
-    questions: [],
-    total_pool_size: 0,
-    trap_annotated_pool_size: 0,
-    drill_seed: 1,
-  });
-  render(<TrapDrillModal open onClose={() => {}} examSlug="upsc-cse" />);
-  await waitFor(() => screen.getByTestId("trap-drill-empty"));
-  expect(api.post).not.toHaveBeenCalled();
+test("no client-side grading remains in the trap drill files", () => {
+  for (const f of ["TrapDrillModal.jsx", "TrapDrillLauncher.jsx"]) {
+    const src = fs.readFileSync(path.join(__dirname, f), "utf8");
+    expect(src).not.toMatch(/is_correct/);
+    expect(src).not.toMatch(/correct_option_id/);
+    expect(src).not.toMatch(/trap-drill\/attempts/);
+  }
 });

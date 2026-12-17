@@ -306,6 +306,25 @@ is verified (`study_os/hint_ladders.py`).
   attempt yields no evidence; an assisted row is left out; every other row is unchanged. Floors
   then apply to what remains, and rows already written are not revisited.
 
+**Trap drill on the practice runtime (TRAP-1).** `POST /api/exam-intelligence/exams/{slug}/trap-drill/start`
+runs the drill's own selection (annotated-first, adaptive history, fallback;
+`exam_intelligence/trap_drill.py`) over PYQs that have an active projected bank row, then starts
+it through `pyq_practice.start_practice_from_rows` as an `interactive_practice` attempt in
+`practise`, in the drill's order. The template freezes `trap_drill: true` plus the drill's seed
+and topic scope. The source tag is `pyq_practice_topic`, because the migration-231 CHECK
+allows no other practice tag; `practice_mode` is `trap_drill`. Each question snapshot freezes its
+`trap_insights`, re-keyed to bank option ids. `get_attempt` never returns them;
+`_review_question_block` strips them from `question_snapshot` and returns them as a sibling, so a
+check (and, after submit, review) is the only place they appear. Checking a trap-drill question
+writes one `user_trap_drill_attempts` row with the server's verdict and `drill_seed` = the
+attempt id, so no migration was needed. It then calls `record_trap_drill_shadow` behind
+`FF_TRAP_DRILL_MASTERY_SHADOW`. A repeat check finds the row and writes nothing. Hints (IPL-6)
+are offered in a trap drill as in any `practise` attempt; an answer checked after a hint
+(`assisted`) writes no drill row and runs no shadow, by the same
+`attempt_evidence.mastery_counted_responses` rule that drops it from mock evidence (IPL-f).
+`GET /trap-drill` is now a keyless summary, and the client-graded `POST /trap-drill/attempts`
+answers 410.
+
 ---
 
 ## 3. Quant

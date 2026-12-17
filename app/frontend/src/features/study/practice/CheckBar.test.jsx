@@ -51,3 +51,20 @@ test("after a check, the panels render in checked mode: steps one at a time, met
   expect(set).toHaveTextContent("Fix the anchor.");
   expect(set.querySelector('[role="tablist"]')).toBeNull();
 });
+
+test("TRAP-1: a trap-drill check shows 'Why this trap' under the verdict; other checks show none", () => {
+  const trap = {
+    ...result,
+    trap_insights: [{ option_id: "o2", pattern_type: "common_trap", note: "Commonly-chosen wrong answer." }],
+  };
+  const { unmount } = render(
+    <CheckBar question={question} presentationMode="practise" answered check={{ status: "done", result: trap }} onCheck={jest.fn()} />,
+  );
+  const block = screen.getByTestId("ps-trap-insights-q1");
+  expect(block).toHaveTextContent("Why this trap");
+  expect(block).toHaveTextContent("Option (b)");
+  expect(block).toHaveTextContent("Commonly-chosen wrong answer.");
+  unmount();
+  render(<CheckBar question={question} presentationMode="practise" answered check={{ status: "done", result }} onCheck={jest.fn()} />);
+  expect(screen.queryByTestId("ps-trap-insights-q1")).toBeNull();
+});

@@ -19,6 +19,7 @@ import PyqExplanationPanel from "../../../pages/study/mocks/components/questions
 import SolutionStrategyPanel from "../../../pages/study/mocks/components/questions/shared/SolutionStrategyPanel";
 import { formatOptionLabel } from "../../../pages/study/mocks/optionLabels";
 import { canCheck } from "./practiceSets";
+import TrapInsightBlock from "./TrapInsightBlock";
 
 function byDisplayOrder(a, b) {
   const ad = a?.display_order;
@@ -99,6 +100,7 @@ export default function CheckBar({ question, presentationMode, answered, check, 
           {ok ? "Correct" : answer ? `Not quite — the answer is ${answer}` : "Not quite"}
         </span>
       </div>
+      <TrapInsightBlock insights={result.trap_insights} options={snap.options || question.options} questionId={qid} />
       {explanation && (
         <div className="ps-explanation" data-testid={`ps-explanation-${qid}`}>
           <MathRenderer text={explanation} />
