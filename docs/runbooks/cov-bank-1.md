@@ -32,17 +32,17 @@ name that does not exist, or a rule that yields nothing.
 | general-intelligence-reasoning | Puzzles, Seating Arrangement, Inequalities, Syllogism, Coding-Decoding, Blood Relation, Direction and Distance, Order and Ranking, Input-Output, Series, Critical Reasoning | 11 (fixed) |
 | english-language (objective) | every non-descriptive top-level topic except Workplace and Interpersonal Communication | 11 (live-only) |
 | english-language (descriptive) | Essay Writing, Letter and Report Writing — IBPS PO and SBI PO only | 2 (fixed) |
-| general-knowledge | Indian Economy, Indian Polity and Constitution, Geography + every name containing "Static" or "Miscellaneous" | 4 = 3 fixed + Miscellaneous (live-only; no "Static" topic exists) |
+| general-knowledge | Indian Economy, Indian Polity and Constitution, Geography, International Relations + every name containing "Static" or "Miscellaneous" | 5 = 4 fixed + Miscellaneous (live-only; no "Static" topic exists) |
 | banking | every top-level topic | 8 (live-only) |
-| financial-awareness | every top-level topic | 5 (live-only; includes "General Knowledge & Current Events") |
+| financial-awareness | every top-level topic except General Knowledge & Current Events (current events stay with the current-affairs module, D6) | 4 (live-only) |
 | computer-knowledge | every top-level topic | 6 (live-only) |
 
 "Live-only" counts follow the catalogue at run time: a topic added or retired before the run changes them. Reconcile
 the dry run against the table below with that in mind.
 
-## Expected table (live sections read 2026-12-16)
+## Expected table (live sections read 2026-12-17, COV-BANK-1-FIX1)
 
-GA = General Awareness section (GK primary + Banking + Financial Awareness secondaries) = GK 4 + Banking 8 + FA 5 = 17.
+GA = General Awareness section (GK primary + Banking + Financial Awareness secondaries) = GK 5 + Banking 8 + FA 4 = 17.
 
 | exam (current cycle) | phase · section | rows |
 |---|---|---|
@@ -55,25 +55,18 @@ GA = General Awareness section (GK primary + Banking + Financial Awareness secon
 | IBPS RRB Officer Scale I/II/III (2026) | prelims · Reasoning 11 · QA 10 | 21 |
 | | mains · Reasoning 11 · Computer Knowledge 6 · GA 17 · English 11 · QA 10 | 55 |
 | | single-exam · no sections | 0 |
-| RBI Assistant (2025) | prelims · **no live sections** | 0 |
+| RBI Assistant (2025) | prelims · English 11 · Numerical 10 · Reasoning 11 | 32 |
 | | mains · Reasoning 11 · English 11 · Numerical 10 · GA 17 · Computer Knowledge 6 | 55 |
 | SBI Clerk (2026) | prelims · English 11 · Numerical 10 · Reasoning 11 | 32 |
-| | mains · **no live sections** | 0 |
+| | mains · GA 17 · General English 11 · QA 10 · Reasoning & Computer Aptitude 17 (GIR 11 + CK 6 via secondary) | 55 |
 | SBI PO (2026) | prelims · English 11 · QA 10 · Reasoning 11 | 32 |
 | | mains · Reasoning & Computer Aptitude 17 (GIR 11 + CK 6 via secondary) · DA&I 10 · GA 17 · English 11 · Descriptive Paper: Communication Skills 2 | 57 |
 | | interview · no sections | 0 |
-| **total to create** | | **492** |
+| **total to create** | 52 sections | **579** |
 
-Per exam: IBPS PO 83 · IBPS Clerk 81 · RRB OA 76 · RRB Officer 76 · RBI Assistant 55 · SBI Clerk 32 · SBI PO 89.
+Per exam: IBPS PO 83 · IBPS Clerk 81 · RRB OA 76 · RRB Officer 76 · RBI Assistant 87 · SBI Clerk 87 · SBI PO 89.
 
-**UNPLACED (reported, nothing created):** IBPS PO CK 6 and IBPS Clerk CK 6 (no CK section);
-SBI Clerk GK 4 + Banking 8 + FA 5 + CK 6 = 23 (its mains has no live sections). Total 35.
-
-**Live gaps against the pack files:** RBI Assistant 2025 prelims and SBI Clerk 2026 mains have no live sections,
-although their packs (`workbench/pattern/packs/national-rbi-assistant/2025-prelims.json`,
-`national-sbi-clerk-junior-associate/2026-mains.json`) exist. Load and review those papers first if they should get
-rows; then re-run steps 2–6 and only the new work is planned (SBI Clerk mains would add GA 17 + English 11 + QA 10 +
-Reasoning & Computer Aptitude 17 = 55; RBI Assistant prelims 32).
+**UNPLACED (reported, nothing created):** IBPS PO CK 6 and IBPS Clerk CK 6 — their mains have no CK section. Total 12.
 
 ## Preconditions
 
@@ -133,8 +126,8 @@ where c.reviewer_status = 'locked' and c.exam_phase_id is not null
 group by 1, 2, 3 having count(*) > 1;
 ```
 
-   - Statement 1 matches the expected table (492 rows across 45 sections).
-   - Statement 2: `rows` = 492, every other count 0.
+   - Statement 1 matches the expected table (579 rows across 52 sections).
+   - Statement 2: `rows` = 579, every other count 0.
    - Statement 3 returns no rows (no topic twice on one phase).
 
 7. **Score snapshots: skipped.** These phases have no PYQ evidence, so there is nothing to recompute.

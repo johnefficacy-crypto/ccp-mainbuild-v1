@@ -6,7 +6,8 @@
   "Operator decision B1, not a cited syllabus: the official IBPS/SBI/RBI topic handouts were unreachable.",
   "Same topic-level set on shared parents for all 7 exams; rule values are expanded against live top-level topics (scripts/cov_ssc_1.py RULE_KEYS).",
   "Descriptive pair (Essay Writing, Letter and Report Writing) only for IBPS PO and SBI PO.",
-  "Current-events lines are left to the current-affairs module (D6). Runbook: docs/runbooks/cov-bank-1.md"
+  "Current-events lines are left to the current-affairs module (D6). Runbook: docs/runbooks/cov-bank-1.md",
+  "COV-BANK-1-FIX1: Financial Awareness excludes 'General Knowledge & Current Events' (D6); GK adds International Relations."
  ],
  "review_notes": "COV-BANK-1 2026-12-16",
  "reject_notes": {},
@@ -61,7 +62,8 @@
    "names": [
     "Indian Economy",
     "Indian Polity and Constitution",
-    "Geography"
+    "Geography",
+    "International Relations"
    ],
    "name_contains": [
     "Static",
@@ -70,6 +72,12 @@
   },
   "all": {
    "all_top_level": true
+  },
+  "fa": {
+   "all_top_level": true,
+   "except": [
+    "General Knowledge & Current Events"
+   ]
   }
  },
  "exams": [
@@ -82,7 +90,7 @@
     "english-language": "english-objective-and-descriptive",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -95,7 +103,7 @@
     "english-language": "english-objective",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -108,7 +116,7 @@
     "english-language": "english-objective",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -121,7 +129,7 @@
     "english-language": "english-objective",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -134,7 +142,7 @@
     "english-language": "english-objective",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -147,7 +155,7 @@
     "english-language": "english-objective",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   },
@@ -160,7 +168,7 @@
     "english-language": "english-objective-and-descriptive",
     "general-knowledge": "gk",
     "banking": "all",
-    "financial-awareness": "all",
+    "financial-awareness": "fa",
     "computer-knowledge": "all"
    }
   }
