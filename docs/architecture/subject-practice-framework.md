@@ -318,7 +318,10 @@ allows no other practice tag; `practice_mode` is `trap_drill`. Each question sna
 check (and, after submit, review) is the only place they appear. Checking a trap-drill question
 writes one `user_trap_drill_attempts` row with the server's verdict and `drill_seed` = the
 attempt id, so no migration was needed. It then calls `record_trap_drill_shadow` behind
-`FF_TRAP_DRILL_MASTERY_SHADOW`. A repeat check finds the row and writes nothing.
+`FF_TRAP_DRILL_MASTERY_SHADOW`. A repeat check finds the row and writes nothing. Hints (IPL-6)
+are offered in a trap drill as in any `practise` attempt; an answer checked after a hint
+(`assisted`) writes no drill row and runs no shadow, by the same
+`attempt_evidence.mastery_counted_responses` rule that drops it from mock evidence (IPL-f).
 `GET /trap-drill` is now a keyless summary, and the client-graded `POST /trap-drill/attempts`
 answers 410.
 

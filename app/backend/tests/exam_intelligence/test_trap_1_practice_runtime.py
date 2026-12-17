@@ -213,6 +213,37 @@ def test_correct_answer_is_recorded_correct():
     assert [r["is_correct"] for r in sb.db["user_trap_drill_attempts"]] == [True]
 
 
+def test_assisted_answer_writes_no_drill_row_and_no_shadow(monkeypatch):
+    """IPL-6 overlap: a hint before the check marks the row ``assisted``
+    (IPL-g); IPL-f leaves it out of mastery, so the drill row that feeds the
+    trap shadow is not written either. The verdict is still returned."""
+    calls: list[dict] = []
+    monkeypatch.setattr(
+        trap_drill_shadow, "record_trap_drill_shadow",
+        lambda sb, **kw: calls.append(kw) or {"outcome": "written", "rows": 0},
+    )
+    monkeypatch.setenv("FF_TRAP_DRILL_MASTERY_SHADOW", "shadow")
+    sb = _db()
+    aid = _start(sb)["attempt_id"]
+    _save(sb, aid, B1, f"{B1}-A")
+    for r in sb.db["mock_attempt_responses"]:
+        if r["attempt_id"] == aid and r["question_id"] == B1:
+            r["assisted"] = True
+    out = svc.check_answer(sb, USER, aid, B1)
+    assert out["is_correct"] is True
+    assert out["trap_insights"] == [{
+        "option_id": f"{B1}-B", "pattern_type": "common_trap",
+        "note": "Commonly-chosen wrong answer. Reused ×4 across PYQs.",
+    }]
+    assert sb.db["user_trap_drill_attempts"] == []
+    assert calls == []
+
+    # The unassisted question in the same drill still writes its row.
+    _save(sb, aid, B2, f"{B2}-A")
+    svc.check_answer(sb, USER, aid, B2)
+    assert [r["question_id"] for r in sb.db["user_trap_drill_attempts"]] == [Q2]
+
+
 def test_shadow_runs_only_with_its_flag(monkeypatch):
     calls: list[dict] = []
     monkeypatch.setattr(

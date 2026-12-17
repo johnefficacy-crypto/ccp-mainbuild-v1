@@ -516,10 +516,21 @@ def record_checked_answer(
     ``drill_seed`` carries the practice ``attempt_id`` — the drill session key
     the shadow and persona signals group by — so no migration is needed.
     Idempotent: a row for (user, PYQ, attempt) already present writes nothing.
-    Returns whether a row was written. The shadow runs behind its own flag."""
+    An answer IPL-6 marks ``assisted`` (a hint before the check) writes nothing:
+    ``attempt_evidence.mastery_counted_responses`` leaves it out, as it does for
+    mock evidence. Returns whether a row was written. The shadow runs behind
+    its own flag."""
     exam_id = template.get("exam_id")
     pyq_id = snap.get("pyq_question_id")
     if not user_id or not exam_id or not pyq_id or not isinstance(is_correct, bool):
+        return False
+    # IPL-6 overlap: an answer given after a hint (``assisted``, IPL-g) is not
+    # mastery evidence (IPL-f). This table feeds the trap mastery shadow, so
+    # the same rule the mock evidence builders apply decides here: an
+    # excluded row writes no drill row and runs no shadow.
+    from app.study_os.attempt_evidence import mastery_counted_responses
+
+    if not mastery_counted_responses({"template_snapshot": template}, [row]):
         return False
     existing = (
         sb.table("user_trap_drill_attempts")
