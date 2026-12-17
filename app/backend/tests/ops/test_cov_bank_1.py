@@ -1,7 +1,7 @@
 """COV-BANK-1 — cov_ssc_1.py driven by workbench/catalogs/cov_bank_1_topics.json.
 
 Pure planning tests on a hand-built world that mirrors the live catalogue and the
-live sections of the 7 banking exams (read 2026-12-16): rule values (all / except /
+live sections of the 7 banking exams (read 2026-12-17, COV-BANK-1-FIX1): rule values (all / except /
 name_contains / exclude_descriptive) expand against live top-level topics, a missing
 name STOPs, Computer Knowledge lands on "Reasoning & Computer Aptitude" through the
 secondary subject, Banking / Financial Awareness on the GA sections, the descriptive
@@ -75,9 +75,11 @@ LIVE_SECTIONS = {   # slug -> phase -> [(label, primary, secondaries[, descripti
         "mains": [("Reasoning", R, []), ("Computer Knowledge", CK, []), GA, ("English", E, []), ("Quant", Q, [])],
         "single-exam": []},
     "national-rbi-assistant": {
-        "prelims": [],     # live: no sections on the 2025 prelims phase
+        "prelims": PRELIMS,
         "mains": [("Reasoning", R, []), ("English", E, []), ("Numerical", Q, []), GA, ("Computer Knowledge", CK, [])]},
-    "national-sbi-clerk-junior-associate": {"prelims": PRELIMS, "mains": []},   # live: no mains sections
+    "national-sbi-clerk-junior-associate": {
+        "prelims": PRELIMS,
+        "mains": [GA, ("English", E, []), ("Quant", Q, []), ("Reasoning & Computer Aptitude", R, [CK])]},
     "sbi-po": {"prelims": PRELIMS,
                "mains": [("Reasoning & Computer Aptitude", R, [CK]), ("DA&I", Q, []), GA, ("English", E, []),
                          ("Descriptive Paper: Communication Skills", E, [], True)],
@@ -98,24 +100,23 @@ EXPECTED = {
         "prelims": {"Reasoning": 11, "Quant": 10},
         "mains": {"Reasoning": 11, "Computer Knowledge": 6, "General Awareness": 17, "English": 11, "Quant": 10}},
     "national-rbi-assistant": {
+        "prelims": {"English": 11, "Quant": 10, "Reasoning": 11},
         "mains": {"Reasoning": 11, "English": 11, "Numerical": 10, "General Awareness": 17, "Computer Knowledge": 6}},
-    "national-sbi-clerk-junior-associate": {"prelims": {"English": 11, "Quant": 10, "Reasoning": 11}},
+    "national-sbi-clerk-junior-associate": {
+        "prelims": {"English": 11, "Quant": 10, "Reasoning": 11},
+        "mains": {"General Awareness": 17, "English": 11, "Quant": 10, "Reasoning & Computer Aptitude": 17}},
     "sbi-po": {"prelims": {"English": 11, "Quant": 10, "Reasoning": 11},
                "mains": {"Reasoning & Computer Aptitude": 17, "DA&I": 10, "General Awareness": 17, "English": 11,
                          "Descriptive Paper: Communication Skills": 2}},
 }
 EXPECTED_TOTALS = {"ibps-po": 83, "national-ibps-clerk": 81, "national-ibps-rrb-office-assistant": 76,
-                   "national-ibps-rrb-officer-scale-i-ii-iii": 76, "national-rbi-assistant": 55,
-                   "national-sbi-clerk-junior-associate": 32, "sbi-po": 89}
+                   "national-ibps-rrb-officer-scale-i-ii-iii": 76, "national-rbi-assistant": 87,
+                   "national-sbi-clerk-junior-associate": 87, "sbi-po": 89}
 
 # Subjects of the file with no section on the exam's current cycle: UNPLACED, nothing created.
 EXPECTED_UNPLACED = {
     ("ibps-po", "computer-knowledge"): 6,
     ("national-ibps-clerk", "computer-knowledge"): 6,
-    ("national-sbi-clerk-junior-associate", "general-knowledge"): 4,
-    ("national-sbi-clerk-junior-associate", "banking"): 8,
-    ("national-sbi-clerk-junior-associate", "financial-awareness"): 5,
-    ("national-sbi-clerk-junior-associate", "computer-knowledge"): 6,
 }
 
 
@@ -180,7 +181,7 @@ def test_plan_matches_the_expected_table():
     plan = cs.build_plan(_world(), _bank())
     assert _counts(plan) == EXPECTED
     per_exam = Counter(a.exam_slug for a in plan.actions if a.kind == "create")
-    assert dict(per_exam) == EXPECTED_TOTALS and sum(per_exam.values()) == 492
+    assert dict(per_exam) == EXPECTED_TOTALS and sum(per_exam.values()) == 579
     unplaced = Counter((a.exam_slug, a.subject) for a in plan.actions if a.kind == "unplaced")
     assert unplaced == EXPECTED_UNPLACED
     assert {a.kind for a in plan.actions} == {"create", "unplaced"}
@@ -197,8 +198,9 @@ def test_every_b1_name_resolves_and_exceptions_are_left_out():
     assert po["english-language"] == (set(LIVE_ROOTS[E][:12]) - {"Workplace and Interpersonal Communication"}) \
         | {"Essay Writing", "Letter and Report Writing"}
     assert po["general-knowledge"] == {"Indian Economy", "Indian Polity and Constitution", "Geography",
-                                       "Miscellaneous"}
-    assert po["banking"] == set(LIVE_ROOTS[B]) and po["financial-awareness"] == set(LIVE_ROOTS[FA])
+                                       "International Relations", "Miscellaneous"}
+    assert po["banking"] == set(LIVE_ROOTS[B])
+    assert po["financial-awareness"] == set(LIVE_ROOTS[FA]) - {"General Knowledge & Current Events"}
     assert po["computer-knowledge"] == set(LIVE_ROOTS[CK])
     clerk = next(e for e in cat.exams if e.slug == "national-ibps-clerk").topics["english-language"]
     assert not set(clerk) & set(cr.DESCRIPTIVE_ROOTS.values())
@@ -236,6 +238,8 @@ def test_inactive_topic_is_not_picked_up_by_a_rule():
     (Q, "Trigonometry"),                                   # except name
     (GK, "Geography"),                                     # listed alongside a rule
     (E, "Letter and Report Writing"),                      # descriptive pair
+    (GK, "International Relations"),                       # COV-BANK-1-FIX1 X2
+    (FA, "General Knowledge & Current Events"),            # COV-BANK-1-FIX1 X1: except name must exist live
 ])
 def test_missing_name_stops(subject, name):
     roots = dict(LIVE_ROOTS, **{subject: [n for n in LIVE_ROOTS[subject] if n != name]})
@@ -285,8 +289,7 @@ def test_banking_and_fa_land_on_the_ga_sections():
     plan = cs.build_plan(_world(), _bank())
     for slug in LIVE_SECTIONS:
         for subject in ("banking", "financial-awareness", "general-knowledge"):
-            want = {("mains", "General Awareness")} if slug != "national-sbi-clerk-junior-associate" else set()
-            assert _placed(plan, slug, subject) == want
+            assert _placed(plan, slug, subject) == {("mains", "General Awareness")}
 
 
 def test_descriptive_pair_only_on_po_descriptive_papers():
@@ -350,3 +353,33 @@ def test_existing_data_files_have_no_rules_and_no_source(name):
     cat = cs.load_catalogue(CATALOGUES / name)
     assert cat.metadata_source is None
     assert all(not e.rules for e in cat.exams)
+
+
+# ── COV-BANK-1-FIX1 ──────────────────────────────────────────────────────
+
+
+def test_fix1_every_exam_uses_the_fa_set_without_current_events():
+    raw = json.loads(BANK.read_text(encoding="utf-8"))
+    assert raw["topic_sets"]["fa"] == {"all_top_level": True, "except": ["General Knowledge & Current Events"]}
+    assert {e["topics"]["financial-awareness"] for e in raw["exams"]} == {"fa"}
+    cat = _bank()
+    cs.resolve_topics(cat, _topics(), _subjects())
+    for e in cat.exams:
+        assert "General Knowledge & Current Events" not in e.topics["financial-awareness"]
+        assert len(e.topics["financial-awareness"]) == 4
+
+
+def test_fix1_gk_adds_international_relations_and_keeps_miscellaneous():
+    cat = _bank()
+    cs.resolve_topics(cat, _topics(), _subjects())
+    for e in cat.exams:
+        assert set(e.topics["general-knowledge"]) == {"Indian Economy", "Indian Polity and Constitution",
+                                                      "Geography", "International Relations", "Miscellaneous"}
+
+
+def test_fix1_ga_section_is_17_on_every_mains():
+    plan = cs.build_plan(_world(), _bank())
+    for slug in LIVE_SECTIONS:
+        ga = [a for a in plan.actions if a.kind == "create" and a.exam_slug == slug
+              and a.section["section_label"] == "General Awareness"]
+        assert Counter(a.subject for a in ga) == {"general-knowledge": 5, "banking": 8, "financial-awareness": 4}
