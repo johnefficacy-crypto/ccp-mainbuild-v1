@@ -1,0 +1,3780 @@
+{
+  "batch": "QRE-GIR-C",
+  "subject": "general-intelligence-reasoning",
+  "count": 65,
+  "levels": {
+    "L1": 13,
+    "L2": 18,
+    "L3": 30,
+    "L4": 4
+  },
+  "questions": [
+    {
+      "id": "GRC-001",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "In a class of 50 students, 28 play cricket, 22 play football and 9 play both. How many students play neither game?",
+      "explanation": {
+        "steps": [
+          "At least one game = 28 + 22 − 9 = 41.",
+          "Neither = 50 − 41 = 9."
+        ],
+        "formula_used": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+        "trap": "Those who play both are counted in both 28 and 22."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "9",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "18",
+          "is_correct": false,
+          "error": "subtracted the 9 who play both twice",
+          "label": "B"
+        },
+        {
+          "text": "41",
+          "is_correct": false,
+          "error": "gave the number who play at least one game",
+          "label": "C"
+        },
+        {
+          "text": "0",
+          "is_correct": false,
+          "error": "ignored the overlap of 9",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-002",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Of 80 employees in an office, 45 speak Tamil, 38 speak Telugu and 15 speak both. How many speak only Telugu?",
+      "explanation": {
+        "steps": [
+          "Only Telugu = 38 − 15 = 23."
+        ],
+        "formula_used": "Only B = n(B) − n(A ∩ B)",
+        "trap": "“Only Telugu” excludes the 15 who also speak Tamil."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "30",
+          "is_correct": false,
+          "error": "gave those who speak only Tamil",
+          "label": "A"
+        },
+        {
+          "text": "12",
+          "is_correct": false,
+          "error": "gave those who speak neither",
+          "label": "B"
+        },
+        {
+          "text": "38",
+          "is_correct": false,
+          "error": "counted every Telugu speaker",
+          "label": "C"
+        },
+        {
+          "text": "23",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-003",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "In a survey of 120 households, 70 own a car, 55 own a scooter and 20 own neither. How many households own both?",
+      "explanation": {
+        "steps": [
+          "At least one = 120 − 20 = 100.",
+          "Both = 70 + 55 − 100 = 25."
+        ],
+        "formula_used": "n(A ∩ B) = n(A) + n(B) − n(A ∪ B)",
+        "trap": "Remove the “neither” group before using the formula."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "ignored the 20 households that own neither",
+          "label": "A"
+        },
+        {
+          "text": "25",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "45",
+          "is_correct": false,
+          "error": "gave car-only households",
+          "label": "C"
+        },
+        {
+          "text": "30",
+          "is_correct": false,
+          "error": "gave scooter-only households",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-004",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which diagram best represents the relationship between the following classes?\n\nPens, Stationery, Furniture",
+      "explanation": {
+        "steps": [
+          "Every pen is stationery, so Pens sits inside Stationery.",
+          "No furniture is stationery, so Furniture stands apart from both."
+        ],
+        "formula_used": "Settle each pair: one inside the other, partly overlapping, or separate",
+        "trap": "Pens are stationery, never furniture; Furniture shares no member with either."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Pens inside Stationery, which is inside Furniture",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "A"
+        },
+        {
+          "text": "Pens inside Stationery; Furniture separate from both",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Three separate circles with no overlap at all",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "C"
+        },
+        {
+          "text": "Three circles, each overlapping the other two",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-005",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which diagram best represents the relationship between the following classes?\n\nWomen, Doctors, Mothers",
+      "explanation": {
+        "steps": [
+          "Every mother is a woman, so Mothers sits inside Women.",
+          "Some doctors are women and some are mothers, but not all, so Doctors overlaps both."
+        ],
+        "formula_used": "Settle each pair: one inside the other, partly overlapping, or separate",
+        "trap": "Doctors is not inside Women: men are doctors too."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Women, Doctors and Mothers as three separate circles",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "A"
+        },
+        {
+          "text": "Mothers inside Women; Doctors overlapping both",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Doctors inside Women; Mothers overlapping both",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "C"
+        },
+        {
+          "text": "Mothers inside Women; Doctors separate from both",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-006",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which diagram best represents the relationship between the following classes?\n\nIndians, Teachers, Engineers",
+      "explanation": {
+        "steps": [
+          "Some Indians are teachers and some are engineers; some teachers are engineers.",
+          "No class lies wholly inside another, so all three overlap."
+        ],
+        "formula_used": "Settle each pair: one inside the other, partly overlapping, or separate",
+        "trap": "Not every teacher is Indian, so Teachers is not inside Indians."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Three circles, each overlapping the other two",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "Teachers inside Indians; Engineers separate from both",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "B"
+        },
+        {
+          "text": "Engineers inside Teachers, which is inside Indians",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "C"
+        },
+        {
+          "text": "Teachers and Engineers inside Indians, not overlapping",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-007",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which diagram best represents the relationship between the following classes?\n\nGraduates, Singers, Postgraduates",
+      "explanation": {
+        "steps": [
+          "Every postgraduate is a graduate, so Postgraduates sits inside Graduates.",
+          "Some singers hold a postgraduate degree and some are not graduates, so Singers overlaps both."
+        ],
+        "formula_used": "Settle each pair: one inside the other, partly overlapping, or separate",
+        "trap": "A singer can be a postgraduate, so Singers must touch Postgraduates too."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Graduates, Singers and Postgraduates all fully separate",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "A"
+        },
+        {
+          "text": "Singers inside Graduates; Postgraduates overlapping both",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "B"
+        },
+        {
+          "text": "Postgraduates inside Graduates; Singers overlapping both",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Postgraduates inside Graduates; Singers overlapping Graduates only",
+          "is_correct": false,
+          "error": "draws a relation the classes do not have",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-008",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Of 100 aspirants, 50 prepare for SSC, 45 for banking and 40 for railway exams. 18 prepare for SSC and banking, 15 for banking and railways, 12 for SSC and railways, and 6 for all three. How many prepare for none of the three?",
+      "explanation": {
+        "steps": [
+          "At least one = 50 + 45 + 40 − 18 − 15 − 12 + 6 = 96.",
+          "None = 100 − 96 = 4."
+        ],
+        "formula_used": "n(A ∪ B ∪ C) = ΣA − Σ(pairs) + n(all three)",
+        "trap": "The triple overlap is removed three times by the pair terms, so it is added back once."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "10",
+          "is_correct": false,
+          "error": "left out the 6 who prepare for all three",
+          "label": "B"
+        },
+        {
+          "text": "63",
+          "is_correct": false,
+          "error": "gave those preparing for exactly one",
+          "label": "C"
+        },
+        {
+          "text": "16",
+          "is_correct": false,
+          "error": "subtracted the 6 instead of adding them back",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-009",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "In a housing society of 150 residents, 70 use the gym, 60 the pool and 55 the library. 25 use the gym and pool, 20 the pool and library, 22 the gym and library, and 10 use all three. How many residents use exactly one of the three facilities?",
+      "explanation": {
+        "steps": [
+          "Gym only = 33, pool only = 25, library only = 23.",
+          "Exactly one = 33 + 25 + 23 = 81."
+        ],
+        "formula_used": "Only A = n(A) − n(A∩B) − n(A∩C) + n(A∩B∩C)",
+        "trap": "Each pair figure includes the 10 who use all three."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "37",
+          "is_correct": false,
+          "error": "gave those using exactly two",
+          "label": "A"
+        },
+        {
+          "text": "128",
+          "is_correct": false,
+          "error": "gave those using at least one",
+          "label": "B"
+        },
+        {
+          "text": "91",
+          "is_correct": false,
+          "error": "added the 10 who use all three",
+          "label": "C"
+        },
+        {
+          "text": "81",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-010",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "In a college of 200 students, 90 take Economics, 85 History and 70 Geography. 30 take Economics and History, 28 History and Geography, 26 Economics and Geography, and 12 take all three. How many take exactly two of these subjects?",
+      "explanation": {
+        "steps": [
+          "Exactly two = (30 + 28 + 26) − 3 × 12.",
+          "= 84 − 36 = 48."
+        ],
+        "formula_used": "Exactly two = Σ(pairs) − 3 × n(all three)",
+        "trap": "Each of the three pair figures contains the 12 who take all three."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "48",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "72",
+          "is_correct": false,
+          "error": "removed the 12 only once",
+          "label": "B"
+        },
+        {
+          "text": "113",
+          "is_correct": false,
+          "error": "gave those taking exactly one",
+          "label": "C"
+        },
+        {
+          "text": "84",
+          "is_correct": false,
+          "error": "did not remove the 12 taking all three",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-011",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "In a town of 500 adults, 320 read newspaper A and 260 read newspaper B. At least how many adults must read both newspapers?",
+      "explanation": {
+        "steps": [
+          "320 + 260 = 580 exceeds 500.",
+          "The excess 80 must be counted in both."
+        ],
+        "formula_used": "Minimum overlap = n(A) + n(B) − total (if positive)",
+        "trap": "The question asks for the least possible overlap, not the most."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "180",
+          "is_correct": false,
+          "error": "gave those who do not read A",
+          "label": "A"
+        },
+        {
+          "text": "80",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "240",
+          "is_correct": false,
+          "error": "gave those who do not read B",
+          "label": "C"
+        },
+        {
+          "text": "260",
+          "is_correct": false,
+          "error": "gave the most that can read both",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-012",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "case",
+      "stimulus_group": "venn-gsw",
+      "stem": "In a diagram, a circle stands for graduates, a square for government employees and a triangle for women. The figures overlap, and each number gives the people in one region:\n\n| Region | People |\n|---|---|\n| Graduates only | 14 |\n| Government employees only | 9 |\n| Women only | 11 |\n| Graduates and government employees, not women | 6 |\n| Graduates and women, not government employees | 8 |\n| Government employees and women, not graduates | 5 |\n| All three | 4 |\n\nHow many graduates are there in all?",
+      "explanation": {
+        "steps": [
+          "Graduates = every region inside the circle.",
+          "14 + 6 + 8 + 4 = 32."
+        ],
+        "formula_used": "Total of a class = sum of every region inside its figure",
+        "trap": "The 4 in all three regions are graduates too."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "37",
+          "is_correct": false,
+          "error": "added a region outside the circle",
+          "label": "A"
+        },
+        {
+          "text": "14",
+          "is_correct": false,
+          "error": "gave graduates only",
+          "label": "B"
+        },
+        {
+          "text": "28",
+          "is_correct": false,
+          "error": "left out the 4 in all three",
+          "label": "C"
+        },
+        {
+          "text": "32",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-013",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "case",
+      "stimulus_group": "venn-gsw",
+      "stem": "In a diagram, a circle stands for graduates, a square for government employees and a triangle for women. The figures overlap, and each number gives the people in one region:\n\n| Region | People |\n|---|---|\n| Graduates only | 14 |\n| Government employees only | 9 |\n| Women only | 11 |\n| Graduates and government employees, not women | 6 |\n| Graduates and women, not government employees | 8 |\n| Government employees and women, not graduates | 5 |\n| All three | 4 |\n\nHow many women are graduates or government employees (or both)?",
+      "explanation": {
+        "steps": [
+          "Women inside the circle or the square: 8 + 5 + 4.",
+          "= 17."
+        ],
+        "formula_used": "Count only the triangle regions that also lie in the circle or the square",
+        "trap": "“Women only” (11) lies outside both other figures."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "28",
+          "is_correct": false,
+          "error": "counted every woman, including women only",
+          "label": "A"
+        },
+        {
+          "text": "17",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "13",
+          "is_correct": false,
+          "error": "left out the 4 in all three",
+          "label": "C"
+        },
+        {
+          "text": "23",
+          "is_correct": false,
+          "error": "added graduates who are not women",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-014",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "case",
+      "stimulus_group": "venn-gsw",
+      "stem": "In a diagram, a circle stands for graduates, a square for government employees and a triangle for women. The figures overlap, and each number gives the people in one region:\n\n| Region | People |\n|---|---|\n| Graduates only | 14 |\n| Government employees only | 9 |\n| Women only | 11 |\n| Graduates and government employees, not women | 6 |\n| Graduates and women, not government employees | 8 |\n| Government employees and women, not graduates | 5 |\n| All three | 4 |\n\nHow many government employees are not women?",
+      "explanation": {
+        "steps": [
+          "Square regions outside the triangle: 9 + 6.",
+          "= 15."
+        ],
+        "formula_used": "Inside one figure, outside another",
+        "trap": "The all-three region lies inside the triangle, so it is excluded."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "19",
+          "is_correct": false,
+          "error": "included the 4 in all three",
+          "label": "A"
+        },
+        {
+          "text": "15",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "9",
+          "is_correct": false,
+          "error": "gave government employees only",
+          "label": "C"
+        },
+        {
+          "text": "14",
+          "is_correct": false,
+          "error": "took the women region instead of the graduate one",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-015",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-venn-diagram-360f6cdd",
+      "microtopic_name": "Venn diagram",
+      "exams": [],
+      "rubric_level": "L4",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "case",
+      "stimulus_group": "venn-gsw",
+      "stem": "In a diagram, a circle stands for graduates, a square for government employees and a triangle for women. The figures overlap, and each number gives the people in one region:\n\n| Region | People |\n|---|---|\n| Graduates only | 14 |\n| Government employees only | 9 |\n| Women only | 11 |\n| Graduates and government employees, not women | 6 |\n| Graduates and women, not government employees | 8 |\n| Government employees and women, not graduates | 5 |\n| All three | 4 |\n\nHow many graduates are either government employees or women, but not both?",
+      "explanation": {
+        "steps": [
+          "Graduates in exactly one of square and triangle: 6 + 8.",
+          "= 14."
+        ],
+        "formula_used": "“Either … but not both” excludes the common region",
+        "trap": "The 4 in all three are both, so they are excluded."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "18",
+          "is_correct": false,
+          "error": "included the 4 who are both",
+          "label": "A"
+        },
+        {
+          "text": "14",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "28",
+          "is_correct": false,
+          "error": "added graduates only",
+          "label": "C"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "error": "counted government employees only",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-016",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which of the following words can be formed using the letters of the word 'GOVERNMENT'? Each letter may be used only as many times as it appears.",
+      "explanation": {
+        "steps": [
+          "MENTOR uses only letters available in GOVERNMENT.",
+          "Each other option needs a letter that is missing or used too often."
+        ],
+        "formula_used": "Compare letter counts: the word may not use a letter more often than the source",
+        "trap": "A word that looks close may still need one letter the source lacks."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "MENTOR",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "VENTURE",
+          "is_correct": false,
+          "error": "needs U (not in the word)",
+          "label": "B"
+        },
+        {
+          "text": "GARMENT",
+          "is_correct": false,
+          "error": "needs A (not in the word)",
+          "label": "C"
+        },
+        {
+          "text": "MONTH",
+          "is_correct": false,
+          "error": "needs H (not in the word)",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-017",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which of the following words cannot be formed using the letters of the word 'PARLIAMENT'? Each letter may be used only as many times as it appears.",
+      "explanation": {
+        "steps": [
+          "PARTNER needs R (only 1 available).",
+          "Every other option can be formed."
+        ],
+        "formula_used": "Compare letter counts: the word may not use a letter more often than the source",
+        "trap": "PARLIAMENT has only one R."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "MENTAL",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "A"
+        },
+        {
+          "text": "TRAIL",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "B"
+        },
+        {
+          "text": "PARTNER",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "PLANET",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-018",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which of the following words can be formed using the letters of the word 'ADMINISTRATION'? Each letter may be used only as many times as it appears.",
+      "explanation": {
+        "steps": [
+          "STATION uses only letters available in ADMINISTRATION.",
+          "Each other option needs a letter that is missing or used too often."
+        ],
+        "formula_used": "Compare letter counts: the word may not use a letter more often than the source",
+        "trap": "Long source words still lack some common letters, such as C, E and Y here."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "MANDATORY",
+          "is_correct": false,
+          "error": "needs Y (not in the word)",
+          "label": "A"
+        },
+        {
+          "text": "DIRECTION",
+          "is_correct": false,
+          "error": "needs E (not in the word), C (not in the word)",
+          "label": "B"
+        },
+        {
+          "text": "STATION",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "INSTRUCTION",
+          "is_correct": false,
+          "error": "needs U (not in the word), C (not in the word)",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-019",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which of the following words cannot be formed using the letters of the word 'ESTABLISHMENT'? Each letter may be used only as many times as it appears.",
+      "explanation": {
+        "steps": [
+          "MANLINESS needs N (only 1 available).",
+          "Every other option can be formed."
+        ],
+        "formula_used": "Compare letter counts: the word may not use a letter more often than the source",
+        "trap": "ESTABLISHMENT has only one N."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "STABLE",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "A"
+        },
+        {
+          "text": "HAMLET",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "B"
+        },
+        {
+          "text": "MANLINESS",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "TALENTS",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-020",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "How many of the following words can be formed using the letters of the word 'CONVERSATION'? Each letter may be used only as many times as it appears.\n\n1. RATIONS\n2. SONATA\n3. CONVERT\n4. VACATION\n5. NOTICES",
+      "explanation": {
+        "steps": [
+          "Cannot be formed: SONATA (needs A (only 1 available)); VACATION (needs A (only 1 available)).",
+          "The other 3 can be formed."
+        ],
+        "formula_used": "Check each word's letter counts against the source",
+        "trap": "CONVERSATION has only one A."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "rejected a word that can be formed",
+          "label": "A"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "checked letters but not their counts",
+          "label": "B"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed a repeated-letter shortfall",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-021",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "How many of the following words can be formed using the letters of the word 'DEMONSTRATION'? Each letter may be used only as many times as it appears.\n\n1. MENTOR\n2. ROTATION\n3. MONSOON\n4. DOMINATES\n5. TORMENTS\n6. STATIONED",
+      "explanation": {
+        "steps": [
+          "Cannot be formed: MONSOON (needs O (only 2 available)).",
+          "The other 5 can be formed."
+        ],
+        "formula_used": "Check each word's letter counts against the source",
+        "trap": "MONSOON needs three Os; DEMONSTRATION has two."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "rejected a word that can be formed",
+          "label": "A"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "error": "missed a repeated-letter shortfall",
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "7",
+          "is_correct": false,
+          "error": "checked letters but not their counts",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-022",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which of the following words cannot be formed using the letters of the word 'RESPONSIBILITY'? Each letter may be used only as many times as it appears.",
+      "explanation": {
+        "steps": [
+          "PROSPERITY needs P (only 1 available), R (only 1 available).",
+          "Every other option can be formed."
+        ],
+        "formula_used": "Compare letter counts: the word may not use a letter more often than the source",
+        "trap": "PROSPERITY needs two Ps and two Rs; RESPONSIBILITY has one of each."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "SENSORY",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "A"
+        },
+        {
+          "text": "PROSPERITY",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "POSSIBLY",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "C"
+        },
+        {
+          "text": "RESPONSIBLY",
+          "is_correct": false,
+          "error": "can be formed",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-023",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "In which option can every word be formed using the letters of the word 'ENCYCLOPAEDIA'? Each letter may be used only as many times as it appears in it.",
+      "explanation": {
+        "steps": [
+          "PLACED, CANOPY: each word fits within the letters of ENCYCLOPAEDIA.",
+          "Every other option has one word that does not fit."
+        ],
+        "formula_used": "Check every word in the option, not just the first",
+        "trap": "One unavailable letter (R or K) rules a pair out."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "PLACED, CANOPY",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "POLICE, DANCER",
+          "is_correct": false,
+          "error": "DANCER needs R (not in the word)",
+          "label": "B"
+        },
+        {
+          "text": "PEACOCK, CANDLE",
+          "is_correct": false,
+          "error": "PEACOCK needs K (not in the word)",
+          "label": "C"
+        },
+        {
+          "text": "LEOPARD, CYCLE",
+          "is_correct": false,
+          "error": "LEOPARD needs R (not in the word)",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-024",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "In which option can every word be formed using the letters of the word 'UNDERSTANDING'? Each letter may be used only as many times as it appears in it.",
+      "explanation": {
+        "steps": [
+          "STRANGE, DURING, STANDING: each word fits within the letters of UNDERSTANDING.",
+          "Every other option has one word that does not fit."
+        ],
+        "formula_used": "Check every word in the option, not just the first",
+        "trap": "TRUSTING needs two Ts; UNDERSTANDING has one."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "INSTEAD, GRANITE, TRUSTING",
+          "is_correct": false,
+          "error": "TRUSTING needs T (only 1 available)",
+          "label": "A"
+        },
+        {
+          "text": "UNDERSTAND, DRINKS, SING",
+          "is_correct": false,
+          "error": "DRINKS needs K (not in the word)",
+          "label": "B"
+        },
+        {
+          "text": "GARDENS, DANGEROUS, STAND",
+          "is_correct": false,
+          "error": "DANGEROUS needs O (not in the word)",
+          "label": "C"
+        },
+        {
+          "text": "STRANGE, DURING, STANDING",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-025",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-word-building-cf0d9916",
+      "microtopic_name": "Word building",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "How many of the following words can be formed using the letters of the word 'CORPORATION'? Each letter may be used only as many times as it appears.\n\n1. PORTION\n2. CAPTION\n3. PROTECTION\n4. RATION\n5. OPTION\n6. CORONATION",
+      "explanation": {
+        "steps": [
+          "Cannot be formed: PROTECTION (needs T (only 1 available), E (not in the word)); CORONATION (needs N (only 1 available)).",
+          "The other 4 can be formed."
+        ],
+        "formula_used": "Check each word's letter counts against the source",
+        "trap": "PROTECTION needs an E; CORONATION needs two Ns, and CORPORATION has one."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "rejected a word that can be formed",
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed a repeated-letter shortfall",
+          "label": "C"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "error": "checked letters but not their counts",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-026",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The following words are arranged in dictionary order. Which item comes third?\n\n1. Ledger\n2. Leader\n3. Legend\n4. Lesson\n5. Lever",
+      "explanation": {
+        "steps": [
+          "Order: Leader → Ledger → Legend → Lesson → Lever.",
+          "Position 3 is Legend."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Lea- comes before Led-, which comes before Leg-."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Leader",
+          "is_correct": false,
+          "error": "took the item in position 1",
+          "label": "A"
+        },
+        {
+          "text": "Lesson",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "B"
+        },
+        {
+          "text": "Ledger",
+          "is_correct": false,
+          "error": "took the item in position 2",
+          "label": "C"
+        },
+        {
+          "text": "Legend",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-027",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The following words are arranged in dictionary order. Which item comes fifth?\n\n1. Banner\n2. Bangle\n3. Banquet\n4. Bandit\n5. Banish",
+      "explanation": {
+        "steps": [
+          "Order: Bandit → Bangle → Banish → Banner → Banquet.",
+          "Position 5 is Banquet."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "All five share Ban-; the fourth letter decides."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Bangle",
+          "is_correct": false,
+          "error": "took the item in position 2",
+          "label": "A"
+        },
+        {
+          "text": "Banquet",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Banish",
+          "is_correct": false,
+          "error": "took the item in position 3",
+          "label": "C"
+        },
+        {
+          "text": "Banner",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-028",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Files are indexed by surname, and by first name when surnames are the same. Which item comes second?\n\n1. Ravi Menon\n2. Anita Mehta\n3. Kiran Menon\n4. Sunil Mehra\n5. Divya Mehta",
+      "explanation": {
+        "steps": [
+          "Order: Sunil Mehra → Anita Mehta → Divya Mehta → Kiran Menon → Ravi Menon.",
+          "Position 2 is Anita Mehta."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Mehra comes before Mehta; the two Mehtas are then ordered by first name."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Kiran Menon",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "A"
+        },
+        {
+          "text": "Divya Mehta",
+          "is_correct": false,
+          "error": "took the item in position 3",
+          "label": "B"
+        },
+        {
+          "text": "Anita Mehta",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Sunil Mehra",
+          "is_correct": false,
+          "error": "took the item in position 1",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-029",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The following words are arranged in dictionary order. Which item comes third?\n\n1. Precise\n2. Prefect\n3. Premier\n4. Prelude\n5. Prepare",
+      "explanation": {
+        "steps": [
+          "Order: Precise → Prefect → Prelude → Premier → Prepare.",
+          "Position 3 is Prelude."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Pre- is common to all; compare the fourth letter."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Premier",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "A"
+        },
+        {
+          "text": "Prefect",
+          "is_correct": false,
+          "error": "took the item in position 2",
+          "label": "B"
+        },
+        {
+          "text": "Prelude",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Precise",
+          "is_correct": false,
+          "error": "took the item in position 1",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-030",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which sequence puts the following words in dictionary order?\n\n1. Monsoon\n2. Monitor\n3. Monarch\n4. Monument",
+      "explanation": {
+        "steps": [
+          "Dictionary order: Monarch → Monitor → Monsoon → Monument.",
+          "Sequence: 3, 2, 1, 4."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Monarch (a) comes before Monitor (i) and Monsoon (s)."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "3, 2, 1, 4",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "3, 1, 2, 4",
+          "is_correct": false,
+          "error": "swapped Monitor and Monsoon",
+          "label": "B"
+        },
+        {
+          "text": "2, 3, 1, 4",
+          "is_correct": false,
+          "error": "swapped Monarch and Monitor",
+          "label": "C"
+        },
+        {
+          "text": "3, 2, 4, 1",
+          "is_correct": false,
+          "error": "swapped Monsoon and Monument",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-031",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Files are indexed by surname, then first name; titles such as Dr, Shri, Smt, Ms and Mr are ignored. Which item comes fourth?\n\n1. Dr Arun Saxena\n2. Smt Lata Sahni\n3. Shri Mohan Saxena\n4. Ms Rekha Sahu\n5. Mr Vinod Sahni\n6. Dr Meena Sachdev",
+      "explanation": {
+        "steps": [
+          "Order: Dr Meena Sachdev → Smt Lata Sahni → Mr Vinod Sahni → Ms Rekha Sahu → Dr Arun Saxena → Shri Mohan Saxena.",
+          "Position 4 is Ms Rekha Sahu."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Sahni and Sahu differ at the fourth letter: n comes before u."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Dr Arun Saxena",
+          "is_correct": false,
+          "error": "took the item in position 5",
+          "label": "A"
+        },
+        {
+          "text": "Ms Rekha Sahu",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Mr Vinod Sahni",
+          "is_correct": false,
+          "error": "took the item in position 3",
+          "label": "C"
+        },
+        {
+          "text": "Smt Lata Sahni",
+          "is_correct": false,
+          "error": "took the item in position 2",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-032",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Company files are indexed letter by letter, ignoring spaces and symbols. Which item comes second?\n\n1. New Delhi Traders\n2. Newark Steels\n3. New Age Prints\n4. Newton & Co",
+      "explanation": {
+        "steps": [
+          "Order: New Age Prints → Newark Steels → New Delhi Traders → Newton & Co.",
+          "Position 2 is Newark Steels."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Word-by-word filing would put Newark third; letter-by-letter puts it second."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Newton & Co",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "A"
+        },
+        {
+          "text": "New Delhi Traders",
+          "is_correct": false,
+          "error": "took the item in position 3",
+          "label": "B"
+        },
+        {
+          "text": "Newark Steels",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "New Age Prints",
+          "is_correct": false,
+          "error": "took the item in position 1",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-033",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "If the following words are arranged in dictionary order, how many of them stay in the same position?\n\n1. Cascade\n2. Cashier\n3. Castle\n4. Casement\n5. Casual\n6. Catalyst",
+      "explanation": {
+        "steps": [
+          "Order: Cascade → Casement → Cashier → Castle → Casual → Catalyst.",
+          "Unmoved: Cascade, Casual, Catalyst."
+        ],
+        "formula_used": "Arrange first, then compare position by position",
+        "trap": "Casement comes before Cashier: e comes before h."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "counted a word that moves",
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "counted two words that move",
+          "label": "C"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed a word that stays",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-034",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "The following words are arranged in reverse dictionary order (Z to A). Which item comes third?\n\n1. Terminal\n2. Terrain\n3. Tertiary\n4. Termite\n5. Terrace\n6. Territory",
+      "explanation": {
+        "steps": [
+          "Order: Tertiary → Territory → Terrain → Terrace → Termite → Terminal.",
+          "Position 3 is Terrain."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Reverse order starts from the end of the dictionary."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Tertiary",
+          "is_correct": false,
+          "error": "took the item in position 1",
+          "label": "A"
+        },
+        {
+          "text": "Terrain",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "Terrace",
+          "is_correct": false,
+          "error": "took the item in position 4",
+          "label": "C"
+        },
+        {
+          "text": "Territory",
+          "is_correct": false,
+          "error": "took the item in position 2",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-035",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-indexing-521d4edc",
+      "microtopic_name": "Indexing",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which sequence puts the following words in dictionary order?\n\n1. Granular\n2. Granite\n3. Grandeur\n4. Grantee\n5. Grandson",
+      "explanation": {
+        "steps": [
+          "Dictionary order: Grandeur → Grandson → Granite → Grantee → Granular.",
+          "Sequence: 3, 5, 2, 4, 1."
+        ],
+        "formula_used": "Compare letter by letter from the left; the first difference decides",
+        "trap": "Grand- words come before Grani-, Granu- and Grant-."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "3, 2, 5, 4, 1",
+          "is_correct": false,
+          "error": "swapped Grandson and Granite",
+          "label": "A"
+        },
+        {
+          "text": "5, 3, 2, 4, 1",
+          "is_correct": false,
+          "error": "swapped Grandeur and Grandson",
+          "label": "B"
+        },
+        {
+          "text": "3, 5, 4, 2, 1",
+          "is_correct": false,
+          "error": "swapped Granite and Grantee",
+          "label": "C"
+        },
+        {
+          "text": "3, 5, 2, 4, 1",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-036",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given address?\n\n**14/3, Laxmi Nagar, Pune 411027**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Swapped digits in a PIN code are easy to miss."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "14/3, Laxmi Nagar, Pune 411027",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "14/3, Lakshmi Nagar, Pune 411027",
+          "is_correct": false,
+          "error": "differs from the original near character 9",
+          "label": "B"
+        },
+        {
+          "text": "14/3, Laxmi Nagar, Pune 411072",
+          "is_correct": false,
+          "error": "differs from the original near character 29",
+          "label": "C"
+        },
+        {
+          "text": "41/3, Laxmi Nagar, Pune 411027",
+          "is_correct": false,
+          "error": "differs from the original near character 1",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-037",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given address?\n\n**B-207, Sector 15, Noida 201301**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Check the house number as closely as the PIN."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "B-207, Sector 15, Noida 201301",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "B-207, Sector 15, Noida 201310",
+          "is_correct": false,
+          "error": "differs from the original near character 29",
+          "label": "B"
+        },
+        {
+          "text": "B-207, Sector 51, Noida 201301",
+          "is_correct": false,
+          "error": "differs from the original near character 15",
+          "label": "C"
+        },
+        {
+          "text": "B-270, Sector 15, Noida 201301",
+          "is_correct": false,
+          "error": "differs from the original near character 4",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-038",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given address?\n\n**56, Gandhi Road, Shivaji Park, Kolhapur 416012**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Transposed letters (Raod) read as correct at a glance."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "56, Gandhi Road, Shivaji Park, Kolhapur 416012",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "56, Gandhi Raod, Shivaji Park, Kolhapur 416012",
+          "is_correct": false,
+          "error": "differs from the original near character 13",
+          "label": "B"
+        },
+        {
+          "text": "56, Gandhi Road, Shivajee Park, Kolhapur 416012",
+          "is_correct": false,
+          "error": "differs from the original near character 24",
+          "label": "C"
+        },
+        {
+          "text": "56, Gandhi Road, Shivaji Park, Kolhapur 416021",
+          "is_correct": false,
+          "error": "differs from the original near character 45",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-039",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 12, MG Road, Indore 452001 | 12, MG Road, Indore 452001 |\n| 2 | 7/B, Civil Lines, Agra 282002 | 7/B, Civil Line, Agra 282002 |\n| 3 | 33, Lake View, Bhopal 462003 | 33, Lake View, Bhopal 462003 |\n| 4 | 9, Park Street, Ranchi 834001 | 9, Park Street, Ranchi 834010 |\n\nIn how many rows are the two addresses exactly the same?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 3.",
+          "Count = 2."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "A dropped final letter (Lines/Line) is a difference."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "B"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "C"
+        },
+        {
+          "text": "1",
+          "is_correct": false,
+          "error": "missed one identical row",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-040",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | C-14, Vasant Kunj, Delhi 110070 | C-14, Vasant Kunj, Delhi 110070 |\n| 2 | 21, Rajpur Road, Dehradun 248001 | 12, Rajpur Road, Dehradun 248001 |\n| 3 | 4, Hill Top, Shimla 171001 | 4, Hill Top, Shimla 171001 |\n| 4 | 88, Station Road, Kota 324002 | 88, Station Road, Kota 324002 |\n\nIn how many rows are the two addresses exactly the same?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 3, 4.",
+          "Count = 3."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "A reversed house number (21/12) is a difference."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "C"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one identical row",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-041",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 17, Nehru Nagar, Jaipur 302016 | 17, Nehru Nagar, Jaipur 302016 |\n| 2 | 5/A, Ring Road, Surat 395002 | 5/A, Ring Road, Surat 395020 |\n| 3 | 230, Model Town, Ludhiana 141002 | 230, Model Town, Ludhiana 141002 |\n| 4 | 61, Temple Street, Madurai 625001 | 61, Temple Street, Madurai 625001 |\n| 5 | 3, Beach Road, Vizag 530002 | 3, Beach Raod, Vizag 530002 |\n| 6 | 44, Fort Area, Jodhpur 342001 | 44, Fort Area, Jodhpur 342001 |\n\nIn how many rows are the two addresses exactly the same?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 3, 4, 6.",
+          "Count = 4."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Raod and 395020 each make a row differ."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one identical row",
+          "label": "B"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "C"
+        },
+        {
+          "text": "4",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-042",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 18, Canal Road, Patna 800001 | 18, Canal Road, Patna 800010 |\n| 2 | 9/2, Mall Road, Kanpur 208001 | 9/2, Mall Road, Kanpur 208001 |\n| 3 | 75, Old Market, Cuttack 753002 | 57, Old Market, Cuttack 753002 |\n| 4 | 2, River Side, Nashik 422001 | 2, River Side, Nashik 422100 |\n| 5 | 60, Gold Lane, Thrissur 680001 | 60, Gold Lane, Thrisur 680001 |\n\nIn how many rows is the PIN code the only difference between the two addresses?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 4.",
+          "Count = 2."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Rows that also differ in the house number or the spelling do not count."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "B"
+        },
+        {
+          "text": "1",
+          "is_correct": false,
+          "error": "missed one PIN-only row",
+          "label": "C"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-043",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given address?\n\n**Flat 3C, Shanti Apartments, 112 Residency Road, Bengaluru 560025**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Long addresses hide a single dropped letter or swapped digit."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Flat 3C, Shanti Apartments, 121 Residency Road, Bengaluru 560025",
+          "is_correct": false,
+          "error": "differs from the original near character 30",
+          "label": "A"
+        },
+        {
+          "text": "Flat 3C, Shanti Apartments, 112 Residency Road, Bengaluru 560052",
+          "is_correct": false,
+          "error": "differs from the original near character 63",
+          "label": "B"
+        },
+        {
+          "text": "Flat 3C, Shanti Apartment, 112 Residency Road, Bengaluru 560025",
+          "is_correct": false,
+          "error": "differs from the original near character 26",
+          "label": "C"
+        },
+        {
+          "text": "Flat 3C, Shanti Apartments, 112 Residency Road, Bengaluru 560025",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-044",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 27, Ashok Vihar, Delhi 110052 | 27, Ashok Vihar, Delhi 110052 |\n| 2 | 14, Lal Bagh, Lucknow 226001 | 14, Lal Bag, Lucknow 226001 |\n| 3 | 8, Hazratganj, Lucknow 226001 | 8, Hazratganj, Lucknow 226001 |\n| 4 | 101, Salt Lake, Kolkata 700091 | 101, Salt Lake, Kolkata 700091 |\n| 5 | 36, Anna Salai, Chennai 600002 | 36, Anna Salai, Chennai 600020 |\n| 6 | 5, Marine Drive, Kochi 682031 | 5, Marine Drive, Kochi 682031 |\n| 7 | 72, Jail Road, Nagpur 440001 | 27, Jail Road, Nagpur 440001 |\n\nIn how many rows are the two addresses not exactly the same?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 2, 5, 7.",
+          "Count = 3."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Count the rows that differ, not those that match."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one differing row",
+          "label": "C"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-045",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-address-matching-26879b1d",
+      "microtopic_name": "Address matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given address?\n\n**Plot 19, Phase II, Industrial Area, Mohali, Punjab 160055**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "An extra I in a Roman numeral changes the address."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Plot 19, Phase II, Industrial Area, Mohali, Punjab 160555",
+          "is_correct": false,
+          "error": "differs from the original near character 55",
+          "label": "A"
+        },
+        {
+          "text": "Plot 19, Phase III, Industrial Area, Mohali, Punjab 160055",
+          "is_correct": false,
+          "error": "differs from the original near character 18",
+          "label": "B"
+        },
+        {
+          "text": "Plot 19, Phase II, Industrial Area, Mohali, Punjab 160055",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Plot 91, Phase II, Industrial Area, Mohali, Punjab 160055",
+          "is_correct": false,
+          "error": "differs from the original near character 6",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-046",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given record?\n\n**17-08-2021 Thiruvananthapuram**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Long city names lose a letter easily."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "17-08-2012 Thiruvananthapuram",
+          "is_correct": false,
+          "error": "differs from the original near character 9",
+          "label": "A"
+        },
+        {
+          "text": "17-08-2021 Thiruvanathapuram",
+          "is_correct": false,
+          "error": "differs from the original near character 21",
+          "label": "B"
+        },
+        {
+          "text": "71-08-2021 Thiruvananthapuram",
+          "is_correct": false,
+          "error": "differs from the original near character 1",
+          "label": "C"
+        },
+        {
+          "text": "17-08-2021 Thiruvananthapuram",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-047",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given record?\n\n**03-11-2019 Bhubaneswar**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "Bhubaneswar and Bhubaneshwar are different spellings for this task."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "30-11-2019 Bhubaneswar",
+          "is_correct": false,
+          "error": "differs from the original near character 1",
+          "label": "A"
+        },
+        {
+          "text": "03-11-2019 Bhubaneshwar",
+          "is_correct": false,
+          "error": "differs from the original near character 20",
+          "label": "B"
+        },
+        {
+          "text": "03-11-2018 Bhubaneswar",
+          "is_correct": false,
+          "error": "differs from the original near character 10",
+          "label": "C"
+        },
+        {
+          "text": "03-11-2019 Bhubaneswar",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-048",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given record?\n\n**29-02-2024 Visakhapatnam**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "An impossible date is still just a different string here."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "29-20-2024 Visakhapatnam",
+          "is_correct": false,
+          "error": "differs from the original near character 4",
+          "label": "A"
+        },
+        {
+          "text": "29-02-2024 Vishakhapatnam",
+          "is_correct": false,
+          "error": "differs from the original near character 15",
+          "label": "B"
+        },
+        {
+          "text": "29-02-2024 Visakhapatnam",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "29-02-2042 Visakhapatnam",
+          "is_correct": false,
+          "error": "differs from the original near character 9",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-049",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 12-05-2020 Mysuru | 12-05-2020 Mysuru |\n| 2 | 08-09-2018 Guwahati | 08-09-2018 Guwahati |\n| 3 | 21-01-2022 Varanasi | 12-01-2022 Varanasi |\n| 4 | 30-06-2017 Amritsar | 30-06-2017 Amritsar |\n\nIn how many rows do both the date and the city match exactly?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 2, 4.",
+          "Count = 3."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "21 and 12 swap the day digits."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one matching row",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "C"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-050",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 05-04-2016 Raipur | 05-04-2016 Raipur |\n| 2 | 14-12-2020 Shillong | 14-12-2020 Shilong |\n| 3 | 09-07-2019 Udaipur | 09-07-2019 Udaipur |\n| 4 | 26-10-2021 Gwalior | 26-01-2021 Gwalior |\n\nIn how many rows do both the date and the city match exactly?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 3.",
+          "Count = 2."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Shilong drops an L; 10 and 01 differ."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "1",
+          "is_correct": false,
+          "error": "missed one matching row",
+          "label": "B"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "C"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-051",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 11-03-2015 Puducherry | 11-03-2015 Puducherry |\n| 2 | 27-08-2019 Tiruchirappalli | 27-08-2019 Tiruchirapalli |\n| 3 | 02-12-2021 Chandigarh | 20-12-2021 Chandigarh |\n| 4 | 16-06-2018 Aurangabad | 16-06-2018 Aurangabad |\n| 5 | 31-01-2020 Jamshedpur | 31-01-2020 Jamshedpur |\n| 6 | 19-09-2017 Vijayawada | 19-09-2017 Vijaywada |\n\nIn how many rows do both the date and the city match exactly?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 4, 5.",
+          "Count = 3."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Long South Indian city names often drop one letter in the copy."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "A"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "B"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one matching row",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-052",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 04-05-2022 Dhanbad | 04-05-2022 Dhanbad |\n| 2 | 18-11-2016 Bareilly | 18-11-2016 Bareily |\n| 3 | 23-07-2019 Kozhikode | 23-07-2091 Kozhikode |\n| 4 | 10-10-2020 Siliguri | 01-10-2020 Siliguri |\n| 5 | 07-02-2018 Jabalpur | 07-02-2018 Jabalpur |\n| 6 | 15-08-2021 Imphal | 15-08-2012 Imphal |\n\nIn how many rows is the date the only difference?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 3, 4, 6.",
+          "Count = 3."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Bareily differs in the city, so that row does not count."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one date-only row",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "C"
+        },
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-053",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given record?\n\n**14-11-2023 Thiruvananthapuram (Kerala)**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "The bracketed state name is part of the record too."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "14-11-2023 Thiruvananthapuram (Kerela)",
+          "is_correct": false,
+          "error": "differs from the original near character 35",
+          "label": "A"
+        },
+        {
+          "text": "14-11-2023 Thiruvananthapuram (Kerala)",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "14-11-2032 Thiruvananthapuram (Kerala)",
+          "is_correct": false,
+          "error": "differs from the original near character 9",
+          "label": "C"
+        },
+        {
+          "text": "14-11-2023 Thiruvanantapuram (Kerala)",
+          "is_correct": false,
+          "error": "differs from the original near character 23",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "GRC-054",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Compare the entries in List I and List II.\n\n| # | List I | List II |\n|---|---|---|\n| 1 | 06-06-2016 Ahmedabad | 06-06-2016 Ahmadabad |\n| 2 | 13-03-2019 Gangtok | 13-03-2019 Gangtok |\n| 3 | 28-02-2021 Belagavi | 28-02-2021 Belagavi |\n| 4 | 09-12-2017 Panaji | 09-12-2017 Panaji |\n| 5 | 22-04-2020 Agartala | 22-04-2020 Agartala |\n| 6 | 01-09-2018 Kohima | 10-09-2018 Kohima |\n| 7 | 17-05-2022 Aizawl | 17-05-2022 Aizawl |\n\nIn how many rows do the two records differ?",
+      "explanation": {
+        "steps": [
+          "Rows that qualify: 1, 6.",
+          "Count = 2."
+        ],
+        "formula_used": "Compare each pair field by field",
+        "trap": "Count the rows that differ, not those that match."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "missed two differences",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one difference",
+          "label": "B"
+        },
+        {
+          "text": "2",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "1",
+          "is_correct": false,
+          "error": "missed one differing row",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-055",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-date-and-city-matching-33f80075",
+      "microtopic_name": "Date and city matching",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Which option is exactly the same as the given record?\n\n**Exam held on 08-10-2023 at Navi Mumbai, Centre 0417**",
+      "explanation": {
+        "steps": [
+          "Compare each option character by character with the original.",
+          "Only one option has no difference."
+        ],
+        "formula_used": "Check digits, spelling and punctuation in order",
+        "trap": "A centre number is as exact as the date."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Exam held on 08-10-2023 at New Mumbai, Centre 0417",
+          "is_correct": false,
+          "error": "differs from the original near character 29",
+          "label": "A"
+        },
+        {
+          "text": "Exam held on 08-10-2023 at Navi Mumbai, Centre 0471",
+          "is_correct": false,
+          "error": "differs from the original near character 50",
+          "label": "B"
+        },
+        {
+          "text": "Exam held on 08-01-2023 at Navi Mumbai, Centre 0417",
+          "is_correct": false,
+          "error": "differs from the original near character 17",
+          "label": "C"
+        },
+        {
+          "text": "Exam held on 08-10-2023 at Navi Mumbai, Centre 0417",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-056",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nWhich group does roll number **36418** belong to?",
+      "explanation": {
+        "steps": [
+          "36418 begins with 3 and ends with 8.",
+          "So it is in Group Q."
+        ],
+        "formula_used": "Test the first digit before anything else",
+        "trap": "Begins with 3, so only the last digit matters: 8 is even."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Group S",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "A"
+        },
+        {
+          "text": "Group P",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "B"
+        },
+        {
+          "text": "Group Q",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Group R",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-057",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nWhich group does roll number **52734** belong to?",
+      "explanation": {
+        "steps": [
+          "52734 does not begin with 3; digit sum = 21 (odd).",
+          "So it is in Group S."
+        ],
+        "formula_used": "Test the first digit before anything else",
+        "trap": "5 + 2 + 7 + 3 + 4 = 21 is odd."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Group Q",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "A"
+        },
+        {
+          "text": "Group P",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "B"
+        },
+        {
+          "text": "Group R",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "C"
+        },
+        {
+          "text": "Group S",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-058",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nWhich group does roll number **83165** belong to?",
+      "explanation": {
+        "steps": [
+          "83165 does not begin with 3; digit sum = 23 (odd).",
+          "So it is in Group S."
+        ],
+        "formula_used": "Test the first digit before anything else",
+        "trap": "It does not begin with 3; ignore the 3 in the second place."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Group P",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "A"
+        },
+        {
+          "text": "Group Q",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "B"
+        },
+        {
+          "text": "Group S",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "Group R",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-059",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nWhich group does roll number **31907** belong to?",
+      "explanation": {
+        "steps": [
+          "31907 begins with 3 and ends with 7.",
+          "So it is in Group P."
+        ],
+        "formula_used": "Test the first digit before anything else",
+        "trap": "Begins with 3 and ends with 7, an odd digit."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "Group R",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "A"
+        },
+        {
+          "text": "Group S",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "B"
+        },
+        {
+          "text": "Group Q",
+          "is_correct": false,
+          "error": "applied the wrong condition",
+          "label": "C"
+        },
+        {
+          "text": "Group P",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-060",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nHow many of these roll numbers belong to Group Q?\n\n35217, 42618, 30554, 71023, 38291, 64400",
+      "explanation": {
+        "steps": [
+          "In Group Q: 30554.",
+          "Count = 1."
+        ],
+        "formula_used": "Apply every condition of the group to each number",
+        "trap": "Group Q needs both a leading 3 and an even last digit."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "0",
+          "is_correct": false,
+          "error": "missed one",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "used the wrong test for one condition",
+          "label": "B"
+        },
+        {
+          "text": "1",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "counted a number from another group",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "GRC-061",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Candidates are coded as follows:\n- **Group X:** roll number has 6 digits, begins with 7, and its last two digits form a number divisible by 4;\n- **Group Y:** roll number has 6 digits, begins with 7, and fails the divisibility test;\n- **Group Z:** roll number has 6 digits and does not begin with 7;\n- **Rejected:** roll number does not have 6 digits.\n\nHow many of these roll numbers belong to Group X?\n\n712348, 703315, 79412, 528836, 760000, 7841232, 744458",
+      "explanation": {
+        "steps": [
+          "In Group X: 712348, 760000.",
+          "Count = 2."
+        ],
+        "formula_used": "Apply every condition of the group to each number",
+        "trap": "A 5- or 7-digit roll number is rejected before any other test."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "used the wrong test for one condition",
+          "label": "A"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "counted a number from another group",
+          "label": "B"
+        },
+        {
+          "text": "1",
+          "is_correct": false,
+          "error": "missed one",
+          "label": "C"
+        },
+        {
+          "text": "2",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-062",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Candidates are coded as follows:\n- **Group X:** roll number has 6 digits, begins with 7, and its last two digits form a number divisible by 4;\n- **Group Y:** roll number has 6 digits, begins with 7, and fails the divisibility test;\n- **Group Z:** roll number has 6 digits and does not begin with 7;\n- **Rejected:** roll number does not have 6 digits.\n\nHow many of these roll numbers belong to Group Y?\n\n736522, 71818, 917344, 700150, 758891, 7066604, 744426",
+      "explanation": {
+        "steps": [
+          "In Group Y: 736522, 700150, 758891, 744426.",
+          "Count = 4."
+        ],
+        "formula_used": "Apply every condition of the group to each number",
+        "trap": "50 is not divisible by 4, so 700150 is in Group Y."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "6",
+          "is_correct": false,
+          "error": "used the wrong test for one condition",
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "counted a number from another group",
+          "label": "C"
+        },
+        {
+          "text": "3",
+          "is_correct": false,
+          "error": "missed one",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-063",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "A candidate's code is formed from: the first two letters of the surname, then the first letter of the exam city, then the last two digits of the year of birth, then the last three digits of the roll number (letters in capitals).\n\nWhat is the code for **Ritu Malhotra**, born in 1998, writing the exam in Guwahati, roll number 4417263?",
+      "explanation": {
+        "steps": [
+          "MA + G + 98 + 263 = MAG98263."
+        ],
+        "formula_used": "Take each part in the stated order",
+        "trap": "Use the surname (Malhotra), not the first name."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "MAG19263",
+          "is_correct": false,
+          "error": "took the first two digits of the year",
+          "label": "A"
+        },
+        {
+          "text": "RIG98263",
+          "is_correct": false,
+          "error": "took the first name, not the surname",
+          "label": "B"
+        },
+        {
+          "text": "MAG98441",
+          "is_correct": false,
+          "error": "took the first three digits of the roll number",
+          "label": "C"
+        },
+        {
+          "text": "MAG98263",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "GRC-064",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "A candidate's code is formed from: the first two letters of the surname, then the first letter of the exam city, then the last two digits of the year of birth, then the last three digits of the roll number (letters in capitals).\n\nWhat is the code for **Farhan Qureshi**, born in 2001, writing the exam in Lucknow, roll number 5590148?",
+      "explanation": {
+        "steps": [
+          "QU + L + 01 + 148 = QUL01148."
+        ],
+        "formula_used": "Take each part in the stated order",
+        "trap": "The year part is 01, keeping the leading zero."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "QUL01148",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "QUL20148",
+          "is_correct": false,
+          "error": "took the first two digits of the year",
+          "label": "B"
+        },
+        {
+          "text": "FAL01148",
+          "is_correct": false,
+          "error": "took the first name, not the surname",
+          "label": "C"
+        },
+        {
+          "text": "QUL01559",
+          "is_correct": false,
+          "error": "took the first three digits of the roll number",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "GRC-065",
+      "subject": "general-intelligence-reasoning",
+      "microtopic_slug": "reas-code-and-roll-number-classification-c786fbbc",
+      "microtopic_name": "Code and roll-number classification",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "numerical",
+      "stimulus_group": null,
+      "stem": "Roll numbers are placed in groups as follows:\n- **Group P:** begins with 3 and ends with an odd digit;\n- **Group Q:** begins with 3 and ends with an even digit;\n- **Group R:** does not begin with 3, and its digit sum is even;\n- **Group S:** does not begin with 3, and its digit sum is odd.\n\nHow many of these roll numbers belong to Group S?\n\n31842, 60755, 39990, 24618, 88231, 30001, 57319",
+      "explanation": {
+        "steps": [
+          "In Group S: 60755, 24618, 57319.",
+          "Count = 3."
+        ],
+        "formula_used": "Apply every condition of the group to each number",
+        "trap": "Group S needs an odd digit sum and a first digit other than 3."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."
+        }
+      ],
+      "options": [
+        {
+          "text": "4",
+          "is_correct": false,
+          "error": "counted a number from another group",
+          "label": "A"
+        },
+        {
+          "text": "2",
+          "is_correct": false,
+          "error": "missed one",
+          "label": "B"
+        },
+        {
+          "text": "5",
+          "is_correct": false,
+          "error": "used the wrong test for one condition",
+          "label": "C"
+        },
+        {
+          "text": "3",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    }
+  ]
+}
