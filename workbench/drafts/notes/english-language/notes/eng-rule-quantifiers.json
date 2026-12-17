@@ -1,0 +1,467 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eng-rule-quantifiers",
+  "title": "Quantifiers: few, little, much, many, some, any and their pairs",
+  "subject": "english-language",
+  "topic_ref": {
+    "topic_name": "Grammar",
+    "microtopic_name": "Quantifiers (few, little, much, many, some, any)"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard British English usage, as followed in Indian competitive examinations",
+    "Cambridge Dictionary, grammar reference"
+  ],
+  "one_line": "Few and many count; little and much measure. The article changes the sense: a few means some, few means hardly any, the few means all of a small number.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "few-a-few",
+      "prompt": "Few members came; a few members came. Which sentence is negative?",
+      "answer": "Few members came: it means hardly any came.",
+      "section_key": "qnt-few"
+    },
+    {
+      "key": "the-little",
+      "prompt": "What does 'the little money he had' mean?",
+      "answer": "All of the small amount he had.",
+      "section_key": "qnt-little"
+    },
+    {
+      "key": "many-a",
+      "prompt": "Which verb follows 'many a candidate'?",
+      "answer": "A singular verb: Many a candidate has failed.",
+      "section_key": "qnt-much-many"
+    },
+    {
+      "key": "without-any",
+      "prompt": "Which quantifier follows 'without' or 'hardly'?",
+      "answer": "Any: without any help, hardly any time.",
+      "section_key": "qnt-some-any"
+    },
+    {
+      "key": "each-two",
+      "prompt": "Which word fits two items: each or every?",
+      "answer": "Each. Every needs a group of three or more.",
+      "section_key": "qnt-each-every"
+    },
+    {
+      "key": "less-fewer",
+      "prompt": "Fewer or less with 'accidents', 'water' and 'three hours'?",
+      "answer": "Fewer accidents; less water; less than three hours (one amount of time).",
+      "section_key": "qnt-less-fewer"
+    },
+    {
+      "key": "number-of",
+      "prompt": "Which takes a singular verb: a number of or the number of?",
+      "answer": "The number of (the total). A number of means several and takes a plural verb.",
+      "section_key": "qnt-number-of"
+    }
+  ],
+  "sections": [
+    {
+      "key": "qnt-few",
+      "title": "Few, a few, the few (countable nouns)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With plural countable nouns, **few** means hardly any and sounds negative; **a few** means some, a small number, and sounds positive; **the few** means all of a small number, usually with a clause saying which."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**Few** members attended, so the meeting was adjourned.",
+              "A few members attended, so the meeting was adjourned."
+            ],
+            [
+              "I have **a few** friends in Pune, so I am not lonely there.",
+              "I have few friends in Pune, so I am not lonely there."
+            ],
+            [
+              "He lost **the few** coins he had.",
+              "He lost a few coins he had."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Quite a few means a fairly large number: Quite a few staff chose the scheme."
+            },
+            {
+              "text": "Only a few and very few both stress how small the number is."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "few",
+            "definition": "Hardly any; stresses the lack. Negative in tone."
+          },
+          "b": {
+            "term": "a few",
+            "definition": "Some, a small number; stresses that there are some. Positive in tone."
+          },
+          "difference": "Few points to absence; a few points to presence.",
+          "test": "Read the result clause: a bad outcome needs few, a good one a few.",
+          "common_error": "Writing 'a few' where the sentence goes on to complain about the shortage."
+        }
+      ]
+    },
+    {
+      "key": "qnt-little",
+      "title": "Little, a little, the little (uncountable nouns)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The same pattern with uncountable nouns: **little** means hardly any (negative), **a little** means some (positive) and **the little** means all of a small amount."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "There is **little** hope of rain, so farmers are worried.",
+              "There is a little hope of rain, so farmers are worried."
+            ],
+            [
+              "Add **a little** salt; the dal is bland.",
+              "Add little salt; the dal is bland."
+            ],
+            [
+              "She spent **the little** money she had on books.",
+              "She spent a little money she had on books."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Little as an adjective of size is a different word: a little girl, a little house."
+            },
+            {
+              "text": "Little at the start of a sentence means 'not at all' and takes inversion: Little did he know."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qnt-much-many",
+      "title": "Much and many",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Many** goes with plural countable nouns and **much** with uncountable nouns. In formal English much is used mainly in negatives, questions and after too, so, as and how; in a plain affirmative prefer a great deal of."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "There were **many** complaints about delays.",
+              "There were much complaints about delays."
+            ],
+            [
+              "How **much** time do we have?",
+              "How many time do we have?"
+            ],
+            [
+              "We do not have **much** information.",
+              "We do not have many informations."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Many a takes a singular noun and a singular verb: Many a candidate has failed this paper."
+            },
+            {
+              "text": "Too much and so much are normal in affirmatives: You have taken too much leave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qnt-some-any",
+      "title": "Some and any",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use **some** in affirmative sentences and in offers or requests that expect yes. Use **any** in negatives and questions, and in affirmatives that mean 'no matter which'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "Please give me **some** water.",
+              "Please give me any water."
+            ],
+            [
+              "I did not get **any** reply.",
+              "I did not get some reply."
+            ],
+            [
+              "**Any** graduate can apply for this post.",
+              "Some graduate can apply for this post."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Words with a negative sense take any: hardly any time, without any help."
+            },
+            {
+              "text": "If-clauses usually take any: If you have any doubts, call me."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qnt-each-every",
+      "title": "Each and every",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Each** looks at members one by one and can refer to two or more; **every** looks at a whole group of three or more. Both take a singular noun and a singular verb."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "She wore a bangle on **each** wrist.",
+              "She wore a bangle on every wrist."
+            ],
+            [
+              "**Every** employee has a locker.",
+              "Every employees have a locker."
+            ],
+            [
+              "**Each of** the officers has signed.",
+              "Each of the officers have signed."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Every is not followed directly by of: every one of the files, not every of the files."
+            },
+            {
+              "text": "Every can take a number for intervals: every three months, every few days."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "each",
+            "definition": "Members taken one at a time; two or more."
+          },
+          "b": {
+            "term": "every",
+            "definition": "All members of a group of three or more, taken together."
+          },
+          "difference": "Each works for two; every needs at least three.",
+          "test": "Two hands, two sides, two teams: use each.",
+          "common_error": "Writing 'every hand' or 'every of the files'."
+        }
+      ]
+    },
+    {
+      "key": "qnt-less-fewer",
+      "title": "Less and fewer",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Fewer** goes with plural countable nouns and **less** with uncountable nouns. Amounts treated as one quantity, such as money, time, distance and weight, take less."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "There were **fewer** accidents this year.",
+              "There were less accidents this year."
+            ],
+            [
+              "The hostel used **less** water in May.",
+              "The hostel used fewer water in May."
+            ],
+            [
+              "The trip takes **less than** three hours.",
+              "The trip takes fewer than three hours."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Lesser is an adjective (the lesser evil), not a comparative of quantity."
+            },
+            {
+              "text": "Counted items take fewer than: fewer than 200 farmers, fewer than ten applicants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qnt-number-of",
+      "title": "A number of and the number of",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**A number of** means several and takes a plural verb. **The number of** means the total and takes a singular verb, because its subject is the word number."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**A number of** applicants **were** rejected.",
+              "A number of applicants was rejected."
+            ],
+            [
+              "**The number of** applicants **has** doubled.",
+              "The number of applicants have doubled."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A large number of and a great number of follow the same pattern: plural verb."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "a number of",
+            "definition": "Several; the plural noun after of is the real subject."
+          },
+          "b": {
+            "term": "the number of",
+            "definition": "The total count; 'number' is the singular subject."
+          },
+          "difference": "A number of takes a plural verb; the number of takes a singular one.",
+          "test": "Can you replace it with 'several'? Then the verb is plural.",
+          "common_error": "Writing 'the number of cases are rising'."
+        }
+      ]
+    },
+    {
+      "key": "qnt-lot-of",
+      "title": "A lot of, lots of and their formal alternatives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**A lot of** and **lots of** go with both countable and uncountable nouns, and the verb agrees with the noun after of. Both are informal: in formal writing use many or a large number of (countable) and much or a great deal of (uncountable)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**A lot of** money **was** wasted.",
+              "A lot of money were wasted."
+            ],
+            [
+              "**Lots of** people **were** waiting.",
+              "Lots of people was waiting."
+            ],
+            [
+              "The scheme needs **a great deal of** funding.",
+              "The scheme needs a great deal of volunteers."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A lot without of is an adverb: She travels a lot."
+            },
+            {
+              "text": "Plenty of works like a lot of and is neutral in register: plenty of time, plenty of seats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Quantifiers are tested as countable versus uncountable, as positive versus negative sense, and through subject–verb agreement. Officer papers bury them in long segments and pair them with an agreement error."
+        },
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fill-in: few or a few, little or a little, decided by whether the result clause is good or bad news."
+            },
+            {
+              "angle": "Error spotting: 'much complaints', 'less accidents', 'fewer water'; the keyed segment holds the quantifier."
+            },
+            {
+              "angle": "Error spotting: agreement after 'many a', 'each of', 'a number of' and 'the number of'."
+            },
+            {
+              "angle": "Sentence improvement: 'every of the files', 'without some explanation', 'lots of' in a formal report."
+            },
+            {
+              "angle": "Officer double blank: 'The number of … was' against 'A number of … were', where only one pair fits the meaning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -84,9 +84,9 @@ def _cst(corpus) -> list[dict]:
 def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     rows, errors = conv.build(corpus, topics=_topics(catalogue), catalogue=catalogue, factcheck=factcheck)
     assert all(not e for e in errors.values()), errors
-    # 1,850 REG + 3,315 QRE; 16 + 8 batches
-    assert sum(len(r) for r in rows.values()) == 5165
-    assert len(rows) == 24
+    # 1,850 REG + 3,423 QRE (3,315 + 108 QRE-ENG-RULES); 16 + 9 batches
+    assert sum(len(r) for r in rows.values()) == 5273
+    assert len(rows) == 25
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]
     assert verdicts.count("confirmed") == 931 + 820
@@ -419,3 +419,48 @@ def test_importer_rejects_an_invalid_exam_tier_in_metadata():
            "metadata": {"exam_tier": "graduate"}}
     preview = dry_run(SBStub(), {"id": "a"}, json.dumps([row]).encode(), "application/json")
     assert preview["error_count"] == 1
+
+
+# ── CNT-ENG-1: source_note passthrough ─────────────────────────────────────────
+
+def _one_row(q: dict) -> dict:
+    return conv.to_import_row(q, subject_id="S", topic_id="T", batch="QRE-ENG-B")
+
+
+def test_source_note_is_copied_unchanged_into_metadata(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    assert "source_note" not in q
+    note = {"card_code": "eng-rule-articles", "section_key": "art-a-an-sound"}
+    base = _one_row(q)["metadata"]
+    with_note = _one_row({**q, "source_note": note})["metadata"]
+    assert with_note == {**base, "source_note": note}
+
+
+def test_metadata_without_source_note_is_byte_identical(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    meta = _one_row(q)["metadata"]
+    # pinned from main before the passthrough landed
+    assert json.dumps(meta) == json.dumps({
+        "corpus_id": q["id"], "batch": "QRE-ENG-B", "corpus_version": "v1",
+        "verify_fact": bool(q.get("verify_fact")), "factcheck_verdict": "not_flagged",
+        "exam_tier": q["exam_tier"],
+    })
+
+
+def test_qre_eng_rules_rows_carry_a_valid_source_note(corpus, catalogue, factcheck):
+    rows, errors = conv.build({"QRE-ENG-RULES": corpus["QRE-ENG-RULES"]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert not errors["QRE-ENG-RULES"]
+    rr = rows["QRE-ENG-RULES"]
+    assert len(rr) == 108
+    assert {r["metadata"]["corpus_version"] for r in rr} == {"v1"}
+    notes_dir = _ROOT / "workbench" / "drafts" / "notes" / "english-language" / "notes"
+    sections = {
+        n["card_code"]: {s["key"] for s in n["sections"]}
+        for n in (json.loads(p.read_text(encoding="utf-8")) for p in notes_dir.glob("*.json"))
+    }
+    for r in rr:
+        sn = r["metadata"]["source_note"]
+        assert set(sn) == {"card_code", "section_key"}
+        assert sn["section_key"] in sections[sn["card_code"]]
+        assert sn["section_key"] != "how-asked"
