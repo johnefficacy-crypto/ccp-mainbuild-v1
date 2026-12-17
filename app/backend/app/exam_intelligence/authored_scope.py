@@ -82,6 +82,15 @@ EXAM_TOPIC_KEYS: dict[str, str] = {
     "sebi-grade-a": "sebi",
     "pfrda-grade-a": "pfrda",
     "ifsca-grade-a": "ifsca",
+    # SCOPE-BANK-1 (K2): the 7 banking exams draw the Banking and Financial
+    # Awareness topics, which carry "bank" next to "ifsca" (OPS-SCOPE-BANK-1).
+    "ibps-po": "bank",
+    "national-ibps-clerk": "bank",
+    "national-ibps-rrb-office-assistant": "bank",
+    "national-ibps-rrb-officer-scale-i-ii-iii": "bank",
+    "national-rbi-assistant": "bank",
+    "national-sbi-clerk-junior-associate": "bank",
+    "sbi-po": "bank",
 }
 
 #: Subjects whose topics are shared across exam bodies and carry no
@@ -92,6 +101,9 @@ BODY_AGNOSTIC_SUBJECTS: frozenset[str] = frozenset({
     "general-intelligence-reasoning",
     "english-language",
     "general-knowledge",
+    # SCOPE-BANK-1 (K1): shared like QRE/GK; which exams draw it is still decided
+    # by the sections that map it (never by EXAM_AGNOSTIC_SUBJECTS).
+    "computer-knowledge",
 })
 
 EXAM_TIER_VALUES = ("foundation", "officer")
