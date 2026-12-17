@@ -24,6 +24,19 @@
  * `time_spent_sec` on resume. The tenant reads it through `secondsSpent()` in
  * `renderQuestion` and the second argument of `beforeCheck`, and sends it as
  * `time_spent_sec` with each save (the server keeps the max).
+ *
+ * Interaction primitives (IPL-5, IPL-d): when a question carries a usable
+ * `interaction` (`resolveInteraction`), the shell builds its answer control —
+ * TokenSelect, TextEntry or EliminationPanel — and hands it to the tenant as
+ * `primitive` in `renderQuestion`; the tenant renders it in place of its MCQ
+ * options. `evidence_pin` keeps the MCQ and turns on pinning in the
+ * StimulusPanel. A missing, unknown or unusable record gives `primitive: null`
+ * and the plain MCQ. Primitives read the tenant's answer through `answerFor`
+ * and save through `onAnswer(qid, { selected_option_id } | { text_answer },
+ * seconds)`; without both the shell builds none. The reviewed half
+ * (`interaction_reveal`) comes only from a check result, so nothing keyed is
+ * in any prop before a check. Rule-outs and pins are telemetry
+ * (`mock_attempt_events`, IPL-g): never saved as answers, never scored.
  */
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import PropTypes from "prop-types";
@@ -34,6 +47,10 @@ import CheckBar from "./CheckBar";
 import StimulusPanel from "./StimulusPanel";
 import useActiveQuestionTime from "../../../pages/study/mocks/useActiveQuestionTime";
 import { canCheck, groupQuestions, unitLabel } from "./practiceSets";
+import EliminationPanel from "./primitives/EliminationPanel";
+import TextEntry from "./primitives/TextEntry";
+import TokenSelect from "./primitives/TokenSelect";
+import { KINDS, MAX_PINS, postPracticeEvent, resolveInteraction, revealFor } from "./primitives/interaction";
 import "./practiceShell.css";
 
 const ATTEMPTS = "/api/study/mocks/attempts";
@@ -63,6 +80,8 @@ export default function PracticeShell({
   onChecked,
   meta,
   footer,
+  answerFor,
+  onAnswer,
 }) {
   const attemptId = attempt?.attempt_id || null;
   const questions = useMemo(() => attempt?.questions || [], [attempt]);
@@ -72,6 +91,15 @@ export default function PracticeShell({
   const [unitIdx, setUnitIdx] = useState(0);
   const [checks, setChecks] = useState({}); // qid -> { status, result, error }
   const { run } = useApiAction();
+  const [ruledOut, setRuledOut] = useState({}); // qid -> { optionId: reason_code }
+  const [pins, setPins] = useState({}); // qid -> [{ start, end }]
+  const resolved = useMemo(() => {
+    const out = {};
+    questions.forEach((q) => {
+      out[q.question_id] = resolveInteraction(q);
+    });
+    return out;
+  }, [questions]);
 
   const unitNow = units[Math.min(unitIdx, Math.max(0, units.length - 1))] || null;
   const [timedQid, setTimedQid] = useState(null);
@@ -134,10 +162,95 @@ export default function PracticeShell({
     }
   };
 
+  const ruleOut = (qid, optionId, reason) => {
+    setRuledOut((m) => ({ ...m, [qid]: { ...(m[qid] || {}), [optionId]: reason } }));
+    postPracticeEvent(attemptId, "elimination_reason", { question_id: qid, option_id: optionId, reason_code: reason });
+  };
+  const restore = (qid, optionId) =>
+    setRuledOut((m) => {
+      const next = { ...(m[qid] || {}) };
+      delete next[optionId];
+      return { ...m, [qid]: next };
+    });
+  const addPin = (qid, span) => {
+    if ((pins[qid] || []).length >= MAX_PINS) return;
+    setPins((m) => ({ ...m, [qid]: [...(m[qid] || []), span].sort((a, b) => a.start - b.start) }));
+    postPracticeEvent(attemptId, "evidence_pinned", { question_id: qid, start: span.start, end: span.end });
+  };
+  const removePin = (qid, i) => setPins((m) => ({ ...m, [qid]: (m[qid] || []).filter((_, k) => k !== i) }));
+
+  const primitiveFor = (q, locked, result) => {
+    const r = resolved[q.question_id];
+    if (!r || !answerFor || !onAnswer || r.kind === KINDS.PIN) return null;
+    const qid = q.question_id;
+    const ans = answerFor(q) || {};
+    const reveal = revealFor(result, r.kind);
+    const choose = (optionId) => !locked && onAnswer(qid, { selected_option_id: optionId }, secondsSpent(qid));
+    if (r.kind === KINDS.TOKEN) {
+      return (
+        <TokenSelect
+          qid={qid}
+          tokens={r.interaction.tokens}
+          map={r.map}
+          selected={ans.selectedOptionId || null}
+          onChoose={choose}
+          locked={locked}
+          reveal={reveal}
+        />
+      );
+    }
+    if (r.kind === KINDS.TEXT) {
+      return (
+        <TextEntry
+          qid={qid}
+          maxLen={r.interaction.max_len}
+          value={ans.textAnswer || ""}
+          onChange={(text) => !locked && onAnswer(qid, { text_answer: text }, secondsSpent(qid))}
+          locked={locked}
+          reveal={reveal}
+          isCorrect={result?.is_correct === true}
+        />
+      );
+    }
+    return (
+      <EliminationPanel
+        qid={qid}
+        options={q.options || []}
+        vocabulary={r.interaction.vocabulary}
+        selected={ans.selectedOptionId || null}
+        onChoose={choose}
+        ruledOut={ruledOut[qid] || {}}
+        onRuleOut={(optionId, reason) => ruleOut(qid, optionId, reason)}
+        onRestore={(optionId) => restore(qid, optionId)}
+        locked={locked}
+        reveal={reveal}
+        correctOptionId={reveal ? result?.correct_option_id || null : null}
+      />
+    );
+  };
+
   const unit = unitNow;
   if (!unit) return null;
   const isSet = unit.questions.length > 1;
   const hasStimulus = (unit.stimuli || []).length > 0;
+  const isLocked = (q) => !!checks[q.question_id]?.result || (checkable && !!q.checked);
+
+  // Evidence pinning: the question being worked on if it pins, else the
+  // unit's first question that does.
+  const pinQs = unit.questions.filter((q) => resolved[q.question_id]?.kind === KINDS.PIN);
+  const pinQ = pinQs.find((q) => q.question_id === timedQid) || pinQs[0] || null;
+  const pinCfg = pinQ
+    ? {
+        qid: pinQ.question_id,
+        stimulusId: String(resolved[pinQ.question_id].interaction.stimulus_id),
+        label: isSet ? `Evidence for question ${unit.start + unit.questions.indexOf(pinQ) + 1}` : "Your evidence",
+        pins: pins[pinQ.question_id] || [],
+        onPin: (span) => addPin(pinQ.question_id, span),
+        onRemove: (i) => removePin(pinQ.question_id, i),
+        locked: isLocked(pinQ),
+        reveal: revealFor(checks[pinQ.question_id]?.result, KINDS.PIN),
+      }
+    : null;
 
   return (
     <div className="ps-shell" data-testid="ps-shell" data-presentation={presentationMode || "none"}>
@@ -156,11 +269,11 @@ export default function PracticeShell({
         data-testid={isSet ? "ps-set" : "ps-single"}
         aria-label={unitLabel(unit, questions.length)}
       >
-        {hasStimulus && <StimulusPanel stimuli={unit.stimuli} caption={stimulusCaption(unit)} />}
+        {hasStimulus && <StimulusPanel stimuli={unit.stimuli} caption={stimulusCaption(unit)} pin={pinCfg} />}
         <div className="ps-questions">
           {unit.questions.map((q, k) => {
             const c = checks[q.question_id];
-            const locked = !!c?.result || (checkable && !!q.checked);
+            const locked = isLocked(q);
             return (
               <article
                 key={q.question_id}
@@ -174,6 +287,7 @@ export default function PracticeShell({
                   secondsSpent: () => secondsSpent(q.question_id),
                   locked,
                   verdict: c?.result ? { correct: c.result.correct_option_id, isCorrect: c.result.is_correct } : null,
+                  primitive: primitiveFor(q, locked, c?.result),
                 })}
                 <CheckBar
                   question={q}
@@ -229,4 +343,6 @@ PracticeShell.propTypes = {
   onChecked: PropTypes.func,
   meta: PropTypes.node,
   footer: PropTypes.node,
+  answerFor: PropTypes.func,
+  onAnswer: PropTypes.func,
 };

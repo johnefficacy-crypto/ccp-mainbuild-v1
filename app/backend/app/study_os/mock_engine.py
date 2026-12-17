@@ -946,6 +946,9 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
         public_interaction = interaction_meta.public(snap.get("interaction"))
         if public_interaction is not None:
             questions_out[-1]["interaction"] = public_interaction
+            if public_interaction["kind"] == "text_entry":
+                # IPL-5: the learner's own typed answer, for resume.
+                questions_out[-1]["text_answer"] = (r or {}).get("text_answer")
 
     time_remaining = _practice_aware_time_remaining_sec(attempt, snapshot)
 
@@ -1156,8 +1159,14 @@ def save_answer(
     client_seq: int,
     time_spent_sec: int,
     numeric_answer: float | None = None,
+    text_answer: str | None = None,
 ) -> dict:
     """Idempotent upsert for a single answer.
+
+    ``text_answer`` (IPL-5) carries a typed answer for a ``text_entry`` item.
+    It is written only when the request carries it (``""`` clears it), so an
+    MCQ or numeric save writes exactly the columns it always did. The IPL-b
+    lock below covers it like every other answer field.
 
     ``numeric_answer`` carries the learner's typed value for integer/numerical
     questions; it is mutually exclusive with ``selected_option_id`` (MCQ). Both
@@ -1239,6 +1248,8 @@ def save_answer(
         "client_seq": client_seq,
         "updated_at": _now_iso(),
     }
+    if text_answer is not None:
+        payload["text_answer"] = text_answer.strip()[: interaction_meta.TEXT_ANSWER_MAX] or None
 
     try:
         result = (
@@ -1275,6 +1286,7 @@ def save_answer(
             "numeric_answer": numeric_answer,
             "is_marked_for_review": is_marked_for_review,
             "time_spent_sec": time_spent_sec,
+            **({"text_answer": payload["text_answer"]} if "text_answer" in payload else {}),
         },
     )
 
@@ -1317,7 +1329,15 @@ def _grade_response(snap: dict, r: dict) -> tuple[str, bool | None]:
     type without an implemented deterministic scorer returns
     ``("unattempted", None)`` so it can never be silently mis-scored as correct
     (unsupported types are additionally blocked upstream at projection/selection;
-    this is the last-line guard at the scorer itself)."""
+    this is the last-line guard at the scorer itself).
+
+    IPL-5: a ``text_entry`` item with a typed ``text_answer`` grades on its
+    frozen accepted forms (:func:`interaction_meta.text_entry_matches`). Any
+    other item, or one with no typed answer, grades exactly as before."""
+    if r.get("text_answer"):
+        typed_match = interaction_meta.text_entry_matches(snap.get("interaction"), r.get("text_answer"))
+        if typed_match is not None:
+            return ("correct", True) if typed_match else ("wrong", False)
     qtype = (snap.get("question_type") or "mcq").lower()
     if qtype == "integer":
         return _grade_numeric_response(snap, r)
@@ -2081,10 +2101,10 @@ def get_review(supabase: Any, user_id: str, attempt_id: str) -> dict:
 # (IPL-a). Never ``timed``; never a non-interactive attempt or a mock.
 _CHECKABLE_PRESENTATION_MODES = frozenset({"learn", "practise"})
 _INTERACTIVE_PRACTICE_RUNTIME = "interactive_practice"
-_CHECK_ROW_COLUMNS = (
-    "id,question_id,selected_option_id,numeric_answer,is_correct,"
-    "time_spent_sec,question_snapshot,checked_at"
-)
+# The check reads every column of its one row: IPL-5's ``text_answer`` is
+# graded here, and naming it would fail the read on a database where
+# migration 346 has not yet been applied.
+_CHECK_ROW_COLUMNS = "*"
 
 
 def _response_checked_at(supabase: Any, attempt_id: str, question_id: str) -> str | None:
@@ -2121,7 +2141,11 @@ def _read_check_row(supabase: Any, attempt_id: str, question_id: str) -> dict | 
 
 
 def _has_answer(row: dict) -> bool:
-    return row.get("selected_option_id") is not None or row.get("numeric_answer") is not None
+    return (
+        row.get("selected_option_id") is not None
+        or row.get("numeric_answer") is not None
+        or bool(row.get("text_answer"))
+    )
 
 
 def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str) -> dict:

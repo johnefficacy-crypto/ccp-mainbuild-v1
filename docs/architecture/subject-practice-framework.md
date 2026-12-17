@@ -259,6 +259,35 @@ none. `get_attempt` serves only `public(...)`, which never holds a key. `check_a
 that is never serialised (IPL-e). The topic cap never splits a PYQ or authored set: a set that
 would cross it is left out whole, and a first set larger than the cap is served whole.
 
+**Practice primitives (IPL-5).** `PracticeShell` resolves `question.interaction`
+(`features/study/practice/primitives/interaction.js`). If the record is usable, the shell builds the
+answer control and passes it to the tenant as `primitive`; anything else gives the plain MCQ.
+- `token_select`: the sentence renders as tokens, and each token maps one-to-one to an option.
+  The mapping goes by normalised text first, then by display position; a single leftover option
+  is "No error". If no 1:1 mapping exists, the item is an MCQ. The control saves
+  `selected_option_id`.
+- `text_entry`: one input. It saves `text_answer`, a column on `mock_attempt_responses` added by
+  migration 346 (server-written, at most 200 characters, trimmed). `_grade_response` compares
+  the typed text against the frozen accepted forms, using the same normalisation as the
+  validator. Check and submit share that grading, the IPL-b lock covers it, and with no
+  `text_answer` the grading is unchanged.
+- `reasoned_elimination`: a "Rule out" control with a reason picker from the record's
+  vocabulary. A ruled-out option stays selectable.
+- `evidence_pin`: keeps the MCQ. The StimulusPanel renders the named stimulus as plain text, and
+  the learner can pin up to three selections. Pin offsets are UTF-16 offsets into
+  `content_text`.
+
+Rule-outs and pins are telemetry only. They go to `mock_attempt_events` as
+`elimination_reason` `{question_id, option_id, reason_code}` and `evidence_pinned`
+`{question_id, start, end}`, both validated on ingest (IPL-g), and grading and mastery never read
+them. After a check, `interaction_reveal` shows:
+- the wrong token;
+- the accepted form;
+- the reviewed reason per wrong option, next to the learner's;
+- the reviewed spans, alongside the learner's pins (overlap shown, not scored).
+The readiness preview caps topics with the same set anchors as launch, so a set that straddles
+the cap is counted the way launch serves it.
+
 ---
 
 ## 3. Quant

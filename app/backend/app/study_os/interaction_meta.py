@@ -408,6 +408,33 @@ def reveal(frozen: Any) -> dict | None:
         return None
 
 
+# ---------------------------------------------------------- text_entry grading
+
+TEXT_ANSWER_MAX = 200
+
+
+def normalise_text_answer(text: Any) -> str:
+    """The comparison form of a typed answer (IPL-5): case-folded, trimmed,
+    inner whitespace collapsed, end punctuation stripped."""
+    return _norm(text)
+
+
+def text_entry_matches(frozen: Any, text: Any) -> bool | None:
+    """Whether ``text`` is an accepted answer for a frozen ``text_entry`` block.
+
+    None when the block is not a usable ``text_entry`` or ``text`` is empty
+    after normalising, so the caller grades on the MCQ key instead."""
+    if not isinstance(frozen, dict) or frozen.get("kind") != "text_entry":
+        return None
+    accept = frozen.get("accept")
+    if not isinstance(accept, list) or not accept:
+        return None
+    typed = normalise_text_answer(text)
+    if not typed:
+        return None
+    return typed in {normalise_text_answer(a) for a in accept}
+
+
 def stretch_error(value: Any) -> str | None:
     """``metadata.stretch`` must be a strict boolean (IPL-e)."""
     return None if isinstance(value, bool) else f"stretch must be true or false; got {value!r}"
