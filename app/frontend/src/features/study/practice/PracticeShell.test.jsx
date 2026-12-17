@@ -263,3 +263,98 @@ describe("active time (TIME-1 parity)", () => {
     expect(saves).toEqual([["q1", 0]]);
   });
 });
+
+// ── IPL-6: hint ladder ───────────────────────────────────────────────────────
+
+describe("hints (IPL-6)", () => {
+  const LADDER = [
+    { text: "Read the last line.", cost: 1 },
+    { text: "Compare (a) with (b).", cost: 2 },
+    { text: "Only one fits.", cost: 3 },
+  ];
+  const withHints = (mode, patch = {}) => {
+    const data = attempt(mode);
+    data.questions[0] = { ...data.questions[0], hints_available: true, hints_shown: 0, ...patch };
+    data.questions[1] = { ...data.questions[1], hints_available: false, hints_shown: 0 };
+    return data;
+  };
+  const hintRoute = () => {
+    let n = 0;
+    api.post.mockImplementation((url) => {
+      if (/\/hint$/.test(url)) {
+        n += 1;
+        if (n > LADDER.length) {
+          return Promise.reject(Object.assign(new Error("x"), { status: 409, code: "hints_exhausted" }));
+        }
+        return Promise.resolve({ index: n, hint: LADDER[n - 1], hints: LADDER.slice(0, n), remaining: LADDER.length - n });
+      }
+      const m = url.match(/questions\/([^/]+)\/check$/);
+      return m ? Promise.resolve(checkPayload(m[1], false)) : Promise.resolve({ ok: true });
+    });
+  };
+
+  test.each(["learn", "practise"])("%s: a Hint button only where hints_available", (mode) => {
+    render(<Tenant data={withHints(mode)} />);
+    expect(screen.getByTestId("ps-hint-btn-q1")).toHaveTextContent("Show a hint");
+    expect(screen.queryByTestId("ps-hint-btn-q2")).toBeNull();
+    expect(screen.queryByTestId("ps-hint-btn-q3")).toBeNull();
+  });
+
+  test.each([["timed"], [null]])("presentation %s: no Hint button", (mode) => {
+    render(<Tenant data={withHints(mode)} />);
+    expect(screen.queryByTestId("ps-hints-q1")).toBeNull();
+    expect(screen.queryByText("Show a hint")).toBeNull();
+  });
+
+  test("practise: the warning shows once, before the first hint only", async () => {
+    hintRoute();
+    render(<Tenant data={withHints("practise")} />);
+    expect(screen.getAllByText("Using a hint means this question won’t count toward your progress.")).toHaveLength(1);
+    fireEvent.click(screen.getByTestId("ps-hint-btn-q1"));
+    expect(await screen.findByTestId("ps-hint-q1-1")).toHaveTextContent("Hint 1 of 3");
+    expect(screen.queryByTestId("ps-hint-warning-q1")).toBeNull();
+  });
+
+  test("learn: no warning", () => {
+    render(<Tenant data={withHints("learn")} />);
+    expect(screen.queryByTestId("ps-hint-warning-q1")).toBeNull();
+  });
+
+  test("hints stack in order, labelled n of N, and the button goes when none remain", async () => {
+    hintRoute();
+    render(<Tenant data={withHints("learn")} />);
+    fireEvent.click(screen.getByTestId("ps-hint-btn-q1"));
+    expect(await screen.findByTestId("ps-hint-q1-1")).toHaveTextContent("Read the last line.");
+    expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-9/questions/q1/hint");
+    fireEvent.click(screen.getByTestId("ps-hint-btn-q1"));
+    expect(await screen.findByTestId("ps-hint-q1-2")).toHaveTextContent("Hint 2 of 3");
+    expect(screen.getByTestId("ps-hint-q1-2")).toHaveTextContent("Compare (a) with (b).");
+    fireEvent.click(screen.getByTestId("ps-hint-btn-q1"));
+    expect(await screen.findByTestId("ps-hint-q1-3")).toHaveTextContent("Hint 3 of 3");
+    expect(screen.getByTestId("ps-hint-q1-1")).toBeInTheDocument();
+    expect(screen.queryByTestId("ps-hint-btn-q1")).toBeNull();
+  });
+
+  test("resume shows hints already revealed and continues", async () => {
+    hintRoute();
+    render(<Tenant data={withHints("practise", { hints_shown: 1, hints: LADDER.slice(0, 1), hints_remaining: 2 })} />);
+    expect(screen.getByTestId("ps-hint-q1-1")).toHaveTextContent("Hint 1 of 3");
+    expect(screen.getByTestId("ps-hint-btn-q1")).toHaveTextContent("Next hint");
+    expect(screen.queryByTestId("ps-hint-warning-q1")).toBeNull();
+    expect(api.post).not.toHaveBeenCalled();
+  });
+
+  test("a checked practise question shows no warning", async () => {
+    render(<Tenant data={withHints("practise", { checked: true })} initial={{ q1: "q1-o2" }} />);
+    await screen.findByTestId("ps-verdict-q1");
+    expect(screen.getByTestId("ps-hint-btn-q1")).toBeInTheDocument();
+    expect(screen.queryByTestId("ps-hint-warning-q1")).toBeNull();
+  });
+
+  test("a refused hint shows its message and keeps the button", async () => {
+    api.post.mockRejectedValue(Object.assign(new Error("x"), { status: 404, code: "no_hints" }));
+    render(<Tenant data={withHints("practise")} />);
+    fireEvent.click(screen.getByTestId("ps-hint-btn-q1"));
+    expect(await screen.findByTestId("ps-hint-error-q1")).toHaveTextContent("No hints for this question.");
+  });
+});

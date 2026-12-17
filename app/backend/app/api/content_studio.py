@@ -1028,6 +1028,10 @@ _CARD_TYPES: dict[str, frozenset[str]] = {
     # ``body`` (validated against ccp.topic_note/v1) and is returned by the
     # detail read only — never by the list.
     "topic_note": frozenset({"note"}),
+    # IPL-6 (migration 347): a per-question hint ladder. Its ordered hints live
+    # in ``body`` (ccp.hint_ladder/v1, validated by
+    # app.content.hint_ladder_validator); detail read only, like topic_note.
+    "hint_ladder": frozenset({"ladder"}),
 }
 
 _CARDS = "content_cards"

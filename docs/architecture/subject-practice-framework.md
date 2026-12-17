@@ -288,6 +288,24 @@ them. After a check, `interaction_reveal` shows:
 The readiness preview caps topics with the same set anchors as launch, so a set that straddles
 the cap is counted the way launch serves it.
 
+**Hint ladders and assisted items (IPL-6).** A hint ladder is a `content_cards` row with
+`content_type='hint_ladder'`, `card_subtype='ladder'`, `body_schema='ccp.hint_ladder/v1'` and
+`body={"hints":[{text,cost}]}` (1–4 hints, text ≤ 280 characters, cost 1–3; migration 347 widens
+the body envelope check, `app/content/hint_ladder_validator.py` validates the body). It reaches a
+learner only when the card is verified and active and its `content_card_links` row to the question
+is verified (`study_os/hint_ladders.py`).
+- `get_attempt` adds `hints_available` (a bool) and `hints_shown` per question on interactive
+  practice attempts; the ladder text is never sent until it is requested. Hints already revealed
+  come back as `hints` with `hints_remaining`, so a reload resumes.
+- `POST /api/study/mocks/attempts/{id}/questions/{qid}/hint` returns the next hint, in learn and
+  practise only (timed and mocks: 403). It writes a server `hint_shown` event `{question_id, index}`;
+  the next index comes from those events. Before the question is checked it also sets
+  `mock_attempt_responses.assisted` (IPL-g); after a check it leaves the flag alone.
+- Mastery (IPL-f): `attempt_evidence.mastery_counted_responses` is the one rule both evidence
+  builders (`load_mock_attempt_evidence`, `attempt_derivation.load_attempt_inputs`) apply. A learn
+  attempt yields no evidence; an assisted row is left out; every other row is unchanged. Floors
+  then apply to what remains, and rows already written are not revisited.
+
 ---
 
 ## 3. Quant
