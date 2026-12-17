@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-di-data-and-governance",
+  "title": "Data and governance: open data, official statistics and data protection",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Data Interpretation",
+    "topic_id": "b0e8c3e7-8d41-45e6-9c21-616ba9c668e1",
+    "microtopic_id": "3f7f9aa2-544f-4780-a1d5-bb781a9b2ece",
+    "microtopic_name": "Data and Governance"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VII Data Interpretation (National Testing Agency)",
+    "Ministry of Statistics and Programme Implementation (MoSPI): National Statistical Office pages; Collection of Statistics Act, 2008",
+    "National Data Sharing and Accessibility Policy, 2012 (Department of Science and Technology); Open Government Data Platform India",
+    "Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025 (MeitY)"
+  ],
+  "one_line": "Data-driven governance rests on official statistics (MoSPI's National Statistical Office), open data (NDSAP 2012, data.gov.in) and protection of personal data under the Digital Personal Data Protection Act, 2023.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ndsap",
+      "prompt": "What is NDSAP?",
+      "answer": "The National Data Sharing and Accessibility Policy, 2012: shareable non-sensitive government data to be published openly, via data.gov.in.",
+      "section_key": "open"
+    },
+    {
+      "key": "nso",
+      "prompt": "What is the National Statistical Office?",
+      "answer": "Formed in 2019 by merging the Central Statistics Office and the National Sample Survey Office under MoSPI.",
+      "section_key": "official"
+    },
+    {
+      "key": "cosa",
+      "prompt": "Which Act governs statistical surveys?",
+      "answer": "The Collection of Statistics Act, 2008.",
+      "section_key": "official"
+    },
+    {
+      "key": "dpdp",
+      "prompt": "What does the DPDP Act, 2023 regulate?",
+      "answer": "Processing of digital personal data: consent, rights of data principals, duties of data fiduciaries, and a Data Protection Board.",
+      "section_key": "protection"
+    },
+    {
+      "key": "principal",
+      "prompt": "Who is a data principal?",
+      "answer": "The individual to whom the personal data relate; the data fiduciary decides the purpose and means of processing.",
+      "section_key": "protection"
+    },
+    {
+      "key": "threev",
+      "prompt": "What are the three Vs of big data?",
+      "answer": "Volume, velocity and variety (Doug Laney, 2001); veracity and value are often added.",
+      "section_key": "uses"
+    },
+    {
+      "key": "dashboards",
+      "prompt": "Give an example of data use in governance.",
+      "answer": "Dashboards and platforms such as PRAGATI for project review, DBT for direct transfers, and the Aspirational Districts ranking on outcome data.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why data matter for governance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Governments use data to **target** benefits, **monitor** programmes, **evaluate** outcomes and **account** to citizens. The NET syllabus pairs this with data interpretation: candidates should know who produces official data in India, what open-data and data-protection rules apply, and how data feed policy. The economic-social-issues notes cover statistical agencies' outputs (GDP, IIP, price indices) in detail; this note takes the governance angle."
+        }
+      ]
+    },
+    {
+      "key": "official",
+      "title": "Official statistics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or law",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**MoSPI**",
+              "Nodal ministry for official statistics"
+            ],
+            [
+              "**National Statistical Office (NSO)**",
+              "Formed **2019** by merging CSO and NSSO; national accounts, surveys (PLFS, HCES)"
+            ],
+            [
+              "**Office of the Registrar General and Census Commissioner**",
+              "Census and civil registration (Ministry of Home Affairs)"
+            ],
+            [
+              "**National Statistical Commission**",
+              "Set up in 2006 on the Rangarajan Commission's advice; sets priorities and standards"
+            ],
+            [
+              "**Collection of Statistics Act, 2008**",
+              "Legal basis for statistical surveys; confidentiality of individual returns"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Administrative data (school enrolment from UDISE+, health data from HMIS, tax data) increasingly complement surveys."
+        }
+      ]
+    },
+    {
+      "key": "open",
+      "title": "Open data and data sharing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NDSAP 2012",
+              "text": "Government data that are not sensitive should be **proactively shared** in machine-readable form; published on the **Open Government Data (OGD) Platform, data.gov.in**."
+            },
+            {
+              "label": "Open data principles",
+              "text": "Free, machine-readable, timely, with metadata and an open licence; India uses the Government Open Data Licence."
+            },
+            {
+              "label": "Right to Information Act, 2005",
+              "text": "Section 4 requires public authorities to publish information proactively; open data operationalises this."
+            },
+            {
+              "label": "Big data",
+              "text": "Doug **Laney** (2001): **volume, velocity, variety**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "protection",
+      "title": "Protection of personal data",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Data principal",
+              "definition": "The individual whose personal data are processed."
+            },
+            {
+              "term": "Data fiduciary",
+              "definition": "The entity that decides purpose and means of processing."
+            },
+            {
+              "term": "Significant data fiduciary",
+              "definition": "A fiduciary notified by the government for extra obligations based on volume and sensitivity."
+            },
+            {
+              "term": "Consent manager",
+              "definition": "A registered entity through which a data principal gives, manages and withdraws consent."
+            },
+            {
+              "term": "Data Protection Board of India",
+              "definition": "The adjudicating body under the Act for breaches and penalties."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Supreme Court** recognised privacy as a fundamental right in **Justice K.S. Puttaswamy v. Union of India (2017)**, which led to the **Digital Personal Data Protection Act, 2023**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-act",
+              "claim": "Digital Personal Data Protection Act",
+              "value": "Received assent 11 August 2023",
+              "as_of": "2023-08-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "dpdp-rules",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified November 2025, with obligations phased in over the following months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Data in practice",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A State wants to know whether a girls' bicycle scheme raised secondary enrolment. Which data sources and comparison would a data-literate officer use?",
+          "steps": [
+            "Administrative data: UDISE+ enrolment by school and gender, before and after the scheme.",
+            "Survey data: NSS education rounds or PLFS for attendance by age.",
+            "Comparison: districts or cohorts with and without the scheme (difference-in-differences).",
+            "Protect identities: use aggregated or anonymised records."
+          ],
+          "answer": "Combine UDISE+ and survey data, compare with a control group, and use anonymised records."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Open data",
+            "definition": "Non-personal government data published for anyone to use and reuse."
+          },
+          "b": {
+            "term": "Personal data",
+            "definition": "Data about an identifiable individual; processing needs a lawful basis such as consent under the DPDP Act."
+          },
+          "difference": "Public reuse versus protected individual information.",
+          "test": "Can a person be identified from it? Then it is personal data.",
+          "common_error": "Assuming all government data are open."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does open data conflict with privacy?",
+              "a": "Not if data are aggregated or anonymised before release. Risks arise when datasets can be combined to re-identify people, so publishers check re-identification risk before release."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match term with definition: data principal–individual, data fiduciary–decides purpose and means."
+            },
+            {
+              "angle": "Arrange in order: NDSAP 2012, Puttaswamy 2017, NSO 2019, DPDP Act 2023."
+            },
+            {
+              "angle": "Statement set: 'NSO was formed by merging CSO and NSSO' is true."
+            },
+            {
+              "angle": "Match the three Vs of big data; distractor adds 'validity'."
+            },
+            {
+              "angle": "Assertion–reason: anonymisation allows open release because individuals cannot be identified."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

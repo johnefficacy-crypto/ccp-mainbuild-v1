@@ -1,0 +1,250 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-comm-barriers-to-communication",
+  "title": "Barriers to effective communication",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "0c50429d-2378-434e-b76d-dd7d788f7198",
+    "microtopic_id": "86cab50a-649b-48a3-b0c6-fa26cd34abe2",
+    "microtopic_name": "Barriers to effective communication"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IV Communication (National Testing Agency)",
+    "C.E. Shannon and W. Weaver, The Mathematical Theory of Communication (1949); H.D. Lasswell, 'The Structure and Function of Communication in Society' (1948)",
+    "Keith Davis and John W. Newstrom, Human Behavior at Work",
+    "Stephen P. Robbins, Organizational Behavior"
+  ],
+  "one_line": "Barriers are physical, semantic, psychological, physiological, cultural, organisational and technological; any of them acts as Shannon–Weaver 'noise' between sender and receiver.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "semantic",
+      "prompt": "What is a semantic barrier?",
+      "answer": "A barrier of meaning: jargon, ambiguous words, poor translation or symbols understood differently.",
+      "section_key": "types"
+    },
+    {
+      "key": "psych",
+      "prompt": "Give two psychological barriers.",
+      "answer": "Selective perception, prejudice, emotions such as anger or anxiety, premature evaluation, distrust, inattention.",
+      "section_key": "types"
+    },
+    {
+      "key": "physio",
+      "prompt": "What is a physiological barrier?",
+      "answer": "A bodily limitation such as hearing loss, poor eyesight, fatigue or illness.",
+      "section_key": "types"
+    },
+    {
+      "key": "filter",
+      "prompt": "What is filtering?",
+      "answer": "Manipulating information so it looks more favourable to the receiver, common in upward communication.",
+      "section_key": "organisational"
+    },
+    {
+      "key": "overload",
+      "prompt": "What is information overload?",
+      "answer": "Receiving more information than one can process, so some is ignored or forgotten.",
+      "section_key": "organisational"
+    },
+    {
+      "key": "noise",
+      "prompt": "Which model treats barriers as noise?",
+      "answer": "Shannon and Weaver (1949).",
+      "section_key": "types"
+    },
+    {
+      "key": "halo",
+      "prompt": "What is the halo effect as a barrier?",
+      "answer": "Judging a message by one favourable trait of the speaker rather than its content.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where barriers arise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A barrier is anything that **distorts, blocks or delays** the message between encoding and decoding. In **Shannon and Weaver's** terms it is **noise**, which can be literal sound or anything else that reduces fidelity. Barriers can sit with the sender, the channel, the receiver or the setting."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Barrier",
+            "Examples",
+            "Remedy"
+          ],
+          "rows": [
+            [
+              "**Physical / environmental**",
+              "Noise, distance, poor acoustics, faulty microphone, bad lighting, heat",
+              "Better room, equipment check"
+            ],
+            [
+              "**Semantic / linguistic**",
+              "Jargon, ambiguous words, technical terms, poor translation, different meanings of symbols",
+              "Plain language, define terms, examples"
+            ],
+            [
+              "**Psychological**",
+              "Emotions, prejudice, **selective perception**, halo effect, closed mind, premature evaluation, poor attention",
+              "Empathy, active listening, building trust"
+            ],
+            [
+              "**Physiological**",
+              "Hearing or speech impairment, poor eyesight, fatigue, illness",
+              "Assistive devices, rest, accessible formats"
+            ],
+            [
+              "**Cultural / social**",
+              "Different values, gestures, high- and low-context styles, stereotypes",
+              "Cultural awareness, neutral language"
+            ],
+            [
+              "**Organisational**",
+              "Rigid hierarchy, long chain of command, **filtering**, status differences, rules",
+              "Open-door policy, fewer layers"
+            ],
+            [
+              "**Technological**",
+              "Poor connectivity, software failure, digital illiteracy",
+              "Backups, training"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "organisational",
+      "title": "Barriers inside institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Filtering",
+              "text": "Subordinates shape upward messages to please; the more layers, the more filtering."
+            },
+            {
+              "label": "Information overload",
+              "text": "Too many emails or circulars; key messages are missed."
+            },
+            {
+              "label": "Status and power",
+              "text": "Junior staff hesitate to question seniors; students hesitate to question teachers."
+            },
+            {
+              "label": "Defensiveness",
+              "text": "Feeling threatened leads to distortion or withdrawal."
+            },
+            {
+              "label": "Time pressure",
+              "text": "Messages are rushed and incomplete."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sender-side barriers",
+              "text": "Unclear objective, poor planning of the message, wrong choice of channel, lack of credibility, assuming the receiver knows the context."
+            },
+            {
+              "label": "Receiver-side barriers",
+              "text": "Inattention, premature evaluation, prejudice against the sender, poor listening habits, information overload, emotional state."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In a **classroom**, common barriers are a large class, poor ventilation, jargon pitched above the learners, a monotonous voice, the teacher's bias towards some students, learners' anxiety or hunger, and multilingual groups taught in a language some do not command."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify each barrier: (a) a guest speaker uses 'heteroskedasticity' with first-year students; (b) a student with partial hearing loss sits at the back; (c) a teacher ignores answers from students she thinks are weak; (d) a video lecture keeps buffering; (e) a circular passes through five offices and arrives altered.",
+          "steps": [
+            "(a) Unfamiliar technical word: **semantic**.",
+            "(b) Bodily limitation: **physiological** (made worse by a physical seating barrier).",
+            "(c) Prejudice and selective perception: **psychological**.",
+            "(d) Connectivity: **technological**.",
+            "(e) Long chain and filtering: **organisational**."
+          ],
+          "answer": "Semantic; physiological; psychological; technological; organisational."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Semantic barrier",
+            "definition": "Failure of shared meaning: words, symbols or jargon interpreted differently."
+          },
+          "b": {
+            "term": "Psychological barrier",
+            "definition": "Mental or emotional state of sender or receiver distorts the message."
+          },
+          "difference": "Meaning of words versus state of mind.",
+          "test": "Would a glossary fix it? Then it is semantic.",
+          "common_error": "Labelling a student's anxiety about a topic as a semantic barrier."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is noise only sound?",
+              "a": "No. In communication theory, noise is any interference: physical (sound), semantic (unclear words), psychological (prejudice) or technical (a poor signal)."
+            },
+            {
+              "q": "How can a teacher reduce barriers in a large class?",
+              "a": "Use a microphone and clear slides, define new terms, check understanding with quick polls or questions, move around the room, give printed or online summaries, and allow questions after class or online."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify the barrier in a scenario; jargon is semantic, deafness physiological, bias psychological."
+            },
+            {
+              "angle": "Statement set: 'filtering is most common in downward communication' is false; it is upward."
+            },
+            {
+              "angle": "Match barrier with remedy: semantic–plain language, organisational–fewer layers."
+            },
+            {
+              "angle": "Assertion–reason: selective perception is a barrier because receivers hear what fits their expectations."
+            },
+            {
+              "angle": "Identify which is not a barrier: 'feedback' is the usual odd one out."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

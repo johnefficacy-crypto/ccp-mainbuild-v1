@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-indian-logic-means-of-knowledge",
+  "title": "Indian logic: means of knowledge across the schools",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "5aa1f861-0ad5-4d17-a0a6-f4de9469528c",
+    "microtopic_name": "Indian Logic: Means of knowledge"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Gautama (Akshapada), Nyaya Sutra, with Vatsyayana's Nyaya Bhashya",
+    "S.C. Chatterjee and D.M. Datta, An Introduction to Indian Philosophy",
+    "J.N. Mohanty, Classical Indian Philosophy; B.K. Matilal, Perception (1986)"
+  ],
+  "one_line": "Indian epistemology asks how valid knowledge (prama) arises; schools accept from one pramana (Charvaka: perception) to six (Bhatta Mimamsa and Advaita Vedanta).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "prama",
+      "prompt": "What is prama?",
+      "answer": "Valid, true knowledge; its opposite, invalid cognition, is aprama (doubt, error, hypothetical reasoning).",
+      "section_key": "terms"
+    },
+    {
+      "key": "pramana",
+      "prompt": "What is a pramana?",
+      "answer": "The means or instrument (karana) of valid knowledge.",
+      "section_key": "terms"
+    },
+    {
+      "key": "charvaka",
+      "prompt": "How many pramanas does Charvaka accept?",
+      "answer": "One: pratyaksha (perception).",
+      "section_key": "schools"
+    },
+    {
+      "key": "nyaya",
+      "prompt": "Which four pramanas does Nyaya accept?",
+      "answer": "Pratyaksha, anumana, upamana and shabda.",
+      "section_key": "schools"
+    },
+    {
+      "key": "six",
+      "prompt": "Which schools accept six pramanas?",
+      "answer": "Bhatta Mimamsa (Kumarila) and Advaita Vedanta: adding arthapatti and anupalabdhi.",
+      "section_key": "schools"
+    },
+    {
+      "key": "svatah",
+      "prompt": "Which school holds that validity is intrinsic (svatah pramanya)?",
+      "answer": "Mimamsa; Nyaya holds validity is extrinsic (paratah pramanya), checked by successful action.",
+      "section_key": "validity"
+    },
+    {
+      "key": "gautama",
+      "prompt": "Who composed the Nyaya Sutra?",
+      "answer": "Gautama, also called Akshapada; it lists sixteen categories (padarthas) beginning with pramana and prameya.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it is in the syllabus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The NET syllabus names **Indian logic: means of knowledge**, then **pramanas** and **anumana** separately. This note gives the framework and which school accepts what; the separate notes on pramanas and anumana give each means in detail. Indian logic (**anvikshiki**, later **nyaya-shastra**) is always tied to epistemology: an inference is judged by whether it yields true knowledge, not only by its form, which is a key contrast with Aristotle's formal logic."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "The four-fold framework",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pramata",
+              "definition": "The knower, the subject of knowledge."
+            },
+            {
+              "term": "Prameya",
+              "definition": "The object known."
+            },
+            {
+              "term": "Pramana",
+              "definition": "The means of valid knowledge."
+            },
+            {
+              "term": "Prama",
+              "definition": "The resulting valid knowledge: true, non-contradicted cognition of an object as it is."
+            },
+            {
+              "term": "Aprama",
+              "definition": "Invalid cognition: samshaya (doubt), viparyaya (error), tarka (hypothetical reasoning)."
+            },
+            {
+              "term": "Smriti",
+              "definition": "Memory; Nyaya does not count it as prama because it does not present a new object."
+            },
+            {
+              "term": "Nyaya Sutra",
+              "definition": "By Gautama (Akshapada); begins with sixteen padarthas, the first two being pramana and prameya."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The great **Navya-Nyaya** text is Gangesha's **Tattvachintamani** (14th century), arranged in four books, one for each Nyaya pramana."
+        }
+      ]
+    },
+    {
+      "key": "schools",
+      "title": "How many pramanas each school accepts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Number",
+            "School",
+            "Pramanas accepted"
+          ],
+          "rows": [
+            [
+              "1",
+              "**Charvaka** (Lokayata)",
+              "Pratyaksha"
+            ],
+            [
+              "2",
+              "**Buddhist** (Dignaga, Dharmakirti) and **Vaisheshika**",
+              "Pratyaksha, anumana"
+            ],
+            [
+              "3",
+              "**Samkhya**, **Yoga**; also Jaina in most textbook lists",
+              "Pratyaksha, anumana, shabda"
+            ],
+            [
+              "4",
+              "**Nyaya**",
+              "Adds upamana"
+            ],
+            [
+              "5",
+              "**Prabhakara Mimamsa**",
+              "Adds arthapatti"
+            ],
+            [
+              "6",
+              "**Bhatta Mimamsa** (Kumarila) and **Advaita Vedanta**",
+              "Adds anupalabdhi"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Puranic writers also listed **sambhava** (inclusion) and **aitihya** (tradition), giving eight; most schools reduce these to anumana or shabda."
+            },
+            {
+              "text": "**Jaina** epistemology divides knowledge into **pratyaksha** (direct) and **paroksha** (indirect) and names five kinds: mati, shruta, avadhi, manahparyaya and kevala (omniscience); its **syadvada** holds that every judgment is true only from a standpoint."
+            },
+            {
+              "text": "Vaisheshika treats shabda and upamana as forms of anumana; Buddhism admits only two because it recognises only two kinds of object: the unique particular (svalakshana) known by perception and the universal (samanyalakshana) known by inference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "validity",
+      "title": "Validity of knowledge",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Meaning",
+            "School"
+          ],
+          "rows": [
+            [
+              "**Svatah pramanya**",
+              "Knowledge is valid by itself; its conditions also give its validity",
+              "Mimamsa (and Advaita)"
+            ],
+            [
+              "**Paratah pramanya**",
+              "Validity is known from outside, by coherence or successful action (samvadi pravritti)",
+              "Nyaya"
+            ],
+            [
+              "Both intrinsic",
+              "Validity and invalidity both intrinsic",
+              "Samkhya (as usually presented)"
+            ],
+            [
+              "Mixed",
+              "Invalidity intrinsic, validity extrinsic",
+              "Buddhist (as usually presented)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Theories of **error** (khyativada) explain how a rope is mistaken for a snake: Nyaya's **anyathakhyati** (misplaced apprehension), Prabhakara's **akhyati** (non-discrimination of two cognitions), Advaita's **anirvachaniyakhyati** (an indescribable appearance), and Buddhist **atmakhyati** (projection of a mental form)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A student counts the pramanas each school accepts: Charvaka, Vaisheshika, Nyaya, Advaita. Arrange them in increasing order and give the totals.",
+          "steps": [
+            "Charvaka: 1 (perception).",
+            "Vaisheshika: 2 (perception, inference).",
+            "Nyaya: 4 (adds testimony, comparison).",
+            "Advaita: 6 (adds postulation, non-apprehension)."
+          ],
+          "answer": "Charvaka 1, Vaisheshika 2, Nyaya 4, Advaita 6."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prama",
+            "definition": "Valid knowledge: the result, a true cognition of an object as it is."
+          },
+          "b": {
+            "term": "Pramana",
+            "definition": "The instrument or means by which valid knowledge is produced."
+          },
+          "difference": "Result versus means.",
+          "test": "The '-na' form names the instrument.",
+          "common_error": "Calling perception a prama rather than a pramana."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is memory a pramana?",
+              "a": "Not in Nyaya, Mimamsa or Vedanta, because memory only reproduces what an earlier cognition presented. Jainism treats memory (smriti) as a valid form of indirect knowledge (paroksha)."
+            },
+            {
+              "q": "Why does Charvaka reject inference?",
+              "a": "Because the universal concomitance (vyapti) on which inference rests cannot be established by perception, which grasps only particular cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match school with number of pramanas: Charvaka 1, Nyaya 4, Prabhakara 5, Bhatta 6; distractors swap Prabhakara and Bhatta."
+            },
+            {
+              "angle": "Arrange schools in increasing number of pramanas accepted."
+            },
+            {
+              "angle": "Statement set: 'Buddhism accepts testimony as an independent pramana' is false."
+            },
+            {
+              "angle": "Assertion–reason: Charvaka rejects anumana because vyapti cannot be perceived."
+            },
+            {
+              "angle": "Match theory with school: svatah pramanya–Mimamsa, paratah pramanya–Nyaya."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

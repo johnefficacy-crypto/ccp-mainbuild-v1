@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-environmental-issues-scales",
+  "title": "Environmental issues: local, regional and global",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "47ef6b0b-bd90-481a-bf3d-85ef781d57c4",
+    "microtopic_name": "Environmental issues: Local, Regional and Global"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "Central Pollution Control Board: National Ambient Air Quality Standards (2009), National Air Quality Index (2014), Noise Pollution (Regulation and Control) Rules, 2000",
+    "Erach Bharucha, Textbook of Environmental Studies for Undergraduate Courses (UGC)",
+    "Plastic Waste Management Rules, 2016 (as amended); E-Waste (Management) Rules, 2022; National Clean Air Programme (MoEFCC, 2019)"
+  ],
+  "one_line": "Environmental problems differ by scale: local (urban air, noise, waste), regional (acid rain, river pollution, desertification, haze) and global (climate change, ozone depletion, biodiversity loss, plastics).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "scale",
+      "prompt": "Give one issue at each scale.",
+      "answer": "Local: municipal solid waste. Regional: acid rain or river pollution. Global: climate change or ozone depletion.",
+      "section_key": "scales"
+    },
+    {
+      "key": "noise-res",
+      "prompt": "What are the CPCB noise limits for residential areas?",
+      "answer": "55 dB(A) by day and 45 dB(A) by night.",
+      "section_key": "local"
+    },
+    {
+      "key": "silence",
+      "prompt": "What are the limits in silence zones?",
+      "answer": "50 dB(A) by day and 40 dB(A) by night; within 100 m of hospitals, schools and courts.",
+      "section_key": "local"
+    },
+    {
+      "key": "acid",
+      "prompt": "Which gases cause acid rain?",
+      "answer": "Sulphur dioxide and nitrogen oxides, forming sulphuric and nitric acids; rain below pH 5.6 is acidic.",
+      "section_key": "regional"
+    },
+    {
+      "key": "ncap",
+      "prompt": "What is NCAP?",
+      "answer": "National Clean Air Programme (2019) to cut particulate pollution in non-attainment cities.",
+      "section_key": "local"
+    },
+    {
+      "key": "sup",
+      "prompt": "When did India ban identified single-use plastic items?",
+      "answer": "From 1 July 2022, under the Plastic Waste Management (Amendment) Rules, 2021.",
+      "section_key": "local"
+    },
+    {
+      "key": "ozone",
+      "prompt": "Which treaty controls ozone-depleting substances?",
+      "answer": "The Montreal Protocol, 1987; the Kigali Amendment (2016) phases down HFCs.",
+      "section_key": "global"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scales",
+      "title": "Why scale matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Scale decides **who must act**: a municipality for garbage, a basin authority or neighbouring States for a river, and treaties for the climate. NET groups the issues as **air, water, soil and noise pollution, waste (solid, liquid, biomedical, hazardous, electronic), climate change and its socio-economic and political dimensions**. Detailed pollutant chemistry and control technologies are in the geography-environment prelims notes; this note sorts issues by scale and lists the standards NET asks."
+        }
+      ]
+    },
+    {
+      "key": "local",
+      "title": "Local issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "Urban air pollution",
+              "Vehicles, construction dust, burning; **NCAP (2019)** for non-attainment cities"
+            ],
+            [
+              "Noise",
+              "Noise Pollution (Regulation and Control) Rules, **2000**; day 6 a.m.–10 p.m."
+            ],
+            [
+              "Municipal solid waste",
+              "Segregation at source into wet, dry and hazardous; Solid Waste Management Rules, 2016"
+            ],
+            [
+              "Plastic",
+              "Ban on identified single-use items from **1 July 2022**; extended producer responsibility"
+            ],
+            [
+              "E-waste",
+              "E-Waste (Management) Rules, **2022**, in force from 1 April 2023"
+            ],
+            [
+              "Biomedical waste",
+              "Colour-coded bags (yellow, red, white, blue) under the 2016 Rules"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Zone (CPCB)",
+            "Day dB(A)",
+            "Night dB(A)"
+          ],
+          "rows": [
+            [
+              "Industrial",
+              "75",
+              "70"
+            ],
+            [
+              "Commercial",
+              "65",
+              "55"
+            ],
+            [
+              "Residential",
+              "55",
+              "45"
+            ],
+            [
+              "Silence",
+              "50",
+              "40"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regional",
+      "title": "Regional issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Acid rain",
+              "text": "SO₂ and NOx form acids; pH below **5.6**; damaged forests in Europe and the **Taj Mahal** ('marble cancer' from Mathura refinery emissions)."
+            },
+            {
+              "label": "River pollution",
+              "text": "Ganga, Yamuna; **Namami Gange** (2014) for the Ganga basin."
+            },
+            {
+              "label": "Desertification and land degradation",
+              "text": "Overgrazing, salinity, deforestation; UNCCD (1994)."
+            },
+            {
+              "label": "Transboundary haze and brown clouds",
+              "text": "Crop-residue burning in north-west India in October–November; Atmospheric Brown Cloud over South Asia."
+            },
+            {
+              "label": "Groundwater depletion",
+              "text": "Over-extraction in Punjab, Haryana, Rajasthan; arsenic and fluoride contamination."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "Global issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "Cause",
+            "Treaty"
+          ],
+          "rows": [
+            [
+              "Climate change",
+              "Greenhouse gases: CO₂, CH₄, N₂O, F-gases",
+              "UNFCCC 1992, Kyoto 1997, Paris 2015"
+            ],
+            [
+              "Ozone depletion",
+              "CFCs, halons",
+              "Vienna 1985, Montreal 1987, Kigali 2016"
+            ],
+            [
+              "Biodiversity loss",
+              "Habitat loss, invasive species",
+              "CBD 1992; Kunming–Montreal framework 2022"
+            ],
+            [
+              "Marine plastics",
+              "Mismanaged waste",
+              "UNEA resolution 5/14 (2022) opened treaty talks"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify by scale and lead actor: (a) a temple festival's loudspeakers at midnight; (b) stubble smoke over Delhi from neighbouring States; (c) Arctic sea-ice loss.",
+          "steps": [
+            "(a) **Local**: night limit 45 dB(A) in residential areas; district authority enforces the 2000 Rules.",
+            "(b) **Regional**: crosses State lines; needs inter-State action (Commission for Air Quality Management).",
+            "(c) **Global**: climate change; UNFCCC and Paris Agreement."
+          ],
+          "answer": "Local; regional; global."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ozone depletion",
+            "definition": "Thinning of stratospheric ozone by CFCs and halons, raising UV-B at the surface."
+          },
+          "b": {
+            "term": "Global warming",
+            "definition": "Rise in average temperature from greenhouse gases trapping outgoing infrared radiation."
+          },
+          "difference": "UV shield loss versus heat trapping.",
+          "test": "Ozone: Montreal; warming: UNFCCC and Paris.",
+          "common_error": "Saying the ozone hole is the main cause of global warming."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a local issue become global?",
+              "a": "Yes. Each city's emissions are local in effect for air quality but add to global greenhouse concentrations; plastic litter in one river reaches the ocean. NET questions on scale ask where the primary effect is felt and who can act."
+            },
+            {
+              "q": "Which body coordinates action against stubble-smoke pollution?",
+              "a": "The Commission for Air Quality Management in the National Capital Region and Adjoining Areas, set up by statute in 2021, coordinates the States of the region."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match noise zone with day and night limits; trap swaps commercial and residential."
+            },
+            {
+              "angle": "Classify issues by scale; acid rain is regional, not local."
+            },
+            {
+              "angle": "Match treaty with issue: Montreal–ozone, UNCCD–desertification, Paris–climate."
+            },
+            {
+              "angle": "Statement set: 'acid rain has pH above 7' is false."
+            },
+            {
+              "angle": "Assertion–reason: global issues need treaties because emissions in one country affect all."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

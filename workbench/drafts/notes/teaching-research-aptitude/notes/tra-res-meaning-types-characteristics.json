@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-meaning-types-characteristics",
+  "title": "Research: meaning, types and characteristics",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "99367225-8a86-4aa5-9a7a-8f8ffcf9672c",
+    "microtopic_name": "Research: Meaning, Types and Characteristics"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "F.N. Kerlinger, Foundations of Behavioral Research",
+    "C.R. Kothari and Gaurav Garg, Research Methodology: Methods and Techniques",
+    "J.W. Best and J.V. Kahn, Research in Education"
+  ],
+  "one_line": "Research is systematic, controlled, empirical inquiry; by purpose it is fundamental, applied, action or evaluation research, and by approach positivist (quantitative) or post-positivist and interpretive (qualitative).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "kerlinger",
+      "prompt": "How did Kerlinger define scientific research?",
+      "answer": "Systematic, controlled, empirical and critical investigation of hypothetical propositions about presumed relations among phenomena.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "fundamental",
+      "prompt": "What is fundamental research?",
+      "answer": "Research to extend knowledge and build theory, without immediate application; also called basic or pure research.",
+      "section_key": "types"
+    },
+    {
+      "key": "action",
+      "prompt": "Who coined 'action research'?",
+      "answer": "Kurt Lewin (1946); Stephen M. Corey brought it into education (1953).",
+      "section_key": "types"
+    },
+    {
+      "key": "action-aim",
+      "prompt": "What is the aim of action research?",
+      "answer": "To solve an immediate, local problem by the practitioner, in cycles of plan, act, observe and reflect.",
+      "section_key": "types"
+    },
+    {
+      "key": "positivism",
+      "prompt": "Who founded positivism?",
+      "answer": "Auguste Comte; it holds that valid knowledge comes from observable, measurable facts.",
+      "section_key": "paradigms"
+    },
+    {
+      "key": "paradigm",
+      "prompt": "Who popularised the term paradigm?",
+      "answer": "Thomas Kuhn, The Structure of Scientific Revolutions (1962).",
+      "section_key": "paradigms"
+    },
+    {
+      "key": "longitudinal",
+      "prompt": "Distinguish cross-sectional and longitudinal studies.",
+      "answer": "Cross-sectional studies observe different groups at one time; longitudinal studies follow the same group over time.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning and characteristics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Research is a **systematic search for new knowledge or the verification of existing knowledge** through a method others can check. F.N. **Kerlinger** called scientific research systematic, controlled, empirical and critical investigation of hypothetical propositions; **Redman and Mory** called it a systematised effort to gain new knowledge."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Characteristic",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Systematic",
+              "Follows ordered steps from problem to conclusion"
+            ],
+            [
+              "Empirical",
+              "Based on observation and evidence, not opinion"
+            ],
+            [
+              "Controlled",
+              "Other influences are held constant or accounted for"
+            ],
+            [
+              "Objective",
+              "Findings do not depend on the researcher's preferences"
+            ],
+            [
+              "Replicable",
+              "Others can repeat it and check the result"
+            ],
+            [
+              "Logical and critical",
+              "Uses deduction and induction; open to scrutiny"
+            ],
+            [
+              "Cyclical",
+              "Ends in new questions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of research",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "**Fundamental** (basic, pure); **applied**; **action**; **evaluation**"
+            ],
+            [
+              "Objective",
+              "**Exploratory** (new problem), **descriptive** (what is), **explanatory** or causal (why), **correlational**, **predictive**"
+            ],
+            [
+              "Approach",
+              "**Quantitative**, **qualitative**, **mixed methods**"
+            ],
+            [
+              "Time",
+              "**Cross-sectional** (one point), **longitudinal** (same group over time: panel, cohort, trend)"
+            ],
+            [
+              "Setting",
+              "Laboratory, field, library or desk research"
+            ],
+            [
+              "Control",
+              "**Experimental** (variable manipulated) and **non-experimental** (ex post facto, survey)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Action research",
+              "text": "Kurt **Lewin** (1946); in education Stephen **Corey** (1953). Done by the practitioner on her own problem; local, immediate, cyclical (plan, act, observe, reflect); findings are not meant to be generalised."
+            },
+            {
+              "label": "Evaluation research",
+              "text": "Judges the worth of a programme or policy: formative while running, summative at the end."
+            },
+            {
+              "label": "Applied research",
+              "text": "Solves a practical problem using existing theory; findings are generalisable to similar cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "paradigms",
+      "title": "Positivism and post-positivism",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Paradigm",
+            "Reality",
+            "Method"
+          ],
+          "rows": [
+            [
+              "**Positivism** (Auguste Comte)",
+              "One objective reality, discoverable",
+              "Quantitative, experiments, hypothesis testing"
+            ],
+            [
+              "**Post-positivism** (Karl Popper's falsification)",
+              "Reality exists but is known only imperfectly",
+              "Quantitative with caution; theories are falsifiable, never proven"
+            ],
+            [
+              "**Interpretivism / constructivism**",
+              "Reality is socially constructed; multiple realities",
+              "Qualitative: interviews, ethnography, phenomenology"
+            ],
+            [
+              "**Critical theory**",
+              "Reality shaped by power",
+              "Emancipatory and participatory research"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Thomas **Kuhn** (1962) used **paradigm** for the shared assumptions of a scientific community; a **paradigm shift** occurs when anomalies force a new framework."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) a teacher studies why her own class of 40 fails fractions and tries a new technique next week; (b) a physicist studies the properties of a new particle; (c) a ministry assesses whether a scholarship scheme raised enrolment; (d) an agronomist tests a drought-tolerant variety for farmers.",
+          "steps": [
+            "(a) Practitioner, own problem, immediate action: **action research**.",
+            "(b) Extending theory, no application in view: **fundamental**.",
+            "(c) Judging a programme's worth: **evaluation research**.",
+            "(d) Solving a practical problem: **applied**."
+          ],
+          "answer": "Action; fundamental; evaluation; applied."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fundamental research",
+            "definition": "Builds or tests theory; generalisable; no immediate use intended."
+          },
+          "b": {
+            "term": "Action research",
+            "definition": "Practitioner solves a local problem now; findings specific to the setting."
+          },
+          "difference": "Theory-building versus immediate local improvement.",
+          "test": "Ask who does it and whether results are meant to generalise.",
+          "common_error": "Calling any classroom study action research even when done by an outsider to build theory."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is research the same as a survey of opinions?",
+              "a": "No. A survey is one tool inside descriptive research. Research needs a problem, a method others can check and conclusions limited to the evidence."
+            },
+            {
+              "q": "Is applied research less scientific than fundamental research?",
+              "a": "No. Both follow the scientific method; they differ only in purpose. Applied research often tests theory in real conditions and can feed back into fundamental research."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match type with example: action research–teacher improving her own class; distractors offer applied."
+            },
+            {
+              "angle": "Statement set on characteristics: 'research must always be experimental' is false."
+            },
+            {
+              "angle": "Match paradigm with thinker: positivism–Comte, falsification–Popper, paradigm–Kuhn."
+            },
+            {
+              "angle": "Assertion–reason: action research findings are not generalisable because they are context-specific."
+            },
+            {
+              "angle": "Identify a longitudinal design from a description of following the same cohort over ten years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

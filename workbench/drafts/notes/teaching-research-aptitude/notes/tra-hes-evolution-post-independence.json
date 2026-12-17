@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-evolution-post-independence",
+  "title": "Evolution of higher learning and research in post-independence India",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "c128c70c-3c72-4ffb-a0a1-ebbd334783f3",
+    "microtopic_name": "Evolution of higher learning and research in Post Independence India"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "Report of the University Education Commission (1948–49), chaired by S. Radhakrishnan",
+    "Report of the Education Commission (1964–66), Education and National Development, chaired by D.S. Kothari",
+    "National Policy on Education, 1968 and 1986 (Programme of Action 1992)"
+  ],
+  "one_line": "Post-1947 higher education grew from the Radhakrishnan Commission (1948–49) and the UGC Act (1956) through the Kothari Commission (1964–66) and policies of 1968 and 1986 to NEP 2020.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "radha",
+      "prompt": "What did the University Education Commission recommend on regulation?",
+      "answer": "A University Grants Commission on the British model; it reported in 1949.",
+      "section_key": "commissions"
+    },
+    {
+      "key": "ugc",
+      "prompt": "When was the UGC set up and made statutory?",
+      "answer": "Inaugurated 28 December 1953; statutory body under the UGC Act, 1956.",
+      "section_key": "commissions"
+    },
+    {
+      "key": "kothari",
+      "prompt": "Which commission recommended the 10+2+3 pattern?",
+      "answer": "The Kothari Commission (1964–66), 'Education and National Development'.",
+      "section_key": "commissions"
+    },
+    {
+      "key": "npe86",
+      "prompt": "Which policy led to NAAC and open universities?",
+      "answer": "The National Policy on Education, 1986 (revised Programme of Action, 1992).",
+      "section_key": "policies"
+    },
+    {
+      "key": "concurrent",
+      "prompt": "Which amendment moved education to the Concurrent List?",
+      "answer": "The 42nd Amendment, 1976.",
+      "section_key": "policies"
+    },
+    {
+      "key": "iit",
+      "prompt": "Which was the first IIT?",
+      "answer": "IIT Kharagpur, 1951, at Hijli; the Institutes of Technology Act followed in 1961.",
+      "section_key": "research"
+    },
+    {
+      "key": "rusa",
+      "prompt": "What is RUSA?",
+      "answer": "Rashtriya Uchchatar Shiksha Abhiyan (2013): centrally sponsored scheme funding State universities and colleges.",
+      "section_key": "policies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "commissions",
+      "title": "Commissions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commission",
+            "Years",
+            "Key recommendations"
+          ],
+          "rows": [
+            [
+              "**University Education Commission** (S. Radhakrishnan)",
+              "1948–49",
+              "UGC; rural universities; three-year degree; teachers' pay; religious and moral education in a non-sectarian sense"
+            ],
+            [
+              "**Secondary Education Commission** (A.L. Mudaliar)",
+              "1952–53",
+              "Diversified secondary courses"
+            ],
+            [
+              "**Education Commission** (D.S. Kothari)",
+              "1964–66",
+              "10+2+3; 6% of GDP on education; common school system; 'the destiny of India is now being shaped in her classrooms'"
+            ],
+            [
+              "**National Knowledge Commission** (Sam Pitroda)",
+              "2005–09",
+              "Expand universities; independent regulator"
+            ],
+            [
+              "**Yash Pal Committee**",
+              "2009",
+              "Single regulator (NCHER); universities as multidisciplinary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policies",
+      "title": "Policies and constitutional changes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Policy",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "UGC inaugurated / UGC Act",
+              "1953 / 1956",
+              "Coordination and standards; grants"
+            ],
+            [
+              "First National Policy on Education",
+              "1968",
+              "Based on Kothari; 6% GDP goal"
+            ],
+            [
+              "**42nd Amendment**",
+              "1976",
+              "Education moved from State to **Concurrent List** (Entry 25)"
+            ],
+            [
+              "**National Policy on Education**",
+              "1986",
+              "Open universities (IGNOU 1985), NAAC (1994), autonomous colleges; Programme of Action 1992"
+            ],
+            [
+              "Rashtriya Uchchatar Shiksha Abhiyan (RUSA)",
+              "2013",
+              "Funding State higher education"
+            ],
+            [
+              "National Institutional Ranking Framework",
+              "2015",
+              "Annual rankings from 2016"
+            ],
+            [
+              "**National Education Policy**",
+              "2020",
+              "GER 50% by 2035; multidisciplinary universities; HECI proposed"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aishe-count",
+              "claim": "Universities and colleges (AISHE 2021–22)",
+              "value": "1,168 universities and 45,473 colleges",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education (AISHE)"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Expansion",
+              "text": "From about 20 universities at Independence to the AISHE count above, with State universities enrolling the largest share of students."
+            },
+            {
+              "label": "Equity measures",
+              "text": "Reservation in admissions, scholarships, women's colleges and hostels, and schemes for under-served regions have widened access since the 1950s."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Union List **Entry 66** gives Parliament power over **coordination and determination of standards** in higher education and research; this is the constitutional basis of the UGC and other regulators."
+        }
+      ]
+    },
+    {
+      "key": "research",
+      "title": "Growth of institutions and research",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Year"
+          ],
+          "rows": [
+            [
+              "IIT Kharagpur (first IIT)",
+              "1951"
+            ],
+            [
+              "CSIR (Council of Scientific and Industrial Research)",
+              "1942"
+            ],
+            [
+              "IIM Calcutta and IIM Ahmedabad",
+              "1961"
+            ],
+            [
+              "NCERT",
+              "1961"
+            ],
+            [
+              "ICSSR (social science research)",
+              "1969"
+            ],
+            [
+              "ICHR (historical research)",
+              "1972"
+            ],
+            [
+              "ICPR (philosophical research)",
+              "1977"
+            ],
+            [
+              "IGNOU",
+              "1985"
+            ],
+            [
+              "NAAC (Bengaluru)",
+              "1994"
+            ],
+            [
+              "Anusandhan National Research Foundation (Act 2023)",
+              "2023"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "anrf",
+              "claim": "National research funding body",
+              "value": "Anusandhan National Research Foundation, under the ANRF Act, 2023",
+              "as_of": "2024-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Science and Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Arrange in chronological order: (a) Kothari Commission report, (b) UGC Act, (c) NPE 1986, (d) Radhakrishnan Commission report, (e) NEP 2020.",
+          "steps": [
+            "Radhakrishnan reported in 1949.",
+            "UGC Act: 1956.",
+            "Kothari reported in 1966.",
+            "NPE: 1986.",
+            "NEP: 2020."
+          ],
+          "answer": "(d), (b), (a), (c), (e)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Radhakrishnan Commission",
+            "definition": "1948–49: university education only; recommended the UGC."
+          },
+          "b": {
+            "term": "Kothari Commission",
+            "definition": "1964–66: whole education system; recommended 10+2+3 and 6% of GDP."
+          },
+          "difference": "University-only versus entire system.",
+          "test": "If the stem mentions school structure or 6% of GDP, it is Kothari.",
+          "common_error": "Crediting the UGC idea to Kothari."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why was the UGC modelled on Britain?",
+              "a": "The Radhakrishnan Commission admired the British University Grants Committee (1919), which channelled public funds to universities while protecting their autonomy; India adapted it as a statutory commission with regulatory powers as well."
+            },
+            {
+              "q": "Where is the current size of the system reported?",
+              "a": "The All India Survey on Higher Education (AISHE), run by the Ministry of Education; the economic-social-issues note on higher education gives the latest enrolment and GER figures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match commission with chair: University Education–Radhakrishnan, Education Commission–Kothari, Knowledge Commission–Pitroda."
+            },
+            {
+              "angle": "Arrange the policies chronologically: 1968, 1986, 1992 POA, 2020."
+            },
+            {
+              "angle": "Statement set: 'UGC became statutory in 1953' is false; inaugurated 1953, statutory 1956."
+            },
+            {
+              "angle": "Match research council with field: ICSSR–social science, ICHR–history, ICPR–philosophy."
+            },
+            {
+              "angle": "Assertion–reason: Parliament can regulate higher education standards because of Union List Entry 66."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

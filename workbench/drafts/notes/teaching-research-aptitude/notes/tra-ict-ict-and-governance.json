@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-ict-ict-and-governance",
+  "title": "ICT and governance: e-governance models, Digital India and cyber law",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Information and Communication Technology (ICT)",
+    "topic_id": "00751774-579d-40f9-979c-e9e241e41d3b",
+    "microtopic_id": "0bfb9b54-aa61-4c73-a7e7-b93dcda81121",
+    "microtopic_name": "ICT and Governance"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VIII Information and Communication Technology (National Testing Agency)",
+    "Ministry of Electronics and Information Technology: Digital India programme and National e-Governance Plan documents",
+    "Information Technology Act, 2000 (as amended in 2008)",
+    "Shreya Singhal v. Union of India (2015) 5 SCC 1"
+  ],
+  "one_line": "E-governance applies ICT to G2C, G2B, G2G and G2E services; India moved from NeGP (2006) to Digital India (2015), on the legal base of the IT Act, 2000.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "models",
+      "prompt": "Name the four e-governance interaction models.",
+      "answer": "G2C (government to citizen), G2B (to business), G2G (between governments), G2E (to employees).",
+      "section_key": "models"
+    },
+    {
+      "key": "negp",
+      "prompt": "When was the National e-Governance Plan approved?",
+      "answer": "In May 2006, with Mission Mode Projects and common infrastructure (SWAN, SDC, CSC).",
+      "section_key": "india"
+    },
+    {
+      "key": "di",
+      "prompt": "When was Digital India launched?",
+      "answer": "On 1 July 2015, with three vision areas and nine pillars.",
+      "section_key": "india"
+    },
+    {
+      "key": "itact",
+      "prompt": "What is the legal basis for electronic records and signatures in India?",
+      "answer": "The Information Technology Act, 2000, amended in 2008.",
+      "section_key": "law"
+    },
+    {
+      "key": "s-66a",
+      "prompt": "Which IT Act section did the Supreme Court strike down in 2015?",
+      "answer": "Section 66A (offensive messages), in Shreya Singhal v. Union of India.",
+      "section_key": "law"
+    },
+    {
+      "key": "certin",
+      "prompt": "Which body is India's national agency for cyber incident response?",
+      "answer": "CERT-In, under section 70B of the IT Act.",
+      "section_key": "law"
+    },
+    {
+      "key": "smart",
+      "prompt": "What does SMART governance stand for?",
+      "answer": "Simple, Moral, Accountable, Responsive and Transparent.",
+      "section_key": "models"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What e-governance is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**E-governance** is the use of ICT to deliver government services, exchange information and integrate systems between government, citizens and businesses. It aims at **SMART** governance: **Simple, Moral, Accountable, Responsive, Transparent**. It moves from information (websites) to interaction (forms), transaction (payments) and transformation (integrated, proactive services)."
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Interaction models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Meaning",
+            "Indian example"
+          ],
+          "rows": [
+            [
+              "**G2C**",
+              "Government to citizen",
+              "DigiLocker, UMANG, Passport Seva, e-District"
+            ],
+            [
+              "**G2B**",
+              "Government to business",
+              "GeM (public procurement), GST portal, MCA21"
+            ],
+            [
+              "**G2G**",
+              "Between governments or departments",
+              "e-Office, PFMS, inter-State data exchange"
+            ],
+            [
+              "**G2E**",
+              "Government to employees",
+              "iGOT Karmayogi, e-HRMS, salary portals"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Benefits**: speed, transparency, lower corruption, lower cost, access anywhere."
+            },
+            {
+              "text": "**Challenges**: digital divide, literacy, language, connectivity, cyber security, data privacy, exclusion when biometric or network checks fail."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian milestones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "**IT Act**",
+              "2000",
+              "Legal recognition of e-records and digital signatures"
+            ],
+            [
+              "**NeGP**",
+              "2006",
+              "Mission Mode Projects; SWAN, State Data Centres, Common Service Centres"
+            ],
+            [
+              "**Aadhaar** (UIDAI)",
+              "First number 2010; Act 2016",
+              "Unique biometric identity"
+            ],
+            [
+              "**DBT**",
+              "1 January 2013",
+              "Direct benefit transfer to bank accounts"
+            ],
+            [
+              "**MyGov**",
+              "26 July 2014",
+              "Citizen participation platform"
+            ],
+            [
+              "**Digital India**",
+              "1 July 2015",
+              "Three vision areas, nine pillars; e-Kranti is NeGP 2.0"
+            ],
+            [
+              "**DigiLocker**",
+              "2015",
+              "Cloud document wallet with legally valid e-documents"
+            ],
+            [
+              "**GeM**",
+              "9 August 2016",
+              "Government e-Marketplace"
+            ],
+            [
+              "**UMANG**",
+              "November 2017",
+              "Single app for many government services"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Common Service Centres",
+              "text": "Village-level kiosks run by local entrepreneurs (VLEs) that deliver e-services to citizens without their own devices."
+            },
+            {
+              "label": "India Stack",
+              "text": "Layers of public digital infrastructure: identity (Aadhaar), payments (UPI), documents (DigiLocker) and consent-based data sharing."
+            },
+            {
+              "label": "Higher-education governance",
+              "text": "University e-governance through Samarth, scholarships through the National Scholarship Portal, and institutional data through AISHE and NIRF portals."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Digital India's three vision areas**: digital infrastructure as a utility to every citizen, governance and services on demand, and digital empowerment of citizens."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "IT Act, 2000",
+              "text": "Recognises electronic records and **digital signatures**; defines cyber offences; amended **2008** (adds section 66A, now struck down, and section 69A blocking powers)."
+            },
+            {
+              "label": "Shreya Singhal (2015)",
+              "text": "Supreme Court struck down **section 66A** as violating Article 19(1)(a)."
+            },
+            {
+              "label": "CERT-In",
+              "text": "Section **70B**: national nodal agency for cyber incident response."
+            },
+            {
+              "label": "Data protection",
+              "text": "Digital Personal Data Protection Act, 2023; see the data and governance note."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify each service by e-governance model: (a) a farmer downloads a land record; (b) a ministry buys laptops on GeM; (c) a State shares Aadhaar-seeded beneficiary lists with the Centre; (d) a civil servant takes a course on iGOT Karmayogi.",
+          "steps": [
+            "(a) Citizen receives a service: **G2C**.",
+            "(b) Government buys from businesses: **G2B**.",
+            "(c) Government to government: **G2G**.",
+            "(d) Training its own staff: **G2E**."
+          ],
+          "answer": "G2C; G2B; G2G; G2E."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "E-government",
+            "definition": "Use of ICT inside government to deliver services more efficiently: the supply side."
+          },
+          "b": {
+            "term": "E-governance",
+            "definition": "Wider use of ICT to change how government, citizens and businesses interact, including participation."
+          },
+          "difference": "Delivery mechanism versus governing relationship.",
+          "test": "Does the example involve citizen participation or only digitised delivery?",
+          "common_error": "Treating the two as identical in a statement question."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Where are the platforms themselves described?",
+              "a": "The general-knowledge note on digital public platforms and e-governance covers Aadhaar, UPI and DigiLocker as technologies; this note covers the governance models and legal base NET asks about."
+            },
+            {
+              "q": "What is e-Kranti?",
+              "a": "The second phase of the National e-Governance Plan (NeGP 2.0), approved in 2015 as a pillar of Digital India, aiming at transformational and integrated services rather than separate departmental projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match model with example: GeM–G2B, DigiLocker–G2C, e-Office–G2G."
+            },
+            {
+              "angle": "Arrange chronologically: IT Act 2000, NeGP 2006, DBT 2013, Digital India 2015, UMANG 2017."
+            },
+            {
+              "angle": "Statement set: 'Section 66A of the IT Act is in force' is false."
+            },
+            {
+              "angle": "Expand SMART governance."
+            },
+            {
+              "angle": "Assertion–reason: the digital divide limits e-governance because access and skills are unequal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

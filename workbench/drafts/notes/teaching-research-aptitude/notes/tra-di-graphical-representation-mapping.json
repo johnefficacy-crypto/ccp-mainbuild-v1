@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-di-graphical-representation-mapping",
+  "title": "Graphical representation and mapping of data",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Data Interpretation",
+    "topic_id": "b0e8c3e7-8d41-45e6-9c21-616ba9c668e1",
+    "microtopic_id": "c6a781cf-f486-430d-9897-e41f124fce04",
+    "microtopic_name": "Graphical representation and mapping of Data"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VII Data Interpretation (National Testing Agency)",
+    "NCERT, Statistics for Economics, Class XI (collection, organisation and presentation of data)",
+    "NCERT, Practical Work in Geography, Part I, Class XI and Part II, Class XII (thematic maps)",
+    "Edward R. Tufte, The Visual Display of Quantitative Information (1983)"
+  ],
+  "one_line": "Bar charts compare categories, pie charts show shares (3.6° per 1%), histograms and ogives show distributions, line graphs show trends, and thematic maps show spatial patterns.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pie",
+      "prompt": "How many degrees represent 1% in a pie chart?",
+      "answer": "3.6°, since 360° = 100%.",
+      "section_key": "charts"
+    },
+    {
+      "key": "histogram",
+      "prompt": "How is a histogram different from a bar chart?",
+      "answer": "Bars are adjacent with no gaps, show continuous class intervals, and area is proportional to frequency.",
+      "section_key": "charts"
+    },
+    {
+      "key": "ogive",
+      "prompt": "What does the intersection of the less-than and more-than ogives give?",
+      "answer": "The median, read on the x-axis.",
+      "section_key": "charts"
+    },
+    {
+      "key": "choropleth",
+      "prompt": "What is a choropleth map?",
+      "answer": "A map shading administrative areas by the value of a variable, such as literacy by district.",
+      "section_key": "maps"
+    },
+    {
+      "key": "isopleth",
+      "prompt": "What is an isopleth?",
+      "answer": "A line joining places of equal value: isotherm (temperature), isobar (pressure), isohyet (rainfall).",
+      "section_key": "maps"
+    },
+    {
+      "key": "line",
+      "prompt": "Which graph suits a trend over time?",
+      "answer": "A line graph (time-series graph).",
+      "section_key": "charts"
+    },
+    {
+      "key": "scatter",
+      "prompt": "What does a scatter diagram show?",
+      "answer": "The relationship (correlation) between two variables.",
+      "section_key": "charts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why graphs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Graphs make patterns visible at a glance. In NET, a **data-interpretation set** gives a table or chart with **five questions** on percentages, ratios, growth and averages. Knowing how each chart encodes values lets you read it quickly and avoid traps such as reading a percentage as an absolute number."
+        }
+      ]
+    },
+    {
+      "key": "charts",
+      "title": "Charts and graphs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Chart",
+            "Use",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Simple bar**",
+              "Compare categories",
+              "Equal widths and gaps"
+            ],
+            [
+              "**Multiple (grouped) bar**",
+              "Compare two or more series per category",
+              "Legend needed"
+            ],
+            [
+              "**Sub-divided (stacked) bar**",
+              "Parts of a total per category",
+              "Percentage bar if each bar = 100%"
+            ],
+            [
+              "**Pie chart**",
+              "Shares of one whole",
+              "Angle = value ÷ total × 360°; 1% = 3.6°"
+            ],
+            [
+              "**Histogram**",
+              "Frequency distribution of continuous data",
+              "No gaps; area ∝ frequency"
+            ],
+            [
+              "**Frequency polygon**",
+              "Joins mid-points of histogram bars",
+              "Compare distributions"
+            ],
+            [
+              "**Ogive** (cumulative frequency curve)",
+              "Less-than and more-than types",
+              "Intersection gives median"
+            ],
+            [
+              "**Line graph**",
+              "Trends over time",
+              "Time on x-axis"
+            ],
+            [
+              "**Scatter diagram**",
+              "Relationship of two variables",
+              "Shows correlation"
+            ],
+            [
+              "**Box plot** (Tukey)",
+              "Median, quartiles, outliers",
+              "Compare spreads"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reading tip",
+              "text": "In a stacked bar, only the bottom segment starts from zero; read other segments as differences between their top and bottom edges."
+            },
+            {
+              "label": "Choosing",
+              "text": "Categories → bar; parts of one whole → pie or 100% stacked bar; distribution → histogram; trend → line; two variables → scatter."
+            },
+            {
+              "label": "Semi-log graphs",
+              "text": "Equal vertical distances show equal percentage changes; used for growth comparisons."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Principles**: a clear title, labelled axes with units, a scale starting from zero for bars, a source note, and no decoration that distorts (Tufte's 'chart junk')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "maps",
+      "title": "Mapping data",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Map type",
+            "Shows",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Choropleth**",
+              "Values by area, by shading",
+              "Population density by State"
+            ],
+            [
+              "**Isopleth**",
+              "Lines of equal value",
+              "Isotherms, isobars, isohyets, contours"
+            ],
+            [
+              "**Dot map**",
+              "Distribution by dots of fixed value",
+              "One dot = 10,000 people"
+            ],
+            [
+              "**Proportional symbol**",
+              "Circles or spheres sized by value",
+              "City populations"
+            ],
+            [
+              "**Flow map**",
+              "Movement and volume",
+              "Migration, trade"
+            ],
+            [
+              "**Cartogram**",
+              "Areas resized by a variable",
+              "Countries scaled by population"
+            ],
+            [
+              "**Topographic map**",
+              "Relief by contours plus features",
+              "Survey of India toposheets"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**GIS** (geographic information systems) layers spatial data; **GPS** gives location; **remote sensing** supplies satellite imagery. India's **Bhuvan** geoportal (ISRO) hosts thematic maps."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A pie chart of a university's ₹200 crore budget gives salaries a sector of 144°. What is the salary spend, and what share is it?",
+          "steps": [
+            "Share = 144 ÷ 360 = 0.40 = **40%**.",
+            "Spend = 40% of ₹200 crore."
+          ],
+          "answer": "₹80 crore, 40% of the budget; the sector would be 18° for each 5% share."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bar chart",
+            "definition": "Separate bars for discrete categories; gaps between bars; height shows value."
+          },
+          "b": {
+            "term": "Histogram",
+            "definition": "Adjacent bars over continuous class intervals; area shows frequency."
+          },
+          "difference": "Gaps and categories versus no gaps and intervals.",
+          "test": "Is the x-axis categories or a continuous scale?",
+          "common_error": "Using a histogram for categories such as subjects."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the commonest DI error?",
+              "a": "Mixing bases: computing growth on the new value instead of the old, or comparing percentages of different totals as if they were absolute numbers. Always write the base before dividing."
+            },
+            {
+              "q": "How should a DI set be approached?",
+              "a": "Read the title, units and notes first; mark whether values are absolute or percentages; then answer questions needing the fewest calculations first. Approximate where options are far apart."
+            },
+            {
+              "q": "When is a pie chart misleading?",
+              "a": "When there are many small slices, when values do not add to a meaningful whole, or when 3-D effects distort angles. A bar chart is then clearer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Convert a pie angle to a percentage or value; trap uses 100° = 100%."
+            },
+            {
+              "angle": "Match graph with purpose: ogive–median, scatter–correlation, histogram–frequency distribution."
+            },
+            {
+              "angle": "Match map type with example: isohyet–rainfall, choropleth–literacy by district."
+            },
+            {
+              "angle": "Percentage growth between two bars; trap divides by the new value."
+            },
+            {
+              "angle": "Statement set: 'histogram bars have gaps' is false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

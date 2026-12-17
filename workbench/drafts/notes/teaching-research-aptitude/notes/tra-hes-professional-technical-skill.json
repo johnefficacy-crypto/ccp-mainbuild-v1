@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-professional-technical-skill",
+  "title": "Professional, technical and skill-based education",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "c17ad0b1-7460-451a-af15-110b286477b8",
+    "microtopic_name": "Professional, Technical and Skill Based education"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "National Education Policy 2020, Ministry of Education, Government of India",
+    "Ministry of Skill Development and Entrepreneurship: NCVET notification (2018) and National Skills Qualification Framework (2013)",
+    "All India Council for Technical Education Act, 1987; National Medical Commission Act, 2019; Advocates Act, 1961; National Council for Teacher Education Act, 1993"
+  ],
+  "one_line": "Each profession has its own regulator (AICTE, NMC, BCI, NCTE, PCI, INC); NCVET and the NSQF govern skills; NEP 2020 seeks vocational exposure for 50% of learners.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "aicte",
+      "prompt": "When was AICTE set up and when did it become statutory?",
+      "answer": "Set up in 1945 as an advisory body; statutory under the AICTE Act, 1987.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "nmc",
+      "prompt": "Which body replaced the Medical Council of India?",
+      "answer": "The National Medical Commission, under the NMC Act, 2019, constituted in September 2020.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "ncte",
+      "prompt": "Which body regulates teacher education?",
+      "answer": "The National Council for Teacher Education, statutory under the NCTE Act, 1993 (in force 1995).",
+      "section_key": "regulators"
+    },
+    {
+      "key": "nsqf",
+      "prompt": "What is the NSQF?",
+      "answer": "National Skills Qualification Framework (notified 27 December 2013): competency-based levels from 1 to 10.",
+      "section_key": "skills"
+    },
+    {
+      "key": "ncvet",
+      "prompt": "What is NCVET?",
+      "answer": "National Council for Vocational Education and Training (notified 2018): regulator of vocational education and training bodies.",
+      "section_key": "skills"
+    },
+    {
+      "key": "bvoc",
+      "prompt": "What is a B.Voc. degree?",
+      "answer": "A UGC-recognised Bachelor of Vocation combining skill components with general education, aligned to the NSQF.",
+      "section_key": "skills"
+    },
+    {
+      "key": "nep-voc",
+      "prompt": "What vocational target does NEP 2020 set?",
+      "answer": "At least 50% of learners in school and higher education to have exposure to vocational education by 2025.",
+      "section_key": "skills"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three kinds of education",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Professional** education prepares for regulated professions (medicine, law, teaching); **technical** education for engineering, technology and management; **skill-based** education for specific occupations at various levels. In India each is regulated by a separate statutory council, which NEP 2020 proposes to recast as **Professional Standard Setting Bodies** under a single Higher Education Commission of India."
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "Professional and technical regulators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Regulator",
+            "Law"
+          ],
+          "rows": [
+            [
+              "Technical education",
+              "**AICTE** (1945; statutory 1987)",
+              "AICTE Act, 1987"
+            ],
+            [
+              "Medicine",
+              "**National Medical Commission** (replaced MCI, 2020)",
+              "NMC Act, 2019"
+            ],
+            [
+              "Law",
+              "**Bar Council of India**",
+              "Advocates Act, 1961"
+            ],
+            [
+              "Teacher education",
+              "**NCTE**",
+              "NCTE Act, 1993"
+            ],
+            [
+              "Pharmacy",
+              "**Pharmacy Council of India**",
+              "Pharmacy Act, 1948"
+            ],
+            [
+              "Nursing",
+              "**Indian Nursing Council**",
+              "INC Act, 1947"
+            ],
+            [
+              "Architecture",
+              "**Council of Architecture**",
+              "Architects Act, 1972"
+            ],
+            [
+              "Dentistry",
+              "**Dental Council of India**",
+              "Dentists Act, 1948"
+            ],
+            [
+              "Veterinary",
+              "**Veterinary Council of India**",
+              "IVC Act, 1984"
+            ],
+            [
+              "Agriculture",
+              "**ICAR** (1929)",
+              "Society; accredits agricultural universities"
+            ],
+            [
+              "Rehabilitation",
+              "**Rehabilitation Council of India**",
+              "RCI Act, 1992"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skills",
+      "title": "Skill-based education",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "**NSQF**",
+              "Notified **27 December 2013**; levels **1 to 10** by learning outcomes"
+            ],
+            [
+              "**NCVET**",
+              "Notified 2018; regulates awarding and assessment bodies"
+            ],
+            [
+              "**Skill India Mission**",
+              "Launched **15 July 2015** (World Youth Skills Day)"
+            ],
+            [
+              "**PMKVY**",
+              "Pradhan Mantri Kaushal Vikas Yojana: short-term training and recognition of prior learning"
+            ],
+            [
+              "**ITIs**",
+              "Craftsmen training under the Directorate General of Training"
+            ],
+            [
+              "**Polytechnics**",
+              "Diploma-level technical education under AICTE"
+            ],
+            [
+              "**B.Voc. and community colleges**",
+              "UGC vocational degrees (B.Voc., 2014) and community college diplomas (2013)"
+            ],
+            [
+              "**National Credit Framework (NCrF)**",
+              "Integrates academic and vocational credits (2023)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**NEP 2020** removes hard separations between academic and vocational streams and sets a target of **50%** of learners with exposure to vocational education **by 2025**, using internships, Lok Vidya (local crafts) and apprenticeships. The economic-social-issues note on skill development covers scheme budgets and apprenticeship numbers; this note maps the regulators."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match each new programme with the body whose approval it needs: (a) B.Tech. in a private college; (b) B.Ed.; (c) MBBS; (d) LL.B. (five-year).",
+          "steps": [
+            "(a) Technical: **AICTE**.",
+            "(b) Teacher education: **NCTE**.",
+            "(c) Medicine: **National Medical Commission**.",
+            "(d) Legal education: **Bar Council of India**."
+          ],
+          "answer": "AICTE; NCTE; NMC; BCI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Professional education",
+            "definition": "Prepares for regulated professions with licensing (doctor, lawyer, teacher); governed by professional councils."
+          },
+          "b": {
+            "term": "Vocational education",
+            "definition": "Builds job-specific skills at various levels; aligned to NSQF levels and regulated by NCVET."
+          },
+          "difference": "Licensed profession versus occupation-specific skills.",
+          "test": "Is there a licensing council for practice? Then it is professional.",
+          "common_error": "Treating every job-oriented course as professional education."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Will HECI replace these regulators?",
+              "a": "NEP 2020 proposes a single Higher Education Commission of India for all higher education except medical and legal education; professional councils would become standard-setting bodies. Until a law creating HECI is in force, the existing councils keep their statutory powers."
+            },
+            {
+              "q": "What is recognition of prior learning?",
+              "a": "Assessment and certification of skills a worker already has, gained informally, so that they can enter the formal qualification ladder; it is a PMKVY component."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match profession with regulator and Act: law–BCI–Advocates Act 1961, medicine–NMC–2019."
+            },
+            {
+              "angle": "Statement set: 'AICTE was statutory from 1945' is false; statutory from 1987."
+            },
+            {
+              "angle": "Match NSQF with level range (1 to 10) and notification year (2013)."
+            },
+            {
+              "angle": "Assertion–reason: NEP integrates vocational education to remove the hierarchy between streams."
+            },
+            {
+              "angle": "Arrange chronologically: AICTE 1945, NSQF 2013, Skill India 2015, NMC 2020."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-ict-abbreviations-terminology",
+  "title": "ICT: general abbreviations and terminology",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Information and Communication Technology (ICT)",
+    "topic_id": "00751774-579d-40f9-979c-e9e241e41d3b",
+    "microtopic_id": "e87e8815-fbaa-4013-9d70-3a98bf811bc5",
+    "microtopic_name": "ICT: General abbreviations and terminology"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VIII Information and Communication Technology (National Testing Agency)",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "Behrouz A. Forouzan, Data Communications and Networking"
+  ],
+  "one_line": "NET's ICT questions test expansions and meanings: hardware and memory terms, network and internet protocols, file formats, and e-learning terms such as MOOC, LMS and OER.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ict",
+      "prompt": "What does ICT include beyond IT?",
+      "answer": "Communication technologies: telephony, broadcasting, networks and the internet, alongside computing.",
+      "section_key": "context"
+    },
+    {
+      "key": "mooc",
+      "prompt": "Expand MOOC.",
+      "answer": "Massive Open Online Course.",
+      "section_key": "elearning"
+    },
+    {
+      "key": "oer",
+      "prompt": "Expand OER.",
+      "answer": "Open Educational Resources: teaching materials released under an open licence for reuse.",
+      "section_key": "elearning"
+    },
+    {
+      "key": "byte",
+      "prompt": "How many bits make a byte, and how many bytes a kilobyte?",
+      "answer": "8 bits = 1 byte; 1 KB = 1,024 bytes in binary usage (1,000 in decimal SI usage).",
+      "section_key": "hardware"
+    },
+    {
+      "key": "url",
+      "prompt": "Expand URL and HTTP.",
+      "answer": "Uniform Resource Locator; HyperText Transfer Protocol.",
+      "section_key": "network"
+    },
+    {
+      "key": "ipv6",
+      "prompt": "How long are IPv4 and IPv6 addresses?",
+      "answer": "IPv4: 32 bits; IPv6: 128 bits.",
+      "section_key": "network"
+    },
+    {
+      "key": "vpn",
+      "prompt": "Expand VPN and what it does.",
+      "answer": "Virtual Private Network: an encrypted tunnel over a public network.",
+      "section_key": "network"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What ICT means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Information and Communication Technology (ICT)** covers the hardware, software, networks and media used to create, store, process, transmit and share information. In NET, ICT questions are mostly **expansions, definitions and matching**. The computer-knowledge notes give full treatments of hardware, networking and security; this note collects the terms NET asks most, with an emphasis on education and research use."
+        }
+      ]
+    },
+    {
+      "key": "hardware",
+      "title": "Hardware, memory and software",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Expansion or meaning"
+          ],
+          "rows": [
+            [
+              "CPU / ALU / CU",
+              "Central Processing Unit / Arithmetic Logic Unit / Control Unit"
+            ],
+            [
+              "RAM / ROM",
+              "Random Access Memory (volatile) / Read Only Memory (non-volatile)"
+            ],
+            [
+              "BIOS",
+              "Basic Input Output System"
+            ],
+            [
+              "SSD / HDD",
+              "Solid State Drive / Hard Disk Drive"
+            ],
+            [
+              "GUI / CLI",
+              "Graphical User Interface / Command Line Interface"
+            ],
+            [
+              "OS",
+              "Operating System: Windows, Linux, macOS, Android"
+            ],
+            [
+              "OCR / OMR / MICR",
+              "Optical Character Recognition / Optical Mark Recognition (exam sheets) / Magnetic Ink Character Recognition (cheques)"
+            ],
+            [
+              "Bit, byte, nibble",
+              "Binary digit; 8 bits; 4 bits"
+            ],
+            [
+              "KB, MB, GB, TB, PB",
+              "Each 1,024 times the previous in binary usage"
+            ],
+            [
+              "Freeware / shareware / open source",
+              "Free to use / free trial then pay / source code open to modify (Linux, Moodle)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "network",
+      "title": "Networks and the internet",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Expansion or meaning"
+          ],
+          "rows": [
+            [
+              "LAN / MAN / WAN / PAN",
+              "Local / Metropolitan / Wide / Personal Area Network"
+            ],
+            [
+              "TCP/IP",
+              "Transmission Control Protocol / Internet Protocol"
+            ],
+            [
+              "HTTP / HTTPS",
+              "HyperText Transfer Protocol (Secure: encrypted with TLS)"
+            ],
+            [
+              "FTP",
+              "File Transfer Protocol"
+            ],
+            [
+              "SMTP / POP3 / IMAP",
+              "Send mail / download mail / sync mail on the server"
+            ],
+            [
+              "DNS",
+              "Domain Name System: names to IP addresses"
+            ],
+            [
+              "URL",
+              "Uniform Resource Locator"
+            ],
+            [
+              "HTML / XML",
+              "HyperText Markup Language / eXtensible Markup Language"
+            ],
+            [
+              "ISP",
+              "Internet Service Provider"
+            ],
+            [
+              "Wi-Fi / Bluetooth",
+              "Wireless LAN (IEEE 802.11) / short-range wireless PAN"
+            ],
+            [
+              "VoIP",
+              "Voice over Internet Protocol"
+            ],
+            [
+              "IoT",
+              "Internet of Things"
+            ],
+            [
+              "VPN",
+              "Virtual Private Network"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "elearning",
+      "title": "E-learning and research terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**MOOC**",
+              "Massive Open Online Course"
+            ],
+            [
+              "**LMS**",
+              "Learning Management System (Moodle, Google Classroom)"
+            ],
+            [
+              "**OER**",
+              "Open Educational Resources"
+            ],
+            [
+              "**OPAC**",
+              "Online Public Access Catalogue (library)"
+            ],
+            [
+              "**DOI**",
+              "Digital Object Identifier"
+            ],
+            [
+              "**PDF**",
+              "Portable Document Format (Adobe)"
+            ],
+            [
+              "**AI / ML**",
+              "Artificial Intelligence / Machine Learning"
+            ],
+            [
+              "**AR / VR**",
+              "Augmented Reality / Virtual Reality"
+            ],
+            [
+              "**Cloud computing**",
+              "IaaS, PaaS, SaaS: infrastructure, platform, software as a service"
+            ],
+            [
+              "**CAPTCHA**",
+              "Completely Automated Public Turing test to tell Computers and Humans Apart"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match the expansions: (a) MOOC, (b) OMR, (c) SMTP, (d) SaaS.",
+          "steps": [
+            "(a) Massive Open Online Course.",
+            "(b) Optical Mark Recognition.",
+            "(c) Simple Mail Transfer Protocol.",
+            "(d) Software as a Service."
+          ],
+          "answer": "MOOC = Massive Open Online Course; OMR = Optical Mark Recognition; SMTP = Simple Mail Transfer Protocol; SaaS = Software as a Service."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internet",
+            "definition": "Global public network of networks using TCP/IP."
+          },
+          "b": {
+            "term": "World Wide Web",
+            "definition": "A service on the internet: linked pages accessed by HTTP in a browser (Tim Berners-Lee, 1989)."
+          },
+          "difference": "The network versus one service on it.",
+          "test": "Email and FTP use the internet but are not the web.",
+          "common_error": "Using 'internet' and 'web' as synonyms in a matching question."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do NET questions focus on expansions?",
+              "a": "Because ICT terms are used daily in teaching and research administration (LMS, OPAC, DOI, VPN), and matching lists of abbreviations are a quick way to test familiarity. Learn them in families: memory, networks, protocols, e-learning."
+            },
+            {
+              "q": "Is a kilobyte 1,000 or 1,024 bytes?",
+              "a": "Both usages exist. In computing tradition 1 KB = 1,024 bytes; the SI standard uses 1,000 and calls 1,024 bytes a kibibyte (KiB). NET questions follow the 1,024 convention unless stated."
+            },
+            {
+              "q": "What is the difference between HTTP and HTTPS?",
+              "a": "HTTPS encrypts the connection using TLS (formerly SSL), shown by a padlock in the browser, so data such as passwords cannot be read in transit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Expansion matching (List I abbreviation, List II full form); traps swap 'Protocol' and 'Program'."
+            },
+            {
+              "angle": "Statement set on memory: 'RAM is non-volatile' is false."
+            },
+            {
+              "angle": "Arrange storage units in increasing size: KB, MB, GB, TB, PB."
+            },
+            {
+              "angle": "Match protocol with function: SMTP–sending mail, IMAP–syncing mail."
+            },
+            {
+              "angle": "Assertion–reason: the web is not the internet because it is one service running on it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-evaluation-systems",
+  "title": "Evaluation systems: types, CBCS grading and test qualities",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "2ee841d5-d307-4a1b-9a39-1b90773f007f",
+    "microtopic_name": "Evaluation Systems"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "UGC Guidelines on Adoption of Choice Based Credit System (2015) and UGC Learning Outcomes-based Curriculum Framework",
+    "National Education Policy 2020, Ministry of Education, Government of India",
+    "Michael Scriven, 'The Methodology of Evaluation' (1967); Robert Glaser, 'Instructional Technology and the Measurement of Learning Outcomes' (1963)"
+  ],
+  "one_line": "Evaluation is placement, formative, diagnostic or summative; it is norm- or criterion-referenced; UGC's CBCS uses a ten-point grade scale with SGPA and CGPA.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "scriven",
+      "prompt": "Who coined formative and summative evaluation?",
+      "answer": "Michael Scriven, 1967.",
+      "section_key": "types"
+    },
+    {
+      "key": "glaser",
+      "prompt": "Who introduced criterion-referenced measurement?",
+      "answer": "Robert Glaser, 1963.",
+      "section_key": "types"
+    },
+    {
+      "key": "grade-o",
+      "prompt": "What grade point does 'O' carry under UGC CBCS?",
+      "answer": "10 (Outstanding); A+ is 9, A is 8, B+ is 7, B is 6, C is 5, P is 4, F is 0.",
+      "section_key": "cbcs"
+    },
+    {
+      "key": "cgpa",
+      "prompt": "How is SGPA computed?",
+      "answer": "Sum of (course credits × grade points) divided by total credits for the semester.",
+      "section_key": "cbcs"
+    },
+    {
+      "key": "reliability",
+      "prompt": "What is reliability?",
+      "answer": "Consistency of scores across occasions, forms or items; tested by test-retest, parallel forms, split-half, KR-20 or Cronbach's alpha.",
+      "section_key": "qualities"
+    },
+    {
+      "key": "validity",
+      "prompt": "What is validity?",
+      "answer": "The extent to which a test measures what it claims to measure; types include content, construct, criterion (concurrent and predictive) and face.",
+      "section_key": "qualities"
+    },
+    {
+      "key": "parakh",
+      "prompt": "What is PARAKH?",
+      "answer": "Performance Assessment, Review and Analysis of Knowledge for Holistic Development: the national assessment centre proposed by NEP 2020, set up under NCERT.",
+      "section_key": "reforms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Measurement, assessment, evaluation",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Measurement",
+              "definition": "Assigning numbers to performance: quantitative only."
+            },
+            {
+              "term": "Assessment",
+              "definition": "Collecting evidence of learning, often to improve it."
+            },
+            {
+              "term": "Evaluation",
+              "definition": "Judging worth against objectives: quantitative plus qualitative description plus value judgment."
+            },
+            {
+              "term": "Test",
+              "definition": "An instrument used for measurement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of evaluation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "When",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "**Placement**",
+              "Before instruction",
+              "Place learners by entry level"
+            ],
+            [
+              "**Formative** (Scriven, 1967)",
+              "During instruction",
+              "Improve learning: assessment **for** learning"
+            ],
+            [
+              "**Diagnostic**",
+              "During, when problems persist",
+              "Find causes of learning difficulty; leads to remedial teaching"
+            ],
+            [
+              "**Summative**",
+              "End of course",
+              "Certify and grade: assessment **of** learning"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Norm-referenced",
+            "definition": "Compares a learner with others in a group; ranks, percentiles."
+          },
+          "b": {
+            "term": "Criterion-referenced",
+            "definition": "Compares a learner with a fixed standard of mastery (Glaser, 1963)."
+          },
+          "difference": "Relative position versus fixed standard.",
+          "test": "If everyone can pass by reaching a cut-off, it is criterion-referenced.",
+          "common_error": "Treating every percentage-based test as norm-referenced."
+        }
+      ]
+    },
+    {
+      "key": "cbcs",
+      "title": "UGC CBCS grading",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Letter grade",
+            "Meaning",
+            "Grade point"
+          ],
+          "rows": [
+            [
+              "O",
+              "Outstanding",
+              "10"
+            ],
+            [
+              "A+",
+              "Excellent",
+              "9"
+            ],
+            [
+              "A",
+              "Very good",
+              "8"
+            ],
+            [
+              "B+",
+              "Good",
+              "7"
+            ],
+            [
+              "B",
+              "Above average",
+              "6"
+            ],
+            [
+              "C",
+              "Average",
+              "5"
+            ],
+            [
+              "P",
+              "Pass",
+              "4"
+            ],
+            [
+              "F",
+              "Fail",
+              "0"
+            ],
+            [
+              "Ab",
+              "Absent",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A student earns A (8) in a 4-credit course, B+ (7) in a 3-credit course and O (10) in a 2-credit course. Find the SGPA.",
+          "steps": [
+            "Credit points: 4 × 8 = 32; 3 × 7 = 21; 2 × 10 = 20.",
+            "Total = 73; total credits = 9.",
+            "SGPA = 73 ÷ 9 = 8.11."
+          ],
+          "answer": "SGPA = 8.11 (rounded to two decimals, as UGC guidelines specify)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Credit**: one credit is one hour of lecture or tutorial, or two hours of practical, per week for a semester of about 15 weeks."
+            },
+            {
+              "text": "**CGPA** uses the same weighting across all semesters."
+            },
+            {
+              "text": "**Relative grading** fixes grades by class distribution; **absolute grading** by fixed marks bands."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qualities",
+      "title": "Qualities of a good test and item analysis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Validity",
+              "text": "Measures what it should; the most important quality."
+            },
+            {
+              "label": "Reliability",
+              "text": "Consistent results; a valid test must be reliable, but a reliable test need not be valid."
+            },
+            {
+              "label": "Objectivity",
+              "text": "Scores do not depend on the examiner."
+            },
+            {
+              "label": "Usability",
+              "text": "Practical in time, cost and administration."
+            },
+            {
+              "label": "Discrimination",
+              "text": "Separates high from low achievers."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Difficulty index",
+          "latex": "p = \\frac{R}{N}"
+        },
+        {
+          "type": "formula",
+          "label": "Discrimination index",
+          "latex": "D = \\frac{R_U - R_L}{N/2}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here **R** is the number answering correctly, **N** the number attempting, and R_U, R_L the correct answers in the upper and lower groups (often the top and bottom 27%). Items with p between about **0.3 and 0.7** and D above about **0.3** are usually kept; a negative D means low scorers did better, so the item is faulty."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reliability methods",
+              "text": "Test-retest (stability), parallel forms (equivalence), split-half with the Spearman–Brown correction, Kuder–Richardson KR-20 and Cronbach's alpha (internal consistency)."
+            },
+            {
+              "label": "Types of items",
+              "text": "Objective (MCQ, true–false, matching, completion) score reliably; essay items test organisation and expression but are less objective."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reforms",
+      "title": "Reforms and current systems",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Continuous and comprehensive evaluation** in schools under the RTE Act, 2009, section 29(2)(h)."
+            },
+            {
+              "text": "**NEP 2020**: shift from summative rote tests to regular, competency-based formative assessment; **360-degree holistic progress card**; national assessment centre **PARAKH**."
+            },
+            {
+              "text": "**Computer-based tests** (NTA conducts UGC NET in CBT mode), online proctored exams, open-book exams, **Academic Bank of Credits** for storing credits."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "net-cbt",
+              "claim": "UGC NET mode of examination",
+              "value": "Computer-based test conducted by the National Testing Agency",
+              "as_of": "2024-08-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Testing Agency"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match type with purpose: diagnostic–finding causes of difficulty; distractors put remedial teaching under placement."
+            },
+            {
+              "angle": "Statement set: 'a valid test is always reliable' is true; 'a reliable test is always valid' is false."
+            },
+            {
+              "angle": "Compute SGPA from credits and grade points."
+            },
+            {
+              "angle": "Assertion–reason on formative assessment improving learning during instruction."
+            },
+            {
+              "angle": "Match name with idea: Scriven–formative and summative, Glaser–criterion-referenced."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

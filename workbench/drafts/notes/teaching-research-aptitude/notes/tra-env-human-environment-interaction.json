@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-human-environment-interaction",
+  "title": "Human and environment interaction: approaches and impacts",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "a26602d3-b48c-45c2-88f8-0938d4b6d72b",
+    "microtopic_name": "Human and environment interaction"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "NCERT, Fundamentals of Human Geography, Class XII; Fundamentals of Physical Geography, Class XI",
+    "Erach Bharucha, Textbook of Environmental Studies for Undergraduate Courses (UGC)",
+    "Paul Ehrlich and John Holdren, 'Impact of Population Growth', Science (1971); Garrett Hardin, 'The Tragedy of the Commons', Science (1968)"
+  ],
+  "one_line": "Thinkers moved from environmental determinism (Ratzel, Semple) to possibilism (Vidal de la Blache) and neo-determinism (Griffith Taylor); impact is summarised as I = P × A × T.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "determinism",
+      "prompt": "Who are linked with environmental determinism?",
+      "answer": "Friedrich Ratzel and his student Ellen Churchill Semple; Ellsworth Huntington on climate and civilisation.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "possibilism",
+      "prompt": "Who founded possibilism?",
+      "answer": "Paul Vidal de la Blache; Lucien Febvre named it.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "stopgo",
+      "prompt": "Who proposed neo-determinism ('stop and go')?",
+      "answer": "Griffith Taylor: humans can choose, but within limits nature sets.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "ipat",
+      "prompt": "What does I = P × A × T mean?",
+      "answer": "Environmental impact equals population × affluence (consumption per person) × technology (impact per unit consumed); Ehrlich and Holdren, 1971.",
+      "section_key": "impacts"
+    },
+    {
+      "key": "commons",
+      "prompt": "What is the tragedy of the commons?",
+      "answer": "Individuals using a shared resource in self-interest deplete it; Garrett Hardin, 1968.",
+      "section_key": "impacts"
+    },
+    {
+      "key": "chipko",
+      "prompt": "Where and when did the Chipko movement begin?",
+      "answer": "Mandal and Reni villages, Chamoli district (now Uttarakhand), 1973–74; Gaura Devi led the women at Reni.",
+      "section_key": "india"
+    },
+    {
+      "key": "boundaries",
+      "prompt": "How many planetary boundaries were crossed in the 2023 assessment?",
+      "answer": "Six of nine (Richardson and others, Science Advances, 2023).",
+      "section_key": "impacts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "approaches",
+      "title": "Approaches to human–environment relations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Thinkers",
+            "Idea"
+          ],
+          "rows": [
+            [
+              "**Environmental determinism**",
+              "Friedrich **Ratzel**, Ellen Churchill **Semple**, Ellsworth **Huntington**",
+              "Nature controls human activity and culture"
+            ],
+            [
+              "**Possibilism**",
+              "Paul **Vidal de la Blache**; term by Lucien **Febvre**",
+              "Nature offers possibilities; humans choose"
+            ],
+            [
+              "**Neo-determinism** (stop-and-go)",
+              "Griffith **Taylor**",
+              "Humans choose within limits, like a driver obeying traffic lights"
+            ],
+            [
+              "**Ecological / systems**",
+              "Ecosystem thinkers",
+              "Humans are one part of interdependent systems"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Earlier societies are described as living in close dependence on nature (hunting, gathering, shifting cultivation); industrial societies alter landscapes, climate and biodiversity at planetary scale. NET passages on this theme often ask whether a stated view is deterministic or possibilist."
+        },
+        {
+          "type": "paragraph",
+          "text": "NCERT's image of **naturalisation of humans** (early societies adapting to nature) and **humanisation of nature** (societies reshaping it with technology) captures the shift."
+        }
+      ]
+    },
+    {
+      "key": "impacts",
+      "title": "Measuring human impact",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "IPAT",
+              "text": "**I = P × A × T** (Ehrlich and Holdren, **1971**)."
+            },
+            {
+              "label": "Tragedy of the commons",
+              "text": "Garrett **Hardin**, **1968**; Elinor **Ostrom** (Nobel economics 2009) showed communities can manage commons through local institutions."
+            },
+            {
+              "label": "Carrying capacity",
+              "text": "The maximum population an environment can support indefinitely."
+            },
+            {
+              "label": "Ecological footprint",
+              "text": "Land and water area needed to supply a population's consumption and absorb its waste (Wackernagel and Rees, 1996); **Earth Overshoot Day** marks when annual demand exceeds the year's supply."
+            },
+            {
+              "label": "Planetary boundaries",
+              "text": "Johan **Rockström** and others (2009): nine Earth-system limits; the **2023** update found **six** crossed."
+            },
+            {
+              "label": "Anthropocene",
+              "text": "Term popularised by Paul Crutzen and Eugene Stoermer (2000) for the era of human dominance; the International Union of Geological Sciences declined to formalise it as an epoch in 2024."
+            },
+            {
+              "label": "Gaia and deep ecology",
+              "text": "James **Lovelock**'s Gaia hypothesis treats Earth as a self-regulating system; Arne **Naess** (1973) contrasted 'shallow' and 'deep' ecology."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "planetary-boundaries",
+              "claim": "Planetary boundaries crossed (2023 assessment)",
+              "value": "Six of nine",
+              "as_of": "2023-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Stockholm Resilience Centre (Richardson and others, Science Advances)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "People's movements in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Year",
+            "Place and leaders"
+          ],
+          "rows": [
+            [
+              "**Bishnoi** sacrifice",
+              "1730",
+              "Khejarli, Rajasthan; Amrita Devi and 363 people died protecting khejri trees"
+            ],
+            [
+              "**Chipko**",
+              "1973",
+              "Chamoli, Uttarakhand; Chandi Prasad Bhatt, Gaura Devi, Sunderlal Bahuguna"
+            ],
+            [
+              "**Silent Valley**",
+              "1970s–1984",
+              "Kerala; dam opposed; national park declared 1984"
+            ],
+            [
+              "**Appiko**",
+              "1983",
+              "Uttara Kannada, Karnataka; Pandurang Hegde"
+            ],
+            [
+              "**Narmada Bachao Andolan**",
+              "1985 onwards",
+              "Sardar Sarovar dam; Medha Patkar, Baba Amte"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Population of a region doubles, consumption per person rises by half, and cleaner technology halves impact per unit. What happens to total impact?",
+          "steps": [
+            "I = P × A × T.",
+            "New I = 2 × 1.5 × 0.5 = 1.5 times the old.",
+            "Technology gains are outweighed by population and affluence."
+          ],
+          "answer": "Impact rises by 50%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Possibilism",
+            "definition": "Nature offers a range of options; human choice and culture decide which are used."
+          },
+          "b": {
+            "term": "Neo-determinism",
+            "definition": "Choice exists but only within limits set by nature: 'stop and go'."
+          },
+          "difference": "Free choice among options versus choice within limits.",
+          "test": "Look for the traffic-light image or limits language.",
+          "common_error": "Attributing neo-determinism to Vidal de la Blache."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How do the approaches differ in policy terms?",
+              "a": "Determinism implies adapting to nature's limits; possibilism encourages technological solutions; neo-determinism, closest to sustainable development, asks societies to use technology but respect ecological thresholds."
+            },
+            {
+              "q": "Is human impact only negative?",
+              "a": "No. Terracing, water harvesting (johads, stepwells), sacred groves and community forest management show adaptive, conserving interactions. NET passages often contrast these with extractive patterns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match approach with thinker: determinism–Ratzel and Semple, possibilism–Vidal de la Blache, stop-and-go–Griffith Taylor."
+            },
+            {
+              "angle": "Arrange movements chronologically: Bishnoi 1730, Chipko 1973, Appiko 1983, Narmada 1985."
+            },
+            {
+              "angle": "Statement set on IPAT: 'technology always reduces impact' is false."
+            },
+            {
+              "angle": "Assertion–reason: commons are overused because individual gain exceeds individual cost."
+            },
+            {
+              "angle": "Match concept with author: tragedy of the commons–Hardin, planetary boundaries–Rockström."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

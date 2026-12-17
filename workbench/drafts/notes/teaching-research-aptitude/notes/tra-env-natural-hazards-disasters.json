@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-natural-hazards-disasters",
+  "title": "Natural hazards and disasters: types, vulnerability and mitigation",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "069c8d2c-22c1-4cb4-ac56-bc7fdf9d14a8",
+    "microtopic_name": "Natural hazards and disasters"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "Disaster Management Act, 2005; National Disaster Management Plan (NDMA, 2016, revised 2019)",
+    "UNDRR, Sendai Framework for Disaster Risk Reduction 2015–2030",
+    "Disaster Management (Amendment) Act, 2025"
+  ],
+  "one_line": "A hazard becomes a disaster when it meets vulnerable people; India manages risk under the Disaster Management Act, 2005 (NDMA, NDRF) and the Sendai Framework 2015–2030.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "risk",
+      "prompt": "Give the standard risk relation.",
+      "answer": "Risk = Hazard × Vulnerability ÷ Capacity: risk falls as coping capacity rises.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "ndma",
+      "prompt": "Who chairs the National Disaster Management Authority?",
+      "answer": "The Prime Minister; State authorities are chaired by Chief Ministers and district authorities by the Collector or District Magistrate.",
+      "section_key": "india"
+    },
+    {
+      "key": "ndrf",
+      "prompt": "Under which section of the DM Act is the NDRF constituted?",
+      "answer": "Section 44.",
+      "section_key": "india"
+    },
+    {
+      "key": "sendai",
+      "prompt": "When and where was the Sendai Framework adopted?",
+      "answer": "18 March 2015, Sendai, Japan; it runs 2015–2030 with seven targets and four priorities.",
+      "section_key": "global"
+    },
+    {
+      "key": "hyogo",
+      "prompt": "Which framework did Sendai replace?",
+      "answer": "The Hyogo Framework for Action, 2005–2015.",
+      "section_key": "global"
+    },
+    {
+      "key": "cycle",
+      "prompt": "Name the phases of the disaster management cycle.",
+      "answer": "Mitigation and preparedness before; response during; recovery (rehabilitation and reconstruction) after.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "cdri",
+      "prompt": "What is CDRI?",
+      "answer": "Coalition for Disaster Resilient Infrastructure, launched by India in September 2019; secretariat in New Delhi.",
+      "section_key": "global"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Hazard, vulnerability, disaster",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hazard",
+              "definition": "A potentially damaging natural or human-made event (earthquake, cyclone)."
+            },
+            {
+              "term": "Vulnerability",
+              "definition": "Susceptibility of people and assets to harm: poverty, weak buildings, location."
+            },
+            {
+              "term": "Capacity",
+              "definition": "Resources and skills to cope and recover."
+            },
+            {
+              "term": "Disaster",
+              "definition": "Serious disruption exceeding a community's capacity to cope with its own resources."
+            },
+            {
+              "term": "Risk",
+              "definition": "Hazard × vulnerability ÷ capacity."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Actions"
+          ],
+          "rows": [
+            [
+              "Mitigation",
+              "Building codes, land-use zoning, embankments, mangrove belts"
+            ],
+            [
+              "Preparedness",
+              "Early warning, drills, stockpiles, evacuation plans"
+            ],
+            [
+              "Response",
+              "Search and rescue, relief, medical care"
+            ],
+            [
+              "Recovery",
+              "Rehabilitation, reconstruction, 'build back better'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of hazards and Indian exposure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Geological",
+              "Earthquake, tsunami, landslide, volcanic eruption"
+            ],
+            [
+              "Hydro-meteorological",
+              "Cyclone, flood, drought, cloudburst, heat wave, cold wave, lightning"
+            ],
+            [
+              "Biological",
+              "Epidemics, pest attacks"
+            ],
+            [
+              "Technological / human-made",
+              "Industrial accidents (Bhopal 1984), fires, nuclear accidents"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "seismic-zones",
+              "claim": "Seismic zoning in IS 1893 (Part 1): 2016",
+              "value": "Four zones, II (lowest) to V (highest)",
+              "as_of": "2016-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Bureau of Indian Standards"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Himalayan arc, the North-East, Kutch and the Andaman and Nicobar Islands are the highest-risk seismic areas."
+            },
+            {
+              "text": "Major events: Latur earthquake (1993), Odisha super cyclone (1999), Bhuj earthquake (26 January 2001), Indian Ocean tsunami (26 December 2004), Kedarnath floods (2013), Kerala floods (2018)."
+            },
+            {
+              "text": "Climate change raises the frequency of heat waves, extreme rainfall and intense cyclones, so adaptation now forms part of disaster planning."
+            },
+            {
+              "text": "**Structural mitigation**: engineering works (dams, embankments, cyclone shelters, retrofitting). **Non-structural**: laws, codes, insurance, awareness, early warning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Institutions in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Basis",
+            "Head or role"
+          ],
+          "rows": [
+            [
+              "**NDMA**",
+              "DM Act 2005, section 3",
+              "Prime Minister (chair)"
+            ],
+            [
+              "**National Executive Committee**",
+              "Section 8",
+              "Union Home Secretary"
+            ],
+            [
+              "**SDMA**",
+              "Section 14",
+              "Chief Minister"
+            ],
+            [
+              "**DDMA**",
+              "Section 25",
+              "Collector / District Magistrate"
+            ],
+            [
+              "**NIDM**",
+              "Section 42",
+              "Training and research"
+            ],
+            [
+              "**NDRF**",
+              "Section 44",
+              "Specialist response force"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **National Disaster Management Plan** (2016, revised 2019) aligns with the Sendai Framework. The Ministry of Home Affairs is the nodal ministry for most disasters; drought is handled by the Ministry of Agriculture."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dm-amend",
+              "claim": "Amendment to the Disaster Management Act",
+              "value": "Disaster Management (Amendment) Act, 2025, gives statutory backing to the NCMC and urban disaster management authorities",
+              "as_of": "2025-03-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "Global frameworks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Yokohama Strategy",
+              "text": "1994."
+            },
+            {
+              "label": "Hyogo Framework",
+              "text": "2005–2015."
+            },
+            {
+              "label": "Sendai Framework",
+              "text": "Adopted **18 March 2015**; **7 targets**, **4 priorities**: understanding risk, strengthening governance, investing in resilience, enhancing preparedness and 'build back better'."
+            },
+            {
+              "label": "CDRI",
+              "text": "Launched by India at the UN Climate Action Summit, **September 2019**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A coastal district has frequent cyclones, mud houses and no shelters. A new cyclone-warning system and 50 shelters are built, and houses are retrofitted. How has risk changed?",
+          "steps": [
+            "Hazard (cyclone frequency) is unchanged.",
+            "Vulnerability falls: stronger houses.",
+            "Capacity rises: warning and shelters.",
+            "Risk = H × V ÷ C falls on both counts."
+          ],
+          "answer": "Risk falls although the hazard is unchanged."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hazard",
+            "definition": "The potentially damaging event or phenomenon itself."
+          },
+          "b": {
+            "term": "Disaster",
+            "definition": "The serious disruption that results when a hazard strikes a vulnerable community beyond its coping capacity."
+          },
+          "difference": "Event versus its outcome for people.",
+          "test": "An earthquake in an uninhabited desert is a hazard, not a disaster.",
+          "common_error": "Calling every hazard a disaster."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why did cyclone deaths in Odisha fall so sharply?",
+              "a": "The 1999 super cyclone killed about 10,000 people; later cyclones such as Phailin (2013) and Fani (2019) caused far fewer deaths because of accurate IMD forecasts, mass evacuation, cyclone shelters and community preparedness, a standard example of reducing vulnerability and raising capacity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match authority with chair: NDMA–Prime Minister, SDMA–Chief Minister, DDMA–Collector."
+            },
+            {
+              "angle": "Arrange frameworks chronologically: Yokohama 1994, Hyogo 2005, Sendai 2015."
+            },
+            {
+              "angle": "Classify measures as structural or non-structural; building codes are non-structural."
+            },
+            {
+              "angle": "Statement set: 'risk rises as capacity rises' is false."
+            },
+            {
+              "angle": "Assertion–reason: vulnerability, not hazard alone, decides disaster losses."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

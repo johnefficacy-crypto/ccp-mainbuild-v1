@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-application-of-ict",
+  "title": "Application of ICT in research",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "ee338723-9ed8-4fca-bf6f-74503dbf803e",
+    "microtopic_name": "Application of ICT in research"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "INFLIBNET Centre (Gandhinagar), service pages for Shodhganga, Shodhgangotri, e-ShodhSindhu and ShodhShuddhi",
+    "Department of Higher Education, One Nation One Subscription scheme, Cabinet approval of 25 November 2024",
+    "UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018"
+  ],
+  "one_line": "ICT supports every research step: databases and Shodhganga for literature, online surveys for data, SPSS, R or NVivo for analysis, and Zotero or Mendeley for references.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "shodhganga",
+      "prompt": "What is Shodhganga?",
+      "answer": "INFLIBNET's open repository of Indian Ph.D. theses, set up under UGC regulations requiring deposit of theses.",
+      "section_key": "india"
+    },
+    {
+      "key": "gangotri",
+      "prompt": "What is Shodhgangotri?",
+      "answer": "INFLIBNET's repository of synopses or research proposals of ongoing Ph.D. work.",
+      "section_key": "india"
+    },
+    {
+      "key": "sindhu",
+      "prompt": "What is e-ShodhSindhu?",
+      "answer": "A consortium giving higher-education institutions access to e-journals and databases; it merged UGC-Infonet, NLIST and INDEST-AICTE in 2016.",
+      "section_key": "india"
+    },
+    {
+      "key": "onos",
+      "prompt": "What does One Nation One Subscription do?",
+      "answer": "Gives national access to scholarly journals for government higher-education and research institutions through a central subscription coordinated by INFLIBNET.",
+      "section_key": "india"
+    },
+    {
+      "key": "qual",
+      "prompt": "Name two qualitative analysis packages.",
+      "answer": "NVivo, ATLAS.ti or MAXQDA.",
+      "section_key": "tools"
+    },
+    {
+      "key": "ref",
+      "prompt": "Name two free reference managers.",
+      "answer": "Zotero and Mendeley; EndNote is a paid alternative.",
+      "section_key": "tools"
+    },
+    {
+      "key": "green",
+      "prompt": "What is green open access?",
+      "answer": "The author self-archives a version in a repository; gold open access means the publisher makes it free, often for a fee.",
+      "section_key": "open"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "ICT across the research cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "ICT support"
+          ],
+          "rows": [
+            [
+              "Literature search",
+              "Google Scholar, Scopus, Web of Science, JSTOR, ERIC, PubMed; Shodhganga; library OPACs"
+            ],
+            [
+              "Data collection",
+              "Google Forms, SurveyMonkey, KoboToolbox, online interviews, sensors, web scraping"
+            ],
+            [
+              "Analysis",
+              "Spreadsheets; statistics packages; qualitative coding software; GIS"
+            ],
+            [
+              "Writing and referencing",
+              "Word processors, LaTeX (Overleaf), reference managers"
+            ],
+            [
+              "Integrity checks",
+              "Similarity-detection software"
+            ],
+            [
+              "Dissemination",
+              "Online journals, repositories, preprint servers, ORCID profiles, academic social networks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Software to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Purpose",
+            "Tools"
+          ],
+          "rows": [
+            [
+              "Statistical analysis",
+              "**SPSS**, **R** (open source), SAS, Stata, Python, Excel"
+            ],
+            [
+              "Qualitative analysis",
+              "**NVivo**, **ATLAS.ti**, MAXQDA"
+            ],
+            [
+              "Reference management",
+              "**Zotero**, **Mendeley**, EndNote, JabRef"
+            ],
+            [
+              "Similarity check",
+              "Turnitin, iThenticate, DrillBit, Ouriginal (formerly Urkund)"
+            ],
+            [
+              "Typesetting",
+              "LaTeX for mathematics and science"
+            ],
+            [
+              "Mapping",
+              "QGIS, ArcGIS"
+            ],
+            [
+              "Collaboration and storage",
+              "Overleaf, Google Drive, institutional repositories (DSpace, EPrints), GitHub for code"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Open-source** tools (R, Zotero, QGIS) are free and modifiable; **proprietary** tools (SPSS, NVivo) need licences. **Big data** and machine-learning methods, cloud computing and collaborative writing (Google Docs, Overleaf) have widened what a small team can analyse and how co-authors work across institutions."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Indian research infrastructure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "**INFLIBNET** (Gandhinagar)",
+              "Inter-University Centre of UGC for library networks"
+            ],
+            [
+              "**Shodhganga**",
+              "Repository of full-text Ph.D. theses"
+            ],
+            [
+              "**Shodhgangotri**",
+              "Repository of synopses of ongoing research"
+            ],
+            [
+              "**e-ShodhSindhu**",
+              "E-resource consortium (2016)"
+            ],
+            [
+              "**ShodhShuddhi**",
+              "Plagiarism-detection software access for universities"
+            ],
+            [
+              "**VIDWAN** / **IRINS**",
+              "Expert database; institutional research information system"
+            ],
+            [
+              "**One Nation One Subscription**",
+              "National subscription to scholarly journals"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "onos",
+              "claim": "One Nation One Subscription: approval and outlay",
+              "value": "Cabinet approved 25 Nov 2024; ₹6,000 crore for 2025, 2026 and 2027; about 30 publishers",
+              "as_of": "2024-11-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Higher Education, Ministry of Education"
+            },
+            {
+              "key": "onos-start",
+              "claim": "One Nation One Subscription: start of access",
+              "value": "From 1 January 2025",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Higher Education, Ministry of Education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open",
+      "title": "Open access and identifiers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Gold",
+              "Publisher makes the article free, often with an article processing charge"
+            ],
+            [
+              "Green",
+              "Author self-archives in a repository"
+            ],
+            [
+              "Diamond (platinum)",
+              "Free to read and to publish"
+            ],
+            [
+              "Hybrid",
+              "Subscription journal with some paid open articles"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Creative Commons** licences (CC BY, CC BY-NC and others) set reuse terms."
+            },
+            {
+              "text": "**DOI** gives a persistent link; **ORCID** a persistent researcher identity."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Ph.D. scholar must (a) find earlier Indian theses, (b) run a regression on survey data, (c) code 30 interview transcripts, (d) format 200 references in APA. Pick one tool for each.",
+          "steps": [
+            "(a) Indian theses: **Shodhganga**.",
+            "(b) Regression: **SPSS** or **R**.",
+            "(c) Qualitative coding: **NVivo** or ATLAS.ti.",
+            "(d) References: **Zotero** or Mendeley."
+          ],
+          "answer": "Shodhganga; SPSS or R; NVivo; Zotero."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shodhganga",
+            "definition": "Repository of completed Ph.D. theses submitted by Indian universities."
+          },
+          "b": {
+            "term": "Shodhgangotri",
+            "definition": "Repository of synopses or proposals of ongoing Ph.D. research."
+          },
+          "difference": "Completed thesis versus ongoing synopsis.",
+          "test": "Ganga is the full river (finished work); Gangotri is its source (the start).",
+          "common_error": "Swapping the two in matching questions."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does ICT raise any research risks?",
+              "a": "Yes. Online surveys draw self-selected samples and may exclude people without internet access; cloud storage of interview data raises confidentiality issues; and easy copy-and-paste increases plagiarism risk. Ethics committees now ask how digital data will be stored, anonymised and destroyed."
+            },
+            {
+              "q": "What is a preprint?",
+              "a": "A version of a paper posted publicly before peer review, on servers such as arXiv (physics, mathematics, computing) or bioRxiv. It speeds sharing but has not been vetted, so citations should say it is a preprint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match tool with purpose: NVivo–qualitative, SPSS–statistics, Zotero–references; distractors mix them."
+            },
+            {
+              "angle": "Match INFLIBNET service with function: Shodhganga–theses, Shodhgangotri–synopses, e-ShodhSindhu–e-journals."
+            },
+            {
+              "angle": "Statement set on open access: green is self-archiving; gold is publisher-provided."
+            },
+            {
+              "angle": "Assertion–reason on reference managers reducing citation errors."
+            },
+            {
+              "angle": "Identify which is open-source: R and Zotero, not SPSS."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

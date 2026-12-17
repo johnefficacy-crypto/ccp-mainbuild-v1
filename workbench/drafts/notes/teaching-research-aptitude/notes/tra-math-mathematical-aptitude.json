@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-math-mathematical-aptitude",
+  "title": "Mathematical aptitude: fractions, ratio, percentage, profit, interest, averages and speed",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Mathematical Reasoning and Aptitude",
+    "topic_id": "80642451-2c57-4333-a502-9bc077bdba95",
+    "microtopic_id": "588c80c4-1af9-4807-bdd1-491e89848d80",
+    "microtopic_name": "Mathematical Aptitude"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VI Mathematical Reasoning and Aptitude (National Testing Agency)",
+    "NCERT Mathematics textbooks, Classes VIII to XI (comparing quantities, ratio, sequences and series, mathematical reasoning)",
+    "NCERT Mathematics, Class VIII, chapter 'Comparing Quantities'"
+  ],
+  "one_line": "NET's arithmetic covers fractions, time and distance, ratio and proportion, percentages, profit and loss, simple and compound interest, discounting and averages; each rests on one or two formulas.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "speed",
+      "prompt": "State the speed relation.",
+      "answer": "Speed = distance ÷ time; to convert km/h to m/s multiply by 5/18.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "avgspeed",
+      "prompt": "What is the average speed for equal distances at u and v?",
+      "answer": "2uv ÷ (u + v), the harmonic mean, not (u + v) ÷ 2.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "si",
+      "prompt": "Give the simple interest formula.",
+      "answer": "SI = P × R × T ÷ 100.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "ci",
+      "prompt": "Give the compound amount formula.",
+      "answer": "A = P(1 + R/100)^T; compound interest is A − P.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "profit",
+      "prompt": "On what is profit per cent calculated?",
+      "answer": "On cost price, unless the question says otherwise.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "discount",
+      "prompt": "On what is discount calculated?",
+      "answer": "On marked (list) price.",
+      "section_key": "formulas"
+    },
+    {
+      "key": "successive",
+      "prompt": "What is the net effect of successive changes of a% and b%?",
+      "answer": "a + b + ab/100 per cent (use negative signs for decreases).",
+      "section_key": "formulas"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What is tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The syllabus lists **fractions, time and distance, ratio, proportion and percentage, profit and loss, interest and discounting, averages**. Questions are short, single-step or two-step arithmetic. This concept note gives the formulas and a method; drills live in Interactive Practice."
+        }
+      ]
+    },
+    {
+      "key": "formulas",
+      "title": "Core relations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Topic",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "Fractions and percentage",
+              "x% = x/100; 1/8 = 12.5%; 1/6 = 16.67%; 1/3 = 33.33%"
+            ],
+            [
+              "Percentage change",
+              "(new − old) ÷ old × 100"
+            ],
+            [
+              "Successive change",
+              "a + b + ab/100"
+            ],
+            [
+              "Ratio and proportion",
+              "a : b = c : d means ad = bc; divide a total in ratio a : b as total × a/(a + b)"
+            ],
+            [
+              "Profit and loss",
+              "Profit% = (SP − CP) ÷ CP × 100"
+            ],
+            [
+              "Discount",
+              "Discount% = (MP − SP) ÷ MP × 100"
+            ],
+            [
+              "Simple interest",
+              "SI = PRT/100"
+            ],
+            [
+              "Compound interest",
+              "A = P(1 + R/100)^T; half-yearly: R/2 and 2T"
+            ],
+            [
+              "Average",
+              "Sum ÷ number of items"
+            ],
+            [
+              "Speed",
+              "d = s × t; km/h × 5/18 = m/s"
+            ],
+            [
+              "Relative speed",
+              "Same direction: difference; opposite: sum"
+            ],
+            [
+              "Train crossing",
+              "Time = (train length + object length) ÷ relative speed"
+            ],
+            [
+              "Present value (discounting)",
+              "PV = A ÷ (1 + R/100)^T: today's worth of a future sum"
+            ],
+            [
+              "Average after change",
+              "New average = old average + (new item − old average) ÷ new count"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fractions",
+              "text": "Compare fractions by cross-multiplying or converting to decimals; to add, use the LCM of denominators."
+            },
+            {
+              "label": "Ratio tips",
+              "text": "If A : B = 2 : 3 and B : C = 4 : 5, make B common: A : B : C = 8 : 12 : 15."
+            },
+            {
+              "label": "Average tips",
+              "text": "Adding a constant to every item raises the average by that constant; multiplying every item multiplies the average."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Compound amount",
+          "latex": "A = P\\left(1 + \\frac{R}{100}\\right)^{T}"
+        },
+        {
+          "type": "formula",
+          "label": "Average speed over equal distances",
+          "latex": "\\bar{v} = \\frac{2uv}{u+v}"
+        }
+      ]
+    },
+    {
+      "key": "method",
+      "title": "Method",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "1. Name the base",
+              "text": "Percentages and profit refer to a base: old value, cost price, marked price. Most errors come from the wrong base."
+            },
+            {
+              "label": "2. Use 100 or the LCM",
+              "text": "Assume a convenient base (CP = 100, total distance = LCM of speeds)."
+            },
+            {
+              "label": "3. Convert units first",
+              "text": "Minutes to hours, km/h to m/s, months to years."
+            },
+            {
+              "label": "4. Estimate before computing",
+              "text": "Options are often far apart; an estimate eliminates two or three."
+            },
+            {
+              "label": "5. Check reasonableness",
+              "text": "A 10% rise followed by a 10% fall is a 1% net fall, not zero."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "SI versus CI on ₹10,000 at 10%",
+            "Year 1",
+            "Year 2",
+            "Year 3"
+          ],
+          "rows": [
+            [
+              "Simple interest (cumulative)",
+              "₹1,000",
+              "₹2,000",
+              "₹3,000"
+            ],
+            [
+              "Compound interest (cumulative)",
+              "₹1,000",
+              "₹2,100",
+              "₹3,310"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A shopkeeper marks a book 25% above cost and allows a 10% discount. Find his profit per cent.",
+          "steps": [
+            "Let CP = ₹100.",
+            "Marked price = ₹125.",
+            "Discount 10% of MP = ₹12.50; SP = ₹112.50.",
+            "Profit = ₹12.50 on CP ₹100."
+          ],
+          "answer": "Profit 12.5%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Profit per cent",
+            "definition": "Profit expressed as a percentage of the cost price."
+          },
+          "b": {
+            "term": "Discount per cent",
+            "definition": "Reduction expressed as a percentage of the marked price."
+          },
+          "difference": "Base is cost price versus marked price.",
+          "test": "Ask what the percentage is 'of': cost or list price.",
+          "common_error": "Computing discount on cost price or profit on selling price."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is average speed not the simple mean of speeds?",
+              "a": "Because more time is spent at the lower speed. For equal distances the average is the harmonic mean 2uv/(u + v): 40 and 60 km/h give 48 km/h, not 50."
+            },
+            {
+              "q": "How is CI for two years computed quickly?",
+              "a": "CI = SI for two years + interest on the first year's interest: at 10% on ₹10,000, 2,000 + 100 = ₹2,100."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Successive percentage changes: trap answer adds the rates."
+            },
+            {
+              "angle": "Average speed over equal distances: trap answer takes the arithmetic mean."
+            },
+            {
+              "angle": "Profit with mark-up and discount: trap computes discount on cost."
+            },
+            {
+              "angle": "SI versus CI difference over two years: P(R/100)²."
+            },
+            {
+              "angle": "Ratio division: share of the total in a : b : c, trap swaps the order of terms."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

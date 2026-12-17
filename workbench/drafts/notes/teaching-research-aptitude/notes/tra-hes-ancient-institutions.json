@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-ancient-institutions",
+  "title": "Institutions of higher learning in ancient India",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "119cff2f-36ba-48fd-abed-012206911567",
+    "microtopic_name": "Institutions of higher learning and education in ancient India"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "A.S. Altekar, Education in Ancient India; R.K. Mookerji, Ancient Indian Education",
+    "Xuanzang, Records of the Western Regions (Si-yu-ki); Yijing's record of Buddhist practices",
+    "UNESCO World Heritage List: Excavated Remains of Nalanda Mahavihara (2016)"
+  ],
+  "one_line": "Takshashila taught without a central campus; Nalanda (5th century CE, Gupta founding) and Vikramashila (Pala, c. 800 CE) were residential Buddhist mahaviharas visited by Xuanzang and Yijing.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "taxila",
+      "prompt": "Where was Takshashila, and what was distinctive about it?",
+      "answer": "In Gandhara (near present Rawalpindi, Pakistan); independent teachers taught pupils, with no central university administration.",
+      "section_key": "centres"
+    },
+    {
+      "key": "nalanda-found",
+      "prompt": "Who founded Nalanda?",
+      "answer": "Kumaragupta I of the Gupta dynasty, in the 5th century CE.",
+      "section_key": "centres"
+    },
+    {
+      "key": "xuanzang",
+      "prompt": "Which Chinese pilgrim studied at Nalanda under Shilabhadra?",
+      "answer": "Xuanzang (Hiuen Tsang), in the 7th century CE.",
+      "section_key": "centres"
+    },
+    {
+      "key": "vikram",
+      "prompt": "Who founded Vikramashila?",
+      "answer": "Dharmapala of the Pala dynasty, around 800 CE, in present Bhagalpur district, Bihar.",
+      "section_key": "centres"
+    },
+    {
+      "key": "destroy",
+      "prompt": "Who is held responsible for the destruction of Nalanda and Vikramashila?",
+      "answer": "Bakhtiyar Khalji's forces, around 1193 and 1203.",
+      "section_key": "centres"
+    },
+    {
+      "key": "valabhi",
+      "prompt": "Which centre was known for Hinayana learning in western India?",
+      "answer": "Valabhi in Saurashtra (Gujarat), under the Maitraka rulers.",
+      "section_key": "centres"
+    },
+    {
+      "key": "samavartana",
+      "prompt": "What was samavartana?",
+      "answer": "The ceremony marking the end of a student's studies and return home: an ancient convocation.",
+      "section_key": "system"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it is in the syllabus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NET asks about the **location, founders, famous teachers and students, subjects and decline** of ancient centres, and about the features of the **gurukula** system. NEP 2020 cites Takshashila, Nalanda, Vikramashila and Vallabhi as models of multidisciplinary learning, and the revived Nalanda University (Act of **2010**; new campus inaugurated **2024**) draws on this heritage."
+        }
+      ]
+    },
+    {
+      "key": "centres",
+      "title": "Major centres",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Centre",
+            "Region and patron",
+            "Features"
+          ],
+          "rows": [
+            [
+              "**Takshashila**",
+              "Gandhara; from about 6th–5th century BCE",
+              "No central campus; famed for medicine, law, military science; associated with Panini, Chanakya (Kautilya), Jivaka, Charaka"
+            ],
+            [
+              "**Nalanda**",
+              "Bihar; **Kumaragupta I**, 5th century CE; later Harsha and the Palas",
+              "Residential mahavihara; entrance examined by dvarapanditas; library Dharmaganja with Ratnasagara, Ratnodadhi, Ratnaranjaka; Xuanzang and Yijing studied here"
+            ],
+            [
+              "**Vikramashila**",
+              "Bihar (Bhagalpur); **Dharmapala** (Pala), c. 800 CE",
+              "Tantric Buddhism; Atisha Dipankara taught here before going to Tibet"
+            ],
+            [
+              "**Odantapuri**",
+              "Bihar; Gopala (Pala founder), 8th century",
+              "Model for Tibetan monasteries"
+            ],
+            [
+              "**Somapura**",
+              "Paharpur, Bangladesh; Dharmapala",
+              "UNESCO World Heritage Site (1985)"
+            ],
+            [
+              "**Jagaddala**",
+              "Bengal; Ramapala",
+              "Late Pala centre"
+            ],
+            [
+              "**Valabhi**",
+              "Saurashtra; Maitrakas",
+              "Hinayana learning; praised by Yijing"
+            ],
+            [
+              "**Kanchi**",
+              "Tamil Nadu; Pallavas",
+              "Ghatika (Brahmanical college)"
+            ],
+            [
+              "**Nadia (Navadvipa)**",
+              "Bengal; later medieval",
+              "Navya-Nyaya logic"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nalanda-unesco",
+              "claim": "Nalanda's World Heritage listing",
+              "value": "Excavated Remains of Nalanda Mahavihara inscribed in 2016",
+              "as_of": "2016-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "UNESCO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "system",
+      "title": "Features of the ancient system",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gurukula",
+              "definition": "Pupil lived with the teacher's family; education free, teacher supported by gifts (gurudakshina) and grants."
+            },
+            {
+              "term": "Upanayana",
+              "definition": "Initiation ceremony marking the start of formal study."
+            },
+            {
+              "term": "Samavartana",
+              "definition": "Completion ceremony: return home after study."
+            },
+            {
+              "term": "Acharya and upadhyaya",
+              "definition": "The acharya taught the Veda in full without fee; the upadhyaya taught a part for a living."
+            },
+            {
+              "term": "Vihara and mahavihara",
+              "definition": "Buddhist monastery and large monastic university."
+            },
+            {
+              "term": "Ghatika, agrahara, matha",
+              "definition": "Brahmanical college, land-grant village of scholars, monastic seat."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Methods: oral transmission, memorisation, **shravana, manana, nididhyasana** (listening, reflection, meditation), debate (shastrartha) and discussion."
+            },
+            {
+              "text": "Subjects: Vedas, grammar, logic, medicine, astronomy, mathematics, politics (arthashastra), arts."
+            },
+            {
+              "text": "Women scholars such as **Gargi** and **Maitreyi** appear in the Upanishads; Buddhist and Jaina orders admitted nuns, though formal access for women narrowed over time."
+            },
+            {
+              "text": "**Decline**: loss of royal patronage, the decline of Buddhism in India and invasions at the end of the 12th century."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match centre with founder: Nalanda, Vikramashila, Odantapuri, Somapura.",
+          "steps": [
+            "Nalanda: Kumaragupta I (Gupta).",
+            "Vikramashila: Dharmapala (Pala).",
+            "Odantapuri: Gopala (Pala).",
+            "Somapura: Dharmapala (Pala)."
+          ],
+          "answer": "Kumaragupta I; Dharmapala; Gopala; Dharmapala."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Takshashila",
+            "definition": "Earlier centre in Gandhara; individual teachers and pupils, no central administration or degree."
+          },
+          "b": {
+            "term": "Nalanda",
+            "definition": "Later residential mahavihara in Bihar with organised admission, library and administration."
+          },
+          "difference": "Loose group of teachers versus organised university.",
+          "test": "Look for 'entrance test' and 'library': Nalanda.",
+          "common_error": "Calling Takshashila a Buddhist mahavihara."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What did Nalanda teach besides Buddhism?",
+              "a": "Xuanzang records the study of the Vedas, logic (hetuvidya), grammar (shabdavidya), medicine, Samkhya and other schools alongside Mahayana texts; debate was central, and admission was competitive."
+            },
+            {
+              "q": "Was ancient education open to all?",
+              "a": "No. Access depended largely on caste and gender, and Buddhist centres admitted monks and lay scholars on merit tested at the gate. NET questions describe the system's strengths, but passages may ask you to recognise these limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match centre with dynasty: Nalanda–Gupta, Vikramashila–Pala, Valabhi–Maitraka, Kanchi–Pallava."
+            },
+            {
+              "angle": "Arrange chronologically by founding: Takshashila, Nalanda, Vikramashila."
+            },
+            {
+              "angle": "Statement set: 'Xuanzang studied at Vikramashila' is false; he studied at Nalanda."
+            },
+            {
+              "angle": "Match term with meaning: upanayana–initiation, samavartana–completion."
+            },
+            {
+              "angle": "Assertion–reason: Nalanda was a residential university because students and teachers lived in monasteries on site."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-venn-diagram",
+  "title": "Venn diagrams: propositions, syllogisms and set problems",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "dc734254-105f-4422-aade-736db36d3f9e",
+    "microtopic_name": "Venn diagram"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "John Venn, 'On the Diagrammatic and Mechanical Representation of Propositions and Reasonings' (1880); Symbolic Logic (1881)",
+    "Irving M. Copi, Carl Cohen and Kenneth McMahon, Introduction to Logic",
+    "Patrick J. Hurley, A Concise Introduction to Logic"
+  ],
+  "one_line": "John Venn's diagrams (1880) show classes as overlapping circles; shading marks an empty region and a cross a non-empty one, testing syllogisms and solving overlapping-set counts.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "venn",
+      "prompt": "Who introduced Venn diagrams, and when?",
+      "answer": "John Venn, in an 1880 paper; developed in Symbolic Logic (1881).",
+      "section_key": "context"
+    },
+    {
+      "key": "shade",
+      "prompt": "What does shading mean in a Venn diagram?",
+      "answer": "The region is empty: nothing exists there.",
+      "section_key": "propositions"
+    },
+    {
+      "key": "cross",
+      "prompt": "What does an X mean?",
+      "answer": "At least one member exists in that region.",
+      "section_key": "propositions"
+    },
+    {
+      "key": "aprop",
+      "prompt": "How is 'All S are P' drawn?",
+      "answer": "Shade the part of S outside P.",
+      "section_key": "propositions"
+    },
+    {
+      "key": "two",
+      "prompt": "Give the two-set formula.",
+      "answer": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+      "section_key": "sets"
+    },
+    {
+      "key": "euler",
+      "prompt": "How does an Euler diagram differ from a Venn diagram?",
+      "answer": "Euler shows only regions that exist; Venn draws all possible overlaps and marks emptiness by shading.",
+      "section_key": "context"
+    },
+    {
+      "key": "boolean",
+      "prompt": "Do universal propositions imply existence on the modern (Boolean) view?",
+      "answer": "No: 'All S are P' asserts only that S outside P is empty.",
+      "section_key": "propositions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What a Venn diagram is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "John **Venn** (1834–1923) introduced the diagrams in **1880** and used them in *Symbolic Logic* (**1881**). Each class is a circle; **all possible overlaps are drawn**, and information is added by marking regions. Two circles give **4** regions (including outside), three give **8**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Diagram",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "**Venn**",
+              "All combinations drawn; emptiness shown by shading"
+            ],
+            [
+              "**Euler** (Leonhard Euler, 18th century)",
+              "Circles drawn only as the relation requires: inside, overlapping or separate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "propositions",
+      "title": "Drawing categorical propositions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Proposition",
+            "Mark"
+          ],
+          "rows": [
+            [
+              "**A**: All S are P",
+              "Shade S outside P"
+            ],
+            [
+              "**E**: No S is P",
+              "Shade the overlap of S and P"
+            ],
+            [
+              "**I**: Some S are P",
+              "X in the overlap"
+            ],
+            [
+              "**O**: Some S are not P",
+              "X in S outside P"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "On the **Boolean** (modern) interpretation universal propositions carry **no existential import**: 'All unicorns are white' does not say unicorns exist. So A does not imply I unless existence is assumed. This is why the modern square keeps only the contradictories."
+        }
+      ]
+    },
+    {
+      "key": "syllogism",
+      "title": "Testing a syllogism",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Step 1",
+              "text": "Draw three overlapping circles for minor term S, major term P and middle term M."
+            },
+            {
+              "label": "Step 2",
+              "text": "Diagram **universal** premises first (shading), then **particular** ones (X)."
+            },
+            {
+              "label": "Step 3",
+              "text": "If an X could go in two regions, place it **on the line** between them."
+            },
+            {
+              "label": "Step 4",
+              "text": "Read the conclusion: valid only if the diagram already shows it, with no further marking."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Test: All teachers are readers. Some readers are writers. Therefore some teachers are writers.",
+          "steps": [
+            "Shade teachers outside readers.",
+            "'Some readers are writers': the X could sit in reader–writer with or without teacher, so place it on the teacher line.",
+            "The diagram does not force an X into teacher–writer.",
+            "Middle term 'readers' is undistributed in both premises."
+          ],
+          "answer": "Invalid: undistributed middle."
+        }
+      ]
+    },
+    {
+      "key": "sets",
+      "title": "Overlapping-set counts",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Two sets",
+          "latex": "n(A \\cup B) = n(A) + n(B) - n(A \\cap B)"
+        },
+        {
+          "type": "formula",
+          "label": "Three sets",
+          "latex": "n(A \\cup B \\cup C) = n(A)+n(B)+n(C) - n(A\\cap B) - n(B\\cap C) - n(A\\cap C) + n(A\\cap B\\cap C)"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Of 100 students, 60 study English, 50 Hindi and 20 both. How many study neither?",
+          "steps": [
+            "Either = 60 + 50 − 20 = 90.",
+            "Neither = 100 − 90 = 10."
+          ],
+          "answer": "10 students study neither."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Of 120 teachers, 70 use slides, 50 use videos, 40 use quizzes; 25 use slides and videos, 20 slides and quizzes, 15 videos and quizzes, and 10 use all three. How many use none?",
+          "steps": [
+            "Union = 70 + 50 + 40 − 25 − 20 − 15 + 10.",
+            "= 160 − 60 + 10 = 110.",
+            "None = 120 − 110."
+          ],
+          "answer": "10 teachers use none of the three."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Classification Venn questions** ask which diagram fits a set of terms: 'Teachers, Men, Doctors' (three overlapping circles); 'India, Delhi, Asia' (concentric); 'Dogs, Cats, Animals' (two separate circles inside one)."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shading",
+            "definition": "Marks a region as empty; used for universal propositions A and E."
+          },
+          "b": {
+            "term": "Cross (X)",
+            "definition": "Marks a region as having at least one member; used for I and O."
+          },
+          "difference": "Nothing there versus something there.",
+          "test": "Universal statements shade; particular statements cross.",
+          "common_error": "Placing an X for 'All S are P'."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What does 'only one' mean in a three-set problem?",
+              "a": "Members of exactly one set. Compute each set's 'only' region by subtracting its overlaps (adding back the triple overlap once), then add the three 'only' regions."
+            },
+            {
+              "q": "Why draw universal premises first?",
+              "a": "Shading can remove regions, which fixes where an X must go. If the X is placed first it may land in a region later shaded, or on a line unnecessarily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pick the diagram that represents three given terms; concentric for nested classes."
+            },
+            {
+              "angle": "Compute 'neither' or 'only one' from a three-set count."
+            },
+            {
+              "angle": "Test a syllogism by diagram; X on the line signals invalidity."
+            },
+            {
+              "angle": "Statement set: 'shading means at least one member' is false."
+            },
+            {
+              "angle": "Assertion–reason on existential import of universal propositions under Boolean interpretation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

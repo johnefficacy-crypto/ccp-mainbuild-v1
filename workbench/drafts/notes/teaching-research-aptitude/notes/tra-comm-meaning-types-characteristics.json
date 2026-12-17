@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-comm-meaning-types-characteristics",
+  "title": "Communication: meaning, models, types and characteristics",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "0c50429d-2378-434e-b76d-dd7d788f7198",
+    "microtopic_id": "5a71f135-19da-402b-acc8-c375a6b8ad5e",
+    "microtopic_name": "Communication: Meaning, types and characteristics"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IV Communication (National Testing Agency)",
+    "C.E. Shannon and W. Weaver, The Mathematical Theory of Communication (1949); H.D. Lasswell, 'The Structure and Function of Communication in Society' (1948)",
+    "Denis McQuail, McQuail's Mass Communication Theory",
+    "David K. Berlo, The Process of Communication (1960)"
+  ],
+  "one_line": "Communication creates shared meaning; Lasswell (1948) and Shannon–Weaver (1949) gave linear models, Osgood–Schramm (1954) a circular one; types run from intrapersonal to mass.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "lasswell",
+      "prompt": "State Lasswell's formula.",
+      "answer": "Who says what, in which channel, to whom, with what effect (1948).",
+      "section_key": "models"
+    },
+    {
+      "key": "shannon",
+      "prompt": "Which model introduced 'noise'?",
+      "answer": "Shannon and Weaver (1949): source, transmitter, channel, receiver, destination, with noise interfering.",
+      "section_key": "models"
+    },
+    {
+      "key": "berlo",
+      "prompt": "What does Berlo's SMCR stand for?",
+      "answer": "Source, Message, Channel, Receiver (1960).",
+      "section_key": "models"
+    },
+    {
+      "key": "circular",
+      "prompt": "Which model is circular and treats both parties as encoder and decoder?",
+      "answer": "The Osgood–Schramm model (1954).",
+      "section_key": "models"
+    },
+    {
+      "key": "aristotle",
+      "prompt": "What are Aristotle's elements of communication?",
+      "answer": "Speaker, speech, occasion, audience and effect; ethos, pathos and logos as modes of persuasion.",
+      "section_key": "models"
+    },
+    {
+      "key": "intra",
+      "prompt": "What is intrapersonal communication?",
+      "answer": "Communication within oneself: thinking, self-talk, reflection.",
+      "section_key": "types"
+    },
+    {
+      "key": "grapevine",
+      "prompt": "Which grapevine chain is most common, according to Keith Davis?",
+      "answer": "The cluster chain: a few people pass information to selected others.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning and characteristics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The word comes from Latin **communis** (common) and **communicare** (to share). Communication is the **process of creating shared meaning** by sending and interpreting messages. It is complete only when the receiver understands and responds: **feedback** closes the loop."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Characteristic",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Two-way",
+              "Needs a sender and a receiver; feedback completes it"
+            ],
+            [
+              "Continuous and dynamic",
+              "An ongoing process, not a single act"
+            ],
+            [
+              "Irreversible",
+              "A message once received cannot be withdrawn"
+            ],
+            [
+              "Contextual",
+              "Physical, social, cultural and time settings shape meaning"
+            ],
+            [
+              "Purposive",
+              "Informs, persuades, instructs, entertains or expresses"
+            ],
+            [
+              "Verbal and non-verbal",
+              "Words plus body, voice, space and time"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Elements",
+              "text": "Sender (encoder), message, channel (medium), receiver (decoder), feedback, noise, context."
+            },
+            {
+              "label": "Functions",
+              "text": "Information, motivation, control, emotional expression and social interaction (a common organisational-behaviour list)."
+            },
+            {
+              "label": "Encoding",
+              "text": "Turning ideas into symbols; **decoding** is interpreting them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Models of communication",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Year",
+            "Type",
+            "Key point"
+          ],
+          "rows": [
+            [
+              "**Aristotle**",
+              "c. 4th century BCE",
+              "Linear",
+              "Speaker-centred persuasion: ethos, pathos, logos"
+            ],
+            [
+              "**Lasswell**",
+              "1948",
+              "Linear",
+              "Who says what in which channel to whom with what effect"
+            ],
+            [
+              "**Shannon–Weaver**",
+              "1949",
+              "Linear",
+              "Information theory; added **noise**; called the 'mother of all models'"
+            ],
+            [
+              "**Osgood–Schramm**",
+              "1954",
+              "Circular",
+              "Both parties encode, decode and interpret"
+            ],
+            [
+              "**Schramm**",
+              "1954",
+              "Interactive",
+              "Shared **field of experience** needed for understanding"
+            ],
+            [
+              "**Westley–MacLean**",
+              "1957",
+              "Mass",
+              "Adds gatekeeper role and environment"
+            ],
+            [
+              "**Berlo (SMCR)**",
+              "1960",
+              "Linear",
+              "Source, message, channel, receiver; each has sub-factors"
+            ],
+            [
+              "**Dance's helical**",
+              "1967",
+              "Helical",
+              "Communication grows and evolves over time"
+            ],
+            [
+              "**Barnlund**",
+              "1970",
+              "Transactional",
+              "Simultaneous sending and receiving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of communication",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Number of people",
+              "**Intrapersonal** (self), **interpersonal** (two), **group** (small), **public** (one to many, face to face), **mass** (through media)"
+            ],
+            [
+              "Mode",
+              "**Verbal** (oral, written) and **non-verbal**"
+            ],
+            [
+              "Formality",
+              "**Formal** (official channels) and **informal** (grapevine)"
+            ],
+            [
+              "Direction (formal)",
+              "**Downward** (superior to subordinate), **upward** (feedback, reports), **horizontal** or lateral (peers), **diagonal** (across levels and departments)"
+            ],
+            [
+              "Purpose",
+              "Informative, persuasive, instructional, entertaining"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Grapevine",
+              "text": "Keith **Davis** named four chains: single strand, gossip, probability and **cluster** (most common). It is fast and often largely accurate, but incomplete."
+            },
+            {
+              "label": "Classroom communication",
+              "text": "Mainly interpersonal and group; the teacher is source, the lesson is the message, and student response is feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the elements in this classroom event: a teacher explains osmosis on a slide; a student at the back cannot hear because of traffic; another asks a question.",
+          "steps": [
+            "Sender: the teacher; message: osmosis explanation.",
+            "Channel: speech plus projected slide.",
+            "Receiver: students.",
+            "Noise: traffic sound (physical noise).",
+            "Feedback: the student's question."
+          ],
+          "answer": "Sender teacher, channel speech and slide, noise traffic, feedback the question."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Linear model",
+            "definition": "One-way flow from sender to receiver (Lasswell, Shannon–Weaver); feedback absent or secondary."
+          },
+          "b": {
+            "term": "Transactional model",
+            "definition": "Both parties send and receive simultaneously in a shared context (Barnlund)."
+          },
+          "difference": "One-way transmission versus simultaneous co-creation.",
+          "test": "Look for feedback and simultaneity in the description.",
+          "common_error": "Calling Shannon–Weaver interactive because it mentions a receiver."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is all communication intentional?",
+              "a": "No. Paul Watzlawick's axiom 'one cannot not communicate' holds that even silence or a yawn sends a message. Unintended non-verbal signals are a frequent source of misunderstanding in class."
+            },
+            {
+              "q": "Why is Shannon–Weaver taught in a teaching aptitude paper?",
+              "a": "Because 'noise' explains why a well-prepared lecture can fail: anything from a humming fan to jargon to a student's anxiety distorts the message between transmitter and destination."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match model with proponent and year: SMCR–Berlo 1960, noise–Shannon–Weaver 1949, circular–Osgood–Schramm."
+            },
+            {
+              "angle": "Arrange Lasswell's elements in order: who, says what, in which channel, to whom, with what effect."
+            },
+            {
+              "angle": "Statement set: 'communication is reversible' is false."
+            },
+            {
+              "angle": "Classify a flow: a report from staff to principal is upward; a circular from principal to staff is downward."
+            },
+            {
+              "angle": "Assertion–reason: feedback makes communication two-way because it lets the sender check understanding."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
