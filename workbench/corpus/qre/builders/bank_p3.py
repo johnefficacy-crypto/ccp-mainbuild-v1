@@ -140,7 +140,7 @@ def add_all(k):
         [("Marginal Standing Facility at zero rate", "MSF is an overnight facility at a penal rate"),
          ("Unsecured overdrafts to all banks", "RBI's intraday liquidity is collateralised"),
          ("Daily waiver of the CRR requirement", "CRR is not waived to fund RTGS payments")],
-        "RBI extends Intraday Liquidity (ILF) to RTGS participants against eligible securities. The facility must be reversed by the end of the day.",
+        "RBI extends Intra-day Liquidity (IDL) to eligible RTGS participants against collateral. The facility must be reversed on the same day.",
         basis="concept")
     k.o("Consider the following statements about IMPS:\n1. The beneficiary is credited instantly, but interbank settlement is on a deferred net basis.\n"
         "2. IMPS is operated by RBI.\n3. IMPS is available round the clock.\n"
@@ -178,11 +178,11 @@ def add_all(k):
         ["Ministry of Finance", "NPCI", "SEBI"],
         "The PSS Act designates RBI as the authority for regulating and supervising payment systems. NPCI is itself a payment system operator authorised by RBI.",
         basis=f"{PSS}, s. 3")
-    k.f("The Board for Regulation and Supervision of Payment and Settlement Systems (BPSS) is a committee of:",
-        "RBI's Central Board",
-        ["The Union Cabinet", "NPCI's Board", "Indian Banks' Association"],
-        "BPSS is a committee of RBI's Central Board constituted under the PSS Act. It exercises RBI's powers over payment systems.",
-        basis=PSS)
+    k.f("Under the PSS Act, RBI exercises its powers over payment systems through a board known as the:",
+        "Payments Regulatory Board",
+        ["Board for Financial Supervision", "Monetary Policy Committee", "Financial Stability and Development Council"],
+        "Section 3 of the PSS Act requires RBI to act through the Payments Regulatory Board, which replaced the earlier BPSS. The Governor of RBI chairs it ex officio.",
+        basis=f"{PSS}, s. 3")
     k.f("Under the PSS Act, a 'payment system' enables payment between a payer and a beneficiary through:",
         "clearing, payment or settlement",
         ["lending, deposit or investment", "insurance, pension or annuity", "broking, trading or custody"],
@@ -321,7 +321,7 @@ def add_all(k):
         [("merchant terminal settlement", "MTS here does not refer to merchant terminals"),
          ("mobile top-up services", "MTS here does not refer to telecom recharges"),
          ("monthly salary transfers", "salary payments are not the PPI-MTS purpose")],
-        "PPI-MTS are PPIs issued by mass transit system operators, such as metro cards, mainly to pay transit fares. The letters MTS stand for mass transit system.",
+        "PPI-MTS carry an automated fare collection application and can be used only for public transport such as metro, bus, rail and waterways, and for tolls and parking. The letters MTS stand for mass transit system.",
         basis=PPI_MD)
     k.o("RBI's PPI rules allow wider uses, such as fund transfers, only on PPIs backed by full KYC. The main reason is to:",
         "curb misuse for money laundering",
@@ -383,14 +383,14 @@ def add_all(k):
         "UPI AutoPay lets users create e-mandates for recurring debits. Each mandate is authorised once with the UPI PIN.",
         basis="concept", lv="L2")
     k.o("Consider the following statements about UPI 2.0, launched in 2018:\n"
-        "1. It allowed overdraft accounts to be linked to UPI.\n2. It introduced one-time mandates.\n"
-        "3. It removed the need for a UPI PIN.\nWhich of the statements given above is/are correct?",
+        "1. It allowed overdraft accounts to be linked to UPI.\n2. It introduced UPI mandates with blocking of funds.\n"
+        "3. It reduced the per-transaction cap of UPI.\nWhich of the statements given above is/are correct?",
         "1 and 2 only",
         [("1 only", "statement 2 is also correct"),
-         ("2 and 3 only", "the UPI PIN was not removed"),
+         ("2 and 3 only", "the per-transaction cap was raised, not reduced"),
          ("1, 2 and 3", "statement 3 is false")],
-        "UPI 2.0 added overdraft linking, one-time mandates, invoice in the inbox and signed intent and QR. Authorisation by UPI PIN remained essential.",
-        basis="concept")
+        "UPI 2.0 added overdraft accounts, mandates with blocking of funds, invoice in the inbox and signed intent and QR. It raised the per-transaction cap rather than reducing it.",
+        basis="RBI Governor's address at the launch of UPI 2.0, 2018")
     k.o("When credit cards were first allowed to be linked to UPI, which cards were covered?",
         "RuPay credit cards",
         [("Visa credit cards", "Visa cards were not covered at the outset"),
@@ -523,14 +523,14 @@ def add_all(k):
         ["a sponsor public sector bank", "RBI's currency chest", "NPCI directly"],
         "White Label ATMs are set up and run by non-bank entities authorised by RBI under the PSS Act. They carry the operator's own brand.",
         basis=PSS, lv="L2")
-    k.o("Consider the following statements:\n1. In a Brown Label ATM, the hardware is owned by a service provider while cash management and connectivity come from a sponsor bank.\n"
+    k.o("Consider the following statements:\n1. Brown Label ATMs are deployed and operated for banks by managed service providers.\n"
         "2. White Label ATM operators are authorised by RBI under the PSS Act.\n"
-        "3. White Label ATMs carry the logo of a sponsor bank.\nWhich of the statements given above is/are correct?",
+        "3. White Label ATMs are set up and owned by banks.\nWhich of the statements given above is/are correct?",
         "1 and 2 only",
         [("1 only", "statement 2 is also correct"),
-         ("2 and 3 only", "white label ATMs carry the operator's brand"),
+         ("2 and 3 only", "white label ATMs are owned by non-banks"),
          ("1, 2 and 3", "statement 3 is false")],
-        "Brown Label ATMs are outsourced machines that carry the sponsor bank's brand, with the bank handling cash and network. White Label ATMs are run and branded by authorised non-banks.",
+        "Brown Label ATMs are run for banks by managed service providers, while the bank bears the cost of the cash. White Label ATMs are set up, owned and operated by non-banks authorised by RBI under the PSS Act.",
         basis=PSS)
     k.o("The main operational change brought by Core Banking Solutions is that:",
         "accounts are bank-wide, not branch-bound",

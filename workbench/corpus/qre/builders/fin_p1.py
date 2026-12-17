@@ -37,10 +37,10 @@ def add_all(k):
         "National Small Industries Corporation", "National Bank for Agriculture and Rural Development"],
         "PMEGP is a credit-linked subsidy programme of the Ministry of MSME. KVIC is its nodal agency at the national level, with state KVIBs and District Industries Centres implementing it locally.",
         basis="concept", lv="L2")
-    k.f("PM Vishwakarma, launched in 2023, is aimed at:",
+    k.f("PM Vishwakarma, announced in the Union Budget for 2023-24, is aimed at:",
         "Traditional artisans and craftspeople", ["Street vendors in urban areas", "Startups in deep technology fields",
         "Exporters of engineering goods"],
-        "PM Vishwakarma supports artisans and craftspeople who work with their hands and tools in traditional trades. It offers them recognition, skill upgradation and collateral-free credit.",
+        "The Budget for 2023-24 announced the scheme for traditional artisans and craftspeople who work with their hands using tools. Its components include financial support, skill training, brand promotion and market linkage.",
         basis="concept", lv="L2")
     k.o("Consider the following statements about Stand-Up India:\n"
         "1. It supports greenfield enterprises.\n"
@@ -72,12 +72,12 @@ def add_all(k):
         ("A self-employed auto-repair mechanic", "a non-farm income-generating activity")],
         "PMMY serves non-corporate, non-farm small and micro enterprises in manufacturing, trading and services. Large corporate borrowers are outside it.",
         basis="concept", lv="L2")
-    k.o("Under the MSMED Act framework as revised in 2020, enterprises are classified as micro, small or medium on the basis of:",
-        "Investment and turnover combined", [("Investment in plant and machinery only", "the pre-2020 test rested on investment alone"),
+    k.o("Under the classification notified under the MSMED Act, enterprises are graded micro, small or medium on the basis of:",
+        "Investment and turnover combined", [("Investment in plant and machinery only", "the earlier test rested on investment alone"),
         ("Number of employees only", "employment is not the statutory test"),
         ("Annual turnover only", "turnover is one of two criteria")],
-        "The 2020 revision replaced the investment-only test with a composite criterion of investment and turnover, and removed the separate thresholds for manufacturing and services. The numerical limits are revised from time to time.",
-        basis="Micro, Small and Medium Enterprises Development Act, 2006")
+        "An enterprise is classified on a composite test of investment in plant and machinery or equipment and annual turnover. The numerical limits are set by notification and revised from time to time.",
+        basis="Master Direction – Lending to Micro, Small & Medium Enterprises (MSME) Sector")
 
     # ================= Financial inclusion schemes =================
     k.mt("fawa-financial-inclusion")
@@ -134,11 +134,11 @@ def add_all(k):
         basis="concept", lv="L4")
     k.o("Consider the following statements about PMJDY:\n"
         "1. Its initial aim was at least one basic bank account per household.\n"
-        "2. It set a Guinness World Record for the most bank accounts opened in one week.\n"
+        "2. It supplies the Jan Dhan leg of the JAM trinity of Jan Dhan, Aadhaar and mobile.\n"
         "3. It is a scheme of the Reserve Bank of India rather than of the Government of India.\n"
         "Which of the statements given above is/are correct?",
         *st("1 and 2 only"),
-        "PMJDY began with the goal of at least one basic account for every household, and its first week of account opening was recognised by Guinness World Records. It is a national mission of the Government of India run by the Department of Financial Services, not an RBI scheme.",
+        "PMJDY began with the goal of at least one basic account for every household and forms the Jan Dhan leg of the JAM trinity. It is a financial inclusion mission of the Government of India, not an RBI scheme.",
         basis="concept")
     k.o("Direct Benefit Transfer seeks to reduce leakages mainly by:",
         "Crediting benefits straight to bank accounts", [("Raising the issue price of subsidised goods", "pricing does not target leakages"),
@@ -168,7 +168,7 @@ def add_all(k):
         "Permanent Registered Annuity Number", "Pension Retirement Allocation Number"],
         "Each NPS subscriber gets a unique Permanent Retirement Account Number. It stays with the subscriber across jobs and locations.",
         basis="concept")
-    k.f("Pradhan Mantri Fasal Bima Yojana, launched in 2016, replaced:",
+    k.f("Pradhan Mantri Fasal Bima Yojana replaced which earlier crop insurance schemes?",
         "NAIS and Modified NAIS", ["PMSBY and PMJJBY", "Kisan Credit Card and RIDF", "RKVY and NFSM"],
         "PMFBY replaced the National Agricultural Insurance Scheme and the Modified NAIS. It is run by the Ministry of Agriculture and Farmers Welfare.",
         basis="concept", lv="L2")
@@ -216,7 +216,7 @@ def add_all(k):
         ("A health insurance scheme for organised-sector workers", "PM-SYM is a pension scheme"),
         ("A wage-guarantee scheme for rural households", "that describes MGNREGA"),
         ("A credit guarantee scheme for micro enterprises", "that describes CGTMSE or CGFMU")],
-        "PM-SYM, run by the Ministry of Labour and Employment, is a voluntary, contributory pension scheme in which the Centre matches the worker's contribution. It promises a fixed monthly pension after the age of 60.",
+        "PM-SYM is a contributory pension scheme that unorganised-sector workers choose to join, with the Government depositing an equal matching share every month. It provides an assured monthly pension from the age of 60.",
         basis="concept")
 
     # ================= Budget concepts and approach =================
@@ -284,10 +284,10 @@ def add_all(k):
         *st("1 and 2 only"),
         "The Fiscal Responsibility and Budget Management Act, 2003 requires fiscal policy statements to be laid with the annual Budget. It sets fiscal discipline rules but does not bar market borrowing.",
         basis="Fiscal Responsibility and Budget Management Act, 2003")
-    k.o("The FRBM Review Committee chaired by N. K. Singh recommended which variable as the medium-term anchor of fiscal policy?",
+    k.o("The FRBM Review Committee recommended which variable as the principal anchor of fiscal policy?",
         "Debt-to-GDP ratio", [("Revenue deficit", "it was not proposed as the anchor"),
         ("Primary deficit", "not the recommended anchor"), ("Inflation rate", "inflation is the RBI's target")],
-        "The committee proposed the debt-to-GDP ratio as the medium-term anchor, with the fiscal deficit as the operational target. A later amendment to the FRBM Act moved in this direction.",
+        "The committee recommended a sustainable debt path, expressed as a debt-to-GDP ratio, as the principal anchor of fiscal policy. The Government later adopted a debt rule with the fiscal deficit as the key operational parameter.",
         basis="concept")
 
     # ================= Budget documents and the budget process =================
@@ -343,13 +343,13 @@ def add_all(k):
         *st("1 and 3 only", ST13),
         "Article 266 places revenues, loans raised and loan recoveries in the Consolidated Fund and other public moneys in the Public Account. Public Account money belongs largely to others, so its withdrawals need no appropriation.",
         basis="Constitution of India, Article 266")
-    k.o("Tax provisions in a Finance Bill can take effect from the date of introduction, before the Bill is passed, by virtue of the:",
-        "Provisional Collection of Taxes Act, 1931", [
+    k.o("A provision in a Bill that imposes or increases a duty of customs or excise can take effect before the Bill is passed, by virtue of the:",
+        "Provisional Collection of Taxes Act, 2023", [
         ("Fiscal Responsibility and Budget Management Act, 2003", "that Act deals with fiscal targets"),
         ("Article 117 of the Constitution", "that Article deals with Financial Bills"),
         ("Contingency Fund of India Act, 1950", "that Act deals with unforeseen expenditure")],
-        "The 1931 Act lets a declared provision of a Bill imposing or increasing a tax have immediate effect. The declaration has force only for a limited period and lapses if the provision is not enacted in time.",
-        basis="Provisional Collection of Taxes Act, 1931", lv="L4")
+        "The 2023 Act, which repealed the Provisional Collection of Taxes Act, 1931, gives a declared provision the force of law once the day of the Bill's introduction ends. It lapses on the seventy-fifth day after introduction unless enacted earlier.",
+        basis="Provisional Collection of Taxes Act, 2023, ss. 3-4", lv="L4")
     k.o("A cut motion that seeks to reduce a demand by Rs 100 to ventilate a specific grievance is a:",
         "Token cut", [("Policy cut", "reduces the demand to Re 1 to disapprove a policy"),
         ("Economy cut", "reduces the demand by a specified amount for economy"),

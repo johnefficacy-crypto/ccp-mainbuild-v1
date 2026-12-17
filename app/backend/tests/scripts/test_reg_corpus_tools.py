@@ -84,9 +84,10 @@ def _cst(corpus) -> list[dict]:
 def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     rows, errors = conv.build(corpus, topics=_topics(catalogue), catalogue=catalogue, factcheck=factcheck)
     assert all(not e for e in errors.values()), errors
-    # 1,850 REG + 4,387 QRE (3,315 + 108 QRE-ENG-RULES + 899 CNT-BANK-1 confident: BANK-A 360, FIN-A 155,
-    # CK-A 384; the 1 held item in QRE-FIN-A.HELD.json is not imported; + 65 QRE-GIR-C); 16 + 13 batches
-    assert sum(len(r) for r in rows.values()) == 6237
+    # 1,850 REG + 4,383 QRE (3,315 + 108 QRE-ENG-RULES + 895 CNT-BANK-1 confident after FACT-BANK-1 drops:
+    # BANK-A 359, FIN-A 153, CK-A 383; the 1 held item in QRE-FIN-A.HELD.json is not imported; + 65 QRE-GIR-C);
+    # 16 + 13 batches
+    assert sum(len(r) for r in rows.values()) == 6233
     assert len(rows) == 29
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]

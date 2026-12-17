@@ -174,12 +174,11 @@ def add_all(k):
                                                      ("To encrypt the data on the cable", "Terminators do no encryption.")],
         "Terminators absorb the signal at the ends of the bus so it does not bounce back. Reflected signals would otherwise collide with new transmissions.",
         trap="Thinking terminators amplify the signal.")
-    k.o("In an IEEE 802.5 Token Ring network, a station may transmit data only when it:",
+    k.o("In a Token Ring network, a station may transmit data only when it:",
         "Holds the circulating token", [("Senses that the cable is idle", "That is carrier sensing, as in Ethernet CSMA/CD."),
                                         ("Detects a collision", "Token Ring avoids collisions altogether."),
                                         ("Gets approval from a server", "No server grants turns in Token Ring.")],
         "In a Token Ring network a special frame called a token circulates around the ring, and only the holder may transmit. This avoids collisions on the shared medium.",
-        basis="IEEE 802.5 (Token Ring)",
         trap="Confusing token passing with Ethernet's carrier sensing.")
     k.o("In a full mesh network of 8 devices, how many network ports does each device need for its direct links?",
         "7", [("8", "A device does not link to itself."),
@@ -367,8 +366,7 @@ def add_all(k):
         "1 and 2 only", [("1 only", "Statement 2 is also correct."),
                          ("2 and 3 only", "Statement 3 is false; a hub is a Physical layer device."),
                          ("1, 2 and 3", "Statement 3 is false.")],
-        "Routers work at layer 3 using IP addresses and switches at layer 2 using MAC addresses. A hub only repeats signals, so it is a layer 1 (Physical) device.",
-        basis="OSI reference model, ISO/IEC 7498-1",
+        "Routers work at the Network layer using IP addresses and switches at the Data link layer using MAC addresses. A hub only repeats signals, so it is a Physical layer device.",
         trap="Placing the hub above the Physical layer.")
     k.o("The IPv4 address 127.0.0.1 is reserved for which purpose?",
         "Loopback to the local host", [("Broadcast to all hosts", "Limited broadcast is 255.255.255.255."),

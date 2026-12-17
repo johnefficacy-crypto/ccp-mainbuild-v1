@@ -19,6 +19,7 @@ import re
 from collections import Counter, defaultdict
 
 PER_MICRO = 12
+FACT_MIN = 6  # FACT-BANK-1: per-microtopic floor after dropped items (reported, never padded)
 TIER_MIN = 4
 
 # C5: no catch-all options.
@@ -100,11 +101,13 @@ def check(B, short=None, only=None):
     tier = Counter((q["microtopic_slug"], q["exam_tier"]) for q in B.Q)
     for slug in (only or B.cat):
         want = short.get(slug, (PER_MICRO, ""))[0]
-        if cnt[slug] != want:
-            errs.append(f"C2 count {slug}: {cnt[slug]} != {want}")
+        # FACT-BANK-1: items DROPPED by the fact-check leave a microtopic short of 12; the authored
+        # count may fall but never rise, and the tier minimums become a report (not padded).
+        if cnt[slug] > want or (want == PER_MICRO and cnt[slug] < FACT_MIN) or (want < PER_MICRO and cnt[slug] != want):
+            errs.append(f"C2 count {slug}: {cnt[slug]} vs {want}")
         for t in ("foundation", "officer") if want else ():
             if tier[(slug, t)] < TIER_MIN:
-                errs.append(f"C2 tier {slug}: {t} {tier[(slug, t)]} < {TIER_MIN}")
+                print(f"note: {slug} {t} {tier[(slug, t)]} < {TIER_MIN} after FACT-BANK-1 drops")
     seen = {}
     for q in B.Q:
         qid = q["id"]

@@ -46,10 +46,6 @@ def add_all(k):
     k.o("A country's TFR has fallen below replacement level, yet its population keeps growing for several decades. This is best explained by:",
         "Population momentum", ["Demographic dividend", "Malthusian trap", "Rising dependency ratio"],
         "Population momentum arises because a large cohort of young people is still entering the reproductive ages. Even with below-replacement fertility, births exceed deaths until the age structure adjusts.")
-    key, wr = "1, 2 and 3", ["1 and 2 only", "2 and 3 only", "1 only"]
-    k.o("Consider the following statements about the history of the Census in India:\n1. The first, non-synchronous, Census was conducted around 1872.\n2. The first synchronous Census was held in 1881.\n3. 1921 is called the 'year of the great divide' because population grew continuously after it.\nWhich of the statements given above is/are correct?",
-        key, wr,
-        "The Census of 1872 was not synchronous, while 1881 saw the first synchronous all-India enumeration. Population fell between 1911 and 1921 and has risen in every Census since, hence the term 'great divide' for 1921.")
     k.o("Replacement-level fertility is set slightly above 2.0 children per woman mainly to allow for:",
         "Mortality and sex ratio at birth", ["International migration flows", "Rising life expectancy", "A later age at marriage"],
         "Some girls die before reaching reproductive age and slightly more boys than girls are born. A TFR of about 2.1 compensates for both so that each woman is replaced by one surviving daughter.",
@@ -199,9 +195,9 @@ def add_all(k):
         key, wr,
         "Articles 343 and 345 deal with the official languages of the Union and the States respectively. Inclusion in the Eighth Schedule does not by itself make a language official in any State, so statement 3 is wrong.",
         basis="Constitution of India, Articles 343 and 345")
-    k.o("The States Reorganisation Commission, whose report led to the reorganisation of States largely along linguistic lines in 1956, was chaired by:",
+    k.o("The States Reorganisation Commission, whose report led to the reorganisation of States largely along linguistic lines, was chaired by:",
         "Fazl Ali", ["S. K. Dhar", "K. M. Panikkar", "H. N. Kunzru"],
-        "The Commission was headed by Justice Fazl Ali, with Panikkar and Kunzru as members. Its report formed the basis of the States Reorganisation Act, 1956.",
+        "The Commission was headed by Justice Fazl Ali, with Panikkar and Kunzru as members. Its report formed the basis of the States Reorganisation Act.",
         basis="concept", lv="L2")
 
     # ================= Poverty alleviation and employment generation =================
@@ -223,10 +219,10 @@ def add_all(k):
     k.f("The head-count ratio as a measure of poverty shows the:",
         "Share of population below poverty line", ["Average income gap of the poor", "Number of households owning land", "Income distribution among the poor"],
         "The head-count ratio is the proportion of the population whose income or consumption falls below the poverty line. It does not show how far below the line the poor are.")
-    k.f("Under MGNREGA, if a registered applicant is not given work within how many days of applying, a daily unemployment allowance becomes payable?",
+    k.f("Under the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, if an applicant is not given work within how many days of applying, a daily unemployment allowance becomes payable?",
         "15 days", ["7 days", "30 days", "45 days"],
-        "Work must be provided within fifteen days of the application or of the date from which work is sought. Otherwise the applicant is entitled to an unemployment allowance.",
-        basis="Mahatma Gandhi National Rural Employment Guarantee Act, 2005", lv="L2")
+        "Section 11 entitles an applicant to a daily unemployment allowance if work is not provided within fifteen days of the application, or of the date from which work is sought in an advance application. The Act provides for the repeal of MGNREGA, which it replaces.",
+        basis="Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 11", lv="L2")
     key, wr = stm("1 and 2 only")
     k.o("Consider the following statements about poverty estimation in India:\n1. The Tendulkar Expert Group used a common poverty line basket, earlier applied to urban areas, for both rural and urban areas.\n2. The Tendulkar Expert Group moved away from calorie norms as the anchor of the poverty line.\n3. The Rangarajan Expert Group simply reverted to the Lakdawala methodology without change.\nWhich of the statements given above is/are correct?",
         key, wr,
@@ -236,13 +232,10 @@ def add_all(k):
         key, wr,
         "Rangarajan drew separate rural and urban poverty line baskets covering food needs (calories, protein, fat) and normative non-food spending. It was constituted after controversy over the poverty lines derived from the Tendulkar method.")
     key, wr = stm("1 and 2 only")
-    k.o("Consider the following statements about MGNREGA:\n1. Work is provided on demand to adult members of rural households willing to do unskilled manual work.\n2. Priority is given to women so that at least one-third of beneficiaries are women.\n3. Use of contractors and labour-displacing machinery is encouraged to speed up works.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, which replaces MGNREGA:\n1. It guarantees wage employment to rural households whose adult members volunteer to do unskilled manual work.\n2. Priority is given to women so that at least one-third of beneficiaries are women.\n3. Use of contractors and labour-displacing machinery is encouraged to speed up works.\nWhich of the statements given above is/are correct?",
         key, wr,
-        "The scheme is demand-driven and the Act requires that at least one-third of beneficiaries be women. Contractors are prohibited and machinery that displaces labour is to be avoided, so statement 3 is wrong.",
-        basis="Mahatma Gandhi National Rural Employment Guarantee Act, 2005")
-    k.o("Under the Alkire-Foster method used in the global MPI, a person is identified as multidimensionally poor when deprived in at least:",
-        "One-third of weighted indicators", ["One-half of weighted indicators", "One-fourth of weighted indicators", "Two-thirds of weighted indicators"],
-        "The global MPI uses a cut-off of one-third of the weighted indicators to identify the poor. Those deprived in 20 to 33 per cent are classed as vulnerable to poverty.")
+        "Section 5 guarantees wage employment to such households, and Schedule II requires that at least one-third of beneficiaries be women. Schedule I bars contractors and labour-displacing machines, so statement 3 is wrong.",
+        basis="Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5 and Schedules I-II")
     k.o("In agriculture, when withdrawing some workers from a family farm leaves total output unchanged, the situation is called:",
         "Disguised unemployment", ["Frictional unemployment", "Structural unemployment", "Cyclical unemployment"],
         "Disguised unemployment exists when more people work than are needed, so the marginal productivity of the extra workers is zero. It is common in Indian agriculture.", lv="L2")

@@ -163,12 +163,12 @@ def add_all(k):
         key, w,
         "The MPC comprises the Governor, the Deputy Governor in charge of monetary policy, one RBI officer nominated by the Central Board and three persons appointed by the Central Government. External members hold office for four years and are not eligible for re-appointment.",
         basis="Reserve Bank of India Act, 1934, s. 45ZB", lv="L3")
-    k.o("If RBI fails to meet the inflation target for three consecutive quarters, the RBI Act requires it to:",
+    k.o("If RBI fails to meet the inflation target, the RBI Act requires it to:",
         "Report reasons and remedies to Centre", [("Seek a fresh approval from Parliament", "the report goes to the Central Government"),
                                                       ("Dissolve and reconstitute the MPC", "no such consequence exists"),
                                                       ("Revise the inflation target itself", "only the Centre sets the target")],
-        "Failure is defined by the framework as missing the target band for three consecutive quarters. RBI must then report to the Central Government the reasons, the remedial actions and the estimated time to return to target.",
-        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L4")
+        "Section 45ZN requires RBI to report to the Central Government the reasons for the failure, the remedial actions proposed and an estimate of the time to return to target. The factors that constitute failure are notified by the Central Government.",
+        basis="Reserve Bank of India Act, 1934, s. 45ZN", lv="L4")
     k.o("Section 49 of the Reserve Bank of India Act, 1934 defines the bank rate as the standard rate at which RBI:",
         "Buys or rediscounts bills of exchange", [("Lends overnight to banks under repo", "that is the repo rate"),
                                                   ("Absorbs surplus liquidity from banks", "that is the reverse repo or SDF rate"),
@@ -185,8 +185,8 @@ def add_all(k):
         "The Governor's casting vote", [("The Finance Ministry", "the government has no vote in the MPC"),
                                         ("The Central Board of RBI", "the Board does not vote on policy rates"),
                                         ("Re-voting until a majority", "the Act provides a casting vote")],
-        "MPC decisions are taken by majority of members present and voting. In a tie, the Governor, or in his absence the Deputy Governor member, has a second or casting vote.",
-        basis="Reserve Bank of India Act, 1934, Chapter IIIF", lv="L3")
+        "MPC decisions are taken by majority of members present and voting. In the event of an equality of votes, the Governor has a second or casting vote.",
+        basis="Reserve Bank of India Act, 1934, s. 45Z-I(8)", lv="L3")
 
     # ================= Regulator and supervisor of the banking system =================
     k.mt("bank-regulator-and-supervisor-of-the-banking-system")
@@ -235,8 +235,8 @@ def add_all(k):
         "Co-operative banks", [("Regional rural banks", "RRBs were not the focus of the amendment"),
                                ("Payment banks", "governed by licensing guidelines"),
                                ("Housing finance companies", "regulation moved to RBI through the 2019 Finance Act")],
-        "The 2020 amendment extended more provisions of the Banking Regulation Act to co-operative banks, covering management, capital and audit. It reduced the effects of dual control by RBI and State Registrars.",
-        basis="Banking Regulation (Amendment) Act, 2020", lv="L3")
+        "The 2020 amendment rewrote Section 56, which applies the Act to co-operative banks, letting them raise share and debt capital only with RBI's prior approval and letting RBI supersede their boards. It also let RBI frame reconstruction or amalgamation schemes for banks without a moratorium.",
+        basis="Banking Regulation (Amendment) Act, 2020, ss. 3 and 4", lv="L3")
     k.o("Under Section 45 of the Banking Regulation Act, 1949, an order of moratorium on a banking company is made by:",
         "The Centre, on RBI's application", [("RBI acting entirely on its own", "RBI applies; the Central Government orders"),
                                               ("The High Court on a petition", "court-ordered moratorium was replaced"),
@@ -404,13 +404,13 @@ def add_all(k):
         basis="concept", lv="L3")
     k.o("Section 45-IC of the Reserve Bank of India Act, 1934 requires every NBFC to transfer to a reserve fund, before declaring dividend, at least what share of its net profit each year?",
         "20 per cent", ["10 per cent", "25 per cent", "15 per cent"],
-        "Section 45-IC requires an NBFC to create a reserve fund and transfer not less than twenty per cent of its net profit each year before any dividend. Withdrawal from the fund needs RBI's approval.",
+        "Section 45-IC requires an NBFC to create a reserve fund and transfer not less than twenty per cent of its net profit each year before any dividend. Money can be appropriated from the fund only for purposes specified by RBI and each appropriation must be reported to RBI.",
         basis="Reserve Bank of India Act, 1934, s. 45-IC", lv="L4")
     k.o("Under Section 45-IB of the Reserve Bank of India Act, 1934, a deposit-taking NBFC must maintain:",
-        "A share of deposits in liquid assets", [("Cash reserves with RBI under CRR", "CRR applies to scheduled banks"),
+        "Investments in approved securities", [("Cash reserves with RBI under CRR", "CRR applies to scheduled banks"),
                                                  ("A banking licence under the BR Act", "NBFCs register, they are not licensed as banks"),
                                                  ("Deposit insurance cover from DICGC", "no DICGC cover for NBFCs")],
-        "Section 45-IB requires NBFCs to invest a specified percentage of their deposits in unencumbered approved securities and other liquid assets. It works somewhat like SLR for banks.",
+        "Section 45-IB requires an NBFC to keep invested in unencumbered approved securities an amount equal to a percentage of its outstanding deposits specified by RBI within the limits set in the section. It works somewhat like SLR for banks.",
         basis="Reserve Bank of India Act, 1934, s. 45-IB", lv="L3")
     k.o("A deposit-taking NBFC fails and cannot repay its depositors. What protection do the depositors have?",
         "None from DICGC; they are creditors", [("DICGC pays them up to its limit", "DICGC covers bank deposits only"),
@@ -491,5 +491,5 @@ def add_all(k):
         "RBI sees a sharp rise in systemic risk", [("Its total assets double within one year", "size alone is not the trigger"),
                                                         ("It begins to accept public deposits", "deposit-taking places it in the middle layer"),
                                                         ("It lists its shares on an exchange", "listing is a requirement, not a trigger")],
-        "The top layer is reserved for upper-layer NBFCs where RBI perceives a substantial increase in potential systemic risk. Such NBFCs face higher capital, liquidity and supervisory requirements.",
+        "The top layer is reserved for upper-layer NBFCs where RBI perceives a substantial increase in potential systemic risk. Such NBFCs face a higher capital charge and enhanced, intensive supervisory engagement.",
         basis=SBR, lv="L3")
