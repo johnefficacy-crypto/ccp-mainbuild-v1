@@ -39,6 +39,7 @@ from app.study_os import adaptive_signals, mock_exposure, mock_modes
 from app.study_os.mock_blueprint import PERSONALIZED
 from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
 from app.study_os.mock_engine import _question_snapshot
+from app.study_os.interaction_meta import METADATA_KEY as INTERACTION_METADATA_KEY
 from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
 from app.utils.safe import safe_required
 
@@ -209,7 +210,9 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     stim_by_q: dict[str, list[dict]] = {}
     for s in (stim_data or []):
         stim_by_q.setdefault(s["mock_question_id"], []).append(s)
-    seq_by_pyq = _load_sequence_records(sb, [r.get("pyq_question_id") for r in q_rows])
+    pyq_meta = _load_pyq_metadata(sb, [r.get("pyq_question_id") for r in q_rows])
+    seq_by_pyq = _metadata_records(pyq_meta, SEQUENCE_METADATA_KEY)
+    interaction_by_pyq = _metadata_records(pyq_meta, INTERACTION_METADATA_KEY)
     paper_source = _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows])
     return {
         r["id"]: {
@@ -223,19 +226,21 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
             # Reviewed ordering answer (pyq_questions.metadata.correct_order), for
             # _question_snapshot to validate and freeze. Absent → plain MCQ.
             "pyq_sequence_record": seq_by_pyq.get(str(r.get("pyq_question_id"))),
+            # IPL-4: the source PYQ's metadata.interaction, used only when the
+            # bank row carries none and only by launches that freeze interaction.
+            "pyq_interaction_record": interaction_by_pyq.get(str(r.get("pyq_question_id"))),
         }
         for r in q_rows
     }
 
 
-def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
-    """``pyq_question_id -> metadata.correct_order`` for projected rows that carry one.
+def _load_pyq_metadata(sb, pyq_question_ids: list) -> dict[str, dict]:
+    """``pyq_question_id -> metadata`` for the projected rows' source PYQs.
 
-    FAIL-SOFT by design, unlike the reads above: the record only upgrades a
-    parajumble from MCQ to a drag-to-order layout, and grading never depends on
-    it (the learner's arrangement is submitted as the option naming that order,
-    scored by ``correct_option_id``). A read failure therefore degrades every
-    question to MCQ rather than aborting the freeze.
+    FAIL-SOFT by design, unlike the reads above: the records read from it only
+    upgrade a question from MCQ to a richer layout (a drag-to-order parajumble,
+    an IPL-4 interaction), and grading never depends on them. A read failure
+    therefore degrades every question to MCQ rather than aborting the freeze.
     """
     ids = sorted({str(i) for i in pyq_question_ids if i})
     out: dict[str, dict] = {}
@@ -250,13 +255,26 @@ def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
             allow_empty=True,
         )
         if rows is None:
-            logger.warning("sequence records unavailable; ordering PYQs freeze as MCQ")
+            logger.warning("PYQ metadata unavailable; ordering and interactive PYQs freeze as MCQ")
             return {}
         for row in rows:
-            rec = (row.get("metadata") or {}).get(SEQUENCE_METADATA_KEY) if isinstance(row.get("metadata"), dict) else None
-            if isinstance(rec, dict):
-                out[str(row["id"])] = rec
+            if isinstance(row.get("metadata"), dict):
+                out[str(row["id"])] = row["metadata"]
     return out
+
+
+def _metadata_records(meta_by_pyq: dict[str, dict], key: str) -> dict[str, dict]:
+    """The object stored under ``metadata[key]`` for each PYQ that has one."""
+    return {
+        pid: meta[key]
+        for pid, meta in meta_by_pyq.items()
+        if isinstance(meta.get(key), dict)
+    }
+
+
+def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
+    """``pyq_question_id -> metadata.correct_order`` for projected rows that carry one."""
+    return _metadata_records(_load_pyq_metadata(sb, pyq_question_ids), SEQUENCE_METADATA_KEY)
 
 
 def _build_attempt_payload(

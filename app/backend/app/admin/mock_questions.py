@@ -201,6 +201,12 @@ def _fetch_log(supabase: Any, question_id: str) -> list[dict]:
     ) or []
 
 
+def _interaction_args(data: dict) -> dict:
+    """``interaction`` / ``stretch`` keyword args for ``normalise_metadata``,
+    only for keys the request actually carries (IPL-4)."""
+    return {k: data[k] for k in ("interaction", "stretch") if k in data}
+
+
 def create_question(supabase: Any, actor: dict, data: dict) -> dict:
     """Create a new draft question.
 
@@ -235,8 +241,17 @@ def create_question(supabase: Any, actor: dict, data: dict) -> dict:
     if not correct_options:
         raise ValueError("exactly one correct option required")
     # REG-CORPUS-02 authored content — validated before anything is written.
-    metadata = authored.normalise_metadata(data.get("rubric_level"), data.get("stimulus_group"))
+    metadata = authored.normalise_metadata(
+        data.get("rubric_level"), data.get("stimulus_group"), **_interaction_args(data)
+    )
     stimuli = authored.normalise_stimuli(data.get("stimuli"))
+    # IPL-4: an interaction record must agree with this row's key and stimuli.
+    authored.check_interaction(
+        metadata,
+        options=options_raw,
+        correct_index=next((i for i, o in enumerate(options_raw) if o.get("is_correct")), None),
+        stimuli=stimuli,
+    )
     structured = authored.normalise_structured_explanation(
         data.get("structured_explanation"), len(options_raw)
     )
@@ -383,9 +398,12 @@ def update_question(supabase: Any, actor: dict, question_id: str, data: dict,
                   "common_trap"):
         if field in data:
             updates[field] = data[field]
-    if "rubric_level" in data or "stimulus_group" in data:
+    if any(k in data for k in ("rubric_level", "stimulus_group", "interaction", "stretch")):
+        # IPL-4: interaction/stretch are shape-checked here; a record that no
+        # longer agrees with the edited key is dropped to MCQ at freeze.
         updates["metadata"] = authored.normalise_metadata(
-            data.get("rubric_level"), data.get("stimulus_group"), base=q.get("metadata")
+            data.get("rubric_level"), data.get("stimulus_group"), base=q.get("metadata"),
+            **_interaction_args(data),
         )
     new_stimuli = None
     if "stimuli" in data:

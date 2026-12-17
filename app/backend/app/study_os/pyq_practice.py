@@ -405,25 +405,39 @@ def _authored_group(r: dict) -> str | None:
     return str(group) if group else None
 
 
-def _cap_topic_rows(rows: list[dict], limit: int) -> list[dict]:
-    """Cap topic-ordered rows at ``limit`` without splitting a case set.
+def _cap_topic_rows(
+    rows: list[dict], limit: int, anchors: dict[str, tuple[int, str]] | None = None,
+) -> list[dict]:
+    """Cap topic-ordered rows at ``limit`` without splitting a set (IPL-4).
 
-    A case set (authored rows sharing ``metadata.stimulus_group``, contiguous
-    after :func:`_topic_order_key`) is taken whole or not at all: one that
-    would cross the cap is skipped and later rows keep filling the slots. Rows
-    with no group, including every PYQ row, are capped exactly as before."""
+    A set is either an authored case set (rows sharing ``metadata.stimulus_group``)
+    or a PYQ stimulus set (rows sharing an anchor from :func:`_pyq_set_anchors`).
+    Both are contiguous after :func:`_topic_order_key`. A set is taken whole or
+    not at all: one that would cross the cap is skipped and later rows keep
+    filling the slots. If the very first set is larger than the cap on its own,
+    it is served whole rather than serving nothing. Rows in no set are capped
+    exactly as before, so a pool with no sets gives the same rows."""
     out: list[dict] = []
     i = 0
     while i < len(rows) and len(out) < limit:
-        group = _authored_group(rows[i])
+        unit = _set_unit(rows[i], anchors)
         j = i + 1
-        if group:
-            while j < len(rows) and _authored_group(rows[j]) == group:
+        if unit:
+            while j < len(rows) and _set_unit(rows[j], anchors) == unit:
                 j += 1
-        if len(out) + (j - i) <= limit:
+        if len(out) + (j - i) <= limit or (i == 0 and unit):
             out.extend(rows[i:j])
         i = j
     return out
+
+
+def _set_unit(r: dict, anchors: dict[str, tuple[int, str]] | None) -> tuple | None:
+    """The set a row belongs to for capping, or None for a standalone row."""
+    group = _authored_group(r)
+    if group:
+        return ("authored", group)
+    anchor = (anchors or {}).get(str(r.get("id")))
+    return ("pyq", anchor) if anchor else None
 
 
 def select_practice_rows(
@@ -511,7 +525,7 @@ def select_practice_rows(
     else:  # topic: newest PYQ year first, then id; authored rows after PYQ
         anchors = _pyq_set_anchors(sb, pool)
         pool.sort(key=lambda r: _topic_order_key(r, anchors))
-        return _cap_topic_rows(pool, limit)
+        return _cap_topic_rows(pool, limit, anchors)
     return pool[:limit]
 
 
@@ -837,7 +851,7 @@ def select_rollup_practice_rows(
         return []
     anchors = _pyq_set_anchors(sb, pool)
     pool.sort(key=lambda r: _topic_order_key(r, anchors))
-    return _cap_topic_rows(pool, limit)
+    return _cap_topic_rows(pool, limit, anchors)
 
 
 def practiceable_rollup_topic_ids(
@@ -976,8 +990,13 @@ def _build_practice_payload(
     D5 (MOCK-FIX-1): each snapshot's section is the question's SUBJECT —
     ``section_name`` the subject name (``subject_names``; "General" when the
     question has no subject or its name is unknown), ``section_index`` the order
-    in which that subject first appears in the attempt."""
+    in which that subject first appears in the attempt.
+
+    IPL-4: practice freezes a validated ``metadata.interaction`` record into
+    each snapshot, except paper mode, which replays a whole paper as a mock
+    (``mock_trend_mode`` counts it as a full mock) and so stays plain."""
     names = subject_names or {}
+    freeze_interaction = mode != "paper"
     section_index_of: dict = {}
     response_rows: list[dict] = []
     ordered_ids: list[str] = []
@@ -996,6 +1015,7 @@ def _build_practice_payload(
             marks_per_wrong=_MARKS_PER_WRONG,
             section_index=sec_idx,
             section_name=(names.get(str(subject_id)) if subject_id else None) or "General",
+            freeze_interaction=freeze_interaction,
         )
         if not snap.get("options") or not snap.get("correct_option_id"):
             bad_snapshot_ids.append(qid)

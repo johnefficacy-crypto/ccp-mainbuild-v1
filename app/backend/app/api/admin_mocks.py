@@ -13,7 +13,7 @@ from typing import Any, Annotated, Literal
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, File, Header, HTTPException, Query, UploadFile
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StrictBool
 
 from app.core.auth import get_current_user, require_permission
 from app.core.permissions import (
@@ -126,6 +126,10 @@ class CreateQuestionIn(BaseModel):
     common_trap: str | None = None
     stimuli: list[StimulusIn] | None = None
     structured_explanation: StructuredExplanationIn | None = None
+    # IPL-4: item interaction record (study_os/interaction_meta.py) and the
+    # server-only stretch flag. Validated by authored_content.normalise_metadata.
+    interaction: dict[str, Any] | None = None
+    stretch: StrictBool | None = None
 
 
 class UpdateQuestionIn(BaseModel):
@@ -155,6 +159,8 @@ class UpdateQuestionIn(BaseModel):
     # Replaces this row's stimuli. Authored rows only (projected PYQ stimuli are
     # owned by the projection RPC).
     stimuli: list[StimulusIn] | None = None
+    interaction: dict[str, Any] | None = None
+    stretch: StrictBool | None = None
 
 
 class TransitionIn(BaseModel):

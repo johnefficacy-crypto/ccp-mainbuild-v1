@@ -172,6 +172,17 @@ def _parse_row(row: dict, row_num: int) -> tuple[dict | None, list[str]]:
     valid_until = _parse_valid_until(row, errors)
 
     authored_fields = _parse_authored_fields(row, len(options_raw), errors)
+    if authored_fields and not errors:
+        # IPL-4: an interaction record must agree with THIS row's key and stimuli.
+        try:
+            authored.check_interaction(
+                authored_fields["metadata"],
+                options=[{"option_text": t} for t in options_raw],
+                correct_index=correct_idx if numeric_answer is None else None,
+                stimuli=authored_fields.get("stimuli"),
+            )
+        except ValueError as exc:
+            errors.append(str(exc))
 
     if errors:
         return None, errors

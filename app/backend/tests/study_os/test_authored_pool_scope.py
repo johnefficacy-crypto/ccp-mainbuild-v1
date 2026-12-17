@@ -225,11 +225,13 @@ def test_topic_cap_includes_a_case_set_that_fits_exactly():
 def test_practiceable_topic_ids_uses_the_same_case_set_cap_as_launch():
     sb = _db(_case_boundary_bank())
     assert svc.practiceable_topic_ids(sb, exam_id=SEBI, topic_ids=[T_COST], limit=4) == {T_COST}
-    # Only a case set that cannot fit: launch selects nothing, readiness agrees.
+    # Only a case set larger than the cap: IPL-4 serves the first set whole
+    # rather than nothing, and readiness agrees.
     only_case = [r for r in _case_boundary_bank() if r["id"].startswith("a-case-")]
-    assert svc.select_practice_rows(_db(only_case), mode="topic", exam_id=SEBI,
-                                    target_id=T_COST, limit=3) == []
-    assert svc.practiceable_topic_ids(_db(only_case), exam_id=SEBI, topic_ids=[T_COST], limit=3) == set()
+    assert [r["id"] for r in svc.select_practice_rows(
+        _db(only_case), mode="topic", exam_id=SEBI, target_id=T_COST, limit=3,
+    )] == ["a-case-1", "a-case-2", "a-case-3", "a-case-4"]
+    assert svc.practiceable_topic_ids(_db(only_case), exam_id=SEBI, topic_ids=[T_COST], limit=3) == {T_COST}
 
 
 def test_topic_cap_leaves_pyq_selection_unchanged():

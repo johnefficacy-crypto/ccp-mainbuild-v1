@@ -1,0 +1,206 @@
+[
+ [
+  {
+   "_row_num": 1,
+   "common_trap": null,
+   "correct_option_text": "c",
+   "difficulty": "easy",
+   "exam_id": null,
+   "explanation": null,
+   "external_id": null,
+   "fingerprint": "0658b2bfd90c55c50ce70d9927d9bf92b3a53bd5f5fe1a17ab42864b1867fc3d",
+   "is_conceptual": false,
+   "is_current": false,
+   "is_current_based": false,
+   "is_factual": false,
+   "language": "en",
+   "metadata": {},
+   "options": [
+    {
+     "is_correct": false,
+     "option_index": 0,
+     "option_text": "a"
+    },
+    {
+     "is_correct": false,
+     "option_index": 1,
+     "option_text": "b"
+    },
+    {
+     "is_correct": true,
+     "option_index": 2,
+     "option_text": "c"
+    },
+    {
+     "is_correct": false,
+     "option_index": 3,
+     "option_text": "d"
+    }
+   ],
+   "question_text": "Plain MCQ.",
+   "question_type": "mcq",
+   "source_kind": "authored",
+   "source_trust": "unverified",
+   "source_url": null,
+   "stimuli": [],
+   "structured_explanation": null,
+   "subject_id": null,
+   "topic_id": null,
+   "valid_until": null
+  },
+  []
+ ],
+ [
+  {
+   "_row_num": 2,
+   "common_trap": null,
+   "correct_option_text": "a",
+   "difficulty": "medium",
+   "exam_id": null,
+   "explanation": null,
+   "external_id": null,
+   "fingerprint": "7466454990787c9e636ddbd92f319aa7e0bbaf87cfb59e898cfb878c32a9d396",
+   "is_conceptual": false,
+   "is_current": false,
+   "is_current_based": false,
+   "is_factual": false,
+   "language": "en",
+   "metadata": {
+    "custom": {
+     "k": 1
+    },
+    "exam_tier": "officer",
+    "rubric_level": "L2"
+   },
+   "options": [
+    {
+     "is_correct": true,
+     "option_index": 0,
+     "option_text": "a"
+    },
+    {
+     "is_correct": false,
+     "option_index": 1,
+     "option_text": "b"
+    }
+   ],
+   "question_text": "With metadata.",
+   "question_type": "mcq",
+   "source_kind": "authored",
+   "source_trust": "unverified",
+   "source_url": null,
+   "stimuli": [],
+   "structured_explanation": null,
+   "subject_id": null,
+   "topic_id": null,
+   "valid_until": null
+  },
+  []
+ ],
+ [
+  {
+   "_row_num": 3,
+   "common_trap": "Mixing units.",
+   "correct_option_text": "y",
+   "difficulty": "medium",
+   "exam_id": null,
+   "explanation": null,
+   "external_id": null,
+   "fingerprint": "8253046acd5267232fba76192317e13b8aa0b3ddfb775effb454d8c906154ef8",
+   "is_conceptual": false,
+   "is_current": false,
+   "is_current_based": false,
+   "is_factual": false,
+   "language": "en",
+   "metadata": {
+    "rubric_level": "L4",
+    "stimulus_group": "CASE-1"
+   },
+   "options": [
+    {
+     "is_correct": false,
+     "option_index": 0,
+     "option_text": "x"
+    },
+    {
+     "is_correct": true,
+     "option_index": 1,
+     "option_text": "y"
+    },
+    {
+     "is_correct": false,
+     "option_index": 2,
+     "option_text": "z"
+    }
+   ],
+   "question_text": "Case row.",
+   "question_type": "mcq",
+   "source_kind": "authored",
+   "source_trust": "unverified",
+   "source_url": null,
+   "stimuli": [
+    {
+     "content_text": "| A | 1 |",
+     "language": null,
+     "stimulus_type": "table"
+    }
+   ],
+   "structured_explanation": {
+    "common_traps": [],
+    "formula_used": [],
+    "option_rationales": {
+     "0": "No."
+    },
+    "solution_steps": [
+     "one",
+     "two"
+    ]
+   },
+   "subject_id": null,
+   "topic_id": null,
+   "valid_until": null
+  },
+  []
+ ],
+ [
+  {
+   "_row_num": 4,
+   "common_trap": null,
+   "correct_option_text": "",
+   "difficulty": "medium",
+   "exam_id": null,
+   "explanation": null,
+   "external_id": null,
+   "fingerprint": "295c2c67d6bddfac228c8a9e60f0eee453cb6b9e6e0a21c5a99a31b9bce88d4f",
+   "is_conceptual": false,
+   "is_current": false,
+   "is_current_based": false,
+   "is_factual": false,
+   "language": "en",
+   "metadata": {},
+   "numeric_answer": {
+    "tolerance": 0.1,
+    "value": 2.5
+   },
+   "options": [],
+   "question_text": "Integer.",
+   "question_type": "integer",
+   "source_kind": "authored",
+   "source_trust": "unverified",
+   "source_url": null,
+   "stimuli": [],
+   "structured_explanation": null,
+   "subject_id": null,
+   "topic_id": null,
+   "valid_until": null
+  },
+  []
+ ],
+ [
+  null,
+  [
+   "at least 2 options required; found 1",
+   "correct_option '9' out of range"
+  ]
+ ]
+]
