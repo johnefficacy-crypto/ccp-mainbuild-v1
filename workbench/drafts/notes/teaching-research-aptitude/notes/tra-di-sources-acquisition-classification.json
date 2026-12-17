@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-di-sources-acquisition-classification",
+  "title": "Sources, acquisition and classification of data",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Data Interpretation",
+    "topic_id": "b0e8c3e7-8d41-45e6-9c21-616ba9c668e1",
+    "microtopic_id": "224a63f5-f922-45e0-93e3-4044d9d1aa7a",
+    "microtopic_name": "Sources, acquisition and classification of Data"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VII Data Interpretation (National Testing Agency)",
+    "NCERT, Statistics for Economics, Class XI (collection, organisation and presentation of data)",
+    "S.C. Gupta and V.K. Kapoor, Fundamentals of Mathematical Statistics; S.P. Gupta, Statistical Methods",
+    "Ministry of Statistics and Programme Implementation (MoSPI): National Statistical Office pages; Collection of Statistics Act, 2008"
+  ],
+  "one_line": "Data are primary (collected first-hand) or secondary (already published); collected by census or sample; and classified geographically, chronologically, qualitatively or quantitatively before tabulation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "primary",
+      "prompt": "What are primary data?",
+      "answer": "Data collected first-hand by the investigator for the purpose at hand.",
+      "section_key": "sources"
+    },
+    {
+      "key": "secondary",
+      "prompt": "What are secondary data?",
+      "answer": "Data already collected by someone else and used for a new purpose, e.g. Census tables.",
+      "section_key": "sources"
+    },
+    {
+      "key": "schedule",
+      "prompt": "How does a schedule differ from a questionnaire?",
+      "answer": "A schedule is filled in by an enumerator who asks the questions; a questionnaire is filled in by the respondent.",
+      "section_key": "acquisition"
+    },
+    {
+      "key": "census",
+      "prompt": "What is the census method?",
+      "answer": "Every unit of the population is studied; a sample survey studies a representative part.",
+      "section_key": "acquisition"
+    },
+    {
+      "key": "four",
+      "prompt": "Name the four bases of classification.",
+      "answer": "Geographical (spatial), chronological (temporal), qualitative (attribute) and quantitative (variable or class interval).",
+      "section_key": "classification"
+    },
+    {
+      "key": "stub",
+      "prompt": "What is a stub in a table?",
+      "answer": "The row headings at the left of a table; caption is the column heading.",
+      "section_key": "classification"
+    },
+    {
+      "key": "exclusive",
+      "prompt": "Distinguish exclusive and inclusive class intervals.",
+      "answer": "Exclusive: 10–20, 20–30 with upper limit excluded. Inclusive: 10–19, 20–29 with both limits included.",
+      "section_key": "classification"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sources",
+      "title": "Sources of data",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Primary data",
+            "Secondary data"
+          ],
+          "rows": [
+            [
+              "Collected by",
+              "The investigator, first-hand",
+              "Another agency, earlier"
+            ],
+            [
+              "Originality",
+              "Original",
+              "Already processed"
+            ],
+            [
+              "Cost and time",
+              "High",
+              "Low"
+            ],
+            [
+              "Fit to purpose",
+              "Exact",
+              "May need adjustment"
+            ],
+            [
+              "Examples",
+              "Survey of students in one college",
+              "Census of India, NSS reports, RBI Handbook of Statistics, AISHE"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Published secondary sources",
+              "text": "Government (Census, NSS, Economic Survey), international (World Bank, UN, IMF), institutional (RBI, NCERT), research journals."
+            },
+            {
+              "label": "Unpublished secondary sources",
+              "text": "Records of offices, theses, internal reports."
+            },
+            {
+              "label": "Check before using secondary data",
+              "text": "Reliability of the agency, suitability (definitions, coverage), adequacy (period, detail)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acquisition",
+      "title": "Methods of collecting primary data",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Feature",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Direct personal investigation",
+              "Investigator meets respondents",
+              "Small, local, intensive studies"
+            ],
+            [
+              "Indirect oral investigation",
+              "Third parties (witnesses) questioned",
+              "Sensitive matters, enquiry committees"
+            ],
+            [
+              "Local correspondents",
+              "Agents send periodic reports",
+              "Crop and price estimates"
+            ],
+            [
+              "Mailed questionnaire",
+              "Respondent fills in",
+              "Literate, scattered respondents"
+            ],
+            [
+              "Schedule through enumerators",
+              "Enumerator asks and records",
+              "Large surveys such as the Census and NSS"
+            ],
+            [
+              "Online and sensor data",
+              "Web forms, mobile apps, satellites, administrative records",
+              "Fast, large-scale collection"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Census versus sample**: a census covers every unit (Census of India, decennial from 1881 to 2011); a **sample survey** covers a representative part and is cheaper and faster. Errors are **sampling errors** (from studying a part) and **non-sampling errors** (wrong answers, recording mistakes, non-response), which occur in both."
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "Classification and tabulation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Geographical**",
+              "Literacy rate by State"
+            ],
+            [
+              "**Chronological**",
+              "GDP by year"
+            ],
+            [
+              "**Qualitative** (attribute)",
+              "Students by gender or religion"
+            ],
+            [
+              "**Quantitative** (variable)",
+              "Students by marks in class intervals"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Part of a table",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Table number and title",
+              "Identification and content"
+            ],
+            [
+              "Caption",
+              "Column headings"
+            ],
+            [
+              "Stub",
+              "Row headings"
+            ],
+            [
+              "Body",
+              "The figures"
+            ],
+            [
+              "Head note",
+              "Units, below the title"
+            ],
+            [
+              "Footnote and source note",
+              "Clarifications and origin of data"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Frequency distribution",
+              "text": "Values grouped into **class intervals**; **class mark** = (lower limit + upper limit) ÷ 2; **class width** = upper − lower."
+            },
+            {
+              "label": "Continuous versus discrete",
+              "text": "Continuous variables (height) can take any value in a range; discrete variables (number of children) take separate values."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A researcher studying hostel food satisfaction (a) uses last year's mess accounts, (b) interviews 50 students with a form she fills in, (c) groups students by year of study and (d) by satisfaction score in bands 0–10, 10–20 and so on. Classify each.",
+          "steps": [
+            "(a) Already-existing records: **secondary data** (unpublished).",
+            "(b) First-hand, enumerator-filled: **primary data by schedule**.",
+            "(c) By year of study: **qualitative / attribute classification**.",
+            "(d) Score bands with upper limits excluded: **quantitative classification, exclusive intervals**."
+          ],
+          "answer": "Secondary; primary (schedule); qualitative; quantitative (exclusive)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Primary data",
+            "definition": "Collected first-hand for the present purpose; original and costly."
+          },
+          "b": {
+            "term": "Secondary data",
+            "definition": "Collected earlier by another agency; reused, cheaper, may not fit exactly."
+          },
+          "difference": "Who collected it, and for which purpose.",
+          "test": "The same Census table is secondary for a researcher, primary for the Census office.",
+          "common_error": "Treating all government data as primary."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a sample always less accurate than a census?",
+              "a": "Not necessarily. A well-designed sample, handled by trained staff, can have fewer non-sampling errors than a hurried census, and its sampling error can be estimated and reduced by enlarging the sample."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify a source as primary or secondary; the trap is published government data used by a researcher."
+            },
+            {
+              "angle": "Match table part with meaning: stub–rows, caption–columns."
+            },
+            {
+              "angle": "Statement set: 'non-sampling errors occur only in sample surveys' is false."
+            },
+            {
+              "angle": "Compute a class mark or convert inclusive to exclusive intervals (subtract and add 0.5)."
+            },
+            {
+              "angle": "Match classification basis with example: chronological–year-wise data."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

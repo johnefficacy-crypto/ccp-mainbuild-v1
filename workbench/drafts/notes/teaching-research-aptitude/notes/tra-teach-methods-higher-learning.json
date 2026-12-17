@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-methods-higher-learning",
+  "title": "Methods of teaching in institutions of higher learning",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "3a555eab-5466-48d5-8669-067d5d09765c",
+    "microtopic_name": "Methods of teaching in Institutions of higher learning"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "National Education Policy 2020, Ministry of Education, Government of India",
+    "S.K. Mangal, Essentials of Educational Technology; J.C. Aggarwal, Principles, Methods and Techniques of Teaching",
+    "W.H. Kilpatrick, 'The Project Method', Teachers College Record (1918); Stanford University microteaching programme (1963)"
+  ],
+  "one_line": "Higher-education methods run from teacher-centred lecture and demonstration to learner-centred discussion, seminar, project, case study and flipped or blended classes, delivered offline, online or both.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "project",
+      "prompt": "Who developed the project method?",
+      "answer": "William Heard Kilpatrick (1918), building on John Dewey's pragmatism.",
+      "section_key": "learner"
+    },
+    {
+      "key": "brainstorm",
+      "prompt": "Who devised brainstorming?",
+      "answer": "Alex F. Osborn, an advertising executive; set out in Applied Imagination (1953).",
+      "section_key": "learner"
+    },
+    {
+      "key": "dalton",
+      "prompt": "Who started the Dalton Plan?",
+      "answer": "Helen Parkhurst, 1920, in Dalton, Massachusetts: individual assignments on contract.",
+      "section_key": "individual"
+    },
+    {
+      "key": "micro",
+      "prompt": "Where did microteaching begin?",
+      "answer": "Stanford University, 1963 (Dwight Allen and colleagues); one skill, small class, short lesson with feedback.",
+      "section_key": "individual"
+    },
+    {
+      "key": "micro-cycle",
+      "prompt": "What is the Indian microteaching cycle length?",
+      "answer": "36 minutes: teach 6, feedback 6, replan 12, reteach 6, re-feedback 6.",
+      "section_key": "individual"
+    },
+    {
+      "key": "heuristic",
+      "prompt": "Who is linked with the heuristic method?",
+      "answer": "H.E. Armstrong: students find out for themselves, like discoverers.",
+      "section_key": "learner"
+    },
+    {
+      "key": "flipped",
+      "prompt": "What is a flipped classroom?",
+      "answer": "Students study content before class (videos, readings); class time is used for problems and discussion.",
+      "section_key": "modes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Choosing a method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A method is chosen to fit the **objective, learner, content and resources**. The syllabus groups methods as **teacher-centred versus learner-centred** and **offline versus online** (SWAYAM, SWAYAM Prabha, MOOCs). NEP 2020 asks higher education to move away from rote lecture towards **experiential, discussion-based and inquiry-driven** learning."
+        }
+      ]
+    },
+    {
+      "key": "teacher",
+      "title": "Teacher-centred methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Features",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "**Lecture**",
+              "Teacher presents; covers much content fast; suits large classes",
+              "One-way; passive learners"
+            ],
+            [
+              "**Lecture-cum-demonstration**",
+              "Teacher shows a process or experiment while explaining",
+              "Learners watch, not do"
+            ],
+            [
+              "**Team teaching**",
+              "Two or more teachers plan and teach one group",
+              "Needs coordination"
+            ],
+            [
+              "**Programmed instruction**",
+              "Small frames, active response, immediate feedback; linear (B.F. Skinner) or branching (N.A. Crowder)",
+              "Rigid content"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "learner",
+      "title": "Learner-centred methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Core idea"
+          ],
+          "rows": [
+            [
+              "**Discussion**",
+              "Exchange of views under teacher guidance"
+            ],
+            [
+              "**Seminar**",
+              "A student presents a paper; group discusses; chair sums up"
+            ],
+            [
+              "**Symposium**",
+              "Several experts present different aspects of one topic; little interaction"
+            ],
+            [
+              "**Panel discussion**",
+              "Experts converse informally before an audience under a moderator"
+            ],
+            [
+              "**Workshop**",
+              "Hands-on group work to produce something practical"
+            ],
+            [
+              "**Project method** (Kilpatrick)",
+              "Purposeful activity in a real setting; steps: situation, purposing, planning, executing, evaluating, recording"
+            ],
+            [
+              "**Problem-solving / problem-based learning**",
+              "Learning starts from a real problem"
+            ],
+            [
+              "**Case study**",
+              "Analysis of a real situation; common in law and management"
+            ],
+            [
+              "**Brainstorming** (Osborn)",
+              "Free generation of ideas; criticism deferred"
+            ],
+            [
+              "**Heuristic** (Armstrong)",
+              "Learner as discoverer"
+            ],
+            [
+              "**Role play and simulation**",
+              "Acting out or modelling real situations"
+            ],
+            [
+              "**Cooperative learning**",
+              "Small groups with shared goals; jigsaw technique (Elliot Aronson, 1971)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "individual",
+      "title": "Individualised and training techniques",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dalton Plan",
+              "text": "Helen **Parkhurst**, 1920: monthly contracts, subject laboratories, self-pacing."
+            },
+            {
+              "label": "Keller Plan (PSI)",
+              "text": "Fred **Keller**, 1968: personalised system of instruction, mastery before moving on, proctors."
+            },
+            {
+              "label": "Microteaching",
+              "text": "Stanford, **1963**: one skill (questioning, explaining, reinforcement, stimulus variation, blackboard writing) with 5 to 10 pupils for 5 to 10 minutes; Indian cycle **36 minutes**."
+            },
+            {
+              "label": "Tutorial",
+              "text": "Small-group or one-to-one guidance for remedial or enrichment work."
+            },
+            {
+              "label": "Mastery learning",
+              "text": "Benjamin **Bloom** (1968): most learners can master content if given enough time and corrective feedback; built on John Carroll's model of school learning (1963)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Choosing well**: knowledge objectives suit lecture and programmed instruction; skill objectives suit demonstration, workshop and microteaching; attitude objectives suit discussion and role play; higher-order thinking suits project, problem-based learning and case study. Large classes can combine a lecture with buzz groups or think-pair-share to restore interaction."
+        }
+      ]
+    },
+    {
+      "key": "modes",
+      "title": "Offline, online and blended modes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Blended learning** mixes face-to-face and online work; the **flipped classroom** moves content delivery outside class. UGC regulations allow students to earn a share of credits through **SWAYAM** courses; see the ICT note on digital initiatives in higher education for the platforms."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match each aim with a method: (a) cover the history of economic thought for 120 students in two weeks; (b) train B.Ed. students in the skill of questioning; (c) generate ideas for a campus waste plan; (d) analyse a company's failed merger.",
+          "steps": [
+            "(a) Large class, much content: **lecture**.",
+            "(b) One teaching skill with feedback: **microteaching**.",
+            "(c) Many ideas without judgment: **brainstorming**.",
+            "(d) Real situation analysed: **case study**."
+          ],
+          "answer": "Lecture; microteaching; brainstorming; case study."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seminar",
+            "definition": "One participant presents a prepared paper, followed by group discussion and a chair's summary."
+          },
+          "b": {
+            "term": "Symposium",
+            "definition": "Several speakers each present a different aspect of one theme, usually with limited discussion."
+          },
+          "difference": "One paper and debate versus several papers on aspects.",
+          "test": "Count the presenters and look for division of the topic.",
+          "common_error": "Calling a multi-speaker aspect-wise session a seminar."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify methods as teacher-centred or learner-centred; lecture and demonstration are teacher-centred."
+            },
+            {
+              "angle": "Match method with originator: project–Kilpatrick, Dalton–Parkhurst, brainstorming–Osborn, PSI–Keller."
+            },
+            {
+              "angle": "Arrange the steps of the project method in sequence."
+            },
+            {
+              "angle": "Statement set on microteaching: one skill at a time and a 36-minute cycle are correct."
+            },
+            {
+              "angle": "Pick the best method for a stated objective: problem-solving for higher-order thinking."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

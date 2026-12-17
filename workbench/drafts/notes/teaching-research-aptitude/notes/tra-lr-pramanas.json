@@ -1,0 +1,260 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-pramanas",
+  "title": "Pramanas: pratyaksha, shabda, upamana, arthapatti and anupalabdhi",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "bce65aa9-d4f1-432e-b822-6a4cab1a9c68",
+    "microtopic_name": "Pramanas"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Gautama (Akshapada), Nyaya Sutra, with Vatsyayana's Nyaya Bhashya",
+    "Annambhatta, Tarkasangraha and Dipika",
+    "S.C. Chatterjee and D.M. Datta, An Introduction to Indian Philosophy"
+  ],
+  "one_line": "Pratyaksha arises from sense-object contact; shabda is the word of a reliable person; upamana knows a name-object relation by similarity; arthapatti postulates; anupalabdhi knows absence by non-perception.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pratyaksha",
+      "prompt": "How does Nyaya define pratyaksha?",
+      "answer": "Knowledge produced by contact of sense organ with object, non-verbal, non-erroneous and definite (Nyaya Sutra 1.1.4).",
+      "section_key": "pratyaksha"
+    },
+    {
+      "key": "nirvikalpaka",
+      "prompt": "Distinguish nirvikalpaka and savikalpaka perception.",
+      "answer": "Nirvikalpaka is indeterminate, bare awareness without name or qualifier; savikalpaka is determinate, with name and qualification.",
+      "section_key": "pratyaksha"
+    },
+    {
+      "key": "apta",
+      "prompt": "What is shabda?",
+      "answer": "Knowledge from the statement of an apta, a reliable and trustworthy person.",
+      "section_key": "shabda"
+    },
+    {
+      "key": "conditions",
+      "prompt": "Name the four conditions of a meaningful sentence.",
+      "answer": "Akanksha (expectancy), yogyata (compatibility), sannidhi (proximity) and tatparya (intention).",
+      "section_key": "shabda"
+    },
+    {
+      "key": "upamana",
+      "prompt": "Give the classic example of upamana.",
+      "answer": "Told a gavaya (wild ox) looks like a cow, a person seeing such an animal in a forest knows 'this is a gavaya'.",
+      "section_key": "others"
+    },
+    {
+      "key": "arthapatti",
+      "prompt": "Give the classic example of arthapatti.",
+      "answer": "Fat Devadatta does not eat by day, so he must eat at night.",
+      "section_key": "others"
+    },
+    {
+      "key": "anupalabdhi",
+      "prompt": "What does anupalabdhi give knowledge of?",
+      "answer": "Absence (abhava): 'there is no jar on the floor', known by non-perception when it would have been perceived.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Six means in detail",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This note explains each pramana except inference, which has its own note on anumana. The framework of which school accepts which pramana is in the note on Indian logic: means of knowledge."
+        }
+      ]
+    },
+    {
+      "key": "pratyaksha",
+      "title": "Pratyaksha (perception)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nyaya Sutra **1.1.4**: perception is knowledge arising from **contact of sense and object** (indriyartha-sannikarsha), **non-verbal** (avyapadeshya), **non-erroneous** (avyabhichari) and **definite** (vyavasayatmaka)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Classification",
+            "Kinds"
+          ],
+          "rows": [
+            [
+              "By determinacy",
+              "**Nirvikalpaka** (indeterminate) and **savikalpaka** (determinate)"
+            ],
+            [
+              "By mode",
+              "**Laukika** (ordinary, through six senses: five external plus manas) and **alaukika** (extraordinary)"
+            ],
+            [
+              "Alaukika (Navya-Nyaya)",
+              "Samanyalakshana (of the universal), jnanalakshana (via past knowledge: 'fragrant sandalwood' seen), yogaja (yogic)"
+            ],
+            [
+              "Contacts (sannikarsha)",
+              "Six in Nyaya: samyoga, samyukta-samavaya, samyukta-samaveta-samavaya, samavaya, samaveta-samavaya, visheshanata"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shabda",
+      "title": "Shabda (verbal testimony)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shabda is knowledge from the words of an **apta**, a reliable person who knows the truth and speaks it. Nyaya divides it into **laukika** (worldly) and **vaidika** (Vedic); Mimamsa holds the Veda to be authorless (apaurusheya)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition of a sentence",
+            "Meaning",
+            "Fails in"
+          ],
+          "rows": [
+            [
+              "**Akanksha**",
+              "Words need one another to complete sense",
+              "'Cow horse man elephant'"
+            ],
+            [
+              "**Yogyata**",
+              "Meanings are compatible",
+              "'Wet the field with fire'"
+            ],
+            [
+              "**Sannidhi** (asatti)",
+              "Words heard close together in time",
+              "Words spoken hours apart"
+            ],
+            [
+              "**Tatparya**",
+              "The speaker's intended meaning",
+              "'Saindhava' (salt or horse) out of context"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Upamana, arthapatti, anupalabdhi",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pramana",
+            "Meaning",
+            "Classic example",
+            "Accepted by"
+          ],
+          "rows": [
+            [
+              "**Upamana** (comparison)",
+              "Knowledge of the relation between a name and its object through similarity",
+              "Gavaya resembles a cow",
+              "Nyaya, both Mimamsas, Advaita"
+            ],
+            [
+              "**Arthapatti** (postulation)",
+              "Assuming a fact to resolve an apparent conflict",
+              "Fat Devadatta fasts by day, so eats at night",
+              "Both Mimamsas, Advaita"
+            ],
+            [
+              "**Anupalabdhi** (non-apprehension)",
+              "Direct knowledge of absence",
+              "No jar on the floor",
+              "Bhatta Mimamsa, Advaita"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Name the pramana: (a) 'There is no book on this table'; (b) 'The doctor says this medicine cures fever, so I know it does'; (c) 'He is alive but not at home, so he must be elsewhere'; (d) 'I see a blue pot'.",
+          "steps": [
+            "(a) Absence known by non-perception: **anupalabdhi**.",
+            "(b) Word of a reliable person: **shabda**.",
+            "(c) Postulating a fact to reconcile two facts: **arthapatti**.",
+            "(d) Sense-object contact: **pratyaksha** (savikalpaka)."
+          ],
+          "answer": "Anupalabdhi; shabda; arthapatti; pratyaksha."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Arthapatti",
+            "definition": "Postulating an unseen fact to explain an apparent contradiction between known facts."
+          },
+          "b": {
+            "term": "Anumana",
+            "definition": "Inferring a fact from a mark (hetu) invariably accompanied by it (vyapti)."
+          },
+          "difference": "Resolving conflict versus following concomitance.",
+          "test": "Is there a contradiction to resolve, or a sign with a universal rule?",
+          "common_error": "Treating the fat Devadatta case as ordinary inference, which is the Nyaya view, not the Mimamsa one."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is upamana a separate pramana for Nyaya?",
+              "a": "Because perception alone shows the animal and testimony alone gives the description; only their combination through recognised similarity yields the new knowledge that this animal is what the word 'gavaya' names."
+            },
+            {
+              "q": "How does Nyaya handle arthapatti and anupalabdhi?",
+              "a": "Nyaya reduces arthapatti to anumana (a negative-only inference) and treats knowledge of absence as a form of perception through the visheshanata contact, so it needs only four pramanas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match pramana with example: gavaya–upamana, fat Devadatta–arthapatti, absent jar–anupalabdhi."
+            },
+            {
+              "angle": "Match condition of sentence with meaning: akanksha–expectancy, yogyata–compatibility."
+            },
+            {
+              "angle": "Statement set on pratyaksha: 'nirvikalpaka includes the name of the object' is false."
+            },
+            {
+              "angle": "Assertion–reason: Nyaya does not need anupalabdhi because absence is perceived."
+            },
+            {
+              "angle": "Identify which school accepts arthapatti but not anupalabdhi: Prabhakara Mimamsa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

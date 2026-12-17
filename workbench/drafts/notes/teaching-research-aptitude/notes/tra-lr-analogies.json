@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-analogies",
+  "title": "Analogies: analogical arguments and verbal analogy questions",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "592ed709-f317-4d4f-bbf1-f3bb88f65f96",
+    "microtopic_name": "Analogies"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Irving M. Copi, Carl Cohen and Kenneth McMahon, Introduction to Logic",
+    "Patrick J. Hurley, A Concise Introduction to Logic"
+  ],
+  "one_line": "An argument from analogy is inductive: more, more varied and more relevant shared respects strengthen it, disanalogies weaken it; analogy questions test relationships between pairs.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "inductive",
+      "prompt": "Is an argument from analogy deductive or inductive?",
+      "answer": "Inductive: it claims probability, not necessity.",
+      "section_key": "argument"
+    },
+    {
+      "key": "relevance",
+      "prompt": "Which criterion matters most in judging an analogy?",
+      "answer": "Relevance of the shared respects to the inferred property.",
+      "section_key": "argument"
+    },
+    {
+      "key": "disanalogy",
+      "prompt": "What is a disanalogy?",
+      "answer": "A difference between the compared cases that weakens the inference.",
+      "section_key": "argument"
+    },
+    {
+      "key": "modest",
+      "prompt": "How does the modesty of the conclusion affect strength?",
+      "answer": "A more modest conclusion relative to the premises makes the analogy stronger.",
+      "section_key": "argument"
+    },
+    {
+      "key": "method",
+      "prompt": "What is the first step in a verbal analogy?",
+      "answer": "State the exact relationship in the given pair as a sentence, then test each option against it.",
+      "section_key": "verbal"
+    },
+    {
+      "key": "false",
+      "prompt": "What is a false analogy?",
+      "answer": "An informal fallacy where cases share only superficial or irrelevant similarities.",
+      "section_key": "argument"
+    },
+    {
+      "key": "types",
+      "prompt": "Name four common analogy relationships.",
+      "answer": "Synonym, antonym, part to whole, worker to tool, cause to effect, product to raw material, degree, function.",
+      "section_key": "verbal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two meanings in the syllabus",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Analogies' covers two things: the **argument from analogy** (a form of inductive reasoning examined in logic) and **analogy questions** (A : B :: C : ?), which test recognition of relationships. NET asks both."
+        }
+      ]
+    },
+    {
+      "key": "argument",
+      "title": "Arguments from analogy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Form: entities **a, b, c and d** share properties **P and Q**; a, b and c also have **R**; therefore d probably has R. It is used in law (precedent), medicine (animal trials), science (models) and daily life."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Criterion (Copi)",
+            "Effect on strength"
+          ],
+          "rows": [
+            [
+              "Number of entities compared",
+              "More cases, stronger"
+            ],
+            [
+              "Variety among the cases",
+              "More variety among the premise cases, stronger"
+            ],
+            [
+              "Number of shared respects",
+              "More similarities, stronger"
+            ],
+            [
+              "**Relevance** of the respects",
+              "Most important; irrelevant similarities add nothing"
+            ],
+            [
+              "Disanalogies",
+              "Relevant differences weaken"
+            ],
+            [
+              "Modesty of the conclusion",
+              "A weaker claim is easier to support"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "False analogy",
+              "text": "Relying on superficial similarity: 'A university is like a factory, so students should be treated as products.'"
+            },
+            {
+              "label": "Refutation by logical analogy",
+              "text": "Show the same form leads to an obvious falsehood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "verbal",
+      "title": "Verbal analogy questions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Relationship",
+            "Example pair"
+          ],
+          "rows": [
+            [
+              "Synonym",
+              "Brave : Courageous"
+            ],
+            [
+              "Antonym",
+              "Ascend : Descend"
+            ],
+            [
+              "Part to whole",
+              "Page : Book"
+            ],
+            [
+              "Worker to tool",
+              "Surgeon : Scalpel"
+            ],
+            [
+              "Worker to product",
+              "Poet : Poem"
+            ],
+            [
+              "Cause to effect",
+              "Virus : Infection"
+            ],
+            [
+              "Raw material to product",
+              "Cotton : Cloth"
+            ],
+            [
+              "Degree or intensity",
+              "Warm : Hot"
+            ],
+            [
+              "Function",
+              "Pen : Write"
+            ],
+            [
+              "Individual to group",
+              "Cow : Herd; Fish : School"
+            ],
+            [
+              "Young one",
+              "Lion : Cub"
+            ],
+            [
+              "Instrument to measure",
+              "Barometer : Pressure"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "(1) Make a precise sentence: 'a barometer measures atmospheric pressure'. (2) Apply it to each option. (3) If more than one fits, make the sentence narrower. (4) Check order: A : B must match C : D, not D : C."
+            },
+            {
+              "label": "Number and letter analogies",
+              "text": "Find the operation that turns the first term into the second (squares, cubes, +n, letter positions) and apply it to the third."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Thermometer : Temperature :: Seismograph : ? (A) Earthquake (B) Ground vibration (C) Richter (D) Tremor",
+          "steps": [
+            "Sentence: a thermometer measures temperature (a quantity).",
+            "A seismograph records ground motion (seismic waves).",
+            "'Earthquake' is an event, 'Richter' a scale, 'tremor' a type of event.",
+            "The measured quantity is ground vibration."
+          ],
+          "answer": "(B) Ground vibration."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Judge the analogy: 'A new drug cured the disease in mice, rats and monkeys, which share the relevant metabolic pathway with humans; so it will probably cure humans.'",
+          "steps": [
+            "Several entities (three species) with variety.",
+            "Shared respect (metabolic pathway) is relevant.",
+            "Conclusion is modest: 'probably'.",
+            "Disanalogies (dosage, side-effects) remain."
+          ],
+          "answer": "Fairly strong inductive analogy, weakened by any relevant disanalogy."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Argument from analogy",
+            "definition": "Inductive inference that a case has a property because similar cases have it."
+          },
+          "b": {
+            "term": "False analogy",
+            "definition": "Fallacy: the cases are alike only in irrelevant or superficial ways."
+          },
+          "difference": "Relevant versus irrelevant similarity.",
+          "test": "Ask whether the shared respects cause or explain the inferred property.",
+          "common_error": "Calling every analogy a fallacy."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Where is analogy used in serious reasoning?",
+              "a": "Law reasons from precedent (a new case is decided like a relevantly similar earlier one); medicine tests drugs on animals before humans; teachers explain electric current by analogy with water flow. Each use is only as strong as the relevance of the shared features."
+            },
+            {
+              "q": "What if two options fit the stem relationship?",
+              "a": "Make the relationship more specific. 'Author : Book' fits many pairs as 'makes', but 'Sculptor : Statue' fits 'creates an original work' more closely than 'Baker : Bread', which is a routine product."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: 'more relevant similarities strengthen an analogy' and 'a more modest conclusion strengthens it' are both true."
+            },
+            {
+              "angle": "Pick the pair with the same relationship as the stem; trap options reverse the order."
+            },
+            {
+              "angle": "Assertion–reason: analogy is inductive because its conclusion is only probable."
+            },
+            {
+              "angle": "Number analogy: 4 : 64 :: 5 : 125 (cubes); trap gives 25."
+            },
+            {
+              "angle": "Identify a false analogy in a short policy argument."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

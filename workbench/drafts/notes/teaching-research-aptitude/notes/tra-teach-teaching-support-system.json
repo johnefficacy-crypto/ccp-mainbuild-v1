@@ -1,0 +1,254 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-teaching-support-system",
+  "title": "Teaching support system: traditional, modern and ICT-based",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "6ce14864-6c55-48dc-988e-40f7c5e09ca3",
+    "microtopic_name": "Teaching Support System"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "Edgar Dale, Audio-Visual Methods in Teaching (1946; 3rd edition 1969)",
+    "S.K. Mangal, Essentials of Educational Technology; J.C. Aggarwal, Principles, Methods and Techniques of Teaching",
+    "UGC (Credit Framework for Online Learning Courses through SWAYAM) Regulations, 2021"
+  ],
+  "one_line": "Support systems run from traditional aids through modern projected aids to ICT-based platforms; Dale's Cone of Experience ranks experiences from direct to verbal symbols.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "dale",
+      "prompt": "What lies at the base of Dale's Cone of Experience?",
+      "answer": "Direct, purposeful experiences; verbal symbols lie at the top, as the most abstract.",
+      "section_key": "cone"
+    },
+    {
+      "key": "dale-year",
+      "prompt": "When did Dale first publish the cone?",
+      "answer": "1946, in Audio-Visual Methods in Teaching.",
+      "section_key": "cone"
+    },
+    {
+      "key": "myth",
+      "prompt": "Did Dale attach retention percentages to the cone?",
+      "answer": "No. Figures like 'remember 10% of what we read' were added later by others and are not Dale's.",
+      "section_key": "cone"
+    },
+    {
+      "key": "projected",
+      "prompt": "Give two projected aids.",
+      "answer": "Overhead projector, LCD or DLP projector, slide projector, epidiascope, film projector.",
+      "section_key": "types"
+    },
+    {
+      "key": "hardware",
+      "prompt": "What is the hardware approach to educational technology?",
+      "answer": "Use of machines and equipment (projectors, computers, TV) to mechanise and extend teaching.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "software",
+      "prompt": "What is the software approach?",
+      "answer": "Use of principles of learning and teaching: programmed instruction, task analysis, objectives; also called instructional technology.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "lms",
+      "prompt": "Name two learning management systems.",
+      "answer": "Moodle (open source), Google Classroom, Blackboard, Canvas.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What a support system is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **teaching support system** is everything outside the teacher's voice that helps learners perceive, understand and retain: aids, equipment, materials and platforms. The syllabus divides it into **traditional, modern and ICT-based**."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The three groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Examples",
+            "Strength"
+          ],
+          "rows": [
+            [
+              "**Traditional**",
+              "Chalkboard, charts, maps, models, specimens, flannel board, bulletin board, textbooks",
+              "Cheap, no power needed"
+            ],
+            [
+              "**Modern**",
+              "Overhead projector, slide and film projectors, epidiascope, radio, television, tape recorder",
+              "Larger audience; motion and sound"
+            ],
+            [
+              "**ICT-based**",
+              "Computer, LCD projector, interactive whiteboard, learning management systems (Moodle), MOOCs, e-content, virtual labs, video conferencing",
+              "Interactivity, anytime access, scale"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Sense classification",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Audio**",
+              "Radio, podcasts, audio recordings, Gyan Vani-style broadcasts"
+            ],
+            [
+              "**Visual**",
+              "Charts, slides, pictures, OHP transparencies"
+            ],
+            [
+              "**Audio-visual**",
+              "Television, films, video lectures, multimedia"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Projected aids",
+              "text": "Need light and a screen: OHP, LCD projector, slides, film."
+            },
+            {
+              "label": "Non-projected aids",
+              "text": "Chalkboard, charts, models, real objects, globes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cone",
+      "title": "Edgar Dale's Cone of Experience",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Good aids are **relevant, accurate, visible to all, simple and used at the right moment**; they are removed once used so they do not distract. Charts follow one idea each; slides carry key words, not paragraphs."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edgar **Dale** (**1946**) arranged learning experiences by **concreteness**: the base is most concrete and the apex most abstract. Dale himself warned that the cone is a visual metaphor, not a ranking of value; teachers should move learners up and down it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Position",
+            "Experience (simplified)"
+          ],
+          "rows": [
+            [
+              "Base (most concrete)",
+              "Direct purposeful experiences; contrived experiences (models, simulations); dramatised experiences"
+            ],
+            [
+              "Middle",
+              "Demonstrations; field trips; exhibits; television and motion pictures; recordings, radio and still pictures"
+            ],
+            [
+              "Apex (most abstract)",
+              "Visual symbols (charts, maps); **verbal symbols** (words)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Rank for concreteness: (a) a lecture describing photosynthesis; (b) a lab experiment on leaf starch; (c) a documentary on plant growth; (d) a labelled diagram of a leaf.",
+          "steps": [
+            "Lab experiment is direct experience: base.",
+            "Documentary is motion pictures: middle.",
+            "Labelled diagram is a visual symbol: near the apex.",
+            "Lecture is verbal symbols: the apex."
+          ],
+          "answer": "Most to least concrete: (b), (c), (d), (a)."
+        }
+      ]
+    },
+    {
+      "key": "approaches",
+      "title": "Approaches to educational technology",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hardware approach",
+            "definition": "Physical equipment and media (projectors, computers, TV) used to deliver teaching to more learners."
+          },
+          "b": {
+            "term": "Software approach",
+            "definition": "Learning principles and instructional design (objectives, programmed learning, feedback) used to plan teaching."
+          },
+          "difference": "Machines versus methods.",
+          "test": "Ask whether the example is a device or a design principle.",
+          "common_error": "Calling a computer program 'software approach' just because it is software."
+        },
+        {
+          "type": "paragraph",
+          "text": "A **systems approach** treats teaching as an input–process–output system with feedback and combines both."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which aid is best?",
+              "a": "No aid is best in itself. Choose by objective, group size and resources: a real specimen for a small biology class, a projected diagram for 200 students, a recorded lecture for revision. An aid supports the teacher's explanation; it does not replace it."
+            },
+            {
+              "q": "How do ICT-based systems differ from modern aids?",
+              "a": "Modern aids such as the OHP and television broadcast one way. ICT-based systems add interaction, storage and tracking: a learning management system records submissions, runs quizzes and gives analytics, and MOOCs let learners study at their own pace."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Order Dale's cone from concrete to abstract; distractors invert demonstration and field trip."
+            },
+            {
+              "angle": "Statement set: 'Dale assigned retention percentages to each band' is false."
+            },
+            {
+              "angle": "Classify aids as audio, visual or audio-visual; radio is audio, a chart is visual."
+            },
+            {
+              "angle": "Match approach with example: hardware–LCD projector; software–programmed instruction."
+            },
+            {
+              "angle": "Assertion–reason: ICT-based aids widen access because content can be reused asynchronously."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

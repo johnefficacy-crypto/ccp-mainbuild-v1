@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-concept-objectives-levels",
+  "title": "Teaching: concept, objectives, levels and characteristics",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "51b746a0-5d36-40dc-ac38-118d148a5961",
+    "microtopic_name": "Teaching: Concept, Objectives, Levels and Characteristics"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "B.S. Bloom (ed.), Taxonomy of Educational Objectives, Handbook I: Cognitive Domain (1956); L.W. Anderson and D.R. Krathwohl (eds.), revised taxonomy (2001)",
+    "S.K. Mangal, Essentials of Educational Technology; J.C. Aggarwal, Principles, Methods and Techniques of Teaching"
+  ],
+  "one_line": "Teaching moves through memory (Herbart), understanding (Morrison) and reflective (Hunt) levels; its objectives follow Bloom's cognitive, affective and psychomotor domains.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "memory",
+      "prompt": "Which thinker is linked with the memory level of teaching?",
+      "answer": "Johann Friedrich Herbart; his five formal steps are preparation, presentation, comparison (association), generalisation and application.",
+      "section_key": "levels"
+    },
+    {
+      "key": "understanding",
+      "prompt": "Who gave the understanding-level model of teaching?",
+      "answer": "Henry Clinton Morrison: exploration, presentation, assimilation, organisation and recitation.",
+      "section_key": "levels"
+    },
+    {
+      "key": "reflective",
+      "prompt": "Who is linked with the reflective level of teaching?",
+      "answer": "Morris L. Bigge and Maurice P. Hunt; it is problem-centred and the most thoughtful level.",
+      "section_key": "levels"
+    },
+    {
+      "key": "bloom-1956",
+      "prompt": "List the six levels of Bloom's original cognitive domain (1956).",
+      "answer": "Knowledge, comprehension, application, analysis, synthesis, evaluation.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "revised",
+      "prompt": "What is the top level of the revised taxonomy (2001)?",
+      "answer": "Create; Anderson and Krathwohl used verbs and placed create above evaluate.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "phases",
+      "prompt": "Name Philip Jackson's three phases of teaching.",
+      "answer": "Pre-active (planning), interactive (classroom delivery) and post-active (evaluation and reflection).",
+      "section_key": "concept"
+    },
+    {
+      "key": "affective",
+      "prompt": "What are the five levels of the affective domain?",
+      "answer": "Receiving, responding, valuing, organisation, characterisation by a value (Krathwohl, Bloom and Masia, 1964).",
+      "section_key": "objectives"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Concept and characteristics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Teaching is a planned, interactive process that causes **learning**; N.L. Gage described it as interpersonal influence aimed at changing another person's behaviour potential. It is called **both an art and a science**: an art in its delivery, a science in its observable, testable principles."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bipolar view",
+              "text": "John Adams: teacher and pupil are the two poles."
+            },
+            {
+              "label": "Tripolar view",
+              "text": "John Dewey added the **social environment**; Bloom's version uses objectives, learning experiences and evaluation."
+            },
+            {
+              "label": "Phases",
+              "text": "Philip W. Jackson (*Life in Classrooms*, 1968): **pre-active, interactive, post-active**."
+            },
+            {
+              "label": "Characteristics",
+              "text": "Goal-directed, interactive, diagnostic and remedial, observable and measurable, a professional activity that can be improved by feedback (microteaching)."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Teaching",
+              "definition": "Activity intended to bring about learning; open to the learner's reasoning."
+            },
+            {
+              "term": "Instruction",
+              "definition": "Part of teaching: the organised delivery of content."
+            },
+            {
+              "term": "Training",
+              "definition": "Shaping specific skills or habits by practice."
+            },
+            {
+              "term": "Indoctrination",
+              "definition": "Instilling beliefs without allowing questioning; the opposite of rational teaching."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Objectives: Bloom's domains",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Concern",
+            "Levels (lowest to highest)"
+          ],
+          "rows": [
+            [
+              "**Cognitive** (Bloom, 1956)",
+              "Head: knowledge and thinking",
+              "Knowledge, comprehension, application, analysis, synthesis, evaluation"
+            ],
+            [
+              "Cognitive, **revised** (Anderson and Krathwohl, 2001)",
+              "Verbs, not nouns",
+              "Remember, understand, apply, analyse, evaluate, **create**"
+            ],
+            [
+              "**Affective** (Krathwohl, Bloom, Masia, 1964)",
+              "Heart: feelings, attitudes, values",
+              "Receiving, responding, valuing, organisation, characterisation"
+            ],
+            [
+              "**Psychomotor** (Simpson, 1972; Dave, 1970)",
+              "Hand: physical skills",
+              "Dave: imitation, manipulation, precision, articulation, naturalisation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Objectives are written as **observable behaviours** (Robert Mager): 'the student will be able to classify …', not 'the student will understand'."
+            },
+            {
+              "text": "The **teaching maxims** order content: known to unknown, simple to complex, concrete to abstract, particular to general, whole to part, analysis to synthesis, empirical to rational, psychological to logical."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "Levels of teaching",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Proponent",
+            "Nature",
+            "Learner role"
+          ],
+          "rows": [
+            [
+              "**Memory**",
+              "Herbart",
+              "Rote recall of facts; thoughtless",
+              "Passive"
+            ],
+            [
+              "**Understanding**",
+              "Morrison",
+              "Grasping relationships and principles; memory plus insight",
+              "Moderately active"
+            ],
+            [
+              "**Reflective**",
+              "Bigge and Hunt",
+              "Problem-centred; critical and creative thinking",
+              "Most active; teacher is a guide"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The levels are **sequential**: understanding presupposes memory, reflection presupposes understanding. Reflective teaching suits higher education, where the syllabus asks for **critical thinking and research orientation**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A lecturer wants students to design an experiment to test whether a fertiliser raises yield. Which Bloom level (revised) and which teaching level?",
+          "steps": [
+            "Designing something new is producing an original product.",
+            "In the revised taxonomy that is **create**, the top level.",
+            "Problem-solving with learner initiative is the **reflective** level."
+          ],
+          "answer": "Create (revised Bloom); reflective level of teaching."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Synthesis (1956)",
+            "definition": "Fifth level of the original taxonomy: putting parts together into a new whole."
+          },
+          "b": {
+            "term": "Create (2001)",
+            "definition": "Top level of the revised taxonomy: generating, planning or producing something new."
+          },
+          "difference": "Create replaced synthesis and moved above evaluate.",
+          "test": "Check which taxonomy the question names: original or revised.",
+          "common_error": "Placing evaluation at the top of the revised taxonomy."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is teaching the same as learning?",
+              "a": "No. Teaching is an intentional activity; learning is a change in the learner's behaviour or understanding. Learning can happen without teaching (self-study, experience), and teaching can fail to produce learning. Good teaching is judged by the learning it causes, which is why objectives are written as learner outcomes."
+            },
+            {
+              "q": "Why does NET ask about maxims?",
+              "a": "Maxims are the rules of thumb for sequencing a lesson. Questions give a classroom move (starting with a local example before a national law) and ask which maxim it follows: here, known to unknown and concrete to abstract."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "net-paper1-pattern",
+              "claim": "UGC NET Paper 1 pattern",
+              "value": "50 compulsory MCQs, 2 marks each (100 marks); no negative marking",
+              "as_of": "2024-08-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Testing Agency"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match level of teaching with proponent: memory–Herbart, understanding–Morrison, reflective–Hunt; distractors swap Morrison and Hunt."
+            },
+            {
+              "angle": "Arrange Bloom's cognitive levels in order; the trap mixes original synthesis with revised create."
+            },
+            {
+              "angle": "Assertion–reason: 'teaching is both art and science' with a reason about measurability."
+            },
+            {
+              "angle": "Statement set on phases of teaching: planning is pre-active, not interactive."
+            },
+            {
+              "angle": "Identify the domain of an objective such as 'develops appreciation for poetry' (affective, not cognitive)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

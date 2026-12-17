@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-mdgs-and-sdgs",
+  "title": "Development and environment: Millennium and Sustainable Development Goals",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "88c0ad85-2076-4a1e-a5ad-dd4c3826108c",
+    "microtopic_name": "Development and environment: Millennium and Sustainable development goals"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "United Nations Millennium Declaration (General Assembly resolution 55/2, 2000)",
+    "United Nations General Assembly resolution 70/1, Transforming our world: the 2030 Agenda for Sustainable Development (2015)",
+    "NITI Aayog, SDG India Index reports"
+  ],
+  "one_line": "The eight MDGs (2000–2015) targeted poverty in developing countries; the 17 SDGs with 169 targets (adopted 2015) apply to all countries until 2030; NITI Aayog tracks Indian States.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "brundtland",
+      "prompt": "What is the Brundtland definition of sustainable development?",
+      "answer": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Our Common Future, 1987).",
+      "section_key": "context"
+    },
+    {
+      "key": "mdg-count",
+      "prompt": "How many MDGs were there, and what period did they cover?",
+      "answer": "Eight goals, from the Millennium Declaration of September 2000 to 2015.",
+      "section_key": "mdgs"
+    },
+    {
+      "key": "sdg-count",
+      "prompt": "How many SDGs and targets are there?",
+      "answer": "17 goals and 169 targets, adopted on 25 September 2015 for 2030.",
+      "section_key": "sdgs"
+    },
+    {
+      "key": "five-p",
+      "prompt": "What are the five Ps of the 2030 Agenda?",
+      "answer": "People, planet, prosperity, peace and partnership.",
+      "section_key": "sdgs"
+    },
+    {
+      "key": "sdg13",
+      "prompt": "Which SDG is climate action?",
+      "answer": "SDG 13; SDG 14 is life below water and SDG 15 life on land.",
+      "section_key": "sdgs"
+    },
+    {
+      "key": "index",
+      "prompt": "Who publishes the SDG India Index?",
+      "answer": "NITI Aayog; the first edition was released in December 2018.",
+      "section_key": "india"
+    },
+    {
+      "key": "rio20",
+      "prompt": "Which conference launched the SDG process?",
+      "answer": "Rio+20, the UN Conference on Sustainable Development (2012), outcome 'The Future We Want'.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From growth to sustainable development",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Stockholm Conference",
+              "1972",
+              "First UN conference on the human environment; UNEP set up"
+            ],
+            [
+              "Limits to Growth (Club of Rome)",
+              "1972",
+              "Warned of resource limits"
+            ],
+            [
+              "Brundtland Report, *Our Common Future*",
+              "1987",
+              "Defined sustainable development"
+            ],
+            [
+              "Rio Earth Summit",
+              "1992",
+              "Agenda 21, UNFCCC, CBD"
+            ],
+            [
+              "Millennium Declaration",
+              "2000",
+              "MDGs"
+            ],
+            [
+              "Rio+20",
+              "2012",
+              "'The Future We Want'; SDG process launched"
+            ],
+            [
+              "2030 Agenda",
+              "2015",
+              "SDGs adopted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mdgs",
+      "title": "Millennium Development Goals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "MDG",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "1",
+              "Eradicate extreme poverty and hunger"
+            ],
+            [
+              "2",
+              "Achieve universal primary education"
+            ],
+            [
+              "3",
+              "Promote gender equality and empower women"
+            ],
+            [
+              "4",
+              "Reduce child mortality"
+            ],
+            [
+              "5",
+              "Improve maternal health"
+            ],
+            [
+              "6",
+              "Combat HIV/AIDS, malaria and other diseases"
+            ],
+            [
+              "7",
+              "Ensure environmental sustainability"
+            ],
+            [
+              "8",
+              "Global partnership for development"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "MDGs had **8 goals, 21 targets and 60 indicators**, focused on **developing countries** and largely set top-down."
+        }
+      ]
+    },
+    {
+      "key": "sdgs",
+      "title": "Sustainable Development Goals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "SDG",
+            "Theme",
+            "SDG",
+            "Theme"
+          ],
+          "rows": [
+            [
+              "1",
+              "No poverty",
+              "10",
+              "Reduced inequalities"
+            ],
+            [
+              "2",
+              "Zero hunger",
+              "11",
+              "Sustainable cities and communities"
+            ],
+            [
+              "3",
+              "Good health and well-being",
+              "12",
+              "Responsible consumption and production"
+            ],
+            [
+              "4",
+              "Quality education",
+              "13",
+              "Climate action"
+            ],
+            [
+              "5",
+              "Gender equality",
+              "14",
+              "Life below water"
+            ],
+            [
+              "6",
+              "Clean water and sanitation",
+              "15",
+              "Life on land"
+            ],
+            [
+              "7",
+              "Affordable and clean energy",
+              "16",
+              "Peace, justice and strong institutions"
+            ],
+            [
+              "8",
+              "Decent work and economic growth",
+              "17",
+              "Partnerships for the goals"
+            ],
+            [
+              "9",
+              "Industry, innovation and infrastructure",
+              "",
+              ""
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Adopted by UN General Assembly resolution **70/1** on **25 September 2015**; in force from 1 January 2016 to **2030**."
+            },
+            {
+              "text": "**Universal** (all countries), **integrated** and guided by **'leave no one behind'**; the **five Ps**: people, planet, prosperity, peace, partnership."
+            },
+            {
+              "text": "Reviewed at the **High-Level Political Forum**; countries present **Voluntary National Reviews** (India in 2017 and 2020)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's monitoring",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The general-knowledge note on the Sustainable Development Goals lists the goals for awareness questions; this note sets them against the MDGs and the development–environment debate. **NITI Aayog** coordinates SDGs; **MoSPI** maintains the National Indicator Framework. The **SDG India Index** (first released **December 2018**) scores States and Union Territories from 0 to 100."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sdg-index",
+              "claim": "SDG India Index 2023–24: national composite score",
+              "value": "71 (up from 66 in 2020–21); Kerala and Uttarakhand top with 79",
+              "as_of": "2024-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NITI Aayog"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Map these programmes to SDGs: (a) Jal Jeevan Mission; (b) PM Ujjwala Yojana; (c) Beti Bachao Beti Padhao; (d) National Solar Mission.",
+          "steps": [
+            "(a) Tap water: **SDG 6** clean water and sanitation.",
+            "(b) Clean cooking gas: **SDG 7** clean energy (and SDG 3 health).",
+            "(c) Girls' survival and education: **SDG 5** gender equality (and SDG 4).",
+            "(d) Solar power: **SDG 7**, contributing to **SDG 13**."
+          ],
+          "answer": "SDG 6; SDG 7; SDG 5; SDG 7 and 13."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MDGs",
+            "definition": "Eight goals for 2000–2015, aimed at developing countries, mostly social."
+          },
+          "b": {
+            "term": "SDGs",
+            "definition": "Seventeen goals for 2016–2030, universal, covering social, economic and environmental dimensions."
+          },
+          "difference": "Eight developing-country goals versus seventeen universal goals.",
+          "test": "If the stem says 'all countries' or '169 targets', it is the SDGs.",
+          "common_error": "Saying SDGs apply only to developing countries."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How is the SDG India Index scored?",
+              "a": "Each State gets a score from 0 to 100 on each goal and a composite score; States are grouped as aspirant (0–49), performer (50–64), front-runner (65–99) and achiever (100)."
+            },
+            {
+              "q": "Is SDG 4 relevant to higher education?",
+              "a": "Yes. Target 4.3 asks for equal access to affordable, quality technical, vocational and tertiary education, including university, which links to NEP 2020's GER goal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match SDG number with theme: 13–climate action, 14–life below water, 16–peace and institutions."
+            },
+            {
+              "angle": "Arrange milestones chronologically: Stockholm, Brundtland, Rio, Millennium Declaration, Rio+20, 2030 Agenda."
+            },
+            {
+              "angle": "Statement set: 'SDGs have 169 targets' is true; '21 targets' belongs to the MDGs."
+            },
+            {
+              "angle": "Expand the five Ps of the 2030 Agenda."
+            },
+            {
+              "angle": "Assertion–reason: SDGs are universal because sustainability challenges affect all countries."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

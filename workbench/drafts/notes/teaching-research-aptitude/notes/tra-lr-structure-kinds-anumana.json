@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-structure-kinds-anumana",
+  "title": "Anumana: structure, five-membered syllogism and kinds",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "a1509927-b733-467d-b5a5-721f6b9a4a84",
+    "microtopic_name": "Structure and kinds of Anumana"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Gautama (Akshapada), Nyaya Sutra, with Vatsyayana's Nyaya Bhashya",
+    "Annambhatta, Tarkasangraha and Dipika",
+    "S.C. Chatterjee and D.M. Datta, An Introduction to Indian Philosophy"
+  ],
+  "one_line": "Anumana infers the sadhya in the paksha through a hetu pervaded by it (vyapti); Nyaya's five-membered syllogism runs pratijna, hetu, udaharana, upanaya, nigamana; fallacious reasons are hetvabhasa.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "terms",
+      "prompt": "Name the three terms of anumana.",
+      "answer": "Paksha (minor term, the subject), sadhya (major term, what is proved) and hetu or linga (middle term, the reason).",
+      "section_key": "structure"
+    },
+    {
+      "key": "vyapti",
+      "prompt": "What is vyapti?",
+      "answer": "Invariable concomitance between hetu and sadhya: wherever there is smoke, there is fire.",
+      "section_key": "structure"
+    },
+    {
+      "key": "five",
+      "prompt": "List the five members of the Nyaya syllogism.",
+      "answer": "Pratijna (proposition), hetu (reason), udaharana (example), upanaya (application), nigamana (conclusion).",
+      "section_key": "avayava"
+    },
+    {
+      "key": "svartha",
+      "prompt": "Distinguish svarthanumana and pararthanumana.",
+      "answer": "Svarthanumana is inference for oneself; pararthanumana is inference for others, stated in the five-membered form.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "sutra-kinds",
+      "prompt": "What three kinds of inference does the Nyaya Sutra name?",
+      "answer": "Purvavat (cause to effect), sheshavat (effect to cause) and samanyatodrishta (from common observation).",
+      "section_key": "kinds"
+    },
+    {
+      "key": "navya",
+      "prompt": "Give the Navya-Nyaya classification by vyapti.",
+      "answer": "Kevalanvayi (only positive), kevalavyatireki (only negative) and anvayavyatireki (both).",
+      "section_key": "kinds"
+    },
+    {
+      "key": "hetvabhasa",
+      "prompt": "Name the five hetvabhasas.",
+      "answer": "Savyabhichara, viruddha, satpratipaksha, asiddha and badhita.",
+      "section_key": "fallacies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "Structure of anumana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Anumana** means 'knowledge that follows' (anu, after; mana, knowledge). One knows the **sadhya** in the **paksha** by seeing the **hetu** there and remembering the **vyapti**. The decisive step is **paramarsha** (consideration): 'the hill has smoke, which is pervaded by fire'."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Paksha",
+              "definition": "The subject of inference; the hill."
+            },
+            {
+              "term": "Sadhya",
+              "definition": "The property to be proved; fire."
+            },
+            {
+              "term": "Hetu (linga)",
+              "definition": "The reason or mark; smoke."
+            },
+            {
+              "term": "Vyapti",
+              "definition": "Invariable concomitance of hetu with sadhya."
+            },
+            {
+              "term": "Sapaksha",
+              "definition": "A similar instance where the sadhya is known to be present; a kitchen."
+            },
+            {
+              "term": "Vipaksha",
+              "definition": "A dissimilar instance where the sadhya is known to be absent; a lake."
+            },
+            {
+              "term": "Paramarsha",
+              "definition": "Knowledge of the hetu in the paksha as qualified by vyapti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "avayava",
+      "title": "Five-membered syllogism (pancavayava)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Member",
+            "Function",
+            "Example"
+          ],
+          "rows": [
+            [
+              "1. **Pratijna**",
+              "Thesis to be proved",
+              "The hill has fire"
+            ],
+            [
+              "2. **Hetu**",
+              "Reason",
+              "Because it has smoke"
+            ],
+            [
+              "3. **Udaharana**",
+              "Universal rule with example",
+              "Whatever has smoke has fire, as in a kitchen"
+            ],
+            [
+              "4. **Upanaya**",
+              "Application to the case",
+              "This hill has smoke pervaded by fire"
+            ],
+            [
+              "5. **Nigamana**",
+              "Conclusion",
+              "Therefore the hill has fire"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compared with Aristotle's three-part syllogism, the Nyaya form repeats the thesis as conclusion and joins a **universal rule to a concrete example**, combining deduction with induction. Buddhist logicians (Dignaga, Dharmakirti) reduced the form to two or three members."
+        }
+      ]
+    },
+    {
+      "key": "kinds",
+      "title": "Kinds of anumana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Kinds"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "**Svarthanumana** (for oneself) and **pararthanumana** (for others, stated in five members)"
+            ],
+            [
+              "Nyaya Sutra 1.1.5",
+              "**Purvavat** (from cause to effect: dark clouds, so rain); **sheshavat** (from effect to cause: flooded river, so rain upstream); **samanyatodrishta** (from general observation: the sun moves, since it is seen in different places)"
+            ],
+            [
+              "Navya-Nyaya, by vyapti",
+              "**Kevalanvayi** (only agreement in presence); **kevalavyatireki** (only agreement in absence); **anvayavyatireki** (both: smoke and fire)"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify by kind: (a) 'The river upstream has rain, because the river here is in flood'; (b) 'It will rain, because dense dark clouds have gathered'; (c) 'The hill has fire because it has smoke', stated aloud with example to convince a friend.",
+          "steps": [
+            "(a) Effect to cause: **sheshavat**.",
+            "(b) Cause to effect: **purvavat**.",
+            "(c) Stated for another in full form: **pararthanumana**, and by vyapti **anvayavyatireki**."
+          ],
+          "answer": "Sheshavat; purvavat; pararthanumana (anvayavyatireki)."
+        }
+      ]
+    },
+    {
+      "key": "fallacies",
+      "title": "Hetvabhasa: fallacies of the reason",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Hetvabhasa",
+            "Defect"
+          ],
+          "rows": [
+            [
+              "**Savyabhichara** (anaikantika)",
+              "Reason found with and without the sadhya: irregular"
+            ],
+            [
+              "**Viruddha**",
+              "Reason proves the opposite of the sadhya: contradictory"
+            ],
+            [
+              "**Satpratipaksha** (prakaranasama)",
+              "Counterbalanced by an equally strong opposite reason"
+            ],
+            [
+              "**Asiddha** (sadhyasama)",
+              "Reason itself unproved: in the subject, in itself or in its vyapti"
+            ],
+            [
+              "**Badhita** (kalatita)",
+              "Sadhya contradicted by a stronger pramana such as perception: 'fire is cold because it is a substance'"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Savyabhichara",
+            "definition": "The hetu occurs both where the sadhya is present and where it is absent."
+          },
+          "b": {
+            "term": "Viruddha",
+            "definition": "The hetu is pervaded by the absence of the sadhya, proving its opposite."
+          },
+          "difference": "Irregular versus contradictory reason.",
+          "test": "Does the reason merely fail to settle, or actively prove the opposite?",
+          "common_error": "Calling every bad reason viruddha."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does Nyaya need the example (udaharana)?",
+              "a": "Because vyapti is learned from observed cases; the example shows the rule is grounded in experience, which makes the inference persuasive to another person."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Arrange the five members in order; the trap swaps upanaya and udaharana."
+            },
+            {
+              "angle": "Match term with role: paksha–hill, sadhya–fire, hetu–smoke."
+            },
+            {
+              "angle": "Match hetvabhasa with description: badhita–contradicted by perception."
+            },
+            {
+              "angle": "Match kind with example: sheshavat–flooded river implies rain upstream."
+            },
+            {
+              "angle": "Assertion–reason: pararthanumana is five-membered because it must convince another person."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

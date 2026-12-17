@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-learner-characteristics",
+  "title": "Learner's characteristics: adolescent and adult learners",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "a5786f32-2154-4485-91d4-f3339a149a99",
+    "microtopic_name": "Learner's characteristics"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "Malcolm S. Knowles, The Modern Practice of Adult Education: From Pedagogy to Andragogy (1970; revised 1980)",
+    "Howard Gardner, Frames of Mind (1983); David A. Kolb, Experiential Learning (1984)",
+    "Erik H. Erikson, Childhood and Society (1950)"
+  ],
+  "one_line": "Higher-education learners are late adolescents and adults: self-directed, experience-rich and problem-centred (Knowles' andragogy), and they differ in intelligence, learning style, motivation and pace.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "andragogy",
+      "prompt": "Who popularised the term andragogy?",
+      "answer": "Malcolm Knowles; it is the art and science of helping adults learn, contrasted with pedagogy for children.",
+      "section_key": "adult"
+    },
+    {
+      "key": "knowles",
+      "prompt": "Name Knowles' assumptions about adult learners.",
+      "answer": "Need to know, self-concept (self-directed), role of experience, readiness to learn, problem-centred orientation, and internal motivation.",
+      "section_key": "adult"
+    },
+    {
+      "key": "erikson",
+      "prompt": "Which Erikson stage covers adolescence?",
+      "answer": "Identity versus role confusion (roughly 12 to 18); young adulthood is intimacy versus isolation.",
+      "section_key": "adolescent"
+    },
+    {
+      "key": "hall",
+      "prompt": "Who called adolescence a period of 'storm and stress'?",
+      "answer": "G. Stanley Hall, in Adolescence (1904).",
+      "section_key": "adolescent"
+    },
+    {
+      "key": "gardner",
+      "prompt": "How many intelligences does Gardner list today?",
+      "answer": "Eight: linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal, intrapersonal and naturalist (added 1999).",
+      "section_key": "differences"
+    },
+    {
+      "key": "kolb",
+      "prompt": "Give the four stages of Kolb's cycle.",
+      "answer": "Concrete experience, reflective observation, abstract conceptualisation, active experimentation.",
+      "section_key": "differences"
+    },
+    {
+      "key": "piaget",
+      "prompt": "Which Piagetian stage do college learners occupy?",
+      "answer": "Formal operational (from about 11 or 12): abstract, hypothetical and deductive thinking.",
+      "section_key": "adolescent"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why learner characteristics matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The UGC NET syllabus asks for the **academic, social, emotional and cognitive** characteristics of **adolescent and adult** learners and for **individual differences**. Teaching in higher education is effective when method, pace and assessment match these characteristics."
+        }
+      ]
+    },
+    {
+      "key": "adolescent",
+      "title": "The adolescent learner",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Characteristics"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Piaget's **formal operational** stage: abstract and hypothetical reasoning, idealism, argumentativeness"
+            ],
+            [
+              "Emotional",
+              "Mood swings and heightened self-consciousness; G. Stanley Hall's '**storm and stress**' (1904)"
+            ],
+            [
+              "Social",
+              "Peer group dominates; search for independence; hero-worship"
+            ],
+            [
+              "Identity",
+              "Erikson: **identity versus role confusion**; career and value choices"
+            ],
+            [
+              "Academic",
+              "Can handle theory, debate and projects; needs relevance and recognition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "adult",
+      "title": "The adult learner: andragogy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Assumption (Knowles)",
+            "Pedagogy (child)",
+            "Andragogy (adult)"
+          ],
+          "rows": [
+            [
+              "Self-concept",
+              "Dependent on the teacher",
+              "**Self-directed**"
+            ],
+            [
+              "Experience",
+              "Little; teacher's experience counts",
+              "Rich resource for learning"
+            ],
+            [
+              "Readiness",
+              "Set by age and curriculum",
+              "Set by life tasks and roles"
+            ],
+            [
+              "Orientation",
+              "Subject-centred",
+              "**Problem- or task-centred**"
+            ],
+            [
+              "Motivation",
+              "External (marks, parents)",
+              "**Internal** (self-esteem, growth)"
+            ],
+            [
+              "Need to know",
+              "Learns what is taught",
+              "Must know why before learning"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Heutagogy** (Hase and Kenyon, 2000) extends this to self-determined learning, where the learner also chooses what and how to learn."
+        }
+      ]
+    },
+    {
+      "key": "differences",
+      "title": "Individual differences",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Intelligence",
+              "text": "Gardner's **multiple intelligences** (1983; naturalist added 1999 for eight); Sternberg's **triarchic** theory (analytical, creative, practical); Goleman's **emotional intelligence** (1995)."
+            },
+            {
+              "label": "Learning style",
+              "text": "Kolb (1984): diverging, assimilating, converging, accommodating, from his four-stage cycle. Fleming's **VARK** (1987): visual, aural, read/write, kinaesthetic."
+            },
+            {
+              "label": "Cognitive style",
+              "text": "Witkin: **field-dependent** (global, social) versus **field-independent** (analytical) learners."
+            },
+            {
+              "label": "Other sources",
+              "text": "Heredity and environment, socio-economic background, gender, language, prior achievement, motivation, attention span, physical health."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Response to differences: **differentiated instruction**, ability-mixed groups, tutorials, remedial and enrichment work, flexible pace (Keller's personalised system, MOOCs), and varied assessment."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 35-year-old working professional joins an evening MBA and asks, 'Why do I need this module?' Which assumption of andragogy explains the question, and what should the teacher do?",
+          "steps": [
+            "Adults must know why they should learn something before investing effort.",
+            "This is Knowles' **need to know** assumption.",
+            "The teacher links the module to workplace problems (problem-centred orientation) and draws on the learner's experience."
+          ],
+          "answer": "Need to know; open with the module's practical relevance and use the learner's experience."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pedagogy",
+            "definition": "Teacher-directed education of children; dependent learner, subject-centred content."
+          },
+          "b": {
+            "term": "Andragogy",
+            "definition": "Knowles' model of adult learning: self-directed, experience-based, problem-centred, internally motivated."
+          },
+          "difference": "Who directs learning: teacher or learner.",
+          "test": "Look for self-direction and life-task orientation in the stem.",
+          "common_error": "Treating andragogy as a teaching method rather than a set of assumptions."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are adults always self-directed?",
+              "a": "Knowles treated self-direction as a tendency that grows with maturity, not a fixed trait. Many adults returning to study after a gap first want structure; the teacher scaffolds them towards self-direction with clear goals, choice of tasks and regular feedback."
+            },
+            {
+              "q": "Does learning-style matching improve results?",
+              "a": "Research reviews (Pashler and colleagues, 2008) found little evidence that teaching to a preferred style raises achievement. NET treats learning styles as a source of individual difference; the safe answer favours varied methods over labelling learners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on adult learners: 'motivation is mainly external' is the false statement."
+            },
+            {
+              "angle": "Match thinker with idea: Knowles–andragogy, Hall–storm and stress, Erikson–identity crisis, Witkin–field dependence."
+            },
+            {
+              "angle": "Which intelligence was added by Gardner later? Naturalist; distractors are existential or emotional."
+            },
+            {
+              "angle": "Arrange Kolb's cycle in order starting from concrete experience."
+            },
+            {
+              "angle": "Scenario: best way to handle individual differences; correct option is differentiated instruction, not a uniform pace."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

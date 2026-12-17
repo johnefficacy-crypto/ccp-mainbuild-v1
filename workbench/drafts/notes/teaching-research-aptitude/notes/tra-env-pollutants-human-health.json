@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-pollutants-human-health",
+  "title": "Impacts of pollutants on human health",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "2223de40-91af-447b-a551-643914cc987c",
+    "microtopic_name": "Impacts of pollutants on human health"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "World Health Organization, Global Air Quality Guidelines (2021)",
+    "Central Pollution Control Board: National Ambient Air Quality Standards (2009), National Air Quality Index (2014), Noise Pollution (Regulation and Control) Rules, 2000",
+    "Bureau of Indian Standards, IS 10500:2012 Drinking Water Specification"
+  ],
+  "one_line": "PM2.5 penetrates deep into the lungs; mercury causes Minamata and cadmium itai-itai disease; fluoride, nitrate and arsenic in water cause fluorosis, blue baby syndrome and arsenicosis.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "pm25",
+      "prompt": "Why is PM2.5 more harmful than PM10?",
+      "answer": "Particles under 2.5 micrometres reach the alveoli and bloodstream, causing heart and lung disease.",
+      "section_key": "air"
+    },
+    {
+      "key": "who-pm",
+      "prompt": "What is WHO's 2021 annual guideline for PM2.5?",
+      "answer": "5 µg/m³ (24-hour: 15 µg/m³).",
+      "section_key": "air"
+    },
+    {
+      "key": "co",
+      "prompt": "How does carbon monoxide harm the body?",
+      "answer": "It binds haemoglobin to form carboxyhaemoglobin, reducing oxygen transport.",
+      "section_key": "air"
+    },
+    {
+      "key": "minamata",
+      "prompt": "Which disease does mercury cause?",
+      "answer": "Minamata disease (Japan, 1950s), from methylmercury in fish.",
+      "section_key": "metals"
+    },
+    {
+      "key": "itai",
+      "prompt": "Which disease does cadmium cause?",
+      "answer": "Itai-itai disease (Japan): painful bone softening and kidney damage.",
+      "section_key": "metals"
+    },
+    {
+      "key": "bluebaby",
+      "prompt": "What causes blue baby syndrome?",
+      "answer": "Excess nitrate in drinking water (above 45 mg/L), causing methaemoglobinaemia in infants.",
+      "section_key": "water"
+    },
+    {
+      "key": "fluoride",
+      "prompt": "What is the BIS permissible limit for fluoride in drinking water?",
+      "answer": "1.5 mg/L (acceptable limit 1.0 mg/L); excess causes dental and skeletal fluorosis.",
+      "section_key": "water"
+    }
+  ],
+  "sections": [
+    {
+      "key": "air",
+      "title": "Air pollutants",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The geography-environment prelims notes on air pollution and on toxic metals cover sources and control technology; this note follows the health outcomes and the standards NET pairs with them."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Pollutant",
+            "Main sources",
+            "Health effect"
+          ],
+          "rows": [
+            [
+              "**PM2.5, PM10**",
+              "Combustion, dust, biomass burning",
+              "Asthma, COPD, heart disease, lung cancer"
+            ],
+            [
+              "**SO₂**",
+              "Coal power, smelters",
+              "Bronchitis; forms acid aerosols"
+            ],
+            [
+              "**NO₂**",
+              "Vehicles, power plants",
+              "Airway inflammation; forms ozone and smog"
+            ],
+            [
+              "**CO**",
+              "Incomplete combustion",
+              "Carboxyhaemoglobin; headache, death at high levels"
+            ],
+            [
+              "**Ground-level ozone**",
+              "Photochemical smog",
+              "Lung irritation, reduced lung function"
+            ],
+            [
+              "**Lead**",
+              "Old petrol, batteries, paints",
+              "Neurotoxic; lowers IQ in children"
+            ],
+            [
+              "**Benzene**",
+              "Petrol vapour",
+              "Leukaemia (carcinogen)"
+            ],
+            [
+              "**Methyl isocyanate**",
+              "Bhopal, 2–3 December 1984",
+              "Lung and eye damage; thousands of deaths"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "who-aqg",
+              "claim": "WHO air-quality guideline for PM2.5",
+              "value": "Annual 5 µg/m³; 24-hour 15 µg/m³",
+              "as_of": "2021-09-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "naaqs-pm25",
+              "claim": "India's NAAQS for PM2.5",
+              "value": "Annual 40 µg/m³; 24-hour 60 µg/m³",
+              "as_of": "2009-11-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Central Pollution Control Board"
+            },
+            {
+              "key": "aqi-bands",
+              "claim": "National AQI categories (2014)",
+              "value": "Good 0–50, Satisfactory, Moderate, Poor, Very poor, Severe 401–500; eight pollutants",
+              "as_of": "2014-10-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Central Pollution Control Board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "metals",
+      "title": "Heavy metals and occupational diseases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "Disease or effect"
+          ],
+          "rows": [
+            [
+              "Mercury",
+              "**Minamata** disease (nervous system)"
+            ],
+            [
+              "Cadmium",
+              "**Itai-itai** (bones, kidneys)"
+            ],
+            [
+              "Lead",
+              "Plumbism; anaemia, brain damage"
+            ],
+            [
+              "Arsenic",
+              "**Arsenicosis**, skin lesions, black-foot disease, cancer"
+            ],
+            [
+              "Asbestos",
+              "**Asbestosis**, mesothelioma"
+            ],
+            [
+              "Silica dust",
+              "**Silicosis** (stone quarry, mining)"
+            ],
+            [
+              "Cotton dust",
+              "**Byssinosis** (brown lung)"
+            ],
+            [
+              "Coal dust",
+              "**Black lung** (pneumoconiosis)"
+            ],
+            [
+              "Iron dust",
+              "**Siderosis**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Workers in quarries, textile mills, mines and foundries face these occupational diseases; the cure is prevention through dust control, wet drilling, ventilation, protective masks and regular medical checks."
+        }
+      ]
+    },
+    {
+      "key": "water",
+      "title": "Water contaminants and noise",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Contaminant",
+            "BIS IS 10500:2012 limit",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Fluoride",
+              "1.0 acceptable; 1.5 mg/L permissible",
+              "Dental and skeletal fluorosis"
+            ],
+            [
+              "Nitrate",
+              "45 mg/L",
+              "Blue baby syndrome"
+            ],
+            [
+              "Arsenic",
+              "0.01 mg/L",
+              "Arsenicosis, cancer (Bengal delta)"
+            ],
+            [
+              "Lead",
+              "0.01 mg/L",
+              "Neurological damage"
+            ],
+            [
+              "Faecal coliform",
+              "Must be absent",
+              "Cholera, typhoid, diarrhoea, hepatitis A"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Noise** above about 85 dB(A) over long periods causes hearing loss; it also raises stress, blood pressure and sleep disturbance."
+            },
+            {
+              "text": "**Endocrine disruptors** (some pesticides, bisphenol A, phthalates) mimic or block hormones at very low doses."
+            },
+            {
+              "text": "**Biomagnification**: persistent chemicals (DDT, mercury) concentrate up the food chain, so top consumers including humans receive the highest doses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A village well tests at 2.2 mg/L fluoride and 60 mg/L nitrate. Which limits are exceeded and what health risks follow?",
+          "steps": [
+            "Fluoride 2.2 > 1.5 mg/L permissible: risk of **fluorosis**.",
+            "Nitrate 60 > 45 mg/L: risk of **blue baby syndrome** for infants.",
+            "Remedy: alternate source, defluoridation (Nalgonda technique), no use for infant feeds."
+          ],
+          "answer": "Both limits exceeded: fluorosis and methaemoglobinaemia risk."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minamata disease",
+            "definition": "Nervous-system poisoning from methylmercury in fish (Japan, 1956)."
+          },
+          "b": {
+            "term": "Itai-itai disease",
+            "definition": "Bone and kidney damage from cadmium in rice and water (Japan)."
+          },
+          "difference": "Mercury versus cadmium.",
+          "test": "Nervous symptoms point to mercury; brittle bones to cadmium.",
+          "common_error": "Swapping the metals in matching lists."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do the WHO guideline and India's standard differ?",
+              "a": "WHO guidelines are health-based targets with no economic trade-offs; national standards such as India's NAAQS are legally enforceable limits set with feasibility in mind, so they are higher. Many Indian cities exceed even the national standard in winter."
+            },
+            {
+              "q": "Is indoor air pollution a serious issue in India?",
+              "a": "Yes. Cooking with solid fuels exposes women and children to high particulate levels indoors; clean-cooking schemes target this. WHO counts household air pollution among the leading environmental health risks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match disease with agent: Minamata–mercury, itai-itai–cadmium, byssinosis–cotton dust, siderosis–iron."
+            },
+            {
+              "angle": "Statement set on PM: PM2.5 is more harmful than PM10 because it penetrates deeper."
+            },
+            {
+              "angle": "Match water contaminant with limit: fluoride 1.5 mg/L, nitrate 45 mg/L, arsenic 0.01 mg/L."
+            },
+            {
+              "angle": "Assertion–reason: CO is dangerous because it binds haemoglobin more strongly than oxygen."
+            },
+            {
+              "angle": "Arrange AQI categories from good to severe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

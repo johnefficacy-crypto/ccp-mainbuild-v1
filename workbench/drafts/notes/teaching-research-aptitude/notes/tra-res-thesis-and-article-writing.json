@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-thesis-and-article-writing",
+  "title": "Thesis and article writing: format and referencing styles",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "fb0b5c81-7f02-4114-8d10-f935a25d0ed3",
+    "microtopic_name": "Thesis and Article writing"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "American Psychological Association, Publication Manual (7th edition, 2019)",
+    "Modern Language Association, MLA Handbook (9th edition, 2021)",
+    "University of Chicago Press, The Chicago Manual of Style"
+  ],
+  "one_line": "A thesis has preliminary pages, a main body and reference matter; articles follow IMRaD; APA uses author-date, MLA author-page, and Vancouver and IEEE numbered citations.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "imrad",
+      "prompt": "What does IMRaD stand for?",
+      "answer": "Introduction, Methods, Results and Discussion: the standard structure of a research article.",
+      "section_key": "article"
+    },
+    {
+      "key": "apa",
+      "prompt": "What citation style does APA use?",
+      "answer": "Author-date, e.g. (Sharma, 2021); the reference list is alphabetical by author.",
+      "section_key": "styles"
+    },
+    {
+      "key": "mla",
+      "prompt": "What citation style does MLA use?",
+      "answer": "Author-page, e.g. (Sharma 45); the list is called Works Cited.",
+      "section_key": "styles"
+    },
+    {
+      "key": "vancouver",
+      "prompt": "Which style numbers citations in order of first appearance?",
+      "answer": "Vancouver (medicine) and IEEE (engineering).",
+      "section_key": "styles"
+    },
+    {
+      "key": "ibid",
+      "prompt": "What does 'ibid.' mean?",
+      "answer": "In the same place: the source cited immediately before.",
+      "section_key": "styles"
+    },
+    {
+      "key": "abstract",
+      "prompt": "Where does the abstract appear, and how long is it?",
+      "answer": "In the preliminary pages, before the contents; usually 150 to 300 words for articles, longer for theses.",
+      "section_key": "thesis"
+    },
+    {
+      "key": "hindex",
+      "prompt": "What is the h-index?",
+      "answer": "A scholar has index h if h papers have at least h citations each; Jorge Hirsch, 2005.",
+      "section_key": "metrics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "thesis",
+      "title": "Format of a thesis",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "**Preliminary pages**",
+              "Title page, declaration, supervisor's certificate, acknowledgements, abstract, table of contents, lists of tables, figures and abbreviations"
+            ],
+            [
+              "**Main body**",
+              "Introduction (problem, objectives, hypotheses, scope); review of literature; methodology; results or analysis; discussion; summary, conclusions and suggestions"
+            ],
+            [
+              "**Reference matter**",
+              "References or bibliography; appendices (tools, raw data); index (rare in theses)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A thesis is submitted for a degree; under UGC regulations a soft copy is deposited with **INFLIBNET (Shodhganga)**."
+            },
+            {
+              "text": "**Dissertation** usually refers to M.Phil. or master's work, **thesis** to Ph.D., though usage varies by country."
+            },
+            {
+              "text": "Write in the past tense for what was done and the present for established findings; third person or a restrained first person as the field allows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "article",
+      "title": "Research articles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article type",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Original research article",
+              "New findings; IMRaD"
+            ],
+            [
+              "Review article",
+              "Synthesises existing studies; systematic reviews follow a protocol (PRISMA)"
+            ],
+            [
+              "Short communication",
+              "Brief, urgent findings"
+            ],
+            [
+              "Case report or case study",
+              "One instance in detail"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Peer review",
+              "text": "**Single-blind** (reviewer knows author), **double-blind** (neither knows), **open** (both known)."
+            },
+            {
+              "label": "Identifiers",
+              "text": "**ISSN** has 8 digits (serials); **ISBN** 13 digits since 2007 (books); **DOI** is a persistent link to an object; **ORCID** is a 16-character researcher identifier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "styles",
+      "title": "Referencing styles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "In-text form",
+            "Used in"
+          ],
+          "rows": [
+            [
+              "**APA**",
+              "Author-date: (Rao, 2020, p. 12)",
+              "Psychology, education, social sciences"
+            ],
+            [
+              "**MLA**",
+              "Author-page: (Rao 12); list = Works Cited",
+              "Languages, literature, humanities"
+            ],
+            [
+              "**Chicago**",
+              "Notes-bibliography (footnotes) or author-date",
+              "History, humanities"
+            ],
+            [
+              "**Harvard**",
+              "Author-date (generic family)",
+              "Many disciplines"
+            ],
+            [
+              "**Vancouver**",
+              "Numbered in order of citation",
+              "Medicine (ICMJE)"
+            ],
+            [
+              "**IEEE**",
+              "Numbered in square brackets [1]",
+              "Engineering, computing"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Abbreviation",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ibid.",
+              "Same source as immediately before"
+            ],
+            [
+              "op. cit.",
+              "Work already cited, different page"
+            ],
+            [
+              "loc. cit.",
+              "Same place in a work already cited"
+            ],
+            [
+              "et al.",
+              "And others"
+            ],
+            [
+              "cf.",
+              "Compare"
+            ],
+            [
+              "viz.",
+              "Namely"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "apa-ed",
+              "claim": "Current APA Publication Manual edition",
+              "value": "7th edition (2019)",
+              "as_of": "2019-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "American Psychological Association"
+            },
+            {
+              "key": "mla-ed",
+              "claim": "Current MLA Handbook edition",
+              "value": "9th edition (2021)",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Modern Language Association"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "metrics",
+      "title": "Journal and author metrics",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Impact factor",
+              "text": "Eugene **Garfield**; citations in a year to items from the previous two years divided by citable items in those years; published in Clarivate's Journal Citation Reports."
+            },
+            {
+              "label": "h-index",
+              "text": "Jorge **Hirsch**, 2005."
+            },
+            {
+              "label": "i10-index",
+              "text": "Number of papers with at least 10 citations (Google Scholar)."
+            },
+            {
+              "label": "Indexing",
+              "text": "Scopus (Elsevier), Web of Science (Clarivate), PubMed (medicine)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A researcher's papers have citations 25, 12, 8, 5, 4 and 1. Find the h-index and i10-index.",
+          "steps": [
+            "Sort descending: 25, 12, 8, 5, 4, 1.",
+            "Fourth paper has 5 ≥ 4; fifth has 4 < 5.",
+            "So h = 4.",
+            "Papers with ≥ 10 citations: 25 and 12."
+          ],
+          "answer": "h-index 4; i10-index 2."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bibliography",
+            "definition": "All sources consulted, whether or not cited in the text."
+          },
+          "b": {
+            "term": "References",
+            "definition": "Only the sources actually cited in the text."
+          },
+          "difference": "Consulted versus cited.",
+          "test": "Check whether every entry appears as an in-text citation.",
+          "common_error": "Using the terms interchangeably in a question asking which list is narrower."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What goes into an abstract?",
+              "a": "The problem, objectives, method (sample and tools), main findings and the key conclusion, in one block without citations. It is written last, after the results are final, and often carries four to six keywords for indexing."
+            },
+            {
+              "q": "Is a review of literature just a list of earlier studies?",
+              "a": "No. It groups studies by theme, compares their methods and findings, and ends by identifying the gap that the present study fills. The gap justifies the research problem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Arrange thesis parts in order: abstract and contents precede introduction; appendices come after references."
+            },
+            {
+              "angle": "Match style with discipline: APA–psychology, MLA–humanities, Vancouver–medicine, IEEE–engineering."
+            },
+            {
+              "angle": "Statement set on abbreviations: 'ibid.' refers to the immediately preceding source."
+            },
+            {
+              "angle": "Compute an h-index from a list of citation counts."
+            },
+            {
+              "angle": "Assertion–reason: double-blind review reduces bias because neither side knows the other's identity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

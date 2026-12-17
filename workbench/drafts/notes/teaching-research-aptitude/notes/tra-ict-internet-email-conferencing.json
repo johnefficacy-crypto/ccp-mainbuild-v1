@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-ict-internet-email-conferencing",
+  "title": "Internet, intranet, e-mail, audio and video conferencing",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Information and Communication Technology (ICT)",
+    "topic_id": "00751774-579d-40f9-979c-e9e241e41d3b",
+    "microtopic_id": "5657c857-a302-47b7-9a0e-bd1cfa0ed7d7",
+    "microtopic_name": "Basics of Internet, Intranet, E-mail, Audio and Video-conferencing"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VIII Information and Communication Technology (National Testing Agency)",
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "ITU-T Recommendations H.323 and SIP (RFC 3261) for audio-video conferencing"
+  ],
+  "one_line": "The internet is public, an intranet private and an extranet open to partners; e-mail uses SMTP to send and POP3 or IMAP to receive; conferencing is synchronous.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "arpanet",
+      "prompt": "What was ARPANET?",
+      "answer": "The US Defense Department network (1969) from which the internet grew; TCP/IP adopted on 1 January 1983.",
+      "section_key": "internet"
+    },
+    {
+      "key": "intranet",
+      "prompt": "What is an intranet?",
+      "answer": "A private network inside an organisation using internet technologies, accessible only to its members.",
+      "section_key": "internet"
+    },
+    {
+      "key": "extranet",
+      "prompt": "What is an extranet?",
+      "answer": "Part of an intranet opened to authorised outsiders such as suppliers or partner universities.",
+      "section_key": "internet"
+    },
+    {
+      "key": "bcc",
+      "prompt": "What is special about Bcc?",
+      "answer": "Bcc recipients receive the mail but are hidden from all other recipients.",
+      "section_key": "email"
+    },
+    {
+      "key": "imap",
+      "prompt": "Why prefer IMAP over POP3 on several devices?",
+      "answer": "IMAP keeps mail on the server and syncs folders across devices; POP3 usually downloads and removes it.",
+      "section_key": "email"
+    },
+    {
+      "key": "sync",
+      "prompt": "Distinguish synchronous and asynchronous communication.",
+      "answer": "Synchronous happens in real time (video call, live class); asynchronous is time-shifted (email, forum, recorded lecture).",
+      "section_key": "conferencing"
+    },
+    {
+      "key": "bandwidth",
+      "prompt": "Which needs more bandwidth: audio or video conferencing?",
+      "answer": "Video conferencing, because it transmits moving images as well as sound.",
+      "section_key": "conferencing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "internet",
+      "title": "Internet, intranet, extranet",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The computer-knowledge notes on network types and on email fields cover the technology in depth; this note takes the academic-use angle NET tests."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Network",
+            "Access",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Internet**",
+              "Public, worldwide",
+              "Any website"
+            ],
+            [
+              "**Intranet**",
+              "Members of one organisation",
+              "University staff portal"
+            ],
+            [
+              "**Extranet**",
+              "Organisation plus authorised outsiders",
+              "Portal shared with affiliated colleges"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origins",
+              "text": "**ARPANET** (1969, US Department of Defense); TCP/IP standard from **1 January 1983**; **World Wide Web** proposed by Tim **Berners-Lee** at CERN (1989)."
+            },
+            {
+              "label": "In India",
+              "text": "Public internet access through **VSNL** from **15 August 1995**; **ERNET** (1986) serves education and research; **NKN** (National Knowledge Network) links institutions on a high-speed backbone."
+            },
+            {
+              "label": "Addressing",
+              "text": "Each device has an **IP address**; **DNS** maps names such as ugc.gov.in to addresses; domains: .edu, .gov, .org, .ac.in, .res.in."
+            },
+            {
+              "label": "Access technologies",
+              "text": "Dial-up, DSL, cable, fibre (FTTH), mobile (4G, 5G), satellite."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "email",
+      "title": "E-mail",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Address",
+              "user@domain; @ separates the user name from the domain"
+            ],
+            [
+              "To / Cc / Bcc",
+              "Main recipients / carbon copy (visible) / blind carbon copy (hidden)"
+            ],
+            [
+              "Subject, body, attachment, signature",
+              "Parts of a message"
+            ],
+            [
+              "Reply / Reply all / Forward",
+              "Respond to sender / to everyone / send to a new person"
+            ],
+            [
+              "SMTP",
+              "Sends mail between servers"
+            ],
+            [
+              "POP3",
+              "Downloads mail to one device"
+            ],
+            [
+              "IMAP",
+              "Keeps mail on the server, synchronised across devices"
+            ],
+            [
+              "Spam / phishing",
+              "Unsolicited bulk mail / fraudulent mail seeking credentials"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ray **Tomlinson** sent the first network e-mail and chose the **@** sign (1971). E-mail is **asynchronous** and **store-and-forward**."
+        }
+      ]
+    },
+    {
+      "key": "conferencing",
+      "title": "Audio and video conferencing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Audio conferencing",
+              "text": "Voice only among several sites: telephone bridges or VoIP; low bandwidth."
+            },
+            {
+              "label": "Video conferencing",
+              "text": "Real-time sound and video; needs camera, microphone, codec and adequate bandwidth; standards **H.323** and **SIP**."
+            },
+            {
+              "label": "Web conferencing and webinars",
+              "text": "Browser- or app-based meetings with screen sharing, chat, polls, breakout rooms and recording."
+            },
+            {
+              "label": "Uses in higher education",
+              "text": "Online lectures, viva voce, thesis defences, guest lectures, faculty meetings, collaborative research."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Examples",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "**Synchronous**",
+              "Live class, video call, chat",
+              "Real time, immediate feedback"
+            ],
+            [
+              "**Asynchronous**",
+              "E-mail, discussion forum, recorded lecture, MOOC video",
+              "Flexible timing, time to reflect"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A university must (a) let 400 affiliated colleges upload results to its portal, (b) let only its staff see salary slips, (c) hold a Ph.D. viva with an external examiner abroad, (d) circulate minutes to 30 members without showing their addresses to each other. Choose the technology for each.",
+          "steps": [
+            "(a) Outsiders with authorised access: **extranet**.",
+            "(b) Members only: **intranet**.",
+            "(c) Real-time face-to-face at a distance: **video conferencing** (synchronous).",
+            "(d) Hidden recipients: **e-mail with Bcc**."
+          ],
+          "answer": "Extranet; intranet; video conferencing; e-mail using Bcc."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "POP3",
+            "definition": "Downloads mail from the server to one device, usually removing it from the server."
+          },
+          "b": {
+            "term": "IMAP",
+            "definition": "Keeps mail on the server and synchronises it across all devices."
+          },
+          "difference": "Download-and-remove versus server synchronisation.",
+          "test": "If mail read on a phone shows as read on the laptop, it is IMAP.",
+          "common_error": "Calling SMTP a protocol for receiving mail."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is video conferencing secure?",
+              "a": "It can be: end-to-end encryption, meeting passwords, waiting rooms and host controls reduce intrusion. Institutions should avoid publishing meeting links openly and should use licensed accounts for examinations."
+            },
+            {
+              "q": "Is a webinar the same as a video conference?",
+              "a": "A webinar is usually one-to-many with limited audience interaction (questions by chat), whereas a video conference is many-to-many with all participants able to speak and be seen."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match network with access: intranet–members only, extranet–authorised outsiders."
+            },
+            {
+              "angle": "Statement set on email fields: Cc recipients are visible; Bcc recipients are hidden."
+            },
+            {
+              "angle": "Match protocol with role: SMTP–send, IMAP–sync, POP3–download."
+            },
+            {
+              "angle": "Classify modes as synchronous or asynchronous; discussion forum is asynchronous."
+            },
+            {
+              "angle": "Arrange chronologically: ARPANET 1969, email 1971, TCP/IP 1983, WWW 1989, internet in India 1995."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

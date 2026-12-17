@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-di-quantitative-qualitative-data",
+  "title": "Quantitative and qualitative data: types, summaries and analysis",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Data Interpretation",
+    "topic_id": "b0e8c3e7-8d41-45e6-9c21-616ba9c668e1",
+    "microtopic_id": "86c6059a-15fb-4adb-b734-f1e6f1e0577c",
+    "microtopic_name": "Quantitative and Qualitative Data"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VII Data Interpretation (National Testing Agency)",
+    "S.C. Gupta and V.K. Kapoor, Fundamentals of Mathematical Statistics; S.P. Gupta, Statistical Methods",
+    "NCERT, Statistics for Economics, Class XI (collection, organisation and presentation of data)",
+    "Virginia Braun and Victoria Clarke, 'Using thematic analysis in psychology' (2006)"
+  ],
+  "one_line": "Quantitative data are numbers (discrete or continuous) summarised by averages and dispersion; qualitative data are categories or text, summarised by counts, modes and themes.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "qual",
+      "prompt": "What are qualitative data?",
+      "answer": "Non-numerical data: categories (gender, religion) or text, images and observations.",
+      "section_key": "types"
+    },
+    {
+      "key": "quant",
+      "prompt": "What are quantitative data?",
+      "answer": "Numerical data that can be counted (discrete) or measured (continuous).",
+      "section_key": "types"
+    },
+    {
+      "key": "nominal-avg",
+      "prompt": "Which average suits nominal data?",
+      "answer": "The mode; mean and median need order or numbers.",
+      "section_key": "summaries"
+    },
+    {
+      "key": "pearson",
+      "prompt": "State Karl Pearson's empirical relation for moderately skewed data.",
+      "answer": "Mode = 3 Median − 2 Mean.",
+      "section_key": "summaries"
+    },
+    {
+      "key": "cv",
+      "prompt": "What is the coefficient of variation?",
+      "answer": "Standard deviation ÷ mean × 100; a relative, unit-free measure for comparing variability.",
+      "section_key": "summaries"
+    },
+    {
+      "key": "coding",
+      "prompt": "What is coding in qualitative analysis?",
+      "answer": "Labelling segments of text with codes that are then grouped into categories and themes.",
+      "section_key": "qualitative"
+    },
+    {
+      "key": "skew",
+      "prompt": "In a positively skewed distribution, how are the averages ordered?",
+      "answer": "Mean > median > mode; the long tail is to the right.",
+      "section_key": "summaries"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Types of data",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Sub-type",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Qualitative** (categorical)",
+              "Nominal: names only",
+              "Blood group, State of residence"
+            ],
+            [
+              "",
+              "Ordinal: ordered categories",
+              "Grades A to F, satisfaction rating"
+            ],
+            [
+              "**Quantitative** (numerical)",
+              "Discrete: counts",
+              "Number of books, students per class"
+            ],
+            [
+              "",
+              "Continuous: measurements",
+              "Height, time, income"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Levels of measurement (nominal, ordinal, interval, ratio) are explained in the research note on steps of research. Here the focus is how each kind of data is **summarised and interpreted** in a data-interpretation question."
+        }
+      ]
+    },
+    {
+      "key": "summaries",
+      "title": "Summarising quantitative data",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Formula or idea",
+            "Use"
+          ],
+          "rows": [
+            [
+              "**Arithmetic mean**",
+              "Sum ÷ count",
+              "Most stable; affected by extremes"
+            ],
+            [
+              "**Median**",
+              "Middle value of ordered data",
+              "Skewed data such as incomes"
+            ],
+            [
+              "**Mode**",
+              "Most frequent value",
+              "Categorical data; most popular size"
+            ],
+            [
+              "**Range**",
+              "Maximum − minimum",
+              "Quick spread"
+            ],
+            [
+              "**Quartile deviation**",
+              "(Q3 − Q1) ÷ 2",
+              "Spread of middle half"
+            ],
+            [
+              "**Standard deviation**",
+              "Root mean square deviation from the mean",
+              "Most used spread measure"
+            ],
+            [
+              "**Coefficient of variation**",
+              "SD ÷ mean × 100",
+              "Compare consistency of groups"
+            ],
+            [
+              "**Correlation** (Pearson's r)",
+              "From −1 to +1",
+              "Strength and direction of linear relation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Skewness",
+              "text": "Positive skew: mean > median > mode. Negative skew: mean < median < mode. Symmetric: all equal."
+            },
+            {
+              "label": "Empirical relation",
+              "text": "Karl **Pearson**: Mode ≈ 3 Median − 2 Mean."
+            },
+            {
+              "label": "Growth",
+              "text": "Percentage change and compound annual growth rate are the commonest DI computations."
+            },
+            {
+              "label": "Weighted mean",
+              "text": "Σwx ÷ Σw: used when items carry different importance, as in CGPA or price indices."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Data type",
+            "Suitable summary",
+            "Suitable chart"
+          ],
+          "rows": [
+            [
+              "Nominal",
+              "Counts, percentages, mode",
+              "Bar or pie chart"
+            ],
+            [
+              "Ordinal",
+              "Median, percentiles",
+              "Bar chart in order"
+            ],
+            [
+              "Discrete",
+              "Mean, median, mode",
+              "Bar or line chart"
+            ],
+            [
+              "Continuous",
+              "Mean, SD, quartiles",
+              "Histogram, box plot"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qualitative",
+      "title": "Analysing qualitative data",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Counting",
+              "text": "Frequencies and percentages of categories; the mode; cross-tabulation."
+            },
+            {
+              "label": "Coding and themes",
+              "text": "Read, code segments, group codes into categories, derive **themes**; Braun and Clarke's six-phase thematic analysis (2006)."
+            },
+            {
+              "label": "Content analysis",
+              "text": "Systematic counting of words or themes in documents or media."
+            },
+            {
+              "label": "Mixed reporting",
+              "text": "Many reports pair a table of percentages with quotations that illustrate each theme, so numbers show how common a view is and quotations show what it means."
+            },
+            {
+              "label": "Trustworthiness",
+              "text": "Credibility, transferability, dependability and confirmability (Lincoln and Guba) replace validity and reliability."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Marks of two sections: A has mean 60 and SD 12; B has mean 50 and SD 5. Which section is more consistent?",
+          "steps": [
+            "CV of A = 12 ÷ 60 × 100 = 20%.",
+            "CV of B = 5 ÷ 50 × 100 = 10%.",
+            "Lower CV means less relative variability."
+          ],
+          "answer": "Section B is more consistent (CV 10% against 20%)."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Discrete data",
+            "definition": "Countable separate values with gaps between them, such as number of students."
+          },
+          "b": {
+            "term": "Continuous data",
+            "definition": "Any value within a range, limited only by measurement precision, such as weight."
+          },
+          "difference": "Counted versus measured.",
+          "test": "Can a value like 2.5 occur meaningfully? Then it is continuous.",
+          "common_error": "Calling marks out of 100 continuous when only whole marks are awarded."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can qualitative data be turned into numbers?",
+              "a": "Yes: categories can be counted and coded (male = 1, female = 2), and themes can be tallied. But codes for nominal categories carry no arithmetic meaning; averaging them is an error."
+            },
+            {
+              "q": "Which average should a DI answer use for incomes?",
+              "a": "The median when the distribution is skewed by a few very high incomes, because the mean is pulled towards the extremes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify a variable as nominal, ordinal, discrete or continuous; trap is ordinal ratings treated as interval."
+            },
+            {
+              "angle": "Pick the right average for a data type: mode for nominal, median for skewed incomes."
+            },
+            {
+              "angle": "Compute coefficient of variation to compare consistency."
+            },
+            {
+              "angle": "Statement set on skewness: in positive skew the mean exceeds the median."
+            },
+            {
+              "angle": "Assertion–reason: qualitative research uses themes because data are textual."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

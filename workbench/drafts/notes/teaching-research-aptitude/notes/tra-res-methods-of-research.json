@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-methods-of-research",
+  "title": "Methods of research: experimental, descriptive, historical, qualitative, quantitative",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "fb29208b-09a6-441a-9819-d1fa86637190",
+    "microtopic_name": "Methods of Research"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "D.T. Campbell and J.C. Stanley, Experimental and Quasi-Experimental Designs for Research (1963)",
+    "J.W. Best and J.V. Kahn, Research in Education",
+    "J.W. Creswell, Research Design: Qualitative, Quantitative and Mixed Methods Approaches"
+  ],
+  "one_line": "Experimental research manipulates a variable under control; descriptive research reports what exists; historical research reconstructs the past from sources; qualitative and quantitative methods differ in data and logic.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "experimental",
+      "prompt": "What defines experimental research?",
+      "answer": "The researcher manipulates an independent variable, controls others, and usually assigns subjects randomly to groups.",
+      "section_key": "experimental"
+    },
+    {
+      "key": "quasi",
+      "prompt": "How is a quasi-experiment different from a true experiment?",
+      "answer": "It lacks random assignment; intact groups such as existing classes are used.",
+      "section_key": "experimental"
+    },
+    {
+      "key": "expost",
+      "prompt": "What is ex post facto research?",
+      "answer": "Studying causes after the effect has occurred, without manipulating variables; also called causal-comparative research.",
+      "section_key": "descriptive"
+    },
+    {
+      "key": "external",
+      "prompt": "What does external criticism test in historical research?",
+      "answer": "The authenticity (genuineness) of a source: is it what it claims to be.",
+      "section_key": "historical"
+    },
+    {
+      "key": "internal",
+      "prompt": "What does internal criticism test?",
+      "answer": "The credibility and accuracy of the content of a genuine source.",
+      "section_key": "historical"
+    },
+    {
+      "key": "grounded",
+      "prompt": "Who developed grounded theory?",
+      "answer": "Barney Glaser and Anselm Strauss, The Discovery of Grounded Theory (1967).",
+      "section_key": "qualitative"
+    },
+    {
+      "key": "ethnography",
+      "prompt": "What is ethnography?",
+      "answer": "Long-term study of a culture or group by participant observation in its natural setting.",
+      "section_key": "qualitative"
+    }
+  ],
+  "sections": [
+    {
+      "key": "experimental",
+      "title": "Experimental research",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The only method that can establish **cause and effect** directly. The researcher **manipulates** the independent variable, **controls** extraneous variables, and **observes** the dependent variable. Campbell and Stanley (**1963**) classified designs into three families."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Design family",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Pre-experimental**",
+              "No control group or no randomisation; weakest",
+              "One-shot case study; one-group pre-test post-test"
+            ],
+            [
+              "**Quasi-experimental**",
+              "Control group but **no random assignment**",
+              "Non-equivalent control group design; time series"
+            ],
+            [
+              "**True experimental**",
+              "Random assignment plus control group",
+              "Pre-test post-test control group; post-test only control group; Solomon four-group"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Internal validity",
+              "text": "Confidence that the treatment caused the change; threats include history, maturation, testing, instrumentation, regression, selection, mortality."
+            },
+            {
+              "label": "External validity",
+              "text": "How far results generalise to other people and settings; threatened by artificial settings and the Hawthorne effect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "descriptive",
+      "title": "Descriptive research",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Survey",
+              "text": "Describes characteristics of a population through questionnaires or interviews; cross-sectional or longitudinal."
+            },
+            {
+              "label": "Case study",
+              "text": "Intensive study of one unit (person, institution, event); Frederic Le Play is credited with introducing it in social science."
+            },
+            {
+              "label": "Correlational",
+              "text": "Measures the degree of relationship between variables; correlation is not causation."
+            },
+            {
+              "label": "Ex post facto (causal-comparative)",
+              "text": "Effect already happened; researcher looks back for causes, e.g. smoking and cancer."
+            },
+            {
+              "label": "Developmental",
+              "text": "Growth over time: longitudinal, cross-sectional, trend studies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "historical",
+      "title": "Historical research",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Primary source",
+              "Original record or eyewitness: documents, letters, minutes, artefacts"
+            ],
+            [
+              "Secondary source",
+              "Account by someone who was not present: textbooks, reviews"
+            ],
+            [
+              "**External criticism**",
+              "Is the source **genuine**? Checks authorship, date, material, handwriting"
+            ],
+            [
+              "**Internal criticism**",
+              "Is the content **credible**? Checks accuracy, bias, consistency"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "qualitative",
+      "title": "Qualitative and quantitative methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Quantitative",
+            "Qualitative"
+          ],
+          "rows": [
+            [
+              "Paradigm",
+              "Positivist",
+              "Interpretive or constructivist"
+            ],
+            [
+              "Logic",
+              "Mainly deductive; tests hypotheses",
+              "Mainly inductive; builds theory"
+            ],
+            [
+              "Data",
+              "Numbers; large random samples",
+              "Words, images; small purposive samples"
+            ],
+            [
+              "Tools",
+              "Structured questionnaire, tests, scales",
+              "In-depth interview, participant observation, focus group"
+            ],
+            [
+              "Result",
+              "Generalisation",
+              "Depth and meaning"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Qualitative design",
+            "Focus",
+            "Name to know"
+          ],
+          "rows": [
+            [
+              "Ethnography",
+              "Culture of a group",
+              "Bronisław Malinowski (Trobriand Islands)"
+            ],
+            [
+              "Phenomenology",
+              "Lived experience of a phenomenon",
+              "Edmund Husserl"
+            ],
+            [
+              "Grounded theory",
+              "Theory built from data",
+              "Glaser and Strauss (1967)"
+            ],
+            [
+              "Narrative research",
+              "Life stories",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mixed methods** combine both (convergent, explanatory sequential, exploratory sequential designs; Creswell). **Triangulation** (Norman Denzin) uses several data sources, methods or investigators to check findings."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Two sections of a college are taught statistics, one with a flipped method and one by lecture; students were not randomly assigned. Both write the same test before and after. Name the design.",
+          "steps": [
+            "A treatment is applied, so it is experimental in intent.",
+            "There is a comparison group and a pre-test.",
+            "Intact sections were used: **no random assignment**."
+          ],
+          "answer": "Quasi-experimental: non-equivalent control group design."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Experimental research",
+            "definition": "Researcher manipulates the independent variable and controls conditions."
+          },
+          "b": {
+            "term": "Ex post facto research",
+            "definition": "Effect has already occurred; researcher traces probable causes without manipulation."
+          },
+          "difference": "Manipulation before versus inference after the event.",
+          "test": "Can the researcher assign the cause? If not, it is ex post facto.",
+          "common_error": "Calling a study of smokers versus non-smokers an experiment."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is the Solomon four-group design used?",
+              "a": "It adds groups that skip the pre-test, so the researcher can see whether taking the pre-test itself changed post-test scores (the testing effect). It is the strongest of the classic true designs but needs four groups."
+            },
+            {
+              "q": "Can a case study be quantitative?",
+              "a": "Yes. A case study is defined by its unit (one person, institution or event), not by its data. It may use records, test scores and interviews together; NET usually treats it as a descriptive, in-depth method."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match criticism with purpose: external–authenticity, internal–credibility; distractors swap them."
+            },
+            {
+              "angle": "Identify design from a stem: no randomisation means quasi-experimental."
+            },
+            {
+              "angle": "Statement set on qualitative research: 'uses large random samples' is false."
+            },
+            {
+              "angle": "Match qualitative design with name: grounded theory–Glaser and Strauss, phenomenology–Husserl."
+            },
+            {
+              "angle": "Assertion–reason: experiments best establish causation because extraneous variables are controlled."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

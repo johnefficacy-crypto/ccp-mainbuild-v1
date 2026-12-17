@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-deductive-inductive-reasoning",
+  "title": "Deductive and inductive reasoning; fallacies",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "0556a5cb-99c3-4409-964b-c02175d07d3b",
+    "microtopic_name": "Deductive and inductive reasoning"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Irving M. Copi, Carl Cohen and Kenneth McMahon, Introduction to Logic",
+    "Patrick J. Hurley, A Concise Introduction to Logic",
+    "J.S. Mill, A System of Logic (1843)"
+  ],
+  "one_line": "Deduction claims necessity and is valid or invalid; induction claims probability and is strong or weak; fallacies are formal (bad form) or informal (bad content).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "deductive",
+      "prompt": "What does a deductive argument claim?",
+      "answer": "That its conclusion follows necessarily from its premises; it is assessed as valid or invalid.",
+      "section_key": "contrast"
+    },
+    {
+      "key": "inductive",
+      "prompt": "What does an inductive argument claim?",
+      "answer": "That its conclusion is probable given the premises; it is assessed as strong or weak.",
+      "section_key": "contrast"
+    },
+    {
+      "key": "sound",
+      "prompt": "What is a sound argument?",
+      "answer": "A valid deductive argument with all premises true.",
+      "section_key": "contrast"
+    },
+    {
+      "key": "mill",
+      "prompt": "Name Mill's five methods of experimental inquiry.",
+      "answer": "Agreement, difference, joint method of agreement and difference, residues, concomitant variation (A System of Logic, 1843).",
+      "section_key": "induction"
+    },
+    {
+      "key": "consequent",
+      "prompt": "What is affirming the consequent?",
+      "answer": "If P then Q; Q; therefore P. A formal fallacy.",
+      "section_key": "fallacies"
+    },
+    {
+      "key": "hominem",
+      "prompt": "What is argumentum ad hominem?",
+      "answer": "Attacking the person instead of the argument.",
+      "section_key": "fallacies"
+    },
+    {
+      "key": "petitio",
+      "prompt": "What is petitio principii?",
+      "answer": "Begging the question: assuming in a premise what the conclusion is meant to prove.",
+      "section_key": "fallacies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "contrast",
+      "title": "Deduction and induction",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Deductive",
+            "Inductive"
+          ],
+          "rows": [
+            [
+              "Claim",
+              "Conclusion follows **necessarily**",
+              "Conclusion is **probable**"
+            ],
+            [
+              "Assessment",
+              "**Valid / invalid**; sound if valid and premises true",
+              "**Strong / weak**; cogent if strong and premises true"
+            ],
+            [
+              "New information",
+              "Conclusion makes explicit what premises contain",
+              "Conclusion goes beyond the premises"
+            ],
+            [
+              "Adding premises",
+              "Cannot make a valid argument invalid",
+              "Can strengthen or weaken it"
+            ],
+            [
+              "Typical forms",
+              "Syllogism, modus ponens, modus tollens, mathematics",
+              "Generalisation, analogy, causal inference, prediction, statistical reasoning"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Deduction is **not** simply 'general to particular': 'All metals conduct; all conductors are useful; so all metals are useful' is deductive but general to general. The test is the **claim of necessity**."
+        }
+      ]
+    },
+    {
+      "key": "forms",
+      "title": "Valid and invalid conditional forms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Pattern",
+            "Status"
+          ],
+          "rows": [
+            [
+              "**Modus ponens**",
+              "If P then Q; P; so Q",
+              "Valid"
+            ],
+            [
+              "**Modus tollens**",
+              "If P then Q; not Q; so not P",
+              "Valid"
+            ],
+            [
+              "**Hypothetical syllogism**",
+              "If P then Q; if Q then R; so if P then R",
+              "Valid"
+            ],
+            [
+              "**Disjunctive syllogism**",
+              "P or Q; not P; so Q",
+              "Valid"
+            ],
+            [
+              "**Affirming the consequent**",
+              "If P then Q; Q; so P",
+              "Invalid"
+            ],
+            [
+              "**Denying the antecedent**",
+              "If P then Q; not P; so not Q",
+              "Invalid"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "induction",
+      "title": "Kinds of induction",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Enumerative generalisation",
+              "text": "From observed cases to all cases; risk of hasty generalisation."
+            },
+            {
+              "label": "Analogy",
+              "text": "Similar in known respects, so similar in another; see the note on analogies."
+            },
+            {
+              "label": "Causal inference",
+              "text": "J.S. **Mill**'s methods (1843): **agreement** (common factor where effect occurs), **difference** (only differing factor), **joint**, **residues** (subtract known causes), **concomitant variation** (vary together)."
+            },
+            {
+              "label": "Statistical syllogism",
+              "text": "Most A are B; x is A; so probably x is B."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fallacies",
+      "title": "Fallacies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Informal fallacy",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Ad hominem",
+              "Attack the person"
+            ],
+            [
+              "Ad populum",
+              "Appeal to popularity"
+            ],
+            [
+              "Ad verecundiam",
+              "Appeal to unqualified authority"
+            ],
+            [
+              "Ad baculum",
+              "Appeal to force"
+            ],
+            [
+              "Ad misericordiam",
+              "Appeal to pity"
+            ],
+            [
+              "Ad ignorantiam",
+              "Not proved false, so true (or the reverse)"
+            ],
+            [
+              "Petitio principii",
+              "Begging the question; circular reasoning"
+            ],
+            [
+              "Straw man",
+              "Distorting the opponent's view"
+            ],
+            [
+              "Red herring",
+              "Diverting to an irrelevant issue"
+            ],
+            [
+              "Post hoc ergo propter hoc",
+              "After this, therefore because of this"
+            ],
+            [
+              "Hasty generalisation",
+              "Too few or unrepresentative cases"
+            ],
+            [
+              "Composition / division",
+              "Parts to whole / whole to parts"
+            ],
+            [
+              "Equivocation / amphiboly",
+              "Shift in meaning of a word / ambiguous grammar"
+            ],
+            [
+              "Complex question",
+              "A question presupposing an unproved answer"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Formal fallacies** are errors of form detectable without reading content: undistributed middle, illicit major or minor, four terms, affirming the consequent, denying the antecedent."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) 'If it rains the ground is wet. The ground is wet. So it rained.' (b) 'Every swan I have seen is white, so all swans are white.' (c) 'If the bill passes, fees fall. Fees have not fallen. So the bill did not pass.'",
+          "steps": [
+            "(a) Affirms the consequent: **deductive in claim, invalid**.",
+            "(b) Generalisation from observed cases: **inductive**, open to hasty generalisation.",
+            "(c) Modus tollens: **deductive and valid**."
+          ],
+          "answer": "(a) invalid deduction; (b) induction; (c) valid deduction."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Valid argument",
+            "definition": "Form guarantees the conclusion if premises are true; says nothing about actual truth."
+          },
+          "b": {
+            "term": "Sound argument",
+            "definition": "Valid and all premises actually true."
+          },
+          "difference": "Form only versus form plus true premises.",
+          "test": "Check form first, then ask if premises are true.",
+          "common_error": "Calling an argument invalid because a premise is false."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is induction inferior to deduction?",
+              "a": "No. Science relies on induction to generalise from evidence; deduction then tests the consequences. David Hume's 'problem of induction' shows induction cannot be justified deductively, but it is still the basis of empirical knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Identify the fallacy from a short argument; distractors offer close cousins such as red herring for straw man."
+            },
+            {
+              "angle": "Statement set: 'a deductive argument with a false premise is always invalid' is false."
+            },
+            {
+              "angle": "Match Mill's method with description: residues subtracts known causes."
+            },
+            {
+              "angle": "Assertion–reason: inductive conclusions are probable because they go beyond the premises."
+            },
+            {
+              "angle": "Pick the valid form among modus tollens, affirming the consequent and denying the antecedent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

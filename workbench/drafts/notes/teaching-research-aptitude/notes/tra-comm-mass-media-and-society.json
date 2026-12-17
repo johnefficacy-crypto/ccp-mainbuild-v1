@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-comm-mass-media-and-society",
+  "title": "Mass media and society: theories, functions and Indian institutions",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "0c50429d-2378-434e-b76d-dd7d788f7198",
+    "microtopic_id": "9f2515b8-8655-43f9-a1b8-4be78bdadeb7",
+    "microtopic_name": "Mass-Media and Society"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IV Communication (National Testing Agency)",
+    "Denis McQuail, McQuail's Mass Communication Theory",
+    "Keval J. Kumar, Mass Communication in India",
+    "Press Council Act, 1978; Prasar Bharati (Broadcasting Corporation of India) Act, 1990; Press and Registration of Periodicals Act, 2023"
+  ],
+  "one_line": "Mass media inform, educate, entertain and set agendas; key theories are two-step flow, agenda-setting, uses and gratifications, cultivation and spiral of silence; McLuhan said the medium is the message.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "twostep",
+      "prompt": "Who proposed the two-step flow theory?",
+      "answer": "Paul Lazarsfeld, Bernard Berelson and Hazel Gaudet, The People's Choice (1944); media reach opinion leaders, who influence others.",
+      "section_key": "theories"
+    },
+    {
+      "key": "agenda",
+      "prompt": "Who gave agenda-setting theory?",
+      "answer": "Maxwell McCombs and Donald Shaw (1972): media tell people what to think about, not what to think.",
+      "section_key": "theories"
+    },
+    {
+      "key": "spiral",
+      "prompt": "Who proposed the spiral of silence?",
+      "answer": "Elisabeth Noelle-Neumann (1974): people who think they hold a minority view stay silent.",
+      "section_key": "theories"
+    },
+    {
+      "key": "cultivation",
+      "prompt": "What does cultivation theory say?",
+      "answer": "Heavy television viewing shapes viewers' perception of reality; George Gerbner.",
+      "section_key": "theories"
+    },
+    {
+      "key": "mcluhan",
+      "prompt": "Who said 'the medium is the message'?",
+      "answer": "Marshall McLuhan, Understanding Media (1964); he also coined 'global village'.",
+      "section_key": "theories"
+    },
+    {
+      "key": "hicky",
+      "prompt": "What was India's first newspaper?",
+      "answer": "Hicky's Bengal Gazette, started by James Augustus Hicky in Calcutta, 1780.",
+      "section_key": "india"
+    },
+    {
+      "key": "prasar",
+      "prompt": "When was Prasar Bharati set up?",
+      "answer": "Under the Prasar Bharati Act, 1990, constituted on 23 November 1997; it runs All India Radio and Doordarshan.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Mass media and their functions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Mass communication** sends messages from an institutional source to a large, scattered, anonymous audience through a technical medium, with **delayed and limited feedback**. Media are **print** (newspapers, magazines, books), **electronic** (radio, television, film) and **new or digital** (internet, social media, OTT)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lasswell's functions",
+              "text": "Surveillance of the environment, correlation of society's response, transmission of culture; Charles **Wright** added **entertainment**."
+            },
+            {
+              "label": "Common list",
+              "text": "Inform, educate, entertain, persuade, set agendas, watchdog (fourth estate)."
+            },
+            {
+              "label": "Dysfunctions",
+              "text": "Sensationalism, misinformation, narcotising (passive information consumption), stereotyping, echo chambers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "theories",
+      "title": "Media effects theories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Proponent and year",
+            "Claim"
+          ],
+          "rows": [
+            [
+              "**Hypodermic needle / magic bullet**",
+              "1920s–30s propaganda studies",
+              "Media inject messages into a passive audience"
+            ],
+            [
+              "**Two-step flow**",
+              "Lazarsfeld, Berelson, Gaudet, 1944; Katz and Lazarsfeld, 1955",
+              "Media → opinion leaders → public"
+            ],
+            [
+              "**Gatekeeping**",
+              "Kurt Lewin, 1947; David Manning White, 1950",
+              "Editors select what becomes news"
+            ],
+            [
+              "**Agenda-setting**",
+              "McCombs and Shaw, 1972",
+              "Media decide what we think about"
+            ],
+            [
+              "**Uses and gratifications**",
+              "Katz, Blumler, Gurevitch, 1974",
+              "Active audience uses media to meet needs"
+            ],
+            [
+              "**Cultivation**",
+              "George Gerbner, 1960s–70s",
+              "Heavy TV viewing cultivates a 'mean world' view"
+            ],
+            [
+              "**Spiral of silence**",
+              "Noelle-Neumann, 1974",
+              "Fear of isolation silences minority opinions"
+            ],
+            [
+              "**Medium theory**",
+              "Marshall McLuhan, 1964",
+              "'The medium is the message'; global village; hot and cool media"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Four Theories of the Press** (Siebert, Peterson, Schramm, **1956**): authoritarian, libertarian, social responsibility and Soviet communist."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Media institutions in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Key facts"
+          ],
+          "rows": [
+            [
+              "**Hicky's Bengal Gazette**",
+              "First newspaper in India, Calcutta, **1780**"
+            ],
+            [
+              "**All India Radio**",
+              "Named 1936; called **Akashvani** from 1957"
+            ],
+            [
+              "**Doordarshan**",
+              "Began **15 September 1959** in Delhi; separated from AIR in 1976"
+            ],
+            [
+              "**Prasar Bharati**",
+              "Act **1990**; constituted **1997**; autonomous public broadcaster"
+            ],
+            [
+              "**Press Council of India**",
+              "First set up 1966; present council under the **Press Council Act, 1978**; chaired by a retired Supreme Court judge by convention"
+            ],
+            [
+              "**Community radio**",
+              "Campus stations allowed from 2002; Anna FM (Anna University, 2004) was the first; NGOs allowed from 2006"
+            ],
+            [
+              "**Press Registrar General of India**",
+              "Under the **Press and Registration of Periodicals Act, 2023**, which replaced the Press and Registration of Books Act, 1867"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "prp-act",
+              "claim": "Law on registration of periodicals",
+              "value": "Press and Registration of Periodicals Act, 2023; in force from 1 March 2024",
+              "as_of": "2024-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Information and Broadcasting"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the theory: (a) after weeks of front-page coverage, citizens name water scarcity as the top issue; (b) a student watches documentaries to prepare for NET; (c) villagers adopt a new seed after the panchayat head, who heard a farm broadcast, recommends it; (d) a person who disagrees with a popular view online stops posting.",
+          "steps": [
+            "(a) Coverage sets salience: **agenda-setting**.",
+            "(b) Active choice to meet a need: **uses and gratifications**.",
+            "(c) Media → opinion leader → others: **two-step flow**.",
+            "(d) Fear of isolation: **spiral of silence**."
+          ],
+          "answer": "Agenda-setting; uses and gratifications; two-step flow; spiral of silence."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Agenda-setting",
+            "definition": "Media influence which issues the public thinks are important (McCombs and Shaw, 1972)."
+          },
+          "b": {
+            "term": "Cultivation",
+            "definition": "Long-term heavy TV viewing shapes beliefs about social reality (Gerbner)."
+          },
+          "difference": "Issue salience versus worldview over time.",
+          "test": "Is the effect about ranking issues or about perceiving the world as dangerous or normal?",
+          "common_error": "Treating cultivation as a short-term news effect."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is social media mass media?",
+              "a": "It is usually called new media: it reaches mass audiences but allows user-generated content and instant feedback, blurring the line between mass and interpersonal communication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match theory with proponent: spiral of silence–Noelle-Neumann, cultivation–Gerbner, agenda-setting–McCombs and Shaw."
+            },
+            {
+              "angle": "Arrange in chronological order: Hicky's Gazette 1780, AIR name 1936, Doordarshan 1959, Prasar Bharati Act 1990."
+            },
+            {
+              "angle": "Statement set on McLuhan: 'global village' and 'medium is the message' are both his."
+            },
+            {
+              "angle": "Assertion–reason: two-step flow weakened the magic-bullet view because influence passes through opinion leaders."
+            },
+            {
+              "angle": "Identify the odd one out among functions; 'gatekeeping' is a process, not a Lasswell function."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
