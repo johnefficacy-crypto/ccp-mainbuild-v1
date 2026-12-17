@@ -199,7 +199,7 @@ test("launch goes through the subject practice endpoint; 409 is an empty state, 
   expect(api.post).toHaveBeenCalledTimes(1);
 });
 
-test("launch posts interactive_practice with presentation_mode practise", async () => {
+test("launch posts interactive_practice with presentation_mode practise by default", async () => {
   scope([topicRow(SYN, 1, 20)]);
   routes.post["/api/study/subjects/"] = { kind: "pyq_practice", route: "/x", attempt_id: "att-1" };
   routes.get["/api/study/mocks/attempts/att-1"] = MCQ_ATTEMPT;
@@ -234,12 +234,40 @@ test("a 4xx for interactive_practice falls back to topic_pyq with a console warn
     { mode: "topic_pyq", topic_id: SYN },
   ]);
   expect(warn).toHaveBeenCalledWith(expect.stringContaining("interactive_practice"));
+  // The topic_pyq attempt (no presentation_mode) renders in the shared shell
+  // with no Check: answer → finish → review, as before.
+  expect(screen.getByTestId("ps-shell")).toHaveAttribute("data-presentation", "none");
+  fireEvent.click(screen.getByTestId("ed-opt-0"));
+  expect(screen.queryByText("Check answer")).toBeNull();
+  expect(screen.getByText(/Check set \(1\/1\)/)).toBeInTheDocument();
   warn.mockRestore();
+});
+
+test("the Learn | Practise choice is sent at launch and remembered on this device", async () => {
+  scope([topicRow(SYN, 1, 20)]);
+  routes.post["/api/study/subjects/"] = { attempt_id: "att-1" };
+  routes.get["/api/study/mocks/attempts/att-1"] = MCQ_ATTEMPT;
+  const first = render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  expect(screen.getByTestId("ed-mode-practise")).toHaveAttribute("aria-pressed", "true");
+  fireEvent.click(screen.getByTestId("ed-mode-learn"));
+  expect(screen.getByTestId("ed-mode-learn")).toHaveAttribute("aria-pressed", "true");
+  expect(screen.queryByTestId("ed-mode-timed")).toBeNull();
+  fireEvent.click(screen.getByText("Start set →"));
+  expect(await screen.findByTestId("ed-answering")).toBeInTheDocument();
+  expect(api.post.mock.calls.filter(([url]) => url.endsWith("/practice/start")).map(([, b]) => b)).toEqual([
+    { mode: "interactive_practice", presentation_mode: "learn", topic_id: SYN },
+  ]);
+  first.unmount();
+  window.localStorage.removeItem(`ccp-english-drills:attempt:${SYN}`);
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  expect(screen.getByTestId("ed-mode-learn")).toHaveAttribute("aria-pressed", "true");
 });
 
 // ── answer → check → verdict ────────────────────────────────────────────────
 
-test("answers save to the attempt; checking submits, then the verdict buzzes and shows the answer", async () => {
+test("without Check (no presentation mode), answers save; checking the set submits, then the verdict buzzes", async () => {
   scope([topicRow(SYN, 1, 20)]);
   routes.post["/api/study/subjects/"] = { kind: "pyq_practice", route: "/x", attempt_id: "att-1" };
   routes.get["/api/study/mocks/attempts/att-1/review"] = {
@@ -366,4 +394,120 @@ test("a stale resume pointer is dropped and the set can start fresh", async () =
   expect(await screen.findByTestId("ed-set-start")).toBeInTheDocument();
   await act(async () => {});
   expect(window.localStorage.getItem(`ccp-english-drills:attempt:${SYN}`)).toBeNull();
+});
+
+// ── IPL-3: practice shell — sets, Check, answer lock ────────────────────────
+
+const PASSAGE = [{ id: "st-1", stimulus_type: "passage", content_text: "A shared reading passage.", display_order: 1 }];
+
+const SET_ATTEMPT = {
+  attempt_id: "att-5",
+  status: "in_progress",
+  presentation_mode: "practise",
+  questions: ["r1", "r2"].map((id) => ({
+    question_id: id,
+    question_text: `Question about the passage ${id}.`,
+    options: [
+      { id: `${id}-a`, option_text: "Right", display_order: 1, source_label: "(a)" },
+      { id: `${id}-b`, option_text: "Wrong", display_order: 2, source_label: "(b)" },
+    ],
+    stimuli: PASSAGE,
+    stimulus_set_key: "pyq_stimulus:pst-9",
+    sequence: null,
+    selected_option_id: null,
+    checked: false,
+  })),
+};
+
+function checkOf(qid, ok) {
+  return {
+    question_id: qid,
+    checked: true,
+    checked_at: "2026-12-17T00:00:00Z",
+    correct_option_id: `${qid}-a`,
+    correct_order: null,
+    numeric_answer_spec: null,
+    question_snapshot: { options: SET_ATTEMPT.questions[0].options.map((o) => ({ ...o, id: o.id.replace("r1", qid) })) },
+    selected_option_id: ok ? `${qid}-a` : `${qid}-b`,
+    is_correct: ok,
+    explanation: "The passage says so in its second line.",
+    pyq_explanation: null,
+    solution_strategies: [],
+    stimulus_solution_strategies: [],
+  };
+}
+
+async function openSet() {
+  scope([topicRow(SYN, 2)]);
+  routes.post["/api/study/subjects/"] = { attempt_id: "att-5" };
+  routes.get["/api/study/mocks/attempts/att-5"] = SET_ATTEMPT;
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-voc"));
+  fireEvent.click(screen.getByText("Start set →"));
+  await screen.findByTestId("ps-set");
+}
+
+test("a reading set shows its passage once for all its questions", async () => {
+  await openSet();
+  expect(screen.getAllByText("A shared reading passage.")).toHaveLength(1);
+  expect(screen.getAllByTestId(/^ps-question-/)).toHaveLength(2);
+  expect(screen.queryByTestId("ed-passage")).toBeNull();
+});
+
+test("practise: check one answer — verdict, buzzer, locked; finishing marks it in the review", async () => {
+  routes.post["/api/study/mocks/attempts/att-5/questions/r1/check"] = checkOf("r1", false);
+  await openSet();
+  const q1 = screen.getByTestId("ps-question-r1");
+  expect(within(q1).queryByText("Check answer")).toBeNull();
+  fireEvent.click(within(q1).getByTestId("ed-opt-1"));
+  fireEvent.click(within(q1).getByText("Check answer"));
+  expect(await screen.findByTestId("ps-verdict-r1")).toHaveTextContent("Not quite — the answer is (a)");
+  expect(api.post).toHaveBeenCalledWith(
+    "/api/study/mocks/attempts/att-5/answer",
+    expect.objectContaining({ question_id: "r1", selected_option_id: "r1-b" }),
+  );
+  expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-5/questions/r1/check");
+  expect(sound.playVerdict).toHaveBeenCalledWith(false);
+  within(q1).getAllByTestId(/^ed-opt-/).forEach((b) => expect(b).toBeDisabled());
+
+  routes.get["/api/study/mocks/attempts/att-5/review"] = {
+    questions: [
+      { question_id: "r1", selected_option_id: "r1-b", is_correct: false, explanation: "x", pyq_explanation: null,
+        question_snapshot: { ...SET_ATTEMPT.questions[0], correct_option_id: "r1-a" } },
+    ],
+  };
+  sound.playVerdict.mockClear();
+  fireEvent.click(screen.getByText(/Finish set/));
+  expect(await screen.findByTestId("ed-review")).toBeInTheDocument();
+  expect(screen.getByTestId("ed-checked-mark")).toBeInTheDocument();
+  // Its verdict already played at check time.
+  expect(sound.playVerdict).not.toHaveBeenCalled();
+});
+
+test("a late answer save refused 409 answer_locked is not shown as an error", async () => {
+  routes.post["/api/study/mocks/attempts/att-5/answer"] = () =>
+    Promise.reject(Object.assign(new Error("locked"), { status: 409, code: "answer_locked", detail: { code: "answer_locked" } }));
+  await openSet();
+  fireEvent.click(within(screen.getByTestId("ps-question-r2")).getByTestId("ed-opt-0"));
+  await waitFor(() =>
+    expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-5/answer", expect.objectContaining({ question_id: "r2" })),
+  );
+  await act(async () => {});
+  expect(screen.queryByTestId("ed-save-failed")).toBeNull();
+  expect(screen.getByTestId("ed-sync")).not.toHaveTextContent("not saved");
+});
+
+test("a parajumble answers by keyboard through the shared reorder list", async () => {
+  scope([topicRow(PJ, 1)]);
+  routes.post["/api/study/subjects/"] = { attempt_id: "att-2" };
+  routes.get["/api/study/mocks/attempts/att-2"] = SEQ_ATTEMPT;
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-pj"));
+  fireEvent.click(screen.getByText("Start set →"));
+  await screen.findByTestId("ed-pj-list");
+  fireEvent.keyDown(screen.getByTestId("ed-pj-row-1"), { key: " " });
+  fireEvent.keyDown(screen.getByTestId("ed-pj-row-1"), { key: "ArrowUp" });
+  fireEvent.keyDown(screen.getByTestId("ed-pj-row-0"), { key: " " });
+  expect(screen.getByTestId("ed-pj-code")).toHaveTextContent("B A C D E");
+  expect(screen.getByTestId("ed-pj-live")).toHaveTextContent("Part B dropped at position 1 of 5.");
 });

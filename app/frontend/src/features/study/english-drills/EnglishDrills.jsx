@@ -8,20 +8,24 @@
  *            exam's LOCKED coverage (load_scoped_coverage), with verified PYQ
  *            count + account mastery per topic. Modules are narrowed to it.
  *   launch   POST /api/study/subjects/<English>/practice/start
- *            {interactive_practice, presentation_mode: practise} —
+ *            {interactive_practice, presentation_mode: learn|practise} —
  *            server resolves the exam, re-checks the topic is locked for this
  *            subject, and assembles a verified, actively-projected PYQ attempt
  *            (the topic_pyq assembly). If the server rejects the new mode with
  *            a 4xx other than 409, the page falls back to {topic_pyq}.
  *   answer   POST /api/study/mocks/attempts/:id/answer   (useAnswerSync: retry
  *            with backoff, idempotent client_seq — the offline path)
- *   check    POST /api/study/mocks/attempts/:id/submit   (server grades; mastery
+ *   check    POST /api/study/mocks/attempts/:id/questions/:qid/check  (IPL-2;
+ *            learn/practise only: one answer's verdict, then it is locked)
+ *   submit   POST /api/study/mocks/attempts/:id/submit   (server grades; mastery
  *            write-back — the account is the source of truth for progress)
  *   verdict  GET  /api/study/mocks/attempts/:id/review   (correct option,
  *            explanation, reviewed parajumble order)
  *
- * The attempt API never reveals an answer before submit, so verdicts (buzzer,
- * shake, rule) play when the set is checked, question by question.
+ * The set renders through the shared practice shell (IPL-3,
+ * features/study/practice): a passage shared by several questions shows once.
+ * In learn/practise each answer can be checked on its own (buzzer on check);
+ * a topic_pyq fallback attempt has no Check and verdicts play after submit.
  */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -32,16 +36,20 @@ import useAnswerSync, { SYNC } from "../../../pages/study/mocks/useAnswerSync";
 import MathRenderer from "../../../pages/study/mocks/components/questions/shared/MathRenderer";
 import PyqExplanationPanel from "../../../pages/study/mocks/components/questions/shared/PyqExplanationPanel";
 import { formatOptionLabel } from "../../../pages/study/mocks/optionLabels";
+import PracticeShell from "../practice/PracticeShell";
+import ReorderList from "../practice/ReorderList";
+import { canCheck, tolerateAnswerLocked } from "../practice/practiceSets";
 import { ENGLISH_SUBJECT_ID, INTERACTIVE_PRACTICE_ENABLED, MODULES } from "./drillModules";
 import {
   clearAttemptPointer,
+  DRILL_PRESENTATION_MODES,
   initialArrangement,
   loadAttemptPointer,
+  loadPresentationMode,
   matchArrangement,
-  moveItem,
   saveAttemptPointer,
+  savePresentationMode,
   scopeModules,
-  swapItems,
   weakestModule,
 } from "./drillEngine";
 import { playVerdict, shake } from "./drillSound";
@@ -66,18 +74,19 @@ const ATTEMPTS = "/api/study/mocks/attempts";
 const LAUNCH_URL = `/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`;
 
 /**
- * Start a drill set for one topic. Posts `interactive_practice` when enabled; a
+ * Start a drill set for one topic. Posts `interactive_practice` with the
+ * learner's Learn | Practise choice when enabled; a
  * 4xx for that mode (e.g. a backend without it) falls back to the existing
  * `topic_pyq` launch. 409 is not a rejection of the mode — it means no verified
  * set for this topic, and `topic_pyq` assembles the same set — so it is
  * returned to the caller as the empty state without a second request.
  */
-async function launchDrillSet(topicId) {
+async function launchDrillSet(topicId, presentationMode) {
   if (INTERACTIVE_PRACTICE_ENABLED) {
     try {
       return await api.post(LAUNCH_URL, {
         mode: "interactive_practice",
-        presentation_mode: "practise",
+        presentation_mode: presentationMode,
         topic_id: topicId,
       });
     } catch (e) {
@@ -353,10 +362,18 @@ function DrillSet({ topic, module, sound, onChecked }) {
   const [idx, setIdx] = useState(0);
   const [review, setReview] = useState(null);
   const [message, setMessage] = useState("");
+  const [presentationMode, setPresentationMode] = useState(loadPresentationMode);
+  const [checkedIds, setCheckedIds] = useState(() => new Set());
   const { run, busy } = useApiAction();
   const attemptId = attempt?.attempt_id || null;
 
-  const postAnswer = useCallback((payload) => api.post(`${ATTEMPTS}/${attemptId}/answer`, payload), [attemptId]);
+  // IPL-b: a save that lands after its question was checked is refused 409
+  // answer_locked. The checked answer is the one the server holds, so that
+  // refusal is success here, never an error shown to the learner.
+  const postAnswer = useCallback(
+    (payload) => tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p))(payload),
+    [attemptId],
+  );
   const sync = useAnswerSync({ postAnswer, debounceMs: 300 });
 
   const loadReview = useCallback(async (id) => {
@@ -381,6 +398,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
         if (q.selected_option_id) restored[q.question_id] = q.selected_option_id;
       });
       setAnswers(restored);
+      setCheckedIds(new Set((a?.questions || []).filter((q) => q.checked).map((q) => q.question_id)));
       setIdx(0);
       setPhase("answering");
     },
@@ -403,7 +421,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
     run({
       action: async () => {
         try {
-          return await launchDrillSet(topic.id);
+          return await launchDrillSet(topic.id, presentationMode);
         } catch (e) {
           // 409 = no verified, projected set for this topic in this exam: an
           // honest empty state, not an error toast.
@@ -432,11 +450,29 @@ function DrillSet({ topic, module, sound, onChecked }) {
   };
 
   const choose = (qid, optionId) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
     setAnswers((a) => ({ ...a, [qid]: optionId }));
     sync.queueSave(qid, { question_id: qid, selected_option_id: optionId, is_marked_for_review: false, time_spent_sec: 0 });
   };
 
-  const check = async () => {
+  // Before a Check: the server grades what it holds, so this question's save
+  // must have landed.
+  const beforeCheck = async (qid) => {
+    const { failedIds } = await sync.flushAll();
+    return !failedIds.includes(qid);
+  };
+
+  const onQuestionChecked = (qid, result) => {
+    setCheckedIds((s) => new Set(s).add(qid));
+    if (sound) playVerdict(result?.is_correct === true);
+  };
+
+  const chooseMode = (mode) => {
+    setPresentationMode(mode);
+    savePresentationMode(mode);
+  };
+
+  const submit = async () => {
     setMessage("");
     const { failedIds, answeredCount } = await sync.flushAll();
     if (failedIds.length) {
@@ -458,6 +494,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
     setAttempt(null);
     setReview(null);
     setAnswers({});
+    setCheckedIds(new Set());
     setPhase("idle");
   };
 
@@ -469,8 +506,31 @@ function DrillSet({ topic, module, sound, onChecked }) {
           {topic.verified} verified past-paper question{topic.verified === 1 ? "" : "s"}
         </h3>
         <p style={{ margin: "0 0 16px", fontSize: 15 }}>
-          Newest papers first. Answer as many as you like, then check the set to hear each verdict and read why.
+          Newest papers first. Check each answer as you go, or answer them all and finish the set to see every verdict.
         </p>
+        {INTERACTIVE_PRACTICE_ENABLED && (
+          <div className="ed-stack" style={{ gap: 8, marginBottom: 8 }}>
+            <div className="ed-tabs" role="group" aria-label="How to work through this set" data-testid="ed-mode">
+              {DRILL_PRESENTATION_MODES.map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  className="ed-tab"
+                  aria-pressed={presentationMode === m}
+                  data-testid={`ed-mode-${m}`}
+                  onClick={() => chooseMode(m)}
+                >
+                  {m === "learn" ? "Learn" : "Practise"}
+                </button>
+              ))}
+            </div>
+            <span className="ed-kicker" style={{ textTransform: "none", letterSpacing: 0 }} data-testid="ed-mode-note">
+              {presentationMode === "learn"
+                ? "Learn: work slowly; check each answer and read the explanation before moving on."
+                : "Practise: answer at exam pace; check any answer when you want its verdict."}
+            </span>
+          </div>
+        )}
         {phase === "empty" && (
           <Note testId="ed-set-empty">
             No verified practice set is ready for “{topic.label}” in your exam yet — its questions are not projected
@@ -488,55 +548,56 @@ function DrillSet({ topic, module, sound, onChecked }) {
   if (phase === "loading") return <Note testId="ed-set-loading">Loading set…</Note>;
 
   if (phase === "review") {
-    return <ReviewWalk review={review} idx={idx} setIdx={setIdx} sound={sound} onNewSet={newSet} topic={topic} />;
+    return (
+      <ReviewWalk review={review} idx={idx} setIdx={setIdx} sound={sound} onNewSet={newSet} topic={topic} checkedIds={checkedIds} />
+    );
   }
 
   const qs = attempt?.questions || [];
-  const q = qs[idx];
   const answered = Object.keys(answers).length;
   const pending = sync.pendingCount;
+  const checking = canCheck(attempt?.presentation_mode);
   return (
     <div data-testid="ed-answering">
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, marginBottom: 12, flexWrap: "wrap" }}>
-        <span className="ed-kicker ed-num" data-testid="ed-counter">
-          {topic.label} · question {idx + 1} of {qs.length}
-        </span>
-        <span className="ed-kicker ed-num" data-testid="ed-sync">
-          {answered} answered
-          {pending ? " · saving…" : ""}
-          {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
-        </span>
-      </div>
-      <div className="ed-progress" style={{ marginBottom: 20 }}>
-        <div style={{ width: `${((idx + 1) / Math.max(1, qs.length)) * 100}%` }} />
-      </div>
-      {q && (
-        <div className="ed-card" data-testid="ed-card">
-          <QuestionBody q={q} selected={answers[q.question_id]} onChoose={(opt) => choose(q.question_id, opt)} sequenceModule={!!module.sequence} />
-          {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
-            <Note tone="bad" testId="ed-save-failed">
-              This answer didn’t save.{" "}
-              <button type="button" className="ed-btn ed-btn--sm" onClick={() => sync.retryNow(q.question_id)}>
-                Retry
-              </button>
-            </Note>
-          )}
-        </div>
-      )}
+      <PracticeShell
+        attempt={attempt}
+        isAnswered={(q) => answers[q.question_id] != null}
+        beforeCheck={beforeCheck}
+        onChecked={onQuestionChecked}
+        meta={
+          <span className="ed-kicker ed-num" data-testid="ed-sync">
+            {topic.label} · {answered} answered
+            {pending ? " · saving…" : ""}
+            {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
+          </span>
+        }
+        renderQuestion={(q, { locked, verdict }) => (
+          <>
+            <QuestionBody
+              q={q}
+              selected={answers[q.question_id]}
+              onChoose={(opt) => choose(q.question_id, opt)}
+              sequenceModule={!!module.sequence}
+              locked={locked}
+              verdict={verdict}
+            />
+            {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
+              <Note tone="bad" testId="ed-save-failed">
+                This answer didn’t save.{" "}
+                <button type="button" className="ed-btn ed-btn--sm" onClick={() => sync.retryNow(q.question_id)}>
+                  Retry
+                </button>
+              </Note>
+            )}
+          </>
+        )}
+        footer={
+          <button type="button" className="ed-btn ed-btn--primary" style={{ padding: "10px 22px" }} onClick={submit} disabled={busy}>
+            {busy ? "Submitting…" : `${checking ? "Finish set" : "Check set"} (${answered}/${qs.length})`}
+          </button>
+        }
+      />
       {message && <Note tone="bad" testId="ed-message">{message}</Note>}
-      <div className="ed-actions">
-        <div style={{ display: "flex", gap: 10 }}>
-          <button type="button" className="ed-btn" disabled={idx === 0} onClick={() => setIdx((i) => Math.max(0, i - 1))}>
-            ← Previous
-          </button>
-          <button type="button" className="ed-btn" disabled={idx >= qs.length - 1} onClick={() => setIdx((i) => Math.min(qs.length - 1, i + 1))}>
-            Next →
-          </button>
-        </div>
-        <button type="button" className="ed-btn ed-btn--primary" style={{ padding: "10px 22px" }} onClick={check} disabled={busy}>
-          {busy ? "Checking…" : `Check set (${answered}/${qs.length})`}
-        </button>
-      </div>
     </div>
   );
 }
@@ -558,12 +619,12 @@ function Passage({ stimuli }) {
   );
 }
 
-function QuestionBody({ q, selected, onChoose, sequenceModule }) {
+function QuestionBody({ q, selected, onChoose, sequenceModule, locked, verdict }) {
+  // The passage is rendered once per set by the practice shell's StimulusPanel.
   return (
     <>
-      <Passage stimuli={q.stimuli} />
       {q.sequence ? (
-        <SequenceAnswer q={q} selected={selected} onChoose={onChoose} />
+        <SequenceAnswer q={q} selected={selected} onChoose={onChoose} locked={locked} />
       ) : (
         <>
           <div className="ed-stem" data-testid="ed-stem">
@@ -574,14 +635,14 @@ function QuestionBody({ q, selected, onChoose, sequenceModule }) {
               This question has no reviewed order yet, so it is answered as a choice.
             </p>
           )}
-          <Options options={q.options} selected={selected} onChoose={onChoose} />
+          <Options options={q.options} selected={selected} onChoose={onChoose} verdict={verdict} locked={locked} />
         </>
       )}
     </>
   );
 }
 
-function Options({ options, selected, onChoose, verdict }) {
+function Options({ options, selected, onChoose, verdict, locked }) {
   const ordered = orderedOptions(options);
   return (
     <div className="ed-stack" style={{ gap: 8 }}>
@@ -607,7 +668,7 @@ function Options({ options, selected, onChoose, verdict }) {
             className="ed-opt"
             data-testid={`ed-opt-${pos}`}
             aria-pressed={o.id === selected}
-            disabled={!!verdict}
+            disabled={!!verdict || !!locked}
             onClick={() => onChoose && onChoose(o.id)}
             style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 15px", borderColor: border, background: bg, fontSize: 16, lineHeight: 1.4 }}
           >
@@ -623,17 +684,17 @@ function Options({ options, selected, onChoose, verdict }) {
 }
 
 /**
- * Drag-to-reorder over N segments (N from the reviewed record — 4, 5, 6…).
- * "Use this order" submits the OPTION whose reviewed order equals the
- * arrangement; the server grades that option. An arrangement no option names
- * is simply not one of the choices the paper offered.
+ * Parajumble answer over N segments (N from the reviewed record — 4, 5, 6…),
+ * a thin wrapper over the shared ReorderList (IPL-h). "Use this order" submits
+ * the OPTION whose reviewed order equals the arrangement; the server grades
+ * that option. An arrangement no option names is not one of the paper's
+ * choices. A question whose record did not validate arrives with no
+ * `sequence` and renders as a plain MCQ (QuestionBody).
  */
-function SequenceAnswer({ q, selected, onChoose }) {
+function SequenceAnswer({ q, selected, onChoose, locked }) {
   const seq = q.sequence;
   const textByLabel = useMemo(() => Object.fromEntries(seq.segments.map((s) => [s.label, s.text])), [seq]);
   const [order, setOrder] = useState(() => (selected && seq.option_orders[selected]) || initialArrangement(seq));
-  const [sel, setSel] = useState(null);
-  const [drag, setDrag] = useState({ from: null, over: null });
   const [note, setNote] = useState("");
 
   const commit = () => {
@@ -645,101 +706,57 @@ function SequenceAnswer({ q, selected, onChoose }) {
     setNote("");
     onChoose(opt);
   };
-  const touch = (next) => {
-    setOrder(next);
-    setNote("");
-  };
   const chosenLabel = selected ? optionLabel(q.options, selected) : "";
   const chosenIsThis = selected && (seq.option_orders[selected] || []).join() === order.join();
 
   return (
     <div className="ed-stack" style={{ gap: 16 }}>
       {seq.lead && <MathRenderer text={seq.lead} />}
-      <div className="ed-kicker">{seq.segments.length} parts · drag, or tap two rows to swap</div>
-      <div className="ed-stack" style={{ gap: 8 }} data-testid="ed-pj-list">
-        {order.map((label, pos) => {
-          const hot = sel === pos || (drag.over === pos && drag.from !== pos);
-          return (
-            <div
-              key={label}
-              role="button"
-              tabIndex={0}
-              draggable
-              aria-pressed={sel === pos}
-              aria-label={`Part ${label}, position ${pos + 1}: ${textByLabel[label]}`}
-              data-testid={`ed-pj-row-${pos}`}
-              className="ed-pj-row"
-              style={{ borderColor: hot ? K.acc : K.line, background: hot ? K.accT : K.paper, opacity: drag.from === pos ? 0.45 : 1 }}
-              onDragStart={(e) => {
-                try {
-                  e.dataTransfer.effectAllowed = "move";
-                  e.dataTransfer.setData("text/plain", String(pos));
-                } catch (_) {
-                  /* some browsers reject setData */
-                }
-                setDrag({ from: pos, over: null });
-              }}
-              onDragOver={(e) => {
-                e.preventDefault();
-                if (drag.over !== pos) setDrag((d) => ({ ...d, over: pos }));
-              }}
-              onDrop={(e) => {
-                e.preventDefault();
-                touch(moveItem(order, drag.from, pos));
-                setDrag({ from: null, over: null });
-              }}
-              onDragEnd={() => setDrag({ from: null, over: null })}
-              onClick={() => {
-                if (sel == null) setSel(pos);
-                else if (sel === pos) setSel(null);
-                else {
-                  touch(swapItems(order, sel, pos));
-                  setSel(null);
-                }
-              }}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  e.currentTarget.click();
-                }
-              }}
-            >
-              <span className="ed-num" style={{ fontSize: 12, color: "var(--color-neutral-600)", width: 14 }}>
-                {pos + 1}
-              </span>
-              <span className="ed-pj-badge">{label}</span>
-              <span style={{ flex: 1, minWidth: 0, fontSize: 18, lineHeight: 1.5, textWrap: "pretty" }}>{textByLabel[label]}</span>
-              <span aria-hidden="true" style={{ color: "var(--color-neutral-400)", fontSize: 18, letterSpacing: -2 }}>
-                ⋮⋮
-              </span>
-            </div>
-          );
-        })}
+      <div className="ed-kicker">
+        {seq.segments.length} parts · drag, tap two rows to swap, or press Space and use the arrow keys
       </div>
+      <ReorderList
+        order={order}
+        onChange={(next) => {
+          setOrder(next);
+          setNote("");
+        }}
+        disabled={!!locked}
+        label="Parts in your order"
+        testIdPrefix="ed-pj"
+        itemName={(label) => `Part ${label}`}
+        describeItem={(label) => textByLabel[label]}
+        renderItem={(label) => (
+          <>
+            <span className="ed-pj-badge">{label}</span>
+            <span style={{ flex: 1, minWidth: 0, fontSize: 18, lineHeight: 1.5, textWrap: "pretty" }}>{textByLabel[label]}</span>
+          </>
+        )}
+      />
       {seq.tail && <MathRenderer text={seq.tail} />}
       <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
         <span style={{ fontSize: 13, color: K.mut }}>Your sequence</span>
         <span data-testid="ed-pj-code" style={{ fontFamily: "var(--font-heading)", fontSize: 24, fontWeight: 600, letterSpacing: "0.14em" }}>
           {order.join(" ")}
         </span>
-        <button type="button" className="ed-btn ed-btn--primary" onClick={commit}>
-          Use this order
-        </button>
+        {!locked && (
+          <button type="button" className="ed-btn ed-btn--primary" onClick={commit}>
+            Use this order
+          </button>
+        )}
         {chosenIsThis && (
           <span className="ed-kicker ed-kicker--acc" data-testid="ed-pj-chosen">
             Answer saved · option {chosenLabel}
           </span>
         )}
       </div>
-      {note && (
-        <Note testId="ed-pj-note">{note}</Note>
-      )}
+      {note && <Note testId="ed-pj-note">{note}</Note>}
     </div>
   );
 }
 
 // ── verdicts after the set is checked ───────────────────────────────────
-function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic }) {
+function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic, checkedIds }) {
   const items = review?.questions || [];
   const cardRef = useRef(null);
   const played = useRef(new Set());
@@ -747,13 +764,16 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic }) {
   const snap = it?.question_snapshot || {};
   const verdict = it ? (it.selected_option_id == null ? "skipped" : it.is_correct ? "ok" : "bad") : null;
 
+  const wasChecked = !!(it && checkedIds && checkedIds.has(it.question_id));
+
   useEffect(() => {
     if (!it || played.current.has(it.question_id)) return;
     played.current.add(it.question_id);
-    if (verdict === "skipped") return;
+    // A question checked during the set already played its verdict.
+    if (verdict === "skipped" || wasChecked) return;
     if (sound) playVerdict(verdict === "ok");
     if (verdict === "bad") shake(cardRef.current);
-  }, [it, verdict, sound]);
+  }, [it, verdict, sound, wasChecked]);
 
   const correct = items.filter((x) => x.selected_option_id != null && x.is_correct).length;
   const wrong = items.filter((x) => x.selected_option_id != null && !x.is_correct).length;
@@ -790,6 +810,12 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic }) {
         <div ref={cardRef} className="ed-card" data-testid="ed-card">
           <span className="ed-kicker ed-num">
             Question {idx + 1} of {items.length}
+            {wasChecked && (
+              <span className="ed-kicker--acc" data-testid="ed-checked-mark">
+                {" "}
+                · checked during the set
+              </span>
+            )}
           </span>
           <Passage stimuli={snap.stimuli} />
           {seq ? (
