@@ -6,9 +6,11 @@ Same schema as the Costing pilot. Every builder script does:
     B.add(micro="fin-...-slug", level="L3", stem=..., correct=..., wrongs=[(text, error), x3],
           steps=[...], formula="...", trap="...", kind="numerical"|"conceptual"|"statement"|"case",
           group=None, verify_fact=False, ref="pattern note / statutory ref")
+    B.add_tita(micro=..., level="L2", stem=..., value=42, tolerance=0.5,
+               steps=[...], formula="...", trap="...", tier="officer")   # type-in, no options
     B.write()   # validates + balances keys + writes out/<batch>.json and out/<batch>_review.md
 """
-import json, random, os, csv
+import json, math, random, os, csv
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -85,11 +87,39 @@ class Batch:
         })
         return qid
 
+    def add_tita(self, micro, level, stem, value, tolerance, steps, formula, trap, tier, group=None):
+        """A type-in (TITA) question: the learner enters a number, graded against
+        ``numeric_answer`` = {value, tolerance} (absolute). No options."""
+        qid = f"{self.prefix}-{len(self.Q)+1:03d}"
+        assert tier in ("foundation", "officer"), f"{qid}: tier must be foundation|officer"
+        assert micro in self.cat, f"{qid}: unknown microtopic slug {micro}"
+        assert level in LEVEL_DIFF, qid
+        assert isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value), \
+            f"{qid}: value must be a finite number; got {value!r}"
+        assert isinstance(tolerance, (int, float)) and not isinstance(tolerance, bool) \
+            and math.isfinite(tolerance) and tolerance >= 0, f"{qid}: tolerance must be a finite number >= 0; got {tolerance!r}"
+        assert steps and formula is not None and trap, f"{qid}: explanation incomplete"
+        self.Q.append({
+            "id": qid, "subject": self.subject,
+            "microtopic_slug": micro, "microtopic_name": self.cat[micro]["name"],
+            "exams": self.cat[micro]["exams"],
+            "rubric_level": level, "difficulty": LEVEL_DIFF[level], "exam_tier": tier,
+            "question_kind": "tita", "stimulus_group": group, "stem": stem,
+            "numeric_answer": {"value": float(value), "tolerance": float(tolerance)},
+            "explanation": {"steps": steps, "formula_used": formula, "trap": trap},
+            "source_kind": "authored", "provenance": "ai_drafted", "review_status": "draft",
+            "verify_fact": False,
+            "source_refs": [{"type": "pattern_only",
+                             "note": "Standard exam pattern (ICAI/ICMAI/standard texts). Original figures and entities; no text reproduced."}],
+        })
+        return qid
+
     def _finalise(self):
-        n = len(self.Q)
+        mcq = [q for q in self.Q if q.get("question_kind") != "tita"]
+        n = len(mcq)
         pos = ([0, 1, 2, 3] * (n // 4 + 1))[:n]
         random.Random(self.batch + "-keys").shuffle(pos)
-        for q, p in zip(self.Q, pos):
+        for q, p in zip(mcq, pos):
             wrong = list(q.pop("_wrongs")); random.Random(q["id"]).shuffle(wrong)
             c = q.pop("_correct")
             opts = [{"text": t, "is_correct": False, "error": e} for t, e in wrong]
@@ -103,7 +133,7 @@ class Batch:
         out = os.path.join(HERE, "out")
         os.makedirs(out, exist_ok=True)
         lv = Counter(q["rubric_level"] for q in self.Q)
-        kp = Counter(q["correct_label"] for q in self.Q)
+        kp = Counter(q["correct_label"] for q in self.Q if "correct_label" in q)
         mt = Counter(q["microtopic_slug"] for q in self.Q)
         json.dump({"batch": self.batch, "subject": self.subject, "count": len(self.Q),
                    "levels": lv, "questions": self.Q},
@@ -116,7 +146,10 @@ class Batch:
             flag = (" ⚠" if q["verify_fact"] else "") + f" · {q.get('exam_tier')}"
             md.append(f"\n---\n\n## {q['id']} · {q['rubric_level']} · {q['difficulty']} · {q['microtopic_name']}{flag}\n")
             md.append(q["stem"] + "\n")
-            for o in q["options"]:
+            if q.get("question_kind") == "tita":
+                na = q["numeric_answer"]
+                md.append(f"- **Answer (type-in):** {na['value']:g} ± {na['tolerance']:g} ✅")
+            for o in q.get("options", []):
                 md.append(f"- **{o['label']}.** {o['text']}" + (" ✅" if o["is_correct"] else f"  _(error: {o['error']})_"))
             md.append("\n**Working**\n")
             md += [f"{i+1}. {s}" for i, s in enumerate(q["explanation"]["steps"])]
