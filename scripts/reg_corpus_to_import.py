@@ -49,6 +49,8 @@ CORPUS_DIRS = (CORPUS_DIR, QRE / "out")
 LISTS_DIRS = (LISTS_DIR, QRE / "lists")
 FACTCHECK_CSVS = (FACTCHECK_CSV, QRE / "factcheck" / "QRE-FACTCHECK-GK_results.csv")
 BATCH_PATTERNS = ("REG-CORPUS-*.json", "QRE-*.json")
+# CNT-BANK-1-FIX1: ``<batch>.HELD.json`` holds items set aside as uncertain; they are never imported.
+HELD_SUFFIX = ".HELD.json"
 DEFAULT_OUT = REG / "import"
 #: batch-name prefix -> metadata.corpus_version
 CORPUS_VERSIONS = {"REG-CORPUS-": "v1.1", "QRE-": "v1"}  # "QRE-" covers QRE-ENG-RULES (CNT-ENG-1)
@@ -88,7 +90,8 @@ def load_corpus(corpus_dir: "Path | list[Path] | tuple[Path, ...]" = CORPUS_DIRS
     """``{batch: [question, ...]}`` in file order, optionally restricted to ``batches``."""
     found: dict[str, list[dict]] = {}
     for d in _paths(corpus_dir):
-        for path in sorted(p for pattern in BATCH_PATTERNS for p in d.glob(pattern)):
+        for path in sorted(p for pattern in BATCH_PATTERNS for p in d.glob(pattern)
+                           if not p.name.endswith(HELD_SUFFIX)):
             data = json.loads(path.read_text(encoding="utf-8"))
             if data["batch"] in found:
                 raise CorpusError(f"batch {data['batch']} appears twice (again in {path})")
