@@ -202,14 +202,14 @@ def add_all(k):
 
     # ================= Poverty alleviation and employment generation =================
     k.mt("fawa-poverty-alleviation-and-employment")
-    k.f("The Mahatma Gandhi National Rural Employment Guarantee Act guarantees each rural household at least how many days of wage employment in a financial year?",
-        "100 days", ["50 days", "150 days", "200 days"],
-        "The Act guarantees at least one hundred days of unskilled manual wage employment per rural household in a financial year. States may provide more days from their own resources.",
-        basis="Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3")
-    k.f("The National Rural Employment Guarantee Act, later renamed after Mahatma Gandhi, was enacted in:",
-        "2005", ["2001", "2009", "1999"],
-        "The Act was passed in 2005 and its implementation began in 2006 in selected districts. The words 'Mahatma Gandhi' were added to its name in 2009.",
-        basis="Mahatma Gandhi National Rural Employment Guarantee Act, 2005")
+    k.f("The Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 guarantees each rural household whose adult members volunteer for unskilled manual work not less than how many days of employment in a financial year?",
+        "125 days", ["100 days", "150 days", "200 days"],
+        "Section 5(1) guarantees not less than one hundred and twenty-five days of employment in a financial year to every such household; the Act describes this as an enhanced guarantee and provides for the repeal of MGNREGA. Governments may provide work beyond the guaranteed period.",
+        basis="Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5")
+    k.f("Under the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, States notify in advance a pause on works during peak sowing and harvesting seasons aggregating to how many days in a financial year?",
+        "60 days", ["30 days", "45 days", "90 days"],
+        "Section 6 requires State Governments to notify in advance a period aggregating to sixty days in a financial year, covering peak agricultural seasons, during which no works are undertaken. This is meant to keep agricultural labour available at sowing and harvest.",
+        basis="Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6")
     k.f("A poverty measure based on a fixed minimum consumption basket, irrespective of other people's incomes, measures:",
         "Absolute poverty", ["Relative poverty", "Income inequality", "Transient poverty"],
         "Absolute poverty compares a household's consumption with a fixed poverty line. Relative poverty compares it with others in society, such as a share of median income.")

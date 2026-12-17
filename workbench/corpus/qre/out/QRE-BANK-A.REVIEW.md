@@ -153,7 +153,7 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 | BKA-224 | UPI and its evolution | officer | RBI Governor's address at the launch of UPI 2.0, 2018 | 1 and 2 only |  |
 | BKA-244 | Core banking and digital channels | foundation | Payment and Settlement Systems Act, 2007 | an authorised non-bank entity |  |
 | BKA-245 | Core banking and digital channels | officer | Payment and Settlement Systems Act, 2007 | 1 and 2 only |  |
-| BKA-251 | Core banking and digital channels | officer | RBI Master Direction on NBFC – Account Aggregators, 2016 | Non-banking financial company |  |
+| BKA-251 | Core banking and digital channels | officer | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 8(1) | Non-banking financial company |  |
 | BKA-256 | Cyber security in banking | foundation | Information Technology Act, 2000, s. 70B | CERT-In |  |
 | BKA-258 | Cyber security in banking | officer | RBI circular – Cyber Security Framework in Banks, 2016 | 1 and 2 only |  |
 | BKA-265 | Banker to government and to banks | foundation | Reserve Bank of India Act, 1934, s. 17(5) | Ways and Means Advances |  |
@@ -191,15 +191,15 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 | BKA-316 | Housing finance companies | foundation | National Housing Bank Act, 1987 | National Housing Bank Act, 1987 |  |
 | BKA-318 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | 1 and 2 only |  |
 | BKA-319 | Housing finance companies | officer | Finance (No. 2) Act, 2019 | Finance (No. 2) Act, 2019 |  |
-| BKA-320 | Housing finance companies | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Middle layer or above |  |
+| BKA-320 | Housing finance companies | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(2) | Middle layer or above |  |
 | BKA-321 | Housing finance companies | officer | National Housing Bank Act, 1987 | 1 and 2 only |  |
 | BKA-323 | Housing finance companies | officer | National Housing Bank Act, 1987 (as amended by the Finance (No. 2) Act, 2019) | Reserve Bank of India |  |
-| BKA-325 | NBFC categories and classification | foundation | RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016 | Account Aggregator |  |
-| BKA-326 | NBFC categories and classification | foundation | RBI Master Direction – NBFC – Peer to Peer Lending Platform (Reserve Bank) Directions, 2017 | NBFC-P2P |  |
+| BKA-325 | NBFC categories and classification | foundation | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 15 | Account Aggregator |  |
+| BKA-326 | NBFC categories and classification | foundation | RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025, para 7(6) | NBFC-P2P |  |
 | BKA-327 | NBFC categories and classification | foundation | Chit Funds Act, 1982 | State Governments |  |
 | BKA-328 | NBFC categories and classification | foundation | Factoring Regulation Act, 2011 | Factoring Regulation Act, 2011 |  |
 | BKA-330 | NBFC categories and classification | officer | concept | Financial assets and income each exceed 50% |  |
-| BKA-331 | NBFC categories and classification | officer | RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016 | 1 and 3 only |  |
+| BKA-331 | NBFC categories and classification | officer | RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, paras 15 and 36 | 1 and 3 only |  |
 | BKA-334 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-IA | Section 45-IA |  |
 | BKA-335 | NBFC categories and classification | officer | Reserve Bank of India Act, 1934, s. 45-I(f) | Section 45-I(f) |  |
 | BKA-339 | NBFC vs bank — distinction | foundation | Reserve Bank of India Act, 1934, Chapter IIIB | RBI Act, 1934 |  |
@@ -208,18 +208,18 @@ Held items (every item flagged uncertain) are in `QRE-BANK-A.HELD.json` and are 
 | BKA-344 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 45-IB | Investments in approved securities |  |
 | BKA-346 | NBFC vs bank — distinction | officer | Banking Regulation Act, 1949, s. 22; Reserve Bank of India Act, 1934, s. 45-IA | Bank: licence; NBFC: registration |  |
 | BKA-347 | NBFC vs bank — distinction | officer | Reserve Bank of India Act, 1934, s. 42 | Keeping CRR balances with RBI |  |
-| BKA-348 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Four |  |
-| BKA-349 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Top layer |  |
-| BKA-350 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Base layer |  |
-| BKA-351 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Middle layer |  |
-| BKA-352 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Proportionate to size and risk |  |
-| BKA-353 | Scale-based regulation | foundation | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Base layer |  |
-| BKA-354 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Improve transparency and market discipline |  |
-| BKA-355 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Stays under its rules for a minimum period |  |
-| BKA-356 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Asset size |  |
-| BKA-357 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | 1 and 3 only |  |
-| BKA-358 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | Common Equity Tier 1 capital |  |
-| BKA-359 | Scale-based regulation | officer | RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021 | RBI sees a sharp rise in systemic risk |  |
+| BKA-348 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8 | Four |  |
+| BKA-349 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14 | Top layer |  |
+| BKA-350 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 8 and 10 | Base layer |  |
+| BKA-351 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 11 | Middle layer |  |
+| BKA-352 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8 | Proportionate to size and risk |  |
+| BKA-353 | Scale-based regulation | foundation | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(1) | Base layer |  |
+| BKA-354 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Governance) Directions, 2025, para 43 | Improve transparency and market discipline |  |
+| BKA-355 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 28-29 | Stays under its rules for a minimum period |  |
+| BKA-356 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 10-11 | Asset size |  |
+| BKA-357 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-15 | 1 and 3 only |  |
+| BKA-358 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025, para 6(4) | Common Equity Tier 1 capital |  |
+| BKA-359 | Scale-based regulation | officer | RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14 | RBI sees a sharp rise in systemic risk |  |
 
 ## 15 least-certain items
 

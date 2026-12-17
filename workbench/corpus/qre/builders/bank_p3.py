@@ -572,8 +572,8 @@ def add_all(k):
         [("Payments bank", "AAs are not banks"),
          ("Small finance bank", "AAs do not take deposits or lend"),
          ("Credit information company", "CICs are governed by a separate Act")],
-        "Account Aggregators are NBFCs that move a customer's financial data between institutions with the customer's consent. They cannot see or store the data for their own use.",
-        basis="RBI Master Direction on NBFC – Account Aggregators, 2016")
+        "Account Aggregators are NBFCs that move a customer's financial data between institutions with the customer's explicit consent. They may not retain the data or use it for any other business.",
+        basis="RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 8(1)")
 
     # ================= Cyber security in banking =================
     k.mt("bank-cyber-security-in-banking")

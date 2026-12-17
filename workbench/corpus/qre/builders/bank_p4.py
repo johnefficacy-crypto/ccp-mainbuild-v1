@@ -290,7 +290,7 @@ def add_all(k):
                                   ("Top layer only", "the top layer is ideally empty"),
                                   ("Outside the framework", "HFCs are covered by the framework")],
         "The framework places all housing finance companies in at least the middle layer, irrespective of size. Larger ones may be identified for the upper layer.",
-        basis="RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021", lv="L3")
+        basis="RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(2)", lv="L3")
     key, w = stm("1 and 2 only", S2)
     k.o("Consider the following statements about the National Housing Bank (NHB):\n1. NHB was set up as a wholly owned subsidiary of RBI.\n2. NHB is a statutory body created by an Act of Parliament.\n3. NHB is the regulator of housing finance companies after the 2019 changes.\nWhich of the statements given above is/are correct?",
         key, w,
@@ -318,11 +318,11 @@ def add_all(k):
     k.f("Which NBFC category enables consent-based sharing of a customer's financial information between institutions?",
         "Account Aggregator", ["Peer to Peer Lender", "Core Investment Company", "Factor"],
         "An NBFC-Account Aggregator collects and transfers financial data only with the customer's explicit consent. It does not use the data for its own business.",
-        basis="RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016")
+        basis="RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 15")
     k.f("An NBFC that provides an online platform bringing lenders and borrowers together is called:",
         "NBFC-P2P", ["NBFC-MFI", "NBFC-AA", "NBFC-IFC"],
         "NBFC-P2P is a peer to peer lending platform that matches lenders and borrowers. It acts as an intermediary and does not lend on its own balance sheet.",
-        basis="RBI Master Direction – NBFC – Peer to Peer Lending Platform (Reserve Bank) Directions, 2017")
+        basis="RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025, para 7(6)")
     k.f("Chit fund companies in India are regulated by:",
         "State Governments", ["RBI", "SEBI", "IRDAI"],
         "Chit funds are governed by the Chit Funds Act, 1982, administered by State Governments. They are therefore exempt from RBI registration as NBFCs.",
@@ -345,7 +345,7 @@ def add_all(k):
     k.o("Consider the following statements about NBFC-Account Aggregators:\n1. They transfer financial information only with the customer's explicit consent.\n2. They may use the data received to support their own lending business.\n3. They are registered with and regulated by RBI.\nWhich of the statements given above is/are correct?",
         key, w,
         "Account Aggregators move data only on the customer's consent and are barred from using it for their own business. They are a category of NBFC regulated by RBI.",
-        basis="RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016", lv="L3")
+        basis="RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, paras 15 and 36", lv="L3")
     k.o("Which of the following entities engaged in financial activity is NOT required to register with RBI as an NBFC because it is regulated elsewhere?",
         "Nidhi company", [("Investment and Credit Company", "must register with RBI"),
                           ("Infrastructure Finance Company", "must register with RBI"),
@@ -433,63 +433,63 @@ def add_all(k):
 
     # ================= Scale-based regulation =================
     k.mt("bank-scale-based-regulation")
-    SBR = "RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021"
+    SBR = "RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025"
     k.f("How many layers does RBI's scale-based regulatory framework for NBFCs have?",
         "Four", ["Three", "Five", "Two"],
         "The framework has four layers: base, middle, upper and top. Regulation becomes stricter as an NBFC moves up the layers.",
-        basis=SBR)
+        basis=SBR + ", para 8")
     k.f("Which layer of the scale-based regulatory framework is expected to remain empty under normal conditions?",
         "Top layer", ["Upper layer", "Middle layer", "Base layer"],
         "The top layer is meant only for NBFCs whose systemic risk rises sharply in RBI's assessment. RBI expects it to remain empty.",
-        basis=SBR)
+        basis=SBR + ", paras 13-14")
     k.f("The lowest layer in the scale-based regulatory framework for NBFCs is the:",
         "Base layer", ["Middle layer", "Upper layer", "Ground layer"],
         "Smaller and lower-risk NBFCs are placed in the base layer, which has the lightest regulation. Requirements rise in the middle and upper layers.",
-        basis=SBR)
+        basis=SBR + ", paras 8 and 10")
     k.f("Under scale-based regulation, deposit-taking NBFCs are placed, irrespective of size, at least in the:",
         "Middle layer", ["Base layer", "Top layer", "Lowest tier"],
         "All deposit-taking NBFCs are placed at least in the middle layer whatever their asset size. Protecting public deposits justifies the higher oversight.",
-        basis=SBR, lv="L2")
+        basis=SBR + ", para 11", lv="L2")
     k.f("The guiding idea behind scale-based regulation of NBFCs is that regulation should be:",
         "Proportionate to size and risk", ["Uniform for all NBFCs alike", "Lighter for larger NBFCs", "Set by each NBFC's own board"],
         "Scale-based regulation applies proportionality: the larger and more systemically important an NBFC, the stricter its regulation. Small, low-risk NBFCs face lighter rules.",
-        basis=SBR)
+        basis=SBR + ", para 8")
     k.f("NBFC-Peer to Peer platforms and NBFC-Account Aggregators are placed in which layer?",
         "Base layer", ["Middle layer", "Upper layer", "Top layer"],
         "The framework places NBFC-P2P platforms and NBFC-Account Aggregators in the base layer. They do not lend from their own balance sheets.",
-        basis=SBR, lv="L2")
+        basis=SBR + ", para 15(1)", lv="L2")
     k.o("The requirement that NBFCs in the upper layer list their shares on a stock exchange is mainly meant to:",
         "Improve transparency and market discipline", [("Raise funds for the Government of India", "listing proceeds go to the NBFC"),
                                                          ("Give RBI an equity stake in the NBFC", "RBI does not invest in NBFCs"),
                                                          ("Exempt the NBFC from capital norms", "upper-layer capital norms are stricter")],
         "Listing subjects large NBFCs to stock-exchange disclosure and scrutiny by investors. This adds market discipline to RBI's own oversight of systemically important NBFCs.",
-        basis=SBR, lv="L3")
+        basis="RBI (Non-Banking Financial Companies – Governance) Directions, 2025, para 43", lv="L3")
     k.o("Under scale-based regulation, an NBFC in the upper layer that no longer meets the upper-layer criteria in a later year:",
         "Stays under its rules for a minimum period", [("Exits the upper layer with immediate effect", "the framework avoids abrupt exit"),
                                                         ("Is shifted straight into the top layer", "the top layer is for heightened systemic risk"),
                                                         ("Must surrender its registration to RBI", "classification does not affect registration")],
         "The framework keeps an NBFC under enhanced upper-layer requirements for a minimum period after its last classification there, even if it falls below the criteria. This prevents frequent movement in and out of the layer.",
-        basis=SBR, lv="L4")
+        basis=SBR + ", paras 28-29", lv="L4")
     k.o("Under scale-based regulation, for a non-deposit-taking NBFC not engaged in any specially listed activity, placement in the base or the middle layer depends on its:",
         "Asset size", [("Number of branches", "branch count is not a layer criterion"),
                        ("Year of incorporation", "age is not a layer criterion"),
                        ("Promoter's nationality", "ownership origin is not a layer criterion")],
         "For non-deposit-taking NBFCs outside the specially listed categories, an asset-size threshold separates the base layer from the middle layer. Deposit-taking NBFCs and certain activity types go to the middle layer regardless of size.",
-        basis=SBR, lv="L3")
+        basis=SBR + ", paras 10-11", lv="L3")
     key, w = stm("1 and 3 only", S)
-    k.o("Consider the following statements about scale-based regulation of NBFCs:\n1. Core Investment Companies are placed at least in the middle layer.\n2. The top layer is populated by default with all large NBFCs.\n3. Upper-layer NBFCs are identified by RBI using set parameters and a scoring method.\nWhich of the statements given above is/are correct?",
+    k.o("Consider the following statements about scale-based regulation of NBFCs:\n1. Core Investment Companies are placed at least in the middle layer.\n2. The top layer is populated by default with all large NBFCs.\n3. Standalone primary dealers always remain in the middle layer.\nWhich of the statements given above is/are correct?",
         key, w,
-        "Core Investment Companies sit at least in the middle layer and the upper layer is identified through a parametric scoring method. The top layer is ideally empty and filled only on a rise in systemic risk, so statement 2 is wrong.",
-        basis=SBR, lv="L3")
-    k.o("Which capital requirement was introduced specifically for upper-layer NBFCs under scale-based regulation?",
+        "Core Investment Companies sit at least in the middle layer, and standalone primary dealers always stay in that layer. The top layer is ideally empty and filled only on a rise in systemic risk, so statement 2 is wrong.",
+        basis=SBR + ", paras 13-15", lv="L3")
+    k.o("Which capital requirement applies specifically to upper-layer NBFCs, beyond the norms for the middle layer?",
         "Common Equity Tier 1 capital", [("Cash reserve ratio", "applies to scheduled banks"),
                                          ("Statutory liquidity ratio", "applies to banks under the BR Act"),
                                          ("Priority sector target", "a bank lending obligation")],
-        "Upper-layer NBFCs must maintain a minimum Common Equity Tier 1 ratio in addition to overall capital adequacy. This brings their capital quality closer to bank standards.",
-        basis=SBR, lv="L4")
+        "Upper-layer NBFCs must also maintain a minimum Common Equity Tier 1 ratio on top of the capital adequacy norms for the middle layer. This brings their capital quality closer to bank standards.",
+        basis="RBI (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025, para 6(4)", lv="L4")
     k.o("Under scale-based regulation, an upper-layer NBFC moves to the top layer when:",
         "RBI sees a sharp rise in systemic risk", [("Its total assets double within one year", "size alone is not the trigger"),
                                                         ("It begins to accept public deposits", "deposit-taking places it in the middle layer"),
                                                         ("It lists its shares on an exchange", "listing is a requirement, not a trigger")],
         "The top layer is reserved for upper-layer NBFCs where RBI perceives a substantial increase in potential systemic risk. Such NBFCs face a higher capital charge and enhanced, intensive supervisory engagement.",
-        basis=SBR, lv="L3")
+        basis=SBR + ", paras 13-14", lv="L3")

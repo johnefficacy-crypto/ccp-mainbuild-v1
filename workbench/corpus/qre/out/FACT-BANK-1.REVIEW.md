@@ -77,3 +77,52 @@ Seven FIXED items have no source URL: FNA-029, FNA-120, CKA-033, CKA-107, CKA-18
 - CKA-274: XFD unchanged; stem 'Excel 2010 and later' -> '1,048,576 rows by 16,384 columns'; '.xls ended at IV'/'since 2007' removed
 - CKA-310: 2 and 3 only unchanged; statement 2 'Reading View plays inside window, not full screen' -> 'Reading View is for reviewing without a presenter'; '2010 and later' removed
 - CKA-343: 1 and 2 only unchanged; explanation 'with 512-byte sectors ... about 2 TB' -> 'limited to disks of 2 TB or smaller'
+
+## FIX1 sweep — superseded laws and rules across all 895 items
+
+All three batches (stem, options, key, explanation, basis) were searched for four groups of terms:
+- MGNREGA
+- BPSS
+- the Provisional Collection of Taxes Act, 1931
+- RBI instruments that the 28 Nov 2025 consolidation superseded (DOR.RRC.REC.302/33-01-010/2025-26)
+
+The sweep produced 20 rows in `FACT-BANK-1.verdicts.csv`: 20 FIXED-SWEEP and no DROPPED-SWEEP.
+- **Item ids:** each row uses the item's id from before FACT-BANK-1's drops, as the first-pass rows do. Where the built id now differs, the note gives it as "[built id …]".
+- **Items checked twice:** ten sweep items were also among the 197 checked in the first pass, so they appear in the CSV twice. The second row is the sweep.
+
+| Term | QRE-BANK-A | QRE-FIN-A | QRE-CK-A | Action |
+|---|---:|---:|---:|---|
+| MGNREGA → VB-G RAM G Act, 2025 | 0 | 3 (+2 already current) | 0 | 3 FIXED-SWEEP |
+| BPSS → Payments Regulatory Board | 1 already current | 0 | 0 | none |
+| Provisional Collection of Taxes Act, 1931 → 2023 Act | 0 | 1 already current | 0 | none |
+| NBFC-Account Aggregator MD 2016 → NBFC-AA Directions, 2025 | 3 | 0 | 0 | 3 FIXED-SWEEP |
+| NBFC-P2P MD 2017 → NBFC-P2P Directions, 2025 | 1 | 0 | 0 | 1 FIXED-SWEEP |
+| SBR circular 22 Oct 2021 → SBR / Capital Adequacy / Governance Directions, 2025 | 13 | 0 | 0 | 13 FIXED-SWEEP |
+
+Some cited instruments were not superseded and stay as they are. The RBI Master Directions index still lists them as in force:
+- the PPI Master Direction 2021 (10 items), updated as on 30 Sep 2026
+- the MSME Lending Master Direction 2017 (FNA-012), updated as on 9 Feb 2026
+
+### FIX1 changes, before → after (built ids)
+- BKA-251: basis AA MD 2016 -> NBFC-AA Directions 2025 para 8(1); explanation "cannot see or store ... own use" -> "may not retain the data or use it for any other business" (key unchanged: NBFC)
+- BKA-320: basis SBR circular 22 Oct 2021 -> NBFC Registration/SBR Directions 2025 para 15(2) (key unchanged: middle layer or above)
+- BKA-325: basis AA MD 2016 -> NBFC-AA Directions 2025 para 15 (key unchanged: Account Aggregator)
+- BKA-326: basis P2P MD 2017 -> NBFC-P2P Directions 2025 para 7(6) (key unchanged: NBFC-P2P)
+- BKA-331: basis AA MD 2016 -> NBFC-AA Directions 2025 paras 15 and 36 (key unchanged: 1 and 3 only)
+- BKA-348: basis SBR circular 2021 -> SBR Directions 2025 para 8 (key unchanged: four)
+- BKA-349: basis -> SBR Directions 2025 paras 13-14 (key unchanged: top layer)
+- BKA-350: basis -> SBR Directions 2025 paras 8 and 10 (key unchanged: base layer)
+- BKA-351: basis -> SBR Directions 2025 para 11 (key unchanged: middle layer)
+- BKA-352: basis -> SBR Directions 2025 para 8 (key unchanged: proportionate to size and risk)
+- BKA-353: basis -> SBR Directions 2025 para 15(1) (key unchanged: base layer)
+- BKA-354: basis SBR circular 2021 -> NBFC Governance Directions 2025 para 43 (key unchanged)
+- BKA-355: basis -> SBR Directions 2025 paras 28-29 (key unchanged: stays for a minimum period)
+- BKA-356: basis -> SBR Directions 2025 paras 10-11 (key unchanged: asset size)
+- BKA-357: statement 3 "UL identified by parameters and a scoring method" (no longer true: UL = asset size >= Rs 1,00,000 crore, para 24) -> "Standalone primary dealers always remain in the middle layer" (para 15(2)); key unchanged "1 and 3 only"; basis -> SBR Directions 2025 paras 13-15
+- BKA-358: stem "was introduced ... under scale-based regulation" -> "applies specifically to upper-layer NBFCs, beyond the norms for the middle layer"; basis -> NBFC Capital Adequacy Directions 2025 para 6(4) (key unchanged: CET1)
+- BKA-359: basis -> SBR Directions 2025 paras 13-14 (key unchanged: sharp rise in systemic risk)
+- FNA-120: MGNREGA s. 3 guarantees 100 days -> VB-G RAM G Act, 2025 s. 5(1) guarantees not less than 125 days (key 125 days; 100 days now a distractor)
+- FNA-121: NREGA enacted in 2005 -> VB-G RAM G Act, 2025 s. 6: States notify a peak sowing/harvest pause aggregating 60 days per financial year (key 60 days)
+- FNA-036: option C note "that describes MGNREGA" -> "that describes the rural employment guarantee under the VB-G RAM G Act, 2025" (key unchanged)
+
+The number of importable items is unchanged: BANK-A 359, FIN-A 153 and CK-A 383. The smallest microtopic has 11 items.

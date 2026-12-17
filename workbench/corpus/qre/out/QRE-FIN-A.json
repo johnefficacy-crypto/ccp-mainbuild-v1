@@ -2157,7 +2157,7 @@
         {
           "text": "A wage-guarantee scheme for rural households",
           "is_correct": false,
-          "error": "that describes MGNREGA",
+          "error": "that describes the rural employment guarantee under the VB-G RAM G Act, 2025",
           "label": "C"
         },
         {
@@ -7162,13 +7162,13 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The Mahatma Gandhi National Rural Employment Guarantee Act guarantees each rural household at least how many days of wage employment in a financial year?",
+      "stem": "The Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 guarantees each rural household whose adult members volunteer for unskilled manual work not less than how many days of employment in a financial year?",
       "explanation": {
         "steps": [
-          "The Act guarantees at least one hundred days of unskilled manual wage employment per rural household in a financial year. States may provide more days from their own resources."
+          "Section 5(1) guarantees not less than one hundred and twenty-five days of employment in a financial year to every such household; the Act describes this as an enhanced guarantee and provides for the repeal of MGNREGA. Governments may provide work beyond the guaranteed period."
         ],
-        "formula_used": "Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3",
-        "trap": "Do not confuse the answer with '50 days': plausible confusion with a related concept."
+        "formula_used": "Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5",
+        "trap": "Do not confuse the answer with '100 days': plausible confusion with a related concept."
       },
       "source_kind": "authored",
       "provenance": "ai_drafted",
@@ -7177,10 +7177,10 @@
       "source_refs": [
         {
           "type": "statutory_or_standard",
-          "note": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3"
+          "note": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5"
         }
       ],
-      "basis": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3",
+      "basis": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5",
       "options": [
         {
           "text": "150 days",
@@ -7189,7 +7189,7 @@
           "label": "A"
         },
         {
-          "text": "100 days",
+          "text": "125 days",
           "is_correct": true,
           "error": null,
           "label": "B"
@@ -7201,7 +7201,7 @@
           "label": "C"
         },
         {
-          "text": "50 days",
+          "text": "100 days",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"
@@ -7222,13 +7222,13 @@
       "exam_tier": "foundation",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The National Rural Employment Guarantee Act, later renamed after Mahatma Gandhi, was enacted in:",
+      "stem": "Under the Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, States notify in advance a pause on works during peak sowing and harvesting seasons aggregating to how many days in a financial year?",
       "explanation": {
         "steps": [
-          "The Act was passed in 2005 and its implementation began in 2006 in selected districts. The words 'Mahatma Gandhi' were added to its name in 2009."
+          "Section 6 requires State Governments to notify in advance a period aggregating to sixty days in a financial year, covering peak agricultural seasons, during which no works are undertaken. This is meant to keep agricultural labour available at sowing and harvest."
         ],
-        "formula_used": "Basis: Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
-        "trap": "Do not confuse the answer with '2001': plausible confusion with a related concept."
+        "formula_used": "Basis: Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6",
+        "trap": "Do not confuse the answer with '30 days': plausible confusion with a related concept."
       },
       "source_kind": "authored",
       "provenance": "ai_drafted",
@@ -7237,31 +7237,31 @@
       "source_refs": [
         {
           "type": "statutory_or_standard",
-          "note": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+          "note": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6"
         }
       ],
-      "basis": "Mahatma Gandhi National Rural Employment Guarantee Act, 2005",
+      "basis": "Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6",
       "options": [
         {
-          "text": "1999",
+          "text": "90 days",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "A"
         },
         {
-          "text": "2005",
+          "text": "60 days",
           "is_correct": true,
           "error": null,
           "label": "B"
         },
         {
-          "text": "2009",
+          "text": "45 days",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "C"
         },
         {
-          "text": "2001",
+          "text": "30 days",
           "is_correct": false,
           "error": "plausible confusion with a related concept",
           "label": "D"

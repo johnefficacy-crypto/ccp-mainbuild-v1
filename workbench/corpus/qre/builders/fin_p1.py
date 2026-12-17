@@ -214,7 +214,7 @@ def add_all(k):
     k.o("Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM) is best described as:",
         "A voluntary contributory pension for unorganised workers", [
         ("A health insurance scheme for organised-sector workers", "PM-SYM is a pension scheme"),
-        ("A wage-guarantee scheme for rural households", "that describes MGNREGA"),
+        ("A wage-guarantee scheme for rural households", "that describes the rural employment guarantee under the VB-G RAM G Act, 2025"),
         ("A credit guarantee scheme for micro enterprises", "that describes CGTMSE or CGFMU")],
         "PM-SYM is a contributory pension scheme that unorganised-sector workers choose to join, with the Government depositing an equal matching share every month. It provides an assured monthly pension from the age of 60.",
         basis="concept")

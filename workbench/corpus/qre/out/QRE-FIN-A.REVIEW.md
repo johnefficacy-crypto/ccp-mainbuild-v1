@@ -72,8 +72,8 @@ Held items (every item flagged uncertain) are in `QRE-FIN-A.HELD.json` and are *
 | FNA-115 | Multiculturalism | officer | Constitution of India, Article 350B | 1, 2 and 3 |  |
 | FNA-116 | Multiculturalism | officer | Constitution of India, Article 51A(f) | Article 51A |  |
 | FNA-118 | Multiculturalism | officer | Constitution of India, Articles 343 and 345 | 1 and 2 only |  |
-| FNA-120 | Poverty alleviation and employment generation in India | foundation | Mahatma Gandhi National Rural Employment Guarantee Act, 2005, s. 3 | 100 days |  |
-| FNA-121 | Poverty alleviation and employment generation in India | foundation | Mahatma Gandhi National Rural Employment Guarantee Act, 2005 | 2005 |  |
+| FNA-120 | Poverty alleviation and employment generation in India | foundation | Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5 | 125 days |  |
+| FNA-121 | Poverty alleviation and employment generation in India | foundation | Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 6 | 60 days |  |
 | FNA-125 | Poverty alleviation and employment generation in India | foundation | Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 11 | 15 days |  |
 | FNA-128 | Poverty alleviation and employment generation in India | officer | Viksit Bharat—Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025, s. 5 and Schedules I-II | 1 and 2 only |  |
 | FNA-132 | Sustainable development and environmental issues | foundation | concept | 17 |  |

@@ -5455,9 +5455,9 @@ Under RBI's framework, an Account Aggregator is registered as a type of:
 
 **Working**
 
-1. Account Aggregators are NBFCs that move a customer's financial data between institutions with the customer's consent. They cannot see or store the data for their own use.
+1. Account Aggregators are NBFCs that move a customer's financial data between institutions with the customer's explicit consent. They may not retain the data or use it for any other business.
 
-**Formula:** Basis: RBI Master Direction on NBFC – Account Aggregators, 2016  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 8(1)  
 **Trap:** Do not confuse the answer with 'Payments bank': AAs are not banks.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -6938,7 +6938,7 @@ Under RBI's scale-based regulatory framework for NBFCs, housing finance companie
 
 1. The framework places all housing finance companies in at least the middle layer, irrespective of size. Larger ones may be identified for the upper layer.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(2)  
 **Trap:** Do not confuse the answer with 'Base layer only': HFCs are excluded from the base layer.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7047,7 +7047,7 @@ Which NBFC category enables consent-based sharing of a customer's financial info
 
 1. An NBFC-Account Aggregator collects and transfers financial data only with the customer's explicit consent. It does not use the data for its own business.
 
-**Formula:** Basis: RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, para 15  
 **Trap:** Do not confuse the answer with 'Peer to Peer Lender': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7068,7 +7068,7 @@ An NBFC that provides an online platform bringing lenders and borrowers together
 
 1. NBFC-P2P is a peer to peer lending platform that matches lenders and borrowers. It acts as an intermediary and does not lend on its own balance sheet.
 
-**Formula:** Basis: RBI Master Direction – NBFC – Peer to Peer Lending Platform (Reserve Bank) Directions, 2017  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Peer to Peer Lending Platform) Directions, 2025, para 7(6)  
 **Trap:** Do not confuse the answer with 'NBFC-MFI': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7177,7 +7177,7 @@ Which of the statements given above is/are correct?
 
 1. Account Aggregators move data only on the customer's consent and are barred from using it for their own business. They are a category of NBFC regulated by RBI.
 
-**Formula:** Basis: RBI Master Direction – NBFC – Account Aggregator (Reserve Bank) Directions, 2016  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Account Aggregator) Directions, 2025, paras 15 and 36  
 **Trap:** Do not confuse the answer with '1 only': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7538,7 +7538,7 @@ How many layers does RBI's scale-based regulatory framework for NBFCs have?
 
 1. The framework has four layers: base, middle, upper and top. Regulation becomes stricter as an NBFC moves up the layers.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8  
 **Trap:** Do not confuse the answer with 'Three': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7559,7 +7559,7 @@ Which layer of the scale-based regulatory framework is expected to remain empty 
 
 1. The top layer is meant only for NBFCs whose systemic risk rises sharply in RBI's assessment. RBI expects it to remain empty.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14  
 **Trap:** Do not confuse the answer with 'Upper layer': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7580,7 +7580,7 @@ The lowest layer in the scale-based regulatory framework for NBFCs is the:
 
 1. Smaller and lower-risk NBFCs are placed in the base layer, which has the lightest regulation. Requirements rise in the middle and upper layers.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 8 and 10  
 **Trap:** Do not confuse the answer with 'Middle layer': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7601,7 +7601,7 @@ Under scale-based regulation, deposit-taking NBFCs are placed, irrespective of s
 
 1. All deposit-taking NBFCs are placed at least in the middle layer whatever their asset size. Protecting public deposits justifies the higher oversight.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 11  
 **Trap:** Do not confuse the answer with 'Base layer': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7622,7 +7622,7 @@ The guiding idea behind scale-based regulation of NBFCs is that regulation shoul
 
 1. Scale-based regulation applies proportionality: the larger and more systemically important an NBFC, the stricter its regulation. Small, low-risk NBFCs face lighter rules.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 8  
 **Trap:** Do not confuse the answer with 'Uniform for all NBFCs alike': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7643,7 +7643,7 @@ NBFC-Peer to Peer platforms and NBFC-Account Aggregators are placed in which lay
 
 1. The framework places NBFC-P2P platforms and NBFC-Account Aggregators in the base layer. They do not lend from their own balance sheets.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, para 15(1)  
 **Trap:** Do not confuse the answer with 'Middle layer': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7664,7 +7664,7 @@ The requirement that NBFCs in the upper layer list their shares on a stock excha
 
 1. Listing subjects large NBFCs to stock-exchange disclosure and scrutiny by investors. This adds market discipline to RBI's own oversight of systemically important NBFCs.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Governance) Directions, 2025, para 43  
 **Trap:** Do not confuse the answer with 'Raise funds for the Government of India': listing proceeds go to the NBFC.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7685,7 +7685,7 @@ Under scale-based regulation, an NBFC in the upper layer that no longer meets th
 
 1. The framework keeps an NBFC under enhanced upper-layer requirements for a minimum period after its last classification there, even if it falls below the criteria. This prevents frequent movement in and out of the layer.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 28-29  
 **Trap:** Do not confuse the answer with 'Exits the upper layer with immediate effect': the framework avoids abrupt exit.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7706,7 +7706,7 @@ Under scale-based regulation, for a non-deposit-taking NBFC not engaged in any s
 
 1. For non-deposit-taking NBFCs outside the specially listed categories, an asset-size threshold separates the base layer from the middle layer. Deposit-taking NBFCs and certain activity types go to the middle layer regardless of size.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 10-11  
 **Trap:** Do not confuse the answer with 'Number of branches': branch count is not a layer criterion.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7719,7 +7719,7 @@ Under scale-based regulation, for a non-deposit-taking NBFC not engaged in any s
 Consider the following statements about scale-based regulation of NBFCs:
 1. Core Investment Companies are placed at least in the middle layer.
 2. The top layer is populated by default with all large NBFCs.
-3. Upper-layer NBFCs are identified by RBI using set parameters and a scoring method.
+3. Standalone primary dealers always remain in the middle layer.
 Which of the statements given above is/are correct?
 
 - **A.** 1 only  _(error: plausible confusion with a related concept)_
@@ -7729,9 +7729,9 @@ Which of the statements given above is/are correct?
 
 **Working**
 
-1. Core Investment Companies sit at least in the middle layer and the upper layer is identified through a parametric scoring method. The top layer is ideally empty and filled only on a rise in systemic risk, so statement 2 is wrong.
+1. Core Investment Companies sit at least in the middle layer, and standalone primary dealers always stay in that layer. The top layer is ideally empty and filled only on a rise in systemic risk, so statement 2 is wrong.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-15  
 **Trap:** Do not confuse the answer with '1 only': plausible confusion with a related concept.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7741,7 +7741,7 @@ Which of the statements given above is/are correct?
 
 ## BKA-358 · L4 · hard · Scale-based regulation ⚠ · officer
 
-Which capital requirement was introduced specifically for upper-layer NBFCs under scale-based regulation?
+Which capital requirement applies specifically to upper-layer NBFCs, beyond the norms for the middle layer?
 
 - **A.** Cash reserve ratio  _(error: applies to scheduled banks)_
 - **B.** Priority sector target  _(error: a bank lending obligation)_
@@ -7750,9 +7750,9 @@ Which capital requirement was introduced specifically for upper-layer NBFCs unde
 
 **Working**
 
-1. Upper-layer NBFCs must maintain a minimum Common Equity Tier 1 ratio in addition to overall capital adequacy. This brings their capital quality closer to bank standards.
+1. Upper-layer NBFCs must also maintain a minimum Common Equity Tier 1 ratio on top of the capital adequacy norms for the middle layer. This brings their capital quality closer to bank standards.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025, para 6(4)  
 **Trap:** Do not confuse the answer with 'Cash reserve ratio': applies to scheduled banks.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
@@ -7773,7 +7773,7 @@ Under scale-based regulation, an upper-layer NBFC moves to the top layer when:
 
 1. The top layer is reserved for upper-layer NBFCs where RBI perceives a substantial increase in potential systemic risk. Such NBFCs face a higher capital charge and enhanced, intensive supervisory engagement.
 
-**Formula:** Basis: RBI Circular – Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs, 22 October 2021  
+**Formula:** Basis: RBI (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025, paras 13-14  
 **Trap:** Do not confuse the answer with 'Its total assets double within one year': size alone is not the trigger.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
