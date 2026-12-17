@@ -1312,6 +1312,43 @@ def start_pyq_practice(
     if not rows:
         return {"outcome": "empty_pool", "question_count": 0}
 
+    return _start_from_rows(
+        sb,
+        rows=rows,
+        user_id=user_id,
+        mode=mode,
+        target_id=target_id,
+        exam_id=exam_id,
+        source=source,
+        blueprint_id=blueprint_id,
+        duration_sec=duration_sec,
+        seconds_per_question=seconds_per_question,
+        presentation_mode=presentation_mode,
+        selector_extra={"exposure_cooldown": True} if exposure_cooldown else None,
+    )
+
+
+def _start_from_rows(
+    sb,
+    *,
+    rows: list[dict],
+    user_id: str,
+    mode: str,
+    target_id: str,
+    exam_id: str | None,
+    source: str,
+    blueprint_id: str | None,
+    duration_sec: int | None,
+    seconds_per_question: int | None,
+    presentation_mode: str | None,
+    selector_extra: dict | None = None,
+    finalize: Any = None,
+) -> dict:
+    """Freeze ``rows`` (already selected, in order) and start the attempt.
+
+    Shared by :func:`start_pyq_practice` and :func:`start_practice_from_rows`.
+    ``finalize(template_snapshot, response_rows)`` runs last, before the RPC,
+    so a caller can stamp extra private fields into the frozen record."""
     # Single-exam invariant: never assemble an attempt spanning exams (would
     # contaminate attempt/analytics/mastery metadata under one recorded exam_id).
     pool_exams = {r.get("exam_id") for r in rows if r.get("exam_id")}
@@ -1352,13 +1389,16 @@ def start_pyq_practice(
             presentation_mode=presentation_mode,
         )
 
+    if finalize is not None:
+        finalize(template_snapshot, response_rows)
+
     blueprint_for_rpc = {
         "source": source,
         "template_snapshot": template_snapshot,
         "section_snapshot": template_snapshot["sections"],
         "selector_snapshot": {
             "mode": mode, "target_id": target_id, "exam_id": resolved_exam_id,
-            **({"exposure_cooldown": True} if exposure_cooldown else {}),
+            **(selector_extra or {}),
         },
         "question_ids": ordered_ids,
         "readiness_snapshot": {"question_count": len(ordered_ids)},
@@ -1405,6 +1445,94 @@ def start_pyq_practice(
         "source": source,
         "exam_id": resolved_exam_id,
     }
+
+
+def projected_bank_rows_for_pyqs(sb, *, exam_id: str, pyq_question_ids: list[str]) -> dict[str, dict]:
+    """``pyq_questions.id -> mock_question_bank row`` for the PYQs that have a
+    launchable projected twin in ``exam_id``: selectable reviewer status,
+    unexpired, and an ACTIVE projection. PYQs with none are absent.
+
+    Reads the exam's projected bank once (paged), not one ``.in_`` per PYQ id —
+    a drill's candidate list can be the exam's whole verified corpus. Where a
+    PYQ has more than one projected row, the lowest bank id wins, so the
+    mapping is deterministic. Raises on read failure (fail-closed)."""
+    _require_uuid(exam_id, "exam_id")
+    wanted = {str(p) for p in pyq_question_ids if p}
+    if not wanted:
+        return {}
+    now_iso = _now_iso()
+    rows = _read_paged(
+        lambda a, b: sb.table("mock_question_bank")
+        .select(
+            "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
+            "exam_id,reviewer_status,valid_until,pyq_year"
+        )
+        .eq("exam_id", exam_id)
+        .in_("reviewer_status", list(_SELECTABLE))
+        .not_.is_("pyq_question_id", "null")
+        .order("id")
+        .range(a, b),
+        op="pyq_practice.projected_bank_for_pyqs",
+    )
+    if rows is None:
+        raise RuntimeError("pyq_practice: could not read the projected bank")
+    candidates = [
+        r for r in rows
+        if str(r.get("pyq_question_id")) in wanted
+        and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+    ]
+    if not candidates:
+        return {}
+    active = _active_projection_ids(sb, [r["id"] for r in candidates])
+    out: dict[str, dict] = {}
+    for r in sorted(candidates, key=lambda r: str(r["id"])):
+        if r["id"] in active:
+            out.setdefault(str(r["pyq_question_id"]), r)
+    return out
+
+
+def start_practice_from_rows(
+    sb,
+    *,
+    user_id: str,
+    rows: list[dict],
+    exam_id: str,
+    practice_mode: str,
+    target_id: str,
+    presentation_mode: str,
+    blueprint_id: str | None = None,
+    finalize: Any = None,
+) -> dict:
+    """Start an ``interactive_practice`` attempt over an EXPLICIT, ordered list
+    of projected bank rows (TRAP-1). The caller owns selection; this freezes
+    exactly ``rows`` in the given order, with no re-sorting, capping or
+    cooldown. The blueprint source is topic practice's (the migration-231
+    CHECK allows no other practice tag); ``practice_mode`` is the free-text
+    label frozen into the template. Same fail-closed freeze, idempotency
+    (``blueprint_id``) and RPC as :func:`start_pyq_practice`."""
+    if presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
+    _require_uuid(exam_id, "exam_id")
+    _require_uuid(target_id, "target_id")
+    if not rows:
+        return {"outcome": "empty_pool", "question_count": 0}
+    if any(r.get("exam_id") and str(r["exam_id"]) != str(exam_id) for r in rows):
+        raise PracticeInputError("explicit practice rows span another exam")
+    return _start_from_rows(
+        sb,
+        rows=rows,
+        user_id=user_id,
+        mode=practice_mode,
+        target_id=target_id,
+        exam_id=exam_id,
+        source=_MODES["topic"][0],
+        blueprint_id=blueprint_id,
+        duration_sec=None,
+        seconds_per_question=None,
+        presentation_mode=presentation_mode,
+        selector_extra={"explicit": True},
+        finalize=finalize,
+    )
 
 
 # ── Paper-practice eligibility + empty-pool diagnosis (PRACTICE-PAPER-01) ────

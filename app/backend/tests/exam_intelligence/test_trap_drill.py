@@ -119,14 +119,16 @@ def test_build_trap_drill_topic_filter_narrows_pool():
     assert [q["id"] for q in res["questions"]] == ["q2"]
 
 
-def test_build_trap_drill_shapes_options_and_correct_id():
+def test_build_trap_drill_shapes_options_without_a_key():
     sb = SBStub(_seed())
     res = build_trap_drill(sb, "e1", size=5, seed=99)
     q1 = next(q for q in res["questions"] if q["id"] == "q1")
     assert q1["year"] == 2023
     labels = [o["label"] for o in q1["options"]]
     assert labels == ["A", "B", "C", "D"]
-    assert q1["correct_option_id"] == "opt-q1-A"
+    # TRAP-1: no answer key leaves the builder.
+    assert "correct_option_id" not in q1
+    assert all("is_correct" not in o for o in q1["options"])
 
 
 def test_build_trap_drill_emits_trap_insights_for_annotated_options():
@@ -150,21 +152,6 @@ def test_build_trap_drill_empty_when_no_papers():
     assert res["total_pool_size"] == 0
 
 
-def test_endpoint_returns_drill_payload():
-    sb = SBStub(_seed())
-    client = TestClient(_build_app(sb))
-    r = client.get("/api/exam-intelligence/exams/upsc-cse/trap-drill?size=2")
-    assert r.status_code == 200
-    body = r.json()
-    assert body["verified_only"] is True
-    assert len(body["questions"]) == 2
-    # Each shape carries the contract the UI needs.
-    for q in body["questions"]:
-        assert q["id"] and q["correct_option_id"]
-        assert q["options"] and all("text" in o for o in q["options"])
-        assert "trap_insights" in q
-
-
 def test_endpoint_unknown_slug_returns_empty_payload():
     sb = SBStub(_seed())
     client = TestClient(_build_app(sb))
@@ -172,7 +159,8 @@ def test_endpoint_unknown_slug_returns_empty_payload():
     assert r.status_code == 200
     body = r.json()
     assert body["exam_id"] is None
-    assert body["questions"] == []
+    assert body["question_count"] == 0
+    assert "questions" not in body
 
 
 def test_endpoint_rejects_oversized_request():
@@ -253,74 +241,19 @@ def test_build_trap_drill_is_reproducible_for_same_seed():
     assert [q["id"] for q in a["questions"]] == [q["id"] for q in b["questions"]]
 
 
-# ─── Attempt logging ───────────────────────────────────────────────────────
+# ─── Retired client-graded route (TRAP-1) ──────────────────────────────────
 
 
-def test_post_attempts_writes_one_row_per_valid_entry():
+def test_post_attempts_is_gone_and_writes_nothing():
     sb = SBStub({**_seed(), "user_trap_drill_attempts": []})
     client = TestClient(_build_app(sb))
     r = client.post(
         "/api/exam-intelligence/exams/upsc-cse/trap-drill/attempts",
-        json={
-            "drill_seed": 4242,
-            "attempts": [
-                {"question_id": "q1", "option_id": "opt-q1-A", "is_correct": True},
-                {"question_id": "q2", "option_id": "opt-q2-A", "is_correct": False},
-            ],
-        },
+        json={"drill_seed": 1, "attempts": [{"question_id": "q1", "is_correct": True}]},
     )
-    assert r.status_code == 200, r.text
-    body = r.json()
-    assert body["inserted"] == 2
-    assert body["skipped"] == 0
-    rows = sb.db["user_trap_drill_attempts"]
-    assert len(rows) == 2
-    # drill_seed is normalised to string.
-    assert all(r["drill_seed"] == "4242" for r in rows)
-
-
-def test_post_attempts_skips_malformed_entries():
-    sb = SBStub({**_seed(), "user_trap_drill_attempts": []})
-    client = TestClient(_build_app(sb))
-    # First entry is missing is_correct; second is well-formed.
-    r = client.post(
-        "/api/exam-intelligence/exams/upsc-cse/trap-drill/attempts",
-        json={
-            "attempts": [
-                {"question_id": "q1"},
-                {"question_id": "q2", "is_correct": True},
-            ],
-        },
-    )
-    # FastAPI/pydantic validation drops the first as 422 — that's the
-    # intended contract: client-side bug surfaces immediately rather
-    # than silently writing half a batch.
-    assert r.status_code == 422
-
-
-def test_post_attempts_empty_batch_is_noop():
-    sb = SBStub({**_seed(), "user_trap_drill_attempts": []})
-    client = TestClient(_build_app(sb))
-    r = client.post(
-        "/api/exam-intelligence/exams/upsc-cse/trap-drill/attempts",
-        json={"attempts": []},
-    )
-    assert r.status_code == 200
-    assert r.json()["inserted"] == 0
+    assert r.status_code == 410
+    assert "checked on the server" in r.json()["detail"]
     assert sb.db["user_trap_drill_attempts"] == []
-
-
-def test_post_attempts_unknown_slug_is_404():
-    sb = SBStub({**_seed(), "user_trap_drill_attempts": []})
-    client = TestClient(_build_app(sb))
-    r = client.post(
-        "/api/exam-intelligence/exams/does-not-exist/trap-drill/attempts",
-        json={"attempts": [{"question_id": "q1", "is_correct": True}]},
-    )
-    assert r.status_code == 404
-
-
-# ─── Streak ────────────────────────────────────────────────────────────────
 
 
 def test_get_streak_empty_when_no_attempts():

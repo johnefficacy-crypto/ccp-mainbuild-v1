@@ -6,9 +6,11 @@ carry known ``pyq_option_patterns`` annotations (``common_trap``,
 verified questions when not enough annotated ones exist, so the drill
 still works on freshly seeded exams.
 
-Every drill payload carries server-rendered ``trap_insights`` per
-option so the frontend can render the post-answer reveal without
-re-doing analytics.
+Delivery and grading (TRAP-1): the drill runs as an ``interactive_practice``
+attempt (``start_trap_drill_practice``). No answer key leaves this module;
+``trap_insights`` are frozen privately into the attempt and revealed by the
+check route, which also writes ``user_trap_drill_attempts`` with the
+server's verdict (``record_checked_answer``).
 
 Adaptive ranking: when ``user_id`` is supplied, the builder consults
 ``user_trap_drill_attempts`` and reorders the candidate pool so that
@@ -22,6 +24,7 @@ from __future__ import annotations
 
 import logging
 import random
+import uuid
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable
 
@@ -79,8 +82,9 @@ def _shape_question(
     patterns_for_q: list[dict[str, Any]],
     paper_year: int | None,
 ) -> dict[str, Any]:
+    # TRAP-1: no answer key leaves this module. Grading happens on the
+    # practice runtime's check route against the frozen bank snapshot.
     options_payload: list[dict[str, Any]] = []
-    correct_option_id: str | None = None
     for o in sorted(
         options_for_q,
         key=lambda x: (x.get("option_label") or "", x.get("id") or ""),
@@ -88,8 +92,6 @@ def _shape_question(
         oid = o.get("id")
         if not oid:
             continue
-        if o.get("is_correct"):
-            correct_option_id = oid
         options_payload.append(
             {
                 "id": oid,
@@ -118,7 +120,6 @@ def _shape_question(
         "question_text": q_row.get("question_text") or "",
         "year": paper_year,
         "options": options_payload,
-        "correct_option_id": correct_option_id,
         "trap_insights": trap_insights,
     }
 
@@ -179,8 +180,15 @@ def build_trap_drill(
     size: int = 5,
     seed: int | None = None,
     user_id: str | None = None,
+    projected_only: bool = False,
 ) -> dict[str, Any]:
     """Return ``size`` verified MCQs primed for a trap-awareness drill.
+
+    ``projected_only`` (TRAP-1): narrow the candidate pool to PYQs with an
+    active projected ``mock_question_bank`` twin BEFORE ranking, so the
+    annotated-first ranking, adaptive history and fallback run unchanged over
+    what the practice runtime can actually serve. Each picked question then
+    carries ``bank_row`` (internal; never returned by a route).
 
     Selection priority:
     1. Verified questions whose options carry ``common_trap`` or
@@ -266,6 +274,19 @@ def build_trap_drill(
         ) or []
         scoped_qids = {r.get("question_id") for r in tag_rows if r.get("question_id")}
         question_ids = [qid for qid in question_ids if qid in scoped_qids]
+        if not question_ids:
+            return out
+
+    bank_by_pyq: dict[str, dict[str, Any]] = {}
+    if projected_only:
+        from app.study_os.pyq_practice import projected_bank_rows_for_pyqs
+
+        # Fail-closed: a drill must not be assembled when projection could not
+        # be read (raises to the caller).
+        bank_by_pyq = projected_bank_rows_for_pyqs(
+            sb, exam_id=exam_id, pyq_question_ids=question_ids
+        )
+        question_ids = [qid for qid in question_ids if qid in bank_by_pyq]
         if not question_ids:
             return out
 
@@ -363,6 +384,8 @@ def build_trap_drill(
                 paper_year,
             )
         )
+        if projected_only:
+            shaped[-1]["bank_row"] = bank_by_pyq[q["id"]]
     out["questions"] = shaped
     out["adaptive_summary"] = {
         "missed_before": len([q for q in pick if q["id"] in missed_qids]),
@@ -374,54 +397,169 @@ def build_trap_drill(
     return out
 
 
-def log_drill_attempts(
+TRAP_DRILL_PRACTICE_MODE = "trap_drill"
+TRAP_DRILL_PRESENTATION_MODE = "practise"
+
+
+def _bank_insights(
+    insights: list[dict[str, Any]],
+    snap: dict[str, Any],
+    index_by_pyq_option_id: Callable[[], dict[str, int]],
+) -> list[dict[str, Any]]:
+    """Re-key per-option insights from ``pyq_options.id`` to the frozen bank
+    option ids the learner sees. By identity (``pyq_option_id``, migration 307)
+    first; else by the projection's option_index derivation. An insight that
+    resolves to no frozen option is dropped, never shown against the wrong
+    option."""
+    options = [o for o in (snap.get("options") or []) if isinstance(o, dict)]
+    by_pyq = {str(o["pyq_option_id"]): o["id"] for o in options if o.get("pyq_option_id") and o.get("id")}
+    by_index = {o.get("option_index"): o["id"] for o in options if o.get("id") and o.get("option_index") is not None}
+    out: list[dict[str, Any]] = []
+    for ins in insights or []:
+        src = str(ins.get("option_id") or "")
+        bank_option_id = by_pyq.get(src)
+        if bank_option_id is None:
+            bank_option_id = by_index.get(index_by_pyq_option_id().get(src))
+        if bank_option_id is None:
+            continue
+        out.append({"option_id": bank_option_id, "pattern_type": ins.get("pattern_type"), "note": ins.get("note")})
+    return out
+
+
+def trap_drill_blueprint_id(user_id: str, exam_id: str, topic_id: str | None, size: int, seed: int) -> str:
+    """Deterministic blueprint id: a retry or deep-link with the same seed
+    reuses the in-progress attempt (``start_attempt_from_blueprint``); once
+    that attempt is submitted the same id starts a fresh one."""
+    return str(uuid.uuid5(uuid.NAMESPACE_URL, f"trap_drill:{user_id}:{exam_id}:{topic_id or ''}:{size}:{seed}"))
+
+
+def start_trap_drill_practice(
     sb: Any,
     *,
     user_id: str,
     exam_id: str,
-    attempts: list[dict[str, Any]],
-    drill_seed: str | int | None = None,
+    topic_id: str | None = None,
+    size: int = 5,
+    seed: int | None = None,
 ) -> dict[str, Any]:
-    """Insert one ``user_trap_drill_attempts`` row per attempt.
+    """TRAP-1: run the drill's own selection over projected questions and start
+    it as an ``interactive_practice`` attempt in ``practise`` presentation.
 
-    Returns ``{"inserted": N, "skipped": M}``. Skipped rows are ones
-    where the inbound payload was missing ``question_id`` or
-    ``is_correct`` — we drop them rather than failing the whole batch
-    because the typical UI failure mode is "one mid-drill row is
-    malformed, the rest are fine".
-    """
-    if not user_id or not exam_id or not isinstance(attempts, list):
-        return {"inserted": 0, "skipped": 0}
-    seed_str = str(drill_seed) if drill_seed is not None else None
-    rows: list[dict[str, Any]] = []
-    skipped = 0
-    for a in attempts:
-        if not isinstance(a, dict):
-            skipped += 1
-            continue
-        qid = a.get("question_id")
-        is_correct = a.get("is_correct")
-        if not qid or not isinstance(is_correct, bool):
-            skipped += 1
-            continue
-        rows.append(
-            {
-                "user_id": user_id,
-                "exam_id": exam_id,
-                "topic_id": a.get("topic_id") or None,
-                "question_id": qid,
-                "option_id": a.get("option_id") or None,
-                "is_correct": is_correct,
-                "drill_seed": seed_str,
-            }
-        )
-    if not rows:
-        return {"inserted": 0, "skipped": skipped}
-    inserted = _safe(
-        lambda: sb.table("user_trap_drill_attempts").insert(rows).execute().data,
-        default=[],
+    The template freezes ``trap_drill: true`` plus the drill's seed and topic
+    scope; each question snapshot freezes its ``trap_insights`` (re-keyed to
+    bank option ids) PRIVATELY — ``get_attempt`` never returns them, the check
+    and review blocks do. Returns ``{outcome: 'empty_pool'}`` when no projected
+    question qualifies."""
+    from app.study_os.pyq_explanations import _option_index_by_pyq_option_id
+    from app.study_os.pyq_practice import start_practice_from_rows
+
+    drill = build_trap_drill(
+        sb, exam_id, topic_id=topic_id, size=size, seed=seed,
+        user_id=user_id, projected_only=True,
+    )
+    summary = {
+        "drill_seed": drill.get("drill_seed"),
+        "total_pool_size": drill.get("total_pool_size", 0),
+        "trap_annotated_pool_size": drill.get("trap_annotated_pool_size", 0),
+        "adaptive_summary": drill.get("adaptive_summary"),
+    }
+    picks = drill.get("questions") or []
+    if not picks:
+        return {"outcome": "empty_pool", "question_count": 0, **summary}
+
+    insights_by_bank_id = {str(q["bank_row"]["id"]): q.get("trap_insights") or [] for q in picks}
+    pyq_ids = [q["id"] for q in picks]
+    fallback: dict[str, dict[str, int]] = {}
+
+    def index_lookup() -> dict[str, int]:
+        if "v" not in fallback:
+            fallback["v"] = _option_index_by_pyq_option_id(sb, pyq_ids)
+        return fallback["v"]
+
+    def finalize(template: dict[str, Any], response_rows: list[dict[str, Any]]) -> None:
+        template["trap_drill"] = True
+        template["trap_drill_seed"] = drill.get("drill_seed")
+        template["trap_drill_topic_id"] = topic_id
+        for rr in response_rows:
+            snap = rr["question_snapshot"]
+            snap["trap_insights"] = _bank_insights(
+                insights_by_bank_id.get(str(rr["question_id"])) or [], snap, index_lookup
+            )
+
+    started = start_practice_from_rows(
+        sb,
+        user_id=user_id,
+        rows=[q["bank_row"] for q in picks],
+        exam_id=exam_id,
+        practice_mode=TRAP_DRILL_PRACTICE_MODE,
+        target_id=topic_id or exam_id,
+        presentation_mode=TRAP_DRILL_PRESENTATION_MODE,
+        blueprint_id=trap_drill_blueprint_id(user_id, exam_id, topic_id, size, int(drill["drill_seed"])),
+        finalize=finalize,
+    )
+    return {**started, **summary}
+
+
+def record_checked_answer(
+    sb: Any,
+    *,
+    user_id: str,
+    attempt_id: str,
+    template: dict[str, Any],
+    row: dict[str, Any],
+    snap: dict[str, Any],
+    is_correct: bool | None,
+) -> bool:
+    """TRAP-1 (TRAP-c): on a check of a ``trap_drill`` attempt, write the
+    question's ``user_trap_drill_attempts`` row with the SERVER's verdict.
+
+    ``drill_seed`` carries the practice ``attempt_id`` — the drill session key
+    the shadow and persona signals group by — so no migration is needed.
+    Idempotent: a row for (user, PYQ, attempt) already present writes nothing.
+    Returns whether a row was written. The shadow runs behind its own flag."""
+    exam_id = template.get("exam_id")
+    pyq_id = snap.get("pyq_question_id")
+    if not user_id or not exam_id or not pyq_id or not isinstance(is_correct, bool):
+        return False
+    existing = (
+        sb.table("user_trap_drill_attempts")
+        .select("id")
+        .eq("user_id", user_id)
+        .eq("question_id", pyq_id)
+        .eq("drill_seed", str(attempt_id))
+        .limit(1)
+        .execute()
+        .data
     ) or []
-    return {"inserted": len(inserted), "skipped": skipped}
+    if existing:
+        return False
+    selected = row.get("selected_option_id")
+    option = next(
+        (o for o in (snap.get("options") or []) if isinstance(o, dict) and o.get("id") == selected),
+        None,
+    )
+    sb.table("user_trap_drill_attempts").insert(
+        {
+            "user_id": user_id,
+            "exam_id": exam_id,
+            "topic_id": template.get("trap_drill_topic_id") or None,
+            "question_id": pyq_id,
+            "option_id": (option or {}).get("pyq_option_id"),
+            "is_correct": is_correct,
+            "drill_seed": str(attempt_id),
+        }
+    ).execute()
+
+    from app.study_os import trap_drill_shadow
+
+    if trap_drill_shadow.is_enabled():
+        try:
+            trap_drill_shadow.record_trap_drill_shadow(
+                sb, user_id=user_id, exam_id=exam_id, drill_seed=str(attempt_id)
+            )
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("trap_drill shadow record failed: %s", exc)
+    return True
 
 
 def drill_streak(sb: Any, *, user_id: str, exam_id: str | None = None) -> dict[str, Any]:

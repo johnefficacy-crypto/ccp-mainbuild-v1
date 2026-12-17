@@ -77,6 +77,8 @@
 .ps-verdict[data-verdict="correct"] .ps-verdict-head { color: var(--ps-ok); }
 .ps-explanation { font-size: 15px; line-height: 1.6; }
 .ps-trap { margin: 0; font-size: 14.5px; line-height: 1.55; }
+.ps-trap-insights { display: grid; gap: 4px; font-size: 14.5px; line-height: 1.55; }
+.ps-trap-insights ul { margin: 0; padding-left: 18px; list-style: disc; }
 
 /* Reorder (IPL-h) */
 .ps-reorder-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }

@@ -1967,8 +1967,11 @@ def _review_question_block(
     keyed view is the sibling ``interaction_reveal``, present only when the
     question froze one."""
     frozen_interaction = snap.get("interaction")
-    if "interaction" in snap:
-        snap = {k: v for k, v in snap.items() if k != "interaction"}
+    # TRAP-1: a trap drill freezes per-option insights privately; they leave
+    # only as the sibling ``trap_insights`` below, like ``interaction``.
+    frozen_trap_insights = snap.get("trap_insights")
+    if "interaction" in snap or "trap_insights" in snap:
+        snap = {k: v for k, v in snap.items() if k not in ("interaction", "trap_insights")}
     block = {
         "question_snapshot": snap,
         "selected_option_id": r.get("selected_option_id"),
@@ -1990,6 +1993,8 @@ def _review_question_block(
     revealed = interaction_meta.reveal(frozen_interaction)
     if revealed is not None:
         block["interaction_reveal"] = revealed
+    if isinstance(frozen_trap_insights, list):
+        block["trap_insights"] = frozen_trap_insights
     return block
 
 
@@ -2152,6 +2157,23 @@ def _has_answer(row: dict) -> bool:
     )
 
 
+def _record_trap_drill_check(
+    supabase: Any, user_id: str, attempt_id: str, template: dict, row: dict, snap: dict, is_correct: bool | None
+) -> None:
+    """TRAP-1: a checked trap-drill question writes its drill-attempt row with
+    the server's verdict. Best-effort — the verdict is returned even if the
+    write fails; a later check of the same question retries it (idempotent)."""
+    from app.exam_intelligence.trap_drill import record_checked_answer
+
+    try:
+        record_checked_answer(
+            supabase, user_id=user_id, attempt_id=attempt_id, template=template,
+            row=row, snap=snap, is_correct=is_correct,
+        )
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("trap_drill check record failed attempt=%s: %s", attempt_id, exc)
+
+
 def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str) -> dict:
     """Check one answer of an interactive practice attempt (IPL-b).
 
@@ -2215,6 +2237,8 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
     # Not classified until submit; the verdict comes from the frozen snapshot.
     block.pop("error_type")
     block["is_correct"] = is_correct
+    if snapshot.get("trap_drill") is True:
+        _record_trap_drill_check(supabase, user_id, attempt_id, snapshot, row, snap, is_correct)
 
     # Set-aware strategies for this question's OWN stimuli only, scoped to its
     # own topic — never another question's.
