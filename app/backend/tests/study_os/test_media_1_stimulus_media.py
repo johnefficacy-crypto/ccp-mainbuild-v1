@@ -374,3 +374,30 @@ def test_unreadable_recheck_gives_503():
     sb.table = _table
     assert _client(sb).get(_media_url(attempt_id)).status_code == 503
     assert sb.storage.calls == []
+
+
+def test_trap_drill_check_keeps_media_public_and_insights_a_sibling():
+    """TRAP-1 freezes private trap_insights next to MEDIA-1's private media
+    reference: the check payload carries both views and neither private key."""
+    sb, qid = _seed()
+    attempt_id = _start(sb)
+    attempt = next(a for a in sb.db["mock_attempts"] if a["id"] == attempt_id)
+    attempt["template_snapshot"].update(
+        runtime_mode="interactive_practice", presentation_mode="practise", trap_drill=True,
+    )
+    row = next(
+        r for r in sb.db["mock_attempt_responses"]
+        if r["attempt_id"] == attempt_id and r["question_id"] == qid
+    )
+    option_id = row["question_snapshot"]["options"][0]["id"]
+    insights = [{"option_id": option_id, "trap_type": "partial_truth", "insight": "Half right."}]
+    row["question_snapshot"]["trap_insights"] = insights
+    svc.save_answer(sb, "user-1", attempt_id, qid, option_id, False, 1, 5)
+
+    checked = svc.check_answer(sb, "user-1", attempt_id, qid)
+
+    _assert_public(checked)
+    assert "trap_insights" not in checked["question_snapshot"]
+    assert checked["trap_insights"] == insights
+    assert checked["question_snapshot"]["stimuli"][0]["media"]["ref"] == STIM_REF
+    assert "trap_insights" not in json.dumps(svc.get_attempt(sb, "user-1", attempt_id))
