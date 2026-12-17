@@ -2,7 +2,9 @@
 
 A question may carry a ``{"kind": <primitive>, ...}`` record that upgrades it
 from a plain MCQ to a richer widget (error-spotting token selector, type-in,
-reasoned elimination, evidence pin). The record lives on
+reasoned elimination, evidence pin) or adds a reasoning board / tool beside it
+(IPL-8: seating, grid, syllogism, inequality chain, family tree, direction
+plot, code map; defined in :mod:`app.study_os.interaction_boards`). The record lives on
 ``mock_question_bank.metadata.interaction``; for a projected PYQ it may instead
 come from ``pyq_questions.metadata.interaction``.
 
@@ -348,6 +350,16 @@ KINDS: dict[str, _Kind] = {
 }
 
 
+# IPL-8: reasoning boards and reasoning tools (study_os/interaction_boards.py).
+from app.study_os import interaction_boards as _boards  # noqa: E402
+
+for _name, _spec in _boards.kind_specs().items():
+    KINDS[_name] = _Kind(**_spec)
+
+BOARD_CHECK_KINDS = _boards.BOARD_CHECK_KINDS
+SET_LEVEL_KINDS = _boards.SET_LEVEL_KINDS
+
+
 # ------------------------------------------------------------------ public API
 
 def shape_error(record: Any) -> str | None:
@@ -417,6 +429,15 @@ def reveal(frozen: Any) -> dict | None:
         return kind.reveal(frozen) if kind else None
     except (KeyError, TypeError, IndexError):
         return None
+
+
+def board_check(frozen: Any, board: Any) -> bool | None:
+    """IPL-8 "Check my board": whether the learner's board is complete and
+    correct. None when ``frozen`` is not a server-checked board or ``board`` is
+    malformed. Answers nothing else: never which cell, never a count."""
+    if not isinstance(frozen, dict) or frozen.get("kind") not in BOARD_CHECK_KINDS:
+        return None
+    return _boards.board_matches(frozen, board)
 
 
 # ---------------------------------------------------------- text_entry grading

@@ -344,6 +344,31 @@ options are not served yet. An IPL-5 `evidence_pin` record never targets an imag
 chart or diagram stimulus: `interaction_meta` refuses it, the item stays a plain MCQ, and the media
 renders normally.
 
+**Reasoning boards (IPL-8).** Seven more `metadata.interaction` kinds
+(`study_os/interaction_boards.py`, registered in `interaction_meta.KINDS`), each with a validator,
+a `public` view and a `reveal`. An invalid record leaves the item a plain MCQ, and every item still
+grades on its MCQ key.
+- `board_seating` (row, two facing rows, circle, square; optional facing) and `board_grid` (≤ 6
+  persons × ≤ 3 attributes of ≤ 6 values) carry a private `solution`. Machine-form clues
+  (`rule`) must hold on it, and `asks` ties it to the MCQ key. A board belongs to its set: launch
+  freezes it once, on the first question of the set that carries one
+  (`pyq_practice._freeze_interactive`); a copy on a later question of the set is dropped.
+- `POST /api/study/mocks/attempts/{id}/questions/{qid}/board-check` with `{"board": …}` answers
+  only `{"complete_and_correct": bool}` (learn / practise; timed and mocks 403; malformed 422). It
+  reads only that question's snapshot. Before a check it sets `assisted` on every unchecked
+  question of the set, through `mock_engine.mark_assisted_before_check` (the helper IPL-6's hint
+  route also uses). A check reveals the set's solution only once every question of the set is
+  checked; review always shows it.
+- `syllogism` and `inequality_chain`: the validator recomputes each verdict from the statements
+  (every Venn world with non-empty terms; the transitive closure of the relations) and refuses a
+  record that disagrees. The case viewer computes its cases on the client from the public
+  statements.
+- `family_tree` (private tree), `direction_plot` (private final point, recomputed from the public
+  moves) and `code_map` (private map, consistent with every public pair): `asks` checks the fact
+  the question asks against its MCQ key.
+- Frontend: `features/study/practice/boards/`, lazy-loaded only when a question carries a usable
+  record, and shown in learn and practise only.
+
 ---
 
 ## 3. Quant

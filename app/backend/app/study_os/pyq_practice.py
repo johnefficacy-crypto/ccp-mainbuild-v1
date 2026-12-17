@@ -31,7 +31,7 @@ from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
     authored_rows_for_exam,
 )
-from app.study_os import mock_exposure
+from app.study_os import interaction_meta, mock_exposure
 from app.study_os.generated_mock_attempt import _load_questions
 from app.study_os.mock_engine import _question_snapshot
 from app.study_os.topic_leaf import resolve_leaf_topic_id
@@ -1117,10 +1117,23 @@ def _freeze_interactive(
         raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
     template_snapshot["runtime_mode"] = INTERACTIVE_PRACTICE_RUNTIME
     template_snapshot["presentation_mode"] = presentation_mode
+    board_holder: dict[str, str] = {}
     for row in response_rows:
+        snap = row["question_snapshot"]
         key = stimulus_set_key(questions_by_id.get(row["question_id"]))
         if key:
-            row["question_snapshot"]["stimulus_set_key"] = key
+            snap["stimulus_set_key"] = key
+        # IPL-8 (P1): a board (seating / grid) belongs to the set, so it is
+        # frozen once — on the first question of the set, in attempt order, that
+        # carries one. A second copy on a later question of the same set is
+        # dropped, so the private solution is never duplicated across
+        # snapshots; that question renders the set's board through the lead.
+        frozen = snap.get("interaction")
+        if key and isinstance(frozen, dict) and frozen.get("kind") in interaction_meta.SET_LEVEL_KINDS:
+            if key in board_holder:
+                snap.pop("interaction")
+            else:
+                board_holder[key] = row["question_id"]
 
 
 def _build_practice_payload(
