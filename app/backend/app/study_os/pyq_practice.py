@@ -31,6 +31,7 @@ from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
     authored_rows_for_exam,
 )
+from app.study_os import mock_exposure
 from app.study_os.generated_mock_attempt import _load_questions
 from app.study_os.mock_engine import _question_snapshot
 from app.study_os.topic_leaf import resolve_leaf_topic_id
@@ -440,15 +441,73 @@ def _set_unit(r: dict, anchors: dict[str, tuple[int, str]] | None) -> tuple | No
     return ("pyq", anchor) if anchor else None
 
 
+def _topic_units(pool: list[dict], anchors: dict[str, tuple[int, str]]) -> list[list[dict]]:
+    """Split topic-ordered rows into the units the learner sees together: a
+    contiguous PYQ stimulus set (shared anchor), a contiguous authored case set
+    (``metadata.stimulus_group``), or a single row."""
+    def _unit_key(r: dict) -> tuple:
+        rid = str(r.get("id"))
+        if r.get("pyq_question_id"):
+            anchor = anchors.get(rid)
+            return ("pyq", anchor) if anchor else ("row", rid)
+        group = _authored_group(r)
+        return ("authored", group) if group else ("row", rid)
+
+    units: list[list[dict]] = []
+    last = None
+    for r in pool:
+        key = _unit_key(r)
+        if units and key == last and key[0] != "row":
+            units[-1].append(r)
+        else:
+            units.append([r])
+        last = key
+    return units
+
+
+def _cooldown_topic_pool(
+    pool: list[dict], anchors: dict[str, tuple[int, str]], seen: dict, now: datetime,
+) -> list[dict]:
+    """EXPO-1 on a topic-ordered pool (IPL-l, recommended sets only).
+
+    Same windows and fallback as the mock rung (``mock_exposure``): a unit whose
+    every question is still cooling is held back behind every fresh unit, and
+    the held-back units refill oldest answer first (wrong before correct on a
+    tie, then id). The cap that follows keeps the set's size, so cooling rows
+    are dropped only while fresh rows can fill the slots. A stimulus or case set
+    moves as one unit and is never split.
+    """
+    fresh: list[list[dict]] = []
+    cooling: list[tuple[tuple, list[dict]]] = []
+    for unit in _topic_units(pool, anchors):
+        entries = [seen.get(str(r["id"])) for r in unit]
+        if all(mock_exposure.is_cooling(e, now) for e in entries):
+            key = max(mock_exposure.refill_key(e, str(r["id"])) for e, r in zip(entries, unit))
+            cooling.append((key, unit))
+        else:
+            fresh.append(unit)
+    cooling.sort(key=lambda kv: kv[0])
+    return [r for unit in fresh for r in unit] + [r for _, unit in cooling for r in unit]
+
+
 def select_practice_rows(
     sb, *, mode: str, exam_id: str | None, target_id: str, limit: int,
     include_other_tier: bool = False,
+    seen: dict | None = None,
+    now: datetime | None = None,
 ) -> list[dict]:
     """Resolve the projected-PYQ bank rows for a practice request.
 
     Returns bank rows (not just ids), ordered by the source printed order for
     paper/section modes and newest-year-first for topic mode, capped to ``limit``.
+
+    ``seen`` (``mock_exposure.load_seen_set``) applies the EXPO-1 cooldown to
+    topic mode before the cap (:func:`_cooldown_topic_pool`); the chosen rows
+    keep topic order. ``None`` (every learner-picked launch) leaves the
+    selection exactly as before. Paper/section modes refuse it.
     """
+    if seen is not None and mode != "topic":
+        raise PracticeInputError("exposure cooldown applies only to topic practice")
     if mode not in _MODES:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
     _, filter_col = _MODES[mode]
@@ -525,6 +584,9 @@ def select_practice_rows(
     else:  # topic: newest PYQ year first, then id; authored rows after PYQ
         anchors = _pyq_set_anchors(sb, pool)
         pool.sort(key=lambda r: _topic_order_key(r, anchors))
+        if seen is not None:
+            cooled = _cooldown_topic_pool(pool, anchors, seen, now or datetime.now(timezone.utc))
+            return sorted(_cap_topic_rows(cooled, limit, anchors), key=lambda r: _topic_order_key(r, anchors))
         return _cap_topic_rows(pool, limit, anchors)
     return pool[:limit]
 
@@ -1089,6 +1151,7 @@ def start_pyq_practice(
     seconds_per_question: int | None = None,
     include_other_tier: bool = False,
     presentation_mode: str | None = None,
+    exposure_cooldown: bool = False,
 ) -> dict:
     """Assemble and atomically start a PYQ practice attempt.
 
@@ -1110,6 +1173,13 @@ def start_pyq_practice(
     ``PracticeInputError``), and the attempt is frozen as an interactive one (see
     :func:`_freeze_interactive`). ``None`` leaves the frozen record exactly as
     before.
+
+    ``exposure_cooldown`` (IPL-l): set only by a mixed or recommended launch,
+    never by one where the learner picked the topic. It reads the learner's
+    seen-set once and applies the EXPO-1 cooldown to topic-mode selection
+    (:func:`select_practice_rows`). Any other mode refuses it
+    (``PracticeInputError``). ``False`` leaves selection and the frozen record
+    exactly as before.
     """
     if presentation_mode is not None and presentation_mode not in PRESENTATION_MODES:
         raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
@@ -1127,6 +1197,8 @@ def start_pyq_practice(
         raise PracticeInputError("exam_id is required for topic practice")
     if is_rollup and not exam_id:
         raise PracticeInputError("exam_id is required for topic practice")
+    if exposure_cooldown and mode != "topic":
+        raise PracticeInputError("exposure_cooldown applies only to recommended topic practice")
 
     source = _ROLLUP_SOURCE if is_rollup else _MODES[mode][0]
     limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
@@ -1135,6 +1207,12 @@ def start_pyq_practice(
         rows = select_rollup_practice_rows(
             sb, exam_id=exam_id, target_id=target_id, limit=limit,
             include_other_tier=include_other_tier,
+        )
+    elif exposure_cooldown:
+        rows = select_practice_rows(
+            sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
+            include_other_tier=include_other_tier,
+            seen=mock_exposure.load_seen_set(sb, user_id),
         )
     else:
         rows = select_practice_rows(
@@ -1188,7 +1266,10 @@ def start_pyq_practice(
         "source": source,
         "template_snapshot": template_snapshot,
         "section_snapshot": template_snapshot["sections"],
-        "selector_snapshot": {"mode": mode, "target_id": target_id, "exam_id": resolved_exam_id},
+        "selector_snapshot": {
+            "mode": mode, "target_id": target_id, "exam_id": resolved_exam_id,
+            **({"exposure_cooldown": True} if exposure_cooldown else {}),
+        },
         "question_ids": ordered_ids,
         "readiness_snapshot": {"question_count": len(ordered_ids)},
     }

@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 
 import PracticeShell from "./PracticeShell";
 
@@ -137,7 +137,7 @@ test("check calls the route, shows the verdict with the answer, and locks the co
   fireEvent.click(screen.getByTestId("opt-q1-o2"));
   fireEvent.click(screen.getByTestId("ps-check-q1"));
   const verdict = await screen.findByTestId("ps-verdict-q1");
-  expect(beforeCheck).toHaveBeenCalledWith("q1");
+  expect(beforeCheck).toHaveBeenCalledWith("q1", 0);
   expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-9/questions/q1/check");
   expect(verdict).toHaveTextContent("Not quite — the answer is (a)");
   expect(screen.getByTestId("ps-explanation-q1")).toHaveTextContent("Why q1.");
@@ -175,4 +175,91 @@ test("on resume a checked question is locked and its stored verdict is shown", a
   expect(await screen.findByTestId("ps-verdict-q2")).toHaveTextContent("Not quite");
   await waitFor(() => expect(api.post).toHaveBeenCalledTimes(1));
   expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-9/questions/q2/check");
+});
+
+// ── IPL-9: active time parity with the mock shell ───────────────────────────
+
+describe("active time (TIME-1 parity)", () => {
+  let visibility = "visible";
+  beforeAll(() => {
+    Object.defineProperty(document, "visibilityState", { configurable: true, get: () => visibility });
+  });
+  beforeEach(() => {
+    jest.useFakeTimers();
+    jest.setSystemTime(new Date("2026-12-17T10:00:00Z"));
+    visibility = "visible";
+  });
+  afterEach(() => {
+    jest.useRealTimers();
+  });
+  const advance = (ms) =>
+    act(() => {
+      jest.advanceTimersByTime(ms);
+    });
+  const setVisibility = (v) => {
+    visibility = v;
+    act(() => {
+      document.dispatchEvent(new Event("visibilitychange"));
+    });
+  };
+
+  function TimedTenant({ data, saves }) {
+    return (
+      <PracticeShell
+        attempt={data}
+        isAnswered={() => false}
+        renderQuestion={(q, { secondsSpent }) => (
+          <button type="button" data-testid={`save-${q.question_id}`} onClick={() => saves.push([q.question_id, secondsSpent()])}>
+            save
+          </button>
+        )}
+      />
+    );
+  }
+
+  test("saves carry increasing cumulative visible seconds per question", () => {
+    const saves = [];
+    render(<TimedTenant data={attempt("practise")} saves={saves} />);
+    advance(5000);
+    fireEvent.click(screen.getByTestId("save-q1"));
+    advance(3000);
+    fireEvent.click(screen.getByTestId("save-q1"));
+    setVisibility("hidden");
+    advance(60000); // hidden: not counted
+    setVisibility("visible");
+    advance(1000);
+    fireEvent.click(screen.getByTestId("save-q1"));
+    expect(saves).toEqual([["q1", 5], ["q1", 8], ["q1", 9]]);
+  });
+
+  test("touching another question in the set moves the clock to it", () => {
+    const saves = [];
+    render(<TimedTenant data={attempt("practise")} saves={saves} />);
+    advance(2000);
+    fireEvent.pointerDown(screen.getByTestId("save-q2"));
+    advance(4000);
+    fireEvent.click(screen.getByTestId("save-q2"));
+    fireEvent.click(screen.getByTestId("save-q1"));
+    expect(saves).toEqual([["q2", 4], ["q1", 2]]);
+  });
+
+  test("resume continues from the server's seconds", () => {
+    const saves = [];
+    const data = attempt("practise");
+    data.questions[0].time_spent_sec = 20;
+    render(<TimedTenant data={data} saves={saves} />);
+    advance(2000);
+    fireEvent.click(screen.getByTestId("save-q1"));
+    expect(saves).toEqual([["q1", 22]]);
+  });
+
+  test("a checked question stops accruing", () => {
+    const saves = [];
+    const data = attempt("practise");
+    data.questions[0].checked = true;
+    render(<TimedTenant data={data} saves={saves} />);
+    advance(5000);
+    fireEvent.click(screen.getByTestId("save-q1"));
+    expect(saves).toEqual([["q1", 0]]);
+  });
 });

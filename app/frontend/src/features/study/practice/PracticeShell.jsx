@@ -15,6 +15,15 @@
  * The tenant renders each question's body (`renderQuestion`) and owns answer
  * state and saving. Before a check it flushes the question's save
  * (`beforeCheck`).
+ *
+ * Active time (TIME-1 parity, IPL-9): the shell measures each question's
+ * cumulative active seconds with the mock shell's hook (`useActiveQuestionTime`).
+ * The clock runs on the question the learner is working on (the unit's first
+ * question until they touch or focus another), only while the tab is visible
+ * and the question is not locked by a check; it is seeded from the server's
+ * `time_spent_sec` on resume. The tenant reads it through `secondsSpent()` in
+ * `renderQuestion` and the second argument of `beforeCheck`, and sends it as
+ * `time_spent_sec` with each save (the server keeps the max).
  */
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import PropTypes from "prop-types";
@@ -23,6 +32,7 @@ import { api } from "../../../lib/api";
 import useApiAction from "../../../lib/hooks/useApiAction";
 import CheckBar from "./CheckBar";
 import StimulusPanel from "./StimulusPanel";
+import useActiveQuestionTime from "../../../pages/study/mocks/useActiveQuestionTime";
 import { canCheck, groupQuestions, unitLabel } from "./practiceSets";
 import "./practiceShell.css";
 
@@ -63,6 +73,23 @@ export default function PracticeShell({
   const [checks, setChecks] = useState({}); // qid -> { status, result, error }
   const { run } = useApiAction();
 
+  const unitNow = units[Math.min(unitIdx, Math.max(0, units.length - 1))] || null;
+  const [timedQid, setTimedQid] = useState(null);
+  // A new unit starts the clock on its first question.
+  const unitLead = unitNow?.questions?.[0]?.question_id || null;
+  useEffect(() => {
+    setTimedQid(unitLead);
+  }, [unitLead]);
+  const timedLocked =
+    !!checks[timedQid]?.result || (checkable && !!questions.find((q) => q.question_id === timedQid)?.checked);
+  const tracker = useActiveQuestionTime({ questionId: timedQid, active: !!timedQid && !timedLocked });
+  // Resume: continue from the seconds the server already holds.
+  useEffect(() => {
+    tracker.setCap(attempt?.duration_sec);
+    questions.forEach((q) => tracker.seed(q.question_id, q.time_spent_sec));
+  }, [tracker, attempt?.duration_sec, questions]);
+  const secondsSpent = useCallback((qid) => tracker.seconds(qid), [tracker]);
+
   const setCheck = useCallback((qid, patch) => setChecks((c) => ({ ...c, [qid]: { ...c[qid], ...patch } })), []);
   const checkUrl = (qid) => `${ATTEMPTS}/${attemptId}/questions/${encodeURIComponent(qid)}/check`;
 
@@ -88,7 +115,7 @@ export default function PracticeShell({
 
   const check = async (qid) => {
     setCheck(qid, { status: "checking", error: null });
-    const saved = beforeCheck ? await beforeCheck(qid) : true;
+    const saved = beforeCheck ? await beforeCheck(qid, secondsSpent(qid)) : true;
     if (!saved) {
       setCheck(qid, { status: "idle", error: "This answer didn’t save. Retry it, then check." });
       return;
@@ -107,7 +134,7 @@ export default function PracticeShell({
     }
   };
 
-  const unit = units[Math.min(unitIdx, Math.max(0, units.length - 1))];
+  const unit = unitNow;
   if (!unit) return null;
   const isSet = unit.questions.length > 1;
   const hasStimulus = (unit.stimuli || []).length > 0;
@@ -135,9 +162,16 @@ export default function PracticeShell({
             const c = checks[q.question_id];
             const locked = !!c?.result || (checkable && !!q.checked);
             return (
-              <article key={q.question_id} className="ps-question" data-testid={`ps-question-${q.question_id}`}>
+              <article
+                key={q.question_id}
+                className="ps-question"
+                data-testid={`ps-question-${q.question_id}`}
+                onPointerDownCapture={() => setTimedQid(q.question_id)}
+                onFocusCapture={() => setTimedQid(q.question_id)}
+              >
                 {isSet && <div className="ps-kicker ps-num">Question {unit.start + k + 1}</div>}
                 {renderQuestion(q, {
+                  secondsSpent: () => secondsSpent(q.question_id),
                   locked,
                   verdict: c?.result ? { correct: c.result.correct_option_id, isCorrect: c.result.is_correct } : null,
                 })}
@@ -178,11 +212,13 @@ PracticeShell.propTypes = {
   attempt: PropTypes.shape({
     attempt_id: PropTypes.string,
     presentation_mode: PropTypes.string,
+    duration_sec: PropTypes.number,
     questions: PropTypes.arrayOf(
       PropTypes.shape({
         question_id: PropTypes.string.isRequired,
         stimulus_set_key: PropTypes.string,
         checked: PropTypes.bool,
+        time_spent_sec: PropTypes.number,
         stimuli: PropTypes.arrayOf(PropTypes.object),
       }),
     ),
