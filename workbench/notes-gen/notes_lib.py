@@ -5,13 +5,17 @@ import json, csv, pathlib, re, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parents[1]  # workbench/notes-gen -> repo root
 REV = "2026-12-13T10:00:00+05:30"  # revised_at for figures; bump when a batch is re-drafted
-CAT = {r['microtopic_id']: r for r in csv.DictReader(open(HERE/'notes_catalogue.csv', encoding='utf-8-sig')) if r['microtopic_id']}
+def unit_id(r):
+    """A unit's key: its microtopic id, or its topic id for a topic with no microtopics (C1 topic-level note)."""
+    return r['microtopic_id'] or r['topic_id']
+
+CAT = {unit_id(r): r for r in csv.DictReader(open(HERE/'notes_catalogue.csv', encoding='utf-8-sig')) if unit_id(r)}
 DONE = {r['microtopic_id'] for r in csv.DictReader(open(HERE/'done.csv', encoding='utf-8-sig'))}
 
 def units(subject_slug, topics=None):
     """Catalogue rows for a subject that still need a note, in catalogue order.
     Pass topics=[topic_name, ...] to limit the list to those topics (used by the UPSC runs)."""
-    return [r for r in CAT.values() if r['subject_slug'] == subject_slug and r['microtopic_id'] not in DONE and r['has_note'] != 't'
+    return [r for r in CAT.values() if r['subject_slug'] == subject_slug and unit_id(r) not in DONE and r['has_note'] != 't'
             and (topics is None or r['topic_name'] in topics)]
 
 def fig(key, claim, value, as_of, stale_by, inst, unit=None, url=None):
@@ -21,10 +25,14 @@ def fig(key, claim, value, as_of, stale_by, inst, unit=None, url=None):
     return d
 
 def note(card_code, title, mid, one_line, source_refs, remember, sections):
+    """mid = unit_id(row): a microtopic id, or a topic id for a topic-level unit."""
     r = CAT[mid]
     assert mid not in DONE, f"{mid} already has a note ({card_code})"
+    ref = {"topic_name": r['topic_name'], "topic_id": r['topic_id']}
+    if r['microtopic_id']:
+        ref.update(microtopic_id=r['microtopic_id'], microtopic_name=r['microtopic_name'])
     return {"schema": "ccp.topic_note/v1", "card_code": card_code, "title": title, "subject": r['subject_slug'],
-            "topic_ref": {"topic_name": r['topic_name'], "topic_id": r['topic_id'], "microtopic_id": mid, "microtopic_name": r['microtopic_name']},
+            "topic_ref": ref,
             "exams": r['exams'].split(';'), "provenance": "ai_drafted_reviewed", "source_refs": source_refs, "one_line": one_line,
             "remember": [{"key": (k if k[0].isalpha() else "s-" + k), "prompt": p, "answer": a, "section_key": s} for k, p, a, s in remember],
             "sections": sections}

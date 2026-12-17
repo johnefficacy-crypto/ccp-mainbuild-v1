@@ -52,7 +52,16 @@
         "ifsca-grade-a",
         "rbi-grade-b",
         "national-nabard-grade-a",
-        "national-ssc-combined-graduate-level-cgl"
+        "national-ssc-combined-graduate-level-cgl",
+        "ibps-po",
+        "sbi-po",
+        "national-ibps-clerk",
+        "national-ibps-rrb-office-assistant",
+        "national-ibps-rrb-officer-scale-i-ii-iii",
+        "national-rbi-assistant",
+        "national-sbi-clerk-junior-associate",
+        "national-ugc-net",
+        "national-ctet-central-teacher-eligibility-test"
       ]
     },
     "text": { "type": "string", "minLength": 1, "maxLength": 4000 },
