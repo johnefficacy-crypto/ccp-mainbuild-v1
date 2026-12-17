@@ -269,10 +269,21 @@ _AUTHORED_SELECT = (
 )
 
 
-def _authored_bank_query(sb, now_iso: str):
+# The count path (``authored_topic_counts``) reads only what the eligibility,
+# tier and validity rule needs: the authored predicate (source_kind,
+# pyq_question_id, exam_id), the practised level (topic_id / microtopic_id),
+# status, validity and the tier (``metadata.exam_tier`` only, never the whole
+# metadata blob). Reshaped back to ``metadata: {exam_tier}`` after the read.
+_AUTHORED_COUNT_SELECT = (
+    "id,pyq_question_id,topic_id,microtopic_id,exam_id,reviewer_status,"
+    "valid_until,source_kind,exam_tier:metadata->exam_tier"
+)
+
+
+def _authored_bank_query(sb, now_iso: str, select: str = _AUTHORED_SELECT):
     q = (
         sb.table("mock_question_bank")
-        .select(_AUTHORED_SELECT)
+        .select(select)
         .in_("reviewer_status", list(_SELECTABLE))
         .eq("question_type", "mcq")
     )
@@ -285,15 +296,44 @@ def _authored_unexpired(rows: list[dict], now_iso: str) -> list[dict]:
 
 def _authored_rows_for_targets(
     sb, *, exam_id: str | None, target_ids: list[str], now_iso: str,
-    same_tier_only: bool = True,
+    same_tier_only: bool = True, count_only: bool = False,
 ) -> list[dict]:
     """Authored rows eligible for ``exam_id`` whose practised level is one of
     ``target_ids``. Empty (and no bank read) for an exam with no topic-exam key
     and no body-agnostic section. Topic practice serves the exam's own tier
-    (``metadata.exam_tier``) unless ``same_tier_only`` is False."""
+    (``metadata.exam_tier``) unless ``same_tier_only`` is False.
+
+    ``count_only`` (``authored_topic_counts``) selects the narrow
+    :data:`_AUTHORED_COUNT_SELECT` projection and range-pages every chunk read
+    to exhaustion, so a chunk past PostgREST ``max_rows`` is never truncated.
+    The rows it returns carry no question payload: count them, never serve them.
+    The launch read (``count_only=False``) is unchanged."""
     ids = [str(t) for t in dict.fromkeys(target_ids) if t]
     if not ids:
         return []
+
+    def _read(chunk: list[str], col: str) -> list[dict] | None:
+        if not count_only:
+            return safe_required(
+                lambda: _authored_bank_query(sb, now_iso).in_(col, chunk).execute(),
+                op="pyq_practice.authored_rows",
+                log=logger,
+                allow_empty=True,
+            )
+        rows = _read_paged(
+            lambda f, t: _authored_bank_query(sb, now_iso, _AUTHORED_COUNT_SELECT)
+            .in_(col, chunk)
+            .order("id")
+            .range(f, t),
+            op="pyq_practice.authored_counts",
+        )
+        if rows is None:
+            return None
+        return [
+            {**{k: v for k, v in r.items() if k != "exam_tier"},
+             "metadata": {"exam_tier": r.get("exam_tier")}}
+            for r in rows
+        ]
 
     def _fetch() -> list[dict]:
         found: dict[str, dict] = {}
@@ -301,12 +341,7 @@ def _authored_rows_for_targets(
         # _topic_target_or_filter); read each column per chunk and union by id.
         for chunk in _chunks(ids, _ID_BATCH):
             for col in ("topic_id", "microtopic_id"):
-                rows = safe_required(
-                    lambda c=chunk, k=col: _authored_bank_query(sb, now_iso).in_(k, c).execute(),
-                    op="pyq_practice.authored_rows",
-                    log=logger,
-                    allow_empty=True,
-                )
+                rows = _read(chunk, col)
                 if rows is None:
                     raise RuntimeError("pyq_practice: could not read authored rows")
                 found.update({r["id"]: r for r in rows if r.get("id")})
@@ -337,8 +372,8 @@ def authored_topic_counts(
     Uses the launch's own read (:func:`_authored_rows_for_targets`): the same
     selectable statuses, MCQ-only, validity, topic-exam key / body-agnostic
     eligibility, and tier rule (``same_tier_only`` defaults to the launch's
-    default, the exam's own tier). One batched read for all ids, never one per
-    topic. A topic absent from the result has 0. Fails closed: any failure is
+    default, the exam's own tier), over a narrow column projection, range-paged
+    to exhaustion per chunk. Batched reads for all ids, never one per topic. A topic absent from the result has 0. Fails closed: any failure is
     logged and yields ``{}`` (every count 0), like the ``strict=False`` topic
     read. The launch cap (``limit``) is not applied: this is the pool size.
     """
@@ -348,7 +383,7 @@ def authored_topic_counts(
     try:
         rows = _authored_rows_for_targets(
             sb, exam_id=exam_id, target_ids=ids, now_iso=_now_iso(),
-            same_tier_only=same_tier_only,
+            same_tier_only=same_tier_only, count_only=True,
         )
     except Exception:  # a count must never break the topic list
         logger.warning("pyq_practice: authored topic counts read failed (exam=%s)", exam_id, exc_info=True)

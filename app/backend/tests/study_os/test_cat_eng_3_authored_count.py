@@ -15,7 +15,7 @@ from fastapi.testclient import TestClient
 from app.api import study_os as study_os_api
 from app.core.auth import get_current_user
 from app.study_os import pyq_practice as svc
-from tests.persona_questions._stub import SBStub
+from tests.persona_questions._stub import SBStub, _Query
 from tests.study_os.test_authored_body_agnostic_tier import (
     S_COST,
     S_HIST,
@@ -38,6 +38,51 @@ _EXISTING_KEYS = {
 }
 
 
+_MAX_ROWS = 1000  # PostgREST db-max-rows
+
+
+class _BankQuery(_Query):
+    """``mock_question_bank`` read as PostgREST serves it: only the selected
+    columns (``alias:col->key`` JSON paths included), the ``.range`` window
+    honoured, and every response capped at ``max_rows`` — so an unpaged read
+    past the cap is truncated here exactly as it is live."""
+
+    def select(self, *args, **kwargs):
+        self._columns = args[0] if args and isinstance(args[0], str) else "*"
+        return super().select(*args, **kwargs)
+
+    def execute(self):
+        window, self._range = self._range, None
+        res = super().execute()
+        rows = list(res.data or [])
+        if window is not None:
+            rows = rows[window[0] : window[1] + 1]
+        rows = rows[:_MAX_ROWS]
+        res.data = [self._project(r) for r in rows]
+        return res
+
+    def _project(self, row: dict) -> dict:
+        cols = getattr(self, "_columns", "*")
+        if cols.strip() == "*":
+            return dict(row)
+        out = {}
+        for col in (c.strip() for c in cols.split(",")):
+            alias, _, path = col.rpartition(":")
+            base, _, key = path.partition("->")
+            val = row.get(base)
+            if key:
+                val = val.get(key) if isinstance(val, dict) else None
+            out[alias or key or base] = val
+        return out
+
+
+class _PostgrestStub(SBStub):
+    def table(self, name: str):
+        if name == "mock_question_bank":
+            return _BankQuery(name, self.db)
+        return super().table(name)
+
+
 def _db(bank=None, *, exam=SSC) -> SBStub:
     seed = _seed(bank)
     names = {SSC: SSC_SLUG, SEBI: "sebi-grade-a"}
@@ -55,7 +100,7 @@ def _db(bank=None, *, exam=SSC) -> SBStub:
         for i, tid in enumerate((T_QA, T_QA_SEBI, T_IFSCA, T_HIST))
     ]
     seed["user_topic_mastery"] = []
-    return SBStub(seed)
+    return _PostgrestStub(seed)
 
 
 def _items(sb, exam=SSC) -> dict[str, dict]:
@@ -142,16 +187,71 @@ def test_existing_fields_are_unchanged(monkeypatch):
 
 
 def test_count_is_one_batched_read_not_per_topic():
+    def reads(topic_ids):
+        sb = _db()
+        calls = []
+        real = sb.table
+
+        def table(name):
+            if name == "mock_question_bank":
+                calls.append(name)
+            return real(name)
+
+        sb.table = table  # type: ignore[method-assign]
+        svc.authored_topic_counts(sb, exam_id=SSC, topic_ids=topic_ids)
+        return len(calls)
+
+    # Per level column (topic_id, microtopic_id) one paged walk for the whole
+    # batch: the topic_id walk reads its rows plus the empty page that ends it,
+    # the microtopic_id walk one empty page. Independent of the topic count.
+    assert reads([T_QA, T_QA_SEBI, T_IFSCA, T_HIST]) == reads([T_QA]) == 3
+
+
+def test_counts_are_exact_past_max_rows_across_topics():
+    """>1000 eligible rows in one chunk: every page is read, nothing truncated."""
+    n_qa, n_sebi = 1_234, 517  # SEBI learner: body-agnostic QA + its keyed topic
+    bank = (
+        [_authored(f"qa-{i:05d}", T_QA, S_QA, "officer") for i in range(n_qa)]
+        + [_authored(f"sebi-{i:05d}", T_QA_SEBI, S_QA, None) for i in range(n_sebi)]
+        # ineligible for SEBI: other tier, other exam's keyed topic, non-agnostic subject
+        + [_authored(f"fnd-{i:05d}", T_QA, S_QA, "foundation") for i in range(300)]
+        + [_authored(f"ifsca-{i:05d}", T_IFSCA, S_COST, "officer") for i in range(50)]
+        + [_authored(f"hist-{i:05d}", T_HIST, S_HIST, "officer") for i in range(50)]
+    )
+    sb = _db(bank, exam=SEBI)
+    assert len(sb.table("mock_question_bank").select("id").execute().data) == _MAX_ROWS
+    counts = svc.authored_topic_counts(
+        sb, exam_id=SEBI, topic_ids=[T_QA, T_QA_SEBI, T_IFSCA, T_HIST]
+    )
+    assert counts == {T_QA: n_qa, T_QA_SEBI: n_sebi}
+    by_id = _items(sb, SEBI)
+    assert by_id[T_QA]["authored_count"] == n_qa
+    assert by_id[T_QA_SEBI]["authored_count"] == n_sebi
+    assert by_id[T_IFSCA]["authored_count"] == 0
+    assert by_id[T_HIST]["authored_count"] == 0
+
+
+def test_count_read_selects_only_the_rule_columns():
     sb = _db()
-    calls = []
+    selects = []
     real = sb.table
 
     def table(name):
+        q = real(name)
         if name == "mock_question_bank":
-            calls.append(name)
-        return real(name)
+            orig = q.select
+
+            def select(cols, *a, **k):
+                selects.append(cols)
+                return orig(cols, *a, **k)
+
+            q.select = select  # type: ignore[method-assign]
+        return q
 
     sb.table = table  # type: ignore[method-assign]
-    svc.authored_topic_counts(sb, exam_id=SSC, topic_ids=[T_QA, T_QA_SEBI, T_IFSCA, T_HIST])
-    # one read per level column (topic_id, microtopic_id) for the whole batch
-    assert len(calls) == 2
+    assert svc.authored_topic_counts(sb, exam_id=SSC, topic_ids=[T_QA]) == {T_QA: 2}
+    assert selects and all(s == svc._AUTHORED_COUNT_SELECT for s in selects)
+    cols = {c.split(":")[0] for c in svc._AUTHORED_COUNT_SELECT.split(",")}
+    assert "metadata" not in cols and "exam_tier" in cols
+    # the launch read keeps its full projection
+    assert "metadata" in svc._AUTHORED_SELECT.split(",")
