@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-principles-of-language-teaching",
+  "title": "Principles of language teaching",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "e6ca5c81-a26d-4228-b803-14062713d91b",
+    "microtopic_name": "Principles of language Teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Section 29(2)(f)"
+  ],
+  "one_line": "Language teaching works best when it is meaningful and contextual, moves from known to unknown, builds on the home language, integrates all four skills and treats multilingualism as a resource.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What is the first principle of language teaching in NCF 2005?",
+      "answer": "Language is learnt in meaningful contexts, through use, not as isolated rules or words.",
+      "section_key": "principles"
+    },
+    {
+      "key": "known",
+      "prompt": "Why proceed from known to unknown?",
+      "answer": "New language is easier to grasp when linked to familiar words, ideas and experiences.",
+      "section_key": "principles"
+    },
+    {
+      "key": "mt",
+      "prompt": "What does RTE Section 29(2)(f) say about medium of instruction?",
+      "answer": "Medium of instruction shall, as far as practicable, be the child's mother tongue.",
+      "section_key": "principles"
+    },
+    {
+      "key": "nep-mt",
+      "prompt": "What does NEP 2020 say about the home language?",
+      "answer": "Medium of instruction until at least Grade 5, preferably Grade 8 and beyond, should be the home language or mother tongue wherever possible.",
+      "section_key": "principles"
+    },
+    {
+      "key": "multi",
+      "prompt": "How does NCF 2005 see multilingualism?",
+      "answer": "As a resource for learning and a strategy in the classroom, not a problem.",
+      "section_key": "principles"
+    },
+    {
+      "key": "approaches",
+      "prompt": "Which approach centres on real communication?",
+      "answer": "The communicative approach, focusing on using language for real purposes.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "gtm",
+      "prompt": "What is the grammar–translation method?",
+      "answer": "Teaching through rules and translation between mother tongue and target language; neglects speaking.",
+      "section_key": "approaches"
+    }
+  ],
+  "sections": [
+    {
+      "key": "principles",
+      "title": "Core principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "In practice"
+          ],
+          "rows": [
+            [
+              "Meaningful context",
+              "Use stories, conversations and real tasks, not isolated words"
+            ],
+            [
+              "Known to unknown",
+              "Begin with familiar words and experiences"
+            ],
+            [
+              "Home language as a base",
+              "Use children's languages to support the school language"
+            ],
+            [
+              "Multilingualism as resource",
+              "Compare languages; allow code-switching"
+            ],
+            [
+              "Integration of skills",
+              "Combine listening, speaking, reading and writing in one task"
+            ],
+            [
+              "Exposure and practice",
+              "Lots of input and chances to use the language"
+            ],
+            [
+              "Learner-centred",
+              "Children's interests, voices and experiences drive talk"
+            ],
+            [
+              "Error tolerance",
+              "Errors are part of learning; correct through modelling"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**RTE Section 29(2)(f)**: medium of instruction, as far as practicable, in the child's **mother tongue**. **NEP 2020**: home language or mother tongue as medium until **at least Grade 5**, preferably till Grade 8 and beyond, wherever possible."
+        }
+      ]
+    },
+    {
+      "key": "approaches",
+      "title": "Methods and approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Key feature",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Grammar–translation",
+              "Rules and translation",
+              "Little speaking; passive"
+            ],
+            [
+              "Direct method",
+              "Only target language; no translation",
+              "Hard without strong teacher"
+            ],
+            [
+              "Audio-lingual",
+              "Drills and habit formation (behaviourist)",
+              "Mechanical"
+            ],
+            [
+              "Communicative approach",
+              "Language for real communication; fluency first",
+              "Needs rich resources and teacher skill"
+            ],
+            [
+              "Whole language",
+              "Language as a whole; reading real texts",
+              "Needs some explicit decoding support"
+            ],
+            [
+              "Bilingual method",
+              "Planned use of mother tongue to explain",
+              "Risk of over-reliance"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Communicative approach",
+            "definition": "Teaches language through meaningful interaction for real purposes."
+          },
+          "b": {
+            "term": "Structural approach",
+            "definition": "Teaches language through graded sentence patterns and drills."
+          },
+          "difference": "Communicative stresses meaning and use; structural stresses form and pattern.",
+          "test": "Are children solving a real task through talk? Then communicative.",
+          "common_error": "Thinking accuracy drills alone make children communicate."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 teacher introduces 'vegetables' in English. Which plan follows the principles?",
+          "steps": [
+            "Bring real vegetables and ask children their names in home languages.",
+            "Introduce English names; children sort, describe and role-play buying them.",
+            "Children draw their favourite vegetable and write its name."
+          ],
+          "answer": "Context, home language, all four skills and real use in one lesson."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Code-switching",
+              "definition": "Moving between two languages in one conversation."
+            },
+            {
+              "term": "Translanguaging",
+              "definition": "Using one's full language repertoire to make meaning in learning."
+            },
+            {
+              "term": "Three-language formula",
+              "definition": "Policy from the Kothari Commission (1964–66) and NPE 1968: three languages in school."
+            },
+            {
+              "term": "Print-rich environment",
+              "definition": "Classroom with labels, charts, books and children's writing on display."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should the teacher use only the target language in class?",
+              "a": "CTET favours using children's home language as a support while increasing exposure to the target language; banning the home language is the usual wrong option."
+            },
+            {
+              "q": "Is fluency or accuracy taught first?",
+              "a": "In the early stages fluency and confidence come first; accuracy grows with exposure and feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher",
+      "title": "What the teacher does differently",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Starts each lesson with talk about children's own experiences before opening the textbook."
+            },
+            {
+              "text": "Plans tasks with a purpose, such as writing an invitation for a real class event."
+            },
+            {
+              "text": "Responds to what children mean before how they say it."
+            },
+            {
+              "text": "Reads aloud every day and lets children choose books."
+            },
+            {
+              "text": "Displays children's writing in their own languages alongside the school language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best principle: meaningful context and use; distractor 'teach rules first'."
+            },
+            {
+              "angle": "Multilingualism is a resource; trap 'ban the mother tongue'."
+            },
+            {
+              "angle": "Match method: direct method uses no translation; grammar–translation uses rules and translation."
+            },
+            {
+              "angle": "RTE 29(2)(f) mother tongue as far as practicable."
+            },
+            {
+              "angle": "NEP 2020: home language at least till Grade 5."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

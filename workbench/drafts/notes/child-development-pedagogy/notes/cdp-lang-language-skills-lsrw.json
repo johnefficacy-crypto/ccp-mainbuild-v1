@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-language-skills-lsrw",
+  "title": "Language skills: listening, speaking, reading and writing",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "984b2434-3e72-4f3b-bedc-1a6d6b3ac162",
+    "microtopic_name": "Language Skills"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "NCERT, Reading for Meaning / early literacy material"
+  ],
+  "one_line": "The four skills are receptive (listening, reading) or productive (speaking, writing); they develop together, reading means making meaning from text, and writing is a process of planning, drafting and revising.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "recept",
+      "prompt": "Which skills are receptive?",
+      "answer": "Listening and reading.",
+      "section_key": "four"
+    },
+    {
+      "key": "product",
+      "prompt": "Which skills are productive?",
+      "answer": "Speaking and writing.",
+      "section_key": "four"
+    },
+    {
+      "key": "reading",
+      "prompt": "What is reading, according to NCF 2005?",
+      "answer": "Making meaning from text, not just decoding letters into sounds.",
+      "section_key": "reading"
+    },
+    {
+      "key": "skim",
+      "prompt": "How does skimming differ from scanning?",
+      "answer": "Skimming is reading quickly for the gist; scanning is searching for a specific detail.",
+      "section_key": "reading"
+    },
+    {
+      "key": "phonics",
+      "prompt": "What is the phonics method?",
+      "answer": "Teaching letter–sound relationships so children decode words.",
+      "section_key": "reading"
+    },
+    {
+      "key": "process",
+      "prompt": "Name the stages of process writing.",
+      "answer": "Pre-writing (planning), drafting, revising, editing and publishing.",
+      "section_key": "writing"
+    },
+    {
+      "key": "integrate",
+      "prompt": "Should the four skills be taught separately?",
+      "answer": "No; they are best integrated in meaningful tasks.",
+      "section_key": "four"
+    }
+  ],
+  "sections": [
+    {
+      "key": "four",
+      "title": "The four skills",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Skill",
+            "Type",
+            "Medium"
+          ],
+          "rows": [
+            [
+              "Listening",
+              "Receptive",
+              "Oral"
+            ],
+            [
+              "Speaking",
+              "Productive",
+              "Oral"
+            ],
+            [
+              "Reading",
+              "Receptive",
+              "Written"
+            ],
+            [
+              "Writing",
+              "Productive",
+              "Written"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Skills develop **together** and support one another. A storytelling lesson can involve listening, retelling, reading the story and writing a new ending: an **integrated** approach CTET rewards."
+        }
+      ]
+    },
+    {
+      "key": "reading",
+      "title": "Reading",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Approach"
+          ],
+          "rows": [
+            [
+              "Alphabetic",
+              "Letters first, then words"
+            ],
+            [
+              "Phonics",
+              "Letter–sound links; blend sounds into words"
+            ],
+            [
+              "Whole word (look-and-say)",
+              "Recognise words by sight"
+            ],
+            [
+              "Sentence and story method",
+              "Start from meaningful sentences or stories"
+            ],
+            [
+              "Balanced literacy",
+              "Combines phonics with meaningful reading"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Decoding",
+              "definition": "Converting written symbols into sounds and words."
+            },
+            {
+              "term": "Comprehension",
+              "definition": "Understanding the meaning of text."
+            },
+            {
+              "term": "Skimming",
+              "definition": "Fast reading for the main idea."
+            },
+            {
+              "term": "Scanning",
+              "definition": "Searching for a specific piece of information."
+            },
+            {
+              "term": "Extensive reading",
+              "definition": "Reading large amounts for pleasure and general understanding."
+            },
+            {
+              "term": "Intensive reading",
+              "definition": "Close reading of a short text for detail."
+            },
+            {
+              "term": "Reading readiness",
+              "definition": "Pre-reading skills: listening, visual discrimination, phonological awareness, interest in books."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "writing",
+      "title": "Writing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage of process writing",
+            "What children do"
+          ],
+          "rows": [
+            [
+              "Pre-writing",
+              "Brainstorm, discuss, plan"
+            ],
+            [
+              "Drafting",
+              "Write ideas without worrying about errors"
+            ],
+            [
+              "Revising",
+              "Improve content and organisation"
+            ],
+            [
+              "Editing",
+              "Correct spelling, grammar, punctuation"
+            ],
+            [
+              "Publishing",
+              "Share final version: wall magazine, class book"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Product approach",
+            "definition": "Focuses on the final written text and its correctness, often by copying models."
+          },
+          "b": {
+            "term": "Process approach",
+            "definition": "Focuses on stages of planning, drafting, revising and editing."
+          },
+          "difference": "Product judges the end; process supports the steps.",
+          "test": "Are children drafting and revising? Then process approach.",
+          "common_error": "Treating copying from the board as teaching writing."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 teacher wants children to write about a festival. Which sequence fits the process approach?",
+          "steps": [
+            "Children talk in groups about festivals they celebrate (pre-writing).",
+            "They write a first draft without worrying about spelling.",
+            "Partners read drafts and suggest improvements; children revise and edit.",
+            "Final pieces go on the class wall."
+          ],
+          "answer": "Talk, draft, revise, edit, publish."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is reading aloud useful?",
+              "a": "Yes for fluency and pronunciation in early stages, and teacher read-alouds build interest; but silent reading for meaning should grow from the primary years."
+            },
+            {
+              "q": "Why not teach handwriting and spelling first?",
+              "a": "Mechanics matter, but writing is first about expressing meaning; mechanics improve with practice and editing."
+            },
+            {
+              "q": "What is a reading corner?",
+              "a": "A class space with varied, attractive books children can choose freely, encouraging the reading habit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "readiness",
+      "title": "Building early literacy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before formal reading and writing, children need **emergent literacy** experiences: being read to, handling books, noticing print, scribbling and drawing. NCF 2005 and NIPUN Bharat stress meaningful reading from the start, with phonics taught alongside real stories."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shared reading",
+              "text": "The teacher reads a Big Book aloud, pointing to words; children join in repeated lines."
+            },
+            {
+              "label": "Guided reading",
+              "text": "Small groups read a levelled text with teacher support."
+            },
+            {
+              "label": "Independent reading",
+              "text": "Children choose and read books on their own."
+            },
+            {
+              "label": "Shared writing",
+              "text": "Children compose aloud and the teacher writes, modelling the process."
+            },
+            {
+              "label": "Independent writing",
+              "text": "Children write their own texts with invented spelling accepted early on."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is invented spelling?",
+              "a": "Children's attempts to spell by sounds, such as 'skool'. It shows growing phonic knowledge and is accepted in early writing, with correct forms modelled over time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should copying from the board count as writing practice?",
+              "a": "Copying builds handwriting, not composition. Children also need to write their own ideas for real readers."
+            },
+            {
+              "q": "Why read stories aloud to children who can already read?",
+              "a": "Read-alouds expose children to richer language than they can read alone and build interest and vocabulary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Receptive skills: listening and reading; distractor speaking and reading."
+            },
+            {
+              "angle": "Skimming vs scanning: scanning finds specific details (a phone number)."
+            },
+            {
+              "angle": "Reading is meaning-making; trap 'correct pronunciation'."
+            },
+            {
+              "angle": "Process writing stages in order; first is pre-writing."
+            },
+            {
+              "angle": "Integration of skills is preferred; trap 'teach each skill in a separate period'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

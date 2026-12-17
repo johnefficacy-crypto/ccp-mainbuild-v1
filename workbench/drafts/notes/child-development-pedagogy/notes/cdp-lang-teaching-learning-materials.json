@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-teaching-learning-materials",
+  "title": "Teaching-learning materials for language",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "11b08c5c-d1d3-4d7f-9b17-32a5e3e78d98",
+    "microtopic_name": "Teaching-learning materials"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "NCERT, Barkha graded reading series; DIKSHA platform (Ministry of Education)"
+  ],
+  "one_line": "The textbook is one resource among many: children's literature, environmental print, pictures, realia, audio-visual and digital material, and community resources make language learning rich and contextual.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "textbook",
+      "prompt": "What role does NCF 2005 give the textbook?",
+      "answer": "One resource among many; teachers should go beyond it to children's literature and other materials.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "env-print",
+      "prompt": "What is environmental print?",
+      "answer": "Print in children's surroundings: signboards, labels, wrappers, posters, used to build reading.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "realia",
+      "prompt": "What are realia?",
+      "answer": "Real objects used in teaching, such as fruits, coins or clothes.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "bigbook",
+      "prompt": "What is a Big Book?",
+      "answer": "An enlarged picture book read aloud to a group so all can see text and pictures.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "barkha",
+      "prompt": "What is NCERT's Barkha?",
+      "answer": "A graded reading series for early grades with stories in levels for beginning readers.",
+      "section_key": "kinds"
+    },
+    {
+      "key": "criteria",
+      "prompt": "Name three criteria for choosing materials.",
+      "answer": "Age-appropriate, relevant to children's lives, inclusive and free of bias, and engaging.",
+      "section_key": "choose"
+    },
+    {
+      "key": "diksha",
+      "prompt": "What is DIKSHA?",
+      "answer": "The Ministry of Education's digital platform for school teaching and learning content, launched in 2017.",
+      "section_key": "kinds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "kinds",
+      "title": "Kinds of materials",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Print",
+              "Textbooks, children's literature, Big Books, magazines, newspapers"
+            ],
+            [
+              "Environmental print",
+              "Signboards, labels, wrappers, calendars, posters"
+            ],
+            [
+              "Visual",
+              "Picture cards, flashcards, charts, picture dictionaries"
+            ],
+            [
+              "Realia and puppets",
+              "Real objects, puppets for dialogue and storytelling"
+            ],
+            [
+              "Audio and video",
+              "Radio, recorded stories, songs, films"
+            ],
+            [
+              "Digital",
+              "e-books, DIKSHA content, audio books"
+            ],
+            [
+              "Children-made",
+              "Class books, wall magazines, word walls"
+            ],
+            [
+              "Community",
+              "Folk tales, songs, elders' stories, local festivals"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "NCERT's **Barkha** series offers graded stories for early readers. **DIKSHA**, launched by the Ministry of Education in **2017**, hosts digital content linked to textbooks."
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "Choosing and using materials",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Age-appropriate",
+              "text": "Language and content suited to the children's level."
+            },
+            {
+              "label": "Contextual",
+              "text": "Drawn from children's lives and culture."
+            },
+            {
+              "label": "Inclusive",
+              "text": "Free of gender, caste and other stereotypes; varied characters."
+            },
+            {
+              "label": "Multilingual",
+              "text": "Includes children's languages where possible."
+            },
+            {
+              "label": "Low-cost and local",
+              "text": "Made from easily available material."
+            },
+            {
+              "label": "Interactive",
+              "text": "Encourages children to talk, read, write and create."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Teaching aid",
+            "definition": "Material the teacher uses to present or explain, such as a chart."
+          },
+          "b": {
+            "term": "Learning material",
+            "definition": "Material children handle and use themselves, such as word cards."
+          },
+          "difference": "Aids support teacher presentation; learning materials engage children's own activity.",
+          "test": "Who uses it: the teacher to show, or children to do?",
+          "common_error": "Treating a chart on the wall as active learning by itself."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A school in a village has few books. How can a Class 2 teacher create a print-rich environment?",
+          "steps": [
+            "Collect wrappers, packets, calendars and newspaper pictures (environmental print).",
+            "Label classroom objects; make a word wall from children's words.",
+            "Children make illustrated class books from their own stories.",
+            "Invite grandparents to tell folk tales, then write them down with the class."
+          ],
+          "answer": "Use local, low-cost and child-made materials alongside the textbook."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Word wall",
+              "definition": "Display of words children are learning, organised and added to over time."
+            },
+            {
+              "term": "Reading corner",
+              "definition": "A space with books children can choose freely."
+            },
+            {
+              "term": "Flashcards",
+              "definition": "Cards with words or pictures for quick recognition practice."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is technology always better?",
+              "a": "No. A good story read aloud or a puppet show can be more engaging than a video; choose materials for purpose, not novelty."
+            },
+            {
+              "q": "Should children's literature replace the textbook?",
+              "a": "It should supplement it: literature gives exposure, pleasure and varied language the textbook alone cannot."
+            },
+            {
+              "q": "Why are local materials valued?",
+              "a": "They connect to children's experience, cost little and can be made with the class."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Using materials well",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Materials help only when they serve a learning purpose. A chart that hangs on the wall all year soon becomes invisible. The best use is **active**: children handle word cards, act with puppets, make their own books and add words to the word wall. NCF 2005 asks teachers to treat the classroom, the school and the community as sources of material for language learning."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Plan which material serves which objective before the lesson."
+            },
+            {
+              "text": "Let children make and handle materials, not only watch."
+            },
+            {
+              "text": "Rotate displays so they stay fresh and are referred to in teaching."
+            },
+            {
+              "text": "Check materials for stereotypes before use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How can puppets help language learning?",
+              "a": "Shy children often speak more freely through a puppet; puppets also make dialogues and storytelling lively."
+            },
+            {
+              "q": "What is a picture dictionary?",
+              "a": "A book or chart linking pictures with words, often in two or more languages, useful for early and second-language learners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Textbook is one of many resources; trap 'the only resource'."
+            },
+            {
+              "angle": "Best material for a print-rich class: environmental print and children's books."
+            },
+            {
+              "angle": "Choosing materials: inclusive and contextual; trap 'most expensive'."
+            },
+            {
+              "angle": "Big Book used for shared reading."
+            },
+            {
+              "angle": "Scenario of few resources: right option uses local and child-made materials."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

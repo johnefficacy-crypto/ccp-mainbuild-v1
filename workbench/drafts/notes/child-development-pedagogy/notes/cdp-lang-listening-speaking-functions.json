@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-listening-speaking-functions",
+  "title": "Role of listening and speaking; functions of language",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "39ca3666-2749-42ee-804d-87e4aa7d8df0",
+    "microtopic_name": "Role of listening and speaking; function of language"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper on Teaching of Indian Languages (2006) and on Teaching of English (2006)",
+    "M. A. K. Halliday, Explorations in the Functions of Language (1973)"
+  ],
+  "one_line": "Listening and speaking come first in language development and underpin reading and writing; language serves many functions, which Halliday classed as seven, from instrumental to informative.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "order",
+      "prompt": "In what order do language skills usually develop?",
+      "answer": "Listening, speaking, reading, writing (LSRW).",
+      "section_key": "role"
+    },
+    {
+      "key": "hear",
+      "prompt": "How does listening differ from hearing?",
+      "answer": "Hearing is perceiving sound; listening is active attention to understand and respond.",
+      "section_key": "role"
+    },
+    {
+      "key": "halliday",
+      "prompt": "Name Halliday's seven functions of language.",
+      "answer": "Instrumental, regulatory, interactional, personal, heuristic, imaginative, representational (informative).",
+      "section_key": "functions"
+    },
+    {
+      "key": "instr",
+      "prompt": "What is the instrumental function?",
+      "answer": "Using language to get things done or satisfy needs: 'I want water.'",
+      "section_key": "functions"
+    },
+    {
+      "key": "heur",
+      "prompt": "What is the heuristic function?",
+      "answer": "Using language to explore and learn: 'Why is the sky blue?'",
+      "section_key": "functions"
+    },
+    {
+      "key": "speak-act",
+      "prompt": "Name three speaking activities for primary classes.",
+      "answer": "Storytelling, show-and-tell, role play, discussions, rhymes and songs.",
+      "section_key": "activities"
+    },
+    {
+      "key": "listen-act",
+      "prompt": "Name two listening activities.",
+      "answer": "Listening to stories and following instructions; listening games such as 'Simon says' or identifying sounds.",
+      "section_key": "activities"
+    }
+  ],
+  "sections": [
+    {
+      "key": "role",
+      "title": "Why listening and speaking matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Children listen and speak long before they read or write. Oral language builds **vocabulary**, **sentence sense** and **phonological awareness**, which reading depends on. NCF 2005 asks schools to value children's talk, including in home languages, and not treat a quiet class as a good class."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hearing",
+            "definition": "Passive perception of sound by the ear."
+          },
+          "b": {
+            "term": "Listening",
+            "definition": "Active, purposeful attention to sounds and meaning in order to understand and respond."
+          },
+          "difference": "Hearing is physical; listening is mental and intentional.",
+          "test": "Is the child trying to understand and respond? Then listening.",
+          "common_error": "Assuming a child who hears well is a good listener."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Functions of language (Halliday)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Purpose",
+            "Child's example"
+          ],
+          "rows": [
+            [
+              "Instrumental",
+              "To get needs met",
+              "'Give me the ball.'"
+            ],
+            [
+              "Regulatory",
+              "To control others' behaviour",
+              "'Stop it!'"
+            ],
+            [
+              "Interactional",
+              "To relate to others",
+              "'Will you be my friend?'"
+            ],
+            [
+              "Personal",
+              "To express self, feelings",
+              "'I am happy today.'"
+            ],
+            [
+              "Heuristic",
+              "To learn and explore",
+              "'Why do leaves fall?'"
+            ],
+            [
+              "Imaginative",
+              "To create, pretend",
+              "'Let's pretend I'm the king.'"
+            ],
+            [
+              "Representational",
+              "To give information",
+              "'My father is a carpenter.'"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Language is also a tool for **thinking** (Vygotsky), for **identity** and for **culture**; school should develop all these functions, not only the informative one."
+        }
+      ]
+    },
+    {
+      "key": "activities",
+      "title": "Developing listening and speaking",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Listening activities",
+            "Speaking activities"
+          ],
+          "rows": [
+            [
+              "Stories read or told aloud",
+              "Retelling stories in own words"
+            ],
+            [
+              "Following oral instructions",
+              "Show-and-tell"
+            ],
+            [
+              "Sound games, rhymes",
+              "Role play and dramatisation"
+            ],
+            [
+              "Audio recordings, radio",
+              "Discussions and debates"
+            ],
+            [
+              "Dictation of short sentences",
+              "Describing pictures, interviews"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Active listening",
+              "definition": "Listening with attention, asking questions and responding to show understanding."
+            },
+            {
+              "term": "Phonological awareness",
+              "definition": "Awareness of sounds in words: rhymes, syllables, initial sounds."
+            },
+            {
+              "term": "Oral fluency",
+              "definition": "Speaking smoothly with meaning, at a natural pace."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 2 child keeps asking 'Why?' during a story. A teacher thinks it is disruptive. Which function is the child using and what should the teacher do?",
+          "steps": [
+            "'Why' questions are the heuristic function: language for learning.",
+            "This shows curiosity and engagement.",
+            "Welcome the questions; note some to discuss after the story."
+          ],
+          "answer": "Heuristic function; encourage it rather than silence it."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should children speak only in the school language?",
+              "a": "No. Allowing home languages builds confidence; the teacher models the school language and gradually increases its use."
+            },
+            {
+              "q": "How can a teacher assess speaking?",
+              "a": "Through observation during role plays, discussions and retelling, using simple rubrics for fluency, clarity, vocabulary and confidence."
+            },
+            {
+              "q": "Why are rhymes used in early classes?",
+              "a": "They build listening, rhythm, memory and phonological awareness, which support reading later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher-talk",
+      "title": "Teacher talk and classroom talk",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In many classrooms the teacher talks most of the time and children only answer short recall questions. NCF 2005 asks for **more child talk**: open questions, pair talk, small-group discussion and story sharing. Children's language grows when they **use** it for real purposes, such as explaining, arguing, asking and narrating."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Ask questions that need longer answers: 'What happened next?', 'Why do you think so?'"
+            },
+            {
+              "text": "Give thinking time before answers; let children discuss in pairs first."
+            },
+            {
+              "text": "Respond to the content of what a child says, not only to its correctness."
+            },
+            {
+              "text": "Use children's home languages to start talk and build towards the school language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a silent class a good class?",
+              "a": "Not for language learning. Purposeful talk is how children practise and develop language; noise from on-task discussion is productive."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Order of skills: LSRW; distractor starts with reading."
+            },
+            {
+              "angle": "Identify Halliday function from an utterance: 'Why?' is heuristic."
+            },
+            {
+              "angle": "Purpose of rhymes in early classes: phonological awareness; trap 'memorisation'."
+            },
+            {
+              "angle": "Listening vs hearing: listening is active."
+            },
+            {
+              "angle": "Scenario of a talkative class: right option channels talk into learning; trap 'enforce silence'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
