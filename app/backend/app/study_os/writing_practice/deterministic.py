@@ -151,3 +151,102 @@ def required_word_coverage(
         for rw in required_words
     }
     return (all(per_word.values()) if per_word else True), per_word
+
+
+# ---------------------------------------------------------------------------
+# Compress (précis / summary) — EWP-SW-3, decision SW3-c.
+#
+# A purely arithmetic check: compression ratio = answer words / source words,
+# compared with a target band, plus an optional hard word limit. It says
+# NOTHING about whether the key points of the source survived — that needs
+# semantic evaluation (Track B) or a human. Every finding is advisory and uses
+# the existing ``word_limit`` issue type (writing_issue_events CHECK, migration
+# 205:308-312; microtopic map 'word-limit', 205:1056).
+# ---------------------------------------------------------------------------
+
+DEFAULT_COMPRESSION_BAND: tuple[float, float] = (0.30, 0.40)
+COMPRESS_EXERCISE_TYPES: frozenset[str] = frozenset({"precis_practice", "summary_writing"})
+
+EXPLAIN_OVER_LIMIT = "Over the word limit. Cut until you are within it."
+EXPLAIN_TOO_LONG = "Not compressed enough for a précis. Cut repetition, examples and asides."
+EXPLAIN_TOO_SHORT = "Shorter than the target length. Check nothing essential was dropped."
+
+
+@dataclass(frozen=True)
+class CompressFinding:
+    """One advisory compress finding in Python character offsets."""
+
+    issue_type: str
+    start: int
+    end: int
+    quoted_text: str
+    explanation: str
+    severity: str = "advisory"
+
+
+@dataclass(frozen=True)
+class CompressResult:
+    source_words: int
+    answer_words: int
+    ratio: float | None
+    band: tuple[float, float]
+    limit: int | None
+    findings: tuple[CompressFinding, ...]
+
+
+def normalise_band(band: tuple[float, float] | list[float] | None) -> tuple[float, float]:
+    """Return a valid ``(low, high)`` band, falling back to the default.
+
+    A band is valid when ``0 < low <= high <= 1``. Anything else (missing,
+    malformed, inverted) falls back to ``DEFAULT_COMPRESSION_BAND`` rather than
+    raising: a bad per-prompt band must never fail an evaluation job.
+    """
+    try:
+        low, high = float(band[0]), float(band[1])  # type: ignore[index]
+    except (TypeError, ValueError, IndexError):
+        return DEFAULT_COMPRESSION_BAND
+    if not (0.0 < low <= high <= 1.0):
+        return DEFAULT_COMPRESSION_BAND
+    return (low, high)
+
+
+def compress_check(
+    source_text: str | None,
+    answer_text: str | None,
+    band: tuple[float, float] | list[float] | None = None,
+    limit: int | None = None,
+) -> CompressResult:
+    """Deterministic compression check for précis / summary answers.
+
+    Findings (all ``word_limit``, all ``advisory``, at most one):
+      * answer words > ``limit``                → over the hard limit;
+      * otherwise ratio > band high             → not compressed enough;
+      * otherwise ratio < band low              → shorter than the target.
+    Band edges are inclusive: a ratio exactly on ``low`` or ``high`` passes.
+    No source words or no answer words → no finding (the empty-answer rule in
+    ``evaluate_unit`` already covers a blank answer). The finding spans the
+    trimmed answer so ``quoted_text`` equals the span.
+    """
+    lo_hi = normalise_band(band)
+    src_words = word_count(source_text or "")
+    text = answer_text or ""
+    ans_words = word_count(text)
+    hard = limit if isinstance(limit, int) and limit > 0 else None
+    if src_words == 0 or ans_words == 0:
+        return CompressResult(src_words, ans_words, None, lo_hi, hard, ())
+
+    ratio = ans_words / src_words
+    explanation: str | None = None
+    if hard is not None and ans_words > hard:
+        explanation = EXPLAIN_OVER_LIMIT
+    elif ratio > lo_hi[1]:
+        explanation = EXPLAIN_TOO_LONG
+    elif ratio < lo_hi[0]:
+        explanation = EXPLAIN_TOO_SHORT
+
+    findings: tuple[CompressFinding, ...] = ()
+    if explanation is not None:
+        stripped = text.strip()
+        start = text.find(stripped)
+        findings = (CompressFinding("word_limit", start, start + len(stripped), stripped, explanation),)
+    return CompressResult(src_words, ans_words, ratio, lo_hi, hard, findings)

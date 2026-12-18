@@ -4,7 +4,9 @@
  * Route: /app/study/practice/english/:sessionId — mounted UNDER StudyShell and
  * inside RouteErrorBoundary per the design lock (NOT via AttemptShellRouter —
  * English practice uses writing_sessions, never mock_attempts, §2). Entry is via
- * planner tasks; there is no sidebar destination (no-new-surface rule).
+ * planner tasks and the Essay Builder "Polish in Sentence Workshop" link
+ * (EWP-SW-3, learner text prefilled via router state); there is no sidebar
+ * destination (no-new-surface rule).
  *
  * One API source of truth: /api/study/practice/english/* through
  * useEnglishPracticeSession. The enriched session read returns, per unit, the
@@ -20,7 +22,7 @@
  * poll can never overwrite newer terminal state.
  */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
 
 import ErrorState from "../../shared/ui/ErrorState";
 import EmptyState from "../../shared/ui/EmptyState";
@@ -66,7 +68,32 @@ function unitIssues(unit, inSessionResult) {
 
 export default function EnglishPracticeShell() {
   const { sessionId } = useParams();
+  const location = useLocation();
+  const navigate = useNavigate();
   const { fetchSession, submitUnit, busy } = useEnglishPracticeSession();
+
+  // EWP-SW-3: learner text arrives in ROUTER STATE from the Essay Builder
+  // "Polish in Sentence Workshop" link — never in the URL. Capture it once per
+  // session, then drop it from history state so a reload or back/forward does
+  // not overwrite later edits (the composer's autosave owns the draft from
+  // then on).
+  const prefillRef = useRef({ sessionId: null, text: "" });
+  const statePrefill = location.state?.prefill?.text;
+  if (typeof statePrefill === "string" && prefillRef.current.sessionId !== sessionId) {
+    prefillRef.current = { sessionId, text: statePrefill };
+  }
+  useEffect(() => {
+    if (location.state?.prefill) {
+      navigate(location.pathname, { replace: true, state: null });
+    }
+  }, [location.state, location.pathname, navigate]);
+  const prefillFor = (unit) =>
+    prefillRef.current.sessionId === sessionId &&
+    unit.unit_number === 1 &&
+    unit.status === "not_started" &&
+    !unit.latest_version
+      ? prefillRef.current.text
+      : "";
 
   const [status, setStatus] = useState("loading"); // loading | error | ready
   const [error, setError] = useState(null);
@@ -354,6 +381,7 @@ export default function EnglishPracticeShell() {
                   minWords={minWords}
                   maxWords={maxWords}
                   requiredWords={requiredWords}
+                  initialValue={prefillFor(unit)}
                   sessionId={sessionId}
                   busy={busy}
                   onSubmit={(text) => onSubmitUnit(unit, text)}

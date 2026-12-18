@@ -436,7 +436,7 @@ def test_style_only_text_keeps_routing_and_evidence_of_a_clean_text(monkeypatch)
     assert styled["p_language_result"]["source_comparison"] is None
     assert styled["p_mastery_flag"] == clean["p_mastery_flag"] == "shadow"
     assert styled["p_mastery_idempotency_key"] == clean["p_mastery_idempotency_key"]
-    assert styled["p_evaluator_version"] == "lang-mock-v3"
+    assert styled["p_evaluator_version"] == "lang-mock-v4"
 
 
 def _prior(severity):

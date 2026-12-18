@@ -3,6 +3,7 @@ import PropTypes from "prop-types";
 
 import useApiAction from "../../../lib/hooks/useApiAction";
 import { wordCount } from "./spineSlots";
+import PolishInWorkshopLink from "../english-practice/PolishInWorkshopLink";
 
 /**
  * One slot of the essay spine — e.g. "Hook", "Supporting argument".
@@ -131,7 +132,7 @@ export default function SpineSlot({ slot, blocks, onCreate, onUpdate, onDelete, 
               ) : (
                 <div>
                   <p className="whitespace-pre-wrap text-sm">{block.block_text}</p>
-                  <div className="mt-2 flex items-center gap-3">
+                  <div className="mt-2 flex flex-wrap items-center gap-3">
                     <span className="text-xs text-muted-foreground">
                       {wordCount(block.block_text)} words
                     </span>
@@ -155,6 +156,10 @@ export default function SpineSlot({ slot, blocks, onCreate, onUpdate, onDelete, 
                     >
                       Remove
                     </button>
+                    <PolishInWorkshopLink
+                      text={block.block_text || ""}
+                      testId={`${testId}-polish`}
+                    />
                   </div>
                 </div>
               )}

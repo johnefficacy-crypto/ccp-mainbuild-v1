@@ -40,6 +40,18 @@ export default function useEnglishPracticeSession() {
     [],
   );
 
+  // EWP-SW-3 learner-text launch: the server resolves the governed learner-text
+  // prompt (metadata.source='learner_text') and starts a fresh session. The
+  // learner's text is NOT sent — the caller prefills it through router state
+  // and it is submitted through the normal unit submit. Bare promise for the
+  // same reason as launchWriting: its 409 `no_learner_text_prompt` is an
+  // EXPECTED state (prompt not yet activated), not an error toast.
+  const launchLearnerText = useCallback(
+    (exerciseType = "sentence_construction") =>
+      api.post(`${BASE}/learner-text/launch`, { exercise_type: exerciseType }),
+    [],
+  );
+
   const fetchEvaluation = useCallback(
     (sessionId, evaluationId) =>
       api.get(`${BASE}/sessions/${sessionId}/evaluations/${evaluationId}`),
@@ -75,5 +87,13 @@ export default function useEnglishPracticeSession() {
     [run],
   );
 
-  return { fetchSession, fetchEvaluation, launchWriting, submitUnit, reopenUnit, busy };
+  return {
+    fetchSession,
+    fetchEvaluation,
+    launchWriting,
+    launchLearnerText,
+    submitUnit,
+    reopenUnit,
+    busy,
+  };
 }
