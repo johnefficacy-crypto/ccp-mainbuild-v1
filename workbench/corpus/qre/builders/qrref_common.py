@@ -75,22 +75,27 @@ class GirBatch:
         return bool(NC.check([q], self._ref, options=len(options) == 4))
 
     def mcq(self, micro, band, level, stem, key, cands, steps, formula, trap, rule=None, fmt=None, unit="",
-            kind="conceptual", group=None):
-        """cands = [(value, error)]; the first three distinct from the key and each other are used."""
+            kind="conceptual", group=None, clean=False):
+        """cands = [(value, error)]; the first three distinct from the key and each other are used.
+        clean=True (closed option vocabularies such as compass points): the first three-distractor
+        combination, in candidate order, whose option set clears the novelty gate is used instead."""
         tier = self._tier(band, level, group)
         stem = _remap_text(stem, self.text_remap)
         fmt = fmt or n
         f = (lambda v: v if isinstance(v, str) else fmt(v) + unit)
         kt = f(key)
-        seen, wr = {kt}, []
+        seen, pool = {kt}, []
         for v, e in cands:
             t = f(v)
             if t in seen:
                 continue
             seen.add(t)
-            wr.append((t, e))
-            if len(wr) == 3:
-                break
+            pool.append((t, e))
+        wr = pool[:3]
+        if clean:
+            from itertools import combinations
+            wr = next((list(c) for c in combinations(pool, 3) if not self.echo(micro, stem, [kt] + [t for t, _ in c])), [])
+            assert wr, f"no distractor set clears the novelty gate: {stem[:90]!r}"
         assert len(wr) == 3, f"not enough distinct distractors: {stem[:90]!r} key={kt} got={wr}"
         qid = self.B.add(micro=micro, level=level, stem=stem, correct=kt, wrongs=wr, steps=steps,
                          formula=formula, trap=trap, kind="case" if group else kind, group=group, ref=REF_NOTE, tier=tier)
