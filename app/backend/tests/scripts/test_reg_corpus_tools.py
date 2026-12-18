@@ -449,6 +449,41 @@ def test_metadata_without_source_note_is_byte_identical(corpus):
     })
 
 
+# ── QA-REF-1: generic corpus-metadata passthrough (band / stretch) ─────────────
+
+def test_corpus_metadata_is_copied_unchanged_after_converter_keys(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    base = _one_row(q)["metadata"]
+    extra = {"band": 3, "stretch": True}
+    meta = _one_row({**q, "metadata": extra})["metadata"]
+    assert meta == {**base, **extra}
+    assert list(meta)[-2:] == ["band", "stretch"]
+
+
+def test_row_without_corpus_metadata_is_byte_identical(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    assert "metadata" not in q
+    assert json.dumps(_one_row(q)) == json.dumps(_one_row({**q, "metadata": {}}))
+
+
+def test_corpus_metadata_may_not_override_converter_keys(corpus, catalogue, factcheck):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    with pytest.raises(conv.CorpusError, match="converter-owned"):
+        _one_row({**q, "metadata": {"exam_tier": "officer"}})
+    rows, errors = conv.build({"QRE-ENG-B": [{**q, "metadata": {"batch": "X"}}]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert rows["QRE-ENG-B"] == [] and "converter-owned" in errors["QRE-ENG-B"][0]
+
+
+def test_band_and_stretch_survive_the_importer_parser(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    row = conv.to_import_row({**q, "metadata": {"band": 2, "stretch": True}},
+                             subject_id=_id("s"), topic_id=_id("t"), batch="QRE-ENG-B")
+    parsed, errs = conv._parse_row(row, 2)
+    assert not errs, errs
+    assert json.dumps(parsed).count('"band"') >= 1 and '"stretch": true' in json.dumps(parsed)
+
+
 def test_qre_eng_rules_rows_carry_a_valid_source_note(corpus, catalogue, factcheck):
     rows, errors = conv.build({"QRE-ENG-RULES": corpus["QRE-ENG-RULES"]}, topics=_topics(catalogue),
                               catalogue=catalogue, factcheck=factcheck)

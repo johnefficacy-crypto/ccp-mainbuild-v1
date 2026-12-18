@@ -250,6 +250,9 @@ def to_import_row(
             # CNT-ENG-1: the rule-card section that teaches this item, copied unchanged;
             # scripts/link_topic_note_questions.py turns it into a pending card link.
             **({"source_note": q["source_note"]} if "source_note" in q else {}),
+            # QA-REF-1: a corpus row's own ``metadata`` (e.g. band, stretch) is copied
+            # unchanged after the keys above; a row without one is byte-identical.
+            **_passthrough_metadata(q),
         },
         "source_kind": "authored",
         "subject_id": subject_id,
@@ -264,6 +267,22 @@ def to_import_row(
     for i, o in enumerate(options):
         row[f"option_{i + 1}"] = o["text"]
     return row
+
+
+#: metadata keys the converter itself writes; a corpus row's ``metadata`` may not set them.
+CONVERTER_METADATA_KEYS = frozenset({
+    "corpus_id", "batch", "corpus_version", "verify_fact", "factcheck_verdict", "exam_tier", "source_note",
+})
+
+
+def _passthrough_metadata(q: dict) -> dict:
+    extra = q.get("metadata") or {}
+    if not isinstance(extra, dict):
+        raise CorpusError(f"{q['id']}: metadata must be an object; got {type(extra).__name__}")
+    clash = sorted(set(extra) & CONVERTER_METADATA_KEYS)
+    if clash:
+        raise CorpusError(f"{q['id']}: metadata may not set converter-owned key(s) {clash}")
+    return dict(extra)
 
 
 def is_tita(q: dict) -> bool:
@@ -337,11 +356,15 @@ def build(
             if err:
                 errors.append(f"{q['id']}: {err}")
                 continue
-            row = to_import_row(
-                q, subject_id=topic["subject_id"], topic_id=topic["id"],
-                split=splits.get(q["id"]), batch=batch,
-                factcheck_verdict=imported_verdict(factcheck.get(q["id"])),
-            )
+            try:
+                row = to_import_row(
+                    q, subject_id=topic["subject_id"], topic_id=topic["id"],
+                    split=splits.get(q["id"]), batch=batch,
+                    factcheck_verdict=imported_verdict(factcheck.get(q["id"])),
+                )
+            except CorpusError as e:
+                errors.append(str(e))
+                continue
             parsed, parse_errors = _parse_row(row, len(rows) + 2)
             if parse_errors:
                 errors.append(f"{q['id']}: importer rejects row: {'; '.join(parse_errors)}")
