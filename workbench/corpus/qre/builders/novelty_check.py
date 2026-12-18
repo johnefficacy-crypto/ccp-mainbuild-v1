@@ -18,9 +18,17 @@ An item is REJECTED if either test fails:
 (ii) number-multiset echo — within the same microtopic (the item's slug is in the
      source's ``microtopic_guess``), the stem uses exactly the same multiset of
      3 or more numbers as a source question.
+(iii) option-set echo (QR-REF-1; only with ``--options`` / ``check(..., options=True)``) —
+     within the same microtopic, 3 or more of the item's option texts equal option
+     texts of one source question (source records carry ``options``). Options are
+     normalised as in (i); an option with no word token (a bare number, letter or
+     symbol) is compared literally instead (lower-cased, punctuation stripped, digits
+     kept), since masking would make every numeric option the same ``#``.
 
     python workbench/corpus/qre/builders/novelty_check.py --ref D:/GovtExamAgent/qre-ref/quant \
         --batch workbench/corpus/qre/out/QRE-QA-REF-PCT.json
+    python workbench/corpus/qre/builders/novelty_check.py --options --ref D:/GovtExamAgent/qre-ref/reasoning \
+        --batch workbench/corpus/qre/out/QRE-GIR-REF-PUZ.json
 
 Exit 0 when clean, 1 on any hit (each printed as item id, source file, evidence),
 2 on a usage error. Builders import ``load_index`` / ``check`` and run the gate on
@@ -38,6 +46,7 @@ from pathlib import Path
 N = 8
 MIN_SHARED_NUMBERS = 3
 MIN_WORDS = 5
+MIN_SHARED_OPTIONS = 3
 _WORD = re.compile(r"[a-z]{2,}")
 
 _NUM = re.compile(r"\d+(?:\.\d+)?")
@@ -66,6 +75,14 @@ def numbers(text: str) -> list[str]:
     return out
 
 
+def option_key(text: str) -> str:
+    """Rule (iii) normal form of one option text."""
+    tk = tokens(text)
+    if any(_WORD.fullmatch(t) for t in tk):
+        return " ".join(tk)
+    return " ".join(_NON_WORD.sub(" ", (text or "").lower()).split())
+
+
 def _canon(nums: list) -> Counter:
     return Counter(numbers(" ".join(str(x) for x in nums)))
 
@@ -81,6 +98,7 @@ def load_index(ref_dir: "str | Path") -> list[dict]:
             g = r.get("microtopic_guess") or []
             r["_micro"] = {g} if isinstance(g, str) else set(g)
             r["_nums"] = _canon(r.get("numbers") or [])
+            r["_opts"] = {option_key(o) for o in r.get("options") or [] if option_key(o)}
             recs.append(r)
     return recs
 
@@ -96,6 +114,11 @@ class _Ref:
             if sum(r["_nums"].values()) >= MIN_SHARED_NUMBERS:
                 for m in r["_micro"]:
                     self.by_micro.setdefault(m, []).append(r)
+        self.opts_by_micro: dict[str, list[dict]] = {}
+        for r in recs:
+            if len(r.get("_opts") or ()) >= MIN_SHARED_OPTIONS:
+                for m in r["_micro"]:
+                    self.opts_by_micro.setdefault(m, []).append(r)
 
 
 def item_texts(q: dict) -> list[str]:
@@ -109,7 +132,15 @@ def item_texts(q: dict) -> list[str]:
     return texts
 
 
-def check(questions: list[dict], recs: "list[dict] | _Ref") -> list[dict]:
+def option_texts(q: dict) -> list[str]:
+    if q.get("options"):
+        return [o["text"] for o in q["options"]]
+    if "_correct" in q:
+        return [q["_correct"]] + [w[0] for w in q["_wrongs"]]
+    return []
+
+
+def check(questions: list[dict], recs: "list[dict] | _Ref", options: bool = False) -> list[dict]:
     ref = recs if isinstance(recs, _Ref) else _Ref(recs)
     hits = []
     for q in questions:
@@ -126,6 +157,15 @@ def check(questions: list[dict], recs: "list[dict] | _Ref") -> list[dict]:
                     hits.append({"id": q["id"], "test": "numbers", "file": r["file"],
                                  "evidence": " ".join(sorted(mine.elements(), key=lambda s: (len(s), s)))})
                     break
+        if options:
+            ko = {option_key(t) for t in option_texts(q)} - {""}
+            if len(ko) >= MIN_SHARED_OPTIONS:
+                for r in ref.opts_by_micro.get(q["microtopic_slug"], []):
+                    same = ko & r["_opts"]
+                    if len(same) >= MIN_SHARED_OPTIONS:
+                        hits.append({"id": q["id"], "test": "options", "file": r["file"],
+                                     "evidence": " | ".join(sorted(same))})
+                        break
     return hits
 
 
@@ -144,6 +184,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--ref", required=True, help="directory holding index.jsonl")
     ap.add_argument("--batch", required=True, action="append", help="out/<batch>.json (repeatable)")
+    ap.add_argument("--options", action="store_true", help="also apply rule (iii), option-set echo")
     a = ap.parse_args(argv)
     try:
         ref = _Ref(load_index(a.ref))
@@ -153,7 +194,7 @@ def main(argv: list[str] | None = None) -> int:
     total = 0
     for b in a.batch:
         qs = json.loads(Path(b).read_text(encoding="utf-8"))["questions"]
-        hits = check(qs, ref)
+        hits = check(qs, ref, options=a.options)
         for h in hits:
             print(f"{h['id']}\t{h['test']}\t{h['file']}\t{h['evidence']}")
         print(f"{Path(b).name}: {len(qs)} items, {len(hits)} novelty hit(s)")

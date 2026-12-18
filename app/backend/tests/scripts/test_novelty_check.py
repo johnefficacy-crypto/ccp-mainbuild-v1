@@ -117,3 +117,56 @@ def test_cli_exit_codes(ref_dir, tmp_path, capsys):
 def test_tokens_normalise_numbers_and_punctuation():
     assert nc.tokens("Rs. 1,20,000 (at 12.5%)!") == ["rs", "#", "at", "#"]
     assert nc.numbers("1,20,000 and 2.50 and 07") == ["120000", "2.5", "7"]
+
+
+# ── QR-REF-1: rule (iii) option-set echo, behind --options ─────────────────────
+
+SYL = "reas-two-statement-syllogism-7f65e035"
+REF_OPT = [
+    {"file": "synthetic-opt.txt", "microtopic_guess": [SYL],
+     "text": "Statements: every kettle is a teapot. Conclusions follow or not.",
+     "numbers": [], "options": ["Only conclusion I follows", "Only conclusion II follows",
+                                "Both conclusions follow", "Neither conclusion follows"]},
+]
+
+
+@pytest.fixture
+def opt_recs(tmp_path):
+    (tmp_path / "index.jsonl").write_text("\n".join(json.dumps(r) for r in REF_OPT), encoding="utf-8")
+    return nc.load_index(tmp_path)
+
+
+def _opt_item(options, micro=SYL):
+    return _item("Statements: every lamp is a candle. Decide which conclusion holds.", micro=micro, options=options)
+
+
+def test_options_three_of_four_matching_is_a_hit(opt_recs):
+    q = _opt_item(("Only conclusion I follows.", "ONLY conclusion II follows", "Both conclusions follow!", "Conclusion I alone holds"))
+    hits = nc.check([q], opt_recs, options=True)
+    assert [(h["test"], h["file"]) for h in hits] == [("options", "synthetic-opt.txt")]
+
+
+def test_options_two_of_four_matching_passes(opt_recs):
+    q = _opt_item(("Only conclusion I follows", "Only conclusion II follows", "Conclusion I alone holds", "Neither holds"))
+    assert nc.check([q], opt_recs, options=True) == []
+
+
+def test_options_match_in_a_different_microtopic_passes(opt_recs):
+    q = _opt_item(("Only conclusion I follows", "Only conclusion II follows", "Both conclusions follow", "x"), micro=PCT)
+    assert nc.check([q], opt_recs, options=True) == []
+
+
+def test_options_flag_off_keeps_old_behaviour(opt_recs, recs):
+    q = _opt_item(("Only conclusion I follows", "Only conclusion II follows", "Both conclusions follow", "Neither conclusion follows"))
+    assert nc.check([q], opt_recs) == []
+    a = _item("Kiran's bus fare went up from 48 to 54 rupees. By what percentage did it rise?")
+    assert nc.check([a], recs) == nc.check([a], recs, options=False) == []
+
+
+def test_numeric_options_compare_literally_not_as_placeholders(tmp_path):
+    rec = {"file": "synthetic-num.txt", "microtopic_guess": [SYL], "text": "Count the members of the set here.",
+           "numbers": [], "options": ["12", "15", "18", "21"]}
+    (tmp_path / "index.jsonl").write_text(json.dumps(rec), encoding="utf-8")
+    recs_ = nc.load_index(tmp_path)
+    assert nc.check([_opt_item(("13", "16", "19", "22"))], recs_, options=True) == []
+    assert [h["test"] for h in nc.check([_opt_item(("12", "15", "18", "20"))], recs_, options=True)] == ["options"]
