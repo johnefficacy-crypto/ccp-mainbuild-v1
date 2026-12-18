@@ -473,9 +473,21 @@ async function openCombine(answerRoute) {
   await screen.findByTestId("ed-pj-list");
 }
 
-test("a correct order no option names is posted and saved as an answer, without naming an option", async () => {
+// The server's authored behaviour (SW2F2-a/b): any arrangement of the labels
+// saves, unresolved, and the reply never names an option.
+function authoredAnswerRoute(labels) {
+  return (url, body) => {
+    if (!Array.isArray(body.arrangement)) return Promise.resolve({ ok: true });
+    const ok = body.arrangement.length === labels.length && labels.every((l) => body.arrangement.includes(l));
+    return ok
+      ? Promise.resolve({ ok: true, idempotent: false })
+      : Promise.reject(Object.assign(new Error("422"), { status: 422, detail: { code: "invalid_arrangement" } }));
+  };
+}
+
+test("an authored arrangement is posted and saved without naming or highlighting an option", async () => {
   // The fronted clause: Although it had rained all afternoon, the match went ahead.
-  await openCombine(resolvingAnswerRoute(CMB_SEQ.option_orders, [["Q", "P", "R"], ["P", "R", "Q"]], "c2"));
+  await openCombine(authoredAnswerRoute(["P", "Q", "R"]));
   fireEvent.click(screen.getByTestId("ed-pj-row-1"));
   fireEvent.click(screen.getByTestId("ed-pj-row-2")); // P Q R -> P R Q
   expect(screen.getByTestId("ed-pj-code")).toHaveTextContent("P R Q");
@@ -487,25 +499,39 @@ test("a correct order no option names is posted and saved as an answer, without 
     ),
   );
   const chosen = await screen.findByTestId("ed-pj-chosen");
-  expect(chosen).toHaveTextContent("Answer saved");
-  expect(chosen).not.toHaveTextContent("option");
-  expect(screen.queryByTestId("ed-pj-note")).toBeNull();
+  expect(chosen).toHaveTextContent(/^Answer saved$/);
+  expect(document.querySelectorAll(".ed-opt[aria-pressed=\"true\"]")).toHaveLength(0);
+  expect(screen.queryByTestId(/^ed-opt-/)).toBeNull();
+  expect(screen.getByTestId("ed-sync")).toHaveTextContent("1 answered");
+  const bodies = api.post.mock.calls.filter(([u]) => u.endsWith("/answer")).map(([, b]) => b);
+  expect(bodies.every((b) => !("selected_option_id" in b))).toBe(true);
 });
 
-test("a refused workshop arrangement gets the workshop wording", async () => {
-  await openCombine(resolvingAnswerRoute(CMB_SEQ.option_orders, [["Q", "P", "R"], ["P", "R", "Q"]], "c2"));
+test("an authored item never says an arrangement is not one of the choices", async () => {
+  await openCombine(authoredAnswerRoute(["P", "Q", "R"]));
   fireEvent.click(screen.getByTestId("ed-pj-row-0"));
-  fireEvent.click(screen.getByTestId("ed-pj-row-2")); // P Q R -> R Q P: no choice names it
+  fireEvent.click(screen.getByTestId("ed-pj-row-2")); // P Q R -> R Q P: a wrong order, still saved
   fireEvent.click(screen.getByText("Use this order"));
-  expect(await screen.findByTestId("ed-pj-note")).toHaveTextContent(
-    "That arrangement isn’t one of the listed choices. Rearrange and try again.",
-  );
-  expect(screen.getByTestId("ed-pj-note")).not.toHaveTextContent("on the paper");
-  expect(screen.queryByTestId("ed-save-failed")).toBeNull();
-  // Rearranging clears the note.
-  fireEvent.click(screen.getByTestId("ed-pj-row-0"));
-  fireEvent.click(screen.getByTestId("ed-pj-row-1"));
+  expect(await screen.findByTestId("ed-pj-chosen")).toHaveTextContent("Answer saved");
   expect(screen.queryByTestId("ed-pj-note")).toBeNull();
+  expect(document.body.textContent).not.toMatch(/one of the (listed|answer) choices/);
+  expect(screen.queryByTestId("ed-save-failed")).toBeNull();
+});
+
+test("an authored item resumes its saved arrangement as answered", async () => {
+  scope([topicRow(PJ, 1)]);
+  routes.post["/api/study/subjects/"] = { attempt_id: "att-9" };
+  routes.get["/api/study/mocks/attempts/att-9"] = {
+    ...CMB_ATTEMPT,
+    questions: [{ ...CMB_ATTEMPT.questions[0], arrangement: ["P", "R", "Q"] }],
+  };
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-pj"));
+  fireEvent.click(screen.getByText("Start set →"));
+  await screen.findByTestId("ed-pj-list");
+  expect(screen.getByTestId("ed-pj-code")).toHaveTextContent("P R Q");
+  expect(screen.getByTestId("ed-pj-chosen")).toHaveTextContent(/^Answer saved$/);
+  expect(screen.getByTestId("ed-sync")).toHaveTextContent("1 answered");
 });
 
 test("drag-and-drop moves a segment", async () => {

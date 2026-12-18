@@ -21,12 +21,13 @@ import copy
 import json
 
 import pytest
+from fastapi import FastAPI
+from fastapi.testclient import TestClient
+
 from app.api import mock_engine as mock_engine_api
 from app.core.auth import get_current_user
 from app.study_os import mock_engine as engine
 from app.study_os import sequence_order as so
-from fastapi import FastAPI
-from fastapi.testclient import TestClient
 from tests.study_os.test_ewp_sw_2_authored_sequence import (
     COMBINE,
     PRECISE,
@@ -161,59 +162,151 @@ def test_public_view_hides_accepted_orders_and_marks_the_block_authored():
     assert "arrangement" not in by[PW["id"]]
 
 
-def test_alternative_order_saves_as_the_keyed_option_and_grades_correct():
-    sb, aid, _ = _launch([ALT, PW], presentation_mode=None)
-    alt = _alt_order(ALT)
-    res = engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 7, arrangement=alt)
-    assert res == {"ok": True, "idempotent": False, "selected_option_id": _correct_id(ALT)}
-    row = _row(sb, aid, ALT["id"])
-    assert row["selected_option_id"] == _correct_id(ALT)
-    assert row["autosave_snapshot"] == {"response_meta": {"arrangement": alt}}
-    # Resume restores the learner's own arrangement, not the keyed order.
-    by = {q["question_id"]: q for q in engine.get_attempt(sb, "u1", aid)["questions"]}
-    assert by[ALT["id"]]["arrangement"] == alt and by[ALT["id"]]["selected_option_id"] == _correct_id(ALT)
-    # A replay of the same save acknowledges with the same option.
-    again = engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 7, arrangement=alt)
-    assert again["status"] == "already_recorded" and again["selected_option_id"] == _correct_id(ALT)
-    engine.submit_attempt(sb, "u1", aid)
-    review = {q["question_id"]: q for q in engine.get_review(sb, "u1", aid)["questions"]}
-    assert review[ALT["id"]]["is_correct"] is True
-
-
-def test_an_options_exact_order_maps_to_that_option_and_grades_by_the_key():
-    sb, aid, snaps = _launch([ALT], presentation_mode=None)
-    wrong = _wrong_option(ALT)
-    order = snaps[ALT["id"]]["sequence"]["option_orders"][wrong]
-    res = engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=order)
-    assert res["selected_option_id"] == wrong
-    engine.submit_attempt(sb, "u1", aid)
-    assert engine.get_review(sb, "u1", aid)["questions"][0]["is_correct"] is False
-
-
-def test_unknown_order_is_422_and_writes_nothing():
-    sb, aid, _ = _launch([PLAIN])
-    labels = [s["label"] for s in _record(PLAIN)["segments"]]
-    frozen = _frozen(PLAIN)
+def _unlisted_wrong(q):
+    """A permutation that no option names and that is not accepted."""
     import itertools
-    unknown = next(list(p) for p in itertools.permutations(labels)
-                   if list(p) not in [list(o) for o in frozen["option_orders"].values()])
+    frozen = _frozen(q)
+    taken = [list(o) for o in frozen["option_orders"].values()] + frozen["accepted_orders"]
+    labels = [s["label"] for s in frozen["segments"]]
+    return next(list(p) for p in itertools.permutations(labels) if list(p) not in taken)
+
+
+def _as_pyq(sb, aid, qid):
+    """Turn a frozen authored block into a PYQ-shaped one (no ``kind``, no
+    ``accepted_orders``) — the FIX1 PYQ path."""
+    row = _row(sb, aid, qid)
+    seq = {k: v for k, v in row["question_snapshot"]["sequence"].items() if k not in ("kind", "accepted_orders")}
+    row["question_snapshot"] = {**row["question_snapshot"], "sequence": seq}
+
+
+# ── EWP-SW-2-FIX2: authored arrangements resolve only when the answer locks ──
+
+@pytest.mark.parametrize("which", ["key", "wrong_option", "alternative", "unlisted_wrong"])
+def test_authored_save_stores_only_the_arrangement_and_never_an_option(which):
+    sb, aid, snaps = _launch([ALT])
+    orders = snaps[ALT["id"]]["sequence"]["option_orders"]
+    arrangement = {
+        "key": orders[_correct_id(ALT)],
+        "wrong_option": orders[_wrong_option(ALT)],
+        "alternative": _alt_order(ALT),
+        "unlisted_wrong": _unlisted_wrong(ALT),
+    }[which]
+    res = engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 7, arrangement=arrangement)
+    assert res == {"ok": True, "idempotent": False}
+    row = _row(sb, aid, ALT["id"])
+    assert row["selected_option_id"] is None
+    assert row["autosave_snapshot"] == {"response_meta": {"arrangement": arrangement}}
+    again = engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 7, arrangement=arrangement)
+    assert again == {"ok": True, "idempotent": True, "status": "already_recorded"}
+    r = _client(sb).post(_answer_url(aid), json={"question_id": ALT["id"], "arrangement": arrangement, "client_seq": 2})
+    assert r.status_code == 200 and r.json() == {"ok": True, "idempotent": False}
+    # Before Check the attempt view carries the arrangement only.
+    by = {q["question_id"]: q for q in engine.get_attempt(sb, "u1", aid)["questions"]}
+    assert by[ALT["id"]]["arrangement"] == arrangement and by[ALT["id"]]["selected_option_id"] is None
+    view = json.dumps(engine.get_attempt(sb, "u1", aid))
+    assert "correct_option_id" not in view and "accepted_orders" not in view and "correct_order" not in view
+
+
+def test_unlisted_wrong_order_saves_then_grades_wrong_at_check():
+    sb, aid, _ = _launch([ALT])
+    engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=_unlisted_wrong(ALT))
+    checked = engine.check_answer(sb, "u1", aid, ALT["id"])
+    assert checked["is_correct"] is False and checked["selected_option_id"] is None
+    assert checked["arrangement"] == _unlisted_wrong(ALT)
+    assert checked["accepted_orders"] == _record(ALT)["accepted_orders"]
+    engine.submit_attempt(sb, "u1", aid)
+    q = engine.get_review(sb, "u1", aid)["questions"][0]
+    assert q["is_correct"] is False and q["arrangement"] == _unlisted_wrong(ALT)
+    assert _row(sb, aid, ALT["id"])["marks_awarded"] <= 0
+
+
+def test_alternative_resolves_to_the_key_only_after_check():
+    sb, aid, _ = _launch([ALT])
+    engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=_alt_order(ALT))
+    assert _row(sb, aid, ALT["id"])["selected_option_id"] is None
+    checked = engine.check_answer(sb, "u1", aid, ALT["id"])
+    assert checked["is_correct"] is True
+    assert checked["selected_option_id"] == checked["correct_option_id"] == _correct_id(ALT)
+    assert _row(sb, aid, ALT["id"])["selected_option_id"] == _correct_id(ALT)
+    # A repeat check (and a later submit) re-resolves nothing.
+    assert engine.check_answer(sb, "u1", aid, ALT["id"])["selected_option_id"] == _correct_id(ALT)
+
+
+def test_submit_without_check_resolves_and_grades():
+    sb, aid, snaps = _launch([ALT, PLAIN, PW], presentation_mode=None)
+    wrong = snaps[PLAIN["id"]]["sequence"]["option_orders"][_wrong_option(PLAIN)]
+    engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=_alt_order(ALT))
+    engine.save_answer(sb, "u1", aid, PLAIN["id"], None, False, 1, 3, arrangement=wrong)
+    engine.submit_attempt(sb, "u1", aid)
+    assert _row(sb, aid, ALT["id"])["selected_option_id"] == _correct_id(ALT)
+    assert _row(sb, aid, PLAIN["id"])["selected_option_id"] == _wrong_option(PLAIN)
+    by = {q["question_id"]: q for q in engine.get_review(sb, "u1", aid)["questions"]}
+    assert by[ALT["id"]]["is_correct"] is True and by[ALT["id"]]["arrangement"] == _alt_order(ALT)
+    assert by[PLAIN["id"]]["is_correct"] is False
+    assert by[PW["id"]]["is_correct"] is None  # unanswered stays skipped
+
+
+def test_auto_submit_resolves_like_submit():
+    sb, aid, _ = _launch([ALT], presentation_mode=None)
+    engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=_alt_order(ALT))
+    engine.auto_submit_attempt(sb, aid)
+    row = _row(sb, aid, ALT["id"])
+    assert row["selected_option_id"] == _correct_id(ALT) and row["is_correct"] is True
+
+
+def test_resolution_is_idempotent():
+    sb, aid, _ = _launch([ALT])
+    engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=_alt_order(ALT))
+    row = _row(sb, aid, ALT["id"])
+    engine._resolve_authored_arrangement(sb, row)
+    assert row["selected_option_id"] == _correct_id(ALT)
+    # Already resolved: nothing is re-derived, even if the stored arrangement changed.
+    row["autosave_snapshot"] = {"response_meta": {"arrangement": _unlisted_wrong(ALT)}}
+    engine._resolve_authored_arrangement(sb, row)
+    assert row["selected_option_id"] == _correct_id(ALT)
+    # A PYQ / plain row is never touched.
+    plain = {"id": "x", "selected_option_id": None, "question_snapshot": {"sequence": None},
+             "autosave_snapshot": {"response_meta": {"arrangement": ["P"]}}}
+    engine._resolve_authored_arrangement(sb, plain)
+    assert plain["selected_option_id"] is None
+
+
+@pytest.mark.parametrize("bad", [["P", "Q"], ["P", "P", "Q"], ["P", "Q", "Z"], ["P", "Q", "R", "S"]])
+def test_malformed_authored_arrangement_is_422_invalid_arrangement(bad):
+    sb, aid, _ = _launch([ALT])
+    before = copy.deepcopy(_row(sb, aid, ALT["id"]))
+    with pytest.raises(engine.InvalidArrangementError):
+        engine.save_answer(sb, "u1", aid, ALT["id"], None, False, 1, 3, arrangement=bad)
+    r = _client(sb).post(_answer_url(aid), json={"question_id": ALT["id"], "arrangement": bad, "client_seq": 2})
+    assert r.status_code == 422 and r.json()["detail"] == {"code": "invalid_arrangement"}
+    assert _row(sb, aid, ALT["id"]) == before
+
+
+def test_pyq_sequence_keeps_fix1_behaviour():
+    """A PYQ block resolves at save: exact option order -> that option (returned),
+    any other order -> 422 order_not_in_choices; nothing deferred."""
+    sb, aid, snaps = _launch([PLAIN])
+    _as_pyq(sb, aid, PLAIN["id"])
+    orders = snaps[PLAIN["id"]]["sequence"]["option_orders"]
+    wrong = _wrong_option(PLAIN)
+    res = engine.save_answer(sb, "u1", aid, PLAIN["id"], None, False, 1, 3, arrangement=orders[wrong])
+    assert res == {"ok": True, "idempotent": False, "selected_option_id": wrong}
+    assert _row(sb, aid, PLAIN["id"])["selected_option_id"] == wrong
     before = copy.deepcopy(_row(sb, aid, PLAIN["id"]))
-    with pytest.raises(engine.OrderNotInChoicesError):
-        engine.save_answer(sb, "u1", aid, PLAIN["id"], None, False, 1, 3, arrangement=unknown)
-    assert _row(sb, aid, PLAIN["id"]) == before
-    r = _client(sb).post(_answer_url(aid), json={"question_id": PLAIN["id"], "arrangement": unknown, "client_seq": 2})
+    r = _client(sb).post(_answer_url(aid), json={"question_id": PLAIN["id"], "arrangement": _unlisted_wrong(PLAIN),
+                                                 "client_seq": 2})
     assert r.status_code == 422 and r.json()["detail"] == {"code": "order_not_in_choices"}
     assert _row(sb, aid, PLAIN["id"]) == before
+    out = {q["question_id"]: q for q in engine.get_attempt(sb, "u1", aid)["questions"]}
+    assert "kind" not in out[PLAIN["id"]]["sequence"] and "arrangement" not in out[PLAIN["id"]]
 
 
-def test_route_resolves_an_alternative_and_refuses_both_fields():
+def test_route_refuses_both_fields():
     sb, aid, _ = _launch([ALT])
-    c = _client(sb)
-    r = c.post(_answer_url(aid), json={"question_id": ALT["id"], "arrangement": _alt_order(ALT), "client_seq": 1})
-    assert r.status_code == 200 and r.json()["selected_option_id"] == _correct_id(ALT)
-    both = c.post(_answer_url(aid), json={"question_id": ALT["id"], "arrangement": _alt_order(ALT),
-                                          "selected_option_id": _correct_id(ALT), "client_seq": 2})
+    both = _client(sb).post(_answer_url(aid), json={"question_id": ALT["id"], "arrangement": _alt_order(ALT),
+                                                    "selected_option_id": _correct_id(ALT), "client_seq": 2})
     assert both.status_code == 422
+
 
 
 def test_save_after_check_is_409_and_check_reveals_accepted_orders():
@@ -268,3 +361,16 @@ def test_option_saves_write_exactly_what_they_did():
     engine.save_answer(sb, "u1", aid, ALT["id"], _wrong_option(ALT), False, 1, 3)
     assert seen and all(set(p) == {"selected_option_id", "numeric_answer", "is_marked_for_review", "is_visited",
                                    "time_spent_sec", "client_seq", "updated_at"} for p in seen)
+
+
+def test_roadmap_counts_a_saved_arrangement_as_answered():
+    """P2 (EWP-SW-2-FIX2): an authored item holds only its arrangement until it
+    locks, and one resolving to no option stays option-less; both count as
+    practised on the roadmap, like any answered response."""
+    from app.study_os.roadmap import _answered
+
+    assert _answered({"selected_option_id": None, "snap_arrangement": ["Q", "P", "R"]})
+    assert _answered({"selected_option_id": None,
+                      "autosave_snapshot": {"response_meta": {"arrangement": ["Q", "P", "R"]}}})
+    assert not _answered({"selected_option_id": None, "autosave_snapshot": {}})
+    assert not _answered({"selected_option_id": None, "snap_arrangement": None})

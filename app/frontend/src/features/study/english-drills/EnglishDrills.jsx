@@ -369,9 +369,10 @@ function DrillSet({ topic, module, sound, onChecked }) {
   const [message, setMessage] = useState("");
   const [presentationMode, setPresentationMode] = useState(loadPresentationMode);
   const [checkedIds, setCheckedIds] = useState(() => new Set());
-  // EWP-SW-2-FIX1: a sequence answer is an arrangement the SERVER resolves to
-  // an option (SW2F-b). `arrangements` holds each question's last accepted
-  // arrangement; `refused` the last one the server said no choice names.
+  // EWP-SW-2-FIX1/FIX2: a sequence answer is an arrangement the SERVER
+  // resolves. `arrangements` holds each question's last saved arrangement;
+  // `refused` the last one the server said no choice names (PYQ only). An
+  // authored item saves any arrangement and learns nothing until Check.
   const [arrangements, setArrangements] = useState({});
   const [refused, setRefused] = useState({});
   const { run, busy } = useApiAction();
@@ -387,10 +388,11 @@ function DrillSet({ topic, module, sound, onChecked }) {
       const qid = payload.question_id;
       try {
         const res = await post(payload);
-        if (res?.selected_option_id) {
-          setAnswers((a) => ({ ...a, [qid]: res.selected_option_id }));
-          setArrangements((m) => ({ ...m, [qid]: payload.arrangement }));
-        }
+        if (res?.locked) return res;
+        // A PYQ save names the option its order matched; an authored save
+        // never does (SW2F2-a) and is answered by its arrangement alone.
+        if (res?.selected_option_id) setAnswers((a) => ({ ...a, [qid]: res.selected_option_id }));
+        setArrangements((m) => ({ ...m, [qid]: payload.arrangement }));
         setRefused((m) => ({ ...m, [qid]: null }));
         return res;
       } catch (e) {
@@ -654,7 +656,8 @@ function DrillSet({ topic, module, sound, onChecked }) {
   }
 
   const qs = attempt?.questions || [];
-  const isAnswered = (q) => answers[q.question_id] != null || !!(texts[q.question_id] || "").trim();
+  const isAnswered = (q) =>
+    answers[q.question_id] != null || !!(texts[q.question_id] || "").trim() || !!arrangements[q.question_id];
   const answered = qs.filter(isAnswered).length;
   const pending = sync.pendingCount;
   const checking = canCheck(attempt?.presentation_mode);
@@ -816,12 +819,16 @@ function SequenceAnswer({ q, selected, arrangement, refusedOrder, onArrange, loc
   );
   const same = (a, b) => Array.isArray(a) && Array.isArray(b) && a.join("\u0001") === b.join("\u0001");
 
+  const authored = seq.kind === "authored";
   const commit = () => onArrange(order);
-  const note = same(refusedOrder, order) ? REFUSED_ORDER_NOTE[seq.kind === "authored" ? "authored" : "pyq"] : "";
+  // SW2F2-e: an authored item is never told an arrangement is "not a
+  // choice" — the server saves it and grades it at Check. PYQ unchanged.
+  const note = !authored && same(refusedOrder, order) ? REFUSED_ORDER_NOTE.pyq : "";
   const saved = arrangement || (selected ? seq.option_orders[selected] : null);
-  const chosenIsThis = !!selected && same(saved, order);
-  // Name the option only when the arrangement is that option's own order.
-  const chosenLabel = chosenIsThis && same(seq.option_orders[selected], order) ? optionLabel(q.options, selected) : "";
+  const chosenIsThis = same(saved, order) && (authored || !!selected);
+  // A PYQ save names its option; an authored save names none before Check.
+  const chosenLabel =
+    !authored && chosenIsThis && same(seq.option_orders[selected], order) ? optionLabel(q.options, selected) : "";
 
   return (
     <div className="ed-stack" style={{ gap: 16 }}>
@@ -873,7 +880,10 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic, checkedIds })
   const played = useRef(new Set());
   const it = items[idx];
   const snap = it?.question_snapshot || {};
-  const verdict = it ? (it.selected_option_id == null ? "skipped" : it.is_correct ? "ok" : "bad") : null;
+  // EWP-SW-2-FIX2: an authored arrangement that resolved to no option was
+  // still answered — and is wrong, not skipped.
+  const answeredItem = (x) => x.selected_option_id != null || Array.isArray(x.arrangement);
+  const verdict = it ? (!answeredItem(it) ? "skipped" : it.is_correct ? "ok" : "bad") : null;
 
   const wasChecked = !!(it && checkedIds && checkedIds.has(it.question_id));
 
@@ -886,8 +896,8 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic, checkedIds })
     if (verdict === "bad") shake(cardRef.current);
   }, [it, verdict, sound, wasChecked]);
 
-  const correct = items.filter((x) => x.selected_option_id != null && x.is_correct).length;
-  const wrong = items.filter((x) => x.selected_option_id != null && !x.is_correct).length;
+  const correct = items.filter((x) => answeredItem(x) && x.is_correct).length;
+  const wrong = items.filter((x) => answeredItem(x) && !x.is_correct).length;
   const skipped = items.length - correct - wrong;
   const seq = snap.sequence;
   const textByLabel = seq ? Object.fromEntries((seq.segments || []).map((s) => [s.label, s.text])) : {};

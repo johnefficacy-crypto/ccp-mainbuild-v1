@@ -60,14 +60,12 @@ export function initialArrangement(sequence) {
 }
 
 /**
- * EWP-SW-2-FIX1 (SW2F-b, SW2F-e): an arrangement is resolved to an option by
- * the server, never here — a workshop item accepts correct orders that no
- * option names, and those map to the key. The server refuses an arrangement
- * no choice names with 422 `order_not_in_choices`; the note depends on the
- * item's source (`sequence.kind`).
+ * EWP-SW-2-FIX1/FIX2: an arrangement is resolved by the server, never here.
+ * A PYQ order no option names is refused 422 `order_not_in_choices` with this
+ * note. A workshop (authored) item is never refused for its order: the
+ * server saves any arrangement and grades it at Check (SW2F2-b/e).
  */
 export const REFUSED_ORDER_NOTE = Object.freeze({
-  authored: "That arrangement isn’t one of the listed choices. Rearrange and try again.",
   pyq: "That order isn’t one of the answer choices on the paper. Rearrange and try again.",
 });
 

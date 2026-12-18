@@ -38,6 +38,7 @@ from app.study_os.mastery_writer import (
 from app.study_os.mock_engine import (
     AnswerLockedError,
     OrderNotInChoicesError,
+    InvalidArrangementError,
     AnswerPersistenceError,
     CheckNotAllowedError,
     BoardCheckNotAllowedError,
@@ -251,6 +252,8 @@ async def answer(
         )
     except OrderNotInChoicesError:
         raise HTTPException(status_code=422, detail={"code": "order_not_in_choices"})
+    except InvalidArrangementError:
+        raise HTTPException(status_code=422, detail={"code": "invalid_arrangement"})
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
     except BlockClosedError as exc:

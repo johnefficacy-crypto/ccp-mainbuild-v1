@@ -23,6 +23,7 @@ from app.study_os.sequence_order import (
     authored_record_of,
     freeze_authored_sequence,
     freeze_sequence,
+    is_valid_arrangement,
     public_sequence,
     resolve_arrangement,
 )
@@ -1209,13 +1210,20 @@ def save_answer(
 
     ``arrangement`` (EWP-SW-2-FIX1, SW2F-b) is a learner's segment order for a
     question whose frozen snapshot carries ``sequence``; it is mutually
-    exclusive with ``selected_option_id``. The server resolves it to an option
-    (:func:`sequence_order.resolve_arrangement`) and stores that option exactly
-    as a click would, plus the arrangement in ``autosave_snapshot.response_meta``
-    for review. Grading stays on the option. A question without a frozen
-    ``sequence`` (every mock question) refuses it; an arrangement no option or
-    accepted order names raises ``OrderNotInChoicesError``. The resolution sits
-    behind the same ownership, replay and IPL-b lock checks as any save.
+    exclusive with ``selected_option_id``. A question without a frozen
+    ``sequence`` (every mock question) refuses it. It sits behind the same
+    ownership, replay and IPL-b lock checks as any save, and is kept in
+    ``autosave_snapshot.response_meta.arrangement``.
+
+    * PYQ sequence (FIX1): resolved now to the option naming that exact order
+      and stored as a click would be; an order no option names raises
+      ``OrderNotInChoicesError``.
+    * Authored sequence (EWP-SW-2-FIX2, SW2F2-a/b): NOT resolved before the
+      answer locks, so nothing signals the key early. Any permutation of the
+      segment labels saves with ``selected_option_id = None``; a malformed one
+      raises ``InvalidArrangementError``. The response never carries an
+      option id. :func:`_resolve_authored_arrangement` resolves it at Check
+      and at submit/finalise.
 
     ``text_answer`` (IPL-5) carries a typed answer for a ``text_entry`` item.
     It is written only when the request carries it (``""`` clears it), so an
@@ -1278,13 +1286,16 @@ def save_answer(
     )
     existing_rows = getattr(existing, "data", None) or []
     resolved_option_id: str | None = None
+    authored_arrangement = False
     if arrangement is not None:
         if not existing_rows:
             raise LookupError("question not found in attempt")
         frozen_sequence = (existing_rows[0].get("question_snapshot") or {}).get("sequence")
         if not isinstance(frozen_sequence, dict):
             raise ValueError("arrangement is not accepted for this question")
-        resolved_option_id = resolve_arrangement(frozen_sequence, list(arrangement))
+        authored_arrangement = frozen_sequence.get("kind") == "authored"
+        if not authored_arrangement:
+            resolved_option_id = resolve_arrangement(frozen_sequence, list(arrangement))
     if existing_rows:
         stored_seq = int(existing_rows[0].get("client_seq") or 0)
         if client_seq <= stored_seq:
@@ -1299,7 +1310,13 @@ def save_answer(
         if existing_rows[0].get("checked_at"):
             # IPL-b: a checked answer is locked.
             raise AnswerLockedError(question_id)
-    if arrangement is not None:
+    if authored_arrangement:
+        # SW2F2-b: any arrangement of the frozen labels saves, right or wrong;
+        # only a malformed one is refused. Unresolved until the answer locks.
+        if not is_valid_arrangement(frozen_sequence, list(arrangement)):
+            raise InvalidArrangementError(question_id)
+        selected_option_id = None
+    elif arrangement is not None:
         if resolved_option_id is None:
             raise OrderNotInChoicesError(question_id)
         selected_option_id = resolved_option_id
@@ -1325,8 +1342,9 @@ def save_answer(
     if text_answer is not None:
         payload["text_answer"] = text_answer.strip()[: interaction_meta.TEXT_ANSWER_MAX] or None
     if arrangement is not None:
-        # SW2F-b: the submitted order, kept for review; the option above is
-        # what grades. Written only on an arrangement save.
+        # SW2F-b / SW2F2-a: the submitted order. For a PYQ the option above
+        # grades; for an authored item it is resolved when the answer locks.
+        # Written only on an arrangement save.
         payload["autosave_snapshot"] = {"response_meta": {"arrangement": list(arrangement)}}
 
     try:
@@ -1369,7 +1387,7 @@ def save_answer(
         },
     )
 
-    if arrangement is not None:
+    if arrangement is not None and not authored_arrangement:
         return {"ok": True, "idempotent": False, "selected_option_id": selected_option_id}
     return {"ok": True, "idempotent": False}
 
@@ -1432,6 +1450,10 @@ def _grade_response(snap: dict, r: dict) -> tuple[str, bool | None]:
     if qtype == "mcq":
         selected = r.get("selected_option_id")
         if not selected:
+            # EWP-SW-2-FIX2 (SW2F2-c): an authored arrangement that resolved to
+            # no option was answered, and is wrong — never skipped.
+            if _authored_arrangement(snap, r) is not None:
+                return "wrong", False
             return "unattempted", None
         if selected == snap.get("correct_option_id"):
             return "correct", True
@@ -1477,6 +1499,12 @@ def _finalize_submission(
     total_unattempted = 0
     score_raw = 0.0
     updates = []
+
+    for r in responses:
+        # EWP-SW-2-FIX2 (SW2F2-c): submit/finalise locks every answer, so an
+        # authored arrangement still unresolved is resolved (and persisted)
+        # before it is graded. Idempotent; a no-op for every other row.
+        _resolve_authored_arrangement(supabase, r)
 
     for r in responses:
         snap = r.get("question_snapshot") or {}
@@ -2063,6 +2091,10 @@ def _review_question_block(
     block = {
         "question_snapshot": snap,
         "selected_option_id": r.get("selected_option_id"),
+        # EWP-SW-2-FIX2: the learner's own arrangement for an authored sequence
+        # item (after lock; the resolved option is selected_option_id above).
+        **({"arrangement": _authored_arrangement(snap, r)}
+           if isinstance(snap.get("sequence"), dict) and snap["sequence"].get("kind") == "authored" else {}),
         # Learner's numeric answer for integer/numerical review; the correct
         # value + tolerance are available to the UI from question_snapshot.numeric_answer.
         "numeric_answer": r.get("numeric_answer"),
@@ -2275,7 +2307,57 @@ def _has_answer(row: dict) -> bool:
         row.get("selected_option_id") is not None
         or row.get("numeric_answer") is not None
         or bool(row.get("text_answer"))
+        # EWP-SW-2-FIX2: an authored arrangement is an answer before it resolves.
+        or _authored_arrangement(row.get("question_snapshot") or {}, row) is not None
     )
+
+
+def _authored_arrangement(snap: dict, row: dict) -> list[str] | None:
+    """The learner's saved arrangement for an AUTHORED sequence item, or None
+    (PYQ sequences, plain questions, rows without one)."""
+    seq = snap.get("sequence") if isinstance(snap, dict) else None
+    if not isinstance(seq, dict) or seq.get("kind") != "authored":
+        return None
+    meta = (row.get("autosave_snapshot") or {}).get("response_meta") or {}
+    saved = meta.get("arrangement")
+    return list(saved) if isinstance(saved, list) else None
+
+
+def _resolve_authored_arrangement(supabase: Any, row: dict) -> None:
+    """EWP-SW-2-FIX2 (SW2F2-c): resolve a locked authored arrangement.
+
+    Called at every lock/grade point (IPL-2 Check after ``checked_at`` is set;
+    ``_finalize_submission`` for submit, sweeper auto-submit and timed-block
+    expiry) before grading. Maps the stored arrangement with
+    :func:`sequence_order.resolve_arrangement` — the option naming it, the key
+    for an accepted alternative, or None (graded wrong by
+    :func:`_grade_response`) — and persists it as ``selected_option_id`` so
+    every later reader sees an option-shaped response. Idempotent: a row that
+    already holds an option, or holds no authored arrangement, is left as is;
+    the write is conditional on ``selected_option_id IS NULL``. Updates
+    ``row`` in place."""
+    if row.get("selected_option_id") is not None:
+        return
+    snap = row.get("question_snapshot") or {}
+    arrangement = _authored_arrangement(snap, row)
+    if arrangement is None:
+        return
+    option_id = resolve_arrangement(snap.get("sequence"), arrangement)
+    if option_id is None:
+        return
+    try:
+        (
+            supabase.table("mock_attempt_responses")
+            .update({"selected_option_id": option_id})
+            .eq("id", row["id"])
+            .is_("selected_option_id", None)
+            .execute()
+        )
+    except Exception as exc:
+        raise AnswerPersistenceError(
+            f"arrangement resolution not recorded: response={row.get('id')}: {exc}"
+        ) from exc
+    row["selected_option_id"] = option_id
 
 
 def _record_trap_drill_check(
@@ -2347,6 +2429,9 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
                 f"(updated={len(getattr(res, 'data', None) or [])})"
             )
 
+    # EWP-SW-2-FIX2 (SW2F2-c): the answer is locked now; resolve an authored
+    # arrangement before it is graded or revealed.
+    _resolve_authored_arrangement(supabase, row)
     snap = row.get("question_snapshot") or {}
     _bucket, is_correct = _grade_response(snap, row)
     block = _review_question_block(
@@ -2768,6 +2853,17 @@ class CheckNotAllowedError(Exception):
         super().__init__(code)
         self.code = code
         self.status = status
+
+
+class InvalidArrangementError(ValueError):
+    """EWP-SW-2-FIX2 (SW2F2-b): an authored arrangement that is not a
+    permutation of the frozen segment labels (wrong labels, duplicates or
+    length). Mapped to 422 ``{"code": "invalid_arrangement"}``; nothing is
+    written."""
+
+    def __init__(self, question_id: str):
+        super().__init__(f"arrangement is malformed: question={question_id}")
+        self.question_id = question_id
 
 
 class OrderNotInChoicesError(ValueError):

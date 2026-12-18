@@ -348,6 +348,18 @@ def freeze_authored_sequence(
     }
 
 
+def is_valid_arrangement(frozen: Any, arrangement: Any) -> bool:
+    """True when ``arrangement`` is a permutation of the frozen segment labels
+    (each label once, nothing else). EWP-SW-2-FIX2 (SW2F2-b): an authored
+    item saves any such arrangement, right or wrong, without resolving it."""
+    if not isinstance(frozen, dict) or not isinstance(arrangement, list):
+        return False
+    if not all(isinstance(x, str) for x in arrangement):
+        return False
+    labels = [s.get("label") for s in frozen.get("segments") or [] if isinstance(s, dict)]
+    return bool(labels) and _is_permutation(arrangement, labels) and len(set(arrangement)) == len(labels)
+
+
 def resolve_arrangement(frozen: Any, arrangement: Any) -> str | None:
     """The bank option id a submitted arrangement answers, or None.
 
