@@ -1,0 +1,5148 @@
+{
+  "batch": "QRE-ENG-REF-IDM",
+  "subject": "english-language",
+  "count": 80,
+  "levels": {
+    "L1": 16,
+    "L2": 32,
+    "L3": 32
+  },
+  "questions": [
+    {
+      "id": "ENRIDM-001",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nRavi was **over the moon** when he got his first salary.",
+      "explanation": {
+        "steps": [
+          "over the moon = delighted.",
+          "Not “very tired”: the salary is good news.",
+          "Not “slightly confused”: the idiom shows great joy.",
+          "Not “deeply worried”: the idiom shows great joy."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-over-the-moon"
+      },
+      "options": [
+        {
+          "text": "deeply worried",
+          "is_correct": false,
+          "error": "the idiom shows great joy",
+          "label": "A"
+        },
+        {
+          "text": "extremely happy",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "very tired",
+          "is_correct": false,
+          "error": "the salary is good news",
+          "label": "C"
+        },
+        {
+          "text": "slightly confused",
+          "is_correct": false,
+          "error": "the idiom shows great joy",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-002",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nStop **crying over spilt milk**; the result cannot change now.",
+      "explanation": {
+        "steps": [
+          "Clue: 'the result cannot change now'.",
+          "Not “cleaning up after a careless meal”: literal reading.",
+          "Not “worrying about the cost of food”: literal reading.",
+          "Not “blaming others for one's mistakes”: the idiom is about useless regret."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-crying-over-spilt-milk"
+      },
+      "options": [
+        {
+          "text": "cleaning up after a careless meal",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "worrying about the cost of food",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "regretting what cannot be undone",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "blaming others for one's mistakes",
+          "is_correct": false,
+          "error": "the idiom is about useless regret",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-003",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nMy grandmother is **as fit as a fiddle** at eighty.",
+      "explanation": {
+        "steps": [
+          "as fit as a fiddle = in excellent health.",
+          "Not “very thin”: the idiom is about health.",
+          "Not “fond of music”: literal reading of 'fiddle'.",
+          "Not “forgetful”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-as-fit-as-a-fiddle"
+      },
+      "options": [
+        {
+          "text": "very thin",
+          "is_correct": false,
+          "error": "the idiom is about health",
+          "label": "A"
+        },
+        {
+          "text": "fond of music",
+          "is_correct": false,
+          "error": "literal reading of 'fiddle'",
+          "label": "B"
+        },
+        {
+          "text": "very healthy",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "forgetful",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-004",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe two friends **see eye to eye** on most matters.",
+      "explanation": {
+        "steps": [
+          "see eye to eye = agree.",
+          "Not “look at each other”: literal reading.",
+          "Not “argue constantly”: the opposite.",
+          "Not “meet every day”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-see-eye-to-eye"
+      },
+      "options": [
+        {
+          "text": "argue constantly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "look at each other",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "agree with each other",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "meet every day",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-005",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nDon't **let the cat out of the bag** about the surprise party.",
+      "explanation": {
+        "steps": [
+          "Clue: 'surprise party'.",
+          "Not “free the pet”: literal reading.",
+          "Not “buy a gift”: unrelated.",
+          "Not “cancel the plan”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-let-the-cat-out-of-the-bag"
+      },
+      "options": [
+        {
+          "text": "free the pet",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "buy a gift",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "cancel the plan",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "reveal the secret",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-006",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nIt's **raining cats and dogs**; take an umbrella.",
+      "explanation": {
+        "steps": [
+          "raining cats and dogs = heavy rain.",
+          "Not “raining lightly”: the opposite.",
+          "Not “animals are fighting”: literal reading.",
+          "Not “the weather is clearing”: contradicts taking an umbrella."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-raining-cats-and-dogs"
+      },
+      "options": [
+        {
+          "text": "animals are fighting",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "the weather is clearing",
+          "is_correct": false,
+          "error": "contradicts taking an umbrella",
+          "label": "B"
+        },
+        {
+          "text": "raining very heavily",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "raining lightly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-007",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe new shopkeeper charged us **an arm and a leg** for a simple lamp.",
+      "explanation": {
+        "steps": [
+          "Clue: 'for a simple lamp'.",
+          "Not “a fair price”: the idiom signals excess.",
+          "Not “a small discount”: the opposite.",
+          "Not “nothing at all”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-an-arm-and-a-leg"
+      },
+      "options": [
+        {
+          "text": "a very high price",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "a fair price",
+          "is_correct": false,
+          "error": "the idiom signals excess",
+          "label": "B"
+        },
+        {
+          "text": "nothing at all",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "a small discount",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-008",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nShe is **all ears**; tell her your story.",
+      "explanation": {
+        "steps": [
+          "all ears = fully attentive.",
+          "Not “hard of hearing”: the opposite.",
+          "Not “very talkative”: unrelated.",
+          "Not “not interested”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-all-ears"
+      },
+      "options": [
+        {
+          "text": "listening eagerly",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "hard of hearing",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "very talkative",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "not interested",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-009",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nHe **kept his fingers crossed** before the results were announced.",
+      "explanation": {
+        "steps": [
+          "Crossing fingers = hoping for luck.",
+          "Not “hid his hands”: literal reading.",
+          "Not “felt angry”: unrelated.",
+          "Not “gave up hope”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-keep-one-s-fingers-crossed"
+      },
+      "options": [
+        {
+          "text": "gave up hope",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "felt angry",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "hoped for good luck",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "hid his hands",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-010",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe thief was **caught red-handed** stealing a bicycle.",
+      "explanation": {
+        "steps": [
+          "red-handed = in the act.",
+          "Not “caught with paint”: literal reading.",
+          "Not “injured while running”: unrelated.",
+          "Not “caught after weeks”: the idiom means at the moment of the crime."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-caught-red-handed"
+      },
+      "options": [
+        {
+          "text": "injured while running",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "caught after weeks",
+          "is_correct": false,
+          "error": "the idiom means at the moment of the crime",
+          "label": "B"
+        },
+        {
+          "text": "caught in the act",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "caught with paint",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-011",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nLearning to drive was **a hard nut to crack** for him.",
+      "explanation": {
+        "steps": [
+          "a hard nut to crack = a difficult problem.",
+          "Not “a tasty snack”: literal reading.",
+          "Not “an easy job”: the opposite.",
+          "Not “a broken promise”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-a-hard-nut-to-crack"
+      },
+      "options": [
+        {
+          "text": "an easy job",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "a broken promise",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "a difficult task",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "a tasty snack",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-012",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe boss **gave him the cold shoulder** after the argument.",
+      "explanation": {
+        "steps": [
+          "cold shoulder = deliberate coldness.",
+          "Not “gave him a cold drink”: literal reading.",
+          "Not “hurt his shoulder”: literal reading.",
+          "Not “praised him openly”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-give-someone-the-cold-shoulder"
+      },
+      "options": [
+        {
+          "text": "hurt his shoulder",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "praised him openly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "gave him a cold drink",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "ignored him deliberately",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-013",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nWe should **call it a day**; it is already nine o'clock.",
+      "explanation": {
+        "steps": [
+          "Clue: 'already nine o'clock'.",
+          "Not “start a new day”: the opposite.",
+          "Not “name the day”: literal reading.",
+          "Not “work all night”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-call-it-a-day"
+      },
+      "options": [
+        {
+          "text": "start a new day",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "work all night",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "name the day",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "stop working for now",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-014",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe old car is **on its last legs**.",
+      "explanation": {
+        "steps": [
+          "on its last legs = near the end.",
+          "Not “newly repaired”: the opposite.",
+          "Not “very fast”: unrelated.",
+          "Not “for sale cheaply”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-on-its-last-legs"
+      },
+      "options": [
+        {
+          "text": "newly repaired",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "for sale cheaply",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "very fast",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "about to stop working",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-015",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nShe **turned a deaf ear** to their complaints.",
+      "explanation": {
+        "steps": [
+          "turn a deaf ear = refuse to listen.",
+          "Not “listened carefully”: the opposite.",
+          "Not “became deaf”: literal reading.",
+          "Not “answered politely”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-turn-a-deaf-ear"
+      },
+      "options": [
+        {
+          "text": "became deaf",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "paid no attention",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "answered politely",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "listened carefully",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-016",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nAfter failing twice, he decided to **throw in the towel**.",
+      "explanation": {
+        "steps": [
+          "From boxing: concede defeat.",
+          "Not “try again”: the opposite.",
+          "Not “take a bath”: literal reading.",
+          "Not “start a fight”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-throw-in-the-towel"
+      },
+      "options": [
+        {
+          "text": "take a bath",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "try again",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "start a fight",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "give up",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-017",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe minister's promise was just **a drop in the ocean** compared with what the flood victims needed.",
+      "explanation": {
+        "steps": [
+          "Clue: 'compared with what … needed'.",
+          "Not “a generous gift”: the opposite.",
+          "Not “a wasted effort”: the idiom is about size, not waste.",
+          "Not “a clever trick”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-a-drop-in-the-ocean"
+      },
+      "options": [
+        {
+          "text": "a clever trick",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "far too small to matter",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "a generous gift",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "a wasted effort",
+          "is_correct": false,
+          "error": "the idiom is about size, not waste",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-018",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe new manager **ruffled a few feathers** with his blunt comments.",
+      "explanation": {
+        "steps": [
+          "Clue: 'blunt comments'.",
+          "Not “pleased everyone”: the opposite.",
+          "Not “cleaned the office”: literal reading.",
+          "Not “won an award”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-ruffle-a-few-feathers"
+      },
+      "options": [
+        {
+          "text": "annoyed some people",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "cleaned the office",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "pleased everyone",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "won an award",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-019",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nWith the deadline tomorrow, we are **burning the midnight oil**.",
+      "explanation": {
+        "steps": [
+          "Clue: 'deadline tomorrow'.",
+          "Not “wasting electricity”: literal reading.",
+          "Not “cooking dinner late”: literal reading.",
+          "Not “sitting idle at night”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-burn-the-midnight-oil"
+      },
+      "options": [
+        {
+          "text": "cooking dinner late",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "working late at night",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "sitting idle at night",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "wasting electricity",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-020",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nStop **sitting on the fence** and tell us which plan you support.",
+      "explanation": {
+        "steps": [
+          "Clue: 'tell us which plan you support'.",
+          "Not “resting outdoors”: literal reading.",
+          "Not “guarding the boundary”: literal reading.",
+          "Not “making a firm choice”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-sit-on-the-fence"
+      },
+      "options": [
+        {
+          "text": "making a firm choice",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "avoiding taking a side",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "resting outdoors",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "guarding the boundary",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-021",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe deal **went down the drain** when the investor pulled out.",
+      "explanation": {
+        "steps": [
+          "Clue: 'the investor pulled out'.",
+          "Not “was signed quickly”: the opposite.",
+          "Not “went to court”: unrelated.",
+          "Not “improved greatly”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-go-down-the-drain"
+      },
+      "options": [
+        {
+          "text": "went to court",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "was signed quickly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "was wasted completely",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "improved greatly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-022",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe officer **turned a blind eye** to the minor offences.",
+      "explanation": {
+        "steps": [
+          "turn a blind eye = pretend not to see.",
+          "Not “investigated them closely”: the opposite.",
+          "Not “lost his sight”: literal reading.",
+          "Not “reported them at once”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-turn-a-blind-eye"
+      },
+      "options": [
+        {
+          "text": "deliberately ignored them",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "investigated them closely",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "lost his sight",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "reported them at once",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-023",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe scheme is still **in the pipeline**.",
+      "explanation": {
+        "steps": [
+          "in the pipeline = in preparation.",
+          "Not “already finished”: 'still' shows it is not finished.",
+          "Not “completely abandoned”: the opposite.",
+          "Not “under water”: literal reading."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-in-the-pipeline"
+      },
+      "options": [
+        {
+          "text": "under water",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "completely abandoned",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "already finished",
+          "is_correct": false,
+          "error": "'still' shows it is not finished",
+          "label": "C"
+        },
+        {
+          "text": "being prepared",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-024",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nHer speech **stole the show** at the conference.",
+      "explanation": {
+        "steps": [
+          "steal the show = outshine everyone.",
+          "Not “was cut short”: the opposite.",
+          "Not “was copied from others”: literal reading of 'stole'.",
+          "Not “caused a theft”: literal reading."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-steal-the-show"
+      },
+      "options": [
+        {
+          "text": "was cut short",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "caused a theft",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "was copied from others",
+          "is_correct": false,
+          "error": "literal reading of 'stole'",
+          "label": "C"
+        },
+        {
+          "text": "attracted the most praise",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-025",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe audit **brought to light** several irregularities.",
+      "explanation": {
+        "steps": [
+          "bring to light = reveal.",
+          "Not “hid”: the opposite.",
+          "Not “corrected”: the audit found them, not fixed them.",
+          "Not “ignored”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-bring-to-light"
+      },
+      "options": [
+        {
+          "text": "corrected",
+          "is_correct": false,
+          "error": "the audit found them, not fixed them",
+          "label": "A"
+        },
+        {
+          "text": "revealed",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "hid",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "ignored",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-026",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe opposition is **up in arms** over the new tax.",
+      "explanation": {
+        "steps": [
+          "up in arms = angrily protesting.",
+          "Not “preparing for war”: literal reading.",
+          "Not “quietly accepting”: the opposite.",
+          "Not “celebrating loudly”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-up-in-arms"
+      },
+      "options": [
+        {
+          "text": "quietly accepting",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "strongly protesting",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "preparing for war",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "celebrating loudly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-027",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe project has been **hanging fire** for months.",
+      "explanation": {
+        "steps": [
+          "Clue: 'for months'.",
+          "Not “burning slowly”: literal reading.",
+          "Not “moving fast”: the opposite.",
+          "Not “finished early”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-hang-fire"
+      },
+      "options": [
+        {
+          "text": "burning slowly",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "finished early",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "delayed and undecided",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "moving fast",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-028",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nHe **took the bull by the horns** and confronted the problem.",
+      "explanation": {
+        "steps": [
+          "Clue: 'confronted the problem'.",
+          "Not “avoided the issue”: the opposite.",
+          "Not “fought an animal”: literal reading.",
+          "Not “asked for help”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-take-the-bull-by-the-horns"
+      },
+      "options": [
+        {
+          "text": "fought an animal",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "asked for help",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "avoided the issue",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "faced it boldly",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-029",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe two parties are **poles apart** on this issue.",
+      "explanation": {
+        "steps": [
+          "poles apart = totally opposed.",
+          "Not “in full agreement”: the opposite.",
+          "Not “living far away”: literal reading.",
+          "Not “slightly different”: the idiom means completely."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-poles-apart"
+      },
+      "options": [
+        {
+          "text": "in full agreement",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "slightly different",
+          "is_correct": false,
+          "error": "the idiom means completely",
+          "label": "B"
+        },
+        {
+          "text": "living far away",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "totally opposed",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-030",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nMany promises made at the rally were **mere lip service**.",
+      "explanation": {
+        "steps": [
+          "lip service = empty words.",
+          "Not “sincere commitments”: the opposite.",
+          "Not “speeches about health”: literal reading.",
+          "Not “secret deals”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-lip-service"
+      },
+      "options": [
+        {
+          "text": "sincere commitments",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "secret deals",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "support only in words",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "speeches about health",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-031",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe new law **opened the floodgates** to a wave of petitions.",
+      "explanation": {
+        "steps": [
+          "Clue: 'a wave of petitions'.",
+          "Not “stopped all petitions”: the opposite.",
+          "Not “caused a flood”: literal reading.",
+          "Not “closed the courts”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-open-the-floodgates"
+      },
+      "options": [
+        {
+          "text": "closed the courts",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "let in a sudden rush",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "caused a flood",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "stopped all petitions",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-032",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nHis remarks **added fuel to the fire**.",
+      "explanation": {
+        "steps": [
+          "add fuel to the fire = worsen a conflict.",
+          "Not “calmed everyone down”: the opposite.",
+          "Not “started a real fire”: literal reading.",
+          "Not “ended the debate”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-add-fuel-to-the-fire"
+      },
+      "options": [
+        {
+          "text": "calmed everyone down",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "ended the debate",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "started a real fire",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "made the situation worse",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-033",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe witness **blew hot and cold** about what he had seen.",
+      "explanation": {
+        "steps": [
+          "blow hot and cold = vacillate.",
+          "Not “was feverish”: literal reading.",
+          "Not “was very angry”: unrelated.",
+          "Not “stayed consistent”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-blow-hot-and-cold"
+      },
+      "options": [
+        {
+          "text": "kept changing his story",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "was feverish",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "stayed consistent",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "was very angry",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-034",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe company has been **skating on thin ice** with its lenders.",
+      "explanation": {
+        "steps": [
+          "skate on thin ice = take risks.",
+          "Not “having fun”: literal reading.",
+          "Not “winning contracts”: unrelated.",
+          "Not “behaving cautiously”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-skate-on-thin-ice"
+      },
+      "options": [
+        {
+          "text": "having fun",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "winning contracts",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "taking a risky course",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "behaving cautiously",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-035",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe minister's resignation was **the writing on the wall** for the government.",
+      "explanation": {
+        "steps": [
+          "the writing on the wall = an omen of doom.",
+          "Not “a formal notice”: literal reading.",
+          "Not “a painted slogan”: literal reading.",
+          "Not “a sign of success”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-the-writing-on-the-wall"
+      },
+      "options": [
+        {
+          "text": "a painted slogan",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "a sign of coming trouble",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "a sign of success",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "a formal notice",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-036",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe firm's rivals were **waiting in the wings**.",
+      "explanation": {
+        "steps": [
+          "From the theatre: ready to come on stage.",
+          "Not “hiding from view”: too literal.",
+          "Not “flying away”: literal reading.",
+          "Not “already defeated”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-waiting-in-the-wings"
+      },
+      "options": [
+        {
+          "text": "already defeated",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "hiding from view",
+          "is_correct": false,
+          "error": "too literal",
+          "label": "B"
+        },
+        {
+          "text": "flying away",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "ready to step in",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-037",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe critic **damned the film with faint praise**.",
+      "explanation": {
+        "steps": [
+          "Weak praise that implies criticism.",
+          "Not “praised it warmly and generously”: the opposite.",
+          "Not “condemned it in very harsh words”: the criticism is indirect.",
+          "Not “ignored it completely”: the critic did comment."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-damn-with-faint-praise"
+      },
+      "options": [
+        {
+          "text": "ignored it completely",
+          "is_correct": false,
+          "error": "the critic did comment",
+          "label": "A"
+        },
+        {
+          "text": "criticised it through weak praise",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "praised it warmly and generously",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "condemned it in very harsh words",
+          "is_correct": false,
+          "error": "the criticism is indirect",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-038",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe scheme turned out to be **a white elephant**.",
+      "explanation": {
+        "steps": [
+          "white elephant = expensive and useless.",
+          "Not “a rare gift”: literal reading.",
+          "Not “a great success”: the opposite.",
+          "Not “a wildlife project”: literal reading."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-a-white-elephant"
+      },
+      "options": [
+        {
+          "text": "costly but useless",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "a great success",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "a wildlife project",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "a rare gift",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-039",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe government's sudden policy shift **took the wind out of the opposition's sails**.",
+      "explanation": {
+        "steps": [
+          "Removes the force behind their argument.",
+          "Not “helped their campaign”: the opposite.",
+          "Not “stopped a boat”: literal reading.",
+          "Not “encouraged them”: the opposite."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-take-the-wind-out-of-someone-s-sails"
+      },
+      "options": [
+        {
+          "text": "stopped a boat",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "helped their campaign",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "encouraged them",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "took away their edge",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-040",
+      "subject": "english-language",
+      "microtopic_slug": "eng-meaning-of-an-idiom-in-context-afcdf0c3",
+      "microtopic_name": "Meaning of an idiom in context",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the idiom in bold as used in the sentence:\n\nThe inquiry was **a red herring**, drawing attention away from the real fraud.",
+      "explanation": {
+        "steps": [
+          "Clue: 'drawing attention away'.",
+          "Not “a key clue”: the opposite.",
+          "Not “a costly dish”: literal reading.",
+          "Not “an official warning”: unrelated."
+        ],
+        "formula_used": "Read the idiom as a whole in its sentence; the literal meaning of its words is a trap",
+        "trap": "Taking the idiom's words literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-meaning-of-an-idiom-in-context-a-red-herring"
+      },
+      "options": [
+        {
+          "text": "a costly dish",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "a misleading distraction",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "an official warning",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "a key clue",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-041",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Please **turn down** the volume of the radio.'",
+      "explanation": {
+        "steps": [
+          "turn down = reduce.",
+          "Not “raise”: the opposite.",
+          "Not “switch off”: turning down only reduces it.",
+          "Not “repair”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-turn-down"
+      },
+      "options": [
+        {
+          "text": "raise",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "lower",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "switch off",
+          "is_correct": false,
+          "error": "turning down only reduces it",
+          "label": "C"
+        },
+        {
+          "text": "repair",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-042",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'We **set off** for the village at dawn.'",
+      "explanation": {
+        "steps": [
+          "set off = begin a journey.",
+          "Not “returned home”: the opposite.",
+          "Not “slept late”: unrelated.",
+          "Not “cancelled the trip”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-set-off"
+      },
+      "options": [
+        {
+          "text": "returned home",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "cancelled the trip",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "slept late",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "started a journey",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-043",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'She **grew up** in a small town near Pune.'",
+      "explanation": {
+        "steps": [
+          "grow up = develop from child to adult.",
+          "Not “was born”: birth is not growing up.",
+          "Not “became tall”: literal reading.",
+          "Not “built a house”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-grow-up"
+      },
+      "options": [
+        {
+          "text": "built a house",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "became tall",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "B"
+        },
+        {
+          "text": "spent her childhood",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "was born",
+          "is_correct": false,
+          "error": "birth is not growing up",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-044",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Can you **pick me up** from the station at six?'",
+      "explanation": {
+        "steps": [
+          "pick up = collect in a vehicle.",
+          "Not “drop me”: the opposite.",
+          "Not “call me”: unrelated.",
+          "Not “meet me by chance”: the meeting is arranged."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-pick-up"
+      },
+      "options": [
+        {
+          "text": "call me",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "drop me",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "meet me by chance",
+          "is_correct": false,
+          "error": "the meeting is arranged",
+          "label": "C"
+        },
+        {
+          "text": "collect me",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-045",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The children **get along** well with their new neighbours.'",
+      "explanation": {
+        "steps": [
+          "get along = be friendly.",
+          "Not “move away”: unrelated.",
+          "Not “argue often”: the opposite.",
+          "Not “walk together”: literal reading."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-get-along"
+      },
+      "options": [
+        {
+          "text": "are on friendly terms",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "move away",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "argue often",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "walk together",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-046",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Please **hold on** a minute; I will check.'",
+      "explanation": {
+        "steps": [
+          "hold on = wait.",
+          "Not “hang up”: the opposite.",
+          "Not “hurry”: the opposite.",
+          "Not “leave”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-hold-on"
+      },
+      "options": [
+        {
+          "text": "wait",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "leave",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "hang up",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "hurry",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-047",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'He **looked up** the word in a dictionary.'",
+      "explanation": {
+        "steps": [
+          "look up = search in a reference.",
+          "Not “admired”: 'look up to' means admire.",
+          "Not “ignored”: the opposite.",
+          "Not “copied”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-look-up"
+      },
+      "options": [
+        {
+          "text": "admired",
+          "is_correct": false,
+          "error": "'look up to' means admire",
+          "label": "A"
+        },
+        {
+          "text": "copied",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "searched for",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "ignored",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-048",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The milk has **gone off**.'",
+      "explanation": {
+        "steps": [
+          "go off (food) = spoil.",
+          "Not “boiled over”: unrelated.",
+          "Not “been delivered”: unrelated.",
+          "Not “been finished”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-go-off"
+      },
+      "options": [
+        {
+          "text": "boiled over",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "been delivered",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "turned sour",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "been finished",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-049",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The teacher asked us to **hand out** the books.'",
+      "explanation": {
+        "steps": [
+          "hand out = distribute.",
+          "Not “collect”: the opposite.",
+          "Not “return”: unrelated.",
+          "Not “hide”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-hand-out"
+      },
+      "options": [
+        {
+          "text": "distribute",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "return",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "collect",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "hide",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-050",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Sales **picked up** after the festival.'",
+      "explanation": {
+        "steps": [
+          "pick up (trend) = improve.",
+          "Not “fell”: the opposite.",
+          "Not “stopped”: the opposite.",
+          "Not “were counted”: literal reading."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-pick-up"
+      },
+      "options": [
+        {
+          "text": "stopped",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "fell",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "were counted",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "improved",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-051",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'She **takes after** her mother.'",
+      "explanation": {
+        "steps": [
+          "take after = resemble a parent.",
+          "Not “follows”: literal reading.",
+          "Not “looks after”: means takes care of.",
+          "Not “dislikes”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-take-after"
+      },
+      "options": [
+        {
+          "text": "resembles",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "looks after",
+          "is_correct": false,
+          "error": "means takes care of",
+          "label": "B"
+        },
+        {
+          "text": "dislikes",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "follows",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-052",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The meeting **dragged on** for four hours.'",
+      "explanation": {
+        "steps": [
+          "drag on = go on too long.",
+          "Not “ended early”: the opposite.",
+          "Not “was cancelled”: the opposite.",
+          "Not “moved fast”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-drag-on"
+      },
+      "options": [
+        {
+          "text": "continued tediously",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "ended early",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "moved fast",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "was cancelled",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-053",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'He **made up** a story to explain his absence.'",
+      "explanation": {
+        "steps": [
+          "make up = invent.",
+          "Not “told truthfully”: the opposite.",
+          "Not “forgot”: unrelated.",
+          "Not “wrote down”: literal reading."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-make-up"
+      },
+      "options": [
+        {
+          "text": "told truthfully",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "invented",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "forgot",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "wrote down",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-054",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The prices of vegetables have **gone up**.'",
+      "explanation": {
+        "steps": [
+          "go up = increase.",
+          "Not “fallen”: the opposite.",
+          "Not “stayed the same”: the opposite.",
+          "Not “been fixed”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-go-up"
+      },
+      "options": [
+        {
+          "text": "been fixed",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "increased",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "stayed the same",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "fallen",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-055",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'I'll **drop in** on you this evening.'",
+      "explanation": {
+        "steps": [
+          "drop in = pay a short visit.",
+          "Not “fall down”: literal reading.",
+          "Not “phone”: a visit, not a call.",
+          "Not “ignore”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-drop-in"
+      },
+      "options": [
+        {
+          "text": "phone",
+          "is_correct": false,
+          "error": "a visit, not a call",
+          "label": "A"
+        },
+        {
+          "text": "visit briefly",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "fall down",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "ignore",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-056",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The scheme was **set up** to help small traders.'",
+      "explanation": {
+        "steps": [
+          "set up = establish.",
+          "Not “closed”: the opposite.",
+          "Not “sold”: unrelated.",
+          "Not “delayed”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "IDM-phrasal-verbs-set-up"
+      },
+      "options": [
+        {
+          "text": "closed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "sold",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "established",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "delayed",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-057",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The minister **backed out** of the deal at the last minute.'",
+      "explanation": {
+        "steps": [
+          "back out = withdraw from a commitment.",
+          "Not “agreed”: the opposite.",
+          "Not “signed”: the opposite.",
+          "Not “reversed a vehicle”: literal reading."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-back-out"
+      },
+      "options": [
+        {
+          "text": "withdrew",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "agreed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "signed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "reversed a vehicle",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-058",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The new manager quickly **took over** the department.'",
+      "explanation": {
+        "steps": [
+          "take over = assume control.",
+          "Not “left”: the opposite.",
+          "Not “ignored”: unrelated.",
+          "Not “inspected”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-take-over"
+      },
+      "options": [
+        {
+          "text": "left",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "inspected",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "ignored",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "assumed control of",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-059",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The rumours **died down** after a week.'",
+      "explanation": {
+        "steps": [
+          "die down = subside.",
+          "Not “grew louder”: the opposite.",
+          "Not “spread”: the opposite.",
+          "Not “were confirmed”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-die-down"
+      },
+      "options": [
+        {
+          "text": "spread",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "were confirmed",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "grew louder",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "became less",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-060",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The strike **brought about** major changes in working hours.'",
+      "explanation": {
+        "steps": [
+          "bring about = cause.",
+          "Not “prevented”: the opposite.",
+          "Not “reported”: unrelated.",
+          "Not “delayed”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-bring-about"
+      },
+      "options": [
+        {
+          "text": "prevented",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "delayed",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "reported",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "caused",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-061",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'She **came up with** a clever solution.'",
+      "explanation": {
+        "steps": [
+          "come up with = produce an idea.",
+          "Not “rejected”: the opposite.",
+          "Not “copied”: unrelated.",
+          "Not “forgot”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-come-up-with"
+      },
+      "options": [
+        {
+          "text": "forgot",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "thought of",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "rejected",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "copied",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-062",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The accountant **went through** the bills carefully.'",
+      "explanation": {
+        "steps": [
+          "go through = examine.",
+          "Not “lost”: unrelated.",
+          "Not “signed”: unrelated.",
+          "Not “threw away”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-go-through"
+      },
+      "options": [
+        {
+          "text": "examined",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "lost",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "threw away",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "signed",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-063",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Only ten members **turned up** for the meeting.'",
+      "explanation": {
+        "steps": [
+          "turn up = arrive, appear.",
+          "Not “left early”: the opposite.",
+          "Not “complained”: unrelated.",
+          "Not “voted”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-turn-up"
+      },
+      "options": [
+        {
+          "text": "complained",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "voted",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "attended",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "left early",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-064",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The two partners **fell out** over money.'",
+      "explanation": {
+        "steps": [
+          "fall out = quarrel.",
+          "Not “agreed”: the opposite.",
+          "Not “fell down”: literal reading.",
+          "Not “saved”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-fall-out"
+      },
+      "options": [
+        {
+          "text": "saved",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "quarrelled",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "fell down",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "C"
+        },
+        {
+          "text": "agreed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-065",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The government **cracked down on** tax evaders.'",
+      "explanation": {
+        "steps": [
+          "crack down on = act severely against.",
+          "Not “ignored”: the opposite.",
+          "Not “helped”: the opposite.",
+          "Not “praised”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-crack-down-on"
+      },
+      "options": [
+        {
+          "text": "helped",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "praised",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "ignored",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "acted firmly against",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-066",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The High Court **set aside** the lower court's order.'",
+      "explanation": {
+        "steps": [
+          "set aside (legal) = annul.",
+          "Not “confirmed”: the opposite.",
+          "Not “copied”: unrelated.",
+          "Not “enforced”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-set-aside"
+      },
+      "options": [
+        {
+          "text": "annulled",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "confirmed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "enforced",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "copied",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-067",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The bank **called in** the loan.'",
+      "explanation": {
+        "steps": [
+          "call in a loan = demand repayment.",
+          "Not “granted”: the opposite.",
+          "Not “waived”: the opposite.",
+          "Not “extended”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-call-in"
+      },
+      "options": [
+        {
+          "text": "demanded repayment of",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "waived",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "granted",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "extended",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-068",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The new tax will **eat into** our savings.'",
+      "explanation": {
+        "steps": [
+          "eat into = use up gradually.",
+          "Not “increase”: the opposite.",
+          "Not “protect”: the opposite.",
+          "Not “double”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-eat-into"
+      },
+      "options": [
+        {
+          "text": "protect",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "reduce gradually",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "double",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "increase",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-069",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The minister **played down** the seriousness of the crisis.'",
+      "explanation": {
+        "steps": [
+          "play down = minimise.",
+          "Not “exaggerated it”: the opposite.",
+          "Not “explained it”: unrelated.",
+          "Not “solved it”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-play-down"
+      },
+      "options": [
+        {
+          "text": "minimised it",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "solved it",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "explained it",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "exaggerated it",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-070",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The firm **wound up** its operations in India.'",
+      "explanation": {
+        "steps": [
+          "wind up = bring to an end.",
+          "Not “expanded”: the opposite.",
+          "Not “began”: the opposite.",
+          "Not “restarted”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-wind-up"
+      },
+      "options": [
+        {
+          "text": "expanded",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "began",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "closed down",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "restarted",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-071",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'Investigators are trying to **piece together** what happened.'",
+      "explanation": {
+        "steps": [
+          "piece together = reconstruct from parts.",
+          "Not “hide”: unrelated.",
+          "Not “forget”: unrelated.",
+          "Not “break up”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-piece-together"
+      },
+      "options": [
+        {
+          "text": "break up",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "forget",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "hide",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "reconstruct",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRIDM-072",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The rebels **held out** for three weeks.'",
+      "explanation": {
+        "steps": [
+          "hold out = keep resisting.",
+          "Not “surrendered”: the opposite.",
+          "Not “fled”: unrelated.",
+          "Not “celebrated”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "IDM-phrasal-verbs-hold-out"
+      },
+      "options": [
+        {
+          "text": "celebrated",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "resisted",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "fled",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "surrendered",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-073",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The defence lawyer tried to **pick holes in** the witness's story.'",
+      "explanation": {
+        "steps": [
+          "pick holes in = find flaws.",
+          "Not “support”: the opposite.",
+          "Not “repeat”: unrelated.",
+          "Not “admire”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-pick-holes-in"
+      },
+      "options": [
+        {
+          "text": "find faults in",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "support",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "admire",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "repeat",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-074",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The government has **pressed ahead with** the reform despite protests.'",
+      "explanation": {
+        "steps": [
+          "Clue: 'despite protests'.",
+          "Not “abandoned”: the opposite.",
+          "Not “paused”: the opposite.",
+          "Not “reversed”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-press-ahead-with"
+      },
+      "options": [
+        {
+          "text": "pushed on with",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "abandoned",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "reversed",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "paused",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-075",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The opposition **seized on** the minister's slip.'",
+      "explanation": {
+        "steps": [
+          "seize on = exploit eagerly.",
+          "Not “ignored it”: the opposite.",
+          "Not “forgave it”: the opposite.",
+          "Not “corrected it”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-seize-on"
+      },
+      "options": [
+        {
+          "text": "exploited it",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "forgave it",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "ignored it",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "corrected it",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-076",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The auditors **zeroed in on** three suspicious payments.'",
+      "explanation": {
+        "steps": [
+          "zero in on = focus on.",
+          "Not “overlooked”: the opposite.",
+          "Not “approved”: unrelated.",
+          "Not “cancelled”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-zero-in-on"
+      },
+      "options": [
+        {
+          "text": "overlooked",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "cancelled",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "focused closely on",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "approved",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-077",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The minister **fobbed off** the reporters with vague answers.'",
+      "explanation": {
+        "steps": [
+          "Clue: 'vague answers'.",
+          "Not “satisfied them fully”: the opposite.",
+          "Not “insulted them”: unrelated.",
+          "Not “answered them honestly”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-fob-off"
+      },
+      "options": [
+        {
+          "text": "put them off with excuses",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "insulted them",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "B"
+        },
+        {
+          "text": "satisfied them fully",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "C"
+        },
+        {
+          "text": "answered them honestly",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRIDM-078",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The new rules are meant to **weed out** fake applicants.'",
+      "explanation": {
+        "steps": [
+          "weed out = remove the unwanted.",
+          "Not “attract”: the opposite.",
+          "Not “train”: unrelated.",
+          "Not “register”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-weed-out"
+      },
+      "options": [
+        {
+          "text": "train",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "A"
+        },
+        {
+          "text": "register",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "B"
+        },
+        {
+          "text": "remove",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "attract",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRIDM-079",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The scandal will eventually **blow over**.'",
+      "explanation": {
+        "steps": [
+          "blow over = die away.",
+          "Not “explode”: literal reading.",
+          "Not “get worse”: the opposite.",
+          "Not “reach court”: unrelated."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-blow-over"
+      },
+      "options": [
+        {
+          "text": "explode",
+          "is_correct": false,
+          "error": "literal reading",
+          "label": "A"
+        },
+        {
+          "text": "fade away",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "reach court",
+          "is_correct": false,
+          "error": "unrelated",
+          "label": "C"
+        },
+        {
+          "text": "get worse",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRIDM-080",
+      "subject": "english-language",
+      "microtopic_slug": "eng-phrasal-verbs-00cf2c93",
+      "microtopic_name": "Phrasal verbs",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Choose the meaning of the phrasal verb in bold:\n\n'The two firms **hammered out** an agreement after long talks.'",
+      "explanation": {
+        "steps": [
+          "hammer out = work out with effort.",
+          "Not “broke off talks”: the opposite.",
+          "Not “signed it without talks”: contradicts 'after long talks'.",
+          "Not “rejected it”: the opposite."
+        ],
+        "formula_used": "A phrasal verb's meaning comes from verb + particle together; test the meaning in the sentence",
+        "trap": "Reading the verb alone, or taking the particle literally."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "IDM-phrasal-verbs-hammer-out"
+      },
+      "options": [
+        {
+          "text": "broke off talks",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "A"
+        },
+        {
+          "text": "signed it without talks",
+          "is_correct": false,
+          "error": "contradicts 'after long talks'",
+          "label": "B"
+        },
+        {
+          "text": "worked it out",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "rejected it",
+          "is_correct": false,
+          "error": "the opposite",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    }
+  ]
+}
