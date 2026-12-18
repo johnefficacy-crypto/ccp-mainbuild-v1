@@ -461,19 +461,65 @@ def _anchors_from_first_stimuli(first: dict[str, str], rows: list[dict]) -> dict
     return anchors
 
 
-def _topic_order_key(r: dict, anchors: dict[str, tuple[int, str]] | None = None) -> tuple:
+def _authored_rounds(rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """``{row_id: (round, family_key)}`` for the authored rows among ``rows``
+    (VARIANT-SEL-1, VS-a..d). Computed once per pool, like ``anchors``.
+
+    A row's family is ``metadata.variant_family`` (QA-REF-1), else its
+    ``metadata.stimulus_group``, else its own id. A case set
+    (``stimulus_group``) is one unit at round 0 under its group key, so it stays
+    contiguous. Standalone rows are grouped by family and sorted by id; the
+    member at index k gets round k. Sorting by ``(round, family_key, id)``
+    therefore serves every family's first member, then every second member, and
+    so on: number-swapped siblings are spread apart, nothing is dropped, and a
+    cap takes one member per family before any second member. A row with no
+    family is a family of one keyed by its id (round 0), so a pool with no
+    families keeps exactly the pre-interleave order. PYQ rows get no entry."""
+    out: dict[str, tuple[int, str]] = {}
+    families: dict[str, list[str]] = {}
+    for r in rows:
+        if r.get("pyq_question_id"):
+            continue
+        rid = str(r.get("id"))
+        group = _authored_group(r)
+        if group:
+            out[rid] = (0, group)
+            continue
+        meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
+        family = meta.get("variant_family")
+        families.setdefault(str(family) if family else rid, []).append(rid)
+    for family, members in families.items():
+        for k, rid in enumerate(sorted(members)):
+            out[rid] = (k, family)
+    return out
+
+
+def _topic_order_key(
+    r: dict,
+    anchors: dict[str, tuple[int, str]] | None = None,
+    rounds: dict[str, tuple[int, str]] | None = None,
+) -> tuple:
     """Topic-mode order: PYQ rows first, newest year then id (the pre-authored
     order, unchanged), with a shared-stimulus PYQ set kept contiguous at its
-    anchor (:func:`_pyq_set_anchors`); then authored rows with each case set
-    kept contiguous (``metadata.stimulus_group``), then id."""
+    anchor (:func:`_pyq_set_anchors`); then authored rows.
+
+    Authored rows sort by ``(round, family_key, id)`` from :func:`_authored_rounds`
+    (VARIANT-SEL-1): variant siblings are interleaved round-robin across
+    families, and a case set (``metadata.stimulus_group``) stays contiguous at
+    round 0. ``rounds=None`` gives the pre-interleave key exactly: each case set
+    contiguous, then id."""
     if r.get("pyq_question_id"):
         rid = str(r.get("id"))
         anchor = (anchors or {}).get(rid)
         year, lead = anchor if anchor else (r.get("pyq_year") or 0, rid)
         return (0, -year, "", lead, rid)
+    rid = str(r.get("id"))
     meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
     group = meta.get("stimulus_group")
-    return (1, 0, str(group) if group else str(r.get("id")), str(r.get("id")))
+    rank = (rounds or {}).get(rid)
+    if rank is not None:
+        return (1, rank[0], rank[1], rid)
+    return (1, 0, str(group) if group else rid, rid)
 
 
 def _authored_group(r: dict) -> str | None:
@@ -660,12 +706,19 @@ def select_practice_rows(
                 str(r.get("id")),
             )
         pool.sort(key=_key)
-    else:  # topic: newest PYQ year first, then id; authored rows after PYQ
+    else:  # topic: newest PYQ year first, then id; authored rows after PYQ,
+        # variant siblings interleaved round-robin across families and each
+        # case set contiguous (VARIANT-SEL-1). The rank is computed once for
+        # the pool, so the cooldown re-sort after the cap keeps the interleave.
         anchors = _pyq_set_anchors(sb, pool)
-        pool.sort(key=lambda r: _topic_order_key(r, anchors))
+        rounds = _authored_rounds(pool)
+        pool.sort(key=lambda r: _topic_order_key(r, anchors, rounds))
         if seen is not None:
             cooled = _cooldown_topic_pool(pool, anchors, seen, now or datetime.now(timezone.utc))
-            return sorted(_cap_topic_rows(cooled, limit, anchors), key=lambda r: _topic_order_key(r, anchors))
+            return sorted(
+                _cap_topic_rows(cooled, limit, anchors),
+                key=lambda r: _topic_order_key(r, anchors, rounds),
+            )
         return _cap_topic_rows(pool, limit, anchors)
     return pool[:limit]
 
@@ -853,7 +906,8 @@ def practiceable_topic_ids(
         return set()
     for tid, rows in by_topic.items():
         anchors = _anchors_from_first_stimuli(first_stimuli, rows)
-        rows.sort(key=lambda r, a=anchors: _topic_order_key(r, a))
+        rounds = _authored_rounds(rows)
+        rows.sort(key=lambda r, a=anchors, rk=rounds: _topic_order_key(r, a, rk))
         chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit, anchors)]
         selected_by_topic[tid] = chosen
         selected_ids.extend(chosen)
@@ -1002,7 +1056,8 @@ def select_rollup_practice_rows(
     if not pool:
         return []
     anchors = _pyq_set_anchors(sb, pool)
-    pool.sort(key=lambda r: _topic_order_key(r, anchors))
+    rounds = _authored_rounds(pool)
+    pool.sort(key=lambda r: _topic_order_key(r, anchors, rounds))
     return _cap_topic_rows(pool, limit, anchors)
 
 
