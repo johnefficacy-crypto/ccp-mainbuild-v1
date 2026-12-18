@@ -19,7 +19,7 @@
     "RBI Master Direction, Reserve Bank of India (Non-Banking Financial Company - Scale Based Regulation) Directions, 2023",
     "RBI press releases listing NBFCs in the Upper Layer"
   ],
-  "one_line": "Since 1 October 2022 NBFCs are regulated in four layers (Base, Middle, Upper, Top) by size, activity and risk; the Upper Layer always includes the ten largest NBFCs by assets.",
+  "one_line": "Since 1 October 2022 NBFCs are regulated in four layers (Base, Middle, Upper, Top) by size, activity and risk; since June 2026 any NBFC with ₹1 lakh crore of assets is Upper Layer.",
   "est_minutes": 6,
   "remember": [
     {
@@ -43,7 +43,7 @@
     {
       "key": "upper",
       "prompt": "How is the Upper Layer chosen?",
-      "answer": "By RBI through a parametric scoring method; the top ten NBFCs by asset size are always included.",
+      "answer": "Since 24 June 2026, by asset size alone: every NBFC with assets of ₹1,00,000 crore or more, government-owned ones included. The earlier test (top ten by assets plus parametric scoring) was dropped.",
       "section_key": "layers"
     },
     {
@@ -55,7 +55,7 @@
     {
       "key": "listing",
       "prompt": "Within how long must an Upper Layer NBFC list?",
-      "answer": "Within three years of being identified as Upper Layer.",
+      "answer": "Within three years of being identified as Upper Layer; government-owned NBFCs are exempt.",
       "section_key": "rules"
     },
     {
@@ -100,7 +100,7 @@
             ],
             [
               "Upper (NBFC-UL)",
-              "Identified by RBI by parametric scoring; the ten largest by assets always qualify",
+              "Assets of ₹1,00,000 crore or more (since 24 June 2026; earlier the top ten by assets plus parametric scoring); government-owned NBFCs included",
               "Bank-like: CET1, large exposure framework, mandatory listing"
             ],
             [
@@ -112,7 +112,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Once in the Upper Layer, an NBFC stays under its rules for at least **five years** even if it no longer meets the parameters. Government-owned NBFCs stay in the Base or Middle Layer for now."
+          "text": "Once in the Upper Layer, an NBFC stays under its rules for at least **five years** even if it no longer meets the parameters. Government-owned NBFCs, earlier kept in the Base or Middle Layer, are included since June 2026 but need not list."
         },
         {
           "type": "figures",
@@ -120,9 +120,9 @@
             {
               "key": "ul-count",
               "claim": "NBFCs in the Upper Layer list",
-              "value": "15 NBFCs in the list for 2024-25",
-              "as_of": "2025-01-16",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "17 NBFCs in the 2026-27 list, including REC, PFC, IRFC and HUDCO; no list was issued for 2025-26",
+              "as_of": "2026-08-06",
+              "revised_at": "2026-12-18T10:00:00+05:30",
               "stale_by": "2027-05-31",
               "institution": "Reserve Bank of India"
             }
@@ -183,7 +183,7 @@
               "Listing",
               "Not required",
               "Not required",
-              "Within three years of identification"
+              "Within three years of identification (government-owned NBFCs exempt)"
             ],
             [
               "IPO financing",
@@ -195,11 +195,11 @@
         },
         {
           "type": "worked_example",
-          "prompt": "Classify three NBFCs: (a) a non-deposit loan company with assets of ₹700 crore; (b) a deposit-taking NBFC with assets of ₹300 crore; (c) the sixth-largest NBFC in India by assets.",
+          "prompt": "Classify three NBFCs: (a) a non-deposit loan company with assets of ₹700 crore; (b) a deposit-taking NBFC with assets of ₹300 crore; (c) a private NBFC with assets of ₹1.4 lakh crore.",
           "steps": [
             "(a) Non-deposit and below ₹1,000 crore: Base Layer.",
             "(b) Deposit-taking NBFCs are Middle Layer whatever their size.",
-            "(c) The top ten by asset size are always in the Upper Layer; it must hold CET1 of 9% and list within three years."
+            "(c) Assets of ₹1 lakh crore or more put it in the Upper Layer; it must hold CET1 of 9% and list within three years."
           ],
           "answer": "(a) Base, (b) Middle, (c) Upper."
         }
@@ -224,7 +224,7 @@
             "definition": "ICC, IFC, MFI, Factor, HFC and others: set by the activity; decides activity-specific rules."
           },
           "difference": "Layer answers 'how tightly regulated'; category answers 'what business'.",
-          "test": "Asset size or 'top ten' in the stem points to layer; an asset-mix percentage points to category.",
+          "test": "Asset size or deposit-taking in the stem points to layer; an asset-mix percentage points to category.",
           "common_error": "Placing a ₹200 crore deposit-taking NBFC in the Base Layer because it is small."
         }
       ]
