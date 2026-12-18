@@ -19,7 +19,12 @@ from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os import interaction_meta
 from app.study_os import stimulus_media
 from app.study_os.hint_ladders import ladders_for_questions
-from app.study_os.sequence_order import freeze_sequence, public_sequence
+from app.study_os.sequence_order import (
+    authored_record_of,
+    freeze_authored_sequence,
+    freeze_sequence,
+    public_sequence,
+)
 from app.study_os.attempt_events import record_server_event
 from app.study_os.solution_strategies import strategies_for_questions, strategies_for_stimuli
 from app.study_os.pyq_explanations import (
@@ -302,6 +307,9 @@ def _question_snapshot(
     validated ``metadata.interaction`` record (:mod:`interaction_meta`) as
     ``interaction``. Mocks never pass it, so their snapshots stay plain and
     byte-identical; an invalid record leaves the key absent (plain MCQ).
+    The same flag freezes an authored row's ``metadata.correct_order``
+    (EWP-SW-2) as ``sequence``; without it an authored row's ``sequence``
+    stays None.
     """
     snap = {
         "id": q["id"],
@@ -394,6 +402,19 @@ def _question_snapshot(
             correct_option_id=q.get("correct_option_id"),
         ) if q.get("pyq_sequence_record") else None,
     }
+    # EWP-SW-2 (SW2-c): an authored row's own metadata.correct_order, frozen
+    # only by practice launches (like ``interaction``), so mocks and generated
+    # mocks stay plain MCQ. An invalid record, or one whose option index
+    # disagrees with this frozen key, leaves ``sequence`` None (plain MCQ).
+    if freeze_interaction and snap["sequence"] is None:
+        record, corpus_id = authored_record_of(q)
+        if record is not None:
+            snap["sequence"] = freeze_authored_sequence(
+                record,
+                corpus_id=corpus_id,
+                options=_ordered_options(q),
+                correct_option_id=q.get("correct_option_id"),
+            )
     if freeze_interaction:
         frozen = interaction_meta.freeze(_interaction_record(q), snap)
         if frozen is not None:

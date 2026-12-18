@@ -21,6 +21,18 @@ parsing of question text or option text. It only accepts a record that:
 Anything else yields ``None`` and the question renders as a plain MCQ — the
 learner never sees an order marked right that the answer key does not back.
 
+Authored records (EWP-SW-2, SW2-c). An authored bank row (no
+``pyq_question_id``) may carry the same kind of record in its OWN
+``mock_question_bank.metadata.correct_order``. It differs from a PYQ record
+only in what it is bound to: the corpus id (``metadata.corpus_id``) instead of
+the PYQ id, per-option orders keyed by ``option_index`` (``"0"``..``"3"``)
+instead of PYQ option ids, and ``correct_option_index`` instead of
+``correct_pyq_option_id``. :func:`authored_sequence_digest` binds all of them.
+At freeze the frozen MCQ key must name the same ``option_index``, or the item
+renders as a plain MCQ: the MCQ key always wins. The corpus builder calls
+:func:`build_authored_record`, so the digest has one implementation here too.
+PYQ records, their digest and their frozen block are unchanged.
+
 Stdlib only: the backfill script loads this file by path so the digest is
 computed by exactly one implementation on both sides.
 """
@@ -78,16 +90,16 @@ def _is_permutation(seq: Any, labels: list[str]) -> bool:
     return isinstance(seq, list) and len(seq) == len(labels) and sorted(seq) == sorted(labels)
 
 
-def validate_record(record: Any, pyq_question_id: str | None) -> bool:
-    """True only for a complete, verified, self-consistent, untampered record."""
-    if not isinstance(record, dict) or not pyq_question_id:
-        return False
+def _shape_ok(record: dict, correct_key: str | None) -> bool:
+    """The checks shared by PYQ and authored records: verified, version,
+    segments, a correct order and per-option orders over one label set, no two
+    options naming one order, and the correct option's order equal to
+    ``order``. ``correct_key`` is the record's correct option key as a string."""
     if record.get("version") != RECORD_VERSION or record.get("verified") is not True:
         return False
     segments = record.get("segments")
     order = record.get("order")
     option_orders = record.get("option_orders")
-    correct_pyq = record.get("correct_pyq_option_id")
     if not isinstance(segments, list) or len(segments) < MIN_SEGMENTS:
         return False
     if not all(isinstance(s, dict) and isinstance(s.get("label"), str) and isinstance(s.get("text"), str)
@@ -98,7 +110,7 @@ def validate_record(record: Any, pyq_question_id: str | None) -> bool:
         return False
     if not _is_permutation(order, labels):
         return False
-    if not isinstance(option_orders, dict) or not option_orders or not correct_pyq:
+    if not isinstance(option_orders, dict) or not option_orders or not correct_key:
         return False
     if not all(_is_permutation(v, labels) for v in option_orders.values()):
         return False
@@ -106,7 +118,15 @@ def validate_record(record: Any, pyq_question_id: str | None) -> bool:
     # ambiguous to submit — refuse rather than guess which one they meant.
     if len({tuple(v) for v in option_orders.values()}) != len(option_orders):
         return False
-    if option_orders.get(str(correct_pyq)) != order:
+    return option_orders.get(correct_key) == order
+
+
+def validate_record(record: Any, pyq_question_id: str | None) -> bool:
+    """True only for a complete, verified, self-consistent, untampered record."""
+    if not isinstance(record, dict) or not pyq_question_id:
+        return False
+    correct_pyq = record.get("correct_pyq_option_id")
+    if not _shape_ok(record, str(correct_pyq) if correct_pyq else None):
         return False
     return record.get("digest") == record_digest(record, str(pyq_question_id))
 
@@ -142,6 +162,148 @@ def freeze_sequence(
     correct = next((o for o in options if str(o.get("id")) == str(correct_option_id)), None)
     if correct is None or str(correct.get("pyq_option_id")) != str(record["correct_pyq_option_id"]):
         # The answer key moved after review. The key wins; the order is stale.
+        return None
+    return {
+        "lead": record.get("lead") or "",
+        "tail": record.get("tail") or "",
+        "segments": [{"label": s["label"], "text": s["text"]} for s in record["segments"]],
+        "option_orders": by_bank_id,
+        "correct_order": list(record["order"]),
+    }
+
+
+# ── authored records (EWP-SW-2, SW2-c) ─────────────────────────────────────────
+
+def authored_sequence_digest(
+    *,
+    corpus_id: str,
+    order: list[str],
+    segments: list[dict],
+    lead: str,
+    tail: str,
+    option_orders: dict[str, list[str]],
+    correct_option_index: int,
+) -> str:
+    """Digest binding an authored order to its corpus id, segments, per-option
+    orders (keyed by ``option_index``) and correct ``option_index``. A separate
+    body (``kind: authored``) from :func:`sequence_digest`, so a PYQ digest can
+    never validate an authored record or the reverse."""
+    body = {
+        "kind": "authored",
+        "corpus_id": str(corpus_id),
+        "order": list(order),
+        "segments": [{"label": s["label"], "text": s["text"]} for s in segments],
+        "lead": lead or "",
+        "tail": tail or "",
+        "option_orders": {str(k): list(v) for k, v in option_orders.items()},
+        "correct_option_index": int(correct_option_index),
+    }
+    return "sha256:" + hashlib.sha256(_canonical(body).encode("utf-8")).hexdigest()
+
+
+def _option_index(value: Any) -> int | None:
+    """``value`` as a non-negative int option index, or None (bools refused)."""
+    if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+        return None
+    return value
+
+
+def authored_record_digest(record: dict, corpus_id: str) -> str:
+    return authored_sequence_digest(
+        corpus_id=corpus_id,
+        order=record.get("order") or [],
+        segments=record.get("segments") or [],
+        lead=record.get("lead") or "",
+        tail=record.get("tail") or "",
+        option_orders=record.get("option_orders") or {},
+        correct_option_index=_option_index(record.get("correct_option_index")) or 0,
+    )
+
+
+def build_authored_record(
+    *,
+    corpus_id: str,
+    segments: list[dict],
+    order: list[str],
+    option_orders: dict[str, list[str]],
+    correct_option_index: int,
+    lead: str = "",
+    tail: str = "",
+) -> dict:
+    """A complete, digest-signed authored record — what the corpus builder
+    writes to ``metadata.correct_order``. Raises ``ValueError`` when the record
+    would not validate, so a builder can never write one the runtime refuses."""
+    record = {
+        "version": RECORD_VERSION,
+        "verified": True,
+        "lead": lead or "",
+        "tail": tail or "",
+        "segments": [{"label": s["label"], "text": s["text"]} for s in segments],
+        "order": list(order),
+        "option_orders": {str(k): list(v) for k, v in option_orders.items()},
+        "correct_option_index": correct_option_index,
+    }
+    record["digest"] = authored_record_digest(record, corpus_id)
+    if not validate_authored_record(record, corpus_id):
+        raise ValueError(f"{corpus_id}: authored sequence record does not validate")
+    return record
+
+
+def validate_authored_record(record: Any, corpus_id: str | None) -> bool:
+    """True only for a complete, verified, self-consistent, untampered authored
+    record whose per-option keys are option indices ``"0"``..``"n-1"``."""
+    if not isinstance(record, dict) or not corpus_id:
+        return False
+    correct = _option_index(record.get("correct_option_index"))
+    option_orders = record.get("option_orders")
+    if correct is None or not isinstance(option_orders, dict):
+        return False
+    if set(option_orders) != {str(i) for i in range(len(option_orders))}:
+        return False
+    if not _shape_ok(record, str(correct)):
+        return False
+    return record.get("digest") == authored_record_digest(record, str(corpus_id))
+
+
+def authored_record_of(row: Any) -> tuple[Any, str | None]:
+    """``(metadata.correct_order, metadata.corpus_id)`` of an authored bank row,
+    or ``(None, None)`` for a PYQ row or a row without a record."""
+    if not isinstance(row, dict) or row.get("pyq_question_id"):
+        return None, None
+    meta = row.get("metadata") if isinstance(row.get("metadata"), dict) else {}
+    record = meta.get(METADATA_KEY)
+    if record is None:
+        return None, None
+    corpus_id = meta.get("corpus_id")
+    return record, (str(corpus_id) if corpus_id else None)
+
+
+def freeze_authored_sequence(
+    record: Any,
+    *,
+    corpus_id: str | None,
+    options: list[dict],
+    correct_option_id: str | None,
+) -> dict | None:
+    """Sequence block for an authored row — or None (plain MCQ).
+
+    Per-option orders are re-keyed from ``option_index`` to the frozen bank
+    option ids, so the attempt API submits an arrangement as the matching
+    option exactly as for a PYQ. The frozen correct option must carry the
+    record's ``correct_option_index``; otherwise the key moved and wins."""
+    if not validate_authored_record(record, corpus_id):
+        return None
+    option_orders = record["option_orders"]
+    by_bank_id: dict[str, list[str]] = {}
+    for o in options or []:
+        idx = _option_index(o.get("option_index"))
+        if idx is None or str(idx) not in option_orders:
+            return None
+        by_bank_id[str(o["id"])] = list(option_orders[str(idx)])
+    if len(by_bank_id) != len(option_orders):
+        return None
+    correct = next((o for o in options if str(o.get("id")) == str(correct_option_id)), None)
+    if correct is None or _option_index(correct.get("option_index")) != record["correct_option_index"]:
         return None
     return {
         "lead": record.get("lead") or "",
