@@ -22,8 +22,8 @@ Nothing here reaches learners until an operator converts, imports, reviews and p
 \* Keys over MCQ only. Type-in items carry no option key.
 
 - Microtopics covered: **64 / 64**, 40 new items each (16 band 1, 16 band 2, 8 band 3).
-- Levels: band 1 = L1/L2 (`exam_tier: foundation`). Band 2 = L2/L3 (officer). Band 3 = L3 (officer, `metadata.stretch: true`).
-- Band 3 was written at L3. No L4 items were authored.
+- Levels: band 1 = L1/L2 (`exam_tier: foundation`). Band 2 = L2/L3 (officer). Band 3 = L3/L4 (officer, `metadata.stretch: true`).
+- Band 3 holds **L3 484 and L4 28**. The L4 items are all DI case-set questions; QR-d sets no quota for either level.
 - Type-in (`add_tita`, integer keys) is at most 4 per microtopic (cap 10, i.e. 25%).
 
 ## Preflight findings
@@ -35,6 +35,37 @@ Nothing here reaches learners until an operator converts, imports, reviews and p
   - `stretch` is validated as a strict bool on import and CRUD (`authored_content.normalise_metadata`, `interaction_meta.stretch_error`) and stripped from learner serialisation.
   - Nothing in practice selection reads it today.
 - **P4:** existing authored items are QA-A 390 + QA-B 570 = **15 per microtopic for all 64**. QRE-BANK-A has 0 quant items. QA-STRAT is not on origin/main.
+
+## Variant families (QA-REF-1-FIX1)
+
+Every item carries `metadata.variant_family`, computed in `qaref_common.assign_variant_families` when the batch is built (none hand-written):
+- **Standalone items:** `<GROUP>-<microtopic short>-<n>`. Items in one microtopic whose stems match once lower-cased and with every number replaced by `#` share a family.
+- **Set items:** the `stimulus_group` id.
+- No family spans two microtopics. Serving and selection are unchanged (VARIANT-SEL-1).
+
+1,086 families in all. Family sizes:
+
+| Group | Families | Size 1 | 2 | 3 | 4 | Larger |
+|---|---|---|---|---|---|---|
+| PCT | 123 | 92 | 7 | 2 | 22 | |
+| PL | 94 | 49 | 12 | 5 | 28 | |
+| RAT | 171 | 129 | 8 | 1 | 33 | |
+| TW | 110 | 91 | 3 | 1 | 15 | |
+| STD | 93 | 51 | 8 | 3 | 31 | |
+| SIM | 57 | 8 | 2 | | 47 | |
+| NUM | 102 | 49 | 6 | 1 | 42 | 8, 20, 28, 32 |
+| DI | 70 | | | | 70 | |
+| ALG | 87 | 40 | 14 | 5 | 25 | 5, 6, 6 |
+| GEO | 179 | 59 | 8 | 3 | 109 | |
+
+The NUM families of 20–32 are the number-series microtopics: every "Find the next term: #, #, …, ?" stem shares one template key, whatever the rule.
+
+## FIX1 corrections
+
+- **QRFNUM-154** duplicated QRFNUM-138 (series 2, 3, 8, 27, 112). It is now an L3 "add n, then double" series (3, 8, 20, 46, 100 → 210), with the same id, band and level.
+- **QRFNUM-261..264** (page-number digits): the working is computed per book, e.g. "100–250: 151 × 3 = 453". The old shared step "100–999: 2,700 (as far as needed)" is gone.
+- **Data sufficiency:** six items rewritten; see "Least-certain items".
+- **DS statement case:** statements no longer pass through `str.capitalize()`, which had lower-cased variables ("A and b", "4s = 5c").
 
 ## Novelty gate (QR-f)
 
@@ -103,7 +134,7 @@ Rows marked "group" below had their rewrites attributed to the group, not to ind
 | DI | Caselet data interpretation | QRFDI-121–160 | 16 | 16 | 8 | 0 | 15 | group | QRFDI-156, 160 |
 | DI | Set-based data interpretation | QRFDI-161–200 | 16 | 16 | 8 | 0 | 15 | group |  |
 | DI | Mixed and combined DI | QRFDI-201–240 | 16 | 16 | 8 | 0 | 15 | group |  |
-| DI | Data sufficiency | QRFDI-241–280 | 16 | 16 | 8 | 0 | 15 | group | QRFDI-241..280 (key mix) |
+| DI | Data sufficiency | QRFDI-241–280 | 16 | 16 | 8 | 0 | 15 | group | QRFDI-241..280 (rebalanced in FIX1) |
 | ALG | Algebraic identities and factorisation | QRFALG-001–040 | 16 | 16 | 8 | 2 | 15 | 1 (numbers) |  |
 | ALG | Inequalities and relationship determination | QRFALG-041–080 | 16 | 16 | 8 | 2 | 15 | 1 (numbers) |  |
 | ALG | Linear equations in one and two variables | QRFALG-081–120 | 16 | 16 | 8 | 2 | 15 | 0 |  |
@@ -127,7 +158,7 @@ Rows marked "group" below had their rewrites attributed to the group, not to ind
 
 - **QRFPL-137..140 (short-weight / false-weight gain).** The key follows the standard convention (gain on goods actually given). Some books use a different base.
 - **QRFRAT-093..096, 105..108 (median from a frequency table).** These use the middle-position convention for even totals. Check against the target exam's convention.
-- **QRFDI-241..280 (data sufficiency).** Keys come from enumeration, but the mix leans to "both together" (I 6, II 4, both 17, either 9, neither 4).
+- **QRFDI-241..280 (data sufficiency).** Keys come from enumeration. FIX1 rewrote the statements of QRFDI-245, 249, 253, 256, 266 and 270, moving the key mix from I 6 · II 4 · both 17 · either 9 · neither 4 to I 7 · II 6 · both 11 · either 10 · neither 6.
 - Also worth a look:
   - QRFRAT-157..160 ("first falls to … or less" threshold wording);
   - QRFTW-145..148 (alternate taps);

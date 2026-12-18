@@ -3378,20 +3378,20 @@ Find the next term: 1, 2, 6, 21, 88, ?
 
 ## QRFNUM-154 · L3 · hard · Number series — multiplicative and mixed patterns · officer
 
-Find the next term: 2, 3, 8, 27, 112, ?
+Find the next term: 3, 8, 20, 46, 100, ?
 
-- **A.** 560  _(error: dropped the ± n part)_
-- **B.** 565 ✅
-- **C.** 452  _(error: reused the last step)_
-- **D.** 555  _(error: used the wrong sign)_
+- **A.** 205  _(error: doubled before adding)_
+- **B.** 210 ✅
+- **C.** 208  _(error: reused the last addend)_
+- **D.** 154  _(error: assumed equal gaps)_
 
 **Working**
 
-1. Rule: tₙ₊₁ = tₙ × n + n
-2. 112 × 5 + 5 = 565
+1. Rule: add n, then double (n = 1, 2, 3, …)
+2. (100 + 5) × 2 = 210
 
-**Formula:** Multiplier and adjustment both equal the step number  
-**Trap:** Test the rule on the first two steps, then the last.
+**Formula:** (tₙ + n) × 2  
+**Trap:** Order matters: add first, then double.
 
 **Reviewer:** ☐ key ☐ stem ☐ distractors ☐ level ☐ fact — notes:
 
@@ -5744,7 +5744,7 @@ How many digits are printed when the pages of a book are numbered from 1 to 250?
 
 **Working**
 
-1. 1–9: 9; 10–99: 180; 100–999: 2,700 (as far as needed)
+1. 1–9: 9; 10–99: 90 × 2 = 180; 100–250: 151 × 3 = 453
 2. Total = 642
 
 **Formula:** Count by digit-length blocks  
@@ -5766,7 +5766,7 @@ How many digits are printed when the pages of a book are numbered from 1 to 482?
 
 **Working**
 
-1. 1–9: 9; 10–99: 180; 100–999: 2,700 (as far as needed)
+1. 1–9: 9; 10–99: 90 × 2 = 180; 100–482: 383 × 3 = 1,149
 2. Total = 1,338
 
 **Formula:** Count by digit-length blocks  
@@ -5788,7 +5788,7 @@ How many digits are printed when the pages of a book are numbered from 1 to 1,05
 
 **Working**
 
-1. 1–9: 9; 10–99: 180; 100–999: 2,700 (as far as needed)
+1. 1–9: 9; 10–99: 90 × 2 = 180; 100–999: 900 × 3 = 2,700; 1,000–1,050: 51 × 4 = 204
 2. Total = 3,093
 
 **Formula:** Count by digit-length blocks  
@@ -5810,7 +5810,7 @@ How many digits are printed when the pages of a book are numbered from 1 to 999?
 
 **Working**
 
-1. 1–9: 9; 10–99: 180; 100–999: 2,700 (as far as needed)
+1. 1–9: 9; 10–99: 90 × 2 = 180; 100–999: 900 × 3 = 2,700
 2. Total = 2,889
 
 **Formula:** Count by digit-length blocks  

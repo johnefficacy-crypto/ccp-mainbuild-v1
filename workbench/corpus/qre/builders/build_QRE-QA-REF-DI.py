@@ -723,6 +723,12 @@ DS_LEAD = "Decide whether statements I and II give enough information to answer 
 DS_FORM = "Test each statement alone, then together"
 
 
+def cap(t):
+    """Sentence-case a statement without touching variable names (x, B, S − C …)."""
+    w = t.split(" ", 1)[0]
+    return t[:1].upper() + t[1:] if len(w) > 1 and w.isalpha() and w.islower() else t
+
+
 def dsf():
     M = DSF
     R = range
@@ -733,20 +739,20 @@ def dsf():
             ("What is x + y?", lambda t: t[0] + t[1], "x − y = 2", lambda t: t[0] - t[1] == 2, "x = 2y", lambda t: t[0] == 2 * t[1]),
             ("Is x even?", lambda t: t[0] % 2 == 0, "3x is even", lambda t: 3 * t[0] % 2 == 0, "x + 1 is odd", lambda t: (t[0] + 1) % 2 == 1)]),
         (1, "A shop prices a pen at ₹p and a notebook at ₹q, whole rupees with 1 ≤ p < q ≤ 40.", [(p, q) for p in R(1, 41) for q in R(p + 1, 41)], lambda t: True, [
-            ("What is q?", lambda t: t[1], "q = 3p", lambda t: t[1] == 3 * t[0], "p + q = 32", lambda t: sum(t) == 32),
+            ("What is q?", lambda t: t[1], "q = 3p", lambda t: t[1] == 3 * t[0], "2 notebooks cost ₹54", lambda t: 2 * t[1] == 54),
             ("What is p?", lambda t: t[0], "2 pens cost ₹14", lambda t: 2 * t[0] == 14, "q − p = 10", lambda t: t[1] - t[0] == 10),
             ("What do one pen and one notebook cost together?", lambda t: sum(t), "q = p + 9", lambda t: t[1] == t[0] + 9, "3 pens and 3 notebooks cost ₹75", lambda t: 3 * sum(t) == 75),
             ("What is p?", lambda t: t[0], "q is a multiple of p", lambda t: t[1] % t[0] == 0, "q = 36", lambda t: t[1] == 36)]),
         (1, "Three friends A, B and C are each between 10 and 40 years old (whole years).", list(itertools.product(R(10, 41), repeat=3)), lambda t: True, [
-            ("How old is A?", lambda t: t[0], "B is 22", lambda t: t[1] == 22, "A and B together are 50", lambda t: t[0] + t[1] == 50),
+            ("How old is A?", lambda t: t[0], "B is 22", lambda t: t[1] == 22, "A is older than B", lambda t: t[0] > t[1]),
             ("Who is the oldest?", lambda t: max(R(3), key=lambda k: (t[k], -k)) if len(set(t)) == 3 else -1, "A is older than B", lambda t: t[0] > t[1], "C is older than A", lambda t: t[2] > t[0]),
             ("What is their average age?", lambda t: F(sum(t), 3), "their ages add to 75", lambda t: sum(t) == 75, "A is 20", lambda t: t[0] == 20),
             ("Is B older than C?", lambda t: t[1] > t[2], "B = C + 3", lambda t: t[1] == t[2] + 3, "B − C = 3", lambda t: t[1] - t[2] == 3)]),
         (1, "A rectangle has whole-number sides l ≥ w, each at most 30 cm.", [(l, w) for l in R(1, 31) for w in R(1, l + 1)], lambda t: True, [
-            ("What is its area?", lambda t: t[0] * t[1], "its perimeter is 30 cm", lambda t: 2 * (t[0] + t[1]) == 30, "its length is twice its width", lambda t: t[0] == 2 * t[1]),
+            ("What is its area?", lambda t: t[0] * t[1], "its perimeter is 30 cm and l − w = 5", lambda t: 2 * (t[0] + t[1]) == 30 and t[0] - t[1] == 5, "its length is twice its width", lambda t: t[0] == 2 * t[1]),
             ("What is its perimeter?", lambda t: 2 * sum(t), "its area is 60 cm²", lambda t: t[0] * t[1] == 60, "l + w = 17", lambda t: sum(t) == 17),
             ("Is it a square?", lambda t: t[0] == t[1], "l = w", lambda t: t[0] == t[1], "its area is 49 cm²", lambda t: t[0] * t[1] == 49),
-            ("What is its length?", lambda t: t[0], "its area is 36 cm²", lambda t: t[0] * t[1] == 36, "w = 4", lambda t: t[1] == 4)]),
+            ("What is its length?", lambda t: t[0], "its area is 36 cm²", lambda t: t[0] * t[1] == 36, "w is even", lambda t: t[1] % 2 == 0)]),
         (2, "N is a two-digit number.", [(k,) for k in R(10, 100)], lambda t: True, [
             ("What is N?", lambda t: t[0], "its digits add to 9", lambda t: sum(map(int, str(t[0]))) == 9, "its tens digit is twice its units digit", lambda t: t[0] // 10 == 2 * (t[0] % 10)),
             ("Is N divisible by 6?", lambda t: t[0] % 6 == 0, "N is divisible by 12", lambda t: t[0] % 12 == 0, "N is divisible by 3", lambda t: t[0] % 3 == 0),
@@ -760,12 +766,12 @@ def dsf():
              lambda t: sum(t) == 460 and t[1] - t[0] == 60)]),
         (2, "Working alone, A finishes a job in a days and B in b days; a and b are whole numbers from 2 to 30.", list(itertools.product(R(2, 31), R(2, 31))), lambda t: True, [
             ("How many days do A and B take together?", lambda t: F(t[0] * t[1], t[0] + t[1]), "a = 12", lambda t: t[0] == 12, "b = 24", lambda t: t[1] == 24),
-            ("What is a?", lambda t: t[0], "A works twice as fast as B", lambda t: t[1] == 2 * t[0], "together they take 4 days", lambda t: F(t[0] * t[1], t[0] + t[1]) == 4),
+            ("What is a?", lambda t: t[0], "A works twice as fast as B", lambda t: t[1] == 2 * t[0], "A finishes half the job in 3 days", lambda t: t[0] == 6),
             ("Is A faster than B?", lambda t: t[0] < t[1], "a < b", lambda t: t[0] < t[1], "b − a = 5", lambda t: t[1] - t[0] == 5),
             ("What is b?", lambda t: t[1], "a + b = 25", lambda t: sum(t) == 25, "a × b = 150", lambda t: t[0] * t[1] == 150)]),
         (2, "A vessel holds m litres of milk and w litres of water, whole numbers from 1 to 60.", list(itertools.product(R(1, 61), R(1, 61))), lambda t: True, [
             ("What is the ratio of milk to water?", lambda t: F(t[0], t[1]), "m = 3w", lambda t: t[0] == 3 * t[1], "m + w = 40", lambda t: sum(t) == 40),
-            ("What is m?", lambda t: t[0], "m + w = 40", lambda t: sum(t) == 40, "m = 3w", lambda t: t[0] == 3 * t[1]),
+            ("What is m?", lambda t: t[0], "m + w = 40 and m − w = 20", lambda t: sum(t) == 40 and t[0] - t[1] == 20, "m = 3w and m − w = 20", lambda t: t[0] == 3 * t[1] and t[0] - t[1] == 20),
             ("What is w?", lambda t: t[1], "m − w = 12 and m + w = 36", lambda t: t[0] - t[1] == 12 and sum(t) == 36, "m = 24 and m = 2w", lambda t: t[0] == 24 and t[0] == 2 * t[1]),
             ("Is there more milk than water?", lambda t: t[0] > t[1], "m − w = 12", lambda t: t[0] - t[1] == 12, "m : w = 2 : 1", lambda t: t[0] == 2 * t[1])]),
         (3, "a, b and c are positive integers with a ≤ b ≤ c ≤ 15.", [(a, b, c) for a in R(1, 16) for b in R(a, 16) for c in R(b, 16)], lambda t: True, [
@@ -789,7 +795,7 @@ def dsf():
             k = ds_eval(dom, base, p1, p2_, tgt)
             keys[k] += 1
             wr = [(DS[x], DS_ERR[x]) for x in DS if x not in (k, drop[k])]
-            X.mcq(M, band, lv, stim + "\n\n" + f"{q}\n\nI. {t1.capitalize()}.\nII. {t2.capitalize()}.", DS[k], wr,
+            X.mcq(M, band, lv, stim + "\n\n" + f"{q}\n\nI. {cap(t1)}.\nII. {cap(t2)}.", DS[k], wr,
                   [f"I alone: {'fixes' if k in ('I', 'E') else 'does not fix'} the answer", f"II alone: {'fixes' if k in ('II', 'E') else 'does not fix'} the answer",
                    f"Verdict: {DS[k]}"], DS_FORM, "Test each statement alone before combining.", kind="case", group=f"QRFDI-DS-{i + 1}")
     print("DS keys", dict(keys))

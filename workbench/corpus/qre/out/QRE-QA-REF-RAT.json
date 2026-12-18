@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-2"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-3"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-4"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-5"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-6"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-7"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-8"
       },
       "options": [
         {
@@ -528,7 +536,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-9"
       },
       "options": [
         {
@@ -590,7 +599,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-10"
       },
       "options": [
         {
@@ -652,7 +662,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-11"
       },
       "options": [
         {
@@ -714,7 +725,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-12"
       },
       "options": [
         {
@@ -776,7 +788,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-13"
       },
       "options": [
         {
@@ -838,7 +851,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-13"
       },
       "options": [
         {
@@ -900,7 +914,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-13"
       },
       "options": [
         {
@@ -962,7 +977,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-ages-present-past-and-future-13"
       },
       "options": [
         {
@@ -1024,7 +1040,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-14"
       },
       "options": [
         {
@@ -1086,7 +1103,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-15"
       },
       "options": [
         {
@@ -1148,7 +1166,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-16"
       },
       "options": [
         {
@@ -1210,7 +1229,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-17"
       },
       "options": [
         {
@@ -1272,7 +1292,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-18"
       },
       "options": [
         {
@@ -1334,7 +1355,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-19"
       },
       "options": [
         {
@@ -1396,7 +1418,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-20"
       },
       "options": [
         {
@@ -1458,7 +1481,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-20"
       },
       "options": [
         {
@@ -1520,7 +1544,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-21"
       },
       "options": [
         {
@@ -1582,7 +1607,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-21"
       },
       "options": [
         {
@@ -1644,7 +1670,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-21"
       },
       "options": [
         {
@@ -1706,7 +1733,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-21"
       },
       "options": [
         {
@@ -1768,7 +1796,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-22"
       },
       "options": [
         {
@@ -1830,7 +1859,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-23"
       },
       "options": [
         {
@@ -1892,7 +1922,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-24"
       },
       "options": [
         {
@@ -1954,7 +1985,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-ages-present-past-and-future-25"
       },
       "options": [
         {
@@ -2021,7 +2053,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-26"
       }
     },
     {
@@ -2061,7 +2094,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-27"
       }
     },
     {
@@ -2097,7 +2131,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-28"
       },
       "options": [
         {
@@ -2160,7 +2195,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-29"
       },
       "options": [
         {
@@ -2223,7 +2259,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-30"
       },
       "options": [
         {
@@ -2286,7 +2323,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-31"
       },
       "options": [
         {
@@ -2349,7 +2387,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-32"
       },
       "options": [
         {
@@ -2412,7 +2451,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-ages-present-past-and-future-33"
       },
       "options": [
         {
@@ -2473,7 +2513,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-1"
       },
       "options": [
         {
@@ -2534,7 +2575,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-2"
       },
       "options": [
         {
@@ -2595,7 +2637,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-3"
       },
       "options": [
         {
@@ -2656,7 +2699,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-4"
       },
       "options": [
         {
@@ -2718,7 +2762,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-5"
       },
       "options": [
         {
@@ -2780,7 +2825,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-5"
       },
       "options": [
         {
@@ -2842,7 +2888,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-5"
       },
       "options": [
         {
@@ -2904,7 +2951,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-5"
       },
       "options": [
         {
@@ -2965,7 +3013,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-6"
       },
       "options": [
         {
@@ -3026,7 +3075,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-6"
       },
       "options": [
         {
@@ -3087,7 +3137,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-6"
       },
       "options": [
         {
@@ -3148,7 +3199,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-6"
       },
       "options": [
         {
@@ -3209,7 +3261,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-7"
       },
       "options": [
         {
@@ -3270,7 +3323,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-7"
       },
       "options": [
         {
@@ -3331,7 +3385,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-7"
       },
       "options": [
         {
@@ -3392,7 +3447,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-averages-simple-and-weighted-7"
       },
       "options": [
         {
@@ -3453,7 +3509,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-8"
       },
       "options": [
         {
@@ -3514,7 +3571,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-9"
       },
       "options": [
         {
@@ -3575,7 +3633,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-8"
       },
       "options": [
         {
@@ -3636,7 +3695,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-9"
       },
       "options": [
         {
@@ -3698,7 +3758,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-10"
       },
       "options": [
         {
@@ -3760,7 +3821,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-10"
       },
       "options": [
         {
@@ -3822,7 +3884,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-10"
       },
       "options": [
         {
@@ -3884,7 +3947,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-10"
       },
       "options": [
         {
@@ -3945,7 +4009,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-11"
       },
       "options": [
         {
@@ -4006,7 +4071,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-11"
       },
       "options": [
         {
@@ -4067,7 +4133,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-11"
       },
       "options": [
         {
@@ -4128,7 +4195,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-11"
       },
       "options": [
         {
@@ -4190,7 +4258,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-12"
       },
       "options": [
         {
@@ -4252,7 +4321,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-12"
       },
       "options": [
         {
@@ -4314,7 +4384,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-12"
       },
       "options": [
         {
@@ -4376,7 +4447,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-averages-simple-and-weighted-12"
       },
       "options": [
         {
@@ -4443,7 +4515,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-13"
       }
     },
     {
@@ -4483,7 +4556,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-13"
       }
     },
     {
@@ -4519,7 +4593,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-13"
       },
       "options": [
         {
@@ -4582,7 +4657,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-13"
       },
       "options": [
         {
@@ -4644,7 +4720,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-14"
       },
       "options": [
         {
@@ -4706,7 +4783,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-14"
       },
       "options": [
         {
@@ -4768,7 +4846,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-14"
       },
       "options": [
         {
@@ -4830,7 +4909,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-averages-simple-and-weighted-14"
       },
       "options": [
         {
@@ -4891,7 +4971,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-1"
       },
       "options": [
         {
@@ -4952,7 +5033,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-1"
       },
       "options": [
         {
@@ -5013,7 +5095,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-1"
       },
       "options": [
         {
@@ -5074,7 +5157,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-1"
       },
       "options": [
         {
@@ -5135,7 +5219,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-2"
       },
       "options": [
         {
@@ -5196,7 +5281,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-3"
       },
       "options": [
         {
@@ -5257,7 +5343,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-4"
       },
       "options": [
         {
@@ -5318,7 +5405,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-5"
       },
       "options": [
         {
@@ -5379,7 +5467,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-6"
       },
       "options": [
         {
@@ -5440,7 +5529,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-6"
       },
       "options": [
         {
@@ -5501,7 +5591,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-6"
       },
       "options": [
         {
@@ -5562,7 +5653,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-6"
       },
       "options": [
         {
@@ -5624,7 +5716,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-7"
       },
       "options": [
         {
@@ -5686,7 +5779,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-8"
       },
       "options": [
         {
@@ -5748,7 +5842,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-9"
       },
       "options": [
         {
@@ -5810,7 +5905,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-median-and-mode-10"
       },
       "options": [
         {
@@ -5871,7 +5967,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-11"
       },
       "options": [
         {
@@ -5932,7 +6029,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-11"
       },
       "options": [
         {
@@ -5993,7 +6091,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-11"
       },
       "options": [
         {
@@ -6054,7 +6153,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-11"
       },
       "options": [
         {
@@ -6116,7 +6216,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-12"
       },
       "options": [
         {
@@ -6178,7 +6279,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-12"
       },
       "options": [
         {
@@ -6240,7 +6342,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-13"
       },
       "options": [
         {
@@ -6302,7 +6405,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-14"
       },
       "options": [
         {
@@ -6364,7 +6468,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-15"
       },
       "options": [
         {
@@ -6426,7 +6531,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-16"
       },
       "options": [
         {
@@ -6488,7 +6594,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-17"
       },
       "options": [
         {
@@ -6550,7 +6657,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-18"
       },
       "options": [
         {
@@ -6612,7 +6720,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-19"
       },
       "options": [
         {
@@ -6674,7 +6783,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-19"
       },
       "options": [
         {
@@ -6736,7 +6846,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-19"
       },
       "options": [
         {
@@ -6798,7 +6909,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-median-and-mode-19"
       },
       "options": [
         {
@@ -6865,7 +6977,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-20"
       }
     },
     {
@@ -6905,7 +7018,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-20"
       }
     },
     {
@@ -6941,7 +7055,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-20"
       },
       "options": [
         {
@@ -7004,7 +7119,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-20"
       },
       "options": [
         {
@@ -7066,7 +7182,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-21"
       },
       "options": [
         {
@@ -7128,7 +7245,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-21"
       },
       "options": [
         {
@@ -7190,7 +7308,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-21"
       },
       "options": [
         {
@@ -7252,7 +7371,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-median-and-mode-21"
       },
       "options": [
         {
@@ -7313,7 +7433,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-1"
       },
       "options": [
         {
@@ -7374,7 +7495,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-1"
       },
       "options": [
         {
@@ -7435,7 +7557,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-1"
       },
       "options": [
         {
@@ -7496,7 +7619,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-1"
       },
       "options": [
         {
@@ -7556,7 +7680,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-2"
       },
       "options": [
         {
@@ -7616,7 +7741,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-2"
       },
       "options": [
         {
@@ -7676,7 +7802,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-2"
       },
       "options": [
         {
@@ -7736,7 +7863,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-2"
       },
       "options": [
         {
@@ -7798,7 +7926,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-3"
       },
       "options": [
         {
@@ -7860,7 +7989,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-3"
       },
       "options": [
         {
@@ -7922,7 +8052,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-3"
       },
       "options": [
         {
@@ -7984,7 +8115,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-3"
       },
       "options": [
         {
@@ -8045,7 +8177,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-4"
       },
       "options": [
         {
@@ -8106,7 +8239,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-5"
       },
       "options": [
         {
@@ -8167,7 +8301,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-4"
       },
       "options": [
         {
@@ -8228,7 +8363,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-mixtures-and-alligation-4"
       },
       "options": [
         {
@@ -8290,7 +8426,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-6"
       },
       "options": [
         {
@@ -8352,7 +8489,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-6"
       },
       "options": [
         {
@@ -8414,7 +8552,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-6"
       },
       "options": [
         {
@@ -8476,7 +8615,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-6"
       },
       "options": [
         {
@@ -8537,7 +8677,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-7"
       },
       "options": [
         {
@@ -8598,7 +8739,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-7"
       },
       "options": [
         {
@@ -8659,7 +8801,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-7"
       },
       "options": [
         {
@@ -8720,7 +8863,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-7"
       },
       "options": [
         {
@@ -8781,7 +8925,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-8"
       },
       "options": [
         {
@@ -8842,7 +8987,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-8"
       },
       "options": [
         {
@@ -8903,7 +9049,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-8"
       },
       "options": [
         {
@@ -8964,7 +9111,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-8"
       },
       "options": [
         {
@@ -9025,7 +9173,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-9"
       },
       "options": [
         {
@@ -9086,7 +9235,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-9"
       },
       "options": [
         {
@@ -9147,7 +9297,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-9"
       },
       "options": [
         {
@@ -9208,7 +9359,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-mixtures-and-alligation-9"
       },
       "options": [
         {
@@ -9275,7 +9427,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-10"
       }
     },
     {
@@ -9315,7 +9468,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-10"
       }
     },
     {
@@ -9351,7 +9505,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-11"
       },
       "options": [
         {
@@ -9414,7 +9569,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-11"
       },
       "options": [
         {
@@ -9477,7 +9633,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-12"
       },
       "options": [
         {
@@ -9540,7 +9697,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-12"
       },
       "options": [
         {
@@ -9603,7 +9761,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-12"
       },
       "options": [
         {
@@ -9666,7 +9825,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-mixtures-and-alligation-12"
       },
       "options": [
         {
@@ -9727,7 +9887,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-1"
       },
       "options": [
         {
@@ -9788,7 +9949,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-2"
       },
       "options": [
         {
@@ -9849,7 +10011,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-3"
       },
       "options": [
         {
@@ -9910,7 +10073,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-4"
       },
       "options": [
         {
@@ -9971,7 +10135,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-5"
       },
       "options": [
         {
@@ -10032,7 +10197,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-6"
       },
       "options": [
         {
@@ -10093,7 +10259,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-7"
       },
       "options": [
         {
@@ -10154,7 +10321,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-8"
       },
       "options": [
         {
@@ -10215,7 +10383,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-9"
       },
       "options": [
         {
@@ -10276,7 +10445,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-10"
       },
       "options": [
         {
@@ -10337,7 +10507,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-11"
       },
       "options": [
         {
@@ -10398,7 +10569,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-12"
       },
       "options": [
         {
@@ -10459,7 +10631,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-13"
       },
       "options": [
         {
@@ -10520,7 +10693,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-14"
       },
       "options": [
         {
@@ -10581,7 +10755,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-15"
       },
       "options": [
         {
@@ -10642,7 +10817,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-partnership-and-profit-sharing-16"
       },
       "options": [
         {
@@ -10704,7 +10880,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-17"
       },
       "options": [
         {
@@ -10766,7 +10943,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-18"
       },
       "options": [
         {
@@ -10828,7 +11006,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-19"
       },
       "options": [
         {
@@ -10890,7 +11069,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-20"
       },
       "options": [
         {
@@ -10952,7 +11132,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-21"
       },
       "options": [
         {
@@ -11014,7 +11195,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-22"
       },
       "options": [
         {
@@ -11076,7 +11258,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-23"
       },
       "options": [
         {
@@ -11138,7 +11321,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-24"
       },
       "options": [
         {
@@ -11199,7 +11383,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-25"
       },
       "options": [
         {
@@ -11260,7 +11445,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-26"
       },
       "options": [
         {
@@ -11321,7 +11507,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-27"
       },
       "options": [
         {
@@ -11382,7 +11569,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-28"
       },
       "options": [
         {
@@ -11444,7 +11632,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-29"
       },
       "options": [
         {
@@ -11506,7 +11695,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-30"
       },
       "options": [
         {
@@ -11568,7 +11758,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-31"
       },
       "options": [
         {
@@ -11630,7 +11821,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-partnership-and-profit-sharing-32"
       },
       "options": [
         {
@@ -11697,7 +11889,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-33"
       }
     },
     {
@@ -11737,7 +11930,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-34"
       }
     },
     {
@@ -11773,7 +11967,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-35"
       },
       "options": [
         {
@@ -11836,7 +12031,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-36"
       },
       "options": [
         {
@@ -11899,7 +12095,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-37"
       },
       "options": [
         {
@@ -11962,7 +12159,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-38"
       },
       "options": [
         {
@@ -12025,7 +12223,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-39"
       },
       "options": [
         {
@@ -12088,7 +12287,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-partnership-and-profit-sharing-40"
       },
       "options": [
         {
@@ -12149,7 +12349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-1"
       },
       "options": [
         {
@@ -12210,7 +12411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-2"
       },
       "options": [
         {
@@ -12271,7 +12473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-3"
       },
       "options": [
         {
@@ -12332,7 +12535,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-4"
       },
       "options": [
         {
@@ -12393,7 +12597,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-5"
       },
       "options": [
         {
@@ -12454,7 +12659,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-6"
       },
       "options": [
         {
@@ -12515,7 +12721,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-7"
       },
       "options": [
         {
@@ -12576,7 +12783,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-8"
       },
       "options": [
         {
@@ -12637,7 +12845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-9"
       },
       "options": [
         {
@@ -12698,7 +12907,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-9"
       },
       "options": [
         {
@@ -12759,7 +12969,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-9"
       },
       "options": [
         {
@@ -12820,7 +13031,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-9"
       },
       "options": [
         {
@@ -12882,7 +13094,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-10"
       },
       "options": [
         {
@@ -12944,7 +13157,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-10"
       },
       "options": [
         {
@@ -13006,7 +13220,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-10"
       },
       "options": [
         {
@@ -13068,7 +13283,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-proportional-division-of-quantities-10"
       },
       "options": [
         {
@@ -13129,7 +13345,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-11"
       },
       "options": [
         {
@@ -13190,7 +13407,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-12"
       },
       "options": [
         {
@@ -13251,7 +13469,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-13"
       },
       "options": [
         {
@@ -13312,7 +13531,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-14"
       },
       "options": [
         {
@@ -13373,7 +13593,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-15"
       },
       "options": [
         {
@@ -13434,7 +13655,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-16"
       },
       "options": [
         {
@@ -13495,7 +13717,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-17"
       },
       "options": [
         {
@@ -13556,7 +13779,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-18"
       },
       "options": [
         {
@@ -13617,7 +13841,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-19"
       },
       "options": [
         {
@@ -13678,7 +13903,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-20"
       },
       "options": [
         {
@@ -13739,7 +13965,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-21"
       },
       "options": [
         {
@@ -13800,7 +14027,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-22"
       },
       "options": [
         {
@@ -13862,7 +14090,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-23"
       },
       "options": [
         {
@@ -13924,7 +14153,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-24"
       },
       "options": [
         {
@@ -13986,7 +14216,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-25"
       },
       "options": [
         {
@@ -14048,7 +14279,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-proportional-division-of-quantities-26"
       },
       "options": [
         {
@@ -14115,7 +14347,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-27"
       }
     },
     {
@@ -14155,7 +14388,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-28"
       }
     },
     {
@@ -14191,7 +14425,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-29"
       },
       "options": [
         {
@@ -14254,7 +14489,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-30"
       },
       "options": [
         {
@@ -14317,7 +14553,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-31"
       },
       "options": [
         {
@@ -14380,7 +14617,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-32"
       },
       "options": [
         {
@@ -14443,7 +14681,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-33"
       },
       "options": [
         {
@@ -14506,7 +14745,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-proportional-division-of-quantities-34"
       },
       "options": [
         {
@@ -14567,7 +14807,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-1"
       },
       "options": [
         {
@@ -14628,7 +14869,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-2"
       },
       "options": [
         {
@@ -14689,7 +14931,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-3"
       },
       "options": [
         {
@@ -14750,7 +14993,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-4"
       },
       "options": [
         {
@@ -14810,7 +15054,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-5"
       },
       "options": [
         {
@@ -14870,7 +15115,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-5"
       },
       "options": [
         {
@@ -14930,7 +15176,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-5"
       },
       "options": [
         {
@@ -14990,7 +15237,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-5"
       },
       "options": [
         {
@@ -15052,7 +15300,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-6"
       },
       "options": [
         {
@@ -15114,7 +15363,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-6"
       },
       "options": [
         {
@@ -15176,7 +15426,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-6"
       },
       "options": [
         {
@@ -15238,7 +15489,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-6"
       },
       "options": [
         {
@@ -15299,7 +15551,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-7"
       },
       "options": [
         {
@@ -15360,7 +15613,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-7"
       },
       "options": [
         {
@@ -15421,7 +15675,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-7"
       },
       "options": [
         {
@@ -15482,7 +15737,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "RAT-simple-and-compound-ratio-7"
       },
       "options": [
         {
@@ -15544,7 +15800,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-8"
       },
       "options": [
         {
@@ -15606,7 +15863,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-8"
       },
       "options": [
         {
@@ -15668,7 +15926,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-8"
       },
       "options": [
         {
@@ -15730,7 +15989,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-8"
       },
       "options": [
         {
@@ -15792,7 +16052,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-9"
       },
       "options": [
         {
@@ -15854,7 +16115,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-9"
       },
       "options": [
         {
@@ -15916,7 +16178,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-9"
       },
       "options": [
         {
@@ -15978,7 +16241,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-9"
       },
       "options": [
         {
@@ -16039,7 +16303,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-10"
       },
       "options": [
         {
@@ -16100,7 +16365,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-11"
       },
       "options": [
         {
@@ -16161,7 +16427,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-12"
       },
       "options": [
         {
@@ -16222,7 +16489,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-13"
       },
       "options": [
         {
@@ -16283,7 +16551,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-14"
       },
       "options": [
         {
@@ -16344,7 +16613,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-14"
       },
       "options": [
         {
@@ -16405,7 +16675,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-14"
       },
       "options": [
         {
@@ -16466,7 +16737,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "RAT-simple-and-compound-ratio-14"
       },
       "options": [
         {
@@ -16532,7 +16804,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-15"
       }
     },
     {
@@ -16571,7 +16844,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-15"
       }
     },
     {
@@ -16606,7 +16880,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-16"
       },
       "options": [
         {
@@ -16668,7 +16943,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-16"
       },
       "options": [
         {
@@ -16731,7 +17007,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-17"
       },
       "options": [
         {
@@ -16794,7 +17071,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-17"
       },
       "options": [
         {
@@ -16857,7 +17135,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-17"
       },
       "options": [
         {
@@ -16920,7 +17199,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "RAT-simple-and-compound-ratio-17"
       },
       "options": [
         {

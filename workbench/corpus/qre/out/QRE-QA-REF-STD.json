@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-2"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-1"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-1"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-3"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-3"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-3"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-3"
       },
       "options": [
         {
@@ -527,7 +535,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-4"
       },
       "options": [
         {
@@ -588,7 +597,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-4"
       },
       "options": [
         {
@@ -649,7 +659,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-4"
       },
       "options": [
         {
@@ -710,7 +721,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-4"
       },
       "options": [
         {
@@ -771,7 +783,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-5"
       },
       "options": [
         {
@@ -832,7 +845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-5"
       },
       "options": [
         {
@@ -893,7 +907,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-5"
       },
       "options": [
         {
@@ -954,7 +969,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-average-speed-and-journey-segments-5"
       },
       "options": [
         {
@@ -1015,7 +1031,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-6"
       },
       "options": [
         {
@@ -1076,7 +1093,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-6"
       },
       "options": [
         {
@@ -1137,7 +1155,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-6"
       },
       "options": [
         {
@@ -1198,7 +1217,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-6"
       },
       "options": [
         {
@@ -1259,7 +1279,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-7"
       },
       "options": [
         {
@@ -1320,7 +1341,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-8"
       },
       "options": [
         {
@@ -1381,7 +1403,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-9"
       },
       "options": [
         {
@@ -1442,7 +1465,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-10"
       },
       "options": [
         {
@@ -1504,7 +1528,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-11"
       },
       "options": [
         {
@@ -1566,7 +1591,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-12"
       },
       "options": [
         {
@@ -1628,7 +1654,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-13"
       },
       "options": [
         {
@@ -1690,7 +1717,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-14"
       },
       "options": [
         {
@@ -1751,7 +1779,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-15"
       },
       "options": [
         {
@@ -1812,7 +1841,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-15"
       },
       "options": [
         {
@@ -1873,7 +1903,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-15"
       },
       "options": [
         {
@@ -1934,7 +1965,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-average-speed-and-journey-segments-15"
       },
       "options": [
         {
@@ -2000,7 +2032,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-16"
       }
     },
     {
@@ -2039,7 +2072,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-16"
       }
     },
     {
@@ -2074,7 +2108,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-16"
       },
       "options": [
         {
@@ -2136,7 +2171,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-16"
       },
       "options": [
         {
@@ -2199,7 +2235,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-17"
       },
       "options": [
         {
@@ -2262,7 +2299,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-17"
       },
       "options": [
         {
@@ -2325,7 +2363,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-17"
       },
       "options": [
         {
@@ -2388,7 +2427,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-average-speed-and-journey-segments-17"
       },
       "options": [
         {
@@ -2449,7 +2489,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-1"
       },
       "options": [
         {
@@ -2510,7 +2551,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-1"
       },
       "options": [
         {
@@ -2571,7 +2613,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-1"
       },
       "options": [
         {
@@ -2632,7 +2675,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-1"
       },
       "options": [
         {
@@ -2693,7 +2737,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-2"
       },
       "options": [
         {
@@ -2754,7 +2799,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-2"
       },
       "options": [
         {
@@ -2815,7 +2861,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-2"
       },
       "options": [
         {
@@ -2876,7 +2923,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-2"
       },
       "options": [
         {
@@ -2937,7 +2985,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-3"
       },
       "options": [
         {
@@ -2998,7 +3047,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-3"
       },
       "options": [
         {
@@ -3059,7 +3109,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-3"
       },
       "options": [
         {
@@ -3120,7 +3171,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-3"
       },
       "options": [
         {
@@ -3181,7 +3233,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-4"
       },
       "options": [
         {
@@ -3242,7 +3295,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-4"
       },
       "options": [
         {
@@ -3303,7 +3357,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-4"
       },
       "options": [
         {
@@ -3364,7 +3419,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-boats-and-streams-4"
       },
       "options": [
         {
@@ -3425,7 +3481,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-5"
       },
       "options": [
         {
@@ -3486,7 +3543,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-5"
       },
       "options": [
         {
@@ -3547,7 +3605,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-5"
       },
       "options": [
         {
@@ -3608,7 +3667,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-5"
       },
       "options": [
         {
@@ -3669,7 +3729,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-6"
       },
       "options": [
         {
@@ -3730,7 +3791,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-7"
       },
       "options": [
         {
@@ -3791,7 +3853,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-7"
       },
       "options": [
         {
@@ -3852,7 +3915,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-6"
       },
       "options": [
         {
@@ -3914,7 +3978,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-8"
       },
       "options": [
         {
@@ -3976,7 +4041,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-8"
       },
       "options": [
         {
@@ -4038,7 +4104,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-8"
       },
       "options": [
         {
@@ -4100,7 +4167,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-8"
       },
       "options": [
         {
@@ -4162,7 +4230,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-9"
       },
       "options": [
         {
@@ -4224,7 +4293,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-9"
       },
       "options": [
         {
@@ -4286,7 +4356,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-9"
       },
       "options": [
         {
@@ -4348,7 +4419,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-boats-and-streams-9"
       },
       "options": [
         {
@@ -4414,7 +4486,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-10"
       }
     },
     {
@@ -4453,7 +4526,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-10"
       }
     },
     {
@@ -4488,7 +4562,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-10"
       },
       "options": [
         {
@@ -4550,7 +4625,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-11"
       },
       "options": [
         {
@@ -4612,7 +4688,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-12"
       },
       "options": [
         {
@@ -4674,7 +4751,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-13"
       },
       "options": [
         {
@@ -4736,7 +4814,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-14"
       },
       "options": [
         {
@@ -4798,7 +4877,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-boats-and-streams-15"
       },
       "options": [
         {
@@ -4859,7 +4939,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-1"
       },
       "options": [
         {
@@ -4920,7 +5001,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-2"
       },
       "options": [
         {
@@ -4981,7 +5063,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-3"
       },
       "options": [
         {
@@ -5042,7 +5125,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-4"
       },
       "options": [
         {
@@ -5103,7 +5187,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-5"
       },
       "options": [
         {
@@ -5164,7 +5249,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-5"
       },
       "options": [
         {
@@ -5225,7 +5311,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-6"
       },
       "options": [
         {
@@ -5286,7 +5373,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-5"
       },
       "options": [
         {
@@ -5347,7 +5435,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-7"
       },
       "options": [
         {
@@ -5408,7 +5497,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-7"
       },
       "options": [
         {
@@ -5469,7 +5559,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-7"
       },
       "options": [
         {
@@ -5530,7 +5621,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-7"
       },
       "options": [
         {
@@ -5591,7 +5683,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-8"
       },
       "options": [
         {
@@ -5652,7 +5745,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-8"
       },
       "options": [
         {
@@ -5713,7 +5807,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-8"
       },
       "options": [
         {
@@ -5774,7 +5869,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-races-and-circular-tracks-8"
       },
       "options": [
         {
@@ -5836,7 +5932,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-9"
       },
       "options": [
         {
@@ -5898,7 +5995,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-10"
       },
       "options": [
         {
@@ -5960,7 +6058,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-11"
       },
       "options": [
         {
@@ -6022,7 +6121,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-12"
       },
       "options": [
         {
@@ -6084,7 +6184,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-13"
       },
       "options": [
         {
@@ -6146,7 +6247,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-14"
       },
       "options": [
         {
@@ -6208,7 +6310,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-15"
       },
       "options": [
         {
@@ -6270,7 +6373,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-16"
       },
       "options": [
         {
@@ -6331,7 +6435,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-17"
       },
       "options": [
         {
@@ -6392,7 +6497,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-17"
       },
       "options": [
         {
@@ -6453,7 +6559,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-17"
       },
       "options": [
         {
@@ -6514,7 +6621,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-17"
       },
       "options": [
         {
@@ -6575,7 +6683,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-18"
       },
       "options": [
         {
@@ -6636,7 +6745,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-19"
       },
       "options": [
         {
@@ -6697,7 +6807,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-18"
       },
       "options": [
         {
@@ -6758,7 +6869,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-races-and-circular-tracks-19"
       },
       "options": [
         {
@@ -6825,7 +6937,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-20"
       }
     },
     {
@@ -6865,7 +6978,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-21"
       }
     },
     {
@@ -6901,7 +7015,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-22"
       },
       "options": [
         {
@@ -6964,7 +7079,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-23"
       },
       "options": [
         {
@@ -7026,7 +7142,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-24"
       },
       "options": [
         {
@@ -7088,7 +7205,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-25"
       },
       "options": [
         {
@@ -7150,7 +7268,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-26"
       },
       "options": [
         {
@@ -7212,7 +7331,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-races-and-circular-tracks-27"
       },
       "options": [
         {
@@ -7273,7 +7393,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-1"
       },
       "options": [
         {
@@ -7334,7 +7455,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-2"
       },
       "options": [
         {
@@ -7395,7 +7517,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-3"
       },
       "options": [
         {
@@ -7456,7 +7579,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-4"
       },
       "options": [
         {
@@ -7517,7 +7641,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-5"
       },
       "options": [
         {
@@ -7578,7 +7703,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-5"
       },
       "options": [
         {
@@ -7639,7 +7765,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-5"
       },
       "options": [
         {
@@ -7700,7 +7827,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-5"
       },
       "options": [
         {
@@ -7761,7 +7889,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-6"
       },
       "options": [
         {
@@ -7822,7 +7951,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-6"
       },
       "options": [
         {
@@ -7883,7 +8013,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-6"
       },
       "options": [
         {
@@ -7944,7 +8075,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-6"
       },
       "options": [
         {
@@ -8006,7 +8138,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-7"
       },
       "options": [
         {
@@ -8068,7 +8201,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-8"
       },
       "options": [
         {
@@ -8130,7 +8264,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-9"
       },
       "options": [
         {
@@ -8192,7 +8327,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-relative-speed-and-meeting-problems-10"
       },
       "options": [
         {
@@ -8253,7 +8389,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-11"
       },
       "options": [
         {
@@ -8314,7 +8451,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-12"
       },
       "options": [
         {
@@ -8375,7 +8513,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-13"
       },
       "options": [
         {
@@ -8436,7 +8575,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-14"
       },
       "options": [
         {
@@ -8497,7 +8637,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-15"
       },
       "options": [
         {
@@ -8558,7 +8699,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-15"
       },
       "options": [
         {
@@ -8619,7 +8761,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-15"
       },
       "options": [
         {
@@ -8680,7 +8823,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-15"
       },
       "options": [
         {
@@ -8742,7 +8886,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-16"
       },
       "options": [
         {
@@ -8804,7 +8949,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-17"
       },
       "options": [
         {
@@ -8866,7 +9012,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-18"
       },
       "options": [
         {
@@ -8928,7 +9075,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-19"
       },
       "options": [
         {
@@ -8989,7 +9137,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-20"
       },
       "options": [
         {
@@ -9050,7 +9199,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-20"
       },
       "options": [
         {
@@ -9111,7 +9261,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-20"
       },
       "options": [
         {
@@ -9172,7 +9323,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-relative-speed-and-meeting-problems-20"
       },
       "options": [
         {
@@ -9238,7 +9390,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-21"
       }
     },
     {
@@ -9277,7 +9430,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-21"
       }
     },
     {
@@ -9312,7 +9466,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-21"
       },
       "options": [
         {
@@ -9374,7 +9529,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-21"
       },
       "options": [
         {
@@ -9436,7 +9592,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-22"
       },
       "options": [
         {
@@ -9498,7 +9655,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-22"
       },
       "options": [
         {
@@ -9560,7 +9718,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-23"
       },
       "options": [
         {
@@ -9622,7 +9781,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-relative-speed-and-meeting-problems-23"
       },
       "options": [
         {
@@ -9683,7 +9843,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-1"
       },
       "options": [
         {
@@ -9744,7 +9905,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-1"
       },
       "options": [
         {
@@ -9805,7 +9967,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-1"
       },
       "options": [
         {
@@ -9866,7 +10029,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-1"
       },
       "options": [
         {
@@ -9927,7 +10091,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-2"
       },
       "options": [
         {
@@ -9988,7 +10153,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-2"
       },
       "options": [
         {
@@ -10049,7 +10215,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-2"
       },
       "options": [
         {
@@ -10110,7 +10277,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-2"
       },
       "options": [
         {
@@ -10171,7 +10339,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-3"
       },
       "options": [
         {
@@ -10232,7 +10401,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-3"
       },
       "options": [
         {
@@ -10293,7 +10463,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-3"
       },
       "options": [
         {
@@ -10354,7 +10525,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-3"
       },
       "options": [
         {
@@ -10415,7 +10587,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-4"
       },
       "options": [
         {
@@ -10476,7 +10649,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-4"
       },
       "options": [
         {
@@ -10537,7 +10711,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-4"
       },
       "options": [
         {
@@ -10598,7 +10773,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-4"
       },
       "options": [
         {
@@ -10659,7 +10835,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-5"
       },
       "options": [
         {
@@ -10720,7 +10897,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-5"
       },
       "options": [
         {
@@ -10781,7 +10959,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-5"
       },
       "options": [
         {
@@ -10842,7 +11021,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-5"
       },
       "options": [
         {
@@ -10903,7 +11083,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-6"
       },
       "options": [
         {
@@ -10964,7 +11145,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-7"
       },
       "options": [
         {
@@ -11025,7 +11207,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-6"
       },
       "options": [
         {
@@ -11086,7 +11269,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-7"
       },
       "options": [
         {
@@ -11147,7 +11331,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-8"
       },
       "options": [
         {
@@ -11208,7 +11393,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-8"
       },
       "options": [
         {
@@ -11269,7 +11455,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-8"
       },
       "options": [
         {
@@ -11330,7 +11517,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-8"
       },
       "options": [
         {
@@ -11391,7 +11579,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-9"
       },
       "options": [
         {
@@ -11452,7 +11641,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-9"
       },
       "options": [
         {
@@ -11513,7 +11703,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-9"
       },
       "options": [
         {
@@ -11574,7 +11765,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-9"
       },
       "options": [
         {
@@ -11640,7 +11832,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-10"
       }
     },
     {
@@ -11679,7 +11872,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-10"
       }
     },
     {
@@ -11714,7 +11908,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-10"
       },
       "options": [
         {
@@ -11776,7 +11971,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-10"
       },
       "options": [
         {
@@ -11838,7 +12034,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-11"
       },
       "options": [
         {
@@ -11900,7 +12097,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-11"
       },
       "options": [
         {
@@ -11962,7 +12160,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-11"
       },
       "options": [
         {
@@ -12024,7 +12223,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "STD-trains-crossing-platforms-and-each-other-11"
       },
       "options": [
         {

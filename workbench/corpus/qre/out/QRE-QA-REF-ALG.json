@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-1"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-1"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-1"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-2"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-2"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-2"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-2"
       },
       "options": [
         {
@@ -527,7 +535,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-3"
       },
       "options": [
         {
@@ -588,7 +597,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-4"
       },
       "options": [
         {
@@ -649,7 +659,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-5"
       },
       "options": [
         {
@@ -710,7 +721,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-6"
       },
       "options": [
         {
@@ -771,7 +783,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-7"
       },
       "options": [
         {
@@ -832,7 +845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-7"
       },
       "options": [
         {
@@ -893,7 +907,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-7"
       },
       "options": [
         {
@@ -954,7 +969,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-7"
       },
       "options": [
         {
@@ -1015,7 +1031,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-8"
       },
       "options": [
         {
@@ -1076,7 +1093,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-8"
       },
       "options": [
         {
@@ -1137,7 +1155,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-8"
       },
       "options": [
         {
@@ -1198,7 +1217,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-8"
       },
       "options": [
         {
@@ -1259,7 +1279,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-9"
       },
       "options": [
         {
@@ -1320,7 +1341,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-9"
       },
       "options": [
         {
@@ -1381,7 +1403,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-9"
       },
       "options": [
         {
@@ -1442,7 +1465,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-9"
       },
       "options": [
         {
@@ -1503,7 +1527,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-10"
       },
       "options": [
         {
@@ -1564,7 +1589,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-10"
       },
       "options": [
         {
@@ -1625,7 +1651,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-10"
       },
       "options": [
         {
@@ -1686,7 +1713,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-10"
       },
       "options": [
         {
@@ -1748,7 +1776,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-11"
       },
       "options": [
         {
@@ -1810,7 +1839,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-11"
       },
       "options": [
         {
@@ -1872,7 +1902,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-11"
       },
       "options": [
         {
@@ -1934,7 +1965,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-11"
       },
       "options": [
         {
@@ -2001,7 +2033,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-12"
       }
     },
     {
@@ -2041,7 +2074,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-12"
       }
     },
     {
@@ -2077,7 +2111,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-12"
       },
       "options": [
         {
@@ -2140,7 +2175,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-12"
       },
       "options": [
         {
@@ -2203,7 +2239,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-13"
       },
       "options": [
         {
@@ -2266,7 +2303,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-13"
       },
       "options": [
         {
@@ -2329,7 +2367,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-14"
       },
       "options": [
         {
@@ -2392,7 +2431,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-algebraic-identities-and-factorisation-15"
       },
       "options": [
         {
@@ -2453,7 +2493,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-1"
       },
       "options": [
         {
@@ -2514,7 +2555,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-1"
       },
       "options": [
         {
@@ -2575,7 +2617,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-2"
       },
       "options": [
         {
@@ -2636,7 +2679,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-1"
       },
       "options": [
         {
@@ -2697,7 +2741,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-3"
       },
       "options": [
         {
@@ -2758,7 +2803,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-3"
       },
       "options": [
         {
@@ -2819,7 +2865,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-3"
       },
       "options": [
         {
@@ -2880,7 +2927,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-3"
       },
       "options": [
         {
@@ -2941,7 +2989,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-4"
       },
       "options": [
         {
@@ -3002,7 +3051,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-5"
       },
       "options": [
         {
@@ -3063,7 +3113,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-4"
       },
       "options": [
         {
@@ -3124,7 +3175,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-4"
       },
       "options": [
         {
@@ -3185,7 +3237,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-6"
       },
       "options": [
         {
@@ -3246,7 +3299,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-7"
       },
       "options": [
         {
@@ -3307,7 +3361,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-8"
       },
       "options": [
         {
@@ -3368,7 +3423,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-inequalities-and-relationship-determination-6"
       },
       "options": [
         {
@@ -3429,7 +3485,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-9"
       },
       "options": [
         {
@@ -3490,7 +3547,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-10"
       },
       "options": [
         {
@@ -3551,7 +3609,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-9"
       },
       "options": [
         {
@@ -3612,7 +3671,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-10"
       },
       "options": [
         {
@@ -3673,7 +3733,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-11"
       },
       "options": [
         {
@@ -3734,7 +3795,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-12"
       },
       "options": [
         {
@@ -3795,7 +3857,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-11"
       },
       "options": [
         {
@@ -3856,7 +3919,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-13"
       },
       "options": [
         {
@@ -3917,7 +3981,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-14"
       },
       "options": [
         {
@@ -3978,7 +4043,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-14"
       },
       "options": [
         {
@@ -4039,7 +4105,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-14"
       },
       "options": [
         {
@@ -4100,7 +4167,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-14"
       },
       "options": [
         {
@@ -4161,7 +4229,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-15"
       },
       "options": [
         {
@@ -4222,7 +4291,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-16"
       },
       "options": [
         {
@@ -4283,7 +4353,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-15"
       },
       "options": [
         {
@@ -4344,7 +4415,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-inequalities-and-relationship-determination-17"
       },
       "options": [
         {
@@ -4406,7 +4478,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-18"
       },
       "options": [
         {
@@ -4468,7 +4541,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-19"
       },
       "options": [
         {
@@ -4530,7 +4604,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-20"
       },
       "options": [
         {
@@ -4592,7 +4667,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-21"
       },
       "options": [
         {
@@ -4658,7 +4734,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-22"
       }
     },
     {
@@ -4697,7 +4774,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-22"
       }
     },
     {
@@ -4732,7 +4810,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-22"
       },
       "options": [
         {
@@ -4794,7 +4873,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-inequalities-and-relationship-determination-22"
       },
       "options": [
         {
@@ -4855,7 +4935,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-1"
       },
       "options": [
         {
@@ -4916,7 +4997,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-1"
       },
       "options": [
         {
@@ -4977,7 +5059,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-1"
       },
       "options": [
         {
@@ -5038,7 +5121,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-1"
       },
       "options": [
         {
@@ -5099,7 +5183,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-2"
       },
       "options": [
         {
@@ -5160,7 +5245,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-2"
       },
       "options": [
         {
@@ -5221,7 +5307,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-2"
       },
       "options": [
         {
@@ -5282,7 +5369,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-2"
       },
       "options": [
         {
@@ -5343,7 +5431,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-3"
       },
       "options": [
         {
@@ -5404,7 +5493,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-3"
       },
       "options": [
         {
@@ -5465,7 +5555,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-3"
       },
       "options": [
         {
@@ -5526,7 +5617,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-4"
       },
       "options": [
         {
@@ -5587,7 +5679,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-5"
       },
       "options": [
         {
@@ -5648,7 +5741,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-5"
       },
       "options": [
         {
@@ -5709,7 +5803,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-5"
       },
       "options": [
         {
@@ -5770,7 +5865,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-5"
       },
       "options": [
         {
@@ -5831,7 +5927,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-6"
       },
       "options": [
         {
@@ -5892,7 +5989,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-6"
       },
       "options": [
         {
@@ -5953,7 +6051,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-6"
       },
       "options": [
         {
@@ -6014,7 +6113,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-6"
       },
       "options": [
         {
@@ -6075,7 +6175,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-7"
       },
       "options": [
         {
@@ -6136,7 +6237,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-7"
       },
       "options": [
         {
@@ -6197,7 +6299,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-7"
       },
       "options": [
         {
@@ -6258,7 +6361,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-7"
       },
       "options": [
         {
@@ -6319,7 +6423,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-8"
       },
       "options": [
         {
@@ -6380,7 +6485,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-8"
       },
       "options": [
         {
@@ -6441,7 +6547,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-8"
       },
       "options": [
         {
@@ -6502,7 +6609,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-8"
       },
       "options": [
         {
@@ -6563,7 +6671,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-9"
       },
       "options": [
         {
@@ -6624,7 +6733,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-9"
       },
       "options": [
         {
@@ -6685,7 +6795,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-9"
       },
       "options": [
         {
@@ -6746,7 +6857,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-10"
       },
       "options": [
         {
@@ -6813,7 +6925,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-11"
       }
     },
     {
@@ -6853,7 +6966,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-12"
       }
     },
     {
@@ -6889,7 +7003,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-11"
       },
       "options": [
         {
@@ -6952,7 +7067,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-13"
       },
       "options": [
         {
@@ -7014,7 +7130,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-14"
       },
       "options": [
         {
@@ -7076,7 +7193,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-14"
       },
       "options": [
         {
@@ -7138,7 +7256,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-14"
       },
       "options": [
         {
@@ -7200,7 +7319,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-linear-equations-in-one-and-two-variables-14"
       },
       "options": [
         {
@@ -7262,7 +7382,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -7324,7 +7445,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -7386,7 +7508,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -7448,7 +7571,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -7510,7 +7634,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-2"
       },
       "options": [
         {
@@ -7572,7 +7697,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-2"
       },
       "options": [
         {
@@ -7634,7 +7760,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-2"
       },
       "options": [
         {
@@ -7696,7 +7823,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-2"
       },
       "options": [
         {
@@ -7758,7 +7886,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-3"
       },
       "options": [
         {
@@ -7820,7 +7949,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-4"
       },
       "options": [
         {
@@ -7882,7 +8012,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-3"
       },
       "options": [
         {
@@ -7944,7 +8075,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-5"
       },
       "options": [
         {
@@ -8006,7 +8138,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-6"
       },
       "options": [
         {
@@ -8068,7 +8201,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-7"
       },
       "options": [
         {
@@ -8130,7 +8264,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-6"
       },
       "options": [
         {
@@ -8192,7 +8327,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-8"
       },
       "options": [
         {
@@ -8254,7 +8390,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -8316,7 +8453,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-10"
       },
       "options": [
         {
@@ -8378,7 +8516,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-11"
       },
       "options": [
         {
@@ -8440,7 +8579,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -8502,7 +8642,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -8564,7 +8705,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-12"
       },
       "options": [
         {
@@ -8626,7 +8768,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -8688,7 +8831,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-13"
       },
       "options": [
         {
@@ -8750,7 +8894,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -8812,7 +8957,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-2"
       },
       "options": [
         {
@@ -8874,7 +9020,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -8936,7 +9083,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-1"
       },
       "options": [
         {
@@ -8998,7 +9146,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-14"
       },
       "options": [
         {
@@ -9060,7 +9209,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-15"
       },
       "options": [
         {
@@ -9122,7 +9272,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-12"
       },
       "options": [
         {
@@ -9184,7 +9335,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-9"
       },
       "options": [
         {
@@ -9247,7 +9399,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-16"
       },
       "options": [
         {
@@ -9310,7 +9463,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-16"
       },
       "options": [
         {
@@ -9373,7 +9527,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-16"
       },
       "options": [
         {
@@ -9436,7 +9591,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-16"
       },
       "options": [
         {
@@ -9499,7 +9655,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-14"
       },
       "options": [
         {
@@ -9562,7 +9719,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-17"
       },
       "options": [
         {
@@ -9625,7 +9783,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-11"
       },
       "options": [
         {
@@ -9688,7 +9847,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-quadratic-equations-root-comparison-x-vs-y-18"
       },
       "options": [
         {
@@ -9749,7 +9909,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-1"
       },
       "options": [
         {
@@ -9810,7 +9971,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-1"
       },
       "options": [
         {
@@ -9871,7 +10033,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-1"
       },
       "options": [
         {
@@ -9932,7 +10095,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-1"
       },
       "options": [
         {
@@ -9993,7 +10157,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-2"
       },
       "options": [
         {
@@ -10054,7 +10219,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-3"
       },
       "options": [
         {
@@ -10115,7 +10281,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-4"
       },
       "options": [
         {
@@ -10176,7 +10343,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-5"
       },
       "options": [
         {
@@ -10237,7 +10405,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-6"
       },
       "options": [
         {
@@ -10298,7 +10467,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-6"
       },
       "options": [
         {
@@ -10359,7 +10529,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-6"
       },
       "options": [
         {
@@ -10420,7 +10591,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-6"
       },
       "options": [
         {
@@ -10482,7 +10654,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-7"
       },
       "options": [
         {
@@ -10544,7 +10717,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-8"
       },
       "options": [
         {
@@ -10606,7 +10780,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-7"
       },
       "options": [
         {
@@ -10668,7 +10843,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-8"
       },
       "options": [
         {
@@ -10729,7 +10905,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-9"
       },
       "options": [
         {
@@ -10790,7 +10967,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-9"
       },
       "options": [
         {
@@ -10851,7 +11029,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-9"
       },
       "options": [
         {
@@ -10912,7 +11091,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-9"
       },
       "options": [
         {
@@ -10973,7 +11153,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-10"
       },
       "options": [
         {
@@ -11034,7 +11215,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-10"
       },
       "options": [
         {
@@ -11095,7 +11277,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-10"
       },
       "options": [
         {
@@ -11156,7 +11339,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-10"
       },
       "options": [
         {
@@ -11217,7 +11401,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-11"
       },
       "options": [
         {
@@ -11278,7 +11463,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-12"
       },
       "options": [
         {
@@ -11339,7 +11525,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-13"
       },
       "options": [
         {
@@ -11400,7 +11587,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-14"
       },
       "options": [
         {
@@ -11461,7 +11649,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-15"
       },
       "options": [
         {
@@ -11522,7 +11711,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-16"
       },
       "options": [
         {
@@ -11583,7 +11773,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-15"
       },
       "options": [
         {
@@ -11644,7 +11835,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-15"
       },
       "options": [
         {
@@ -11706,7 +11898,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-17"
       },
       "options": [
         {
@@ -11768,7 +11961,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-17"
       },
       "options": [
         {
@@ -11830,7 +12024,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-17"
       },
       "options": [
         {
@@ -11892,7 +12087,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-17"
       },
       "options": [
         {
@@ -11958,7 +12154,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-18"
       }
     },
     {
@@ -11997,7 +12194,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-18"
       }
     },
     {
@@ -12032,7 +12230,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-18"
       },
       "options": [
         {
@@ -12094,7 +12293,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "ALG-simultaneous-equations-from-word-conditions-18"
       },
       "options": [
         {

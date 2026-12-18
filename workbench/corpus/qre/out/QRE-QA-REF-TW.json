@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-2"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-3"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-4"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-5"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-6"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-7"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-8"
       },
       "options": [
         {
@@ -528,7 +536,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-9"
       },
       "options": [
         {
@@ -590,7 +599,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-9"
       },
       "options": [
         {
@@ -652,7 +662,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-9"
       },
       "options": [
         {
@@ -714,7 +725,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-9"
       },
       "options": [
         {
@@ -775,7 +787,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-10"
       },
       "options": [
         {
@@ -836,7 +849,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-11"
       },
       "options": [
         {
@@ -897,7 +911,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-12"
       },
       "options": [
         {
@@ -958,7 +973,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-10"
       },
       "options": [
         {
@@ -1019,7 +1035,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-13"
       },
       "options": [
         {
@@ -1080,7 +1097,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-14"
       },
       "options": [
         {
@@ -1141,7 +1159,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-15"
       },
       "options": [
         {
@@ -1202,7 +1221,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-16"
       },
       "options": [
         {
@@ -1263,7 +1283,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-17"
       },
       "options": [
         {
@@ -1324,7 +1345,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-17"
       },
       "options": [
         {
@@ -1385,7 +1407,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-17"
       },
       "options": [
         {
@@ -1446,7 +1469,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-17"
       },
       "options": [
         {
@@ -1508,7 +1532,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-18"
       },
       "options": [
         {
@@ -1570,7 +1595,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-19"
       },
       "options": [
         {
@@ -1632,7 +1658,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-20"
       },
       "options": [
         {
@@ -1694,7 +1721,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-21"
       },
       "options": [
         {
@@ -1755,7 +1783,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-22"
       },
       "options": [
         {
@@ -1816,7 +1845,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-23"
       },
       "options": [
         {
@@ -1877,7 +1907,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-24"
       },
       "options": [
         {
@@ -1938,7 +1969,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-25"
       },
       "options": [
         {
@@ -2005,7 +2037,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-26"
       }
     },
     {
@@ -2045,7 +2078,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-27"
       }
     },
     {
@@ -2081,7 +2115,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-28"
       },
       "options": [
         {
@@ -2144,7 +2179,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-29"
       },
       "options": [
         {
@@ -2207,7 +2243,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-30"
       },
       "options": [
         {
@@ -2270,7 +2307,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-31"
       },
       "options": [
         {
@@ -2333,7 +2371,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-32"
       },
       "options": [
         {
@@ -2396,7 +2435,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-efficiency-comparison-and-relative-capacity-33"
       },
       "options": [
         {
@@ -2457,7 +2497,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-1"
       },
       "options": [
         {
@@ -2518,7 +2559,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-2"
       },
       "options": [
         {
@@ -2579,7 +2621,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-3"
       },
       "options": [
         {
@@ -2640,7 +2683,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-4"
       },
       "options": [
         {
@@ -2701,7 +2745,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-5"
       },
       "options": [
         {
@@ -2762,7 +2807,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-6"
       },
       "options": [
         {
@@ -2823,7 +2869,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-7"
       },
       "options": [
         {
@@ -2884,7 +2931,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-8"
       },
       "options": [
         {
@@ -2945,7 +2993,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-9"
       },
       "options": [
         {
@@ -3006,7 +3055,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-9"
       },
       "options": [
         {
@@ -3067,7 +3117,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-9"
       },
       "options": [
         {
@@ -3128,7 +3179,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-9"
       },
       "options": [
         {
@@ -3189,7 +3241,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-10"
       },
       "options": [
         {
@@ -3250,7 +3303,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-11"
       },
       "options": [
         {
@@ -3311,7 +3365,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-12"
       },
       "options": [
         {
@@ -3372,7 +3427,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-individual-and-combined-work-rates-13"
       },
       "options": [
         {
@@ -3433,7 +3489,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-14"
       },
       "options": [
         {
@@ -3494,7 +3551,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-15"
       },
       "options": [
         {
@@ -3555,7 +3613,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-16"
       },
       "options": [
         {
@@ -3616,7 +3675,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-17"
       },
       "options": [
         {
@@ -3678,7 +3738,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-18"
       },
       "options": [
         {
@@ -3740,7 +3801,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-18"
       },
       "options": [
         {
@@ -3802,7 +3864,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-19"
       },
       "options": [
         {
@@ -3864,7 +3927,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-18"
       },
       "options": [
         {
@@ -3925,7 +3989,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-20"
       },
       "options": [
         {
@@ -3986,7 +4051,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-20"
       },
       "options": [
         {
@@ -4047,7 +4113,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-20"
       },
       "options": [
         {
@@ -4108,7 +4175,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-20"
       },
       "options": [
         {
@@ -4170,7 +4238,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-21"
       },
       "options": [
         {
@@ -4232,7 +4301,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-22"
       },
       "options": [
         {
@@ -4294,7 +4364,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-23"
       },
       "options": [
         {
@@ -4356,7 +4427,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-individual-and-combined-work-rates-24"
       },
       "options": [
         {
@@ -4423,7 +4495,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-25"
       }
     },
     {
@@ -4463,7 +4536,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-26"
       }
     },
     {
@@ -4499,7 +4573,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-27"
       },
       "options": [
         {
@@ -4562,7 +4637,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-28"
       },
       "options": [
         {
@@ -4625,7 +4701,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-29"
       },
       "options": [
         {
@@ -4688,7 +4765,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-30"
       },
       "options": [
         {
@@ -4751,7 +4829,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-31"
       },
       "options": [
         {
@@ -4814,7 +4893,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-individual-and-combined-work-rates-32"
       },
       "options": [
         {
@@ -4875,7 +4955,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-1"
       },
       "options": [
         {
@@ -4936,7 +5017,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-2"
       },
       "options": [
         {
@@ -4997,7 +5079,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-3"
       },
       "options": [
         {
@@ -5058,7 +5141,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-4"
       },
       "options": [
         {
@@ -5119,7 +5203,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-5"
       },
       "options": [
         {
@@ -5180,7 +5265,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-5"
       },
       "options": [
         {
@@ -5241,7 +5327,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-5"
       },
       "options": [
         {
@@ -5302,7 +5389,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-5"
       },
       "options": [
         {
@@ -5363,7 +5451,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-6"
       },
       "options": [
         {
@@ -5424,7 +5513,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-7"
       },
       "options": [
         {
@@ -5485,7 +5575,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-8"
       },
       "options": [
         {
@@ -5546,7 +5637,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-9"
       },
       "options": [
         {
@@ -5607,7 +5699,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-10"
       },
       "options": [
         {
@@ -5668,7 +5761,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-11"
       },
       "options": [
         {
@@ -5729,7 +5823,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-12"
       },
       "options": [
         {
@@ -5790,7 +5885,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-13"
       },
       "options": [
         {
@@ -5852,7 +5948,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-14"
       },
       "options": [
         {
@@ -5914,7 +6011,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-15"
       },
       "options": [
         {
@@ -5976,7 +6074,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-16"
       },
       "options": [
         {
@@ -6038,7 +6137,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-17"
       },
       "options": [
         {
@@ -6099,7 +6199,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-18"
       },
       "options": [
         {
@@ -6160,7 +6261,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-19"
       },
       "options": [
         {
@@ -6221,7 +6323,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-20"
       },
       "options": [
         {
@@ -6282,7 +6385,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-21"
       },
       "options": [
         {
@@ -6343,7 +6447,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-22"
       },
       "options": [
         {
@@ -6404,7 +6509,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-23"
       },
       "options": [
         {
@@ -6465,7 +6571,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-22"
       },
       "options": [
         {
@@ -6526,7 +6633,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-23"
       },
       "options": [
         {
@@ -6587,7 +6695,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-24"
       },
       "options": [
         {
@@ -6648,7 +6757,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-25"
       },
       "options": [
         {
@@ -6709,7 +6819,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-26"
       },
       "options": [
         {
@@ -6770,7 +6881,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-27"
       },
       "options": [
         {
@@ -6837,7 +6949,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-28"
       }
     },
     {
@@ -6877,7 +6990,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-29"
       }
     },
     {
@@ -6913,7 +7027,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-30"
       },
       "options": [
         {
@@ -6976,7 +7091,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-31"
       },
       "options": [
         {
@@ -7038,7 +7154,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-32"
       },
       "options": [
         {
@@ -7100,7 +7217,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-33"
       },
       "options": [
         {
@@ -7162,7 +7280,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-34"
       },
       "options": [
         {
@@ -7224,7 +7343,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-partial-work-and-remaining-work-problems-35"
       },
       "options": [
         {
@@ -7285,7 +7405,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-1"
       },
       "options": [
         {
@@ -7346,7 +7467,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-1"
       },
       "options": [
         {
@@ -7407,7 +7529,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-1"
       },
       "options": [
         {
@@ -7468,7 +7591,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-1"
       },
       "options": [
         {
@@ -7529,7 +7653,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-2"
       },
       "options": [
         {
@@ -7590,7 +7715,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-2"
       },
       "options": [
         {
@@ -7651,7 +7777,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-2"
       },
       "options": [
         {
@@ -7712,7 +7839,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-2"
       },
       "options": [
         {
@@ -7773,7 +7901,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-3"
       },
       "options": [
         {
@@ -7834,7 +7963,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-3"
       },
       "options": [
         {
@@ -7895,7 +8025,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-3"
       },
       "options": [
         {
@@ -7956,7 +8087,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-3"
       },
       "options": [
         {
@@ -8017,7 +8149,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-4"
       },
       "options": [
         {
@@ -8078,7 +8211,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-4"
       },
       "options": [
         {
@@ -8139,7 +8273,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-4"
       },
       "options": [
         {
@@ -8200,7 +8335,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "TW-pipes-and-cisterns-4"
       },
       "options": [
         {
@@ -8261,7 +8397,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-5"
       },
       "options": [
         {
@@ -8322,7 +8459,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-5"
       },
       "options": [
         {
@@ -8383,7 +8521,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-5"
       },
       "options": [
         {
@@ -8444,7 +8583,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-5"
       },
       "options": [
         {
@@ -8505,7 +8645,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-6"
       },
       "options": [
         {
@@ -8566,7 +8707,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-6"
       },
       "options": [
         {
@@ -8627,7 +8769,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-6"
       },
       "options": [
         {
@@ -8688,7 +8831,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-6"
       },
       "options": [
         {
@@ -8749,7 +8893,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-7"
       },
       "options": [
         {
@@ -8810,7 +8955,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-7"
       },
       "options": [
         {
@@ -8872,7 +9018,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-7"
       },
       "options": [
         {
@@ -8933,7 +9080,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-7"
       },
       "options": [
         {
@@ -8995,7 +9143,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-8"
       },
       "options": [
         {
@@ -9057,7 +9206,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-8"
       },
       "options": [
         {
@@ -9119,7 +9269,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-8"
       },
       "options": [
         {
@@ -9181,7 +9332,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "TW-pipes-and-cisterns-8"
       },
       "options": [
         {
@@ -9248,7 +9400,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-9"
       }
     },
     {
@@ -9288,7 +9441,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-9"
       }
     },
     {
@@ -9324,7 +9478,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-9"
       },
       "options": [
         {
@@ -9387,7 +9542,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-9"
       },
       "options": [
         {
@@ -9450,7 +9606,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-10"
       },
       "options": [
         {
@@ -9513,7 +9670,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-10"
       },
       "options": [
         {
@@ -9576,7 +9734,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-10"
       },
       "options": [
         {
@@ -9639,7 +9798,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "TW-pipes-and-cisterns-10"
       },
       "options": [
         {

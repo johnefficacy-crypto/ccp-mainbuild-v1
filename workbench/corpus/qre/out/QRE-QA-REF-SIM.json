@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-1"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-1"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-1"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-2"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-2"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-2"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-2"
       },
       "options": [
         {
@@ -527,7 +535,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-3"
       },
       "options": [
         {
@@ -588,7 +597,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-3"
       },
       "options": [
         {
@@ -649,7 +659,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-3"
       },
       "options": [
         {
@@ -710,7 +721,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-3"
       },
       "options": [
         {
@@ -771,7 +783,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-4"
       },
       "options": [
         {
@@ -832,7 +845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-4"
       },
       "options": [
         {
@@ -893,7 +907,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-4"
       },
       "options": [
         {
@@ -954,7 +969,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-4"
       },
       "options": [
         {
@@ -1015,7 +1031,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-5"
       },
       "options": [
         {
@@ -1076,7 +1093,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-5"
       },
       "options": [
         {
@@ -1137,7 +1155,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-5"
       },
       "options": [
         {
@@ -1198,7 +1217,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-5"
       },
       "options": [
         {
@@ -1260,7 +1280,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-6"
       },
       "options": [
         {
@@ -1322,7 +1343,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-6"
       },
       "options": [
         {
@@ -1384,7 +1406,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-6"
       },
       "options": [
         {
@@ -1446,7 +1469,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-6"
       },
       "options": [
         {
@@ -1507,7 +1531,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-7"
       },
       "options": [
         {
@@ -1568,7 +1593,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-7"
       },
       "options": [
         {
@@ -1629,7 +1655,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-7"
       },
       "options": [
         {
@@ -1690,7 +1717,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-7"
       },
       "options": [
         {
@@ -1752,7 +1780,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-8"
       },
       "options": [
         {
@@ -1814,7 +1843,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-8"
       },
       "options": [
         {
@@ -1876,7 +1906,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-8"
       },
       "options": [
         {
@@ -1938,7 +1969,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-8"
       },
       "options": [
         {
@@ -2000,7 +2032,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-9"
       },
       "options": [
         {
@@ -2062,7 +2095,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-9"
       },
       "options": [
         {
@@ -2124,7 +2158,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-9"
       },
       "options": [
         {
@@ -2186,7 +2221,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-9"
       },
       "options": [
         {
@@ -2253,7 +2289,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-10"
       }
     },
     {
@@ -2293,7 +2330,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-10"
       }
     },
     {
@@ -2329,7 +2367,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-10"
       },
       "options": [
         {
@@ -2392,7 +2431,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-approximation-with-decimals-and-surds-10"
       },
       "options": [
         {
@@ -2453,7 +2493,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-1"
       },
       "options": [
         {
@@ -2514,7 +2555,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-1"
       },
       "options": [
         {
@@ -2575,7 +2617,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-1"
       },
       "options": [
         {
@@ -2636,7 +2679,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-1"
       },
       "options": [
         {
@@ -2698,7 +2742,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-2"
       },
       "options": [
         {
@@ -2760,7 +2805,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-2"
       },
       "options": [
         {
@@ -2822,7 +2868,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-2"
       },
       "options": [
         {
@@ -2884,7 +2931,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-2"
       },
       "options": [
         {
@@ -2945,7 +2993,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-3"
       },
       "options": [
         {
@@ -3006,7 +3055,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-3"
       },
       "options": [
         {
@@ -3067,7 +3117,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-3"
       },
       "options": [
         {
@@ -3128,7 +3179,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-3"
       },
       "options": [
         {
@@ -3189,7 +3241,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-4"
       },
       "options": [
         {
@@ -3250,7 +3303,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-4"
       },
       "options": [
         {
@@ -3311,7 +3365,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-4"
       },
       "options": [
         {
@@ -3372,7 +3427,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-bodmas-and-order-of-operations-4"
       },
       "options": [
         {
@@ -3434,7 +3490,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-5"
       },
       "options": [
         {
@@ -3496,7 +3553,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-5"
       },
       "options": [
         {
@@ -3558,7 +3616,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-5"
       },
       "options": [
         {
@@ -3620,7 +3679,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-5"
       },
       "options": [
         {
@@ -3682,7 +3742,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-6"
       },
       "options": [
         {
@@ -3744,7 +3805,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-6"
       },
       "options": [
         {
@@ -3806,7 +3868,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-6"
       },
       "options": [
         {
@@ -3868,7 +3931,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-6"
       },
       "options": [
         {
@@ -3929,7 +3993,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-7"
       },
       "options": [
         {
@@ -3990,7 +4055,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-8"
       },
       "options": [
         {
@@ -4051,7 +4117,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-9"
       },
       "options": [
         {
@@ -4112,7 +4179,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-10"
       },
       "options": [
         {
@@ -4173,7 +4241,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-11"
       },
       "options": [
         {
@@ -4234,7 +4303,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-12"
       },
       "options": [
         {
@@ -4295,7 +4365,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-13"
       },
       "options": [
         {
@@ -4356,7 +4427,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-bodmas-and-order-of-operations-14"
       },
       "options": [
         {
@@ -4419,7 +4491,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-15"
       },
       "options": [
         {
@@ -4482,7 +4555,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-15"
       },
       "options": [
         {
@@ -4545,7 +4619,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-15"
       },
       "options": [
         {
@@ -4608,7 +4683,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-15"
       },
       "options": [
         {
@@ -4675,7 +4751,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-16"
       }
     },
     {
@@ -4715,7 +4792,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-16"
       }
     },
     {
@@ -4751,7 +4829,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-16"
       },
       "options": [
         {
@@ -4814,7 +4893,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-bodmas-and-order-of-operations-16"
       },
       "options": [
         {
@@ -4874,7 +4954,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-1"
       },
       "options": [
         {
@@ -4934,7 +5015,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-1"
       },
       "options": [
         {
@@ -4994,7 +5076,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-1"
       },
       "options": [
         {
@@ -5054,7 +5137,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-1"
       },
       "options": [
         {
@@ -5115,7 +5199,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-2"
       },
       "options": [
         {
@@ -5176,7 +5261,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-2"
       },
       "options": [
         {
@@ -5237,7 +5323,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-2"
       },
       "options": [
         {
@@ -5298,7 +5385,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-2"
       },
       "options": [
         {
@@ -5359,7 +5447,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-3"
       },
       "options": [
         {
@@ -5420,7 +5509,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-3"
       },
       "options": [
         {
@@ -5481,7 +5571,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-3"
       },
       "options": [
         {
@@ -5542,7 +5633,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-3"
       },
       "options": [
         {
@@ -5604,7 +5696,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-4"
       },
       "options": [
         {
@@ -5666,7 +5759,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-4"
       },
       "options": [
         {
@@ -5728,7 +5822,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-4"
       },
       "options": [
         {
@@ -5790,7 +5885,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-4"
       },
       "options": [
         {
@@ -5852,7 +5948,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-5"
       },
       "options": [
         {
@@ -5914,7 +6011,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-5"
       },
       "options": [
         {
@@ -5976,7 +6074,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-5"
       },
       "options": [
         {
@@ -6038,7 +6137,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-5"
       },
       "options": [
         {
@@ -6100,7 +6200,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-6"
       },
       "options": [
         {
@@ -6162,7 +6263,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-6"
       },
       "options": [
         {
@@ -6224,7 +6326,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-6"
       },
       "options": [
         {
@@ -6286,7 +6389,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-6"
       },
       "options": [
         {
@@ -6347,7 +6451,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-7"
       },
       "options": [
         {
@@ -6408,7 +6513,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-7"
       },
       "options": [
         {
@@ -6469,7 +6575,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-7"
       },
       "options": [
         {
@@ -6530,7 +6637,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-7"
       },
       "options": [
         {
@@ -6591,7 +6699,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-8"
       },
       "options": [
         {
@@ -6652,7 +6761,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-8"
       },
       "options": [
         {
@@ -6713,7 +6823,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-8"
       },
       "options": [
         {
@@ -6774,7 +6885,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-8"
       },
       "options": [
         {
@@ -6837,7 +6949,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-9"
       },
       "options": [
         {
@@ -6900,7 +7013,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-9"
       },
       "options": [
         {
@@ -6963,7 +7077,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-9"
       },
       "options": [
         {
@@ -7026,7 +7141,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-9"
       },
       "options": [
         {
@@ -7092,7 +7208,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-10"
       }
     },
     {
@@ -7131,7 +7248,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-10"
       }
     },
     {
@@ -7166,7 +7284,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-10"
       },
       "options": [
         {
@@ -7228,7 +7347,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-fraction-and-percentage-equivalents-10"
       },
       "options": [
         {
@@ -7289,7 +7409,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-1"
       },
       "options": [
         {
@@ -7350,7 +7471,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-1"
       },
       "options": [
         {
@@ -7411,7 +7533,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-1"
       },
       "options": [
         {
@@ -7472,7 +7595,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-1"
       },
       "options": [
         {
@@ -7533,7 +7657,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-2"
       },
       "options": [
         {
@@ -7594,7 +7719,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-2"
       },
       "options": [
         {
@@ -7655,7 +7781,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-2"
       },
       "options": [
         {
@@ -7716,7 +7843,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-2"
       },
       "options": [
         {
@@ -7777,7 +7905,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-3"
       },
       "options": [
         {
@@ -7838,7 +7967,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-3"
       },
       "options": [
         {
@@ -7899,7 +8029,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-3"
       },
       "options": [
         {
@@ -7960,7 +8091,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-3"
       },
       "options": [
         {
@@ -8021,7 +8153,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-4"
       },
       "options": [
         {
@@ -8082,7 +8215,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-4"
       },
       "options": [
         {
@@ -8143,7 +8277,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-4"
       },
       "options": [
         {
@@ -8204,7 +8339,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-missing-term-simplification-find-4"
       },
       "options": [
         {
@@ -8265,7 +8401,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-5"
       },
       "options": [
         {
@@ -8326,7 +8463,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-5"
       },
       "options": [
         {
@@ -8387,7 +8525,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-5"
       },
       "options": [
         {
@@ -8448,7 +8587,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-5"
       },
       "options": [
         {
@@ -8510,7 +8650,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-6"
       },
       "options": [
         {
@@ -8572,7 +8713,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-6"
       },
       "options": [
         {
@@ -8634,7 +8776,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-6"
       },
       "options": [
         {
@@ -8696,7 +8839,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-6"
       },
       "options": [
         {
@@ -8757,7 +8901,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-7"
       },
       "options": [
         {
@@ -8818,7 +8963,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-7"
       },
       "options": [
         {
@@ -8879,7 +9025,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-7"
       },
       "options": [
         {
@@ -8940,7 +9087,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-7"
       },
       "options": [
         {
@@ -9002,7 +9150,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-8"
       },
       "options": [
         {
@@ -9064,7 +9213,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-8"
       },
       "options": [
         {
@@ -9126,7 +9276,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-8"
       },
       "options": [
         {
@@ -9188,7 +9339,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-missing-term-simplification-find-8"
       },
       "options": [
         {
@@ -9254,7 +9406,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-9"
       }
     },
     {
@@ -9293,7 +9446,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-9"
       }
     },
     {
@@ -9328,7 +9482,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-9"
       },
       "options": [
         {
@@ -9390,7 +9545,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-9"
       },
       "options": [
         {
@@ -9453,7 +9609,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-10"
       },
       "options": [
         {
@@ -9516,7 +9673,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-10"
       },
       "options": [
         {
@@ -9579,7 +9737,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-10"
       },
       "options": [
         {
@@ -9642,7 +9801,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-missing-term-simplification-find-10"
       },
       "options": [
         {
@@ -9703,7 +9863,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-1"
       },
       "options": [
         {
@@ -9764,7 +9925,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-1"
       },
       "options": [
         {
@@ -9825,7 +9987,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-1"
       },
       "options": [
         {
@@ -9886,7 +10049,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-1"
       },
       "options": [
         {
@@ -9947,7 +10111,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-2"
       },
       "options": [
         {
@@ -10008,7 +10173,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-2"
       },
       "options": [
         {
@@ -10069,7 +10235,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-2"
       },
       "options": [
         {
@@ -10130,7 +10297,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-2"
       },
       "options": [
         {
@@ -10191,7 +10359,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-3"
       },
       "options": [
         {
@@ -10252,7 +10421,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-3"
       },
       "options": [
         {
@@ -10313,7 +10483,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-3"
       },
       "options": [
         {
@@ -10374,7 +10545,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-3"
       },
       "options": [
         {
@@ -10435,7 +10607,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-4"
       },
       "options": [
         {
@@ -10496,7 +10669,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-4"
       },
       "options": [
         {
@@ -10557,7 +10731,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-4"
       },
       "options": [
         {
@@ -10618,7 +10793,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-4"
       },
       "options": [
         {
@@ -10679,7 +10855,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-5"
       },
       "options": [
         {
@@ -10740,7 +10917,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-5"
       },
       "options": [
         {
@@ -10801,7 +10979,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-5"
       },
       "options": [
         {
@@ -10862,7 +11041,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-5"
       },
       "options": [
         {
@@ -10923,7 +11103,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-6"
       },
       "options": [
         {
@@ -10984,7 +11165,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-6"
       },
       "options": [
         {
@@ -11045,7 +11227,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-6"
       },
       "options": [
         {
@@ -11106,7 +11289,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-6"
       },
       "options": [
         {
@@ -11167,7 +11351,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-7"
       },
       "options": [
         {
@@ -11228,7 +11413,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-7"
       },
       "options": [
         {
@@ -11289,7 +11475,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-7"
       },
       "options": [
         {
@@ -11350,7 +11537,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-7"
       },
       "options": [
         {
@@ -11411,7 +11599,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-8"
       },
       "options": [
         {
@@ -11472,7 +11661,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-8"
       },
       "options": [
         {
@@ -11533,7 +11723,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-8"
       },
       "options": [
         {
@@ -11594,7 +11785,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-8"
       },
       "options": [
         {
@@ -11660,7 +11852,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-9"
       }
     },
     {
@@ -11699,7 +11892,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-9"
       }
     },
     {
@@ -11734,7 +11928,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-9"
       },
       "options": [
         {
@@ -11796,7 +11991,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-9"
       },
       "options": [
         {
@@ -11858,7 +12054,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-10"
       },
       "options": [
         {
@@ -11920,7 +12117,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-10"
       },
       "options": [
         {
@@ -11982,7 +12180,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-11"
       },
       "options": [
         {
@@ -12044,7 +12243,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "SIM-square-roots-cube-roots-and-powers-11"
       },
       "options": [
         {

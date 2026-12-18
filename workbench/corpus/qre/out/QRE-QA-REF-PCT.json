@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-2"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-3"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-4"
       },
       "options": [
         {
@@ -283,7 +287,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-5"
       },
       "options": [
         {
@@ -344,7 +349,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-6"
       },
       "options": [
         {
@@ -405,7 +411,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-7"
       },
       "options": [
         {
@@ -466,7 +473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-8"
       },
       "options": [
         {
@@ -528,7 +536,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-9"
       },
       "options": [
         {
@@ -590,7 +599,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-10"
       },
       "options": [
         {
@@ -652,7 +662,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-11"
       },
       "options": [
         {
@@ -714,7 +725,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-12"
       },
       "options": [
         {
@@ -775,7 +787,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-13"
       },
       "options": [
         {
@@ -836,7 +849,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-14"
       },
       "options": [
         {
@@ -897,7 +911,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-15"
       },
       "options": [
         {
@@ -958,7 +973,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-income-expenditure-and-savings-16"
       },
       "options": [
         {
@@ -1019,7 +1035,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-17"
       },
       "options": [
         {
@@ -1080,7 +1097,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-18"
       },
       "options": [
         {
@@ -1141,7 +1159,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-19"
       },
       "options": [
         {
@@ -1202,7 +1221,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-20"
       },
       "options": [
         {
@@ -1264,7 +1284,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-21"
       },
       "options": [
         {
@@ -1326,7 +1347,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-22"
       },
       "options": [
         {
@@ -1388,7 +1410,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-23"
       },
       "options": [
         {
@@ -1450,7 +1473,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-24"
       },
       "options": [
         {
@@ -1513,7 +1537,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-25"
       },
       "options": [
         {
@@ -1576,7 +1601,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-26"
       },
       "options": [
         {
@@ -1639,7 +1665,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-27"
       },
       "options": [
         {
@@ -1702,7 +1729,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-28"
       },
       "options": [
         {
@@ -1764,7 +1792,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-29"
       },
       "options": [
         {
@@ -1826,7 +1855,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-30"
       },
       "options": [
         {
@@ -1888,7 +1918,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-31"
       },
       "options": [
         {
@@ -1950,7 +1981,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-income-expenditure-and-savings-32"
       },
       "options": [
         {
@@ -2017,7 +2049,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-33"
       }
     },
     {
@@ -2057,7 +2090,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-34"
       }
     },
     {
@@ -2093,7 +2127,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-35"
       },
       "options": [
         {
@@ -2156,7 +2191,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-36"
       },
       "options": [
         {
@@ -2224,7 +2260,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-37"
       }
     },
     {
@@ -2265,7 +2302,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-38"
       }
     },
     {
@@ -2302,7 +2340,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-39"
       },
       "options": [
         {
@@ -2366,7 +2405,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-income-expenditure-and-savings-40"
       },
       "options": [
         {
@@ -2426,7 +2466,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-1"
       },
       "options": [
         {
@@ -2486,7 +2527,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-2"
       },
       "options": [
         {
@@ -2546,7 +2588,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-3"
       },
       "options": [
         {
@@ -2606,7 +2649,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-4"
       },
       "options": [
         {
@@ -2668,7 +2712,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-5"
       },
       "options": [
         {
@@ -2730,7 +2775,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-6"
       },
       "options": [
         {
@@ -2792,7 +2838,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-7"
       },
       "options": [
         {
@@ -2854,7 +2901,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-8"
       },
       "options": [
         {
@@ -2916,7 +2964,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-9"
       },
       "options": [
         {
@@ -2978,7 +3027,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-9"
       },
       "options": [
         {
@@ -3040,7 +3090,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-9"
       },
       "options": [
         {
@@ -3102,7 +3153,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-9"
       },
       "options": [
         {
@@ -3163,7 +3215,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-10"
       },
       "options": [
         {
@@ -3224,7 +3277,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-10"
       },
       "options": [
         {
@@ -3285,7 +3339,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-10"
       },
       "options": [
         {
@@ -3346,7 +3401,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-10"
       },
       "options": [
         {
@@ -3408,7 +3464,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-11"
       },
       "options": [
         {
@@ -3470,7 +3527,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-11"
       },
       "options": [
         {
@@ -3532,7 +3590,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-11"
       },
       "options": [
         {
@@ -3594,7 +3653,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-11"
       },
       "options": [
         {
@@ -3656,7 +3716,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-12"
       },
       "options": [
         {
@@ -3718,7 +3779,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-13"
       },
       "options": [
         {
@@ -3780,7 +3842,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-14"
       },
       "options": [
         {
@@ -3842,7 +3905,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-15"
       },
       "options": [
         {
@@ -3904,7 +3968,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-16"
       },
       "options": [
         {
@@ -3966,7 +4031,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-16"
       },
       "options": [
         {
@@ -4028,7 +4094,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-16"
       },
       "options": [
         {
@@ -4090,7 +4157,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-16"
       },
       "options": [
         {
@@ -4152,7 +4220,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-17"
       },
       "options": [
         {
@@ -4214,7 +4283,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-18"
       },
       "options": [
         {
@@ -4276,7 +4346,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-19"
       },
       "options": [
         {
@@ -4338,7 +4409,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-20"
       },
       "options": [
         {
@@ -4405,7 +4477,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-21"
       }
     },
     {
@@ -4445,7 +4518,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-21"
       }
     },
     {
@@ -4481,7 +4555,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-21"
       },
       "options": [
         {
@@ -4544,7 +4619,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-21"
       },
       "options": [
         {
@@ -4607,7 +4683,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-22"
       },
       "options": [
         {
@@ -4670,7 +4747,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-22"
       },
       "options": [
         {
@@ -4733,7 +4811,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-22"
       },
       "options": [
         {
@@ -4796,7 +4875,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-comparison-what-percent-of-more-than-22"
       },
       "options": [
         {
@@ -4857,7 +4937,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-1"
       },
       "options": [
         {
@@ -4918,7 +4999,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-2"
       },
       "options": [
         {
@@ -4979,7 +5061,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-3"
       },
       "options": [
         {
@@ -5040,7 +5123,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-4"
       },
       "options": [
         {
@@ -5101,7 +5185,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-5"
       },
       "options": [
         {
@@ -5162,7 +5247,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-6"
       },
       "options": [
         {
@@ -5223,7 +5309,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-7"
       },
       "options": [
         {
@@ -5284,7 +5371,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-8"
       },
       "options": [
         {
@@ -5345,7 +5433,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-9"
       },
       "options": [
         {
@@ -5406,7 +5495,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-10"
       },
       "options": [
         {
@@ -5467,7 +5557,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-11"
       },
       "options": [
         {
@@ -5528,7 +5619,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-12"
       },
       "options": [
         {
@@ -5589,7 +5681,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-13"
       },
       "options": [
         {
@@ -5650,7 +5743,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-13"
       },
       "options": [
         {
@@ -5711,7 +5805,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-13"
       },
       "options": [
         {
@@ -5772,7 +5867,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-percentage-increase-and-decrease-13"
       },
       "options": [
         {
@@ -5833,7 +5929,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-14"
       },
       "options": [
         {
@@ -5894,7 +5991,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-15"
       },
       "options": [
         {
@@ -5955,7 +6053,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-16"
       },
       "options": [
         {
@@ -6016,7 +6115,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-17"
       },
       "options": [
         {
@@ -6078,7 +6178,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-18"
       },
       "options": [
         {
@@ -6140,7 +6241,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-19"
       },
       "options": [
         {
@@ -6202,7 +6304,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-20"
       },
       "options": [
         {
@@ -6264,7 +6367,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-21"
       },
       "options": [
         {
@@ -6325,7 +6429,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-22"
       },
       "options": [
         {
@@ -6386,7 +6491,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-22"
       },
       "options": [
         {
@@ -6447,7 +6553,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-23"
       },
       "options": [
         {
@@ -6508,7 +6615,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-22"
       },
       "options": [
         {
@@ -6568,7 +6676,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-24"
       },
       "options": [
         {
@@ -6628,7 +6737,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-24"
       },
       "options": [
         {
@@ -6688,7 +6798,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-24"
       },
       "options": [
         {
@@ -6748,7 +6859,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-percentage-increase-and-decrease-24"
       },
       "options": [
         {
@@ -6814,7 +6926,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-25"
       }
     },
     {
@@ -6853,7 +6966,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-25"
       }
     },
     {
@@ -6888,7 +7002,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-25"
       },
       "options": [
         {
@@ -6950,7 +7065,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-25"
       },
       "options": [
         {
@@ -7012,7 +7128,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-26"
       },
       "options": [
         {
@@ -7074,7 +7191,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-27"
       },
       "options": [
         {
@@ -7136,7 +7254,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-28"
       },
       "options": [
         {
@@ -7198,7 +7317,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-percentage-increase-and-decrease-29"
       },
       "options": [
         {
@@ -7259,7 +7379,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-1"
       },
       "options": [
         {
@@ -7320,7 +7441,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-1"
       },
       "options": [
         {
@@ -7381,7 +7503,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-1"
       },
       "options": [
         {
@@ -7442,7 +7565,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-1"
       },
       "options": [
         {
@@ -7502,7 +7626,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-2"
       },
       "options": [
         {
@@ -7562,7 +7687,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-2"
       },
       "options": [
         {
@@ -7622,7 +7748,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-2"
       },
       "options": [
         {
@@ -7682,7 +7809,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-2"
       },
       "options": [
         {
@@ -7742,7 +7870,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-3"
       },
       "options": [
         {
@@ -7802,7 +7931,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-3"
       },
       "options": [
         {
@@ -7862,7 +7992,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-3"
       },
       "options": [
         {
@@ -7922,7 +8053,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-3"
       },
       "options": [
         {
@@ -7983,7 +8115,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-4"
       },
       "options": [
         {
@@ -8044,7 +8177,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-4"
       },
       "options": [
         {
@@ -8105,7 +8239,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-4"
       },
       "options": [
         {
@@ -8166,7 +8301,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-population-strength-and-quantity-change-5"
       },
       "options": [
         {
@@ -8227,7 +8363,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-6"
       },
       "options": [
         {
@@ -8288,7 +8425,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-6"
       },
       "options": [
         {
@@ -8349,7 +8487,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-6"
       },
       "options": [
         {
@@ -8410,7 +8549,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-6"
       },
       "options": [
         {
@@ -8471,7 +8611,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-7"
       },
       "options": [
         {
@@ -8532,7 +8673,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-7"
       },
       "options": [
         {
@@ -8593,7 +8735,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-8"
       },
       "options": [
         {
@@ -8654,7 +8797,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-9"
       },
       "options": [
         {
@@ -8716,7 +8860,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-10"
       },
       "options": [
         {
@@ -8778,7 +8923,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-10"
       },
       "options": [
         {
@@ -8840,7 +8986,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-10"
       },
       "options": [
         {
@@ -8902,7 +9049,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-10"
       },
       "options": [
         {
@@ -8964,7 +9112,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-11"
       },
       "options": [
         {
@@ -9026,7 +9175,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-11"
       },
       "options": [
         {
@@ -9088,7 +9238,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-11"
       },
       "options": [
         {
@@ -9150,7 +9301,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-population-strength-and-quantity-change-11"
       },
       "options": [
         {
@@ -9217,7 +9369,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-12"
       }
     },
     {
@@ -9257,7 +9410,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-12"
       }
     },
     {
@@ -9293,7 +9447,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-13"
       },
       "options": [
         {
@@ -9356,7 +9511,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-14"
       },
       "options": [
         {
@@ -9422,7 +9578,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-15"
       }
     },
     {
@@ -9457,7 +9614,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-15"
       },
       "options": [
         {
@@ -9519,7 +9677,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-15"
       },
       "options": [
         {
@@ -9581,7 +9740,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-population-strength-and-quantity-change-15"
       },
       "options": [
         {
@@ -9641,7 +9801,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-1"
       },
       "options": [
         {
@@ -9701,7 +9862,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-1"
       },
       "options": [
         {
@@ -9761,7 +9923,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-1"
       },
       "options": [
         {
@@ -9821,7 +9984,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-1"
       },
       "options": [
         {
@@ -9881,7 +10045,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-2"
       },
       "options": [
         {
@@ -9941,7 +10106,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-2"
       },
       "options": [
         {
@@ -10001,7 +10167,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-2"
       },
       "options": [
         {
@@ -10061,7 +10228,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-2"
       },
       "options": [
         {
@@ -10122,7 +10290,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-3"
       },
       "options": [
         {
@@ -10183,7 +10352,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-3"
       },
       "options": [
         {
@@ -10244,7 +10414,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-3"
       },
       "options": [
         {
@@ -10305,7 +10476,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-3"
       },
       "options": [
         {
@@ -10366,7 +10538,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-4"
       },
       "options": [
         {
@@ -10427,7 +10600,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-5"
       },
       "options": [
         {
@@ -10488,7 +10662,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-6"
       },
       "options": [
         {
@@ -10549,7 +10724,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "PCT-successive-percentage-change-7"
       },
       "options": [
         {
@@ -10610,7 +10786,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-8"
       },
       "options": [
         {
@@ -10671,7 +10848,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-8"
       },
       "options": [
         {
@@ -10732,7 +10910,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-8"
       },
       "options": [
         {
@@ -10793,7 +10972,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-8"
       },
       "options": [
         {
@@ -10854,7 +11034,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-9"
       },
       "options": [
         {
@@ -10915,7 +11096,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-9"
       },
       "options": [
         {
@@ -10976,7 +11158,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-9"
       },
       "options": [
         {
@@ -11037,7 +11220,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-9"
       },
       "options": [
         {
@@ -11098,7 +11282,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-10"
       },
       "options": [
         {
@@ -11159,7 +11344,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-11"
       },
       "options": [
         {
@@ -11220,7 +11406,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-11"
       },
       "options": [
         {
@@ -11281,7 +11468,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-12"
       },
       "options": [
         {
@@ -11342,7 +11530,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-13"
       },
       "options": [
         {
@@ -11403,7 +11592,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-13"
       },
       "options": [
         {
@@ -11464,7 +11654,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-13"
       },
       "options": [
         {
@@ -11525,7 +11716,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "PCT-successive-percentage-change-13"
       },
       "options": [
         {
@@ -11591,7 +11783,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-14"
       }
     },
     {
@@ -11630,7 +11823,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-14"
       }
     },
     {
@@ -11665,7 +11859,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-15"
       },
       "options": [
         {
@@ -11727,7 +11922,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-15"
       },
       "options": [
         {
@@ -11793,7 +11989,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-16"
       }
     },
     {
@@ -11832,7 +12029,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-16"
       }
     },
     {
@@ -11867,7 +12065,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-17"
       },
       "options": [
         {
@@ -11929,7 +12128,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "PCT-successive-percentage-change-17"
       },
       "options": [
         {

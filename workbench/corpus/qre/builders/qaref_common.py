@@ -70,6 +70,47 @@ def length_cue(q):
     return int(L[-1] >= 25 and c == L[-1] and c > 1.15 * L[-2])
 
 
+_NUM_RE = None
+
+
+def template_key(stem):
+    """QRF1-b template key: the stem lower-cased with every number replaced by '#'."""
+    import re
+    global _NUM_RE
+    if _NUM_RE is None:
+        _NUM_RE = re.compile(r"\d+(?:[.,]\d+)*")
+    return _NUM_RE.sub("#", stem.lower())
+
+
+def micro_short(slug):
+    """'qa-data-sufficiency-0fd64dd8' -> 'data-sufficiency'."""
+    body = slug[3:] if slug.startswith("qa-") else slug
+    head, _, tail = body.rpartition("-")
+    return head if len(tail) == 8 and all(c in "0123456789abcdef" for c in tail) else body
+
+
+def assign_variant_families(Q, group):
+    """QRF1-b: computed, never hand-written. Set items take their stimulus group id; standalone
+    items share '<GROUP>-<microtopic short>-<n>' with every sibling whose template key matches
+    within the same microtopic (n counts templates in order of first appearance)."""
+    seen = {}
+    for q in Q:
+        if q.get("stimulus_group"):
+            fam = q["stimulus_group"]
+        else:
+            slug = q["microtopic_slug"]
+            k = (slug, template_key(q["stem"]))
+            if k not in seen:
+                seen[k] = f"{group}-{micro_short(slug)}-{1 + sum(1 for s, _ in seen if s == slug)}"
+            fam = seen[k]
+        q["metadata"]["variant_family"] = fam
+    owner = {}
+    for q in Q:
+        f = q["metadata"]["variant_family"]
+        assert owner.setdefault(f, q["microtopic_slug"]) == q["microtopic_slug"], f"family {f} spans two microtopics"
+    return Q
+
+
 class RefBatch:
     def __init__(self, group):
         self.group = group
@@ -143,6 +184,7 @@ class RefBatch:
         print(f"length-cue: {len(cue)}" + (f" {cue}" if cue else ""))
         if cue:
             raise SystemExit(1)
+        assign_variant_families(Q, self.group)
         hits = NC.check(Q, NC.load_index(ref_dir))
         for h in hits:
             print(f"NOVELTY {h['id']}\t{h['test']}\t{h['file']}\t{h['evidence']}")
@@ -156,4 +198,6 @@ class RefBatch:
         assert max(kp.values()) <= 0.30 * mcq, f"key positions unbalanced: {dict(kp)}"
         lv = Counter((q["metadata"]["band"], q["rubric_level"]) for q in Q)
         print(f"bands×levels {dict(sorted(lv.items()))} · MCQ {mcq} · TITA {len(Q) - mcq} · keys {dict(sorted(kp.items()))}")
+        fams = Counter(q["metadata"]["variant_family"] for q in Q)
+        print(f"variant families {len(fams)} · sizes {dict(sorted(Counter(fams.values()).items()))}")
         return Q

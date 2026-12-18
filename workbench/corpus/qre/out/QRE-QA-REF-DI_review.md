@@ -6505,7 +6505,7 @@ x and y are positive integers, each from 1 to 12.
 What is x?
 
 I. 2x + 3 = 17.
-II. X + y = 10.
+II. x + y = 10.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 - **B.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
@@ -6534,8 +6534,8 @@ x and y are positive integers, each from 1 to 12.
 
 What is y?
 
-I. X = 4.
-II. Y² = 36.
+I. x = 4.
+II. y² = 36.
 
 - **A.** II alone is sufficient; I alone is not ✅
 - **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
@@ -6564,8 +6564,8 @@ x and y are positive integers, each from 1 to 12.
 
 What is x + y?
 
-I. X − y = 2.
-II. X = 2y.
+I. x − y = 2.
+II. x = 2y.
 
 - **A.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -6595,7 +6595,7 @@ x and y are positive integers, each from 1 to 12.
 Is x even?
 
 I. 3x is even.
-II. X + 1 is odd.
+II. x + 1 is odd.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -6624,19 +6624,19 @@ A shop prices a pen at ₹p and a notebook at ₹q, whole rupees with 1 ≤ p < 
 
 What is q?
 
-I. Q = 3p.
-II. P + q = 32.
+I. q = 3p.
+II. 2 notebooks cost ₹54.
 
-- **A.** Both I and II together are needed ✅
-- **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
-- **C.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
+- **A.** II alone is sufficient; I alone is not ✅
+- **B.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
+- **C.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **D.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 
 **Working**
 
 1. I alone: does not fix the answer
-2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+2. II alone: fixes the answer
+3. Verdict: II alone is sufficient; I alone is not
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -6655,7 +6655,7 @@ A shop prices a pen at ₹p and a notebook at ₹q, whole rupees with 1 ≤ p < 
 What is p?
 
 I. 2 pens cost ₹14.
-II. Q − p = 10.
+II. q − p = 10.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 - **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
@@ -6684,7 +6684,7 @@ A shop prices a pen at ₹p and a notebook at ₹q, whole rupees with 1 ≤ p < 
 
 What do one pen and one notebook cost together?
 
-I. Q = p + 9.
+I. q = p + 9.
 II. 3 pens and 3 notebooks cost ₹75.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -6714,8 +6714,8 @@ A shop prices a pen at ₹p and a notebook at ₹q, whole rupees with 1 ≤ p < 
 
 What is p?
 
-I. Q is a multiple of p.
-II. Q = 36.
+I. q is a multiple of p.
+II. q = 36.
 
 - **A.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -6745,18 +6745,18 @@ Three friends A, B and C are each between 10 and 40 years old (whole years).
 How old is A?
 
 I. B is 22.
-II. A and b together are 50.
+II. A is older than B.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
-- **B.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
-- **C.** Both I and II together are needed ✅
+- **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
+- **C.** Even I and II together are insufficient ✅
 - **D.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 
 **Working**
 
 1. I alone: does not fix the answer
 2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+3. Verdict: Even I and II together are insufficient
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -6774,8 +6774,8 @@ Three friends A, B and C are each between 10 and 40 years old (whole years).
 
 Who is the oldest?
 
-I. A is older than b.
-II. C is older than a.
+I. A is older than B.
+II. C is older than A.
 
 - **A.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -6834,8 +6834,8 @@ Three friends A, B and C are each between 10 and 40 years old (whole years).
 
 Is B older than C?
 
-I. B = c + 3.
-II. B − c = 3.
+I. B = C + 3.
+II. B − C = 3.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 - **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
@@ -6864,19 +6864,19 @@ A rectangle has whole-number sides l ≥ w, each at most 30 cm.
 
 What is its area?
 
-I. Its perimeter is 30 cm.
+I. Its perimeter is 30 cm and l − w = 5.
 II. Its length is twice its width.
 
-- **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
-- **B.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
-- **C.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
-- **D.** Both I and II together are needed ✅
+- **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
+- **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
+- **C.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
+- **D.** I alone is sufficient; II alone is not ✅
 
 **Working**
 
-1. I alone: does not fix the answer
+1. I alone: fixes the answer
 2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+3. Verdict: I alone is sufficient; II alone is not
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -6895,7 +6895,7 @@ A rectangle has whole-number sides l ≥ w, each at most 30 cm.
 What is its perimeter?
 
 I. Its area is 60 cm².
-II. L + w = 17.
+II. l + w = 17.
 
 - **A.** II alone is sufficient; I alone is not ✅
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -6924,7 +6924,7 @@ A rectangle has whole-number sides l ≥ w, each at most 30 cm.
 
 Is it a square?
 
-I. L = w.
+I. l = w.
 II. Its area is 49 cm².
 
 - **A.** Either I or II alone is sufficient ✅
@@ -6955,18 +6955,18 @@ A rectangle has whole-number sides l ≥ w, each at most 30 cm.
 What is its length?
 
 I. Its area is 36 cm².
-II. W = 4.
+II. w is even.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
-- **B.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
-- **C.** Both I and II together are needed ✅
+- **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
+- **C.** Even I and II together are insufficient ✅
 - **D.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 
 **Working**
 
 1. I alone: does not fix the answer
 2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+3. Verdict: Even I and II together are insufficient
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -7104,8 +7104,8 @@ An article's cost price C and selling price S are whole rupees from 100 to 500.
 
 What is the profit percentage?
 
-I. S − c = 60.
-II. 4s = 5c.
+I. S − C = 60.
+II. 4S = 5C.
 
 - **A.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -7134,8 +7134,8 @@ An article's cost price C and selling price S are whole rupees from 100 to 500.
 
 What is C?
 
-I. S − c = 60.
-II. 4s = 5c.
+I. S − C = 60.
+II. 4S = 5C.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 - **B.** Both I and II together are needed ✅
@@ -7164,8 +7164,8 @@ An article's cost price C and selling price S are whole rupees from 100 to 500.
 
 Is the article sold at a profit?
 
-I. S − c = 60.
-II. 4s = 5c.
+I. S − C = 60.
+II. 4S = 5C.
 
 - **A.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7195,7 +7195,7 @@ An article's cost price C and selling price S are whole rupees from 100 to 500.
 What is S?
 
 I. C = 200 and the profit is 30%.
-II. S + c = 460 and s − c = 60.
+II. S + C = 460 and S − C = 60.
 
 - **A.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7224,8 +7224,8 @@ Working alone, A finishes a job in a days and B in b days; a and b are whole num
 
 How many days do A and B take together?
 
-I. A = 12.
-II. B = 24.
+I. a = 12.
+II. b = 24.
 
 - **A.** Both I and II together are needed ✅
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -7254,19 +7254,19 @@ Working alone, A finishes a job in a days and B in b days; a and b are whole num
 
 What is a?
 
-I. A works twice as fast as b.
-II. Together they take 4 days.
+I. A works twice as fast as B.
+II. A finishes half the job in 3 days.
 
-- **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
-- **B.** Both I and II together are needed ✅
-- **C.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
+- **A.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
+- **B.** II alone is sufficient; I alone is not ✅
+- **C.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **D.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 
 **Working**
 
 1. I alone: does not fix the answer
-2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+2. II alone: fixes the answer
+3. Verdict: II alone is sufficient; I alone is not
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -7284,8 +7284,8 @@ Working alone, A finishes a job in a days and B in b days; a and b are whole num
 
 Is A faster than B?
 
-I. A < b.
-II. B − a = 5.
+I. a < b.
+II. b − a = 5.
 
 - **A.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7314,8 +7314,8 @@ Working alone, A finishes a job in a days and B in b days; a and b are whole num
 
 What is b?
 
-I. A + b = 25.
-II. A × b = 150.
+I. a + b = 25.
+II. a × b = 150.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7344,8 +7344,8 @@ A vessel holds m litres of milk and w litres of water, whole numbers from 1 to 6
 
 What is the ratio of milk to water?
 
-I. M = 3w.
-II. M + w = 40.
+I. m = 3w.
+II. m + w = 40.
 
 - **A.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 - **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
@@ -7374,19 +7374,19 @@ A vessel holds m litres of milk and w litres of water, whole numbers from 1 to 6
 
 What is m?
 
-I. M + w = 40.
-II. M = 3w.
+I. m + w = 40 and m − w = 20.
+II. m = 3w and m − w = 20.
 
-- **A.** Both I and II together are needed ✅
-- **B.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
+- **A.** Either I or II alone is sufficient ✅
+- **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **C.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **D.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
 
 **Working**
 
-1. I alone: does not fix the answer
-2. II alone: does not fix the answer
-3. Verdict: Both I and II together are needed
+1. I alone: fixes the answer
+2. II alone: fixes the answer
+3. Verdict: Either I or II alone is sufficient
 
 **Formula:** Test each statement alone, then together  
 **Trap:** Test each statement alone before combining.
@@ -7404,8 +7404,8 @@ A vessel holds m litres of milk and w litres of water, whole numbers from 1 to 6
 
 What is w?
 
-I. M − w = 12 and m + w = 36.
-II. M = 24 and m = 2w.
+I. m − w = 12 and m + w = 36.
+II. m = 24 and m = 2w.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **B.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
@@ -7434,8 +7434,8 @@ A vessel holds m litres of milk and w litres of water, whole numbers from 1 to 6
 
 Is there more milk than water?
 
-I. M − w = 12.
-II. M : w = 2 : 1.
+I. m − w = 12.
+II. m : w = 2 : 1.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7464,8 +7464,8 @@ a, b and c are positive integers with a ≤ b ≤ c ≤ 15.
 
 What is c?
 
-I. A + b + c = 12.
-II. A, b and c are consecutive.
+I. a + b + c = 12.
+II. a, b and c are consecutive.
 
 - **A.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
 - **B.** Both I and II together are needed ✅
@@ -7494,8 +7494,8 @@ a, b and c are positive integers with a ≤ b ≤ c ≤ 15.
 
 Is c greater than 10?
 
-I. A + b + c = 36.
-II. C = 2a.
+I. a + b + c = 36.
+II. c = 2a.
 
 - **A.** Either I or II alone is sufficient  _(error: treated a partially informative statement as sufficient on its own)_
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7525,7 +7525,7 @@ a, b and c are positive integers with a ≤ b ≤ c ≤ 15.
 What is b?
 
 I. Abc = 30.
-II. A + b + c = 10.
+II. a + b + c = 10.
 
 - **A.** Even I and II together are insufficient  _(error: missed that the statements combine to a unique answer)_
 - **B.** Both I and II together are needed ✅
@@ -7555,7 +7555,7 @@ a, b and c are positive integers with a ≤ b ≤ c ≤ 15.
 What is a?
 
 I. Abc = 36.
-II. A + b + c = 13.
+II. a + b + c = 13.
 
 - **A.** Both I and II together are needed  _(error: missed that one statement already fixes the answer)_
 - **B.** Even I and II together are insufficient ✅
@@ -7585,7 +7585,7 @@ A sum P (a multiple of ₹1,000 up to ₹20,000) is lent at r% simple interest a
 What is the interest earned?
 
 I. P = ₹5,000 and r = 8.
-II. T = 3.
+II. t = 3.
 
 - **A.** Both I and II together are needed ✅
 - **B.** I alone is sufficient; II alone is not  _(error: overlooked what statement II adds / over-read statement I)_
@@ -7645,7 +7645,7 @@ A sum P (a multiple of ₹1,000 up to ₹20,000) is lent at r% simple interest a
 What is P?
 
 I. The interest after 3 years is ₹1,800.
-II. R = 12.
+II. r = 12.
 
 - **A.** Both I and II together are needed ✅
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_
@@ -7675,7 +7675,7 @@ A sum P (a multiple of ₹1,000 up to ₹20,000) is lent at r% simple interest a
 Is the interest at least ₹1,000?
 
 I. P = ₹10,000 and r ≥ 5.
-II. T ≥ 2.
+II. t ≥ 2.
 
 - **A.** Both I and II together are needed ✅
 - **B.** II alone is sufficient; I alone is not  _(error: overlooked what statement I adds / over-read statement II)_

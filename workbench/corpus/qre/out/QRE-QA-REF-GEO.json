@@ -39,7 +39,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-1"
       },
       "options": [
         {
@@ -100,7 +101,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-1"
       },
       "options": [
         {
@@ -161,7 +163,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-1"
       },
       "options": [
         {
@@ -222,7 +225,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-1"
       },
       "options": [
         {
@@ -282,7 +286,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-2"
       },
       "options": [
         {
@@ -342,7 +347,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-2"
       },
       "options": [
         {
@@ -402,7 +408,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-2"
       },
       "options": [
         {
@@ -462,7 +469,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-2"
       },
       "options": [
         {
@@ -523,7 +531,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-3"
       },
       "options": [
         {
@@ -584,7 +593,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-3"
       },
       "options": [
         {
@@ -645,7 +655,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-3"
       },
       "options": [
         {
@@ -706,7 +717,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-3"
       },
       "options": [
         {
@@ -766,7 +778,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-4"
       },
       "options": [
         {
@@ -826,7 +839,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-4"
       },
       "options": [
         {
@@ -886,7 +900,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-4"
       },
       "options": [
         {
@@ -946,7 +961,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-4"
       },
       "options": [
         {
@@ -1007,7 +1023,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-5"
       },
       "options": [
         {
@@ -1068,7 +1085,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-5"
       },
       "options": [
         {
@@ -1129,7 +1147,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-5"
       },
       "options": [
         {
@@ -1190,7 +1209,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-5"
       },
       "options": [
         {
@@ -1251,7 +1271,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-6"
       },
       "options": [
         {
@@ -1312,7 +1333,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-6"
       },
       "options": [
         {
@@ -1373,7 +1395,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-6"
       },
       "options": [
         {
@@ -1434,7 +1457,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-6"
       },
       "options": [
         {
@@ -1495,7 +1519,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-7"
       },
       "options": [
         {
@@ -1556,7 +1581,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-7"
       },
       "options": [
         {
@@ -1617,7 +1643,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-7"
       },
       "options": [
         {
@@ -1678,7 +1705,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-7"
       },
       "options": [
         {
@@ -1739,7 +1767,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-8"
       },
       "options": [
         {
@@ -1800,7 +1829,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-8"
       },
       "options": [
         {
@@ -1861,7 +1891,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-8"
       },
       "options": [
         {
@@ -1922,7 +1953,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-8"
       },
       "options": [
         {
@@ -1984,7 +2016,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-9"
       },
       "options": [
         {
@@ -2046,7 +2079,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-9"
       },
       "options": [
         {
@@ -2108,7 +2142,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-9"
       },
       "options": [
         {
@@ -2170,7 +2205,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-9"
       },
       "options": [
         {
@@ -2236,7 +2272,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-10"
       }
     },
     {
@@ -2275,7 +2312,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-10"
       }
     },
     {
@@ -2310,7 +2348,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-10"
       },
       "options": [
         {
@@ -2372,7 +2411,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-area-and-perimeter-rectangle-square-triangle-10"
       },
       "options": [
         {
@@ -2433,7 +2473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-1"
       },
       "options": [
         {
@@ -2494,7 +2535,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-1"
       },
       "options": [
         {
@@ -2555,7 +2597,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-1"
       },
       "options": [
         {
@@ -2616,7 +2659,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-1"
       },
       "options": [
         {
@@ -2677,7 +2721,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-2"
       },
       "options": [
         {
@@ -2738,7 +2783,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-2"
       },
       "options": [
         {
@@ -2799,7 +2845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-2"
       },
       "options": [
         {
@@ -2860,7 +2907,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-2"
       },
       "options": [
         {
@@ -2920,7 +2968,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-3"
       },
       "options": [
         {
@@ -2980,7 +3029,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-3"
       },
       "options": [
         {
@@ -3040,7 +3090,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-3"
       },
       "options": [
         {
@@ -3100,7 +3151,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-3"
       },
       "options": [
         {
@@ -3160,7 +3212,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-4"
       },
       "options": [
         {
@@ -3220,7 +3273,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-4"
       },
       "options": [
         {
@@ -3280,7 +3334,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-4"
       },
       "options": [
         {
@@ -3340,7 +3395,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-4"
       },
       "options": [
         {
@@ -3400,7 +3456,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-5"
       },
       "options": [
         {
@@ -3460,7 +3517,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-5"
       },
       "options": [
         {
@@ -3520,7 +3578,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-5"
       },
       "options": [
         {
@@ -3580,7 +3639,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-5"
       },
       "options": [
         {
@@ -3640,7 +3700,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-6"
       },
       "options": [
         {
@@ -3700,7 +3761,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-6"
       },
       "options": [
         {
@@ -3760,7 +3822,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-6"
       },
       "options": [
         {
@@ -3820,7 +3883,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-6"
       },
       "options": [
         {
@@ -3881,7 +3945,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-7"
       },
       "options": [
         {
@@ -3942,7 +4007,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-7"
       },
       "options": [
         {
@@ -4003,7 +4069,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-7"
       },
       "options": [
         {
@@ -4064,7 +4131,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-7"
       },
       "options": [
         {
@@ -4125,7 +4193,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-8"
       },
       "options": [
         {
@@ -4186,7 +4255,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-8"
       },
       "options": [
         {
@@ -4247,7 +4317,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-8"
       },
       "options": [
         {
@@ -4308,7 +4379,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-8"
       },
       "options": [
         {
@@ -4370,7 +4442,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-9"
       },
       "options": [
         {
@@ -4432,7 +4505,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-9"
       },
       "options": [
         {
@@ -4494,7 +4568,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-9"
       },
       "options": [
         {
@@ -4556,7 +4631,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-9"
       },
       "options": [
         {
@@ -4622,7 +4698,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-10"
       }
     },
     {
@@ -4661,7 +4738,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-10"
       }
     },
     {
@@ -4696,7 +4774,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-10"
       },
       "options": [
         {
@@ -4758,7 +4837,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-area-circumference-and-sectors-10"
       },
       "options": [
         {
@@ -4819,7 +4899,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-1"
       },
       "options": [
         {
@@ -4880,7 +4961,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-1"
       },
       "options": [
         {
@@ -4941,7 +5023,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-1"
       },
       "options": [
         {
@@ -5002,7 +5085,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-1"
       },
       "options": [
         {
@@ -5062,7 +5146,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-2"
       },
       "options": [
         {
@@ -5122,7 +5207,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-2"
       },
       "options": [
         {
@@ -5182,7 +5268,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-2"
       },
       "options": [
         {
@@ -5242,7 +5329,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-2"
       },
       "options": [
         {
@@ -5302,7 +5390,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-3"
       },
       "options": [
         {
@@ -5362,7 +5451,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-3"
       },
       "options": [
         {
@@ -5422,7 +5512,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-3"
       },
       "options": [
         {
@@ -5482,7 +5573,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-3"
       },
       "options": [
         {
@@ -5543,7 +5635,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-4"
       },
       "options": [
         {
@@ -5604,7 +5697,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-4"
       },
       "options": [
         {
@@ -5665,7 +5759,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-4"
       },
       "options": [
         {
@@ -5726,7 +5821,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-4"
       },
       "options": [
         {
@@ -5787,7 +5883,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-5"
       },
       "options": [
         {
@@ -5848,7 +5945,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-5"
       },
       "options": [
         {
@@ -5909,7 +6007,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-5"
       },
       "options": [
         {
@@ -5970,7 +6069,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-5"
       },
       "options": [
         {
@@ -6031,7 +6131,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-6"
       },
       "options": [
         {
@@ -6092,7 +6193,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-6"
       },
       "options": [
         {
@@ -6153,7 +6255,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-6"
       },
       "options": [
         {
@@ -6214,7 +6317,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-6"
       },
       "options": [
         {
@@ -6275,7 +6379,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-7"
       },
       "options": [
         {
@@ -6336,7 +6441,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-7"
       },
       "options": [
         {
@@ -6397,7 +6503,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-7"
       },
       "options": [
         {
@@ -6458,7 +6565,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-7"
       },
       "options": [
         {
@@ -6519,7 +6627,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-8"
       },
       "options": [
         {
@@ -6580,7 +6689,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-8"
       },
       "options": [
         {
@@ -6641,7 +6751,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-8"
       },
       "options": [
         {
@@ -6702,7 +6813,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-8"
       },
       "options": [
         {
@@ -6764,7 +6876,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-9"
       },
       "options": [
         {
@@ -6826,7 +6939,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-9"
       },
       "options": [
         {
@@ -6888,7 +7002,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-9"
       },
       "options": [
         {
@@ -6950,7 +7065,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-9"
       },
       "options": [
         {
@@ -7016,7 +7132,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-10"
       }
     },
     {
@@ -7055,7 +7172,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-10"
       }
     },
     {
@@ -7090,7 +7208,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-10"
       },
       "options": [
         {
@@ -7152,7 +7271,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-circle-theorems-chords-tangents-and-cyclic-quadrilaterals-10"
       },
       "options": [
         {
@@ -7213,7 +7333,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-1"
       },
       "options": [
         {
@@ -7274,7 +7395,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-1"
       },
       "options": [
         {
@@ -7335,7 +7457,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-1"
       },
       "options": [
         {
@@ -7396,7 +7519,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-1"
       },
       "options": [
         {
@@ -7457,7 +7581,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-2"
       },
       "options": [
         {
@@ -7518,7 +7643,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-2"
       },
       "options": [
         {
@@ -7579,7 +7705,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-2"
       },
       "options": [
         {
@@ -7640,7 +7767,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-2"
       },
       "options": [
         {
@@ -7701,7 +7829,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-3"
       },
       "options": [
         {
@@ -7762,7 +7891,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-3"
       },
       "options": [
         {
@@ -7823,7 +7953,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-3"
       },
       "options": [
         {
@@ -7884,7 +8015,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-3"
       },
       "options": [
         {
@@ -7945,7 +8077,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-4"
       },
       "options": [
         {
@@ -8006,7 +8139,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-4"
       },
       "options": [
         {
@@ -8067,7 +8201,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-4"
       },
       "options": [
         {
@@ -8128,7 +8263,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-congruence-and-similarity-4"
       },
       "options": [
         {
@@ -8189,7 +8325,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-5"
       },
       "options": [
         {
@@ -8250,7 +8387,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-5"
       },
       "options": [
         {
@@ -8311,7 +8449,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-5"
       },
       "options": [
         {
@@ -8372,7 +8511,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-5"
       },
       "options": [
         {
@@ -8433,7 +8573,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-6"
       },
       "options": [
         {
@@ -8494,7 +8635,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-6"
       },
       "options": [
         {
@@ -8555,7 +8697,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-6"
       },
       "options": [
         {
@@ -8616,7 +8759,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-6"
       },
       "options": [
         {
@@ -8677,7 +8821,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-7"
       },
       "options": [
         {
@@ -8738,7 +8883,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-7"
       },
       "options": [
         {
@@ -8799,7 +8945,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-7"
       },
       "options": [
         {
@@ -8860,7 +9007,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-7"
       },
       "options": [
         {
@@ -8921,7 +9069,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-8"
       },
       "options": [
         {
@@ -8982,7 +9131,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-8"
       },
       "options": [
         {
@@ -9043,7 +9193,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-8"
       },
       "options": [
         {
@@ -9104,7 +9255,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-congruence-and-similarity-8"
       },
       "options": [
         {
@@ -9166,7 +9318,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-9"
       },
       "options": [
         {
@@ -9228,7 +9381,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-9"
       },
       "options": [
         {
@@ -9290,7 +9444,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-9"
       },
       "options": [
         {
@@ -9352,7 +9507,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-9"
       },
       "options": [
         {
@@ -9418,7 +9574,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-10"
       }
     },
     {
@@ -9457,7 +9614,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-10"
       }
     },
     {
@@ -9492,7 +9650,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-10"
       },
       "options": [
         {
@@ -9554,7 +9713,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-congruence-and-similarity-10"
       },
       "options": [
         {
@@ -9614,7 +9774,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-1"
       },
       "options": [
         {
@@ -9674,7 +9835,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-2"
       },
       "options": [
         {
@@ -9734,7 +9896,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-3"
       },
       "options": [
         {
@@ -9794,7 +9957,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-4"
       },
       "options": [
         {
@@ -9855,7 +10019,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-5"
       },
       "options": [
         {
@@ -9916,7 +10081,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-6"
       },
       "options": [
         {
@@ -9977,7 +10143,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-7"
       },
       "options": [
         {
@@ -10038,7 +10205,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-8"
       },
       "options": [
         {
@@ -10098,7 +10266,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-9"
       },
       "options": [
         {
@@ -10158,7 +10327,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-10"
       },
       "options": [
         {
@@ -10218,7 +10388,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-11"
       },
       "options": [
         {
@@ -10278,7 +10449,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-12"
       },
       "options": [
         {
@@ -10339,7 +10511,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-13"
       },
       "options": [
         {
@@ -10400,7 +10573,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-13"
       },
       "options": [
         {
@@ -10461,7 +10635,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-14"
       },
       "options": [
         {
@@ -10522,7 +10697,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-coordinate-and-line-geometry-15"
       },
       "options": [
         {
@@ -10583,7 +10759,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-16"
       },
       "options": [
         {
@@ -10644,7 +10821,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-17"
       },
       "options": [
         {
@@ -10705,7 +10883,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-18"
       },
       "options": [
         {
@@ -10766,7 +10945,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-19"
       },
       "options": [
         {
@@ -10827,7 +11007,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-20"
       },
       "options": [
         {
@@ -10888,7 +11069,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-21"
       },
       "options": [
         {
@@ -10949,7 +11131,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-20"
       },
       "options": [
         {
@@ -11010,7 +11193,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-20"
       },
       "options": [
         {
@@ -11071,7 +11255,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-22"
       },
       "options": [
         {
@@ -11132,7 +11317,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-23"
       },
       "options": [
         {
@@ -11193,7 +11379,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-24"
       },
       "options": [
         {
@@ -11254,7 +11441,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-25"
       },
       "options": [
         {
@@ -11315,7 +11503,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-26"
       },
       "options": [
         {
@@ -11376,7 +11565,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-27"
       },
       "options": [
         {
@@ -11437,7 +11627,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-28"
       },
       "options": [
         {
@@ -11498,7 +11689,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-coordinate-and-line-geometry-29"
       },
       "options": [
         {
@@ -11560,7 +11752,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-30"
       },
       "options": [
         {
@@ -11622,7 +11815,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-31"
       },
       "options": [
         {
@@ -11684,7 +11878,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-32"
       },
       "options": [
         {
@@ -11746,7 +11941,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-33"
       },
       "options": [
         {
@@ -11812,7 +12008,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-34"
       }
     },
     {
@@ -11851,7 +12048,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-35"
       }
     },
     {
@@ -11886,7 +12084,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-34"
       },
       "options": [
         {
@@ -11948,7 +12147,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-coordinate-and-line-geometry-36"
       },
       "options": [
         {
@@ -12009,7 +12209,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-1"
       },
       "options": [
         {
@@ -12070,7 +12271,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-1"
       },
       "options": [
         {
@@ -12131,7 +12333,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-1"
       },
       "options": [
         {
@@ -12192,7 +12395,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-1"
       },
       "options": [
         {
@@ -12253,7 +12457,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-2"
       },
       "options": [
         {
@@ -12314,7 +12519,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-2"
       },
       "options": [
         {
@@ -12375,7 +12581,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-2"
       },
       "options": [
         {
@@ -12436,7 +12643,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-3"
       },
       "options": [
         {
@@ -12497,7 +12705,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-4"
       },
       "options": [
         {
@@ -12558,7 +12767,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-4"
       },
       "options": [
         {
@@ -12619,7 +12829,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-4"
       },
       "options": [
         {
@@ -12680,7 +12891,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-4"
       },
       "options": [
         {
@@ -12741,7 +12953,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-5"
       },
       "options": [
         {
@@ -12802,7 +13015,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-5"
       },
       "options": [
         {
@@ -12863,7 +13077,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-6"
       },
       "options": [
         {
@@ -12924,7 +13139,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-lines-and-angles-5"
       },
       "options": [
         {
@@ -12984,7 +13200,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-7"
       },
       "options": [
         {
@@ -13044,7 +13261,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-7"
       },
       "options": [
         {
@@ -13104,7 +13322,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-7"
       },
       "options": [
         {
@@ -13164,7 +13383,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-7"
       },
       "options": [
         {
@@ -13225,7 +13445,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-8"
       },
       "options": [
         {
@@ -13286,7 +13507,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-8"
       },
       "options": [
         {
@@ -13347,7 +13569,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-8"
       },
       "options": [
         {
@@ -13408,7 +13631,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-8"
       },
       "options": [
         {
@@ -13469,7 +13693,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-9"
       },
       "options": [
         {
@@ -13530,7 +13755,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-9"
       },
       "options": [
         {
@@ -13591,7 +13817,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-9"
       },
       "options": [
         {
@@ -13652,7 +13879,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-9"
       },
       "options": [
         {
@@ -13713,7 +13941,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-10"
       },
       "options": [
         {
@@ -13774,7 +14003,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-10"
       },
       "options": [
         {
@@ -13835,7 +14065,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-10"
       },
       "options": [
         {
@@ -13896,7 +14127,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-lines-and-angles-10"
       },
       "options": [
         {
@@ -13957,7 +14189,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-11"
       },
       "options": [
         {
@@ -14018,7 +14251,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-11"
       },
       "options": [
         {
@@ -14079,7 +14313,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-11"
       },
       "options": [
         {
@@ -14140,7 +14375,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-11"
       },
       "options": [
         {
@@ -14206,7 +14442,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-12"
       }
     },
     {
@@ -14245,7 +14482,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-12"
       }
     },
     {
@@ -14280,7 +14518,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-12"
       },
       "options": [
         {
@@ -14342,7 +14581,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-lines-and-angles-12"
       },
       "options": [
         {
@@ -14402,7 +14642,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-1"
       },
       "options": [
         {
@@ -14462,7 +14703,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-1"
       },
       "options": [
         {
@@ -14522,7 +14764,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-1"
       },
       "options": [
         {
@@ -14582,7 +14825,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-1"
       },
       "options": [
         {
@@ -14642,7 +14886,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-2"
       },
       "options": [
         {
@@ -14702,7 +14947,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-2"
       },
       "options": [
         {
@@ -14762,7 +15008,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-2"
       },
       "options": [
         {
@@ -14822,7 +15069,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-2"
       },
       "options": [
         {
@@ -14882,7 +15130,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-3"
       },
       "options": [
         {
@@ -14942,7 +15191,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-3"
       },
       "options": [
         {
@@ -15002,7 +15252,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-3"
       },
       "options": [
         {
@@ -15062,7 +15313,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-3"
       },
       "options": [
         {
@@ -15123,7 +15375,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-4"
       },
       "options": [
         {
@@ -15184,7 +15437,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-4"
       },
       "options": [
         {
@@ -15245,7 +15499,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-4"
       },
       "options": [
         {
@@ -15306,7 +15561,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-quadrilaterals-and-polygons-4"
       },
       "options": [
         {
@@ -15366,7 +15622,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-5"
       },
       "options": [
         {
@@ -15426,7 +15683,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-5"
       },
       "options": [
         {
@@ -15486,7 +15744,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-5"
       },
       "options": [
         {
@@ -15546,7 +15805,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-5"
       },
       "options": [
         {
@@ -15607,7 +15867,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-6"
       },
       "options": [
         {
@@ -15668,7 +15929,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-6"
       },
       "options": [
         {
@@ -15729,7 +15991,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-6"
       },
       "options": [
         {
@@ -15790,7 +16053,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-6"
       },
       "options": [
         {
@@ -15851,7 +16115,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-7"
       },
       "options": [
         {
@@ -15912,7 +16177,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-7"
       },
       "options": [
         {
@@ -15973,7 +16239,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-7"
       },
       "options": [
         {
@@ -16034,7 +16301,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-7"
       },
       "options": [
         {
@@ -16095,7 +16363,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-8"
       },
       "options": [
         {
@@ -16156,7 +16425,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-8"
       },
       "options": [
         {
@@ -16217,7 +16487,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-8"
       },
       "options": [
         {
@@ -16278,7 +16549,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-quadrilaterals-and-polygons-8"
       },
       "options": [
         {
@@ -16339,7 +16611,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-9"
       },
       "options": [
         {
@@ -16400,7 +16673,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-9"
       },
       "options": [
         {
@@ -16461,7 +16735,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-9"
       },
       "options": [
         {
@@ -16522,7 +16797,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-9"
       },
       "options": [
         {
@@ -16588,7 +16864,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-10"
       }
     },
     {
@@ -16627,7 +16904,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-10"
       }
     },
     {
@@ -16662,7 +16940,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-10"
       },
       "options": [
         {
@@ -16724,7 +17003,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-quadrilaterals-and-polygons-10"
       },
       "options": [
         {
@@ -16785,7 +17065,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-1"
       },
       "options": [
         {
@@ -16846,7 +17127,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-1"
       },
       "options": [
         {
@@ -16907,7 +17189,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-1"
       },
       "options": [
         {
@@ -16968,7 +17251,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-1"
       },
       "options": [
         {
@@ -17029,7 +17313,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-2"
       },
       "options": [
         {
@@ -17090,7 +17375,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-2"
       },
       "options": [
         {
@@ -17151,7 +17437,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-2"
       },
       "options": [
         {
@@ -17212,7 +17499,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-2"
       },
       "options": [
         {
@@ -17272,7 +17560,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-3"
       },
       "options": [
         {
@@ -17332,7 +17621,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-3"
       },
       "options": [
         {
@@ -17392,7 +17682,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-3"
       },
       "options": [
         {
@@ -17452,7 +17743,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-3"
       },
       "options": [
         {
@@ -17513,7 +17805,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-4"
       },
       "options": [
         {
@@ -17574,7 +17867,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-4"
       },
       "options": [
         {
@@ -17635,7 +17929,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-4"
       },
       "options": [
         {
@@ -17696,7 +17991,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-4"
       },
       "options": [
         {
@@ -17757,7 +18053,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-5"
       },
       "options": [
         {
@@ -17818,7 +18115,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-5"
       },
       "options": [
         {
@@ -17879,7 +18177,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-5"
       },
       "options": [
         {
@@ -17940,7 +18239,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-5"
       },
       "options": [
         {
@@ -18000,7 +18300,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-6"
       },
       "options": [
         {
@@ -18060,7 +18361,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-6"
       },
       "options": [
         {
@@ -18120,7 +18422,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-6"
       },
       "options": [
         {
@@ -18180,7 +18483,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-6"
       },
       "options": [
         {
@@ -18241,7 +18545,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-7"
       },
       "options": [
         {
@@ -18302,7 +18607,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-7"
       },
       "options": [
         {
@@ -18363,7 +18669,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-7"
       },
       "options": [
         {
@@ -18424,7 +18731,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-7"
       },
       "options": [
         {
@@ -18485,7 +18793,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-8"
       },
       "options": [
         {
@@ -18546,7 +18855,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-9"
       },
       "options": [
         {
@@ -18607,7 +18917,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-10"
       },
       "options": [
         {
@@ -18668,7 +18979,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-11"
       },
       "options": [
         {
@@ -18730,7 +19042,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-12"
       },
       "options": [
         {
@@ -18792,7 +19105,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-12"
       },
       "options": [
         {
@@ -18854,7 +19168,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-12"
       },
       "options": [
         {
@@ -18916,7 +19231,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-12"
       },
       "options": [
         {
@@ -18982,7 +19298,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-13"
       }
     },
     {
@@ -19021,7 +19338,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-13"
       }
     },
     {
@@ -19056,7 +19374,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-13"
       },
       "options": [
         {
@@ -19118,7 +19437,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-reshaping-and-equal-perimeter-problems-13"
       },
       "options": [
         {
@@ -19179,7 +19499,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-1"
       },
       "options": [
         {
@@ -19240,7 +19561,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-1"
       },
       "options": [
         {
@@ -19301,7 +19623,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-1"
       },
       "options": [
         {
@@ -19362,7 +19685,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-1"
       },
       "options": [
         {
@@ -19423,7 +19747,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-2"
       },
       "options": [
         {
@@ -19484,7 +19809,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-2"
       },
       "options": [
         {
@@ -19545,7 +19871,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-2"
       },
       "options": [
         {
@@ -19606,7 +19933,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-2"
       },
       "options": [
         {
@@ -19667,7 +19995,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-3"
       },
       "options": [
         {
@@ -19728,7 +20057,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-3"
       },
       "options": [
         {
@@ -19789,7 +20119,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-3"
       },
       "options": [
         {
@@ -19850,7 +20181,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-3"
       },
       "options": [
         {
@@ -19910,7 +20242,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-4"
       },
       "options": [
         {
@@ -19970,7 +20303,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-4"
       },
       "options": [
         {
@@ -20030,7 +20364,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-4"
       },
       "options": [
         {
@@ -20090,7 +20425,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-triangle-properties-and-centres-4"
       },
       "options": [
         {
@@ -20150,7 +20486,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-5"
       },
       "options": [
         {
@@ -20210,7 +20547,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-5"
       },
       "options": [
         {
@@ -20270,7 +20608,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-5"
       },
       "options": [
         {
@@ -20330,7 +20669,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-5"
       },
       "options": [
         {
@@ -20390,7 +20730,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-6"
       },
       "options": [
         {
@@ -20450,7 +20791,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-6"
       },
       "options": [
         {
@@ -20510,7 +20852,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-6"
       },
       "options": [
         {
@@ -20570,7 +20913,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-6"
       },
       "options": [
         {
@@ -20630,7 +20974,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-7"
       },
       "options": [
         {
@@ -20690,7 +21035,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-7"
       },
       "options": [
         {
@@ -20750,7 +21096,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-7"
       },
       "options": [
         {
@@ -20810,7 +21157,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-7"
       },
       "options": [
         {
@@ -20870,7 +21218,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-8"
       },
       "options": [
         {
@@ -20930,7 +21279,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-8"
       },
       "options": [
         {
@@ -20990,7 +21340,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-8"
       },
       "options": [
         {
@@ -21050,7 +21401,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-triangle-properties-and-centres-8"
       },
       "options": [
         {
@@ -21112,7 +21464,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-9"
       },
       "options": [
         {
@@ -21174,7 +21527,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-9"
       },
       "options": [
         {
@@ -21236,7 +21590,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-9"
       },
       "options": [
         {
@@ -21298,7 +21653,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-9"
       },
       "options": [
         {
@@ -21364,7 +21720,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-10"
       }
     },
     {
@@ -21403,7 +21760,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-10"
       }
     },
     {
@@ -21438,7 +21796,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-10"
       },
       "options": [
         {
@@ -21500,7 +21859,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-triangle-properties-and-centres-10"
       },
       "options": [
         {
@@ -21560,7 +21920,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-1"
       },
       "options": [
         {
@@ -21620,7 +21981,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-1"
       },
       "options": [
         {
@@ -21680,7 +22042,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-1"
       },
       "options": [
         {
@@ -21740,7 +22103,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-1"
       },
       "options": [
         {
@@ -21801,7 +22165,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-2"
       },
       "options": [
         {
@@ -21862,7 +22227,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-2"
       },
       "options": [
         {
@@ -21923,7 +22289,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-2"
       },
       "options": [
         {
@@ -21984,7 +22351,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-2"
       },
       "options": [
         {
@@ -22044,7 +22412,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-3"
       },
       "options": [
         {
@@ -22104,7 +22473,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-3"
       },
       "options": [
         {
@@ -22164,7 +22534,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-3"
       },
       "options": [
         {
@@ -22224,7 +22595,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-3"
       },
       "options": [
         {
@@ -22285,7 +22657,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-4"
       },
       "options": [
         {
@@ -22346,7 +22719,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-4"
       },
       "options": [
         {
@@ -22407,7 +22781,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-4"
       },
       "options": [
         {
@@ -22468,7 +22843,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-4"
       },
       "options": [
         {
@@ -22528,7 +22904,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-5"
       },
       "options": [
         {
@@ -22588,7 +22965,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-5"
       },
       "options": [
         {
@@ -22648,7 +23026,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-5"
       },
       "options": [
         {
@@ -22708,7 +23087,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-5"
       },
       "options": [
         {
@@ -22768,7 +23148,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-6"
       },
       "options": [
         {
@@ -22828,7 +23209,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-6"
       },
       "options": [
         {
@@ -22888,7 +23270,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-6"
       },
       "options": [
         {
@@ -22948,7 +23331,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-6"
       },
       "options": [
         {
@@ -23008,7 +23392,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-7"
       },
       "options": [
         {
@@ -23068,7 +23453,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-7"
       },
       "options": [
         {
@@ -23128,7 +23514,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-7"
       },
       "options": [
         {
@@ -23188,7 +23575,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-7"
       },
       "options": [
         {
@@ -23249,7 +23637,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-8"
       },
       "options": [
         {
@@ -23310,7 +23699,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-8"
       },
       "options": [
         {
@@ -23371,7 +23761,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-8"
       },
       "options": [
         {
@@ -23432,7 +23823,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-8"
       },
       "options": [
         {
@@ -23494,7 +23886,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-9"
       },
       "options": [
         {
@@ -23556,7 +23949,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-9"
       },
       "options": [
         {
@@ -23618,7 +24012,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-9"
       },
       "options": [
         {
@@ -23680,7 +24075,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-9"
       },
       "options": [
         {
@@ -23745,7 +24141,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-10"
       }
     },
     {
@@ -23783,7 +24180,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-10"
       }
     },
     {
@@ -23817,7 +24215,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-10"
       },
       "options": [
         {
@@ -23878,7 +24277,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-volume-and-surface-area-of-solids-10"
       },
       "options": [
         {
@@ -23939,7 +24339,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-1"
       },
       "options": [
         {
@@ -24000,7 +24401,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-1"
       },
       "options": [
         {
@@ -24061,7 +24463,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-2"
       },
       "options": [
         {
@@ -24122,7 +24525,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-3"
       },
       "options": [
         {
@@ -24184,7 +24588,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-4"
       },
       "options": [
         {
@@ -24246,7 +24651,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-4"
       },
       "options": [
         {
@@ -24308,7 +24714,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-4"
       },
       "options": [
         {
@@ -24370,7 +24777,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-4"
       },
       "options": [
         {
@@ -24431,7 +24839,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-5"
       },
       "options": [
         {
@@ -24492,7 +24901,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-5"
       },
       "options": [
         {
@@ -24553,7 +24963,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-5"
       },
       "options": [
         {
@@ -24614,7 +25025,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-5"
       },
       "options": [
         {
@@ -24675,7 +25087,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-6"
       },
       "options": [
         {
@@ -24736,7 +25149,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-6"
       },
       "options": [
         {
@@ -24797,7 +25211,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-6"
       },
       "options": [
         {
@@ -24858,7 +25273,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-complementary-angles-6"
       },
       "options": [
         {
@@ -24919,7 +25335,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-7"
       },
       "options": [
         {
@@ -24980,7 +25397,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-8"
       },
       "options": [
         {
@@ -25041,7 +25459,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-9"
       },
       "options": [
         {
@@ -25102,7 +25521,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-10"
       },
       "options": [
         {
@@ -25163,7 +25583,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-11"
       },
       "options": [
         {
@@ -25224,7 +25645,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-12"
       },
       "options": [
         {
@@ -25285,7 +25707,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-13"
       },
       "options": [
         {
@@ -25346,7 +25769,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-14"
       },
       "options": [
         {
@@ -25407,7 +25831,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-15"
       },
       "options": [
         {
@@ -25468,7 +25893,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-15"
       },
       "options": [
         {
@@ -25529,7 +25955,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-15"
       },
       "options": [
         {
@@ -25590,7 +26017,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-15"
       },
       "options": [
         {
@@ -25651,7 +26079,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-16"
       },
       "options": [
         {
@@ -25712,7 +26141,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-17"
       },
       "options": [
         {
@@ -25773,7 +26203,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-16"
       },
       "options": [
         {
@@ -25834,7 +26265,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-complementary-angles-17"
       },
       "options": [
         {
@@ -25896,7 +26328,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-18"
       },
       "options": [
         {
@@ -25958,7 +26391,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-19"
       },
       "options": [
         {
@@ -26020,7 +26454,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-20"
       },
       "options": [
         {
@@ -26082,7 +26517,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-21"
       },
       "options": [
         {
@@ -26148,7 +26584,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-22"
       }
     },
     {
@@ -26187,7 +26624,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-22"
       }
     },
     {
@@ -26222,7 +26660,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-22"
       },
       "options": [
         {
@@ -26284,7 +26723,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-complementary-angles-22"
       },
       "options": [
         {
@@ -26344,7 +26784,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-1"
       },
       "options": [
         {
@@ -26404,7 +26845,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-1"
       },
       "options": [
         {
@@ -26464,7 +26906,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-1"
       },
       "options": [
         {
@@ -26524,7 +26967,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-1"
       },
       "options": [
         {
@@ -26584,7 +27028,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-2"
       },
       "options": [
         {
@@ -26644,7 +27089,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-2"
       },
       "options": [
         {
@@ -26704,7 +27150,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-2"
       },
       "options": [
         {
@@ -26764,7 +27211,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-2"
       },
       "options": [
         {
@@ -26824,7 +27272,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-3"
       },
       "options": [
         {
@@ -26884,7 +27333,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-3"
       },
       "options": [
         {
@@ -26944,7 +27394,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-3"
       },
       "options": [
         {
@@ -27004,7 +27455,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-3"
       },
       "options": [
         {
@@ -27064,7 +27516,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-4"
       },
       "options": [
         {
@@ -27124,7 +27577,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-4"
       },
       "options": [
         {
@@ -27184,7 +27638,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-4"
       },
       "options": [
         {
@@ -27244,7 +27699,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-heights-and-distances-4"
       },
       "options": [
         {
@@ -27305,7 +27761,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-5"
       },
       "options": [
         {
@@ -27366,7 +27823,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-5"
       },
       "options": [
         {
@@ -27427,7 +27885,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-5"
       },
       "options": [
         {
@@ -27488,7 +27947,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-5"
       },
       "options": [
         {
@@ -27549,7 +28009,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-6"
       },
       "options": [
         {
@@ -27610,7 +28071,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-6"
       },
       "options": [
         {
@@ -27671,7 +28133,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-6"
       },
       "options": [
         {
@@ -27732,7 +28195,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-6"
       },
       "options": [
         {
@@ -27793,7 +28257,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-7"
       },
       "options": [
         {
@@ -27854,7 +28319,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-8"
       },
       "options": [
         {
@@ -27915,7 +28381,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-7"
       },
       "options": [
         {
@@ -27976,7 +28443,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-8"
       },
       "options": [
         {
@@ -28038,7 +28506,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-9"
       },
       "options": [
         {
@@ -28100,7 +28569,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-9"
       },
       "options": [
         {
@@ -28162,7 +28632,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-9"
       },
       "options": [
         {
@@ -28224,7 +28695,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-heights-and-distances-9"
       },
       "options": [
         {
@@ -28286,7 +28758,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-10"
       },
       "options": [
         {
@@ -28348,7 +28821,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-10"
       },
       "options": [
         {
@@ -28410,7 +28884,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-10"
       },
       "options": [
         {
@@ -28472,7 +28947,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-10"
       },
       "options": [
         {
@@ -28538,7 +29014,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-11"
       }
     },
     {
@@ -28577,7 +29054,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-11"
       }
     },
     {
@@ -28612,7 +29090,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-11"
       },
       "options": [
         {
@@ -28674,7 +29153,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-heights-and-distances-11"
       },
       "options": [
         {
@@ -28735,7 +29215,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-1"
       },
       "options": [
         {
@@ -28796,7 +29277,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-1"
       },
       "options": [
         {
@@ -28857,7 +29339,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-1"
       },
       "options": [
         {
@@ -28918,7 +29401,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-1"
       },
       "options": [
         {
@@ -28979,7 +29463,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-2"
       },
       "options": [
         {
@@ -29040,7 +29525,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-2"
       },
       "options": [
         {
@@ -29101,7 +29587,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-2"
       },
       "options": [
         {
@@ -29162,7 +29649,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-2"
       },
       "options": [
         {
@@ -29223,7 +29711,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-3"
       },
       "options": [
         {
@@ -29284,7 +29773,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-4"
       },
       "options": [
         {
@@ -29345,7 +29835,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-5"
       },
       "options": [
         {
@@ -29406,7 +29897,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-6"
       },
       "options": [
         {
@@ -29467,7 +29959,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-7"
       },
       "options": [
         {
@@ -29528,7 +30021,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-7"
       },
       "options": [
         {
@@ -29589,7 +30083,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-7"
       },
       "options": [
         {
@@ -29650,7 +30145,8 @@
         }
       ],
       "metadata": {
-        "band": 1
+        "band": 1,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-7"
       },
       "options": [
         {
@@ -29711,7 +30207,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-8"
       },
       "options": [
         {
@@ -29772,7 +30269,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-8"
       },
       "options": [
         {
@@ -29833,7 +30331,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-8"
       },
       "options": [
         {
@@ -29894,7 +30393,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-8"
       },
       "options": [
         {
@@ -29955,7 +30455,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-9"
       },
       "options": [
         {
@@ -30016,7 +30517,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-9"
       },
       "options": [
         {
@@ -30077,7 +30579,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-9"
       },
       "options": [
         {
@@ -30138,7 +30641,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-9"
       },
       "options": [
         {
@@ -30198,7 +30702,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-10"
       },
       "options": [
         {
@@ -30258,7 +30763,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-10"
       },
       "options": [
         {
@@ -30318,7 +30824,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-10"
       },
       "options": [
         {
@@ -30378,7 +30885,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-10"
       },
       "options": [
         {
@@ -30439,7 +30947,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-11"
       },
       "options": [
         {
@@ -30500,7 +31009,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-11"
       },
       "options": [
         {
@@ -30561,7 +31071,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-11"
       },
       "options": [
         {
@@ -30622,7 +31133,8 @@
         }
       ],
       "metadata": {
-        "band": 2
+        "band": 2,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-11"
       },
       "options": [
         {
@@ -30684,7 +31196,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-12"
       },
       "options": [
         {
@@ -30746,7 +31259,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-13"
       },
       "options": [
         {
@@ -30808,7 +31322,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-13"
       },
       "options": [
         {
@@ -30870,7 +31385,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-14"
       },
       "options": [
         {
@@ -30936,7 +31452,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-15"
       }
     },
     {
@@ -30975,7 +31492,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-15"
       }
     },
     {
@@ -31010,7 +31528,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-15"
       },
       "options": [
         {
@@ -31072,7 +31591,8 @@
       ],
       "metadata": {
         "band": 3,
-        "stretch": true
+        "stretch": true,
+        "variant_family": "GEO-trigonometric-ratios-and-identities-15"
       },
       "options": [
         {

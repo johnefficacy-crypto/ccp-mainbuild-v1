@@ -475,6 +475,15 @@ def sm():
               "Fix the rule on the visible pairs first", "Confirm the missing term against both neighbours.", fmt=n)
     # B3 · L3
     for s, sign in [(1, 1), (2, 1), (3, -1), (4, -1)]:
+        if s == 2:  # QA-REF-1-FIX1: this slot duplicated the B2 "× n + n" series (2, 3, 8, 27, 112); a different rule here
+            ts = gen(3, lambda t, j: (t + j + 1) * 2, 4)
+            key = (ts[-1] + 5) * 2
+            X.mcq(M, 3, "L3", f"Find the next term: {series(ts)}, ?", key,
+                  pos([(ts[-1] * 2 + 5, "doubled before adding"), ((ts[-1] + 4) * 2, "reused the last addend"), (2 * ts[-1] - ts[-2], "assumed equal gaps"),
+                       ((ts[-1] + 5) * 3, "tripled instead of doubling")]),
+                  ["Rule: add n, then double (n = 1, 2, 3, …)", f"({ts[-1]} + 5) × 2 = {key}"], "(tₙ + n) × 2",
+                  "Order matters: add first, then double.", fmt=n)
+            continue
         ts = gen(s, lambda t, j: t * (j + 1) + sign * (j + 1), 4)
         key = ts[-1] * 5 + sign * 5
         X.mcq(M, 3, "L3", f"Find the next term: {series(ts)}, ?", key,
@@ -726,7 +735,7 @@ def cn():
         X.mcq(M, 2, "L2", f"How many digits are printed when the pages of a book are numbered from 1 to {n(N_)}?", key,
               [(sum(len(str(k)) for k in range(1, N_)), "stopped one page early"), (len(str(N_)) * N_, "gave every page the same number of digits"),
                (key - 9, "counted the one-digit pages twice short"), (key + 9, "counted the one-digit pages twice")],
-              [f"1–9: 9; 10–99: 180; 100–999: 2,700 (as far as needed)", f"Total = {n(key)}"], "Count by digit-length blocks", "Each block has a different digit count.", fmt=n)
+              ["; ".join(f"{n(lo)}–{n(min(N_, 10 * lo - 1))}: " + (f"{n(min(N_, 10 * lo - 1) - lo + 1)} × {d}" if d > 1 else "") + ("" if d == 1 else " = ") + n((min(N_, 10 * lo - 1) - lo + 1) * d) for d, lo in ((1, 1), (2, 10), (3, 100), (4, 1000)) if lo <= N_), f"Total = {n(key)}"], "Count by digit-length blocks", "Each block has a different digit count.", fmt=n)
     # B2 · L3
     for a, b in [(11, 20), (5, 15), (21, 30), (10, 25)]:
         sq = lambda m: m * (m + 1) * (2 * m + 1) // 6
