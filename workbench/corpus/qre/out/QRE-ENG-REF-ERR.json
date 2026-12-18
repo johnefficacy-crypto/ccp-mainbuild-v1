@@ -9049,11 +9049,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) He is senior (B) than me (C) by two years. (D) No error",
+      "stem": "Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.\n\n(A) My aunt is junior (B) than her sister (C) by just eleven months. (D) No error",
       "explanation": {
         "steps": [
           "'senior/junior/superior/inferior' take 'to'.",
-          "Corrected: He is senior to me by two years.",
+          "Corrected: My aunt is junior to her sister by just eleven months.",
           "Other parts: (A), (C) are correct as written."
         ],
         "formula_used": "Adjectives and participles fix their preposition: married to, senior to, satisfied with, applicable to, different from",
@@ -9075,19 +9075,19 @@
       },
       "options": [
         {
-          "text": "(A) He is senior",
+          "text": "(A) My aunt is junior",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "A"
         },
         {
-          "text": "(B) than me",
+          "text": "(B) than her sister",
           "is_correct": true,
           "error": null,
           "label": "B"
         },
         {
-          "text": "(C) by two years.",
+          "text": "(C) by just eleven months.",
           "is_correct": false,
           "error": "this part is correct as written",
           "label": "C"

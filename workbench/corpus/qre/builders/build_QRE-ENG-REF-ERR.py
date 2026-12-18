@@ -567,7 +567,7 @@ ROWS_PA = [
      "No article with meals in general or 'go to bed'."),
     ("E", "pa-place-prep", "The documents | are lying | in the table.", 2, "on the table.",
      "A flat surface takes 'on'."),
-    ("E", "pa-fixed-prep-adj", "He is senior | than me | by two years.", 1, "to me",
+    ("E", "pa-fixed-prep-adj", "My aunt is junior | than her sister | by just eleven months.", 1, "to her sister",
      "'senior/junior/superior/inferior' take 'to'."),
     ("E", "pa-between-among", "Beside English, | she speaks | French and German.", 0, "Besides English,",
      "'besides' = in addition to; 'beside' = next to."),

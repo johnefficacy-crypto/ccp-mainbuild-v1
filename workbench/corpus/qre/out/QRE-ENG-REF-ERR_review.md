@@ -3580,17 +3580,17 @@ Read the sentence and find the part that contains a grammatical or usage error. 
 
 Read the sentence and find the part that contains a grammatical or usage error. If there is no error, choose (D) 'No error'.
 
-(A) He is senior (B) than me (C) by two years. (D) No error
+(A) My aunt is junior (B) than her sister (C) by just eleven months. (D) No error
 
-- **A.** (A) He is senior  _(error: this part is correct as written)_
-- **B.** (B) than me ✅
-- **C.** (C) by two years.  _(error: this part is correct as written)_
+- **A.** (A) My aunt is junior  _(error: this part is correct as written)_
+- **B.** (B) than her sister ✅
+- **C.** (C) by just eleven months.  _(error: this part is correct as written)_
 - **D.** (D) No error  _(error: misses the error in part (B))_
 
 **Working**
 
 1. 'senior/junior/superior/inferior' take 'to'.
-2. Corrected: He is senior to me by two years.
+2. Corrected: My aunt is junior to her sister by just eleven months.
 3. Other parts: (A), (C) are correct as written.
 
 **Formula:** Adjectives and participles fix their preposition: married to, senior to, satisfied with, applicable to, different from  

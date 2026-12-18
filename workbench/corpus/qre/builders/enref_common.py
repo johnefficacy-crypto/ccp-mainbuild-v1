@@ -9,7 +9,8 @@ Same contract as QA-REF-1 (``qaref_common``), adapted to English:
   - vocabulary / idiom / phrasal-verb / confused-pair items (built with ``target=``): one family
     per target, so two items never share a family through a stock stem ("Choose the synonym of");
   - error-spotting and improvement items (built with ``rule=``): family = the rule tested;
-  - set items (RC passage, passage cloze): the stimulus group id;
+  - set items: the stimulus group id (passage cloze, one microtopic); an RC set, whose questions sit in
+    different microtopics, gets one family per group × microtopic;
   - anything else: the QA-REF template key (stem lower-cased, numbers -> #) within the microtopic;
   no family may exceed 8 items or span two microtopics;
 * gates before ``write()``: quota / tiers, the BRIEF length-cue check (0), the QR-f novelty gate
