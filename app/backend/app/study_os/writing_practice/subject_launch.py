@@ -33,14 +33,21 @@ def runtime_ready_types(supabase: Any) -> list[str]:
 def _verified_active_prompts(supabase: Any, *, subject_ids: list[str], topic_id: str | None = None) -> list[dict]:
     query = (
         supabase.table("writing_prompts")
-        .select("id,exercise_type,subject_id,topic_id")
+        .select("id,exercise_type,subject_id,topic_id,metadata")
         .eq("reviewer_status", "verified")
         .eq("is_active", True)
         .in_("subject_id", list(subject_ids))
     )
     if topic_id:
         query = query.eq("topic_id", topic_id)
-    return query.execute().data or []
+    # EWP-SW-3: learner-text system prompts carry no task of their own and are
+    # launched only from the Essay Builder link (learner_text.py).
+    return [r for r in (query.execute().data or []) if not _is_learner_text(r)]
+
+
+def _is_learner_text(row: dict) -> bool:
+    meta = (row or {}).get("metadata")
+    return isinstance(meta, dict) and meta.get("source") == "learner_text"
 
 
 def _applicable(supabase: Any, prompt_ids: list[str], *, exam_id, exam_phase_id) -> set[str]:

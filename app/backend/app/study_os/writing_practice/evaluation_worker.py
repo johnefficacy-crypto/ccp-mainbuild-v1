@@ -252,6 +252,12 @@ def run_worker_pass(sb: Any, *, lease_seconds: int = 900) -> dict[str, Any]:
             source_text=claim.get("source_text"),
             active_prior_issues=claim.get("active_prior_issues") or [],
             resolved_prior_lineages=claim.get("resolved_prior_lineages") or [],
+            # EWP-SW-3 Compress (precis/summary only). The claim payload does
+            # not carry these today, so the default band and no hard limit
+            # apply; threading the per-prompt band through the snapshot belongs
+            # with the paragraph_release migration.
+            compression_band=claim.get("compression_band"),
+            word_limit=claim.get("max_words"),
         )
         issues = result.to_issue_dicts()
 

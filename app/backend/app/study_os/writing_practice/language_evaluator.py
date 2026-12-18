@@ -32,8 +32,10 @@ logger = logging.getLogger("career_copilot.study_os.writing_language_evaluator")
 # (EWP-SP1): source_unchanged / meaning_not_preserved / source_comparison_uncertain.
 # v3 adds the deterministic advisory style pass (EWP-SW-1, style_rules.py) for
 # non-source exercise types and aligns source-dependence with migration 226.
-# Rows stamped lang-mock-v2 stay valid; nothing branches on the version string.
-LANGUAGE_EVALUATOR_VERSION = "lang-mock-v3"
+# v4 adds the Compress check (EWP-SW-3, deterministic.compress_check) for
+# precis_practice / summary_writing; sentence-type output is unchanged.
+# Rows stamped earlier versions stay valid; nothing branches on the version string.
+LANGUAGE_EVALUATOR_VERSION = "lang-mock-v4"
 
 # --- EWP-SP1 source-aware evaluation ---------------------------------------
 
@@ -312,6 +314,8 @@ class MockLanguageEvaluator:
         source_text: str | None = None,
         active_prior_issues: list[dict] | None = None,
         resolved_prior_lineages: list[dict] | None = None,
+        compression_band: tuple[float, float] | list[float] | None = None,
+        word_limit: int | None = None,
     ) -> LanguageResult:
         issues: list[LanguageIssueOut] = []
 
@@ -413,6 +417,14 @@ class MockLanguageEvaluator:
         if not _is_source_dependent(exercise_type):
             issues.extend(_style_issues(answer_text, informal_char_spans))
 
+        # EWP-SW-3 (SW3-c): Compress, précis / summary only. Advisory, existing
+        # ``word_limit`` type, no key-point coverage claim. Inert in production
+        # while ``paragraph_release`` is closed: no precis/summary prompt can be
+        # activated (migration 226:188-194), so no such session exists.
+        issues.extend(_compress_issues(
+            answer_text, exercise_type=exercise_type, source_text=source_text,
+            band=compression_band, limit=word_limit))
+
         # Lineage: link detected issues to matching prior active issues.
         _apply_lineage(issues, active_prior_issues or [])
 
@@ -447,6 +459,31 @@ def _style_issues(
         )
         for f in style_rules.style_findings(
             answer_text, existing_informal_spans=informal_char_spans)
+    ]
+
+
+def _compress_issues(
+    answer_text: str,
+    *,
+    exercise_type: str | None,
+    source_text: str | None,
+    band: tuple[float, float] | list[float] | None,
+    limit: int | None,
+) -> list[LanguageIssueOut]:
+    """Convert ``deterministic.compress_check`` findings to advisory issues."""
+    if exercise_type not in deterministic.COMPRESS_EXERCISE_TYPES or not source_text:
+        return []
+    result = deterministic.compress_check(source_text, answer_text, band, limit)
+    return [
+        LanguageIssueOut(
+            issue_type=f.issue_type,
+            span_start_utf16=utf16_offset(answer_text, f.start),
+            span_end_utf16=utf16_offset(answer_text, f.end),
+            quoted_text=f.quoted_text,
+            explanation=f.explanation,
+            severity="advisory",
+        )
+        for f in result.findings
     ]
 
 
@@ -561,6 +598,8 @@ def evaluate_language(
     source_text: str | None = None,
     active_prior_issues: list[dict] | None = None,
     resolved_prior_lineages: list[dict] | None = None,
+    compression_band: tuple[float, float] | list[float] | None = None,
+    word_limit: int | None = None,
 ) -> LanguageResult:
     """Evaluate ``answer_text`` and return structured language findings.
 
@@ -575,6 +614,13 @@ def evaluate_language(
     those ids; a mismatch raises ``ValueError`` (§4.8a — the backend validates
     every referenced id before assigning lineage).
     """
+    # Compress parameters are passed only when set, so an evaluator that
+    # predates them (or a test double) keeps its signature.
+    extra: dict = {}
+    if compression_band is not None:
+        extra["compression_band"] = compression_band
+    if word_limit is not None:
+        extra["word_limit"] = word_limit
     result = get_language_evaluator().evaluate(
         answer_text,
         exercise_type=exercise_type,
@@ -582,6 +628,7 @@ def evaluate_language(
         source_text=source_text,
         active_prior_issues=active_prior_issues,
         resolved_prior_lineages=resolved_prior_lineages,
+        **extra,
     )
 
     allowed_ids = {p.get("issue_event_id") for p in (active_prior_issues or [])}

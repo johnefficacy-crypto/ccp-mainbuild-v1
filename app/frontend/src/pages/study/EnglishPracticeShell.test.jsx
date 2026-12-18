@@ -501,3 +501,75 @@ describe("EnglishPracticeShell", () => {
     expect(await screen.findByTestId("improvement-lab-landing")).toBeInTheDocument();
   });
 });
+
+describe("EnglishPracticeShell — EWP-SW-3 learner-text prefill", () => {
+  afterEach(() => {
+    jest.clearAllMocks();
+    window.sessionStorage.clear();
+  });
+
+  function renderWithState(state) {
+    function Where() {
+      const { useLocation } = jest.requireActual("react-router-dom");
+      const loc = useLocation();
+      return <span data-testid="where">{`${loc.pathname}${loc.search}|${loc.state ? "state" : "none"}`}</span>;
+    }
+    return render(
+      <MemoryRouter initialEntries={[{ pathname: "/app/study/practice/english/S1", state }]}>
+        <Routes>
+          <Route
+            path="/app/study/practice/english/:sessionId"
+            element={<><EnglishPracticeShell /><Where /></>}
+          />
+        </Routes>
+      </MemoryRouter>,
+    );
+  }
+
+  const fresh = () =>
+    payload([{ id: "u1", unit_number: 1, status: "not_started", unit_constraints: {} }], {
+      prompt: { required_words: [], min_words: 15, max_words: 80 },
+    });
+
+  test("router-state prefill seeds unit 1 and is then dropped from history state", async () => {
+    useEnglishPracticeSession.mockReturnValue({
+      fetchSession: jest.fn().mockResolvedValue(fresh()),
+      submitUnit: jest.fn(),
+      busy: false,
+    });
+    const text = "Cities must plan for heat because trees and cool roofs lower street temperatures.";
+    renderWithState({ prefill: { text, source: "essay_builder" } });
+    const input = await screen.findByTestId("sentence-input");
+    expect(input).toHaveValue(text);
+    // URL carries no learner text; the state is cleared after capture.
+    await waitFor(() =>
+      expect(screen.getByTestId("where")).toHaveTextContent("/app/study/practice/english/S1|none"),
+    );
+    expect(screen.getByTestId("where").textContent).not.toContain("Cities");
+  });
+
+  test("no prefill state → empty composer as before", async () => {
+    useEnglishPracticeSession.mockReturnValue({
+      fetchSession: jest.fn().mockResolvedValue(fresh()),
+      submitUnit: jest.fn(),
+      busy: false,
+    });
+    renderWithState(undefined);
+    expect(await screen.findByTestId("sentence-input")).toHaveValue("");
+  });
+
+  test("prefill never overwrites a unit that already has a version", async () => {
+    useEnglishPracticeSession.mockReturnValue({
+      fetchSession: jest.fn().mockResolvedValue(
+        payload([{ id: "u1", unit_number: 1, status: "draft", unit_constraints: {},
+          latest_version: { version_number: 1, answer_text: "Earlier." } }]),
+      ),
+      submitUnit: jest.fn(),
+      busy: false,
+    });
+    renderWithState({ prefill: { text: "New block text that should not appear here." } });
+    expect(await screen.findByTestId("sentence-input")).not.toHaveValue(
+      "New block text that should not appear here.",
+    );
+  });
+});

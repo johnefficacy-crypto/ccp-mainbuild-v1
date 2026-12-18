@@ -23,6 +23,7 @@ from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
 from app.study_os.writing_practice import applicability
 from app.study_os.writing_practice import coverage_checker
+from app.study_os.writing_practice import learner_text
 from app.study_os.writing_practice import deterministic as det
 from app.study_os.writing_practice import session_state as st
 from app.study_os.writing_practice.constraints import validate_unit_constraints
@@ -55,6 +56,12 @@ class CreateSessionRequest(BaseModel):
     prompt_id: UUID
     study_task_id: UUID | None = None
     mode: str = Field(default="learning", pattern="^(learning|exam)$")
+
+
+class LearnerTextLaunchRequest(BaseModel):
+    # The learner's text is NEVER sent here: it is prefilled client-side and
+    # submitted through the normal unit-submit path.
+    exercise_type: str = Field(default="sentence_construction", max_length=64)
 
 
 class SubmitUnitRequest(BaseModel):
@@ -392,7 +399,7 @@ def _select_launch_prompt(
     """
     query = (
         supabase.table("writing_prompts")
-        .select("id,exercise_type,subject_id,topic_id")
+        .select("id,exercise_type,subject_id,topic_id,metadata")
         .eq("reviewer_status", "verified")
         .eq("is_active", True)
     )
@@ -401,7 +408,9 @@ def _select_launch_prompt(
         query = query.eq("subject_id", subject_id)
     if task.get("topic_id"):
         query = query.eq("topic_id", task["topic_id"])
-    rows = query.execute().data or []
+    # EWP-SW-3: learner-text system prompts are launched only from the Essay
+    # Builder link; a planner task must never land on one.
+    rows = [r for r in (query.execute().data or []) if not learner_text.is_learner_text(r)]
 
     ready_types = set(_runtime_ready_types(supabase))
     # Honor the task's pinned exercise type when present: a planner-generated task
@@ -509,6 +518,37 @@ def launch_writing(study_task_id: UUID, user: dict = Depends(get_current_user)) 
         exam_phase_id=exam_phase_id,
     )
     _mark_task_started(supabase, str(study_task_id), user_id)
+    return _launch_response(session.get("id"))
+
+
+@router.post("/learner-text/launch")
+def launch_learner_text(
+    body: LearnerTextLaunchRequest, user: dict = Depends(get_current_user)
+) -> dict:
+    """Start a learning session on the learner-text system prompt (EWP-SW-3).
+
+    The browser never picks a ``prompt_id``: the server resolves the verified,
+    active, globally-targeted ``metadata.source='learner_text'`` prompt for the
+    exercise type (``learner_text.resolve_learner_text_prompt_id``) and creates
+    the session through the single birth path. No study task, so no exam
+    context: only the global target can pass (DEFAULT-DENY). Every call starts a
+    fresh session — the learner brings new text each time.
+
+    409 ``no_learner_text_prompt`` until an operator verifies and activates the
+    prompt in Content Studio; that is an expected state, not an error.
+    """
+    supabase = get_supabase_admin()
+    prompt_id = learner_text.resolve_learner_text_prompt_id(supabase, body.exercise_type)
+    if prompt_id is None:
+        raise HTTPException(status_code=409, detail="no_learner_text_prompt")
+    session = _create_learning_session(
+        supabase,
+        user_id=user.get("id"),
+        prompt_id=prompt_id,
+        study_task_id=None,
+        exam_id=None,
+        exam_phase_id=None,
+    )
     return _launch_response(session.get("id"))
 
 
