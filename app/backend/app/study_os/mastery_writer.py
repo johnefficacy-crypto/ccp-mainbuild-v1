@@ -13,6 +13,7 @@ from app.study_os.attempt_evidence import load_mock_attempt_evidence
 from app.study_os.mastery_engine import derive_from_analytics
 from app.study_os.mastery_engine.mastery_delta import derive_mastery_deltas_from_totals
 from app.study_os.mastery_engine.schemas import DerivedAttemptAnalytics
+from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
 
 logger = logging.getLogger("career_copilot.study_os.mastery_writer")
 
@@ -107,8 +108,8 @@ REVIEW_TRUST_LEVEL = "self_reported"
 def _answered_question_count(analytics: DerivedAttemptAnalytics) -> int:
     """How many questions in this attempt the user actually answered.
 
-    ``attempted`` is set by the evidence loader from ``selected_option_id is not
-    null`` and is the single source of truth for answered-ness (DEFECT-001).
+    ``attempted`` is set by the evidence loader from
+    ``response_shape.response_answered`` (ANS-SHAPE-1) and is the single source of truth for answered-ness (DEFECT-001).
     Never re-derive it from ``is_correct`` or any other proxy.
     """
     return sum(1 for q in analytics.questions if q.attempted)
@@ -286,20 +287,21 @@ class MasteryWriter:
     def _raw_answered_counts(self, attempt_id: str) -> tuple[int, int]:
         """(answered, answered-with-topic) straight from mock_attempt_responses.
 
-        Answered-ness is ``selected_option_id is not null`` (DEFECT-001); the
+        Answered-ness is ``response_shape.response_answered`` (DEFECT-001,
+        ANS-SHAPE-1: option, integer, text or authored arrangement); the
         topic is the frozen ``question_snapshot.topic_id`` the evidence loader
         reads. Counted before the readiness gate, so it never depends on
         classifications.
         """
         rows = (
             self.supabase.table("mock_attempt_responses")
-            .select("selected_option_id,question_snapshot")
+            .select(f"{ANSWER_COLUMNS}, question_snapshot")
             .eq("attempt_id", attempt_id)
             .execute()
             .data
             or []
         )
-        answered = [r for r in rows if r.get("selected_option_id") is not None]
+        answered = [r for r in rows if response_answered(r)]
         with_topic = sum(1 for r in answered if (r.get("question_snapshot") or {}).get("topic_id"))
         return len(answered), with_topic
 

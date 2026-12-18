@@ -22,6 +22,7 @@ from app.study_os.attempt_classification_readiness import (
 )
 from app.study_os.attempt_evidence import MOCK_RESPONSE_COLUMNS, mastery_counted_responses
 from app.study_os.mastery_engine.mastery_delta import derive_mastery_deltas
+from app.study_os.response_shape import response_answered
 from app.study_os.mastery_engine.schemas import (
     AttemptQuestionAnalytics,
     AttemptTopicAnalytics,
@@ -110,7 +111,8 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
     # 4-bucket response state — mutually exclusive and exhaustive.
     response_counts = ResponseStateCounts()
     for r in responses:
-        has_selected = r.get("selected_option_id") is not None
+        # ANS-SHAPE-1: "selected" = answered in any shape.
+        has_selected = response_answered(r)
         is_marked = bool(r.get("is_marked_for_review"))
         is_visited_val = bool(r.get("is_visited"))
 
@@ -149,7 +151,7 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
             continue
         microtopic_id = q.get("microtopic_id")
         is_correct = bool(r.get("is_correct"))
-        attempted = r.get("selected_option_id") is not None
+        attempted = response_answered(r)
         questions.append(
             AttemptQuestionAnalytics(
                 question_id=r.get("question_id"),

@@ -74,6 +74,7 @@ from app.common.pagination import paginate
 from app.study_os import paper_groups as PG
 from app.study_os import roadmap_thresholds as T
 from app.study_os.planner import load_scoped_coverage_checked
+from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
 
 # The study_tasks status value that means done (api/canonical.py TASK_STATES).
 TASK_COMPLETED = "completed"
@@ -405,15 +406,10 @@ def _with_evidence(
 
 
 def _answered(row: dict[str, Any]) -> bool:
-    """A response carries an answer: an option, a number, non-blank text, or
-    (EWP-SW-2-FIX2) a saved sequence arrangement — an authored Combine item
-    holds only its arrangement until the answer locks, and one that resolves
-    to no option is still answered (wrong)."""
-    if row.get("selected_option_id") is not None or row.get("numeric_answer") is not None:
-        return True
-    meta = (row.get("autosave_snapshot") or {}).get("response_meta") if isinstance(row.get("autosave_snapshot"), dict) else None
-    arrangement = row.get("snap_arrangement") or (meta or {}).get("arrangement")
-    if isinstance(arrangement, list) and arrangement:
+    """A response carries an answer: any shape ``response_shape.response_answered``
+    counts (option, number, IPL-5 ``text_answer``, or an EWP-SW-2 authored
+    arrangement — ANS-SHAPE-1), or a non-blank descriptive ``answer_text``."""
+    if response_answered(row):
         return True
     text = row.get("answer_text")
     return isinstance(text, str) and bool(text.strip())
@@ -491,8 +487,7 @@ def load_practice_sources(
             lambda a, b, ids=chunk: (
                 supabase.table("mock_attempt_responses")
                 .select(
-                    "id, attempt_id, selected_option_id, numeric_answer, answer_text, "
-                    "snap_arrangement:autosave_snapshot->response_meta->arrangement, "
+                    f"id, attempt_id, {ANSWER_COLUMNS}, answer_text, "
                     "snap_topic_id:question_snapshot->>topic_id, "
                     "snap_microtopic_id:question_snapshot->>microtopic_id"
                 )

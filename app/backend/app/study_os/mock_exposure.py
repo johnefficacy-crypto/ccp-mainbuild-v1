@@ -24,12 +24,21 @@ import hashlib
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 
+from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
+
 COOLDOWN_CORRECT_DAYS = 30
 COOLDOWN_WRONG_DAYS = 7
 
 # Attempt ids per ``in_`` filter on the responses read (URL-length bound).
 _ATTEMPT_ID_CHUNK = 200
 _PAGE_SIZE = 1000
+
+# ANS-SHAPE-1 (AS-b): DB prefilter on any answer column; the Python
+# ``response_answered`` check below is authoritative (blank text, empty list).
+_ANSWERED_OR = (
+    "selected_option_id.not.is.null,numeric_answer.not.is.null,"
+    "text_answer.not.is.null,autosave_snapshot->response_meta->arrangement.not.is.null"
+)
 
 
 @dataclass(frozen=True)
@@ -70,7 +79,8 @@ def load_seen_set(sb, user_id: str) -> dict[str, SeenEntry]:
     ``mock_attempts`` by ``user_id`` + ``status='submitted'``
     (idx_mock_attempts_user_id), then ``mock_attempt_responses`` by
     ``attempt_id`` (idx_mock_attempt_responses_attempt_id) with an answer
-    (``selected_option_id`` not null). The answer time is the attempt's
+    (``response_shape.response_answered``: option, integer, text or authored
+    arrangement — ANS-SHAPE-1). The answer time is the attempt's
     ``submitted_at``; the latest answer per question wins.
     """
     if not user_id:
@@ -94,9 +104,9 @@ def load_seen_set(sb, user_id: str) -> dict[str, SeenEntry]:
         responses.extend(
             _paged(
                 lambda c=chunk: sb.table("mock_attempt_responses")
-                .select("attempt_id, question_id, is_correct, selected_option_id")
+                .select(f"attempt_id, question_id, is_correct, {ANSWER_COLUMNS}")
                 .in_("attempt_id", c)
-                .not_.is_("selected_option_id", "null")
+                .or_(_ANSWERED_OR)
             )
         )
 
@@ -104,7 +114,7 @@ def load_seen_set(sb, user_id: str) -> dict[str, SeenEntry]:
     for r in responses:
         qid = r.get("question_id")
         ts = submitted_at.get(r.get("attempt_id"))
-        if not qid or ts is None or r.get("selected_option_id") is None:
+        if not qid or ts is None or not response_answered(r):
             continue
         prev = seen.get(str(qid))
         if prev is None or ts > prev.last_answered_at:
