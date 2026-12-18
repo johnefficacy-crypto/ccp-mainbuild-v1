@@ -860,12 +860,12 @@ Arjun saves 40% of the income. This year the income rose by 25% and the amount s
 
 ## QRFPCT-039 · L3 · hard · Income, expenditure and savings · officer
 
-Bhavna saves 25% of the income. This year the income rose by 10% and the amount saved rose by 20%. By what percentage did Bhavna's spending rise?
+Bhavna saves 25% of the income. This year the income rose by 10% and the amount saved rose by 20%. How did Bhavna's spending change?
 
-- **A.** -10%  _(error: subtracted the growth rates)_
-- **B.** 5%  _(error: reported the change in points of income)_
-- **C.** 6.67% ✅
-- **D.** 10%  _(error: assumed spending grows with income)_
+- **A.** Fell by 10%  _(error: subtracted the growth rates)_
+- **B.** Rose by 5%  _(error: reported the change in points of income)_
+- **C.** Rose by 6.67% ✅
+- **D.** Rose by 10%  _(error: assumed spending grows with income)_
 
 **Working**
 
@@ -884,12 +884,12 @@ Bhavna saves 25% of the income. This year the income rose by 10% and the amount 
 
 ## QRFPCT-040 · L3 · hard · Income, expenditure and savings · officer
 
-Chirag saves 30% of the income. This year the income rose by 15% and the amount saved rose by 50%. By what percentage did Chirag's spending rise?
+Chirag saves 30% of the income. This year the income rose by 15% and the amount saved rose by 50%. How did Chirag's spending change?
 
-- **A.** 0% (unchanged) ✅
-- **B.** -35%  _(error: subtracted the growth rates)_
-- **C.** 15%  _(error: assumed spending grows with income)_
-- **D.** 50%  _(error: gave the rise in saving instead)_
+- **A.** No change ✅
+- **B.** Fell by 35%  _(error: subtracted the growth rates)_
+- **C.** Rose by 15%  _(error: assumed spending grows with income)_
+- **D.** Rose by 50%  _(error: gave the rise in saving instead)_
 
 **Working**
 

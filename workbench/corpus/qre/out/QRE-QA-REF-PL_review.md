@@ -716,7 +716,7 @@ A pharmacy prices its goods so that its margin is 37.5% of the selling price. Wh
 
 ## QRFPL-033 · L3 · hard · Cost price, selling price and margin · officer
 
-A workshop earned 50% on cost per chair. Then its costs rose 20% while it could raise the chair's price only 8%. What is its gain per cent on cost now? (Enter the percentage.)
+A workshop earned 50% on cost per chair. Then its costs rose 20% while it could raise the chair's price only 8%. What is its gain or loss per cent on cost now? (Enter the percentage.)
 
 - **Answer (type-in):** 35 ± 0 ✅
 
@@ -736,7 +736,7 @@ A workshop earned 50% on cost per chair. Then its costs rose 20% while it could 
 
 ## QRFPL-034 · L3 · hard · Cost price, selling price and margin · officer
 
-A workshop earned 60% on cost per chair. Then its costs rose 28% while it could raise the chair's price only 4%. What is its gain per cent on cost now? (Enter the percentage.)
+A workshop earned 60% on cost per chair. Then its costs rose 28% while it could raise the chair's price only 4%. What is its gain or loss per cent on cost now? (Enter the percentage.)
 
 - **Answer (type-in):** 30 ± 0 ✅
 
@@ -756,12 +756,12 @@ A workshop earned 60% on cost per chair. Then its costs rose 28% while it could 
 
 ## QRFPL-035 · L3 · hard · Cost price, selling price and margin · officer
 
-A workshop earned 25% on cost per chair. Then its costs rose 50% while it could raise the chair's price only 20%. What is its gain per cent on cost now?
+A workshop earned 25% on cost per chair. Then its costs rose 50% while it could raise the chair's price only 20%. What is its gain or loss per cent on cost now?
 
-- **A.** 0% (no gain) ✅
-- **B.** 3.33%  _(error: added the price rise after adjusting the cost)_
-- **C.** -25%  _(error: ignored the price rise)_
-- **D.** -5%  _(error: added and subtracted the rates)_
+- **A.** Neither gain nor loss ✅
+- **B.** Gain of 3.33%  _(error: added the price rise after adjusting the cost)_
+- **C.** Loss of 25%  _(error: ignored the price rise)_
+- **D.** Loss of 5%  _(error: added and subtracted the rates)_
 
 **Working**
 
@@ -779,12 +779,12 @@ A workshop earned 25% on cost per chair. Then its costs rose 50% while it could 
 
 ## QRFPL-036 · L3 · hard · Cost price, selling price and margin · officer
 
-A workshop earned 32% on cost per chair. Then its costs rose 10% while it could raise the chair's price only 5%. What is its gain per cent on cost now?
+A workshop earned 32% on cost per chair. Then its costs rose 10% while it could raise the chair's price only 5%. What is its gain or loss per cent on cost now?
 
-- **A.** 22%  _(error: ignored the price rise)_
-- **B.** 27%  _(error: added and subtracted the rates)_
-- **C.** 26% ✅
-- **D.** 25%  _(error: added the price rise after adjusting the cost)_
+- **A.** Gain of 22%  _(error: ignored the price rise)_
+- **B.** Gain of 27%  _(error: added and subtracted the rates)_
+- **C.** Gain of 26% ✅
+- **D.** Gain of 25%  _(error: added the price rise after adjusting the cost)_
 
 **Working**
 
@@ -1154,7 +1154,7 @@ A retailer wants a 20% gain on cost even after allowing 20% off the tag. By what
 
 - **A.** 44%  _(error: combined them as successive rises)_
 - **B.** 40%  _(error: added the gain and the discount)_
-- **C.** 4%  _(error: applied the discount to the target price)_
+- **C.** 25%  _(error: divided only the gain by the discount factor)_
 - **D.** 50% ✅
 
 **Working**
@@ -1178,7 +1178,7 @@ A retailer wants a 8% gain on cost even after allowing 10% off the tag. By what 
 - **A.** 18%  _(error: added the gain and the discount)_
 - **B.** 18.8%  _(error: combined them as successive rises)_
 - **C.** 20% ✅
-- **D.** -2.8%  _(error: applied the discount to the target price)_
+- **D.** 8.89%  _(error: divided only the gain by the discount factor)_
 
 **Working**
 
@@ -3374,7 +3374,7 @@ A dairy buys milk at ₹48 a litre, adds 1 litre of water to every 7 litres of m
 
 ## QRFPL-153 · L3 · hard · Equal profit and loss conditions · officer
 
-A shop tags goods 25% above cost, allows 20% off the tag and weighs 800 g for every kilogram. What is its gain per cent? (Enter the percentage.)
+A shop tags goods 25% above cost, allows 20% off the tag and weighs 800 g for every kilogram. What is its gain or loss per cent? (Enter the percentage.)
 
 - **Answer (type-in):** 25 ± 0 ✅
 
@@ -3394,7 +3394,7 @@ A shop tags goods 25% above cost, allows 20% off the tag and weighs 800 g for ev
 
 ## QRFPL-154 · L3 · hard · Equal profit and loss conditions · officer
 
-A shop tags goods 50% above cost, allows 20% off the tag and weighs 750 g for every kilogram. What is its gain per cent? (Enter the percentage.)
+A shop tags goods 50% above cost, allows 20% off the tag and weighs 750 g for every kilogram. What is its gain or loss per cent? (Enter the percentage.)
 
 - **Answer (type-in):** 60 ± 0 ✅
 
@@ -3414,12 +3414,12 @@ A shop tags goods 50% above cost, allows 20% off the tag and weighs 750 g for ev
 
 ## QRFPL-155 · L3 · hard · Equal profit and loss conditions · officer
 
-A shop tags goods 20% above cost, allows 10% off the tag and weighs 960 g for every kilogram. What is its gain per cent?
+A shop tags goods 20% above cost, allows 10% off the tag and weighs 960 g for every kilogram. What is its gain or loss per cent?
 
-- **A.** 8%  _(error: ignored the weight)_
-- **B.** 12.5% ✅
-- **C.** 25%  _(error: ignored the discount)_
-- **D.** 14%  _(error: added and subtracted the three effects)_
+- **A.** Gain of 8%  _(error: ignored the weight)_
+- **B.** Gain of 12.5% ✅
+- **C.** Gain of 25%  _(error: ignored the discount)_
+- **D.** Gain of 14%  _(error: added and subtracted the three effects)_
 
 **Working**
 
@@ -3437,12 +3437,12 @@ A shop tags goods 20% above cost, allows 10% off the tag and weighs 960 g for ev
 
 ## QRFPL-156 · L3 · hard · Equal profit and loss conditions · officer
 
-A shop tags goods 10% above cost, allows 10% off the tag and weighs 990 g for every kilogram. What is its gain per cent?
+A shop tags goods 10% above cost, allows 10% off the tag and weighs 990 g for every kilogram. What is its gain or loss per cent?
 
-- **A.** No gain, no loss ✅
-- **B.** 1%  _(error: added and subtracted the three effects)_
-- **C.** -1%  _(error: ignored the weight)_
-- **D.** 11.11%  _(error: ignored the discount)_
+- **A.** Neither gain nor loss ✅
+- **B.** Gain of 1%  _(error: added and subtracted the three effects)_
+- **C.** Loss of 1%  _(error: ignored the weight)_
+- **D.** Gain of 11.11%  _(error: ignored the discount)_
 
 **Working**
 

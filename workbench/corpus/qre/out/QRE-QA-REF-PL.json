@@ -1975,7 +1975,7 @@
       "exam_tier": "officer",
       "question_kind": "tita",
       "stimulus_group": null,
-      "stem": "A workshop earned 50% on cost per chair. Then its costs rose 20% while it could raise the chair's price only 8%. What is its gain per cent on cost now? (Enter the percentage.)",
+      "stem": "A workshop earned 50% on cost per chair. Then its costs rose 20% while it could raise the chair's price only 8%. What is its gain or loss per cent on cost now? (Enter the percentage.)",
       "numeric_answer": {
         "value": 35.0,
         "tolerance": 0.0
@@ -2015,7 +2015,7 @@
       "exam_tier": "officer",
       "question_kind": "tita",
       "stimulus_group": null,
-      "stem": "A workshop earned 60% on cost per chair. Then its costs rose 28% while it could raise the chair's price only 4%. What is its gain per cent on cost now? (Enter the percentage.)",
+      "stem": "A workshop earned 60% on cost per chair. Then its costs rose 28% while it could raise the chair's price only 4%. What is its gain or loss per cent on cost now? (Enter the percentage.)",
       "numeric_answer": {
         "value": 30.0,
         "tolerance": 0.0
@@ -2055,7 +2055,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "A workshop earned 25% on cost per chair. Then its costs rose 50% while it could raise the chair's price only 20%. What is its gain per cent on cost now?",
+      "stem": "A workshop earned 25% on cost per chair. Then its costs rose 50% while it could raise the chair's price only 20%. What is its gain or loss per cent on cost now?",
       "explanation": {
         "steps": [
           "Old: cost 100, price 125",
@@ -2081,25 +2081,25 @@
       },
       "options": [
         {
-          "text": "0% (no gain)",
+          "text": "Neither gain nor loss",
           "is_correct": true,
           "error": null,
           "label": "A"
         },
         {
-          "text": "3.33%",
+          "text": "Gain of 3.33%",
           "is_correct": false,
           "error": "added the price rise after adjusting the cost",
           "label": "B"
         },
         {
-          "text": "-25%",
+          "text": "Loss of 25%",
           "is_correct": false,
           "error": "ignored the price rise",
           "label": "C"
         },
         {
-          "text": "-5%",
+          "text": "Loss of 5%",
           "is_correct": false,
           "error": "added and subtracted the rates",
           "label": "D"
@@ -2118,7 +2118,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "A workshop earned 32% on cost per chair. Then its costs rose 10% while it could raise the chair's price only 5%. What is its gain per cent on cost now?",
+      "stem": "A workshop earned 32% on cost per chair. Then its costs rose 10% while it could raise the chair's price only 5%. What is its gain or loss per cent on cost now?",
       "explanation": {
         "steps": [
           "Old: cost 100, price 132",
@@ -2144,25 +2144,25 @@
       },
       "options": [
         {
-          "text": "22%",
+          "text": "Gain of 22%",
           "is_correct": false,
           "error": "ignored the price rise",
           "label": "A"
         },
         {
-          "text": "27%",
+          "text": "Gain of 27%",
           "is_correct": false,
           "error": "added and subtracted the rates",
           "label": "B"
         },
         {
-          "text": "26%",
+          "text": "Gain of 26%",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "25%",
+          "text": "Gain of 25%",
           "is_correct": false,
           "error": "added the price rise after adjusting the cost",
           "label": "D"
@@ -3194,9 +3194,9 @@
           "label": "B"
         },
         {
-          "text": "4%",
+          "text": "25%",
           "is_correct": false,
-          "error": "applied the discount to the target price",
+          "error": "divided only the gain by the discount factor",
           "label": "C"
         },
         {
@@ -3262,9 +3262,9 @@
           "label": "C"
         },
         {
-          "text": "-2.8%",
+          "text": "8.89%",
           "is_correct": false,
-          "error": "applied the discount to the target price",
+          "error": "divided only the gain by the discount factor",
           "label": "D"
         }
       ],
@@ -9217,7 +9217,7 @@
       "exam_tier": "officer",
       "question_kind": "tita",
       "stimulus_group": null,
-      "stem": "A shop tags goods 25% above cost, allows 20% off the tag and weighs 800 g for every kilogram. What is its gain per cent? (Enter the percentage.)",
+      "stem": "A shop tags goods 25% above cost, allows 20% off the tag and weighs 800 g for every kilogram. What is its gain or loss per cent? (Enter the percentage.)",
       "numeric_answer": {
         "value": 25.0,
         "tolerance": 0.0
@@ -9257,7 +9257,7 @@
       "exam_tier": "officer",
       "question_kind": "tita",
       "stimulus_group": null,
-      "stem": "A shop tags goods 50% above cost, allows 20% off the tag and weighs 750 g for every kilogram. What is its gain per cent? (Enter the percentage.)",
+      "stem": "A shop tags goods 50% above cost, allows 20% off the tag and weighs 750 g for every kilogram. What is its gain or loss per cent? (Enter the percentage.)",
       "numeric_answer": {
         "value": 60.0,
         "tolerance": 0.0
@@ -9297,7 +9297,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "A shop tags goods 20% above cost, allows 10% off the tag and weighs 960 g for every kilogram. What is its gain per cent?",
+      "stem": "A shop tags goods 20% above cost, allows 10% off the tag and weighs 960 g for every kilogram. What is its gain or loss per cent?",
       "explanation": {
         "steps": [
           "Price factor = 1.2 × 0.9 = 1.08",
@@ -9323,25 +9323,25 @@
       },
       "options": [
         {
-          "text": "8%",
+          "text": "Gain of 8%",
           "is_correct": false,
           "error": "ignored the weight",
           "label": "A"
         },
         {
-          "text": "12.5%",
+          "text": "Gain of 12.5%",
           "is_correct": true,
           "error": null,
           "label": "B"
         },
         {
-          "text": "25%",
+          "text": "Gain of 25%",
           "is_correct": false,
           "error": "ignored the discount",
           "label": "C"
         },
         {
-          "text": "14%",
+          "text": "Gain of 14%",
           "is_correct": false,
           "error": "added and subtracted the three effects",
           "label": "D"
@@ -9360,7 +9360,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "A shop tags goods 10% above cost, allows 10% off the tag and weighs 990 g for every kilogram. What is its gain per cent?",
+      "stem": "A shop tags goods 10% above cost, allows 10% off the tag and weighs 990 g for every kilogram. What is its gain or loss per cent?",
       "explanation": {
         "steps": [
           "Price factor = 1.1 × 0.9 = 0.99",
@@ -9386,25 +9386,25 @@
       },
       "options": [
         {
-          "text": "No gain, no loss",
+          "text": "Neither gain nor loss",
           "is_correct": true,
           "error": null,
           "label": "A"
         },
         {
-          "text": "1%",
+          "text": "Gain of 1%",
           "is_correct": false,
           "error": "added and subtracted the three effects",
           "label": "B"
         },
         {
-          "text": "-1%",
+          "text": "Loss of 1%",
           "is_correct": false,
           "error": "ignored the weight",
           "label": "C"
         },
         {
-          "text": "11.11%",
+          "text": "Gain of 11.11%",
           "is_correct": false,
           "error": "ignored the discount",
           "label": "D"

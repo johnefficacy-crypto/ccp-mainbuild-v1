@@ -2279,7 +2279,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "Bhavna saves 25% of the income. This year the income rose by 10% and the amount saved rose by 20%. By what percentage did Bhavna's spending rise?",
+      "stem": "Bhavna saves 25% of the income. This year the income rose by 10% and the amount saved rose by 20%. How did Bhavna's spending change?",
       "explanation": {
         "steps": [
           "Income 100 ⇒ saving 25, spending 75",
@@ -2306,25 +2306,25 @@
       },
       "options": [
         {
-          "text": "-10%",
+          "text": "Fell by 10%",
           "is_correct": false,
           "error": "subtracted the growth rates",
           "label": "A"
         },
         {
-          "text": "5%",
+          "text": "Rose by 5%",
           "is_correct": false,
           "error": "reported the change in points of income",
           "label": "B"
         },
         {
-          "text": "6.67%",
+          "text": "Rose by 6.67%",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "10%",
+          "text": "Rose by 10%",
           "is_correct": false,
           "error": "assumed spending grows with income",
           "label": "D"
@@ -2343,7 +2343,7 @@
       "exam_tier": "officer",
       "question_kind": "numerical",
       "stimulus_group": null,
-      "stem": "Chirag saves 30% of the income. This year the income rose by 15% and the amount saved rose by 50%. By what percentage did Chirag's spending rise?",
+      "stem": "Chirag saves 30% of the income. This year the income rose by 15% and the amount saved rose by 50%. How did Chirag's spending change?",
       "explanation": {
         "steps": [
           "Income 100 ⇒ saving 30, spending 70",
@@ -2370,25 +2370,25 @@
       },
       "options": [
         {
-          "text": "0% (unchanged)",
+          "text": "No change",
           "is_correct": true,
           "error": null,
           "label": "A"
         },
         {
-          "text": "-35%",
+          "text": "Fell by 35%",
           "is_correct": false,
           "error": "subtracted the growth rates",
           "label": "B"
         },
         {
-          "text": "15%",
+          "text": "Rose by 15%",
           "is_correct": false,
           "error": "assumed spending grows with income",
           "label": "C"
         },
         {
-          "text": "50%",
+          "text": "Rose by 50%",
           "is_correct": false,
           "error": "gave the rise in saving instead",
           "label": "D"

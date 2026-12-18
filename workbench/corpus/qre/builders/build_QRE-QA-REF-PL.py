@@ -115,7 +115,7 @@ def cp():
     for i, (m, c, s) in enumerate([(50, 20, 8), (60, 28, 4), (25, 50, 20), (32, 10, 5)]):
         k = (F(100 + m) * f1(s) / (100 + c) - 1) * 100
         stem = (f"A workshop earned {m}% on cost per chair. Then its costs rose {c}% while it could raise the chair's price only "
-                f"{s}%. What is its gain per cent on cost now?")
+                f"{s}%. What is its gain or loss per cent on cost now?")
         steps = [f"Old: cost 100, price {100 + m}", f"New: cost {100 + c}, price {n(F(100 + m) * f1(s))}",
                  f"Gain = {n(F(100 + m) * f1(s))}/{100 + c} − 1 = {pc(k)}"]
         frm, trap = "New gain% = (1 + m%)(1 + s%)/(1 + c%) − 1", "Do not subtract the cost rise from the old margin."
@@ -124,7 +124,7 @@ def cp():
         else:
             X.mcq(M, 3, "L3", stem, k, [(m + s - c, "added and subtracted the rates"), (m - c, "ignored the price rise"),
                                         ((F(100 + m) / (100 + c) - 1) * 100 + s, "added the price rise after adjusting the cost")],
-                  steps, frm, trap, fmt=lambda v: pc(v) if v else "0% (no gain)")
+                  steps, frm, trap, fmt=gl)
     # B3 · L3 — gain is k times the loss
     for s1, s2, kk in [(1240, 880, 2), (2100, 1600, 4), (3180, 2520, 3), (860, 640, F(3, 2))]:
         c = (F(s1) + kk * s2) / (1 + kk)
@@ -164,7 +164,8 @@ def dm():
         X.mcq(M, 1, "L2", f"A retailer wants a {g}% gain on cost even after allowing {d}% off the tag. By what percentage above "
               f"cost must the tag be set?", k,
               [(g + d, "added the gain and the discount"), (g + d + F(g * d, 100), "combined them as successive rises"),
-               ((f1(g) * (1 - F(d, 100)) - 1) * 100 if g != 20 else 4, "applied the discount to the target price")],
+               *[c for c in [((f1(g) * (1 - F(d, 100)) - 1) * 100, "applied the discount to the target price")] if c[0] > 0],
+               (F(g * 100, 100 - d), "divided only the gain by the discount factor")],
               [f"Tag × {n(1 - F(d, 100))} = Cost × {n(f1(g))}", f"Tag/Cost = {n(f1(g))}/{n(1 - F(d, 100))} = {n(f1(g) / (1 - F(d, 100)), 4)}",
                f"Markup = {pc(k)}"], "Markup factor = (1 + g%)/(1 − d%)", "The discount comes off the tag, so divide by its factor.",
               fmt=pc)
@@ -434,7 +435,7 @@ def eq():
         fac = f1(m) * (1 - F(d, 100)) * F(1000, w)
         k = (fac - 1) * 100
         stem = (f"A shop tags goods {m}% above cost, allows {d}% off the tag and weighs {w} g for every kilogram. What is its gain "
-                f"per cent?")
+                f"or loss per cent?")
         steps = [f"Price factor = {n(f1(m))} × {n(1 - F(d, 100))} = {n(f1(m) * (1 - F(d, 100)))}",
                  f"Weight factor = 1000/{w} = {n(F(1000, w), 4)}", f"Gain = {n(fac, 4)} − 1 = {pc(k)}"]
         frm, trap = "Gain factor = (1 + m%)(1 − d%) × true/false weight", "All three effects multiply."
@@ -444,7 +445,7 @@ def eq():
             X.mcq(M, 3, "L3", stem, k, [(m - d + F(1000 - w, 10), "added and subtracted the three effects"),
                                         ((f1(m) * (1 - F(d, 100)) - 1) * 100, "ignored the weight"),
                                         ((f1(m) * F(1000, w) - 1) * 100, "ignored the discount")], steps, frm, trap,
-                  fmt=lambda v: pc(v) if v else "No gain, no loss")
+                  fmt=gl)
     # B3 · L3 — tag of x items = cost of y items, then a discount
     for x, y, d in [(10, 14, 10), (12, 15, 12), (8, 12, 20), (20, 25, 20)]:
         k = (F(y, x) * (1 - F(d, 100)) - 1) * 100

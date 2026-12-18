@@ -172,10 +172,10 @@ def ies():
         if i < 2:
             X.tita(M, 3, "L3", stem, ch, steps, frm, trap)
         else:
-            X.mcq(M, 3, "L3", stem, ch,
+            X.mcq(M, 3, "L3", stem.replace("By what percentage did", "How did").replace("spending rise?", "spending change?"), ch,
                   [(a - b, "subtracted the growth rates"), (E1 - E0, "reported the change in points of income"),
                    (a, "assumed spending grows with income"), (b, "gave the rise in saving instead")], steps, frm, trap,
-                  fmt=lambda v: pc(v) if v else "0% (unchanged)")
+                  fmt=lambda v: f"Rose by {pc(v)}" if v > 0 else (f"Fell by {pc(-v)}" if v < 0 else "No change"))
 
 
 # ════════════════════════ Percentage comparison ════════════════════════
