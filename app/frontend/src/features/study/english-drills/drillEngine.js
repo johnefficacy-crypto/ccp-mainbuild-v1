@@ -60,14 +60,17 @@ export function initialArrangement(sequence) {
 }
 
 /**
- * The option whose reviewed order equals the learner's arrangement, or null.
- * `optionOrders` comes from the attempt payload (bank option id → labels); no
- * option text is parsed here.
+ * EWP-SW-2-FIX1/FIX2: an arrangement is resolved by the server, never here.
+ * A PYQ order no option names is refused 422 `order_not_in_choices` with this
+ * note. A workshop (authored) item is never refused for its order: the
+ * server saves any arrangement and grades it at Check (SW2F2-b/e).
  */
-export function matchArrangement(optionOrders, arrangement) {
-  const key = (arrangement || []).join("\u0001");
-  const hit = Object.entries(optionOrders || {}).find(([, order]) => (order || []).join("\u0001") === key);
-  return hit ? hit[0] : null;
+export const REFUSED_ORDER_NOTE = Object.freeze({
+  pyq: "That order isn’t one of the answer choices on the paper. Rearrange and try again.",
+});
+
+export function isOrderNotInChoices(e) {
+  return e?.status === 422 && e?.detail?.code === "order_not_in_choices";
 }
 
 
