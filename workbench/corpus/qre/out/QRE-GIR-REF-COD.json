@@ -4352,7 +4352,7 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the left of the 9th letter from the right end?",
+      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the left of the 9th letter from the right end?",
       "explanation": {
         "steps": [
           "In reverse order the 9th letter from the right is the 18th from the left, i.e. I.",
@@ -4415,7 +4415,7 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the right of the 11th letter from the right end?",
+      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the right of the 11th letter from the right end?",
       "explanation": {
         "steps": [
           "In reverse order the 11th letter from the right is the 16th from the left, i.e. K.",
@@ -4478,7 +4478,7 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the left of the 7th letter from the right end?",
+      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the left of the 7th letter from the right end?",
       "explanation": {
         "steps": [
           "In reverse order the 7th letter from the right is the 20th from the left, i.e. G.",
@@ -4541,7 +4541,7 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the right of the 10th letter from the right end?",
+      "stem": "The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the right of the 10th letter from the right end?",
       "explanation": {
         "steps": [
           "In reverse order the 10th letter from the right is the 17th from the left, i.e. J.",

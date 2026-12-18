@@ -38,6 +38,15 @@ STOCK_STEMS = {"Which of the following statements is true?": "Which one of these
                "Which of the following statements is NOT true?": "Which one of these statements is incorrect?"}
 
 
+def nth(k):
+    """English ordinal: 1st, 2nd, 3rd, 4th, 11th, 21st, 23rd."""
+    return f"{k}th" if 10 <= k % 100 <= 20 else f"{k}" + {1: "st", 2: "nd", 3: "rd"}.get(k % 10, "th")
+
+
+class EchoError(AssertionError):
+    """mcq(clean=True) found no distractor set that clears the novelty gate: regenerate the item."""
+
+
 class GirBatch:
     def __init__(self, group):
         self.group = group
@@ -48,6 +57,7 @@ class GirBatch:
         self.stem_remap = None  # optional {old stem substring: new substring}, applied by shim()
         self.text_remap = dict(STOCK_STEMS)  # stock engine stem lines re-worded (mcq() and shim())
         self._ref = None
+        self.clean_default = False  # True: every mcq() picks a distractor set that clears rule (iii)
 
     # ---------- adding ----------
     def _tier(self, band, level, group):
@@ -92,10 +102,11 @@ class GirBatch:
             seen.add(t)
             pool.append((t, e))
         wr = pool[:3]
-        if clean:
+        if clean or self.clean_default:
             from itertools import combinations
             wr = next((list(c) for c in combinations(pool, 3) if not self.echo(micro, stem, [kt] + [t for t, _ in c])), [])
-            assert wr, f"no distractor set clears the novelty gate: {stem[:90]!r}"
+            if not wr:
+                raise EchoError(f"no distractor set clears the novelty gate: {stem[:90]!r}")
         assert len(wr) == 3, f"not enough distinct distractors: {stem[:90]!r} key={kt} got={wr}"
         qid = self.B.add(micro=micro, level=level, stem=stem, correct=kt, wrongs=wr, steps=steps,
                          formula=formula, trap=trap, kind="case" if group else kind, group=group, ref=REF_NOTE, tier=tier)

@@ -12,7 +12,7 @@ Calibrated (pattern / difficulty only) against the reasoning reference books.
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random, string  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import nth, GirBatch  # noqa: E402
 
 X = GirBatch("SER")
 ALP = "reas-alphabet-series-b3b70d39"
@@ -610,14 +610,14 @@ def pct_items():
                                          (from_left, "counted the starting element from the left"),
                                          (b[idx2 + 1] if idx2 + 1 < len(b) else b[idx2 - 2], "one place off"),
                                          (b[idx2 - 1], "one place off")] if c and c != key]
-            q = (f"If every symbol is removed from the sequence, which element will be {k}th to the {dirn} of the {m}th element from the right?" if remove
-                 else f"Which element is {k}th to the {dirn} of the {m}th element from the right end?")
+            q = (f"If every symbol is removed from the sequence, which element will be {nth(k)} to the {dirn} of the {nth(m)} element from the right?" if remove
+                 else f"Which element is {nth(k)} to the {dirn} of the {nth(m)} element from the right end?")
             stem = f"Look at the sequence:\n\n{' '.join(a)}\n\n{q}"
             if len({c for c, _ in cands}) < 3 or X.echo(PCT, stem):
                 continue
             X.mcq(PCT, band, level, stem, key, cands,
                   ([f"After removing symbols: {' '.join(b)}."] if remove else []) +
-                  [f"The {m}th element from the right is {b[idx]}.", f"Moving {k} to the {dirn} gives {key}."],
+                  [f"The {nth(m)} element from the right is {b[idx]}.", f"Moving {k} to the {dirn} gives {key}."],
                   "Fix the reference element first, then move", "'From the right' counts from the right end; 'to the left' moves towards the start.",
                   rule=rule)
             return

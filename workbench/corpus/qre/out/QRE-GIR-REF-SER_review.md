@@ -4390,7 +4390,7 @@ Look at the sequence:
 
 R % J L @ U 6 O 7 C + 4 P # 2 S N I 5 P
 
-Which element is 3th to the left of the 8th element from the right end?
+Which element is 3rd to the left of the 8th element from the right end?
 
 - **A.** S  _(error: moved in the wrong direction)_
 - **B.** C ✅

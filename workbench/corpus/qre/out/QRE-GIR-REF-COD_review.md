@@ -1996,7 +1996,7 @@ A code turns JOLT into VNQL. Under the same rule, what does MOTH turn into?
 
 ## QRGCOD-069 · L3 · hard · Letter shifting and alphabet position · officer
 
-The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the left of the 9th letter from the right end?
+The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the left of the 9th letter from the right end?
 
 - **A.** O  _(error: used the normal alphabet)_
 - **B.** L ✅
@@ -2019,7 +2019,7 @@ The English alphabet is written in reverse order (Z first, A last). In this new 
 
 ## QRGCOD-070 · L3 · hard · Letter shifting and alphabet position · officer
 
-The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the right of the 11th letter from the right end?
+The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the right of the 11th letter from the right end?
 
 - **A.** N  _(error: moved in the wrong direction)_
 - **B.** H ✅
@@ -2042,7 +2042,7 @@ The English alphabet is written in reverse order (Z first, A last). In this new 
 
 ## QRGCOD-071 · L3 · hard · Letter shifting and alphabet position · officer
 
-The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the left of the 7th letter from the right end?
+The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the left of the 7th letter from the right end?
 
 - **A.** Q  _(error: used the normal alphabet)_
 - **B.** I  _(error: one step short)_
@@ -2065,7 +2065,7 @@ The English alphabet is written in reverse order (Z first, A last). In this new 
 
 ## QRGCOD-072 · L3 · hard · Letter shifting and alphabet position · officer
 
-The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3th to the right of the 10th letter from the right end?
+The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is 3rd to the right of the 10th letter from the right end?
 
 - **A.** T  _(error: used the normal alphabet)_
 - **B.** M  _(error: moved in the wrong direction)_

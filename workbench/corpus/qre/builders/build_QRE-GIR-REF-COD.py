@@ -13,7 +13,7 @@ import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random, string  # noqa: E402
 from collections import Counter  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import nth, GirBatch  # noqa: E402
 
 X = GirBatch("COD")
 CND = "reas-conditional-coding-with-rules-0b7eaac9"
@@ -151,8 +151,8 @@ def shift_items():
         wr = [(A[idx - 2] if dirn == "right" else A[idx], "counted the starting letter as the first step"),
               (A[m - k - 1] if dirn == "right" and m - k >= 1 else A[(m + k - 1) % 26], "counted in the wrong direction"),
               (A[26 - idx], "counted the position from the other end"), (A[idx % 26], "one step too far")]
-        mcq(SHF, 1, "L2", f"In the English alphabet, which letter is {k}th to the {dirn} of the {m}th letter from the left end?",
-            A[idx - 1], wr, [f"The {m}th letter from the left is {A[m - 1]}.",
+        mcq(SHF, 1, "L2", f"In the English alphabet, which letter is {nth(k)} to the {dirn} of the {nth(m)} letter from the left end?",
+            A[idx - 1], wr, [f"The {nth(m)} letter from the left is {A[m - 1]}.",
                              f"Moving {k} places to the {dirn} gives position {m} {'+' if dirn == 'right' else '−'} {k} = {idx}.",
                              f"Position {idx} is {A[idx - 1]}."],
             "Position after moving = start ± steps", "Do not count the starting letter as one of the steps.", "alpha-position")
@@ -193,11 +193,11 @@ def shift_items():
         wr = [(A[idx - 1], "used the normal alphabet"), (R[idx - 2] if dirn == "right" else R[idx], "one step short"),
               (R[(idx_r + k - 1) % 26] if dirn == "left" else R[idx_r - k - 1], "moved in the wrong direction"),
               (R[m - 1 + (k if dirn == "right" else -k)], "took the m-th letter from the left instead of the right")]
-        mcq(SHF, 2, "L3", f"The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is {k}th to "
-            f"the {dirn} of the {m}th letter from the right end?", key, wr,
-            [f"In reverse order the {m}th letter from the right is the {27 - m}th from the left, i.e. {R[idx_r - 1]}.",
+        mcq(SHF, 2, "L3", f"The English alphabet is written in reverse order (Z first, A last). In this new order, which letter is {nth(k)} to "
+            f"the {dirn} of the {nth(m)} letter from the right end?", key, wr,
+            [f"In reverse order the {nth(m)} letter from the right is the {nth(27 - m)} from the left, i.e. {R[idx_r - 1]}.",
              f"Moving {k} to the {dirn}: position {idx_r} {'−' if dirn == 'left' else '+'} {k} = {idx} from the left of the reversed order.",
-             f"The {idx}th letter of Z…A is {key}."], "Convert 'from the right' into 'from the left' (27 − m) before moving",
+             f"The {nth(idx)} letter of Z…A is {key}."], "Convert 'from the right' into 'from the left' (27 − m) before moving",
             "In the reversed order, 'right end' is the letter A side.", "alpha-reverse-position")
     # band 3
     for i in range(4):
