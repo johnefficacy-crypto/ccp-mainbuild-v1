@@ -45,13 +45,14 @@ from app.exam_intelligence.authored_scope import (
 logger = logging.getLogger("career_copilot.exam_intelligence.diagnostics")
 
 # Mock question types that count as selectable answerable items for GENERATED
-# mocks / readiness. Restricted to MCQ only: the live answer + scoring path is
-# single-option (one selected_option_id compared to one correct_option_id in
-# mock_engine._finalize_submission), with no multi-select or numeric payload, so
-# admitting 'msq'/'integer' here would let the selector pick questions the scorer
-# silently mis-scores. 'msq'/'integer' remain authorable enum values (migration
-# 135: 'mcq','integer','msq') — they are simply not generated-selectable until
-# their answer/scoring paths exist. See docs/study_os/
+# mocks / readiness. Restricted to MCQ only. 'msq' has no scorer, so admitting
+# it would let the selector pick questions the scorer silently mis-scores.
+# 'integer' is scored (mock_engine._grade_numeric_response) and served in TOPIC
+# practice since IMP-NUM-2 (pyq_practice._AUTHORED_QUESTION_TYPES), but stays
+# out of generated mocks on purpose: this tuple sizes every template's readiness
+# pool and selector, so admitting it would change the pools, counts and picks of
+# existing templates. Both remain authorable enum values (migration 135:
+# 'mcq','integer','msq'). See docs/study_os/
 # mock-engine-v2-study-os-integration.md §4a / D1.
 _SELECTABLE_QUESTION_TYPES = ("mcq",)
 

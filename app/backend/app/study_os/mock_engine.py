@@ -1307,6 +1307,9 @@ def save_answer(
     return {"ok": True, "idempotent": False}
 
 
+_NUMERIC_EPSILON = 1e-9
+
+
 def _grade_numeric_response(snap: dict, r: dict) -> tuple[str, bool | None]:
     """Grade one integer/numerical response against its frozen ``numeric_answer``
     spec. Returns ``(bucket, is_correct)`` with bucket ∈ {correct, wrong,
@@ -1333,7 +1336,11 @@ def _grade_numeric_response(snap: dict, r: dict) -> tuple[str, bool | None]:
         tol = abs(float(tol_raw)) if tol_raw is not None else 0.0
     except (TypeError, ValueError):
         tol = 0.0
-    return ("correct", True) if abs(val - target) <= tol else ("wrong", False)
+    # IMP-NUM-2: a small absolute epsilon so a value exactly on the tolerance
+    # edge is not lost to float representation (12.45 vs 12.5 ± 0.05 computes
+    # 0.05000000000000071). 1e-9 is far below any authored precision, so a
+    # tolerance-0 exact match and every clear miss grade as before.
+    return ("correct", True) if abs(val - target) <= tol + _NUMERIC_EPSILON else ("wrong", False)
 
 
 def _grade_response(snap: dict, r: dict) -> tuple[str, bool | None]:
