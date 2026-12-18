@@ -111,7 +111,8 @@ def test_builder_refuses_a_record_that_would_not_validate():
     with pytest.raises(ValueError):
         so.build_authored_record(corpus_id=CMB["id"], segments=rec["segments"], order=rec["order"],
                                  option_orders=rec["option_orders"],
-                                 correct_option_index=(rec["correct_option_index"] + 1) % 4)
+                                 correct_option_index=(rec["correct_option_index"] + 1) % 4,
+                                 accepted_orders=rec["accepted_orders"])
 
 
 # ── fail to plain MCQ ────────────────────────────────────────────────────────
@@ -125,7 +126,8 @@ def test_order_disagreeing_with_the_frozen_key_is_plain_mcq():
     rec = _record(CMB)
     wrong = next(i for i in range(4) if i != rec["correct_option_index"])
     # A self-consistent, correctly signed record that names another option than the bank key.
-    moved = _resign({**rec, "correct_option_index": wrong, "order": rec["option_orders"][str(wrong)]}, CMB["id"])
+    moved = _resign({**rec, "correct_option_index": wrong, "order": rec["option_orders"][str(wrong)],
+                     "accepted_orders": [rec["option_orders"][str(wrong)]]}, CMB["id"])
     assert so.validate_authored_record(moved, CMB["id"])
     assert so.freeze_authored_sequence(moved, corpus_id=CMB["id"], options=_frozen_options(CMB),
                                        correct_option_id=_correct_id(CMB)) is None

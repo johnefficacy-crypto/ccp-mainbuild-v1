@@ -49,7 +49,8 @@ import {
   initialArrangement,
   loadAttemptPointer,
   loadPresentationMode,
-  matchArrangement,
+  REFUSED_ORDER_NOTE,
+  isOrderNotInChoices,
   saveAttemptPointer,
   savePresentationMode,
   scopeModules,
@@ -368,6 +369,11 @@ function DrillSet({ topic, module, sound, onChecked }) {
   const [message, setMessage] = useState("");
   const [presentationMode, setPresentationMode] = useState(loadPresentationMode);
   const [checkedIds, setCheckedIds] = useState(() => new Set());
+  // EWP-SW-2-FIX1: a sequence answer is an arrangement the SERVER resolves to
+  // an option (SW2F-b). `arrangements` holds each question's last accepted
+  // arrangement; `refused` the last one the server said no choice names.
+  const [arrangements, setArrangements] = useState({});
+  const [refused, setRefused] = useState({});
   const { run, busy } = useApiAction();
   const attemptId = attempt?.attempt_id || null;
 
@@ -375,7 +381,29 @@ function DrillSet({ topic, module, sound, onChecked }) {
   // answer_locked. The checked answer is the one the server holds, so that
   // refusal is success here, never an error shown to the learner.
   const postAnswer = useCallback(
-    (payload) => tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p))(payload),
+    async (payload) => {
+      const post = tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p));
+      if (!Array.isArray(payload.arrangement)) return post(payload);
+      const qid = payload.question_id;
+      try {
+        const res = await post(payload);
+        if (res?.selected_option_id) {
+          setAnswers((a) => ({ ...a, [qid]: res.selected_option_id }));
+          setArrangements((m) => ({ ...m, [qid]: payload.arrangement }));
+        }
+        setRefused((m) => ({ ...m, [qid]: null }));
+        return res;
+      } catch (e) {
+        // 422 order_not_in_choices: nothing was written, the server keeps the
+        // previous answer. A refusal the learner fixes by rearranging, not a
+        // failed save to retry.
+        if (isOrderNotInChoices(e)) {
+          setRefused((m) => ({ ...m, [qid]: payload.arrangement }));
+          return { ok: false, refused: true };
+        }
+        throw e;
+      }
+    },
     [attemptId],
   );
   const sync = useAnswerSync({ postAnswer, debounceMs: 300 });
@@ -402,6 +430,12 @@ function DrillSet({ topic, module, sound, onChecked }) {
         if (q.selected_option_id) restored[q.question_id] = q.selected_option_id;
       });
       setAnswers(restored);
+      const arranged = {};
+      (a?.questions || []).forEach((q) => {
+        if (Array.isArray(q.arrangement)) arranged[q.question_id] = q.arrangement;
+      });
+      setArrangements(arranged);
+      setRefused({});
       const typed = {};
       (a?.questions || []).forEach((q) => {
         if (typeof q.text_answer === "string" && q.text_answer) typed[q.question_id] = q.text_answer;
@@ -471,6 +505,19 @@ function DrillSet({ topic, module, sound, onChecked }) {
     });
   };
 
+  // EWP-SW-2-FIX1: a sequence question saves the arrangement itself; the
+  // server maps it to an option (or refuses it 422) and the reply updates
+  // `answers` in postAnswer. Nothing is matched on the device.
+  const arrange = (qid, order, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
+    sync.queueSave(qid, {
+      question_id: qid,
+      arrangement: order,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
+  };
+
   // IPL-5: a typed answer for a text_entry item. Saved as `text_answer`; the
   // server grades it against the frozen accepted forms.
   const type = (qid, text, seconds) => {
@@ -491,6 +538,13 @@ function DrillSet({ topic, module, sound, onChecked }) {
       sync.queueSave(qid, {
         question_id: qid,
         text_answer: texts[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    } else if (arrangements[qid] && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        arrangement: arrangements[qid],
         is_marked_for_review: false,
         time_spent_sec: Math.max(0, Number(seconds) || 0),
       });
@@ -539,6 +593,8 @@ function DrillSet({ topic, module, sound, onChecked }) {
     setReview(null);
     setAnswers({});
     setTexts({});
+    setArrangements({});
+    setRefused({});
     setCheckedIds(new Set());
     setPhase("idle");
   };
@@ -626,6 +682,9 @@ function DrillSet({ topic, module, sound, onChecked }) {
               q={q}
               selected={answers[q.question_id]}
               onChoose={(opt) => choose(q.question_id, opt, secondsSpent())}
+              onArrange={(order) => arrange(q.question_id, order, secondsSpent())}
+              arrangement={arrangements[q.question_id] || null}
+              refusedOrder={refused[q.question_id] || null}
               sequenceModule={!!module.sequence}
               locked={locked}
               verdict={verdict}
@@ -669,12 +728,19 @@ function Passage({ stimuli }) {
   );
 }
 
-function QuestionBody({ q, selected, onChoose, sequenceModule, locked, verdict, primitive }) {
+function QuestionBody({ q, selected, onChoose, onArrange, arrangement, refusedOrder, sequenceModule, locked, verdict, primitive }) {
   // The passage is rendered once per set by the practice shell's StimulusPanel.
   return (
     <>
       {q.sequence ? (
-        <SequenceAnswer q={q} selected={selected} onChoose={onChoose} locked={locked} />
+        <SequenceAnswer
+          q={q}
+          selected={selected}
+          arrangement={arrangement}
+          refusedOrder={refusedOrder}
+          onArrange={onArrange}
+          locked={locked}
+        />
       ) : (
         <>
           <div className="ed-stem" data-testid="ed-stem">
@@ -734,30 +800,28 @@ function Options({ options, selected, onChoose, verdict, locked }) {
 }
 
 /**
- * Parajumble answer over N segments (N from the reviewed record — 4, 5, 6…),
- * a thin wrapper over the shared ReorderList (IPL-h). "Use this order" submits
- * the OPTION whose reviewed order equals the arrangement; the server grades
- * that option. An arrangement no option names is not one of the paper's
- * choices. A question whose record did not validate arrives with no
- * `sequence` and renders as a plain MCQ (QuestionBody).
+ * Sequence answer over N segments (N from the reviewed record — 4, 5, 6…),
+ * a thin wrapper over the shared ReorderList (IPL-h). "Use this order" sends
+ * the ARRANGEMENT; the server resolves it to an option (EWP-SW-2-FIX1,
+ * SW2F-b) — an option's own order, or for a workshop item any other correct
+ * order, which grades as the key — and grades that option. An arrangement the
+ * server refuses (422) is not one of the choices. A question whose record did
+ * not validate arrives with no `sequence` and renders as a plain MCQ.
  */
-function SequenceAnswer({ q, selected, onChoose, locked }) {
+function SequenceAnswer({ q, selected, arrangement, refusedOrder, onArrange, locked }) {
   const seq = q.sequence;
   const textByLabel = useMemo(() => Object.fromEntries(seq.segments.map((s) => [s.label, s.text])), [seq]);
-  const [order, setOrder] = useState(() => (selected && seq.option_orders[selected]) || initialArrangement(seq));
-  const [note, setNote] = useState("");
+  const [order, setOrder] = useState(
+    () => arrangement || (selected && seq.option_orders[selected]) || initialArrangement(seq),
+  );
+  const same = (a, b) => Array.isArray(a) && Array.isArray(b) && a.join("\u0001") === b.join("\u0001");
 
-  const commit = () => {
-    const opt = matchArrangement(seq.option_orders, order);
-    if (!opt) {
-      setNote("That order isn’t one of the answer choices on the paper. Rearrange and try again.");
-      return;
-    }
-    setNote("");
-    onChoose(opt);
-  };
-  const chosenLabel = selected ? optionLabel(q.options, selected) : "";
-  const chosenIsThis = selected && (seq.option_orders[selected] || []).join() === order.join();
+  const commit = () => onArrange(order);
+  const note = same(refusedOrder, order) ? REFUSED_ORDER_NOTE[seq.kind === "authored" ? "authored" : "pyq"] : "";
+  const saved = arrangement || (selected ? seq.option_orders[selected] : null);
+  const chosenIsThis = !!selected && same(saved, order);
+  // Name the option only when the arrangement is that option's own order.
+  const chosenLabel = chosenIsThis && same(seq.option_orders[selected], order) ? optionLabel(q.options, selected) : "";
 
   return (
     <div className="ed-stack" style={{ gap: 16 }}>
@@ -767,10 +831,7 @@ function SequenceAnswer({ q, selected, onChoose, locked }) {
       </div>
       <ReorderList
         order={order}
-        onChange={(next) => {
-          setOrder(next);
-          setNote("");
-        }}
+        onChange={(next) => setOrder(next)}
         disabled={!!locked}
         label="Parts in your order"
         testIdPrefix="ed-pj"
@@ -796,7 +857,7 @@ function SequenceAnswer({ q, selected, onChoose, locked }) {
         )}
         {chosenIsThis && (
           <span className="ed-kicker ed-kicker--acc" data-testid="ed-pj-chosen">
-            Answer saved · option {chosenLabel}
+            {chosenLabel ? `Answer saved · option ${chosenLabel}` : "Answer saved"}
           </span>
         )}
       </div>

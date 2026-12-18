@@ -183,9 +183,11 @@ def authored_sequence_digest(
     tail: str,
     option_orders: dict[str, list[str]],
     correct_option_index: int,
+    accepted_orders: list[list[str]],
 ) -> str:
     """Digest binding an authored order to its corpus id, segments, per-option
-    orders (keyed by ``option_index``) and correct ``option_index``. A separate
+    orders (keyed by ``option_index``), correct ``option_index`` and every
+    accepted order (EWP-SW-2-FIX1, SW2F-a). A separate
     body (``kind: authored``) from :func:`sequence_digest`, so a PYQ digest can
     never validate an authored record or the reverse."""
     body = {
@@ -197,6 +199,7 @@ def authored_sequence_digest(
         "tail": tail or "",
         "option_orders": {str(k): list(v) for k, v in option_orders.items()},
         "correct_option_index": int(correct_option_index),
+        "accepted_orders": [list(o) for o in accepted_orders],
     }
     return "sha256:" + hashlib.sha256(_canonical(body).encode("utf-8")).hexdigest()
 
@@ -217,6 +220,7 @@ def authored_record_digest(record: dict, corpus_id: str) -> str:
         tail=record.get("tail") or "",
         option_orders=record.get("option_orders") or {},
         correct_option_index=_option_index(record.get("correct_option_index")) or 0,
+        accepted_orders=record.get("accepted_orders") if isinstance(record.get("accepted_orders"), list) else [],
     )
 
 
@@ -227,6 +231,7 @@ def build_authored_record(
     order: list[str],
     option_orders: dict[str, list[str]],
     correct_option_index: int,
+    accepted_orders: list[list[str]],
     lead: str = "",
     tail: str = "",
 ) -> dict:
@@ -242,6 +247,7 @@ def build_authored_record(
         "order": list(order),
         "option_orders": {str(k): list(v) for k, v in option_orders.items()},
         "correct_option_index": correct_option_index,
+        "accepted_orders": [list(o) for o in accepted_orders],
     }
     record["digest"] = authored_record_digest(record, corpus_id)
     if not validate_authored_record(record, corpus_id):
@@ -262,7 +268,29 @@ def validate_authored_record(record: Any, corpus_id: str | None) -> bool:
         return False
     if not _shape_ok(record, str(correct)):
         return False
+    if not _accepted_orders_ok(record, str(correct)):
+        return False
     return record.get("digest") == authored_record_digest(record, str(corpus_id))
+
+
+def _accepted_orders_ok(record: dict, correct_key: str) -> bool:
+    """SW2F-a/d: ``accepted_orders`` is a non-empty list of distinct label
+    permutations that includes ``order``, and no option other than the keyed
+    one names an accepted order — an option may never be a second correct
+    answer."""
+    accepted = record.get("accepted_orders")
+    if not isinstance(accepted, list) or not accepted:
+        return False
+    labels = [s["label"] for s in record["segments"]]
+    if not all(_is_permutation(o, labels) for o in accepted):
+        return False
+    keys = {tuple(o) for o in accepted}
+    if len(keys) != len(accepted) or tuple(record["order"]) not in keys:
+        return False
+    return all(
+        k == correct_key or tuple(o) not in keys
+        for k, o in record["option_orders"].items()
+    )
 
 
 def authored_record_of(row: Any) -> tuple[Any, str | None]:
@@ -311,7 +339,41 @@ def freeze_authored_sequence(
         "segments": [{"label": s["label"], "text": s["text"]} for s in record["segments"]],
         "option_orders": by_bank_id,
         "correct_order": list(record["order"]),
+        # EWP-SW-2-FIX1: every order that grades as the keyed option. Private:
+        # an accepted order that no option names maps to the key, so it is
+        # used only by the server (resolve_arrangement) and revealed after a
+        # check, never in the public view.
+        "kind": "authored",
+        "accepted_orders": [list(o) for o in record["accepted_orders"]],
     }
+
+
+def resolve_arrangement(frozen: Any, arrangement: Any) -> str | None:
+    """The bank option id a submitted arrangement answers, or None.
+
+    SW2F-b: an exact match with an option's order is that option; otherwise
+    an arrangement among the frozen ``accepted_orders`` is the keyed option
+    (the option whose order is ``correct_order``). A PYQ block carries no
+    ``accepted_orders``, so it resolves by exact option match only — the same
+    answer the client-side match gave. Anything that is not a permutation of
+    the segment labels resolves to None."""
+    if not isinstance(frozen, dict) or not isinstance(arrangement, list):
+        return None
+    if not all(isinstance(x, str) for x in arrangement):
+        return None
+    labels = [s.get("label") for s in frozen.get("segments") or [] if isinstance(s, dict)]
+    if not labels or not _is_permutation(arrangement, labels):
+        return None
+    option_orders = frozen.get("option_orders") or {}
+    target = list(arrangement)
+    for option_id, order in option_orders.items():
+        if list(order or []) == target:
+            return str(option_id)
+    accepted = frozen.get("accepted_orders")
+    if not isinstance(accepted, list) or target not in [list(o) for o in accepted]:
+        return None
+    correct = list(frozen.get("correct_order") or [])
+    return next((str(oid) for oid, order in option_orders.items() if list(order or []) == correct), None)
 
 
 def public_sequence(frozen: Any) -> dict | None:
@@ -322,9 +384,15 @@ def public_sequence(frozen: Any) -> dict | None:
     """
     if not isinstance(frozen, dict) or not frozen.get("segments"):
         return None
-    return {
+    out = {
         "lead": frozen.get("lead") or "",
         "tail": frozen.get("tail") or "",
         "segments": frozen.get("segments") or [],
         "option_orders": frozen.get("option_orders") or {},
     }
+    # EWP-SW-2-FIX1: which wording a refused arrangement gets. Only an
+    # authored block carries it, so a PYQ public view is unchanged; never
+    # ``accepted_orders`` or ``correct_order``.
+    if frozen.get("kind") == "authored":
+        out["kind"] = "authored"
+    return out

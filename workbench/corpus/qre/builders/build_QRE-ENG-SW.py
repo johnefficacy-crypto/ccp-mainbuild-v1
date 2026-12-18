@@ -727,8 +727,58 @@ def render(chunks):
     return s if s.endswith(".") else s + "."
 
 
+# ── accepted orders (EWP-SW-2-FIX1, SW2F-a) ──────────────────────────────────
+# Every arrangement that builds a correct sentence grades as the key. For a
+# subordinating connector the one alternative is the fronted clause:
+# "The match went ahead although it had rained" -> "Although it had rained(,)
+# the match went ahead". The arrangement is an order of the parts, so the
+# missing comma after a fronted clause is not held against it.
+FRONTS = {"although", "even-though", "unless", "provided-that", "until", "when", "because", "if",
+          "while", "since", "as-soon-as", "despite"}
+# SW2F completeness gate: a connector on this list must list its fronted order
+# unless the item is excused below.
+MUST_FRONT = {"although", "even-though", "unless", "provided-that", "until", "when", "because", "if",
+              "while", "since"}
+# Connector families that never front, and why.
+NO_FRONT = {
+    "which": "', which' / 'who' open a relative clause that must follow the noun it describes",
+    "who": "a relative clause must follow the noun it describes",
+    "however": "the '; however,' part joins two sentences and cannot open one",
+    "therefore": "the '; therefore,' part joins two sentences and cannot open one",
+    "whereas": "the ', whereas' part begins with a comma, and 'one(s)' would come before its noun",
+    "so-that": "exam convention keeps a purpose clause after its action; a fronted 'So that …' reads as a fragment",
+}
+# Single items whose fronted order is not a correct sentence (first chunk -> reason).
+NO_FRONT_ITEM = {
+    ("although", "the start-up"): "'until the fourth' needs 'its second year' before it; fronting the "
+                                  "although-clause leaves the ellipsis pointing forward to nothing",
+    ("because", "the regulator"): "the item turns on 'it' meaning the bank; fronted, 'it' comes before both "
+                                  "nouns and could as well be the regulator",
+}
+ALT_ADDED: list[str] = []   # ids that gained an accepted alternative, for the report
+
+
+def _fronted(family, chunks):
+    """The fronted-clause order (connector part first), or None."""
+    conn = family.replace("-", " ")
+    idx = next((i for i, c in enumerate(chunks) if c.strip(" ,;") == conn), None)
+    if idx is None or idx == 0:
+        return None
+    return tuple(range(idx, len(chunks))) + tuple(range(idx))
+
+
+def accepted_alternatives(family, chunks):
+    """Index orders, other than the key, that also build a correct sentence."""
+    if family not in FRONTS or (family, chunks[0]) in NO_FRONT_ITEM:
+        return []
+    fr = _fronted(family, chunks)
+    return [fr] if fr else []
+
+
 def combine(micro, band, level, family, chunks, wrongs, steps, formula, trap):
-    """``chunks`` in key order; ``wrongs`` = [(index order, reason)] x3 over those chunks."""
+    """``chunks`` in key order; ``wrongs`` = [(index order, reason)] x3 over those chunks.
+    Accepted alternatives come from :func:`accepted_alternatives`; none may be an
+    option's order (SW2F-d)."""
     n = len(chunks)
     assert 3 <= n <= 5, f"{family}: 3-5 chunks"
     key_order = tuple(range(n))
@@ -737,6 +787,10 @@ def combine(micro, band, level, family, chunks, wrongs, steps, formula, trap):
     assert len(set(orders)) == 4, f"{family}: duplicate order"
     texts = [render([chunks[i] for i in o]) for o in orders]
     assert len(set(texts)) == 4, f"{family}: duplicate sentence"
+    alts = accepted_alternatives(family, chunks)
+    for a in alts:
+        render([chunks[i] for i in a])  # must start with a word
+    assert not set(alts) & set(orders[1:]), f"{family}: a distractor is an accepted order (SW2F-d)"
     # Display labels: a deterministic shuffle, never the key order itself.
     rng = random.Random(f"ENG-SW-{len(B.Q)}-{family}")
     perm = list(range(n))
@@ -753,7 +807,12 @@ def combine(micro, band, level, family, chunks, wrongs, steps, formula, trap):
     SEQUENCE_PLAN[qid] = {
         "segments": segments,
         "order_by_text": {texts[k]: [label_of[ci] for ci in orders[k]] for k in range(4)},
+        "accepted": [[label_of[ci] for ci in key_order]] + [[label_of[ci] for ci in a] for a in alts],
+        "family": family,
+        "first_chunk": chunks[0],
     }
+    if alts:
+        ALT_ADDED.append(qid)
     return qid
 
 
@@ -1102,6 +1161,10 @@ CORRELATIVE_B3 = [
     ("not-only", ["the drought", "has hurt", "not only", "the farmers of the region", "but also the traders who buy from them"]),
 ]
 
+# Correlative items list no alternative order: the pair is fixed by the
+# parallelism rule (the word after each half must match), and the inverted
+# forms (no sooner / hardly / scarcely) must open the sentence. A variant such
+# as "Either you can pay … or transfer …" is the distractor the item tests.
 PAIR = {"not-only": ("not only", "but also"), "either": ("either", "or"), "neither": ("neither", "nor"),
         "both": ("both", "and"), "whether": ("whether", "or"), "no-sooner": ("no sooner", "than"),
         "hardly": ("hardly", "when"), "scarcely": ("scarcely", "when")}
@@ -1180,6 +1243,7 @@ def _attach_sequence_records():
         q["metadata"][SEQ.METADATA_KEY] = SEQ.build_authored_record(
             corpus_id=q["id"], segments=plan["segments"], order=orders[str(correct)],
             option_orders=orders, correct_option_index=correct, lead=CMB_LEAD,
+            accepted_orders=plan["accepted"],
         )
 
 
@@ -1232,6 +1296,25 @@ def main():
     print(f"sequence records: {len(seq)} · invalid {len(invalid)}" + (f" {invalid}" if invalid else ""))
     if invalid:
         raise SystemExit(1)
+    # SW2F-d: no option other than the key names an accepted order.
+    second_key = [
+        q["id"] for q in seq
+        for rec in [q["metadata"][SEQ.METADATA_KEY]]
+        if any(k != str(rec["correct_option_index"]) and o in rec["accepted_orders"]
+               for k, o in rec["option_orders"].items())
+    ]
+    # Completeness: a connector that can front lists its fronted order, or is excused.
+    incomplete = [
+        q["id"] for q in seq
+        for plan in [SEQUENCE_PLAN[q["id"]]]
+        if plan["family"] in MUST_FRONT and (plan["family"], plan["first_chunk"]) not in NO_FRONT_ITEM
+        and len(plan["accepted"]) < 2
+    ]
+    print(f"SW2F-d option-is-accepted: {len(second_key)} · fronting incomplete: {len(incomplete)}"
+          + (f" {second_key + incomplete}" if second_key or incomplete else ""))
+    if second_key or incomplete:
+        raise SystemExit(1)
+    print(f"gained an accepted alternative: {len(ALT_ADDED)} {sorted(ALT_ADDED)}")
     kp = Counter(q["correct_label"] for q in Q)
     assert max(kp.values()) <= 0.30 * len(Q), f"key positions unbalanced: {dict(kp)}"
     by = Counter((q["microtopic_name"], q["metadata"]["band"]) for q in Q)

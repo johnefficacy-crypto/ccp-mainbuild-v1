@@ -37,6 +37,7 @@ from app.study_os.mastery_writer import (
 )
 from app.study_os.mock_engine import (
     AnswerLockedError,
+    OrderNotInChoicesError,
     AnswerPersistenceError,
     CheckNotAllowedError,
     BoardCheckNotAllowedError,
@@ -98,6 +99,10 @@ class AnswerBody(BaseModel):
     # IPL-5: a typed answer for a text_entry item; "" clears it. Absent for
     # every other item, whose save writes exactly what it always did.
     text_answer: str | None = None
+    # EWP-SW-2-FIX1 (SW2F-b): a segment order for a question whose frozen
+    # snapshot carries ``sequence``. The server resolves it to an option;
+    # mutually exclusive with selected_option_id.
+    arrangement: list[str] | None = Field(default=None, max_length=12)
     is_marked_for_review: bool = False
     client_seq: int = Field(ge=0)
     time_spent_sec: int = Field(default=0, ge=0)
@@ -242,7 +247,10 @@ async def answer(
             body.time_spent_sec,
             numeric_answer=body.numeric_answer,
             text_answer=body.text_answer,
+            arrangement=body.arrangement,
         )
+    except OrderNotInChoicesError:
+        raise HTTPException(status_code=422, detail={"code": "order_not_in_choices"})
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
     except BlockClosedError as exc:

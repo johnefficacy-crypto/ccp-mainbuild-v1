@@ -7568,7 +7568,19 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:34733a0ab551cd1517ca628fd906f7c7bc830b01eea2f29c0e08ba37c0565a49"
+          "accepted_orders": [
+            [
+              "Q",
+              "P",
+              "R"
+            ],
+            [
+              "P",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:a9d99bc76f9d2cbccbf4b8c7148e14cf3aecd5116c8a0d17ae7e174085831041"
         }
       },
       "options": [
@@ -7679,7 +7691,19 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:76870ac31eee4f87fc0c3617d3c391f751ae37deb11e19771bf589d73f61d37f"
+          "accepted_orders": [
+            [
+              "Q",
+              "R",
+              "P"
+            ],
+            [
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:224cf9800680486fb03c6305526adf9f3d9d584a73826dcf087e6bcad45eb20d"
         }
       },
       "options": [
@@ -7790,7 +7814,19 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:fcdceeae4943e1db086b4d52d4184ce7bb0451de41f14278ad651213e56ac5ed"
+          "accepted_orders": [
+            [
+              "Q",
+              "R",
+              "P"
+            ],
+            [
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:794a8203484c4a3b2f9b9a7617b7f7968bacdfd841bd9e467f83f5bf139e01ce"
         }
       },
       "options": [
@@ -7901,7 +7937,14 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:d7eb314b17130f4af096fbfbf940d21136e41fb5b82215f9f6ea6b5328f2a5a4"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:cbcf22042c7635a9870264bf60e94f431ae2be2ef08257bfb4afc6175029cf6f"
         }
       },
       "options": [
@@ -8012,7 +8055,19 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:9c0965b6a66d3da03948ed78533250688ebff66c977e0ca0bfa72171d305a7e9"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "Q"
+            ],
+            [
+              "P",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:b89c2eefabe5c3944ead4e68704ccb6ecea0d7aa1886ce438ee83dc82029780f"
         }
       },
       "options": [
@@ -8123,7 +8178,14 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:ec82de7923daa6eed3dac2e7bebb9e332894e1643fd874341254acea7792ccfb"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:f7894672b1cbed6598e200f2c79ae848825d5beb10ae2771e5fb040186a7c91c"
         }
       },
       "options": [
@@ -8234,7 +8296,14 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:a815a0b1f4513e81fb925f371e4a7e13370a649fcfc4d77944104bc90125ee28"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:25fa69b98ffe408eb02f29e0a1d4465e4cbb419d3902be1ad93a1af75fd27a6c"
         }
       },
       "options": [
@@ -8345,7 +8414,19 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:f33b000c367ad89ee8540bc13b80124d703cc0968eea1fb5b0e29d20ff271058"
+          "accepted_orders": [
+            [
+              "P",
+              "R",
+              "Q"
+            ],
+            [
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:826a13db91ad9b87b739d7f42a533e9b3e44c21e7952242a9d223dff1e8b5dc8"
         }
       },
       "options": [
@@ -8456,7 +8537,19 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:e7d7d62b5574e64af684dc69746dcb171bb15f552322d8f7cd09cae1bb47b448"
+          "accepted_orders": [
+            [
+              "Q",
+              "R",
+              "P"
+            ],
+            [
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:cc3660ff5270dfab20296289b791f68d7c6f61e350bf5600d9996424031f67d6"
         }
       },
       "options": [
@@ -8567,7 +8660,19 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:c56bb5c62308c0d32a8e7b17213c56acca8fe65e20b6c29f92dc5c189f1c5b7a"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ],
+            [
+              "Q",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:ecc78238ca7a717d41888091641b9dec31eb67581fce085b5733386c01d0c973"
         }
       },
       "options": [
@@ -8678,7 +8783,19 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:54d5581e1c50654bc10574d92554c173db6bd2eb5bca6f0940ffc533bff2ea60"
+          "accepted_orders": [
+            [
+              "Q",
+              "P",
+              "R"
+            ],
+            [
+              "P",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:271f8890ba07363c98932b72cc21743383eadd24ff66a31808aa81ae374028b3"
         }
       },
       "options": [
@@ -8789,7 +8906,19 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:8330925e71a8dab5156c1718e683d5de197940fb3793971ce00e599358595fbf"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "Q"
+            ],
+            [
+              "P",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:37a0e1ea1c30b65f6d9749c33473f615d2a4a4bd53c1522583b9871595f35fcb"
         }
       },
       "options": [
@@ -8900,7 +9029,19 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:ade8c0028e35f884419659e0fe04293af509d14d72f9b2c641edd98877bdbb88"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ],
+            [
+              "Q",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:1d9ee89bcd2c3131b33ffc5b649e65ad80c3a8f08379f58433c34472eaa926a8"
         }
       },
       "options": [
@@ -9011,7 +9152,14 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:5e3a617ca62ee059fb2d05040a89687a096b4c97cb5ad271b0db79dee9fa0cf6"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:eae835a80bec1f5513d7345dfccfecd42adff964f8772c1d5ebfcbd36c7cb6c1"
         }
       },
       "options": [
@@ -9122,7 +9270,19 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:7a07c2b512760f354e7da4212dfa3cbe93fdf8d6ffafccf2d2289df540d83761"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P"
+            ],
+            [
+              "Q",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:ce9634e3e8f7a6d013058fa53d826d2bd151a2b34330d46afbb834df8285e260"
         }
       },
       "options": [
@@ -9233,7 +9393,14 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:4b2eabfaa7d58bbcc93c50128a7ed97f24344293f54090fe7a0eeb0a2d525a09"
+          "accepted_orders": [
+            [
+              "P",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:7495e3746b457ca5d2523293c04e3b1b463bfcfd47ee4ad6a5203031847a60bb"
         }
       },
       "options": [
@@ -9353,7 +9520,21 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:fd89bc71f3864083f43bc75a067f8fb85494c1e09974ccfaf5eeff20738f3c10"
+          "accepted_orders": [
+            [
+              "S",
+              "Q",
+              "R",
+              "P"
+            ],
+            [
+              "R",
+              "P",
+              "S",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:cb128467d876693972ac0904c7e003d3fe5bc718b63967c20410951780031512"
         }
       },
       "options": [
@@ -9473,7 +9654,21 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:fe727ff859d7314db7898841bc5d4834064b81b8009da815ab4a920c995125d3"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "S",
+              "Q"
+            ],
+            [
+              "S",
+              "Q",
+              "R",
+              "P"
+            ]
+          ],
+          "digest": "sha256:6a650586a32297bcd41e2e2e966b809766f9f12fd073383d6f4435b6a1ff31b7"
         }
       },
       "options": [
@@ -9593,7 +9788,21 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:47d510d6bc9f7b83153af219e953da25f312ef944aa3d61c24cfcd1b7b13f27c"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P",
+              "S"
+            ],
+            [
+              "P",
+              "S",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:fbe04247a3ed2df03e1fc2d15e91752f692a6676b020522d7e88107ffa39b8ad"
         }
       },
       "options": [
@@ -9713,7 +9922,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:bd1f9d71783c8ef003326f65e931e74849b06675c6164a09134eb7af94345cfb"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:a148a45d8e7de3e2f9a7be8421cf79f92aca0181bd5e7080f60e7b0f8d6628df"
         }
       },
       "options": [
@@ -9833,7 +10050,15 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:b303d49eda2c94d559c45b5c078fcf7b7d43569136d3ad53f9e407c25e220cfc"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:460e157fec60850b7763e187a7db5d20ec7061e2c8018bc514924b0f868c6d98"
         }
       },
       "options": [
@@ -9953,7 +10178,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:9b13412c89ed1efe20a9daad600cae365881e622e74543c51d173284dd25ff92"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:9b5aa4ec153c023017df0e70d06c700dc2bfe01471d51970a64bc446faf58b41"
         }
       },
       "options": [
@@ -10073,7 +10306,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:dc1aa89f7f41896f752514305f26b75073e55d16839d145d74667ab7e3bf056c"
+          "accepted_orders": [
+            [
+              "P",
+              "R",
+              "S",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:91d44bb3bcf94ac4b05eaa26b7cf800f070d6159749423c9aad81f89bcfb821c"
         }
       },
       "options": [
@@ -10193,7 +10434,21 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:f91206cc4386df7ed03375346a089977e092049d1f8cfff46d965c4535e74237"
+          "accepted_orders": [
+            [
+              "P",
+              "S",
+              "Q",
+              "R"
+            ],
+            [
+              "Q",
+              "R",
+              "P",
+              "S"
+            ]
+          ],
+          "digest": "sha256:1e224d6e3573cdc7ee617285414c02787899d5e231c03be84313d619dbc6d96a"
         }
       },
       "options": [
@@ -10313,7 +10568,21 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:d26277ebb075fc29158e40dec94ef835ff04a8f72e762645bb809e01f1066ff3"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R"
+            ],
+            [
+              "P",
+              "R",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:8c3f77a06165a42c75f85f34d518dc73d0f63e609a235a2dac2acd00fdb2c02e"
         }
       },
       "options": [
@@ -10433,7 +10702,21 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:877a48f5da4d73244f2fa30f2193cd59ba26758a1342f02511061ef9805fd749"
+          "accepted_orders": [
+            [
+              "Q",
+              "R",
+              "P",
+              "S"
+            ],
+            [
+              "P",
+              "S",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:b07f22b46c09a4ebb67a316b1d5ea3c6daa6c74f9dd97d0d0e31c25b32a18c51"
         }
       },
       "options": [
@@ -10553,7 +10836,21 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:4e6da2575ca32335c4313a0b664f05610b4f6cd8898bbec68ca4cb934182b411"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R"
+            ],
+            [
+              "P",
+              "R",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:3f436616a6906970ef957d23fb24c83c345535ed13c05f917469be592247f396"
         }
       },
       "options": [
@@ -10673,7 +10970,21 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:5ff79de4b0b355c05fef0146c9a00fabd08d908dd8328991001338299965b206"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "S",
+              "P"
+            ],
+            [
+              "S",
+              "P",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:ff0b0fdaf5551157a6ebcc37b4b9a889c03d98d70f9e0bd17e3f36871e189d81"
         }
       },
       "options": [
@@ -10793,7 +11104,21 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:40b3da6b808bc0fd845da4e75baa3b4e32ee0912d931695e51b9bbe6f7286098"
+          "accepted_orders": [
+            [
+              "P",
+              "Q",
+              "S",
+              "R"
+            ],
+            [
+              "S",
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:2197b4d1bce892c6d0738678c227c0100a737cf7dfb0a489fb577b6127f5f78e"
         }
       },
       "options": [
@@ -10913,7 +11238,15 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:4e00d536faacafd356f5ad019c8fe3aed293be3430839e0a2f92f7fe57df263e"
+          "accepted_orders": [
+            [
+              "S",
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:fda29fffb04bee32f40b740fa0be006e1df8d25972ef6e62440a55c8b1e0ee20"
         }
       },
       "options": [
@@ -11033,7 +11366,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:738b192d294a9fe0728873daab7323dd1e48fb2766dbea7c1b76852a011dbf95"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "S",
+              "P"
+            ]
+          ],
+          "digest": "sha256:ee76a278cb785e9a8625d73523d0ca93004ebb5df129caea3acbd6e076a8d042"
         }
       },
       "options": [
@@ -11153,7 +11494,21 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:eff2dbc2d82c405c9620c60feb9824a61eb19957184ccb9c612a56e85c653338"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "Q",
+              "R"
+            ],
+            [
+              "Q",
+              "R",
+              "S",
+              "P"
+            ]
+          ],
+          "digest": "sha256:21e7a7dd629a5bcc98b04d5f67e9848dd2eb3bab16b4164e03704edf7dc9b72f"
         }
       },
       "options": [
@@ -11283,7 +11638,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:0e0cdfe15d2e9d436fb10aab8d019cb457a1d4d3b08c63b9f9a4b89de97d65ef"
+          "accepted_orders": [
+            [
+              "T",
+              "S",
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:ac7c49bf3704b5bd5c2738ba005686d71b510f91c69a139b9211fe1a2181868f"
         }
       },
       "options": [
@@ -11413,7 +11777,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:2d80f5c5871fb2ffafdefa1c381f6cb42d427f1c48a6f5d2cbf19a0db20b3bec"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "R",
+              "Q",
+              "T"
+            ]
+          ],
+          "digest": "sha256:54165102342ded7bcb45e2863b50bb3a65ae22e6e077d528758e9d6457cbee79"
         }
       },
       "options": [
@@ -11543,7 +11916,23 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:2f1a779f1e8be0bca8d3a8e7a0d8eaed47aedd8decef9eff69564541cb17e61a"
+          "accepted_orders": [
+            [
+              "S",
+              "Q",
+              "P",
+              "R",
+              "T"
+            ],
+            [
+              "P",
+              "R",
+              "T",
+              "S",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:bb60187d66ff9c81da837b8f212800bba6abda9f4620f4e0d9e572833ecd5ca3"
         }
       },
       "options": [
@@ -11673,7 +12062,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:64b1e8b219b59486b4772eee86c9c0e0aaf91df19d2e78093e8b63a8fd1af03a"
+          "accepted_orders": [
+            [
+              "R",
+              "T",
+              "P",
+              "S",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:9873e9e4b112f2da0a1905c600556a8028611a5d5107fbd419899c9c7ea790e6"
         }
       },
       "options": [
@@ -11803,7 +12201,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:ec0ed59438c5531e14f715e6c45f27ceb4709d59f124ebee5274fca48951411a"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R",
+              "T"
+            ]
+          ],
+          "digest": "sha256:e891fc1685c31e219601daca1c83084c16abe38abbaf2697df9290ef71814ab9"
         }
       },
       "options": [
@@ -11933,7 +12340,23 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:c3a45477d899b685c2b3589f281de6d9b684e6df0c912fe49fbc0460c424ea86"
+          "accepted_orders": [
+            [
+              "T",
+              "Q",
+              "P",
+              "R",
+              "S"
+            ],
+            [
+              "P",
+              "R",
+              "S",
+              "T",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:6b5ec2a76f15e5e2fcd163b70a951ea2b8667541feada1d1fd1a5e299885dc1d"
         }
       },
       "options": [
@@ -12063,7 +12486,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:99aec4f22c0b2e3ed5359695b11f768121fb6be7ca5e81f434d40aef85db1115"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "Q",
+              "T",
+              "R"
+            ]
+          ],
+          "digest": "sha256:056917fac80c39b44c6c488aa5cd361dd22cb7e6ca42939cbfb0889aac718217"
         }
       },
       "options": [
@@ -12193,7 +12625,23 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:1832d2f69a4cef24157529c16f03fd2acf960070ec2faad9cd66391cdad36c21"
+          "accepted_orders": [
+            [
+              "P",
+              "T",
+              "S",
+              "R",
+              "Q"
+            ],
+            [
+              "S",
+              "R",
+              "Q",
+              "P",
+              "T"
+            ]
+          ],
+          "digest": "sha256:7866f233ed42f4c0610a1270408c35d0374f47a4a4cf4a937593cdc97b8e427d"
         }
       },
       "options": [
@@ -12313,7 +12761,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:b8d67f50280e13fab50bd5f97a1bc22090eef47a83362a46f46f0a32e61ffa30"
+          "accepted_orders": [
+            [
+              "Q",
+              "P",
+              "R",
+              "S"
+            ]
+          ],
+          "digest": "sha256:8792f49734580601eba214b2d4fec1a8ad22ba3b28c7964ba85b0d34e68689c6"
         }
       },
       "options": [
@@ -12433,7 +12889,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:7a00ae5f6e5a48b5872a7c07e30172c675248032449ba048b55f71f5a8b00f5d"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "S",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:e829e83a13f4c49703274922d986a1cd08f39ae374773aa7a5691835c035aaea"
         }
       },
       "options": [
@@ -12553,7 +13017,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:b194367c789d4b0801a88bd83965988757733b8f150cca959cb02f2b55e88717"
+          "accepted_orders": [
+            [
+              "S",
+              "Q",
+              "R",
+              "P"
+            ]
+          ],
+          "digest": "sha256:cbcff92b43e90bbae387be1c6870fee43703ded171bfd392553395d63cd0dab3"
         }
       },
       "options": [
@@ -12673,7 +13145,15 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:2cbaeb6699ce510eeb8cbc4ae7d71a117a8807111bfacc45542c8db05945c168"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "S",
+              "P"
+            ]
+          ],
+          "digest": "sha256:3e475c4fbd95698d6f55e134d40d96b0cd10d68829d30dcf88fba8a6ddd64f32"
         }
       },
       "options": [
@@ -12793,7 +13273,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:7c650b53fbb249898d5d5246c7aa90cdd4c97499986e991d68c4c81f148d57a7"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:cc25fbb17f58f20945cf057a7882b7caf8d0b1644785de2c6d87a3b1c2f7de3e"
         }
       },
       "options": [
@@ -12913,7 +13401,15 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:825c90a98326b6045ee31fc517165be32978fc3ebfff57d036ada93f3fdf1996"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "R",
+              "P"
+            ]
+          ],
+          "digest": "sha256:6308485069416f20df717b356818a84d948acf5eba1304ec4e893a476e5fa492"
         }
       },
       "options": [
@@ -13033,7 +13529,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:347b6d167278c719c550d57a0cd5133dc17bd16b878f0075c9b5af6c20cb56f9"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "R",
+              "P"
+            ]
+          ],
+          "digest": "sha256:4cce06ea5e834a966c7a7e9caace78433332840c44a176a2c9f39cb82fb8e65c"
         }
       },
       "options": [
@@ -13153,7 +13657,15 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:37423e9e675594062c86f1a4bc73bfd34d7c812da25229d50d3b92aef0b44a47"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:063872e02f5e1c0c5280ee8dbbfb488ef371308499cad7346504f42e6c419d6c"
         }
       },
       "options": [
@@ -13273,7 +13785,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:7afa13bc4fc7744b606444e667f90bb71f0cb1505b1c090543f0ba832b2a6eb5"
+          "accepted_orders": [
+            [
+              "P",
+              "Q",
+              "S",
+              "R"
+            ]
+          ],
+          "digest": "sha256:405df10b1b59b99d070d9236ecf08e32595f43d1dc7f3e7f8b9d4f6936419c18"
         }
       },
       "options": [
@@ -13393,7 +13913,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:50078f9d368ba618af128f99ab9942901d94c2a3d6ccf55a2d2e4a1448141f75"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "R",
+              "P"
+            ]
+          ],
+          "digest": "sha256:00d1210de9f7c98770645a5bb73ba29d7c42f331130018e7eaf27863574be952"
         }
       },
       "options": [
@@ -13513,7 +14041,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:acda8c90d14486079c2bf4f638531115091449174103fe7702e1da11e0a7fed9"
+          "accepted_orders": [
+            [
+              "P",
+              "Q",
+              "S",
+              "R"
+            ]
+          ],
+          "digest": "sha256:c761e206bb2562d3baefbf17e3b4aae748a38998c154a424ec20103ad2dd2d07"
         }
       },
       "options": [
@@ -13633,7 +14169,15 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:d495c090fdecc2dbdeaf0e4acd9e5459e73ff82fcff605d734abd1f7b02b4306"
+          "accepted_orders": [
+            [
+              "P",
+              "Q",
+              "S",
+              "R"
+            ]
+          ],
+          "digest": "sha256:95a773985ae52d3c7854d9f9c8ef8708123fa916672c265769cb019d9b08f828"
         }
       },
       "options": [
@@ -13753,7 +14297,15 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:99b450ccc66c561227cae9a3429eab7f12186ca9798c6df8afb5c778e25ea7a6"
+          "accepted_orders": [
+            [
+              "P",
+              "Q",
+              "S",
+              "R"
+            ]
+          ],
+          "digest": "sha256:4e9b157b9939dadb3688ed4fb143ff485196eaaf2bf10f2be981b14bbd8a3953"
         }
       },
       "options": [
@@ -13873,7 +14425,15 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:57e42a77912298785a63f03979aebf807a68739bcda148823728e4a38f142acb"
+          "accepted_orders": [
+            [
+              "Q",
+              "P",
+              "R",
+              "S"
+            ]
+          ],
+          "digest": "sha256:580774d316495576538ba3f7b068f205e7cc3982d3b25dd30dde7d94c486d344"
         }
       },
       "options": [
@@ -13993,7 +14553,15 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:02a9b25c6319c8cc22d07f40f98b4cdb96210250c42156a043cf32d62a83d847"
+          "accepted_orders": [
+            [
+              "P",
+              "S",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:d4782b5724f2d919a46e9256287e59aae13ada5735a7197c81077593ade1b6f5"
         }
       },
       "options": [
@@ -14113,7 +14681,15 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:d5c974e78394a3870598b1a29473511ac70e472896501e32d09698c6001d284e"
+          "accepted_orders": [
+            [
+              "Q",
+              "S",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:7a95c59cfc7eae5ad67b5082a20ef6046eaa46c93ace1447aaa66050848eeb26"
         }
       },
       "options": [
@@ -14242,7 +14818,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:b7facd3e8389f9cc20de0c6ca014aebc66b712cf525808f0612e7843f1f865bb"
+          "accepted_orders": [
+            [
+              "S",
+              "T",
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:add1d1f4ccfef96060b25fc2aeea65c255cc91145f4102549f769153668b9ee6"
         }
       },
       "options": [
@@ -14371,7 +14956,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:4d82652b06f8312fdd9fd22042cd8cc0fe799aac1fadfda10dba8aac5f9a35a0"
+          "accepted_orders": [
+            [
+              "P",
+              "S",
+              "T",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:9b4edafaa8afb99bb30d1880602b376f34445aeea5320bc9a614b4490c5196d8"
         }
       },
       "options": [
@@ -14500,7 +15094,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:d9bf34f577b95d21c8c6fdb73a4f715c358c25a9e75906b64ded63ab3709d44e"
+          "accepted_orders": [
+            [
+              "P",
+              "R",
+              "Q",
+              "S",
+              "T"
+            ]
+          ],
+          "digest": "sha256:235dbea953812d320d4db72c3babe9551901d2db061dd30234d9d95d62a50577"
         }
       },
       "options": [
@@ -14629,7 +15232,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:11edc80008fdf4b7b68ae5161ad6886c22e389170fa2b0fa70cab2846118b5ca"
+          "accepted_orders": [
+            [
+              "S",
+              "R",
+              "T",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:65d202c6eea4341a615719c022cdf1452a9ccae6c5ebcef588e9c3d6edd0d258"
         }
       },
       "options": [
@@ -14758,7 +15370,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:0463659dd7e8c4e5bb0e5932e5b289dea84118e4d4231ac3949ea004c36a1d75"
+          "accepted_orders": [
+            [
+              "T",
+              "R",
+              "P",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:65e6d5e4430ed7c378c691584fcfb76700d3d758024f3fdb9ea27d8b1883d859"
         }
       },
       "options": [
@@ -14887,7 +15508,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:413b97736ad02bd0c67afb15bdff1d1ef805b242b7fb82bf771e5b7b98a81fc6"
+          "accepted_orders": [
+            [
+              "Q",
+              "T",
+              "R",
+              "P",
+              "S"
+            ]
+          ],
+          "digest": "sha256:4cf6aaf34c323c88357df378e1f05a56c0c8858b634bf5affb53aaef77385529"
         }
       },
       "options": [
@@ -15016,7 +15646,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:a547f2484ada385803d2efcaf9c1b04a865d078cd6088c53cfc242944a093726"
+          "accepted_orders": [
+            [
+              "S",
+              "T",
+              "P",
+              "Q",
+              "R"
+            ]
+          ],
+          "digest": "sha256:581ea67e1e92f581b57c7ce5c0e2c5b9e54b164a8aeda069092832e32ed2e043"
         }
       },
       "options": [
@@ -15145,7 +15784,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:f7b6c0c370627679340925d764ecc32ee2a5d6a940ad7d4a0cb34716bde8de2d"
+          "accepted_orders": [
+            [
+              "T",
+              "S",
+              "R",
+              "P",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:ff566528004301dd6b6e6401b4cc4acae82bd419205fcb2232034ea76eae008e"
         }
       },
       "options": [
@@ -15274,7 +15922,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:c74a8c6c7f1b6cc3c8ca1a1b1b84034256ac5e21086bd731c9802708ed79a9f5"
+          "accepted_orders": [
+            [
+              "T",
+              "Q",
+              "P",
+              "R",
+              "S"
+            ]
+          ],
+          "digest": "sha256:c6b45e5a4cfe8eb85af51858e8f6e78247711cb440f4af24a03be753a38b2216"
         }
       },
       "options": [
@@ -15403,7 +16060,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:7c6f3ffd629de5c7785c4cd3a6bc3d71e023ebcf45a93ebefa05d75057ccab3f"
+          "accepted_orders": [
+            [
+              "Q",
+              "T",
+              "R",
+              "P",
+              "S"
+            ]
+          ],
+          "digest": "sha256:a92a279adb4545d3884b60ea58b3d67718ead8be8f88c0a9b5f9cf35b8850c48"
         }
       },
       "options": [
@@ -15532,7 +16198,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:cbca44ab5d50243048f86cbd1363347c0182a575bcdb5c5174e403a98afecf51"
+          "accepted_orders": [
+            [
+              "T",
+              "R",
+              "P",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:23aaa64d7bc6b2e6a0fb1e0fab4301f995f157a272ba3631f2f7e686de5a223d"
         }
       },
       "options": [
@@ -15661,7 +16336,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:4fdd1440197bf74fe4673f8cdd4f8787cbb5d3a22a68c8494ec1f670afe8fa13"
+          "accepted_orders": [
+            [
+              "T",
+              "Q",
+              "P",
+              "S",
+              "R"
+            ]
+          ],
+          "digest": "sha256:af38cf17a48b43adf17068b565e10cf3b9c3ab7ba64e60fa85e85ceedf767544"
         }
       },
       "options": [
@@ -15790,7 +16474,16 @@
             ]
           },
           "correct_option_index": 0,
-          "digest": "sha256:11905cc267b5ad5362da96770f6af30446f3d0b14934e3f6165c12bc2daf93c5"
+          "accepted_orders": [
+            [
+              "P",
+              "S",
+              "T",
+              "R",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:fe270d625aca4512a7697a718c25f78f9393026b002a3c66c965e9ad26b622ca"
         }
       },
       "options": [
@@ -15919,7 +16612,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:be8358bb37bd5fd368a3447dd32a16427df4b428042661181b4380be5344fcfb"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "S",
+              "Q",
+              "T"
+            ]
+          ],
+          "digest": "sha256:4e2e293764d6f48162634bb187869c8b41b6c90fc1cc61c52176a6991d265477"
         }
       },
       "options": [
@@ -16048,7 +16750,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:550fbc9417d8044c7edb15ae1d0cbd884191ce15ac44461bf1975bb8d6384510"
+          "accepted_orders": [
+            [
+              "T",
+              "P",
+              "R",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:b350e48a66d74be18ff70bcc6aabd91278bc10cb07142d2a71a84bb60da1df28"
         }
       },
       "options": [
@@ -16177,7 +16888,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:a35c50d71b7fcde153c95ef84a9f821fa4b4080c4c31502ba99db259c6e49b25"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "T",
+              "P",
+              "S"
+            ]
+          ],
+          "digest": "sha256:0309bbf0c3acabf6ceb4ddc1878bbde473e7e80b4ad6ca6b9175422aa57ee369"
         }
       },
       "options": [
@@ -16307,7 +17027,16 @@
             ]
           },
           "correct_option_index": 2,
-          "digest": "sha256:b91e1de382c8a397780dd9e93b106438e8e30f40c0bab317ba92babb03bc7a9a"
+          "accepted_orders": [
+            [
+              "S",
+              "T",
+              "Q",
+              "P",
+              "R"
+            ]
+          ],
+          "digest": "sha256:6db20b596efef021883cb037d1dc52853bdc8b3fbaaef8a800dca005919d59ed"
         }
       },
       "options": [
@@ -16437,7 +17166,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:c29cc4518135e09e4e5c83c028787e758692d71b9e68f5bf6787adc53e452f89"
+          "accepted_orders": [
+            [
+              "R",
+              "P",
+              "T",
+              "Q",
+              "S"
+            ]
+          ],
+          "digest": "sha256:f3082484f41544a7371ba94b1e11a81c719c690b476260a66245fdea86e9fd8d"
         }
       },
       "options": [
@@ -16567,7 +17305,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:2568a073ea7dde21f2759dafa645b27b15ca51d45a8b9556bdf25048c0de5edd"
+          "accepted_orders": [
+            [
+              "P",
+              "S",
+              "R",
+              "T",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:07b13e4afe50a8140648ec175d913395ba99eaab2ca470abffcbddd9be184d3f"
         }
       },
       "options": [
@@ -16697,7 +17444,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:47e258109eb3842a1ba3846d7e4ba03fbefb656252c2dfff93280dbd810ce688"
+          "accepted_orders": [
+            [
+              "R",
+              "Q",
+              "P",
+              "S",
+              "T"
+            ]
+          ],
+          "digest": "sha256:d88441847237cfe9e17fa5d86ce9b756d7442120157a6797f92125215d959903"
         }
       },
       "options": [
@@ -16827,7 +17583,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:51f1b1dbffb45be910e75cfaf1e29216e476303c379c67e37d7ec6807f4f6a87"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "R",
+              "T",
+              "Q"
+            ]
+          ],
+          "digest": "sha256:09c1a10fbb39ce74d5e86b791cd70fb7776dc723a61a52b3381feb238c85e087"
         }
       },
       "options": [
@@ -16957,7 +17722,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:5c528b992e85b575a83aee6b7509a586de6abf7676af503925f20160da791d3f"
+          "accepted_orders": [
+            [
+              "T",
+              "S",
+              "R",
+              "Q",
+              "P"
+            ]
+          ],
+          "digest": "sha256:6538bebfba9a03eb024f641c8265a67ed9408a2e3f53a50d67e5854ef9964191"
         }
       },
       "options": [
@@ -17087,7 +17861,16 @@
             ]
           },
           "correct_option_index": 1,
-          "digest": "sha256:82d789e4c6fb961dee63b09b73de9f9b1243ef230b3fc449fc63a33c6610b7c3"
+          "accepted_orders": [
+            [
+              "S",
+              "R",
+              "Q",
+              "T",
+              "P"
+            ]
+          ],
+          "digest": "sha256:5d2582814962762ed68df9e610e82cdd95b0f88c5e5eeddd484f92a9268f70f9"
         }
       },
       "options": [
@@ -17217,7 +18000,16 @@
             ]
           },
           "correct_option_index": 3,
-          "digest": "sha256:259fb9d207f29b1e92f1369ff9817fc7bca2674463ac75dc563112aeaf6ada90"
+          "accepted_orders": [
+            [
+              "S",
+              "P",
+              "R",
+              "Q",
+              "T"
+            ]
+          ],
+          "digest": "sha256:7d0c818393290b19e7c2d054eaa7cd99e7c5a753eceae24b5d2c36a43a5081c0"
         }
       },
       "options": [

@@ -24,6 +24,7 @@ from app.study_os.sequence_order import (
     freeze_authored_sequence,
     freeze_sequence,
     public_sequence,
+    resolve_arrangement,
 )
 from app.study_os.attempt_events import record_server_event
 from app.study_os.solution_strategies import strategies_for_questions, strategies_for_stimuli
@@ -982,6 +983,13 @@ def get_attempt(supabase: Any, user_id: str, attempt_id: str) -> dict:
             if public_interaction["kind"] == "text_entry":
                 # IPL-5: the learner's own typed answer, for resume.
                 questions_out[-1]["text_answer"] = (r or {}).get("text_answer")
+        # EWP-SW-2-FIX1: an authored sequence restores the learner's own
+        # arrangement (it may be an accepted order no option names). PYQ
+        # questions read exactly as before.
+        if (questions_out[-1]["sequence"] or {}).get("kind") == "authored":
+            meta = ((r or {}).get("autosave_snapshot") or {}).get("response_meta") or {}
+            saved = meta.get("arrangement")
+            questions_out[-1]["arrangement"] = list(saved) if isinstance(saved, list) else None
 
     _add_hint_state(supabase, attempt_id, snapshot, questions_out)
 
@@ -1195,8 +1203,19 @@ def save_answer(
     time_spent_sec: int,
     numeric_answer: float | None = None,
     text_answer: str | None = None,
+    arrangement: list[str] | None = None,
 ) -> dict:
     """Idempotent upsert for a single answer.
+
+    ``arrangement`` (EWP-SW-2-FIX1, SW2F-b) is a learner's segment order for a
+    question whose frozen snapshot carries ``sequence``; it is mutually
+    exclusive with ``selected_option_id``. The server resolves it to an option
+    (:func:`sequence_order.resolve_arrangement`) and stores that option exactly
+    as a click would, plus the arrangement in ``autosave_snapshot.response_meta``
+    for review. Grading stays on the option. A question without a frozen
+    ``sequence`` (every mock question) refuses it; an arrangement no option or
+    accepted order names raises ``OrderNotInChoicesError``. The resolution sits
+    behind the same ownership, replay and IPL-b lock checks as any save.
 
     ``text_answer`` (IPL-5) carries a typed answer for a ``text_entry`` item.
     It is written only when the request carries it (``""`` clears it), so an
@@ -1243,9 +1262,14 @@ def save_answer(
         if expected is not None and expected != int(attempt.get("current_section_index") or 0):
             raise ValueError("question is outside current section")
 
+    if arrangement is not None and selected_option_id is not None:
+        raise ValueError("send either selected_option_id or arrangement, not both")
+    existing_columns = "id,client_seq,time_spent_sec,checked_at"
+    if arrangement is not None:
+        existing_columns += ",question_snapshot"
     existing = _safe(
         lambda: supabase.table("mock_attempt_responses")
-        .select("id,client_seq,time_spent_sec,checked_at")
+        .select(existing_columns)
         .eq("attempt_id", attempt_id)
         .eq("question_id", question_id)
         .limit(1)
@@ -1253,6 +1277,14 @@ def save_answer(
         default=None,
     )
     existing_rows = getattr(existing, "data", None) or []
+    resolved_option_id: str | None = None
+    if arrangement is not None:
+        if not existing_rows:
+            raise LookupError("question not found in attempt")
+        frozen_sequence = (existing_rows[0].get("question_snapshot") or {}).get("sequence")
+        if not isinstance(frozen_sequence, dict):
+            raise ValueError("arrangement is not accepted for this question")
+        resolved_option_id = resolve_arrangement(frozen_sequence, list(arrangement))
     if existing_rows:
         stored_seq = int(existing_rows[0].get("client_seq") or 0)
         if client_seq <= stored_seq:
@@ -1260,10 +1292,17 @@ def save_answer(
             # client_seq. The row was already written (and the QUESTION_ANSWERED
             # event already emitted) on the first call, so we acknowledge without
             # re-processing — no duplicate row, no duplicate side effect.
-            return {"ok": True, "idempotent": True, "status": "already_recorded"}
+            replay = {"ok": True, "idempotent": True, "status": "already_recorded"}
+            if arrangement is not None and resolved_option_id is not None:
+                replay["selected_option_id"] = resolved_option_id
+            return replay
         if existing_rows[0].get("checked_at"):
             # IPL-b: a checked answer is locked.
             raise AnswerLockedError(question_id)
+    if arrangement is not None:
+        if resolved_option_id is None:
+            raise OrderNotInChoicesError(question_id)
+        selected_option_id = resolved_option_id
 
     # TIME-1: time_spent_sec is the client's cumulative active seconds on the
     # question. Store the latest cumulative value but never let it decrease — a
@@ -1285,6 +1324,10 @@ def save_answer(
     }
     if text_answer is not None:
         payload["text_answer"] = text_answer.strip()[: interaction_meta.TEXT_ANSWER_MAX] or None
+    if arrangement is not None:
+        # SW2F-b: the submitted order, kept for review; the option above is
+        # what grades. Written only on an arrangement save.
+        payload["autosave_snapshot"] = {"response_meta": {"arrangement": list(arrangement)}}
 
     try:
         result = (
@@ -1322,9 +1365,12 @@ def save_answer(
             "is_marked_for_review": is_marked_for_review,
             "time_spent_sec": time_spent_sec,
             **({"text_answer": payload["text_answer"]} if "text_answer" in payload else {}),
+            **({"arrangement": list(arrangement)} if arrangement is not None else {}),
         },
     )
 
+    if arrangement is not None:
+        return {"ok": True, "idempotent": False, "selected_option_id": selected_option_id}
     return {"ok": True, "idempotent": False}
 
 
@@ -2337,6 +2383,10 @@ def check_answer(supabase: Any, user_id: str, attempt_id: str, question_id: str)
         "correct_option_id": snap.get("correct_option_id"),
         "numeric_answer_spec": snap.get("numeric_answer"),
         "correct_order": sequence.get("correct_order") if sequence else None,
+        # EWP-SW-2-FIX1: after the lock, every order that grades correct.
+        # Authored blocks only, so a PYQ check reads exactly as before.
+        **({"accepted_orders": sequence["accepted_orders"]}
+           if sequence and isinstance(sequence.get("accepted_orders"), list) else {}),
         **block,
         "stimulus_solution_strategies": [
             {"pyq_stimulus_id": sid, "strategies": by_stimulus.get(sid, [])}
@@ -2718,6 +2768,16 @@ class CheckNotAllowedError(Exception):
         super().__init__(code)
         self.code = code
         self.status = status
+
+
+class OrderNotInChoicesError(ValueError):
+    """EWP-SW-2-FIX1 (SW2F-b): a submitted arrangement matches no option's
+    order and no accepted order. Mapped to 422 ``{"code":
+    "order_not_in_choices"}`` by the answer route; nothing is written."""
+
+    def __init__(self, question_id: str):
+        super().__init__(f"arrangement is not one of the choices: question={question_id}")
+        self.question_id = question_id
 
 
 class AnswerLockedError(Exception):

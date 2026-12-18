@@ -3,7 +3,8 @@ import { act, fireEvent, render, screen, waitFor, within } from "@testing-librar
 
 import EnglishDrills from "./EnglishDrills";
 import { ENGLISH_SUBJECT_ID, EXCLUDED_TOPICS, MODULES, MODULE_BY_ID } from "./drillModules";
-import { matchArrangement, scopeModules } from "./drillEngine";
+import * as drillEngine from "./drillEngine";
+import { scopeModules } from "./drillEngine";
 
 jest.mock("../../../shared/config/env", () => ({
   __esModule: true,
@@ -191,10 +192,22 @@ test("the drills page shows one count and never says PYQ or authored (CE3-c)", a
   expect(document.body.textContent).not.toMatch(/PYQ|authored|past-paper/i);
 });
 
-test("arrangement matching is by the option's reviewed order, not by text", () => {
-  expect(matchArrangement(SEQ.option_orders, ["B", "A", "D", "C", "E"])).toBe("p1");
-  expect(matchArrangement(SEQ.option_orders, ["B", "A", "C", "D", "E"])).toBeNull();
+test("nothing on the device maps an arrangement to an option (EWP-SW-2-FIX1)", () => {
+  expect(drillEngine.matchArrangement).toBeUndefined();
 });
+
+// A stand-in for the server's resolution (SW2F-b): an option's own order, then
+// any accepted order -> the key, else 422 order_not_in_choices.
+function resolvingAnswerRoute(optionOrders, accepted = [], key = null) {
+  return (url, body) => {
+    if (!Array.isArray(body.arrangement)) return Promise.resolve({ ok: true });
+    const same = (a, b) => a.join() === b.join();
+    const hit = Object.entries(optionOrders).find(([, o]) => same(o, body.arrangement));
+    if (hit) return Promise.resolve({ ok: true, selected_option_id: hit[0] });
+    if (accepted.some((o) => same(o, body.arrangement))) return Promise.resolve({ ok: true, selected_option_id: key });
+    return Promise.reject(Object.assign(new Error("422"), { status: 422, detail: { code: "order_not_in_choices" } }));
+  };
+}
 
 // ── scope + honest empty states ────────────────────────────────────────────
 
@@ -376,10 +389,11 @@ test("answer saves send increasing cumulative active seconds, not 0 (IPL-9)", as
 
 // ── parajumbles: N segments from the data ───────────────────────────────────
 
-test("a reviewed parajumble renders all N segments and submits the option naming the order", async () => {
+test("a reviewed parajumble renders all N segments and the server resolves the posted order", async () => {
   scope([topicRow(PJ, 1)]);
   routes.post["/api/study/subjects/"] = { attempt_id: "att-2" };
   routes.get["/api/study/mocks/attempts/att-2"] = SEQ_ATTEMPT;
+  routes.post["/api/study/mocks/attempts/att-2/answer"] = resolvingAnswerRoute(SEQ.option_orders);
   render(<EnglishDrills />);
   fireEvent.click(await screen.findByTestId("ed-module-pj"));
   fireEvent.click(screen.getByText("Start set →"));
@@ -391,7 +405,15 @@ test("a reviewed parajumble renders all N segments and submits the option naming
   fireEvent.click(screen.getByTestId("ed-pj-row-2"));
   fireEvent.click(screen.getByTestId("ed-pj-row-3"));
   fireEvent.click(screen.getByText("Use this order"));
-  expect(screen.getByTestId("ed-pj-note")).toHaveTextContent("isn’t one of the answer choices");
+  // The PYQ wording is unchanged (SW2F-e); the server refused, nothing local.
+  expect(await screen.findByTestId("ed-pj-note")).toHaveTextContent(
+    "That order isn’t one of the answer choices on the paper. Rearrange and try again.",
+  );
+  expect(api.post).toHaveBeenCalledWith(
+    "/api/study/mocks/attempts/att-2/answer",
+    expect.objectContaining({ question_id: "pq1", arrangement: ["A", "B", "D", "C", "E"] }),
+  );
+  expect(screen.queryByTestId("ed-save-failed")).toBeNull();
 
   // swap A and B → B A D C E == option p1
   fireEvent.click(screen.getByTestId("ed-pj-row-0"));
@@ -401,9 +423,89 @@ test("a reviewed parajumble renders all N segments and submits the option naming
   await waitFor(() =>
     expect(api.post).toHaveBeenCalledWith(
       "/api/study/mocks/attempts/att-2/answer",
-      expect.objectContaining({ question_id: "pq1", selected_option_id: "p1" }),
+      expect.objectContaining({ question_id: "pq1", arrangement: ["B", "A", "D", "C", "E"] }),
     ),
   );
+  // The device never sends an option of its own for a sequence answer.
+  const bodies = api.post.mock.calls.filter(([u]) => u.endsWith("/answer")).map(([, b]) => b);
+  expect(bodies.every((b) => !("selected_option_id" in b))).toBe(true);
+  expect(await screen.findByTestId("ed-pj-chosen")).toHaveTextContent("Answer saved · option");
+  expect(screen.queryByTestId("ed-pj-note")).toBeNull();
+});
+
+// ── EWP-SW-2-FIX1: a workshop Combine item accepts every correct order ─────
+
+const CMB_SEQ = {
+  kind: "authored",
+  lead: "Combine the parts into one correct sentence.",
+  tail: "",
+  segments: [
+    { label: "P", text: "although" },
+    { label: "Q", text: "the match went ahead" },
+    { label: "R", text: "it had rained all afternoon" },
+  ],
+  option_orders: { c1: ["P", "Q", "R"], c2: ["Q", "P", "R"], c3: ["R", "P", "Q"], c4: ["Q", "R", "P"] },
+};
+const CMB_ATTEMPT = {
+  attempt_id: "att-9",
+  status: "in_progress",
+  questions: [
+    {
+      question_id: "cq1",
+      question_text: "Combine the parts into one correct sentence.",
+      options: ["c1", "c2", "c3", "c4"].map((id, i) => ({ id, option_text: CMB_SEQ.option_orders[id].join(" "), display_order: i })),
+      stimuli: [],
+      sequence: CMB_SEQ,
+      selected_option_id: null,
+      arrangement: null,
+    },
+  ],
+};
+
+async function openCombine(answerRoute) {
+  scope([topicRow(PJ, 1)]);
+  routes.post["/api/study/subjects/"] = { attempt_id: "att-9" };
+  routes.get["/api/study/mocks/attempts/att-9"] = CMB_ATTEMPT;
+  routes.post["/api/study/mocks/attempts/att-9/answer"] = answerRoute;
+  render(<EnglishDrills />);
+  fireEvent.click(await screen.findByTestId("ed-module-pj"));
+  fireEvent.click(screen.getByText("Start set →"));
+  await screen.findByTestId("ed-pj-list");
+}
+
+test("a correct order no option names is posted and saved as an answer, without naming an option", async () => {
+  // The fronted clause: Although it had rained all afternoon, the match went ahead.
+  await openCombine(resolvingAnswerRoute(CMB_SEQ.option_orders, [["Q", "P", "R"], ["P", "R", "Q"]], "c2"));
+  fireEvent.click(screen.getByTestId("ed-pj-row-1"));
+  fireEvent.click(screen.getByTestId("ed-pj-row-2")); // P Q R -> P R Q
+  expect(screen.getByTestId("ed-pj-code")).toHaveTextContent("P R Q");
+  fireEvent.click(screen.getByText("Use this order"));
+  await waitFor(() =>
+    expect(api.post).toHaveBeenCalledWith(
+      "/api/study/mocks/attempts/att-9/answer",
+      expect.objectContaining({ question_id: "cq1", arrangement: ["P", "R", "Q"] }),
+    ),
+  );
+  const chosen = await screen.findByTestId("ed-pj-chosen");
+  expect(chosen).toHaveTextContent("Answer saved");
+  expect(chosen).not.toHaveTextContent("option");
+  expect(screen.queryByTestId("ed-pj-note")).toBeNull();
+});
+
+test("a refused workshop arrangement gets the workshop wording", async () => {
+  await openCombine(resolvingAnswerRoute(CMB_SEQ.option_orders, [["Q", "P", "R"], ["P", "R", "Q"]], "c2"));
+  fireEvent.click(screen.getByTestId("ed-pj-row-0"));
+  fireEvent.click(screen.getByTestId("ed-pj-row-2")); // P Q R -> R Q P: no choice names it
+  fireEvent.click(screen.getByText("Use this order"));
+  expect(await screen.findByTestId("ed-pj-note")).toHaveTextContent(
+    "That arrangement isn’t one of the listed choices. Rearrange and try again.",
+  );
+  expect(screen.getByTestId("ed-pj-note")).not.toHaveTextContent("on the paper");
+  expect(screen.queryByTestId("ed-save-failed")).toBeNull();
+  // Rearranging clears the note.
+  fireEvent.click(screen.getByTestId("ed-pj-row-0"));
+  fireEvent.click(screen.getByTestId("ed-pj-row-1"));
+  expect(screen.queryByTestId("ed-pj-note")).toBeNull();
 });
 
 test("drag-and-drop moves a segment", async () => {
