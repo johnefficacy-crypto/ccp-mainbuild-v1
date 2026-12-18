@@ -86,9 +86,9 @@ def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     assert all(not e for e in errors.values()), errors
     # 1,850 REG + 4,383 QRE (3,315 + 108 QRE-ENG-RULES + 895 CNT-BANK-1 confident after FACT-BANK-1 drops:
     # BANK-A 359, FIN-A 153, CK-A 383; the 1 held item in QRE-FIN-A.HELD.json is not imported; + 65 QRE-GIR-C);
-    # 16 + 13 batches
-    assert sum(len(r) for r in rows.values()) == 6233
-    assert len(rows) == 29
+    # 16 + 13 batches; + 2,560 QA-REF-1 items in 10 QRE-QA-REF-* batches (64 microtopics x 40)
+    assert sum(len(r) for r in rows.values()) == 6233 + 2560
+    assert len(rows) == 29 + 10
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]
     assert verdicts.count("confirmed") == 931 + 820
@@ -447,6 +447,41 @@ def test_metadata_without_source_note_is_byte_identical(corpus):
         "verify_fact": bool(q.get("verify_fact")), "factcheck_verdict": "not_flagged",
         "exam_tier": q["exam_tier"],
     })
+
+
+# ── QA-REF-1: generic corpus-metadata passthrough (band / stretch) ─────────────
+
+def test_corpus_metadata_is_copied_unchanged_after_converter_keys(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    base = _one_row(q)["metadata"]
+    extra = {"band": 3, "stretch": True}
+    meta = _one_row({**q, "metadata": extra})["metadata"]
+    assert meta == {**base, **extra}
+    assert list(meta)[-2:] == ["band", "stretch"]
+
+
+def test_row_without_corpus_metadata_is_byte_identical(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    assert "metadata" not in q
+    assert json.dumps(_one_row(q)) == json.dumps(_one_row({**q, "metadata": {}}))
+
+
+def test_corpus_metadata_may_not_override_converter_keys(corpus, catalogue, factcheck):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    with pytest.raises(conv.CorpusError, match="converter-owned"):
+        _one_row({**q, "metadata": {"exam_tier": "officer"}})
+    rows, errors = conv.build({"QRE-ENG-B": [{**q, "metadata": {"batch": "X"}}]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert rows["QRE-ENG-B"] == [] and "converter-owned" in errors["QRE-ENG-B"][0]
+
+
+def test_band_and_stretch_survive_the_importer_parser(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    row = conv.to_import_row({**q, "metadata": {"band": 2, "stretch": True}},
+                             subject_id=_id("s"), topic_id=_id("t"), batch="QRE-ENG-B")
+    parsed, errs = conv._parse_row(row, 2)
+    assert not errs, errs
+    assert json.dumps(parsed).count('"band"') >= 1 and '"stretch": true' in json.dumps(parsed)
 
 
 def test_qre_eng_rules_rows_carry_a_valid_source_note(corpus, catalogue, factcheck):
