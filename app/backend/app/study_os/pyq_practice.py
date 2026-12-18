@@ -23,6 +23,7 @@ Trust / correctness posture:
 from __future__ import annotations
 
 import logging
+import math
 import uuid as _uuid
 from typing import Any
 from datetime import datetime, timedelta, timezone
@@ -33,7 +34,7 @@ from app.exam_intelligence.authored_scope import (
 )
 from app.study_os import interaction_meta, mock_exposure
 from app.study_os.generated_mock_attempt import _load_questions
-from app.study_os.mock_engine import _question_snapshot
+from app.study_os.mock_engine import _numeric_answer_spec, _question_snapshot
 from app.study_os.topic_leaf import resolve_leaf_topic_id
 from app.utils.safe import safe_required
 from app.common.pagination import paginate
@@ -262,10 +263,14 @@ def _row_level_id(row: dict) -> str | None:
 
 # Authored rows (REG-CORPUS-02) join TOPIC mode only: they carry no paper or
 # section, so paper/section practice and the per-paper ready counts stay PYQ-only.
-# MCQ only — the practice freeze aborts on any row without options/correct option.
+# MCQ and integer (IMP-NUM-2). An integer row is served only with a valid
+# ``numeric_answer`` spec (:func:`_authored_servable`); the freeze aborts on an
+# MCQ without options/correct option or an integer without a spec.
+_AUTHORED_QUESTION_TYPES = ("mcq", "integer")
 _AUTHORED_SELECT = (
     "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
-    "exam_id,reviewer_status,valid_until,pyq_year,source_kind,metadata"
+    "exam_id,reviewer_status,valid_until,pyq_year,source_kind,metadata,"
+    "question_type,numeric_answer"
 )
 
 
@@ -276,7 +281,8 @@ _AUTHORED_SELECT = (
 # metadata blob). Reshaped back to ``metadata: {exam_tier}`` after the read.
 _AUTHORED_COUNT_SELECT = (
     "id,pyq_question_id,topic_id,microtopic_id,exam_id,reviewer_status,"
-    "valid_until,source_kind,exam_tier:metadata->exam_tier"
+    "valid_until,source_kind,question_type,numeric_answer,"
+    "exam_tier:metadata->exam_tier"
 )
 
 
@@ -285,13 +291,43 @@ def _authored_bank_query(sb, now_iso: str, select: str = _AUTHORED_SELECT):
         sb.table("mock_question_bank")
         .select(select)
         .in_("reviewer_status", list(_SELECTABLE))
-        .eq("question_type", "mcq")
+        .in_("question_type", list(_AUTHORED_QUESTION_TYPES))
     )
     return apply_authored_filters(q).or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
 
 
 def _authored_unexpired(rows: list[dict], now_iso: str) -> list[dict]:
     return [r for r in rows if not r.get("valid_until") or str(r["valid_until"]) > now_iso]
+
+
+def _numeric_spec_ok(spec: Any) -> bool:
+    """A frozen integer spec the grader can mark correct: finite value and
+    tolerance (``_numeric_answer_spec`` output, or ``None``)."""
+    return (
+        isinstance(spec, dict)
+        and math.isfinite(spec.get("value", math.nan))
+        and math.isfinite(spec.get("tolerance", math.nan))
+    )
+
+
+def _authored_servable(row: dict) -> bool:
+    """IMP-NUM-2: an integer row is served only with a valid ``numeric_answer``;
+    every other row (MCQ, or a row read without ``question_type``) passes."""
+    if (row.get("question_type") or "mcq") != "integer":
+        return True
+    return _numeric_spec_ok(_numeric_answer_spec(row))
+
+
+def _drop_unservable(rows: list[dict], *, exam_id: str | None) -> list[dict]:
+    kept = [r for r in rows if _authored_servable(r)]
+    if len(kept) != len(rows):
+        logger.warning(
+            "pyq_practice: skipped %d authored integer row(s) without a valid "
+            "numeric_answer (exam=%s; e.g. %s)",
+            len(rows) - len(kept), exam_id,
+            [r.get("id") for r in rows if not _authored_servable(r)][:5],
+        )
+    return kept
 
 
 def _authored_rows_for_targets(
@@ -348,7 +384,7 @@ def _authored_rows_for_targets(
         return list(found.values())
 
     wanted = set(ids)
-    return [
+    rows = [
         r
         for r in _authored_unexpired(
             authored_rows_for_exam(
@@ -361,6 +397,7 @@ def _authored_rows_for_targets(
         )
         if (_row_level_id(r) or "") in wanted
     ]
+    return _drop_unservable(rows, exam_id=exam_id)
 
 
 def authored_topic_counts(
@@ -370,7 +407,8 @@ def authored_topic_counts(
     each of ``topic_ids`` in ``exam_id`` (CAT-ENG-3, CE3-b).
 
     Uses the launch's own read (:func:`_authored_rows_for_targets`): the same
-    selectable statuses, MCQ-only, validity, topic-exam key / body-agnostic
+    selectable statuses, question types (MCQ, and integer with a valid
+    ``numeric_answer``), validity, topic-exam key / body-agnostic
     eligibility, and tier rule (``same_tier_only`` defaults to the launch's
     default, the exam's own tier), over a narrow column projection, range-paged
     to exhaustion per chunk. Batched reads for all ids, never one per topic. A topic absent from the result has 0. Fails closed: any failure is
@@ -670,15 +708,25 @@ def select_practice_rows(
     return pool[:limit]
 
 
+def _snap_servable(snap: dict) -> bool:
+    """The freeze predicate. An MCQ snapshot needs options AND a
+    ``correct_option_id``. IMP-NUM-2: an AUTHORED integer snapshot needs a valid
+    frozen ``numeric_answer`` instead; a PYQ integer row stays unservable (PYQ
+    numerical projection is not in scope)."""
+    if snap.get("question_type") == "integer":
+        return not snap.get("pyq_question_id") and _numeric_spec_ok(snap.get("numeric_answer"))
+    return bool(snap.get("options") and snap.get("correct_option_id"))
+
+
 def _snapshot_ready(q: dict | None) -> bool:
-    """A bank row is launch-ready iff its frozen MCQ snapshot carries options AND
-    a ``correct_option_id`` — the SAME predicate ``_build_practice_payload`` aborts
+    """A bank row is launch-ready iff its frozen snapshot passes
+    :func:`_snap_servable` — the SAME predicate ``_build_practice_payload`` aborts
     the whole attempt on. Reusing the real ``_question_snapshot`` builder keeps the
     availability probe from drifting away from the freeze contract."""
     if q is None:
         return False
     snap = _question_snapshot(q, marks_per_correct=_MARKS_PER_CORRECT, marks_per_wrong=_MARKS_PER_WRONG)
-    return bool(snap.get("options") and snap.get("correct_option_id"))
+    return _snap_servable(snap)
 
 
 def practice_ready_counts_by_paper(
@@ -1149,7 +1197,7 @@ def _build_practice_payload(
     subject_names: dict[str, str] | None = None,
 ) -> tuple[dict, list[dict], list[str]]:
     """Freeze the attempt payload. Fail-closed (mirrors generated attempts): every
-    selected id must resolve to a usable MCQ snapshot and the frozen set must
+    selected id must resolve to a usable snapshot (:func:`_snap_servable`) and the frozen set must
     equal the selection exactly — a projected set never persists shrunk.
 
     D5 (MOCK-FIX-1): each snapshot's section is the question's SUBJECT —
@@ -1182,7 +1230,7 @@ def _build_practice_payload(
             section_name=(names.get(str(subject_id)) if subject_id else None) or "General",
             freeze_interaction=freeze_interaction,
         )
-        if not snap.get("options") or not snap.get("correct_option_id"):
+        if not _snap_servable(snap):
             bad_snapshot_ids.append(qid)
         response_rows.append({"question_id": qid, "question_snapshot": snap})
         ordered_ids.append(qid)
@@ -1194,8 +1242,9 @@ def _build_practice_payload(
         )
     if bad_snapshot_ids:
         raise RuntimeError(
-            f"pyq_practice freeze aborted: {len(bad_snapshot_ids)} MCQ snapshot(s) "
-            f"missing options/correct_option_id (e.g. {bad_snapshot_ids[:5]})"
+            f"pyq_practice freeze aborted: {len(bad_snapshot_ids)} snapshot(s) "
+            f"missing options/correct_option_id (MCQ) or a valid numeric_answer "
+            f"(integer) (e.g. {bad_snapshot_ids[:5]})"
         )
     if len(response_rows) != len(ids):
         raise RuntimeError(
