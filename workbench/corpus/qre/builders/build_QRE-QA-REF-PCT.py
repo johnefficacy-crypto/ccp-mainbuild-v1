@@ -85,7 +85,7 @@ def ies():
               [(F(sav) / (1 - F(r_ + f_ + t_, 100)), "took every head as a share of the full salary"),
                (F(sav) / ((1 - F(r_, 100)) * (1 - F(f_, 100))), "left out the travel stage"),
                (F(sav) / keep * (1 - F(r_, 100)), "stopped at the amount left after rent")],
-              [f"Fraction kept = {n(1 - F(r_, 100))} × {n(1 - F(f_, 100))} × {n(1 - F(t_, 100))} = {n(keep, 4)}",
+              [f"Fraction kept = {n(1 - F(r_, 100), 4)} × {n(1 - F(f_, 100), 4)} × {n(1 - F(t_, 100), 4)} = {n(keep, 4)}",
                f"Salary = {R(sav)} ÷ {n(keep, 4)} = {rs(sal)}"],
               "Kept fraction = (1 − a)(1 − b)(1 − c) when each head is taken on the remainder",
               "'Of what is left' makes the shares multiply; they cannot be added.", fmt=lambda v: rs(float(v)))
@@ -146,9 +146,9 @@ def ies():
         stem = (f"{a_} earns {a}% more than {b_}. {a_} spends {e1}% of the income and {b_} spends {e2}% of the income, "
                 f"and {a_} saves {R(d)} more than {b_} every month. What is {b_}'s monthly income (in ₹)?")
         steps = [f"Let {b_}'s income = B; {a_}'s = {n(1 + F(a, 100))}B",
-                 f"Savings: {a_} = {n(1 - F(e1, 100))} × {n(1 + F(a, 100))}B = {n((1 - F(e1, 100)) * (1 + F(a, 100)))}B; "
-                 f"{b_} = {n(1 - F(e2, 100))}B",
-                 f"Difference = {n(k)}B = {R(d)} ⇒ B = {rs(float(B_))}"]
+                 f"Savings: {a_} = {n(1 - F(e1, 100), 4)} × {n(1 + F(a, 100), 4)}B = {n((1 - F(e1, 100)) * (1 + F(a, 100)), 4)}B; "
+                 f"{b_} = {n(1 - F(e2, 100), 4)}B",
+                 f"Difference = {n(k, 4)}B = {R(d)} ⇒ B = {rs(float(B_))}"]
         frm, trap = "Saving = Income × (1 − spending share)", "Apply each person's spending share to that person's own income."
         if i < 2:
             X.tita(M, 3, "L3", stem, B_, steps, frm, trap)
@@ -346,7 +346,7 @@ def inc():
               f"the monthly electricity bill?", k,
               [(p - c, "subtracted the percentages"), (p - c + F(p * c, 100), "added the product term instead of subtracting"),
                (-(p - c) if p != c else 5, "reversed the direction of the change")],
-              [f"Bill factor = {n(1 + F(p, 100))} × {n(1 - F(c, 100))} = {n((1 + F(p, 100)) * (1 - F(c, 100)))}",
+              [f"Bill factor = {n(1 + F(p, 100), 4)} × {n(1 - F(c, 100), 4)} = {n((1 + F(p, 100)) * (1 - F(c, 100)), 4)}",
                f"Change = {pc(k)}"], "New bill = (1 + p%)(1 − c%) × old bill",
               "The cut applies to the units, the rise to the rate; the product decides.",
               fmt=lambda v: "No change" if v == 0 else (f"Rises by {pc(v)}" if v > 0 else f"Falls by {pc(-v)}"))
@@ -416,7 +416,7 @@ def pop():
               f"2 years?", k,
               [(F(P) * (1 + 2 * F(r_, 100)), "added the growth twice on the original number"), (F(P) * (1 + F(r_, 100)), "stopped after one year"),
                (k - P, "gave only the increase")],
-              [f"After year 1: {inr(P)} × {n(1 + F(r_, 100))} = {n(F(P) * (1 + F(r_, 100)))}", f"After year 2: {n(k)}"],
+              [f"After year 1: {inr(P)} × {n(1 + F(r_, 100), 4)} = {n(F(P) * (1 + F(r_, 100)))}", f"After year 2: {n(k)}"],
               "P₂ = P(1 + r%)²", "Growth in year 2 acts on the year-1 total.", fmt=n)
     for V, d in [(200000, 10), (75000, 20), (160000, 25), (400000, 15)]:
         k = F(V) * (1 - F(d, 100)) ** 2
@@ -554,7 +554,7 @@ def suc():
               f"was it before the first raise?", k,
               [(F(S) / (1 + F(a + b, 100)), "combined the raises by adding"), (F(S) * (1 - F(a, 100)) * (1 - F(b, 100)), "cut the new stipend by both rates"),
                (F(S) / (1 + F(b, 100)), "undid only the second raise")],
-              [f"Original × {n(1 + F(a, 100))} × {n(1 + F(b, 100))} = {R(S)}", f"Original = {rs(float(k))}"],
+              [f"Original × {n(1 + F(a, 100), 4)} × {n(1 + F(b, 100), 4)} = {R(S)}", f"Original = {rs(float(k))}"],
               "Original = Final ÷ [(1 + a%)(1 + b%)]", "Undo by dividing by each factor.", fmt=lambda v: rs(float(v)))
     # B2 · L2 — three changes
     for a, b, c in [(20, 25, 10), (10, 10, 10), (25, 20, 5), (50, 40, 20)]:

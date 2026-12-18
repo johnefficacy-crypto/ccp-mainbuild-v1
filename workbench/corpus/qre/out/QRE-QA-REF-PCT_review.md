@@ -417,7 +417,7 @@ Divya first pays rent of 30% of the salary. Of what is left, 20% goes on food, a
 
 **Working**
 
-1. Fraction kept = 0.7 × 0.8 × 0.88 = 0.49
+1. Fraction kept = 0.7 × 0.8 × 0.875 = 0.49
 2. Salary = ₹17,150 ÷ 0.49 = ₹35,000
 
 **Formula:** Kept fraction = (1 − a)(1 − b)(1 − c) when each head is taken on the remainder  
@@ -739,8 +739,8 @@ Rohit earns 25% more than Sana. Rohit spends 70% of the income and Sana spends 8
 **Working**
 
 1. Let Sana's income = B; Rohit's = 1.25B
-2. Savings: Rohit = 0.3 × 1.25B = 0.38B; Sana = 0.2B
-3. Difference = 0.17B = ₹5,250 ⇒ B = ₹30,000
+2. Savings: Rohit = 0.3 × 1.25B = 0.375B; Sana = 0.2B
+3. Difference = 0.175B = ₹5,250 ⇒ B = ₹30,000
 
 **Formula:** Saving = Income × (1 − spending share)  
 **Trap:** Apply each person's spending share to that person's own income.
@@ -2215,7 +2215,7 @@ Electricity tariffs go up by 30%, and Leela's household cuts its units used by 2
 
 **Working**
 
-1. Bill factor = 1.3 × 0.75 = 0.97
+1. Bill factor = 1.3 × 0.75 = 0.975
 2. Change = -2.5%
 
 **Formula:** New bill = (1 + p%)(1 − c%) × old bill  
@@ -2759,7 +2759,7 @@ A town has 64,000 residents and grows by 12.5% every year. What will its populat
 
 **Working**
 
-1. After year 1: 64,000 × 1.12 = 72,000
+1. After year 1: 64,000 × 1.125 = 72,000
 2. After year 2: 81,000
 
 **Formula:** P₂ = P(1 + r%)²  
@@ -3890,7 +3890,7 @@ Vikram's stipend was raised by 12.5% and, a year later, by another 20%. It is no
 
 **Working**
 
-1. Original × 1.12 × 1.2 = ₹48,600
+1. Original × 1.125 × 1.2 = ₹48,600
 2. Original = ₹36,000
 
 **Formula:** Original = Final ÷ [(1 + a%)(1 + b%)]  

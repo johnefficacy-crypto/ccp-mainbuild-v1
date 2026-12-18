@@ -1124,7 +1124,7 @@
       "stem": "Divya first pays rent of 30% of the salary. Of what is left, 20% goes on food, and of what remains after that, 12.5% goes on travel. The final balance of ₹17,150 is saved. What is the salary?",
       "explanation": {
         "steps": [
-          "Fraction kept = 0.7 × 0.8 × 0.88 = 0.49",
+          "Fraction kept = 0.7 × 0.8 × 0.875 = 0.49",
           "Salary = ₹17,150 ÷ 0.49 = ₹35,000"
         ],
         "formula_used": "Kept fraction = (1 − a)(1 − b)(1 − c) when each head is taken on the remainder",
@@ -1999,8 +1999,8 @@
       "explanation": {
         "steps": [
           "Let Sana's income = B; Rohit's = 1.25B",
-          "Savings: Rohit = 0.3 × 1.25B = 0.38B; Sana = 0.2B",
-          "Difference = 0.17B = ₹5,250 ⇒ B = ₹30,000"
+          "Savings: Rohit = 0.3 × 1.25B = 0.375B; Sana = 0.2B",
+          "Difference = 0.175B = ₹5,250 ⇒ B = ₹30,000"
         ],
         "formula_used": "Saving = Income × (1 − spending share)",
         "trap": "Apply each person's spending share to that person's own income."
@@ -5938,7 +5938,7 @@
       "stem": "Electricity tariffs go up by 30%, and Leela's household cuts its units used by 25%. What happens to the monthly electricity bill?",
       "explanation": {
         "steps": [
-          "Bill factor = 1.3 × 0.75 = 0.97",
+          "Bill factor = 1.3 × 0.75 = 0.975",
           "Change = -2.5%"
         ],
         "formula_used": "New bill = (1 + p%)(1 − c%) × old bill",
@@ -7425,7 +7425,7 @@
       "stem": "A town has 64,000 residents and grows by 12.5% every year. What will its population be after 2 years?",
       "explanation": {
         "steps": [
-          "After year 1: 64,000 × 1.12 = 72,000",
+          "After year 1: 64,000 × 1.125 = 72,000",
           "After year 2: 81,000"
         ],
         "formula_used": "P₂ = P(1 + r%)²",
@@ -10532,7 +10532,7 @@
       "stem": "Vikram's stipend was raised by 12.5% and, a year later, by another 20%. It is now ₹48,600. What was it before the first raise?",
       "explanation": {
         "steps": [
-          "Original × 1.12 × 1.2 = ₹48,600",
+          "Original × 1.125 × 1.2 = ₹48,600",
           "Original = ₹36,000"
         ],
         "formula_used": "Original = Final ÷ [(1 + a%)(1 + b%)]",
