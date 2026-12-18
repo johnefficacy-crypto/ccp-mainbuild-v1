@@ -293,3 +293,168 @@ None. All 39 microtopics have 40 new items.
 
 For each `out/QRE-ENG-REF-<GROUP>.json`: convert with `scripts/reg_corpus_to_import.py` → dry-run → commit the
 batch → force-publish after human review → explanation pre-check → verify. Band-3 items carry `metadata.stretch: true`.
+
+---
+
+# QR-REF-1 — Reasoning reference-calibrated authored bank
+
+Branch `feat/qr-ref-1`. 2,680 items, all `review_status: draft`, `provenance: ai_drafted`, `source_refs: pattern_only`.
+Nothing here reaches learners until an operator converts, imports, reviews and publishes it.
+
+## Summary
+
+| Group | Items | MCQ | Type-in | Band 1 / 2 / 3 | Sets | Families (sizes) | Novelty handling | Commit |
+|---|---|---|---|---|---|---|---|---|
+| PUZ Puzzles | 360 | 360 | 0 | 144 / 144 / 72 | 90 | 90 (all 4) | 12 hits rewritten: stock stems re-worded, sets regenerated, echoing questions skipped (`questions_clean`) | cd5d7402 |
+| ARR Arrangements | 240 | 240 | 0 | 96 / 96 / 48 | 60 | 60 (all 4) | 35 hits rewritten, same methods as PUZ | 7a64bb98 |
+| SYL Syllogism | 240 | 240 | 0 | 96 / 96 / 48 | 0 | 45 (1×1, 5×2, 3×3, 17×4, 19×8) | verdict texts and stock stems re-worded ("Just … holds") | b03db618 |
+| INQ Inequality | 160 | 160 | 0 | 64 / 64 / 32 | 2 | 33 (26×4, 7×8) | engine stem lines re-worded | afc420a1 |
+| COD Coding–decoding | 240 | 232 | 8 | 96 / 96 / 48 | 4 | 59 (58×4, 1×8) | pre-checked at build | 5dafafc0, 9404849a |
+| BLD Blood relations | 160 | 160 | 0 | 64 / 64 / 32 | 2 | 38 (9×2, 22×4, 1×6, 6×8) | chain items regenerated until clean | 210a3371 |
+| SER Series | 200 | 184 | 16 | 80 / 80 / 40 | 0 | 56 (5×1, 2×2, 7×3, 40×4, 2×5) | pre-checked at build | ade5327c, 9404849a, (dedup fix) |
+| DIR Direction | 160 | 148 | 12 | 64 / 64 / 32 | 0 | 40 (all 4) | 76 compass option sets: another distractor combination chosen; facing answers phrased "Towards the …" | 4b2fe202 |
+| ORD Ordering & ranking | 160 | 148 | 12 | 64 / 64 / 32 | 0 | 39 (38×4, 1×8) | counts / letters: clean distractor choice, item regenerated otherwise | 574b2b25 |
+| ANA Analogy & classification | 120 | 120 | 0 | 48 / 48 / 24 | 0 | 30 (all 4) | clean distractor choice | 431c118d |
+| MAC Input–output | 160 | 160 | 0 | 64 / 64 / 32 | 4 | 40 (all 4) | step options written "Step IV": bare numerals II–V echoed | 1a9bbb9c |
+| CRT Critical reasoning | 240 | 240 | 0 | 96 / 96 / 48 | 0 | 30 (all 8) | 0 hits; all stimuli hand-written, own option wording | 3648eb05 |
+| CLR Clerical aptitude | 240 | 240 | 0 | 96 / 96 / 48 | 4 | 60 (all 4) | count options: clean distractor choice | 83300ba3 |
+| **Total** | **2,680** | **2,632** | **48** | **1,072 / 1,072 / 536** | **166** | **620, none above 8** | | |
+
+- Microtopics covered: **67 / 67** text microtopics, 40 new items each (16 band 1, 16 band 2, 8 band 3).
+- Levels: band 1 = L1/L2 (`exam_tier: foundation`), band 2 = L2/L3 (officer), band 3 = L3/L4 (officer, `metadata.stretch: true`). L4 is used only for case sets.
+- Sets (QRR-d): every seating / floor / box / scheduling / matching / DS puzzle is a set of 4 sharing a `stimulus_group`, and the group id is the `variant_family`. No item carries `metadata.interaction`.
+- Families (QRR-e): computed in `builders/qrref_common.py` as (microtopic, recorded rule type), split into chunks of 8. No family spans two microtopics, and no series microtopic has a family of 30 or more.
+- Type-in only where the answer is a whole number, at most 4 per microtopic (cap 10).
+- Keys: no answer letter above 30% in any batch (CRT and CLR are exactly 60 each).
+
+## Preflight findings
+
+- **P0:** the main checkout was dirty (untracked `build_QRE-QA-REF-PCT.py` and `supabase/`) and on a detached HEAD. Work ran in a fresh worktree branched from origin/main `1f9b471f`; the main checkout was not touched.
+- **P1:** `D:\GovtExamAgent\qre-ref\reasoning\` holds 24 `.txt` extracts (23 reasoning books plus the critical-reasoning book) and `index.jsonl`. The index was rebuilt to include the critical-reasoning book: 1,966 → **1,998 records**, with records for 56 of 67 microtopics. Every batch was rebuilt against the final index with unchanged output. Nothing from that folder is committed.
+- **P2:** existing items before this batch were GIR-A 360, GIR-B 540 and GIR-C 65: 15 per microtopic for 61 microtopics, 10 for the 5 clerical microtopics in GIR-C, and 0 for `reas-clerical-aptitude` (topic level). QRE-BANK-A has no reasoning items, and GIR-STRAT is not on origin/main.
+
+## Novelty gate (QRR-f)
+
+- Rules (i) 8-gram and (ii) number multiset, plus new rule (iii): an item is rejected if 3 or more of its 4 option texts equal one reference question's options in the same microtopic. Rule (iii) sits behind `novelty_check.py --options` (commit fa678ca1). With the flag off, the QA-REF output is unchanged: 0 hits on all 10 batches.
+- Builders run the check before writing (`GirBatch.echo`). An echoing item or set is regenerated, or another distractor combination is chosen (`mcq(clean=True)`), before `finish()` runs the full gate.
+- Most rewrites came from closed option vocabularies (weekdays, person letters, compass points, small counts, step numerals) and a few stock question lines. They were fixed by:
+  - regenerating the item or set;
+  - choosing another distractor set;
+  - re-wording stock stems (`STOCK_STEMS`, SYL/INQ remaps);
+  - phrasing facing answers as "Towards the …" and step answers as "Step IV".
+- Final: `novelty_check --options` reports 0 hits on all 13 `out/QRE-GIR-REF-*.json`.
+- Spot-check of 13 items (one per group), best 8-gram and option overlap against any reference question: 8-gram 0 for all; option overlap 0/4 for 11 and 1/4 for 2 (QRGANA-017, QRGBLD-061).
+
+## Per microtopic
+
+P2 = existing items in GIR-A/B/C before this batch. Novelty handling is recorded per group (see Summary).
+
+| Group | Microtopic | Ids | B1 | B2 | B3 | Type-in | Sets | Families | P2 |
+|---|---|---|---|---|---|---|---|---|---|
+| PUZ | Box and stack puzzle | QRGPUZ-001–040 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Category and attribute matching puzzle | QRGPUZ-041–080 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Clock-time scheduling puzzle | QRGPUZ-081–120 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Data sufficiency with numbered statements | QRGPUZ-321–360 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Day and week scheduling puzzle | QRGPUZ-121–160 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Floor and flat double-variable puzzle | QRGPUZ-161–200 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Floor puzzle | QRGPUZ-201–240 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Month and date scheduling puzzle | QRGPUZ-241–280 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| PUZ | Odd-one-out within an arrangement | QRGPUZ-281–320 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Circular arrangement — facing centre | QRGARR-081–120 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Circular arrangement — mixed facing | QRGARR-121–160 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Linear row — facing both directions | QRGARR-041–080 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Linear row — single row, one direction | QRGARR-001–040 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Row with unknown number of persons | QRGARR-201–240 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| ARR | Square and rectangular arrangement | QRGARR-161–200 | 16 | 16 | 8 | 0 | 10 | 10 | 15 |
+| SYL | Either-or and complementary pairs | QRGSYL-161–200 | 16 | 16 | 8 | 0 | 0 | 6 | 15 |
+| SYL | Only and only-a-few statements | QRGSYL-081–120 | 16 | 16 | 8 | 0 | 0 | 7 | 15 |
+| SYL | Possibility conclusions | QRGSYL-121–160 | 16 | 16 | 8 | 0 | 0 | 8 | 15 |
+| SYL | Three or more statement syllogism | QRGSYL-041–080 | 16 | 16 | 8 | 0 | 0 | 7 | 15 |
+| SYL | Two-statement syllogism | QRGSYL-001–040 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| SYL | Venn diagram | QRGSYL-201–240 | 16 | 16 | 8 | 0 | 0 | 12 | 15 |
+| INQ | Direct coded inequality | QRGINQ-001–040 | 16 | 16 | 8 | 0 | 0 | 8 | 15 |
+| INQ | Either-or conclusions in inequality | QRGINQ-041–080 | 16 | 16 | 8 | 0 | 0 | 8 | 15 |
+| INQ | Multi-chain inequality with linked variables | QRGINQ-081–120 | 16 | 16 | 8 | 0 | 0 | 8 | 15 |
+| INQ | Symbol-substitution inequality | QRGINQ-121–160 | 16 | 16 | 8 | 0 | 2 | 9 | 15 |
+| COD | Conditional coding with rules | QRGCOD-001–040 | 16 | 16 | 8 | 0 | 2 | 10 | 15 |
+| COD | Letter shifting and alphabet position | QRGCOD-041–080 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| COD | Letter-to-symbol coding | QRGCOD-081–120 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| COD | Number and digit coding | QRGCOD-121–160 | 16 | 16 | 8 | 8 | 0 | 10 | 15 |
+| COD | Word formation from given letters | QRGCOD-161–200 | 16 | 16 | 8 | 0 | 0 | 9 | 15 |
+| COD | Word-substitution message coding | QRGCOD-201–240 | 16 | 16 | 8 | 0 | 2 | 10 | 15 |
+| BLD | Coded blood relation | QRGBLD-001–040 | 16 | 16 | 8 | 0 | 0 | 11 | 15 |
+| BLD | Direct relation from a description | QRGBLD-041–080 | 16 | 16 | 8 | 0 | 0 | 11 | 15 |
+| BLD | Family tree puzzle with generations | QRGBLD-081–120 | 16 | 16 | 8 | 0 | 2 | 7 | 15 |
+| BLD | Relation with gender ambiguity | QRGBLD-121–160 | 16 | 16 | 8 | 0 | 0 | 9 | 15 |
+| SER | Alphabet series | QRGSER-081–120 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| SER | Alphanumeric and mixed series | QRGSER-121–160 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| SER | Letter and digit pair counting | QRGSER-161–200 | 16 | 16 | 8 | 8 | 0 | 10 | 15 |
+| SER | Number series | QRGSER-001–040 | 16 | 16 | 8 | 8 | 0 | 14 | 15 |
+| SER | Wrong-number series | QRGSER-041–080 | 16 | 16 | 8 | 0 | 0 | 12 | 15 |
+| DIR | Direction of one point relative to another | QRGDIR-001–040 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| DIR | Path tracing and final position | QRGDIR-041–080 | 16 | 16 | 8 | 4 | 0 | 10 | 15 |
+| DIR | Shortest distance by Pythagoras | QRGDIR-081–120 | 16 | 16 | 8 | 8 | 0 | 10 | 15 |
+| DIR | Two-person path problems | QRGDIR-121–160 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| ORD | Age and height ordering | QRGORD-001–040 | 16 | 16 | 8 | 4 | 0 | 10 | 15 |
+| ORD | Comparison and ordering by attribute | QRGORD-041–080 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| ORD | Position from either end | QRGORD-081–120 | 16 | 16 | 8 | 4 | 0 | 10 | 15 |
+| ORD | Total-count deduction from positions | QRGORD-121–160 | 16 | 16 | 8 | 4 | 0 | 9 | 15 |
+| ANA | Number and letter analogy | QRGANA-001–040 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| ANA | Odd one out from a list | QRGANA-041–080 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| ANA | Word and meaning analogy | QRGANA-081–120 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| MAC | Arithmetic operation machine | QRGMAC-001–040 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| MAC | Mathematical operations — sign interchange | QRGMAC-041–080 | 16 | 16 | 8 | 0 | 0 | 10 | 15 |
+| MAC | Shifting and rearrangement machine | QRGMAC-081–120 | 16 | 16 | 8 | 0 | 2 | 10 | 15 |
+| MAC | Step count and intermediate-step questions | QRGMAC-121–160 | 16 | 16 | 8 | 0 | 2 | 10 | 15 |
+| CRT | Cause and effect | QRGCRT-001–040 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CRT | Course of action | QRGCRT-041–080 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CRT | Statement and argument — strong or weak | QRGCRT-081–120 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CRT | Statement and assumption | QRGCRT-121–160 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CRT | Statement and inference | QRGCRT-161–200 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CRT | Strengthening and weakening an argument | QRGCRT-201–240 | 16 | 16 | 8 | 0 | 0 | 5 | 15 |
+| CLR | Clerical Aptitude | QRGCLR-001–040 | 16 | 16 | 8 | 0 | 0 | 10 | 0 |
+| CLR | Word building | QRGCLR-041–080 | 16 | 16 | 8 | 0 | 0 | 10 | 10 |
+| CLR | Indexing | QRGCLR-081–120 | 16 | 16 | 8 | 0 | 2 | 10 | 10 |
+| CLR | Address matching | QRGCLR-121–160 | 16 | 16 | 8 | 0 | 0 | 10 | 10 |
+| CLR | Date and city matching | QRGCLR-161–200 | 16 | 16 | 8 | 0 | 0 | 10 | 10 |
+| CLR | Code and roll-number classification | QRGCLR-201–240 | 16 | 16 | 8 | 0 | 2 | 10 | 10 |
+
+## Least-certain items (review first)
+
+- **QRGCRT-166 / 174 (graded inference, Meena's grant).** 174 is keyed "Probably true": the rule runs one way, so a grant does not prove a daughter at school. Some books would key it "cannot judge".
+- **QRGCRT-088 (argument, plastic bottles on treks).** II ("trekkers need water") is keyed weak because refillable bottles answer it. Conventions differ.
+- **QRGCRT-006 (cause and effect, cinemas and restaurants).** Keyed "a shared cause"; the common cause is not stated in the stem.
+- Also worth a look:
+  - QRGCRT-049 and QRGCRT-135 (both courses / both assumptions accepted);
+  - QRGCRT-109 (sugary-drinks tax, two "yes" arguments both strong);
+  - QRGCRT-219 (sparrows, strengthen);
+  - QRGMAC rearrangement items (rule: when one kind of element runs out, the other continues; the illustration shows it, and the steps state it);
+  - QRGCOD-167/189 and 168/190 share a stem with different option sets and keys;
+  - QRGCLR-049..052 share the generic join stem, with different options.
+
+## Excluded: figural
+
+Out of scope by QRR-b (they need figures). No items were written for:
+
+- figural analogy;
+- figural classification;
+- embedded figures;
+- spatial visualisation;
+- visual memory;
+- figure series and pattern completion;
+- mirror / water image and paper folding.
+
+## Not written
+
+None. All 67 text microtopics have 40 new items.
+
+## Operator follow-ups
+
+For each `out/QRE-GIR-REF-<GROUP>.json`:
+1. Convert with `scripts/reg_corpus_to_import.py`.
+2. Dry-run the import, then commit the batch.
+3. Force-publish after human review, starting with the least-certain list above.
+4. Run the explanation pre-check.
+5. Verify.
+
+Band-3 items carry `metadata.stretch: true`. Practice selection does not read it yet.
