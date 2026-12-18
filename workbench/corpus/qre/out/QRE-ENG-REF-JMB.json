@@ -1,0 +1,2580 @@
+{
+  "batch": "QRE-ENG-REF-JMB",
+  "subject": "english-language",
+  "count": 40,
+  "levels": {
+    "L1": 8,
+    "L2": 16,
+    "L3": 16
+  },
+  "questions": [
+    {
+      "id": "ENRJMB-001",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Next, pour milk into the dark brew and add sugar to taste.\nQ. First, boil a cup of water in a small pan.\nR. Finally, strain the tea into a cup and serve it hot.\nS. Then add a spoonful of tea leaves and let them simmer for a minute.",
+      "explanation": {
+        "steps": [
+          "Q (First) → S (Then, tea leaves) → P (Next, the dark brew) → R (Finally).",
+          "Not “SQPR”: S opens with 'Then', which needs an earlier step.",
+          "Not “QPSR”: 'the dark brew' in P needs the tea leaves of S to be added first.",
+          "Not “RSPQ”: R begins 'Finally' and Q begins 'First'; their places are reversed."
+        ],
+        "formula_used": "Follow the time and sequence markers (first, then, by nine, today) from earliest to latest",
+        "trap": "Placing a sentence that begins 'Then' or 'Finally' before the step it follows."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-time"
+      },
+      "options": [
+        {
+          "text": "QPSR",
+          "is_correct": false,
+          "error": "'the dark brew' in P needs the tea leaves of S to be added first",
+          "label": "A"
+        },
+        {
+          "text": "QSPR",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "RSPQ",
+          "is_correct": false,
+          "error": "R begins 'Finally' and Q begins 'First'; their places are reversed",
+          "label": "C"
+        },
+        {
+          "text": "SQPR",
+          "is_correct": false,
+          "error": "S opens with 'Then', which needs an earlier step",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-002",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. The programme began with a welcome song by the junior choir.\nQ. The evening ended with the principal thanking the parents for coming.\nR. Our school held its annual day last Saturday.\nS. After the song, the senior students staged a short play on saving water.",
+      "explanation": {
+        "steps": [
+          "R introduces the event; P, S and Q follow the evening in order.",
+          "Not “PRSQ”: P's 'The programme' needs the event introduced in R.",
+          "Not “RSPQ”: S begins 'After the song', but the song is introduced only in P.",
+          "Not “QRPS”: Q describes how 'The evening ended', so it cannot open."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "QRPS",
+          "is_correct": false,
+          "error": "Q describes how 'The evening ended', so it cannot open",
+          "label": "A"
+        },
+        {
+          "text": "PRSQ",
+          "is_correct": false,
+          "error": "P's 'The programme' needs the event introduced in R",
+          "label": "B"
+        },
+        {
+          "text": "RSPQ",
+          "is_correct": false,
+          "error": "S begins 'After the song', but the song is introduced only in P",
+          "label": "C"
+        },
+        {
+          "text": "RPSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-003",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. We were back home by evening, tired but happy.\nQ. By nine we had reached the foot of the hill.\nR. The climb to the old fort took us nearly two hours.\nS. We left home at six in the morning to beat the traffic.",
+      "explanation": {
+        "steps": [
+          "Time cues: six (S) → nine (Q) → the climb (R) → evening (P).",
+          "Not “QSRP”: Q's 'By nine' cannot come before leaving home at six.",
+          "Not “SRQP”: the climb in R starts at the foot of the hill, reached only in Q.",
+          "Not “PSQR”: P describes the return home, so it must close."
+        ],
+        "formula_used": "Follow the time and sequence markers (first, then, by nine, today) from earliest to latest",
+        "trap": "Placing a sentence that begins 'Then' or 'Finally' before the step it follows."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-time"
+      },
+      "options": [
+        {
+          "text": "QSRP",
+          "is_correct": false,
+          "error": "Q's 'By nine' cannot come before leaving home at six",
+          "label": "A"
+        },
+        {
+          "text": "SRQP",
+          "is_correct": false,
+          "error": "the climb in R starts at the foot of the hill, reached only in Q",
+          "label": "B"
+        },
+        {
+          "text": "SQRP",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "PSQR",
+          "is_correct": false,
+          "error": "P describes the return home, so it must close",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-004",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Meena found a small brown puppy shivering outside her gate.\nQ. Two days later, its owner, a boy from the next lane, came to collect it.\nR. She wrapped it in an old towel and gave it some warm milk.\nS. The next morning, she put up notices about it around the colony.",
+      "explanation": {
+        "steps": [
+          "P names Meena and the puppy; R (she, it) → S (next morning) → Q (two days later).",
+          "Not “RPSQ”: R uses 'She' and 'it' before P names Meena and the puppy.",
+          "Not “PSRQ”: S is set 'The next morning', so it cannot come before the first care in R.",
+          "Not “PQRS”: Q's owner arrives 'Two days later', after the notices in S."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "PQRS",
+          "is_correct": false,
+          "error": "Q's owner arrives 'Two days later', after the notices in S",
+          "label": "A"
+        },
+        {
+          "text": "PSRQ",
+          "is_correct": false,
+          "error": "S is set 'The next morning', so it cannot come before the first care in R",
+          "label": "B"
+        },
+        {
+          "text": "RPSQ",
+          "is_correct": false,
+          "error": "R uses 'She' and 'it' before P names Meena and the puppy",
+          "label": "C"
+        },
+        {
+          "text": "PRSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-005",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. It will now be played on Monday morning.\nQ. As a result, the umpires decided to postpone the game.\nR. The final match was scheduled for Sunday afternoon.\nS. However, heavy rain began falling just before the toss.",
+      "explanation": {
+        "steps": [
+          "Plan (R) → However, rain (S) → As a result, postponed (Q) → new date (P).",
+          "Not “SRQP”: S opens with 'However', which needs a statement to contrast with.",
+          "Not “RQSP”: Q's 'As a result' needs the rain in S as its cause.",
+          "Not “PRSQ”: P's 'It will now be played' depends on the postponement in Q."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "PRSQ",
+          "is_correct": false,
+          "error": "P's 'It will now be played' depends on the postponement in Q",
+          "label": "A"
+        },
+        {
+          "text": "SRQP",
+          "is_correct": false,
+          "error": "S opens with 'However', which needs a statement to contrast with",
+          "label": "B"
+        },
+        {
+          "text": "RQSP",
+          "is_correct": false,
+          "error": "Q's 'As a result' needs the rain in S as its cause",
+          "label": "C"
+        },
+        {
+          "text": "RSQP",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-006",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Each colony has a single queen, whose only task is to lay eggs.\nQ. Honeybees live together in large, well-organised colonies.\nR. The few males, called drones, do none of this work.\nS. The worker bees, all of them female, gather nectar and care for the young.",
+      "explanation": {
+        "steps": [
+          "Q introduces colonies → P (queen) → S (workers) → R (drones, 'this work').",
+          "Not “PSQR”: P's 'Each colony' needs the colonies introduced in Q.",
+          "Not “QPRS”: R's 'none of this work' refers to the work described in S.",
+          "Not “RQPS”: R's 'this work' has nothing to refer to at the start."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "QPRS",
+          "is_correct": false,
+          "error": "R's 'none of this work' refers to the work described in S",
+          "label": "A"
+        },
+        {
+          "text": "QPSR",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "RQPS",
+          "is_correct": false,
+          "error": "R's 'this work' has nothing to refer to at the start",
+          "label": "C"
+        },
+        {
+          "text": "PSQR",
+          "is_correct": false,
+          "error": "P's 'Each colony' needs the colonies introduced in Q",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-007",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. There they block the flow of rainwater.\nQ. This is one reason why many streets flood every monsoon.\nR. The blocked drains overflow during heavy showers.\nS. Plastic bags often end up in drains.",
+      "explanation": {
+        "steps": [
+          "Cause → effect: bags in drains (S) → block (P) → overflow (R) → floods (Q).",
+          "Not “PSRQ”: P's 'There' needs the drains named in S.",
+          "Not “SRPQ”: R's 'The blocked drains' needs the blocking described in P.",
+          "Not “QSPR”: Q's 'This is one reason' sums up the chain and cannot open."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "PSRQ",
+          "is_correct": false,
+          "error": "P's 'There' needs the drains named in S",
+          "label": "A"
+        },
+        {
+          "text": "QSPR",
+          "is_correct": false,
+          "error": "Q's 'This is one reason' sums up the chain and cannot open",
+          "label": "B"
+        },
+        {
+          "text": "SRPQ",
+          "is_correct": false,
+          "error": "R's 'The blocked drains' needs the blocking described in P",
+          "label": "C"
+        },
+        {
+          "text": "SPRQ",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-008",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L1",
+      "difficulty": "easy",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. If that money is kept in a bank, it also earns interest.\nQ. That is why parents are advised to teach children to save early.\nR. Small savings can grow into large sums over time.\nS. For example, a child who saves ten rupees a day will have over three thousand rupees in a year.",
+      "explanation": {
+        "steps": [
+          "Claim (R) → example (S) → 'that money' (P) → conclusion (Q).",
+          "Not “SRPQ”: S's 'For example' needs the general claim in R before it.",
+          "Not “RPSQ”: P's 'that money' refers to the savings in S.",
+          "Not “QRSP”: Q's 'That is why' draws a conclusion and cannot open."
+        ],
+        "formula_used": "General claim first, then the 'for example' / 'similarly' illustrations, then the conclusion",
+        "trap": "Placing an example before the claim it illustrates."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-example"
+      },
+      "options": [
+        {
+          "text": "RSPQ",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "RPSQ",
+          "is_correct": false,
+          "error": "P's 'that money' refers to the savings in S",
+          "label": "B"
+        },
+        {
+          "text": "SRPQ",
+          "is_correct": false,
+          "error": "S's 'For example' needs the general claim in R before it",
+          "label": "C"
+        },
+        {
+          "text": "QRSP",
+          "is_correct": false,
+          "error": "Q's 'That is why' draws a conclusion and cannot open",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-009",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Within a year, however, her clinic was the busiest place in the village.\nQ. For years the village of Wadgaon had no doctor of its own.\nR. At first, few people trusted her, preferring the remedies they knew.\nS. Then a young physician, Rekha Pawar, opened a small clinic near the bus stand.",
+      "explanation": {
+        "steps": [
+          "Q sets the scene → S (Then, Rekha) → R (her, at first) → P (however, within a year).",
+          "Not “SQRP”: S's 'Then' needs the earlier situation described in Q.",
+          "Not “QRSP”: R's 'her' has no referent until S introduces Rekha Pawar.",
+          "Not “QSPR”: P's 'however' contrasts with the early distrust in R, so R must come first."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "QRSP",
+          "is_correct": false,
+          "error": "R's 'her' has no referent until S introduces Rekha Pawar",
+          "label": "A"
+        },
+        {
+          "text": "QSRP",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "SQRP",
+          "is_correct": false,
+          "error": "S's 'Then' needs the earlier situation described in Q",
+          "label": "C"
+        },
+        {
+          "text": "QSPR",
+          "is_correct": false,
+          "error": "P's 'however' contrasts with the early distrust in R, so R must come first",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-010",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Many students study late into the night before an examination.\nQ. Research suggests, however, that tired brains store new information poorly.\nR. They believe that the extra hours will help them remember more.\nS. A good night's sleep may therefore be the best preparation of all.",
+      "explanation": {
+        "steps": [
+          "P → R (They believe) → Q (however, research) → S (therefore).",
+          "Not “RPQS”: R's 'They' needs the students of P.",
+          "Not “PQRS”: Q's 'however' must contrast with the students' belief in R.",
+          "Not “PRSQ”: S's 'therefore' draws on the research in Q, which must come first."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "PRSQ",
+          "is_correct": false,
+          "error": "S's 'therefore' draws on the research in Q, which must come first",
+          "label": "A"
+        },
+        {
+          "text": "RPQS",
+          "is_correct": false,
+          "error": "R's 'They' needs the students of P",
+          "label": "B"
+        },
+        {
+          "text": "PRQS",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "PQRS",
+          "is_correct": false,
+          "error": "Q's 'however' must contrast with the students' belief in R",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-011",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. The aim is to cut the strings of rival kites while keeping one's own aloft.\nQ. From dawn on that day, families gather on rooftops with spools of string.\nR. By dusk, the streets below are littered with fallen paper and tangled thread.\nS. Every January, on the day of the harvest festival, the skies over the old city fill with kites.",
+      "explanation": {
+        "steps": [
+          "S introduces the festival → Q (that day, dawn) → P (the aim) → R (dusk).",
+          "Not “QPSR”: Q's 'that day' needs the festival day named in S.",
+          "Not “SRQP”: R's 'By dusk' cannot come before Q's 'From dawn'.",
+          "Not “RSQP”: R describes the end of the day and cannot open."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "SQPR",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "QPSR",
+          "is_correct": false,
+          "error": "Q's 'that day' needs the festival day named in S",
+          "label": "B"
+        },
+        {
+          "text": "SRQP",
+          "is_correct": false,
+          "error": "R's 'By dusk' cannot come before Q's 'From dawn'",
+          "label": "C"
+        },
+        {
+          "text": "RSQP",
+          "is_correct": false,
+          "error": "R describes the end of the day and cannot open",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-012",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. For two years, villagers crossed the water by boat.\nQ. Last summer, work finally began on a new concrete bridge.\nR. The old wooden bridge over the river had been washed away in a flood.\nS. When it opened in March, the whole village turned out to celebrate.",
+      "explanation": {
+        "steps": [
+          "Loss of the bridge (R) → two years by boat (P) → work begins (Q) → opening (S).",
+          "Not “PRQS”: the boat crossings in P only make sense after the bridge is lost in R.",
+          "Not “RQPS”: the two years of boat crossings in P came before work began in Q.",
+          "Not “SRPQ”: S's 'it' refers to the new bridge, which is introduced only in Q."
+        ],
+        "formula_used": "Follow the time and sequence markers (first, then, by nine, today) from earliest to latest",
+        "trap": "Placing a sentence that begins 'Then' or 'Finally' before the step it follows."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-time"
+      },
+      "options": [
+        {
+          "text": "PRQS",
+          "is_correct": false,
+          "error": "the boat crossings in P only make sense after the bridge is lost in R",
+          "label": "A"
+        },
+        {
+          "text": "RQPS",
+          "is_correct": false,
+          "error": "the two years of boat crossings in P came before work began in Q",
+          "label": "B"
+        },
+        {
+          "text": "SRPQ",
+          "is_correct": false,
+          "error": "S's 'it' refers to the new bridge, which is introduced only in Q",
+          "label": "C"
+        },
+        {
+          "text": "RPQS",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-013",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. By morning, the phone had become too hot to touch.\nQ. Ravi left his phone charging overnight on a soft pillow.\nR. Since then, he always charges it on a hard, open surface.\nS. The pillow trapped the heat from the charger.",
+      "explanation": {
+        "steps": [
+          "Cause (Q, S) → effect (P) → lesson (R).",
+          "Not “SQPR”: S's 'The pillow' needs the pillow mentioned in Q.",
+          "Not “QSRP”: R's 'Since then' must follow the overheating in P.",
+          "Not “RQSP”: R's 'Since then' looks back on the incident and cannot open."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "SQPR",
+          "is_correct": false,
+          "error": "S's 'The pillow' needs the pillow mentioned in Q",
+          "label": "A"
+        },
+        {
+          "text": "QSRP",
+          "is_correct": false,
+          "error": "R's 'Since then' must follow the overheating in P",
+          "label": "B"
+        },
+        {
+          "text": "RQSP",
+          "is_correct": false,
+          "error": "R's 'Since then' looks back on the incident and cannot open",
+          "label": "C"
+        },
+        {
+          "text": "QSPR",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-014",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Such borrowings show how much contact there was between the two cultures.\nQ. Similarly, 'bungalow' is derived from a word for a house in the Bengal style.\nR. 'Shampoo', for instance, comes from a Hindi word meaning to press or massage.\nS. Many English words have been borrowed from Indian languages.",
+      "explanation": {
+        "steps": [
+          "Claim (S) → first example (R) → 'Similarly' (Q) → summing up (P).",
+          "Not “RSQP”: R's 'for instance' needs the general claim in S.",
+          "Not “SQRP”: Q's 'Similarly' needs a first example (R) to compare with.",
+          "Not “PSRQ”: P's 'Such borrowings' sums up the examples and cannot open."
+        ],
+        "formula_used": "General claim first, then the 'for example' / 'similarly' illustrations, then the conclusion",
+        "trap": "Placing an example before the claim it illustrates."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-example"
+      },
+      "options": [
+        {
+          "text": "SQRP",
+          "is_correct": false,
+          "error": "Q's 'Similarly' needs a first example (R) to compare with",
+          "label": "A"
+        },
+        {
+          "text": "PSRQ",
+          "is_correct": false,
+          "error": "P's 'Such borrowings' sums up the examples and cannot open",
+          "label": "B"
+        },
+        {
+          "text": "SRQP",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "RSQP",
+          "is_correct": false,
+          "error": "R's 'for instance' needs the general claim in S",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-015",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Ramesh had always wanted to learn the violin.\nQ. Even so, after three years he played well enough to join a local band.\nR. Progress was slow, and his neighbours were not always pleased.\nS. He could not afford lessons, though, so he taught himself from online videos.",
+      "explanation": {
+        "steps": [
+          "P → S (though) → R (slow progress) → Q (Even so).",
+          "Not “SPRQ”: S's 'He' and 'though' need P before it.",
+          "Not “PRSQ”: R's 'Progress was slow' needs the self-teaching in S to have begun.",
+          "Not “PSQR”: Q's 'Even so' concedes the difficulties in R, which must come first."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "SPRQ",
+          "is_correct": false,
+          "error": "S's 'He' and 'though' need P before it",
+          "label": "A"
+        },
+        {
+          "text": "PSRQ",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "PRSQ",
+          "is_correct": false,
+          "error": "R's 'Progress was slow' needs the self-teaching in S to have begun",
+          "label": "C"
+        },
+        {
+          "text": "PSQR",
+          "is_correct": false,
+          "error": "Q's 'Even so' concedes the difficulties in R, which must come first",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-016",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "foundation",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Farmers watch the sky anxiously, because their sowing depends on it.\nQ. No wonder its first showers are greeted with such joy.\nR. The arrival of the monsoon is the most awaited event of the Indian year.\nS. City dwellers, too, long for relief from the burning heat of May.",
+      "explanation": {
+        "steps": [
+          "Topic (R) → farmers (P) → city dwellers, too (S) → conclusion (Q).",
+          "Not “PRSQ”: P's 'it' has no referent until R names the monsoon.",
+          "Not “RSPQ”: S's 'too' adds city dwellers to a group already named, the farmers of P.",
+          "Not “QRPS”: Q's 'No wonder' draws a conclusion and cannot open."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 1,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "QRPS",
+          "is_correct": false,
+          "error": "Q's 'No wonder' draws a conclusion and cannot open",
+          "label": "A"
+        },
+        {
+          "text": "RPSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "RSPQ",
+          "is_correct": false,
+          "error": "S's 'too' adds city dwellers to a group already named, the farmers of P",
+          "label": "C"
+        },
+        {
+          "text": "PRSQ",
+          "is_correct": false,
+          "error": "P's 'it' has no referent until R names the monsoon",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-017",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. His first models broke down often, but he kept improving them.\nQ. Farm workers in his district spent hours removing husks from grain by hand.\nR. Today his husking machine is used on thousands of small farms.\nS. He began to design a simple machine that could do the job faster.\nT. In a small workshop in Coimbatore, a mechanic named Selvam noticed a problem.",
+      "explanation": {
+        "steps": [
+          "T names Selvam → Q (the problem) → S (the job) → P (first models) → R (Today).",
+          "Not “RTQSP”: R's 'his' has no referent at the start, and 'Today' gives the outcome.",
+          "Not “TQPSR”: P's 'His first models' require the design begun in S.",
+          "Not “TSQPR”: S's 'the job' refers to removing husks, described only in Q."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "TQPSR",
+          "is_correct": false,
+          "error": "P's 'His first models' require the design begun in S",
+          "label": "A"
+        },
+        {
+          "text": "RTQSP",
+          "is_correct": false,
+          "error": "R's 'his' has no referent at the start, and 'Today' gives the outcome",
+          "label": "B"
+        },
+        {
+          "text": "TSQPR",
+          "is_correct": false,
+          "error": "S's 'the job' refers to removing husks, described only in Q",
+          "label": "C"
+        },
+        {
+          "text": "TQSPR",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-018",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Customers kept asking for something more filling at lunchtime.\nQ. Within six months, the extra lunch trade had more than paid for both.\nR. The change, however, meant hiring a cook and buying a new stove.\nS. When Farida opened her café, she served only coffee and biscuits.\nT. She therefore added a short menu of sandwiches and soups.",
+      "explanation": {
+        "steps": [
+          "S → P (requests) → T (therefore) → R (the change, however) → Q (both).",
+          "Not “STPRQ”: T's 'therefore' needs the customers' requests in P as its reason.",
+          "Not “SPRTQ”: R's 'The change' refers to the new menu introduced in T.",
+          "Not “SPTQR”: Q's 'both' refers to the cook and the stove named in R."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "STPRQ",
+          "is_correct": false,
+          "error": "T's 'therefore' needs the customers' requests in P as its reason",
+          "label": "A"
+        },
+        {
+          "text": "SPTQR",
+          "is_correct": false,
+          "error": "Q's 'both' refers to the cook and the stove named in R",
+          "label": "B"
+        },
+        {
+          "text": "SPTRQ",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "SPRTQ",
+          "is_correct": false,
+          "error": "R's 'The change' refers to the new menu introduced in T",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-019",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. As readers grew in number, he hired two reporters and added a page of local sport.\nQ. The town's first newspaper was a single printed sheet.\nR. Today it is read by more than fifty thousand people every morning.\nS. By the time his son took over, the paper ran to twelve pages.\nT. Its founder wrote every article himself and sold copies at the railway station.",
+      "explanation": {
+        "steps": [
+          "Q → T (founder) → P (growth) → S (son) → R (today).",
+          "Not “TQPSR”: T's 'Its founder' needs the newspaper named in Q.",
+          "Not “QTSPR”: the twelve pages under his son (S) come after the growth in P.",
+          "Not “QPTSR”: P's 'he hired' needs the founder introduced in T."
+        ],
+        "formula_used": "Follow the time and sequence markers (first, then, by nine, today) from earliest to latest",
+        "trap": "Placing a sentence that begins 'Then' or 'Finally' before the step it follows."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-time"
+      },
+      "options": [
+        {
+          "text": "TQPSR",
+          "is_correct": false,
+          "error": "T's 'Its founder' needs the newspaper named in Q",
+          "label": "A"
+        },
+        {
+          "text": "QPTSR",
+          "is_correct": false,
+          "error": "P's 'he hired' needs the founder introduced in T",
+          "label": "B"
+        },
+        {
+          "text": "QTSPR",
+          "is_correct": false,
+          "error": "the twelve pages under his son (S) come after the growth in P",
+          "label": "C"
+        },
+        {
+          "text": "QTPSR",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-020",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Without water, farmers could not sow their winter crop.\nQ. Their villages, once lively, were left to the old and the very young.\nR. The rains failed in the district for the second year running.\nS. Many of them left for the cities in search of daily-wage work.\nT. Wells that had never run dry began to yield only mud.",
+      "explanation": {
+        "steps": [
+          "Failed rains (R) → dry wells (T) → no sowing (P) → migration (S) → empty villages (Q).",
+          "Not “RTSPQ”: S's 'Many of them' refers to the farmers, who are named only in P.",
+          "Not “RPTSQ”: S's 'them' would then refer to the wells in T, not to the farmers.",
+          "Not “QRTPS”: Q's 'Their villages' refers to the migrants and gives the final outcome."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "RTSPQ",
+          "is_correct": false,
+          "error": "S's 'Many of them' refers to the farmers, who are named only in P",
+          "label": "A"
+        },
+        {
+          "text": "RTPSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "QRTPS",
+          "is_correct": false,
+          "error": "Q's 'Their villages' refers to the migrants and gives the final outcome",
+          "label": "C"
+        },
+        {
+          "text": "RPTSQ",
+          "is_correct": false,
+          "error": "S's 'them' would then refer to the wells in T, not to the farmers",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-021",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Desert animals have developed remarkable ways of saving water.\nQ. In such ways, life thrives even where rain hardly ever falls.\nR. Even more remarkably, some desert rats never drink at all, getting their water from the seeds they eat.\nS. The camel, for instance, can go for days without drinking.\nT. Like these rats, many smaller creatures also avoid the heat by staying underground during the day.",
+      "explanation": {
+        "steps": [
+          "Claim (P) → camel (S) → 'Even more remarkably' rats (R) → 'Like these rats' (T) → conclusion (Q).",
+          "Not “SPRTQ”: S's 'for instance' needs the general claim in P.",
+          "Not “PSTRQ”: T's 'these rats' refers to the rats introduced in R.",
+          "Not “PRSTQ”: R's 'Even more remarkably' compares with the camel of S, which must come first."
+        ],
+        "formula_used": "General claim first, then the 'for example' / 'similarly' illustrations, then the conclusion",
+        "trap": "Placing an example before the claim it illustrates."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-example"
+      },
+      "options": [
+        {
+          "text": "PSTRQ",
+          "is_correct": false,
+          "error": "T's 'these rats' refers to the rats introduced in R",
+          "label": "A"
+        },
+        {
+          "text": "SPRTQ",
+          "is_correct": false,
+          "error": "S's 'for instance' needs the general claim in P",
+          "label": "B"
+        },
+        {
+          "text": "PRSTQ",
+          "is_correct": false,
+          "error": "R's 'Even more remarkably' compares with the camel of S, which must come first",
+          "label": "C"
+        },
+        {
+          "text": "PSRTQ",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-022",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. One newspaper may thus inform, and divide, a whole village.\nQ. Whoever reads best reads the main stories aloud to the gathering.\nR. Each morning, the owner buys one copy of a newspaper in the regional language.\nS. The listeners then argue about the news over their second glass of tea.\nT. In many villages, the tea stall is also the local reading room.",
+      "explanation": {
+        "steps": [
+          "T introduces the stall → R (the owner) → Q (reading aloud) → S (listeners) → P (thus).",
+          "Not “RTQSP”: R's 'the owner' needs the tea stall introduced in T.",
+          "Not “TRSQP”: S's 'The listeners' need the reading aloud in Q.",
+          "Not “TQRSP”: Q's 'the main stories' come from the newspaper bought in R."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "TRSQP",
+          "is_correct": false,
+          "error": "S's 'The listeners' need the reading aloud in Q",
+          "label": "A"
+        },
+        {
+          "text": "TQRSP",
+          "is_correct": false,
+          "error": "Q's 'the main stories' come from the newspaper bought in R",
+          "label": "B"
+        },
+        {
+          "text": "TRQSP",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "RTQSP",
+          "is_correct": false,
+          "error": "R's 'the owner' needs the tea stall introduced in T",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-023",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. They cross some of the highest passes on earth to reach Indian lakes.\nQ. This lets them keep flapping where most other birds would collapse.\nR. The answer lies partly in their blood, which absorbs oxygen unusually well.\nS. Each winter, flocks of bar-headed geese fly south over the Himalayas.\nT. Scientists long wondered how these birds could breathe at such heights.",
+      "explanation": {
+        "steps": [
+          "S names the geese → P (They) → T (question) → R (answer) → Q (This).",
+          "Not “PSTRQ”: P's 'They' needs the geese named in S.",
+          "Not “SPRTQ”: R's 'The answer' needs the question raised in T.",
+          "Not “SPTQR”: Q's 'This' refers to the blood's ability described in R."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "PSTRQ",
+          "is_correct": false,
+          "error": "P's 'They' needs the geese named in S",
+          "label": "A"
+        },
+        {
+          "text": "SPTQR",
+          "is_correct": false,
+          "error": "Q's 'This' refers to the blood's ability described in R",
+          "label": "B"
+        },
+        {
+          "text": "SPTRQ",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "SPRTQ",
+          "is_correct": false,
+          "error": "R's 'The answer' needs the question raised in T",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-024",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L2",
+      "difficulty": "medium",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Returning a product, however, can be far less convenient.\nQ. Online shopping promises convenience.\nR. Some shoppers therefore still prefer to buy costly items in a shop.\nS. The buyer may have to pack it, print a label and wait at home for a courier.\nT. A buyer can order almost anything without leaving home.",
+      "explanation": {
+        "steps": [
+          "Q → T → P (however) → S (it) → R (therefore).",
+          "Not “QPTSR”: P's 'however' must contrast with the convenience shown in T.",
+          "Not “QTSPR”: S's 'pack it' needs the product to be returned, introduced in P.",
+          "Not “QTPRS”: R's 'therefore' draws on the trouble described in S."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "QPTSR",
+          "is_correct": false,
+          "error": "P's 'however' must contrast with the convenience shown in T",
+          "label": "A"
+        },
+        {
+          "text": "QTSPR",
+          "is_correct": false,
+          "error": "S's 'pack it' needs the product to be returned, introduced in P",
+          "label": "B"
+        },
+        {
+          "text": "QTPSR",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "QTPRS",
+          "is_correct": false,
+          "error": "R's 'therefore' draws on the trouble described in S",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-025",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. But the plant spreads with astonishing speed, doubling its area in a few weeks.\nQ. Released into lakes, it formed thick mats that blocked sunlight and choked fish.\nR. Water hyacinth was brought to India as an ornamental plant for garden ponds.\nS. What began as decoration became one of the country's worst water weeds.\nT. Its pretty purple flowers soon made it popular.",
+      "explanation": {
+        "steps": [
+          "R → T (popular) → P (But, spreads) → Q (mats) → S (summing up).",
+          "Not “TRPQS”: T's 'Its' needs the plant named in R.",
+          "Not “RTQPS”: P's 'But' contrasts with the plant's popularity in T, so it must follow T directly.",
+          "Not “RTPSQ”: S's summing-up 'What began as decoration became…' must close."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "RTQPS",
+          "is_correct": false,
+          "error": "P's 'But' contrasts with the plant's popularity in T, so it must follow T directly",
+          "label": "A"
+        },
+        {
+          "text": "RTPSQ",
+          "is_correct": false,
+          "error": "S's summing-up 'What began as decoration became…' must close",
+          "label": "B"
+        },
+        {
+          "text": "RTPQS",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "TRPQS",
+          "is_correct": false,
+          "error": "T's 'Its' needs the plant named in R",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-026",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. The question, then, is not whether to set homework but how much, and for whom.\nQ. Yet the evidence for its benefits, especially for young children, is surprisingly weak.\nR. For older students, however, a moderate amount does seem to help.\nS. Homework is often defended as a way of building discipline.\nT. Studies find little link between homework and achievement in primary school.",
+      "explanation": {
+        "steps": [
+          "S → Q (Yet) → T (primary) → R (older, however) → P (then).",
+          "Not “QSTRP”: Q's 'Yet' needs the defence of homework in S.",
+          "Not “SQRTP”: R's 'however' contrasts with the finding about primary school in T.",
+          "Not “SRQTP”: R's 'however' would qualify findings that have not yet been given."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "SQRTP",
+          "is_correct": false,
+          "error": "R's 'however' contrasts with the finding about primary school in T",
+          "label": "A"
+        },
+        {
+          "text": "SQTRP",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "QSTRP",
+          "is_correct": false,
+          "error": "Q's 'Yet' needs the defence of homework in S",
+          "label": "C"
+        },
+        {
+          "text": "SRQTP",
+          "is_correct": false,
+          "error": "R's 'however' would qualify findings that have not yet been given",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-027",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Before the telephone reached every home, families kept in touch by letter.\nQ. Those who could not read would ask a neighbour or the postman to do so.\nR. A letter from a son working in a distant city might take a week to arrive.\nS. Such letters, carefully preserved, are now treasured as family records.\nT. When it did, it was often read aloud to the whole household.",
+      "explanation": {
+        "steps": [
+          "P → R (a letter) → T (When it did) → Q (do so) → S (Such letters).",
+          "Not “PTRQS”: T's 'When it did' requires the letter's slow journey in R.",
+          "Not “PRQTS”: Q's 'do so' refers to reading aloud, which is introduced in T.",
+          "Not “RPTQS”: T's 'it' would then refer to the telephone in P, not the letter."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "PTRQS",
+          "is_correct": false,
+          "error": "T's 'When it did' requires the letter's slow journey in R",
+          "label": "A"
+        },
+        {
+          "text": "PRQTS",
+          "is_correct": false,
+          "error": "Q's 'do so' refers to reading aloud, which is introduced in T",
+          "label": "B"
+        },
+        {
+          "text": "RPTQS",
+          "is_correct": false,
+          "error": "T's 'it' would then refer to the telephone in P, not the letter",
+          "label": "C"
+        },
+        {
+          "text": "PRTQS",
+          "is_correct": true,
+          "error": null,
+          "label": "D"
+        }
+      ],
+      "correct_label": "D"
+    },
+    {
+      "id": "ENRJMB-028",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Once dry, the sheet is ready to be written or printed on.\nQ. These are soaked in water and beaten until they turn into a soft pulp.\nR. The thin layer of fibres left on the screen is pressed to remove water.\nS. A fine mesh screen is then dipped into the pulp and lifted out level.\nT. To make paper by hand, old cotton rags are first cut into small pieces.",
+      "explanation": {
+        "steps": [
+          "Rags cut (T) → pulp (Q) → screen dipped (S) → pressed (R) → dry (P).",
+          "Not “QTSRP”: Q's 'These' needs the rag pieces of T.",
+          "Not “TQRSP”: R's fibres 'left on the screen' need the dipping of the screen in S.",
+          "Not “TSQRP”: S dips the screen 'into the pulp', which is made only in Q."
+        ],
+        "formula_used": "Follow the time and sequence markers (first, then, by nine, today) from earliest to latest",
+        "trap": "Placing a sentence that begins 'Then' or 'Finally' before the step it follows."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-time"
+      },
+      "options": [
+        {
+          "text": "TQSRP",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "TSQRP",
+          "is_correct": false,
+          "error": "S dips the screen 'into the pulp', which is made only in Q",
+          "label": "B"
+        },
+        {
+          "text": "QTSRP",
+          "is_correct": false,
+          "error": "Q's 'These' needs the rag pieces of T",
+          "label": "C"
+        },
+        {
+          "text": "TQRSP",
+          "is_correct": false,
+          "error": "R's fibres 'left on the screen' need the dipping of the screen in S",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-029",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. The policy intended to protect the collection had, in effect, been shrinking it.\nQ. A city library once charged heavy fines for books returned late.\nR. Instead, many borrowers who owed fines simply stopped coming, keeping the books.\nS. The fines were meant to make borrowers return books on time.\nT. When the library abolished fines, hundreds of long-lost books were returned within weeks.",
+      "explanation": {
+        "steps": [
+          "Q → S (purpose) → R (Instead) → T (abolished) → P (verdict).",
+          "Not “QRSTP”: R's 'Instead' contrasts with the purpose stated in S.",
+          "Not “QSTRP”: T's abolition of fines responds to the problem in R, which must come first.",
+          "Not “SQRTP”: S's 'The fines' needs the fines introduced in Q."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "QRSTP",
+          "is_correct": false,
+          "error": "R's 'Instead' contrasts with the purpose stated in S",
+          "label": "A"
+        },
+        {
+          "text": "QSRTP",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "QSTRP",
+          "is_correct": false,
+          "error": "T's abolition of fines responds to the problem in R, which must come first",
+          "label": "C"
+        },
+        {
+          "text": "SQRTP",
+          "is_correct": false,
+          "error": "S's 'The fines' needs the fines introduced in Q",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-030",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. With repetition, the situation alone begins to trigger it.\nQ. The same process can work in our favour if we repeat good actions deliberately.\nR. Habits form when an action is repeated in the same situation.\nS. This is why a person may reach for a light switch in a room where it has been moved.\nT. At first, the action needs conscious effort.",
+      "explanation": {
+        "steps": [
+          "Claim (R) → At first (T) → With repetition (P) → example (S) → application (Q).",
+          "Not “TRPSQ”: T's 'the action' needs the action introduced in R.",
+          "Not “RPTSQ”: P's 'With repetition' describes a later stage than T's 'At first'.",
+          "Not “RTPQS”: S's 'This is why' explains the automatic trigger of P and must follow it directly."
+        ],
+        "formula_used": "General claim first, then the 'for example' / 'similarly' illustrations, then the conclusion",
+        "trap": "Placing an example before the claim it illustrates."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-example"
+      },
+      "options": [
+        {
+          "text": "RTPSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "RTPQS",
+          "is_correct": false,
+          "error": "S's 'This is why' explains the automatic trigger of P and must follow it directly",
+          "label": "B"
+        },
+        {
+          "text": "TRPSQ",
+          "is_correct": false,
+          "error": "T's 'the action' needs the action introduced in R",
+          "label": "C"
+        },
+        {
+          "text": "RPTSQ",
+          "is_correct": false,
+          "error": "P's 'With repetition' describes a later stage than T's 'At first'",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-031",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. She collects the plastic bottles and wrappers washed up by the tide.\nQ. Today more than two hundred volunteers turn up each week.\nR. Gradually, a few of them began to join her.\nS. Every Sunday, a retired teacher walks along the beach near her home with a sack.\nT. For months she worked alone, ignored or politely mocked by passers-by.",
+      "explanation": {
+        "steps": [
+          "S → P (She) → T (passers-by) → R (a few of them) → Q (today).",
+          "Not “PSTRQ”: P's 'She' needs the teacher of S.",
+          "Not “SPRTQ”: R's 'a few of them' refers to the passers-by in T.",
+          "Not “SPTQR”: Q's two hundred volunteers are the outcome of the gradual growth in R."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "SPTRQ",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "SPRTQ",
+          "is_correct": false,
+          "error": "R's 'a few of them' refers to the passers-by in T",
+          "label": "B"
+        },
+        {
+          "text": "PSTRQ",
+          "is_correct": false,
+          "error": "P's 'She' needs the teacher of S",
+          "label": "C"
+        },
+        {
+          "text": "SPTQR",
+          "is_correct": false,
+          "error": "Q's two hundred volunteers are the outcome of the gradual growth in R",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-032",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. The warmer nights force residents to run fans and coolers for longer.\nQ. As a result, a city centre can stay several degrees warmer than nearby fields.\nR. At night they release it slowly into the surrounding air.\nS. That extra demand for power, in turn, adds to the heat poured into the air.\nT. Concrete and asphalt absorb heat during the day.",
+      "explanation": {
+        "steps": [
+          "T → R → Q (As a result) → P (warmer nights) → S (that extra demand).",
+          "Not “RTQPS”: R's 'they' and 'it' need the materials and heat of T.",
+          "Not “TRPQS”: P's 'The warmer nights' presuppose the warmth established in Q.",
+          "Not “TRQSP”: S's 'That extra demand' refers to the fans and coolers of P."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 2,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "TRQPS",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "RTQPS",
+          "is_correct": false,
+          "error": "R's 'they' and 'it' need the materials and heat of T",
+          "label": "B"
+        },
+        {
+          "text": "TRPQS",
+          "is_correct": false,
+          "error": "P's 'The warmer nights' presuppose the warmth established in Q",
+          "label": "C"
+        },
+        {
+          "text": "TRQSP",
+          "is_correct": false,
+          "error": "S's 'That extra demand' refers to the fans and coolers of P",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-033",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Yet some memorisation is unavoidable: no one can reason about chemistry without knowing the elements.\nQ. Rote learning has a poor reputation among educators.\nR. Facts held in memory are the raw material of thought, not its substitute.\nS. It is accused of producing students who can recite but not understand.\nT. The real fault lies not in memorising but in stopping there.",
+      "explanation": {
+        "steps": [
+          "Q → S (It is accused) → P (Yet) → T (the real fault) → R (conclusion).",
+          "Not “SQPTR”: S's 'It' needs Q to name rote learning.",
+          "Not “QSTPR”: P's 'Yet' must answer the accusation in S; after T it contrasts with nothing.",
+          "Not “RQSPT”: R's conclusion that facts are 'raw material' presupposes the argument and cannot open."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "QSTPR",
+          "is_correct": false,
+          "error": "P's 'Yet' must answer the accusation in S; after T it contrasts with nothing",
+          "label": "A"
+        },
+        {
+          "text": "SQPTR",
+          "is_correct": false,
+          "error": "S's 'It' needs Q to name rote learning",
+          "label": "B"
+        },
+        {
+          "text": "QSPTR",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "RQSPT",
+          "is_correct": false,
+          "error": "R's conclusion that facts are 'raw material' presupposes the argument and cannot open",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-034",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. When they claim more certainty than they have, and are proved wrong, public trust suffers.\nQ. Such reliance is reasonable only if experts are honest about the limits of what they know.\nR. In a complex society, no one can check everything for themselves.\nS. Admitting uncertainty, paradoxically, may therefore be the surest way for experts to keep our confidence.\nT. We rely on doctors, engineers and scientists to know what we do not.",
+      "explanation": {
+        "steps": [
+          "R → T (we rely) → Q (such reliance) → P (they, trust suffers) → S (therefore).",
+          "Not “RQTPS”: Q's 'Such reliance' needs the reliance on experts described in T.",
+          "Not “RTQSP”: S's 'therefore' draws on the loss of trust described in P.",
+          "Not “PRTQS”: P's 'they' has no referent at the start."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "RQTPS",
+          "is_correct": false,
+          "error": "Q's 'Such reliance' needs the reliance on experts described in T",
+          "label": "A"
+        },
+        {
+          "text": "RTQSP",
+          "is_correct": false,
+          "error": "S's 'therefore' draws on the loss of trust described in P",
+          "label": "B"
+        },
+        {
+          "text": "RTQPS",
+          "is_correct": true,
+          "error": null,
+          "label": "C"
+        },
+        {
+          "text": "PRTQS",
+          "is_correct": false,
+          "error": "P's 'they' has no referent at the start",
+          "label": "D"
+        }
+      ],
+      "correct_label": "C"
+    },
+    {
+      "id": "ENRJMB-035",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Within a decade, boats were returning half empty from waters once thought inexhaustible.\nQ. Catches rose for a time, and the fleets expanded further.\nR. The very efficiency that had made fishing profitable had undermined its future.\nS. As fishing boats grew larger, they could stay at sea for weeks and sweep wide areas.\nT. But the fish were being taken faster than they could breed.",
+      "explanation": {
+        "steps": [
+          "S → Q (catches rose) → T (But) → P (decline) → R (verdict).",
+          "Not “SQPTR”: T's 'But' must contrast with the rising catches in Q, not follow the decline in P.",
+          "Not “SQTRP”: R's verdict on 'the very efficiency' must close, after the decline in P.",
+          "Not “RSQTP”: R's 'The very efficiency' looks back on the growth in S and Q and cannot open."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "SQTPR",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "SQTRP",
+          "is_correct": false,
+          "error": "R's verdict on 'the very efficiency' must close, after the decline in P",
+          "label": "B"
+        },
+        {
+          "text": "SQPTR",
+          "is_correct": false,
+          "error": "T's 'But' must contrast with the rising catches in Q, not follow the decline in P",
+          "label": "C"
+        },
+        {
+          "text": "RSQTP",
+          "is_correct": false,
+          "error": "R's 'The very efficiency' looks back on the growth in S and Q and cannot open",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-036",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. A nod of the head, for example, signals agreement in most of the world.\nQ. In a few countries, however, a similar movement means 'no'.\nR. Before visiting a new place, then, it is worth learning more than its words.\nS. Travellers unaware of this difference have found themselves in confusing situations.\nT. The meaning of a gesture can change completely from one culture to another.",
+      "explanation": {
+        "steps": [
+          "Claim (T) → example (P) → however (Q) → this difference (S) → lesson (R).",
+          "Not “PTQSR”: P's 'for example' needs the general claim in T.",
+          "Not “TQPSR”: Q's 'however' contrasts with the usual meaning given in P.",
+          "Not “TPQRS”: R's 'then' draws the lesson from the travellers' confusion in S."
+        ],
+        "formula_used": "General claim first, then the 'for example' / 'similarly' illustrations, then the conclusion",
+        "trap": "Placing an example before the claim it illustrates."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-example"
+      },
+      "options": [
+        {
+          "text": "PTQSR",
+          "is_correct": false,
+          "error": "P's 'for example' needs the general claim in T",
+          "label": "A"
+        },
+        {
+          "text": "TPQSR",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "TPQRS",
+          "is_correct": false,
+          "error": "R's 'then' draws the lesson from the travellers' confusion in S",
+          "label": "C"
+        },
+        {
+          "text": "TQPSR",
+          "is_correct": false,
+          "error": "Q's 'however' contrasts with the usual meaning given in P",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-037",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Her admission, colleagues later said, did more for her reputation than the theory ever had.\nQ. For years, the researcher defended a theory that had made her name.\nR. She checked the results herself, hoping to find an error, and found none.\nS. At a conference the following spring, she announced that she had been wrong.\nT. Then a student of hers produced data that the theory could not explain.",
+      "explanation": {
+        "steps": [
+          "Q → T (Then) → R (checked) → S (announced) → P (Her admission).",
+          "Not “TQRSP”: T's 'Then' and 'a student of hers' need the researcher of Q.",
+          "Not “QTSRP”: the public admission in S must follow her failure to find an error in R.",
+          "Not “QTRPS”: P's 'Her admission' refers to the announcement made in S."
+        ],
+        "formula_used": "A pronoun or 'the …' must come after the person or thing it refers to; chain each sentence to its referent",
+        "trap": "Putting 'he', 'she', 'it' or 'they' before the person or thing is named."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-pronoun"
+      },
+      "options": [
+        {
+          "text": "QTRSP",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "TQRSP",
+          "is_correct": false,
+          "error": "T's 'Then' and 'a student of hers' need the researcher of Q",
+          "label": "B"
+        },
+        {
+          "text": "QTRPS",
+          "is_correct": false,
+          "error": "P's 'Her admission' refers to the announcement made in S",
+          "label": "C"
+        },
+        {
+          "text": "QTSRP",
+          "is_correct": false,
+          "error": "the public admission in S must follow her failure to find an error in R",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-038",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. It set a target: every patient must be seen within four hours.\nQ. On closer inspection, however, some patients were being moved to corridors just before the deadline, so that the clock stopped.\nR. Waiting times reported to managers soon fell dramatically.\nS. A hospital wanted to reduce the time patients waited in its emergency ward.\nT. The target had improved the measure without improving the care.",
+      "explanation": {
+        "steps": [
+          "S → P (It set a target) → R (times fell) → Q (however) → T (verdict).",
+          "Not “PSRQT”: P's 'It' needs the hospital of S.",
+          "Not “SPQRT”: Q's 'however' qualifies the apparent improvement reported in R.",
+          "Not “SPRTQ”: T's verdict must come after the trick revealed in Q."
+        ],
+        "formula_used": "A connector (however, therefore, as a result, even so) must follow the statement it contrasts with or draws from",
+        "trap": "Opening with, or misplacing, a sentence that begins with a connector."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-connector"
+      },
+      "options": [
+        {
+          "text": "SPRQT",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "SPQRT",
+          "is_correct": false,
+          "error": "Q's 'however' qualifies the apparent improvement reported in R",
+          "label": "B"
+        },
+        {
+          "text": "SPRTQ",
+          "is_correct": false,
+          "error": "T's verdict must come after the trick revealed in Q",
+          "label": "C"
+        },
+        {
+          "text": "PSRQT",
+          "is_correct": false,
+          "error": "P's 'It' needs the hospital of S",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    },
+    {
+      "id": "ENRJMB-039",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. Boredom is usually treated as a problem to be solved, preferably with a screen.\nQ. If these findings hold, then reaching for a screen at every idle moment may cost us more than we think.\nR. Psychologists, however, have begun to suggest that it may serve a purpose.\nS. In one experiment, people who first copied numbers from a phone directory came up with more original ideas than those who did not.\nT. When the mind has nothing to hold its attention, they argue, it wanders, linking ideas in unexpected ways.",
+      "explanation": {
+        "steps": [
+          "P (common view) → R (however) → T (they argue) → S (experiment) → Q (these findings).",
+          "Not “RPTSQ”: R's 'however' and 'it' need the common view of boredom in P.",
+          "Not “PTRSQ”: T's 'they argue' refers to the psychologists introduced in R.",
+          "Not “PRTQS”: Q's 'these findings' refers to the experiment in S, which must come first."
+        ],
+        "formula_used": "Open with the sentence that introduces the topic without referring back; close with the one that sums up",
+        "trap": "Opening with a sentence that presupposes something not yet mentioned."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-intro"
+      },
+      "options": [
+        {
+          "text": "PRTQS",
+          "is_correct": false,
+          "error": "Q's 'these findings' refers to the experiment in S, which must come first",
+          "label": "A"
+        },
+        {
+          "text": "PRTSQ",
+          "is_correct": true,
+          "error": null,
+          "label": "B"
+        },
+        {
+          "text": "RPTSQ",
+          "is_correct": false,
+          "error": "R's 'however' and 'it' need the common view of boredom in P",
+          "label": "C"
+        },
+        {
+          "text": "PTRSQ",
+          "is_correct": false,
+          "error": "T's 'they argue' refers to the psychologists introduced in R",
+          "label": "D"
+        }
+      ],
+      "correct_label": "B"
+    },
+    {
+      "id": "ENRJMB-040",
+      "subject": "english-language",
+      "microtopic_slug": "eng-sentence-rearrangement-para-jumble-66cc898f",
+      "microtopic_name": "Sentence rearrangement (para jumble)",
+      "exams": [],
+      "rubric_level": "L3",
+      "difficulty": "hard",
+      "exam_tier": "officer",
+      "question_kind": "conceptual",
+      "stimulus_group": null,
+      "stem": "Rearrange the following sentences to form a coherent paragraph.\n\nP. A bank that had been sound was thus brought down by the fear of its failure.\nQ. Worried depositors rushed to withdraw their savings.\nR. A rumour spread that a small cooperative bank was in trouble.\nS. Unable to pay, the bank was forced to shut its doors for several days.\nT. Like every bank, however, it kept only a small part of its deposits as cash.",
+      "explanation": {
+        "steps": [
+          "Rumour (R) → rush (Q) → however, little cash (T) → unable to pay (S) → verdict (P).",
+          "Not “RQSTP”: S's 'Unable to pay' follows from the shortage of cash explained in T.",
+          "Not “RTQSP”: T's 'however' contrasts with the rush to withdraw in Q, which must come first.",
+          "Not “PRQTS”: P's 'thus' sums up the whole chain and cannot open."
+        ],
+        "formula_used": "Arrange causes before their effects; each sentence should follow from the one before it",
+        "trap": "Putting an effect before the cause that produces it."
+      },
+      "source_kind": "authored",
+      "provenance": "ai_drafted",
+      "review_status": "draft",
+      "verify_fact": false,
+      "source_refs": [
+        {
+          "type": "pattern_only",
+          "note": "EN-REF-1 authored item: topic mix, pattern and difficulty calibrated against coaching material; original sentences, passages and options — no text, passages, option sets or word lists reproduced."
+        }
+      ],
+      "metadata": {
+        "band": 3,
+        "stretch": true,
+        "variant_family": "JMB-jm-cause"
+      },
+      "options": [
+        {
+          "text": "RQTSP",
+          "is_correct": true,
+          "error": null,
+          "label": "A"
+        },
+        {
+          "text": "PRQTS",
+          "is_correct": false,
+          "error": "P's 'thus' sums up the whole chain and cannot open",
+          "label": "B"
+        },
+        {
+          "text": "RTQSP",
+          "is_correct": false,
+          "error": "T's 'however' contrasts with the rush to withdraw in Q, which must come first",
+          "label": "C"
+        },
+        {
+          "text": "RQSTP",
+          "is_correct": false,
+          "error": "S's 'Unable to pay' follows from the shortage of cash explained in T",
+          "label": "D"
+        }
+      ],
+      "correct_label": "A"
+    }
+  ]
+}
