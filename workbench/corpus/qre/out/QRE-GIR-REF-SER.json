@@ -9293,11 +9293,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nE22, G20, I18, K16, M14, ?",
+      "stem": "Which term comes next?\n\nK16, M14, O12, Q10, S8, ?",
       "explanation": {
         "steps": [
           "Letters move +2; each number is the letter's position counted from Z (27 − position).",
-          "Answer: O12."
+          "Answer: U6."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9318,25 +9318,25 @@
       },
       "options": [
         {
-          "text": "P12",
+          "text": "V6",
           "is_correct": false,
           "error": "letter one place off",
           "label": "A"
         },
         {
-          "text": "O12",
+          "text": "U6",
           "is_correct": true,
           "error": null,
           "label": "B"
         },
         {
-          "text": "O11",
+          "text": "U5",
           "is_correct": false,
           "error": "used 26 − position",
           "label": "C"
         },
         {
-          "text": "O15",
+          "text": "U21",
           "is_correct": false,
           "error": "used the forward position",
           "label": "D"
@@ -9355,11 +9355,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nFB12, HC24, JD40, LE60, NF84, ?",
+      "stem": "Which term comes next?\n\nDE20, EG35, FI54, GK77, HM104, ?",
       "explanation": {
         "steps": [
-          "First letter +2, second letter +1; the number is the product of the two letters' positions.",
-          "Answer: PG112."
+          "First letter +1, second letter +2; the number is the product of the two letters' positions.",
+          "Answer: IO135."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9381,25 +9381,25 @@
       },
       "options": [
         {
-          "text": "PG23",
+          "text": "IO24",
           "is_correct": false,
           "error": "added instead of multiplying",
           "label": "A"
         },
         {
-          "text": "GP112",
+          "text": "OI135",
           "is_correct": false,
           "error": "letters in the wrong order",
           "label": "B"
         },
         {
-          "text": "PG113",
+          "text": "IO136",
           "is_correct": false,
           "error": "one more than the product",
           "label": "C"
         },
         {
-          "text": "PG112",
+          "text": "IO135",
           "is_correct": true,
           "error": null,
           "label": "D"
@@ -9418,11 +9418,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nDE20, FG42, HI72, JK110, LM156, ?",
+      "stem": "Which term comes next?\n\nEC15, GE35, IG63, KI99, MK143, ?",
       "explanation": {
         "steps": [
           "First letter +2, second letter +2; the number is the product of the two letters' positions.",
-          "Answer: NO210."
+          "Answer: OM195."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9444,25 +9444,25 @@
       },
       "options": [
         {
-          "text": "NO29",
+          "text": "OM28",
           "is_correct": false,
           "error": "added instead of multiplying",
           "label": "A"
         },
         {
-          "text": "ON210",
+          "text": "MO195",
           "is_correct": false,
           "error": "letters in the wrong order",
           "label": "B"
         },
         {
-          "text": "NO211",
+          "text": "OM196",
           "is_correct": false,
           "error": "one more than the product",
           "label": "C"
         },
         {
-          "text": "NO210",
+          "text": "OM195",
           "is_correct": true,
           "error": null,
           "label": "D"
@@ -9481,11 +9481,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nDC12, FD24, HE40, JF60, LG84, ?",
+      "stem": "Which term comes next?\n\nCC9, DD16, EE25, FF36, GG49, ?",
       "explanation": {
         "steps": [
-          "First letter +2, second letter +1; the number is the product of the two letters' positions.",
-          "Answer: NH112."
+          "First letter +1, second letter +1; the number is the product of the two letters' positions.",
+          "Answer: HH64."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9507,25 +9507,25 @@
       },
       "options": [
         {
-          "text": "NH113",
+          "text": "HH65",
           "is_correct": false,
           "error": "one more than the product",
           "label": "A"
         },
         {
-          "text": "NH22",
+          "text": "HH16",
           "is_correct": false,
           "error": "added instead of multiplying",
           "label": "B"
         },
         {
-          "text": "HN112",
+          "text": "IH64",
           "is_correct": false,
-          "error": "letters in the wrong order",
+          "error": "first letter one place off",
           "label": "C"
         },
         {
-          "text": "NH112",
+          "text": "HH64",
           "is_correct": true,
           "error": null,
           "label": "D"
@@ -9544,11 +9544,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nFF36, GG49, HH64, II81, JJ100, ?",
+      "stem": "Which term comes next?\n\nFA6, HC24, JE50, LG84, NI126, ?",
       "explanation": {
         "steps": [
-          "First letter +1, second letter +1; the number is the product of the two letters' positions.",
-          "Answer: KK121."
+          "First letter +2, second letter +2; the number is the product of the two letters' positions.",
+          "Answer: PK176."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9570,27 +9570,27 @@
       },
       "options": [
         {
-          "text": "KK121",
+          "text": "PK176",
           "is_correct": true,
           "error": null,
           "label": "A"
         },
         {
-          "text": "KK122",
+          "text": "PK177",
           "is_correct": false,
           "error": "one more than the product",
           "label": "B"
         },
         {
-          "text": "KK22",
+          "text": "PK27",
           "is_correct": false,
           "error": "added instead of multiplying",
           "label": "C"
         },
         {
-          "text": "LK121",
+          "text": "KP176",
           "is_correct": false,
-          "error": "first letter one place off",
+          "error": "letters in the wrong order",
           "label": "D"
         }
       ],
@@ -9607,11 +9607,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nE3, G4, K7, Q12, Y19, ?",
+      "stem": "Which term comes next?\n\nE1, F5, H12, K22, O35, ?",
       "explanation": {
         "steps": [
-          "Letter steps grow by 2 (start 2); number differences grow by 2 (start 1).",
-          "Answer: I28."
+          "Letter steps grow by 1 (start 1); number differences grow by 3 (start 4).",
+          "Answer: T51."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9633,25 +9633,25 @@
       },
       "options": [
         {
-          "text": "I26",
+          "text": "T48",
           "is_correct": false,
           "error": "kept the last number difference",
           "label": "A"
         },
         {
-          "text": "I28",
+          "text": "T51",
           "is_correct": true,
           "error": null,
           "label": "B"
         },
         {
-          "text": "I29",
+          "text": "T52",
           "is_correct": false,
           "error": "number one off",
           "label": "C"
         },
         {
-          "text": "G28",
+          "text": "S51",
           "is_correct": false,
           "error": "kept the last letter step",
           "label": "D"
@@ -9670,11 +9670,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nH7, J10, M16, Q25, V37, ?",
+      "stem": "Which term comes next?\n\nD5, F8, J14, P23, X35, ?",
       "explanation": {
         "steps": [
-          "Letter steps grow by 1 (start 2); number differences grow by 3 (start 3).",
-          "Answer: B52."
+          "Letter steps grow by 2 (start 2); number differences grow by 3 (start 3).",
+          "Answer: H50."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9696,25 +9696,25 @@
       },
       "options": [
         {
-          "text": "B49",
+          "text": "H47",
           "is_correct": false,
           "error": "kept the last number difference",
           "label": "A"
         },
         {
-          "text": "A52",
+          "text": "F50",
           "is_correct": false,
           "error": "kept the last letter step",
           "label": "B"
         },
         {
-          "text": "B53",
+          "text": "H51",
           "is_correct": false,
           "error": "number one off",
           "label": "C"
         },
         {
-          "text": "B52",
+          "text": "H50",
           "is_correct": true,
           "error": null,
           "label": "D"
@@ -9733,11 +9733,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nF2, H6, K13, O23, T36, ?",
+      "stem": "Which term comes next?\n\nB5, C8, F13, K20, R29, ?",
       "explanation": {
         "steps": [
-          "Letter steps grow by 1 (start 2); number differences grow by 3 (start 4).",
-          "Answer: Z52."
+          "Letter steps grow by 2 (start 1); number differences grow by 2 (start 3).",
+          "Answer: A40."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9759,25 +9759,25 @@
       },
       "options": [
         {
-          "text": "Y52",
+          "text": "Y40",
           "is_correct": false,
           "error": "kept the last letter step",
           "label": "A"
         },
         {
-          "text": "Z53",
+          "text": "A41",
           "is_correct": false,
           "error": "number one off",
           "label": "B"
         },
         {
-          "text": "Z52",
+          "text": "A40",
           "is_correct": true,
           "error": null,
           "label": "C"
         },
         {
-          "text": "Z49",
+          "text": "A38",
           "is_correct": false,
           "error": "kept the last number difference",
           "label": "D"
@@ -9796,11 +9796,11 @@
       "exam_tier": "officer",
       "question_kind": "conceptual",
       "stimulus_group": null,
-      "stem": "Which term comes next?\n\nF10, G13, J18, O25, V34, ?",
+      "stem": "Which term comes next?\n\nE2, G3, J6, N11, S18, ?",
       "explanation": {
         "steps": [
-          "Letter steps grow by 2 (start 1); number differences grow by 2 (start 3).",
-          "Answer: E45."
+          "Letter steps grow by 1 (start 2); number differences grow by 2 (start 1).",
+          "Answer: Y27."
         ],
         "formula_used": "Split every term into its letter part and number part; find each rule separately",
         "trap": "The letter and the number often follow different rules."
@@ -9822,25 +9822,25 @@
       },
       "options": [
         {
-          "text": "E45",
+          "text": "Y27",
           "is_correct": true,
           "error": null,
           "label": "A"
         },
         {
-          "text": "E43",
+          "text": "Y25",
           "is_correct": false,
           "error": "kept the last number difference",
           "label": "B"
         },
         {
-          "text": "C45",
+          "text": "X27",
           "is_correct": false,
           "error": "kept the last letter step",
           "label": "C"
         },
         {
-          "text": "E46",
+          "text": "Y28",
           "is_correct": false,
           "error": "number one off",
           "label": "D"

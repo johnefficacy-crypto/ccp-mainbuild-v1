@@ -3682,17 +3682,17 @@ E22, H19, K16, N13, Q10, ?
 
 Which term comes next?
 
-E22, G20, I18, K16, M14, ?
+K16, M14, O12, Q10, S8, ?
 
-- **A.** P12  _(error: letter one place off)_
-- **B.** O12 ✅
-- **C.** O11  _(error: used 26 − position)_
-- **D.** O15  _(error: used the forward position)_
+- **A.** V6  _(error: letter one place off)_
+- **B.** U6 ✅
+- **C.** U5  _(error: used 26 − position)_
+- **D.** U21  _(error: used the forward position)_
 
 **Working**
 
 1. Letters move +2; each number is the letter's position counted from Z (27 − position).
-2. Answer: O12.
+2. Answer: U6.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3706,17 +3706,17 @@ E22, G20, I18, K16, M14, ?
 
 Which term comes next?
 
-FB12, HC24, JD40, LE60, NF84, ?
+DE20, EG35, FI54, GK77, HM104, ?
 
-- **A.** PG23  _(error: added instead of multiplying)_
-- **B.** GP112  _(error: letters in the wrong order)_
-- **C.** PG113  _(error: one more than the product)_
-- **D.** PG112 ✅
+- **A.** IO24  _(error: added instead of multiplying)_
+- **B.** OI135  _(error: letters in the wrong order)_
+- **C.** IO136  _(error: one more than the product)_
+- **D.** IO135 ✅
 
 **Working**
 
-1. First letter +2, second letter +1; the number is the product of the two letters' positions.
-2. Answer: PG112.
+1. First letter +1, second letter +2; the number is the product of the two letters' positions.
+2. Answer: IO135.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3730,17 +3730,17 @@ FB12, HC24, JD40, LE60, NF84, ?
 
 Which term comes next?
 
-DE20, FG42, HI72, JK110, LM156, ?
+EC15, GE35, IG63, KI99, MK143, ?
 
-- **A.** NO29  _(error: added instead of multiplying)_
-- **B.** ON210  _(error: letters in the wrong order)_
-- **C.** NO211  _(error: one more than the product)_
-- **D.** NO210 ✅
+- **A.** OM28  _(error: added instead of multiplying)_
+- **B.** MO195  _(error: letters in the wrong order)_
+- **C.** OM196  _(error: one more than the product)_
+- **D.** OM195 ✅
 
 **Working**
 
 1. First letter +2, second letter +2; the number is the product of the two letters' positions.
-2. Answer: NO210.
+2. Answer: OM195.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3754,17 +3754,17 @@ DE20, FG42, HI72, JK110, LM156, ?
 
 Which term comes next?
 
-DC12, FD24, HE40, JF60, LG84, ?
+CC9, DD16, EE25, FF36, GG49, ?
 
-- **A.** NH113  _(error: one more than the product)_
-- **B.** NH22  _(error: added instead of multiplying)_
-- **C.** HN112  _(error: letters in the wrong order)_
-- **D.** NH112 ✅
+- **A.** HH65  _(error: one more than the product)_
+- **B.** HH16  _(error: added instead of multiplying)_
+- **C.** IH64  _(error: first letter one place off)_
+- **D.** HH64 ✅
 
 **Working**
 
-1. First letter +2, second letter +1; the number is the product of the two letters' positions.
-2. Answer: NH112.
+1. First letter +1, second letter +1; the number is the product of the two letters' positions.
+2. Answer: HH64.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3778,17 +3778,17 @@ DC12, FD24, HE40, JF60, LG84, ?
 
 Which term comes next?
 
-FF36, GG49, HH64, II81, JJ100, ?
+FA6, HC24, JE50, LG84, NI126, ?
 
-- **A.** KK121 ✅
-- **B.** KK122  _(error: one more than the product)_
-- **C.** KK22  _(error: added instead of multiplying)_
-- **D.** LK121  _(error: first letter one place off)_
+- **A.** PK176 ✅
+- **B.** PK177  _(error: one more than the product)_
+- **C.** PK27  _(error: added instead of multiplying)_
+- **D.** KP176  _(error: letters in the wrong order)_
 
 **Working**
 
-1. First letter +1, second letter +1; the number is the product of the two letters' positions.
-2. Answer: KK121.
+1. First letter +2, second letter +2; the number is the product of the two letters' positions.
+2. Answer: PK176.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3802,17 +3802,17 @@ FF36, GG49, HH64, II81, JJ100, ?
 
 Which term comes next?
 
-E3, G4, K7, Q12, Y19, ?
+E1, F5, H12, K22, O35, ?
 
-- **A.** I26  _(error: kept the last number difference)_
-- **B.** I28 ✅
-- **C.** I29  _(error: number one off)_
-- **D.** G28  _(error: kept the last letter step)_
+- **A.** T48  _(error: kept the last number difference)_
+- **B.** T51 ✅
+- **C.** T52  _(error: number one off)_
+- **D.** S51  _(error: kept the last letter step)_
 
 **Working**
 
-1. Letter steps grow by 2 (start 2); number differences grow by 2 (start 1).
-2. Answer: I28.
+1. Letter steps grow by 1 (start 1); number differences grow by 3 (start 4).
+2. Answer: T51.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3826,17 +3826,17 @@ E3, G4, K7, Q12, Y19, ?
 
 Which term comes next?
 
-H7, J10, M16, Q25, V37, ?
+D5, F8, J14, P23, X35, ?
 
-- **A.** B49  _(error: kept the last number difference)_
-- **B.** A52  _(error: kept the last letter step)_
-- **C.** B53  _(error: number one off)_
-- **D.** B52 ✅
+- **A.** H47  _(error: kept the last number difference)_
+- **B.** F50  _(error: kept the last letter step)_
+- **C.** H51  _(error: number one off)_
+- **D.** H50 ✅
 
 **Working**
 
-1. Letter steps grow by 1 (start 2); number differences grow by 3 (start 3).
-2. Answer: B52.
+1. Letter steps grow by 2 (start 2); number differences grow by 3 (start 3).
+2. Answer: H50.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3850,17 +3850,17 @@ H7, J10, M16, Q25, V37, ?
 
 Which term comes next?
 
-F2, H6, K13, O23, T36, ?
+B5, C8, F13, K20, R29, ?
 
-- **A.** Y52  _(error: kept the last letter step)_
-- **B.** Z53  _(error: number one off)_
-- **C.** Z52 ✅
-- **D.** Z49  _(error: kept the last number difference)_
+- **A.** Y40  _(error: kept the last letter step)_
+- **B.** A41  _(error: number one off)_
+- **C.** A40 ✅
+- **D.** A38  _(error: kept the last number difference)_
 
 **Working**
 
-1. Letter steps grow by 1 (start 2); number differences grow by 3 (start 4).
-2. Answer: Z52.
+1. Letter steps grow by 2 (start 1); number differences grow by 2 (start 3).
+2. Answer: A40.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.
@@ -3874,17 +3874,17 @@ F2, H6, K13, O23, T36, ?
 
 Which term comes next?
 
-F10, G13, J18, O25, V34, ?
+E2, G3, J6, N11, S18, ?
 
-- **A.** E45 ✅
-- **B.** E43  _(error: kept the last number difference)_
-- **C.** C45  _(error: kept the last letter step)_
-- **D.** E46  _(error: number one off)_
+- **A.** Y27 ✅
+- **B.** Y25  _(error: kept the last number difference)_
+- **C.** X27  _(error: kept the last letter step)_
+- **D.** Y28  _(error: number one off)_
 
 **Working**
 
-1. Letter steps grow by 2 (start 1); number differences grow by 2 (start 3).
-2. Answer: E45.
+1. Letter steps grow by 1 (start 2); number differences grow by 2 (start 1).
+2. Answer: Y27.
 
 **Formula:** Split every term into its letter part and number part; find each rule separately  
 **Trap:** The letter and the number often follow different rules.

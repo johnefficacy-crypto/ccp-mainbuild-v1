@@ -317,6 +317,9 @@ def generic_alts(t):
     return out
 
 
+ALN_SEEN = set()
+
+
 def aln_items():
     rng = random.Random("QRG-SER-ALN")
 
@@ -325,8 +328,9 @@ def aln_items():
             stem = "Which term replaces the question mark?\n\n" + ", ".join(t if i != key_i else "?" for i, t in enumerate(terms))
         else:
             stem = f"Which term comes next?\n\n{', '.join(terms[:key_i])}, ?"
-        if X.echo(ALN, stem):
-            return False
+        if stem in ALN_SEEN or X.echo(ALN, stem):
+            return False  # a repeated stem in this microtopic, or a reference echo: generate again
+        ALN_SEEN.add(stem)
         X.mcq(ALN, band, level, stem, terms[key_i], alts, why + [f"Answer: {terms[key_i]}."],
               "Split every term into its letter part and number part; find each rule separately",
               "The letter and the number often follow different rules.", rule=rule)
