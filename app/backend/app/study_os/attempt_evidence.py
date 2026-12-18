@@ -31,6 +31,7 @@ from app.study_os.mastery_engine.schemas import (
     AttemptTopicAnalytics,
     DerivedAttemptAnalytics,
 )
+from app.study_os.response_shape import response_answered
 
 # ── attempt sources ──────────────────────────────────────────────────────────
 SOURCE_MOCK = "mock"
@@ -163,8 +164,8 @@ def load_mock_attempt_evidence(sb: Any, attempt_id: str) -> DerivedAttemptAnalyt
                 topic_id=topic_id,
                 microtopic_id=q.get("microtopic_id"),
                 is_correct=bool(r.get("is_correct")),
-                # answered iff selected_option_id is not null.
-                attempted=r.get("selected_option_id") is not None,
+                # ANS-SHAPE-1: answered iff the row carries any answer shape.
+                attempted=response_answered(r),
                 difficulty=q.get("difficulty") or "medium",
                 source_type=q.get("source_type") or "authored",
                 pyq_year=q.get("pyq_year"),

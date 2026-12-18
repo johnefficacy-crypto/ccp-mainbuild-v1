@@ -109,6 +109,10 @@ def derive_attempt_analytics(attempt: dict, responses: list[dict], events: list[
         row = {
             "is_correct": r.get("is_correct"),
             "selected_option_id": r.get("selected_option_id"),
+            # ANS-SHAPE-1: the other answer shapes, for ``response_answered``.
+            "numeric_answer": r.get("numeric_answer"),
+            "text_answer": r.get("text_answer"),
+            "autosave_snapshot": r.get("autosave_snapshot"),
             "time_spent_sec": dwell_by_q.get(r["question_id"], 0),
             "expected_time_sec": q.get("expected_time_sec") or 60,
             "is_marked_for_review": r.get("is_marked_for_review"),

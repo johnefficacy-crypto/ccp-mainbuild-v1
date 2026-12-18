@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from datetime import datetime
 
+from app.study_os.response_shape import response_answered
+
 
 def _parse(ts: str) -> datetime:
     return datetime.fromisoformat(ts.replace("Z", "+00:00"))
@@ -12,13 +14,13 @@ def _engaged_qids(responses: list[dict]) -> set[str]:
     review. These are observable from the response row and must carry a
     `question.visited` anchor; a fallback among them is a real telemetry gap.
     (`is_visited` is excluded: it is set by answer-save, so it is redundant with
-    `selected_option_id` and cannot evidence a visit on its own.)
+    an answer (ANS-SHAPE-1: any shape, ``response_answered``) and cannot evidence a visit on its own.)
     """
     return {
         r["question_id"]
         for r in responses
         if r.get("question_id")
-        and (r.get("selected_option_id") is not None or r.get("is_marked_for_review"))
+        and (response_answered(r) or r.get("is_marked_for_review"))
     }
 
 

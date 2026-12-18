@@ -28,6 +28,8 @@ from __future__ import annotations
 import logging
 from dataclasses import dataclass, field
 
+from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
+
 logger = logging.getLogger("career_copilot.study_os.adaptive_signals")
 
 # ── constants (ADAPT-1 S3/S4/S5) ────────────────────────────────────────────
@@ -38,6 +40,13 @@ ADAPT_MAX_PER_TOPIC = 3
 ADAPT_WEAK_ACCURACY = 0.50
 ADAPT_WEAK_MIN_ANSWERED = 3
 ADAPT_COLD_START_MIN_ANSWERED = 30
+
+# ANS-SHAPE-1 (AS-b): DB prefilter on any answer column; the Python
+# ``response_answered`` check below is authoritative (blank text, empty list).
+_ANSWERED_OR = (
+    "selected_option_id.not.is.null,numeric_answer.not.is.null,"
+    "text_answer.not.is.null,autosave_snapshot->response_meta->arrangement.not.is.null"
+)
 
 # Reason codes recorded per topic in ``adaptive_plan`` (A6 chips:
 # "weak", "due for revision", "not yet tested", "new").
@@ -197,17 +206,17 @@ def load_signals(sb, user_id: str, exam_id: str, *, with_roadmap: bool = True) -
             _paged(
                 lambda c=chunk: sb.table("mock_attempt_responses")
                 .select(
-                    "attempt_id, is_correct, selected_option_id, "
+                    f"attempt_id, is_correct, {ANSWER_COLUMNS}, "
                     "topic_id:question_snapshot->>topic_id, "
                     "microtopic_id:question_snapshot->>microtopic_id"
                 )
                 .in_("attempt_id", c)
-                .not_.is_("selected_option_id", "null")
+                .or_(_ANSWERED_OR)
             )
         )
 
     for r in responses:
-        if r.get("selected_option_id") is None or r.get("attempt_id") not in exam_of:
+        if not response_answered(r) or r.get("attempt_id") not in exam_of:
             continue
         if exam_of[r["attempt_id"]] == str(exam_id):
             sig.total_answered_on_exam += 1
