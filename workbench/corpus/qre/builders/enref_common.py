@@ -117,10 +117,17 @@ def item_key(q):
 # ---------------- families ----------------
 def assign_families(Q, group):
     tk_seen = {}
+    sg_micros = {}
+    for q in Q:
+        if q.get("stimulus_group"):
+            sg_micros.setdefault(q["stimulus_group"], set()).add(q["microtopic_slug"])
     for q in Q:
         slug, ms = q["microtopic_slug"], micro_short(q["microtopic_slug"])
         if q.get("stimulus_group"):
-            fam = q["stimulus_group"]
+            # a single-microtopic set (passage cloze) is one family; a set whose questions are tagged to
+            # different microtopics (RC) gets one family per microtopic, so no family spans two.
+            sg = q["stimulus_group"]
+            fam = sg if len(sg_micros[sg]) == 1 else f"{sg}-{ms}"
         elif q.get("_target"):
             fam = f"{group}-{ms}-{slugify(q['_target'])}"
         elif q.get("_rule"):
