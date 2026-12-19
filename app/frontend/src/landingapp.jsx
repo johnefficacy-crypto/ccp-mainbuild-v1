@@ -3,7 +3,9 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "./lib/authContext";
-import { PAYMENTS_ENABLED } from "./shared/config/env";
+import { SUBSCRIPTIONS_ENABLED } from "./shared/config/env";
+import { FREE_FEATURES, PRO_FEATURES } from "./shared/billing/planCatalog";
+import useProPlans from "./shared/billing/useProPlans";
 import {
   LogoMark,
   FloatCalendar, FloatBook, FloatClock,
@@ -142,7 +144,7 @@ function Nav() {
         <div className="nav-links">
           <a href="#how">How it helps</a>
           <a href="#exams">Exams</a>
-          {PAYMENTS_ENABLED && <a href="#pricing">Pricing</a>}
+          {SUBSCRIPTIONS_ENABLED && <a href="#pricing">Pricing</a>}
           <a href="#faq">FAQ</a>
         </div>
         <div className="nav-spacer" />
@@ -483,38 +485,36 @@ function Exams() {
 }
 
 // ---- Pricing ----
+// PLAN-GATE-1: Free and Pro, from the same lists as the in-app Pricing page;
+// prices come from GET /api/plans.
 function Pricing() {
   const [ref, seen] = useReveal();
   const auth = useAuth();
   const navigate = useNavigate();
-  const plans = [
-    { tier: "Starter", name: "Free", price: "₹0", per: "forever",
-      bullets: ["Eligibility check", "Deadline tracker", "Community access", "Free resources library"],
+  const { plans: proPlans } = useProPlans();
+  const cards = [
+    { name: "Free", prices: [{ amt: "₹0", per: "" }], bullets: FREE_FEATURES,
       cta: "Start free", to: auth.isAuthed ? "/app" : "/signup" },
-    { tier: "Most chosen", name: "Study Plan", price: "₹299", per: "per month",
-      bullets: ["Everything in Free", "Daily study plan", "Revision schedule", "Mock test review", "Weekly report card"],
-      cta: "Start 7-day trial", featured: true, to: guestSafe("/app/study/plan", auth.isAuthed) },
-    { tier: "Premium", name: "Mentor", price: "₹999", per: "per month",
-      bullets: ["Everything in Study Plan", "Plan review by a mentor", "1:1 mentor sessions", "Personal feedback"],
-      cta: "Talk to us", to: guestSafe("/app/mentors", auth.isAuthed) },
+    { name: "Pro", prices: proPlans.map((p) => ({ amt: p.price, per: "for " + p.term })), bullets: PRO_FEATURES,
+      cta: "See Pro", featured: true, to: guestSafe("/app/pricing", auth.isAuthed) },
   ];
   return (
     <section className="section" id="pricing" ref={ref}>
       <div className="container">
         <div className={"reveal " + (seen ? "in" : "")}>
           <span className="kicker">Pricing</span>
-          <h2 className="h">Start free. Upgrade only when you need more.</h2>
-          <p className="h-sub">Daily planning, mock correction, or mentor support — only when you actually need them.</p>
+          <h2 className="h">Start free. Go Pro when you want no limits.</h2>
+          <p className="h-sub">Finding your exams and starting to prepare is free. Pro removes the daily and monthly limits. One-time payment, no auto-renewal.</p>
         </div>
-        <div className="price-grid">
-          {plans.map((p, i) => (
-            <div key={i} className={"pcard " + (p.featured ? "featured " : "") + "reveal " + (seen ? "in" : "")}
-                 style={{ transitionDelay: (i * 100 + 100) + "ms" }}>
-              {p.featured && <div className="ribbon">Most chosen</div>}
-              <div className="ptier">{p.tier}</div>
+        <div className="price-grid price-grid-two">
+          {cards.map((p, i) => (
+            <div key={p.name} className={"pcard " + (p.featured ? "featured " : "") + "reveal " + (seen ? "in" : "")}
+                 style={{ transitionDelay: (i * 100 + 100) + "ms" }} data-testid={"landing-plan-" + p.name.toLowerCase()}>
               <div className="pname">{p.name}</div>
-              <div className="ppr"><span className="amt">{p.price}</span><span className="per">{p.per}</span></div>
-              <ul>{p.bullets.map((b, k) => <li key={k}>{b}</li>)}</ul>
+              {p.prices.map((pr) => (
+                <div className="ppr" key={pr.amt + pr.per}><span className="amt">{pr.amt}</span><span className="per">{pr.per}</span></div>
+              ))}
+              <ul>{p.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               <div className="pcta">
                 <button className={"btn " + (p.featured ? "btn-primary" : "btn-secondary")} style={{ width: "100%" }}
                   onMouseDown={rippleHandler} onClick={() => navigate(p.to)}>{p.cta}</button>
@@ -540,9 +540,9 @@ function FAQ() {
     { q: "Can I use it for SSC, Banking, UPSC, or State PSC?",
       a: "Yes for SSC, Banking, UPSC, Railways, and Defence — fully supported. State PSC has limited support today and is expanding." },
     { q: "Is it free?",
-      // MONEY-1: while payments are off, nothing on the app can be bought.
-      a: PAYMENTS_ENABLED
-        ? "Eligibility checks, deadline tracking, community, and free resources are free forever. Daily study plans and mentor support are paid."
+      // PLAN-GATE-1: with subscriptions off, nothing on the app can be bought.
+      a: SUBSCRIPTIONS_ENABLED
+        ? "Yes, the Free plan stays free: eligibility checks, deadline tracking, a study plan for one exam, notes, revision and community, plus 20 practice questions a day and 2 full mocks a month. Pro removes those limits and adds the adaptive mock. It is a one-time payment and does not renew by itself."
         : "Yes. Eligibility checks, deadline tracking, daily study plans, community, and free resources are all free to use." },
     { q: "Do I need a mentor?",
       a: "No. Most aspirants do well with the daily plan and community. A mentor helps if you are stuck, switching exams, or in your final 60 days." },
@@ -603,7 +603,7 @@ export default function Landing() {
       <Support />
       <Trust />
       <Exams />
-      {PAYMENTS_ENABLED && <Pricing />}
+      {SUBSCRIPTIONS_ENABLED && <Pricing />}
       <FAQ />
       <Footer />
     </div>

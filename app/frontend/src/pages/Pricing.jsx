@@ -1,7 +1,12 @@
-import React, { useEffect, useState } from "react";
-import { CheckCircle2, Loader2, ShieldCheck, Sparkles } from "lucide-react";
+import React, { useCallback, useEffect, useState } from "react";
+import PropTypes from "prop-types";
+import { CheckCircle2, Loader2, ShieldCheck } from "lucide-react";
 import { api } from "../lib/api";
 import { useAuth } from "../lib/authContext";
+import useApiAction from "../lib/hooks/useApiAction";
+import { LEGAL_NAME } from "../shared/config/env";
+import { FREE_FEATURES, PRO_FEATURES, rupees } from "../shared/billing/planCatalog";
+import useProPlans from "../shared/billing/useProPlans";
 
 const RZP_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 
@@ -19,101 +24,154 @@ function loadRazorpay() {
 
 function paymentMessageFromError(err, fallback) {
   const detail = String(err?.message || err?.detail || "").toLowerCase();
-  if (err?.status === 503 && detail.includes("not configured")) return "Payments are not configured in this environment.";
-  if (detail.includes("sdk not installed")) return "Payments are temporarily unavailable right now.";
-  if (detail.includes("credentials")) return "Payments are temporarily unavailable right now.";
+  if (err?.status === 503) return "Payments are not available right now.";
   if (detail.includes("network") || detail.includes("failed to fetch")) return "We couldn't reach payments right now. Please try again.";
-  if (detail.includes("signature")) return "Payment confirmation failed. If money was debited, support will help.";
-  if (detail.includes("order")) return "Could not start payment. Please try again.";
+  if (detail.includes("signature")) return "We couldn't confirm the payment. If money was debited, write to us and we will sort it out.";
   return fallback || "Something went wrong with payment. Please try again.";
 }
 
-function rupees(p) {
-  return ((p || 0) / 100).toLocaleString("en-IN");
+export function formatDate(value) {
+  if (!value) return "";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
 }
 
-function featureList(plan) {
-  const f = plan.features;
-  if (!f) return [];
-  if (Array.isArray(f)) return f;
-  // Translate the legacy object shape (`{eligibility_check: true}`) into chips.
-  const labels = {
-    eligibility_check: "Eligibility verdicts",
-    ai_career_chat: "AI Coach",
-    download_pdf_plan: "Downloadable study plan",
-    marketplace_access: "Marketplace access",
-    priority_support: "Priority support",
-  };
-  const out = [];
-  for (const [k, v] of Object.entries(f)) {
-    if (v === false || v === null || v === 0) continue;
-    if (k in labels) {
-      out.push(labels[k]);
-    } else if (typeof v === "number") {
-      out.push(`${k.replace(/_/g, " ")}: ${v}`);
-    } else if (v === true) {
-      out.push(k.replace(/_/g, " "));
-    }
-  }
-  return out;
+function FeatureList({ items }) {
+  return (
+    <ul className="space-y-2 text-sm">
+      {items.map((f) => (
+        <li key={f} className="flex items-start gap-2">
+          <CheckCircle2 className="h-4 w-4 mt-0.5 text-sage-600 shrink-0" aria-hidden="true" />
+          <span>{f}</span>
+        </li>
+      ))}
+    </ul>
+  );
 }
+FeatureList.propTypes = { items: PropTypes.arrayOf(PropTypes.string).isRequired };
+
+const PAID_STATUSES = new Set(["captured", "refunded"]);
+
+// Opens the printable receipt. The endpoint needs the bearer token, so the
+// page is fetched through the api client and shown from a blob.
+async function openReceipt(paymentId) {
+  const html = await api.get(`/api/payments/${paymentId}/receipt`);
+  const url = URL.createObjectURL(new Blob([html], { type: "text/html" }));
+  const opened = window.open(url, "_blank", "noopener");
+  if (!opened) window.location.assign(url);
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+function MyPlan({ subscription, payments, onRenew }) {
+  const { run, busy } = useApiAction();
+  const isPro = subscription?.tier === "pro";
+  const receipts = (payments || []).filter((p) => PAID_STATUSES.has(p.status) && p.receipt_no);
+  return (
+    <section className="rounded-2xl border border-clay-200 bg-white p-6 space-y-4" data-testid="my-plan" aria-labelledby="my-plan-heading">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h2 id="my-plan-heading" className="font-heading text-xl font-semibold">My plan</h2>
+          <p className="mt-1 text-sm flex items-center gap-2" data-testid="my-plan-tier">
+            {isPro ? <ShieldCheck className="h-4 w-4 text-sage-700" aria-hidden="true" /> : null}
+            {isPro ? (
+              <span>
+                <span className="font-semibold">Pro</span> until{" "}
+                <span data-testid="my-plan-expiry">{formatDate(subscription.period_end)}</span>
+              </span>
+            ) : (
+              <span><span className="font-semibold">Free</span></span>
+            )}
+          </p>
+          {isPro ? (
+            <p className="text-xs text-muted-foreground mt-1">
+              Pro does not renew by itself. Renewing early adds to the days you have left.
+            </p>
+          ) : null}
+        </div>
+        {isPro ? (
+          <button type="button" className="btn btn-secondary" onClick={onRenew} data-testid="my-plan-renew">
+            Renew
+          </button>
+        ) : null}
+      </div>
+
+      {receipts.length > 0 ? (
+        <div>
+          <h3 className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">Payments</h3>
+          <ul className="mt-2 divide-y divide-clay-100" data-testid="my-plan-payments">
+            {receipts.map((p) => (
+              <li key={p.id} className="py-2 flex flex-wrap items-center justify-between gap-2 text-sm">
+                <span>
+                  {formatDate(p.created_at)} · {rupees(p.amount_inr)}
+                  {p.status === "refunded" ? " · refunded" : ""}
+                  <span className="text-muted-foreground"> · {p.receipt_no}</span>
+                </span>
+                <button
+                  type="button"
+                  className="link-under text-sm"
+                  disabled={busy}
+                  data-testid={`receipt-${p.id}`}
+                  onClick={() =>
+                    run({ action: () => openReceipt(p.id), errorMessage: "Could not open the receipt." })
+                  }
+                >
+                  Download receipt
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </section>
+  );
+}
+MyPlan.propTypes = {
+  subscription: PropTypes.shape({ tier: PropTypes.string, period_end: PropTypes.string }),
+  payments: PropTypes.arrayOf(PropTypes.object),
+  onRenew: PropTypes.func.isRequired,
+};
 
 export default function Pricing() {
   const { user } = useAuth();
-  const [plans, setPlans] = useState([]);
-  const [active, setActive] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const { plans, status: plansStatus } = useProPlans();
+  const [subscription, setSubscription] = useState(null);
+  const [payments, setPayments] = useState([]);
   const [busyId, setBusyId] = useState(null);
   const [msg, setMsg] = useState(null);
 
-  async function load() {
-    setLoading(true);
-    try {
-      const [p, s] = await Promise.all([
-        api.get("/api/plans"),
-        user ? api.get("/api/subscriptions/me").catch(() => null) : Promise.resolve(null),
-      ]);
-      setPlans(p.plans || []);
-      setActive(s?.active || null);
-    } finally {
-      setLoading(false);
-    }
-  }
-  useEffect(() => {
-    load();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [user?.id]);
+  const loadAccount = useCallback(async () => {
+    if (!user) return;
+    // Background reads: the plan cards work without them.
+    const [s, p] = await Promise.all([
+      api.get("/api/subscriptions/me").catch(() => null),
+      api.get("/api/payments/me").catch(() => null),
+    ]);
+    setSubscription(s);
+    setPayments(p?.payments || []);
+  }, [user]);
 
-  async function subscribe(plan) {
-    if (plan.price_inr === 0) {
-      setMsg("Free plan — nothing to charge.");
-      return;
-    }
-    if (!user) {
-      window.location.href = "/login?next=/app/pricing";
-      return;
-    }
+  useEffect(() => {
+    loadAccount();
+  }, [loadAccount]);
+
+  const isPro = subscription?.tier === "pro";
+
+  async function buy(plan) {
     setBusyId(plan.id);
     setMsg(null);
     try {
       const ok = await loadRazorpay();
-      if (!ok) throw new Error("Razorpay SDK missing");
-
-      const { order, key_id } = await api.post("/api/payments/order", {
-        plan_id: plan.id,
-      });
-
-      const options = {
+      if (!ok) throw new Error("network");
+      const { order, key_id } = await api.post("/api/payments/order", { plan_id: plan.id });
+      const rzp = new window.Razorpay({
         key: key_id,
         amount: order.amount,
         currency: order.currency,
         order_id: order.id,
         name: "Career Copilot",
-        description: `${plan.name} subscription`,
-        prefill: {
-          name: user.name || "",
-          email: user.email || "",
-        },
+        description: `Pro · ${plan.term}`,
+        prefill: { name: user?.name || "", email: user?.email || "" },
         theme: { color: "#2C2A4A" },
         handler: async (resp) => {
           try {
@@ -122,163 +180,109 @@ export default function Pricing() {
               razorpay_payment_id: resp.razorpay_payment_id,
               razorpay_signature: resp.razorpay_signature,
             });
-            setMsg(`Subscription active · ${v.plan_id}`);
-            await load();
+            setMsg(`Payment received. Pro is active until ${formatDate(v.period_end)}.`);
+            await loadAccount();
           } catch (e) {
-            setMsg(paymentMessageFromError(e, "Payment confirmation failed."));
+            setMsg(paymentMessageFromError(e, "We couldn't confirm the payment."));
+          } finally {
+            setBusyId(null);
           }
         },
-        modal: {
-          ondismiss: () => setBusyId(null),
-        },
-      };
-      const rzp = new window.Razorpay(options);
-      rzp.on("payment.failed", (resp) => {
-        setMsg(
-          "Payment was not completed. Please try again."
-        );
+        modal: { ondismiss: () => setBusyId(null) },
+      });
+      rzp.on("payment.failed", () => {
+        setMsg("The payment did not go through. Nothing was charged; please try again.");
         setBusyId(null);
       });
       rzp.open();
     } catch (e) {
-      setMsg(paymentMessageFromError(e, "Could not start checkout."));
+      setMsg(paymentMessageFromError(e, "Could not start checkout. Please try again."));
       setBusyId(null);
     }
+  }
+
+  function scrollToPlans() {
+    document.getElementById("pro-plans")?.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
   return (
     <div className="space-y-8" data-testid="pricing-page">
       <header>
-        <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
-          Pricing · Career Copilot
-        </div>
-        <h1 className="mt-1 font-heading text-4xl font-semibold tracking-tight">
-          Pick a plan that matches the season.
-        </h1>
+        <h1 className="font-heading text-4xl font-semibold tracking-tight">Free and Pro</h1>
         <p className="text-muted-foreground mt-2 max-w-2xl">
-          Upgrade unlocks the full study OS — adaptive plans, unlimited mocks,
-          AI guidance, and prioritised deadline alerts. Cancel anytime.
+          Everything you need to find your exams and start preparing is free. Pro removes the daily and
+          monthly limits.
         </p>
       </header>
 
-      {active && (
-        <div className="rounded-xl border border-sage-200 bg-sage-50 px-4 py-3 text-sm flex items-center gap-3">
-          <ShieldCheck className="h-4 w-4 text-sage-700" />
-          <span>
-            You're on{" "}
-            <span className="font-semibold">
-              {active.plan?.name || active.plan_id}
-            </span>{" "}
-            · current period ends{" "}
-            <span className="font-mono text-xs">
-              {active.current_period_end
-                ? new Date(active.current_period_end).toLocaleDateString()
-                : "—"}
-            </span>
-          </span>
-        </div>
-      )}
+      {user ? <MyPlan subscription={subscription} payments={payments} onRenew={scrollToPlans} /> : null}
 
-      {msg && (
-        <div className="rounded-xl border border-clay-200 bg-[#F5EDE0] px-4 py-3 text-sm">
+      {msg ? (
+        <div className="rounded-xl border border-clay-200 bg-[#F5EDE0] px-4 py-3 text-sm" role="status" data-testid="pricing-message">
           {msg}
         </div>
-      )}
+      ) : null}
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-        {loading && (
-          <div className="text-muted-foreground" data-testid="pricing-loading">
-            Loading plans…
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article className="rounded-2xl border border-clay-200 bg-white p-6 flex flex-col gap-4" data-testid="pricing-card-free">
+          <div>
+            <h2 className="font-heading text-2xl font-semibold">Free</h2>
+            <div className="mt-2 font-heading text-4xl font-semibold">₹0</div>
           </div>
-        )}
-        {!loading &&
-          plans.map((plan) => {
-            const isActive = active?.plan_id === plan.id;
-            const features = featureList(plan);
-            const isFree = plan.price_inr === 0;
-            return (
-              <article
-                key={plan.id}
-                data-testid={`pricing-card-${plan.id}`}
-                className={`rounded-2xl border p-6 flex flex-col gap-4 transition ${
-                  isActive
-                    ? "border-dusk-700 bg-white shadow-md"
-                    : "border-clay-200 bg-white hover:shadow-sm"
-                }`}
-              >
-                <div>
-                  <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold flex items-center gap-2">
-                    {plan.interval}
-                    {isActive && (
-                      <span className="pill pill-dusk text-[10px]">current</span>
-                    )}
+          <FeatureList items={FREE_FEATURES} />
+        </article>
+
+        <article className="rounded-2xl border border-dusk-700 bg-white p-6 flex flex-col gap-4 shadow-md" data-testid="pricing-card-pro" id="pro-plans">
+          <div>
+            <h2 className="font-heading text-2xl font-semibold">Pro</h2>
+            {plansStatus === "loading" ? (
+              <div className="mt-2 text-muted-foreground text-sm" data-testid="pricing-loading">Loading prices…</div>
+            ) : null}
+            {plansStatus === "error" ? (
+              <div className="mt-2 text-sm" role="alert" data-testid="pricing-error">
+                Prices could not be loaded. Please refresh the page.
+              </div>
+            ) : null}
+            {plansStatus === "live" && plans.length === 0 ? (
+              <div className="mt-2 text-sm text-muted-foreground" data-testid="pricing-empty">
+                Pro is not on sale yet.
+              </div>
+            ) : null}
+          </div>
+          <FeatureList items={PRO_FEATURES} />
+          {plans.length > 0 ? (
+            <div className="mt-auto grid gap-3 sm:grid-cols-2">
+              {plans.map((plan) => (
+                <div key={plan.code} className="rounded-xl border border-clay-200 p-4 flex flex-col gap-2" data-testid={`pricing-plan-${plan.code}`}>
+                  <div className="flex items-baseline gap-1.5">
+                    <span className="font-heading text-3xl font-semibold">{plan.price}</span>
+                    <span className="text-sm text-muted-foreground">for {plan.term}</span>
                   </div>
-                  <h2 className="font-heading text-2xl font-semibold mt-1">
-                    {plan.name}
-                  </h2>
-                  {plan.description && (
-                    <p className="text-sm text-muted-foreground mt-1">
-                      {plan.description}
-                    </p>
-                  )}
+                  <button
+                    type="button"
+                    className="btn btn-primary"
+                    disabled={busyId !== null}
+                    onClick={() => (user ? buy(plan) : window.location.assign("/login?next=/app/pricing"))}
+                    data-testid={`pricing-buy-${plan.code}`}
+                  >
+                    {busyId === plan.id ? (
+                      <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Opening…</>
+                    ) : isPro ? (
+                      `Add ${plan.term}`
+                    ) : (
+                      `Get Pro for ${plan.term}`
+                    )}
+                  </button>
                 </div>
-
-                <div className="flex items-baseline gap-1">
-                  <span className="font-heading text-4xl font-semibold">
-                    {isFree ? "Free" : `₹${rupees(plan.price_inr)}`}
-                  </span>
-                  {!isFree && (
-                    <span className="text-sm text-muted-foreground">
-                      / {plan.interval === "annual" ? "yr" : "mo"}
-                    </span>
-                  )}
-                </div>
-
-                <ul className="space-y-2 text-sm">
-                  {features.length === 0 && (
-                    <li className="text-muted-foreground italic">
-                      No features listed.
-                    </li>
-                  )}
-                  {features.map((f, i) => (
-                    <li key={i} className="flex items-start gap-2">
-                      <CheckCircle2 className="h-4 w-4 mt-0.5 text-sage-600 shrink-0" />
-                      <span>{f}</span>
-                    </li>
-                  ))}
-                </ul>
-
-                <button
-                  onClick={() => subscribe(plan)}
-                  disabled={busyId === plan.id || isActive || isFree}
-                  className={`mt-auto btn ${
-                    isActive ? "btn-ghost" : "btn-primary"
-                  }`}
-                  data-testid={`pricing-subscribe-${plan.id}`}
-                >
-                  {busyId === plan.id ? (
-                    <>
-                      <Loader2 className="h-4 w-4 animate-spin" /> Opening…
-                    </>
-                  ) : isActive ? (
-                    "Active"
-                  ) : isFree ? (
-                    "Included"
-                  ) : (
-                    <>
-                      <Sparkles className="h-4 w-4" /> Subscribe
-                    </>
-                  )}
-                </button>
-              </article>
-            );
-          })}
+              ))}
+            </div>
+          ) : null}
+        </article>
       </div>
 
-      <p className="text-xs text-muted-foreground">
-        Payments are processed by Razorpay. Card / UPI / netbanking accepted in
-        INR. Receipts are saved to your account history. AI never decides
-        billing — every charge is signature-verified deterministically.
+      <p className="text-xs text-muted-foreground max-w-2xl">
+        One-time payment through Razorpay (UPI, cards, netbanking). Pro does not renew by itself.
+        {LEGAL_NAME ? ` Sold by ${LEGAL_NAME}.` : ""} No GST is charged: the seller is not registered under GST.
       </p>
     </div>
   );

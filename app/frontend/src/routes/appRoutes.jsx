@@ -2,7 +2,7 @@ import React, {lazy } from "react";
 import { Navigate, Route } from "react-router-dom";
 import RouteErrorBoundary from "../components/RouteErrorBoundary";
 import { ProtectedRoute } from "../lib/ProtectedRoute";
-import { PAYMENTS_ENABLED } from "../shared/config/env";
+import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
 
 const CommunityScreen = lazy(() => import("../features/community/CommunityScreen"));
 const StudyGroupsScreen = lazy(() => import("../features/community/StudyGroupsScreen"));
@@ -185,8 +185,8 @@ export const appRouteElements = (
       <Route path="/app/ai" element={<AIChat />} />
       <Route path="/app/notifications" element={<Notifications />} />
       <Route path="/app/notifications/preferences" element={<NotificationPreferences />} />
-      {/* MONEY-1: no plan can be bought while payments are off. */}
-      <Route path="/app/pricing" element={PAYMENTS_ENABLED ? <Pricing /> : <Navigate to="/app/today" replace />} />
+      {/* PLAN-GATE-1: Pricing exists only while the Pro subscription is on. */}
+      <Route path="/app/pricing" element={SUBSCRIPTIONS_ENABLED ? <Pricing /> : <Navigate to="/app/today" replace />} />
     </Route>
     </Route>
   </>

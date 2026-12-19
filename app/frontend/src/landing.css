@@ -432,6 +432,7 @@
 /* ---------- Pricing ---------- */
 .cc-landing .price-grid { display: grid; gap: 18px; grid-template-columns: 1fr; align-items: stretch; }
 @media (min-width: 820px) { .cc-landing .price-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 820px) { .cc-landing .price-grid.price-grid-two { grid-template-columns: repeat(2, 1fr); max-width: 860px; margin-inline: auto; } }
 .cc-landing .pcard {
   background: var(--paper); border-radius: var(--radius-lg); padding: 26px 22px;
   border: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px;

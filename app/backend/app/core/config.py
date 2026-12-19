@@ -26,6 +26,18 @@ class Settings:
     # The Razorpay webhook, refund requests and admin plan routes ignore it.
     PAYMENTS_ENABLED: bool = os.getenv("PAYMENTS_ENABLED", "").lower() == "true"
 
+    # PLAN-GATE-1: the Pro subscription (order, verify) and every free-tier
+    # limit are on only when this is exactly "true" (case-insensitive). Unset =
+    # off: no limit is enforced and the app behaves as it did before the gate.
+    # Marketplace and mentor payments stay on PAYMENTS_ENABLED.
+    SUBSCRIPTIONS_ENABLED: bool = os.getenv("SUBSCRIPTIONS_ENABLED", "").lower() == "true"
+
+    # Seller identity printed on payment receipts (an unregistered individual;
+    # no GST is charged or shown).
+    LEGAL_NAME: str = os.getenv("LEGAL_NAME", "")
+    LEGAL_EMAIL: str = os.getenv("LEGAL_EMAIL", "")
+    LEGAL_CITY: str = os.getenv("LEGAL_CITY", "")
+
     # Admin Study OS operations layer is off by default. When enabled,
     # /api/admin/study-os/* routes serve and the AdminShell nav exposes
     # the Study OS section. See docs/engineering/admin-study-os-operations.md.

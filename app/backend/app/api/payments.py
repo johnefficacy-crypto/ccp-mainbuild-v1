@@ -9,6 +9,7 @@ Public / user:
     POST /api/payments/order          — create Razorpay order for a plan
     POST /api/payments/verify         — verify checkout signature, activate sub
     POST /api/payments/webhook        — Razorpay webhook (signed, no auth)
+    GET  /api/payments/{id}/receipt   — printable payment receipt (owner only)
 
 Admin:
     GET    /api/admin/plans           — list every plan
@@ -25,15 +26,24 @@ Notes
   for checkout and `RAZORPAY_WEBHOOK_SECRET` for webhooks.
 * AI is never involved in pricing or activation — it's a deterministic
   signature check + DB write.
+* PLAN-GATE-1: order and verify are behind ``SUBSCRIPTIONS_ENABLED``. Plans
+  are one-time payments with no auto-renewal. Entitlement is read from
+  ``user_subscriptions`` only (``app.payments.entitlement``) and is never
+  written to auth metadata.
+* Renewal keeps one active row per user: the paid order's row becomes the
+  active one, starting at ``max(now, end of the row it replaces)``, and the
+  replaced row is marked ``expired``. A refund undoes exactly that.
 """
 from __future__ import annotations
 
+import html
 import logging
 import re
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
 from app.core.auth import (
@@ -45,7 +55,8 @@ from app.core.auth import (
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
-from app.payments.gate import require_payments_enabled
+from app.payments import entitlement, plan_limits
+from app.payments.gate import require_subscriptions_enabled, subscriptions_enabled
 
 logger = logging.getLogger("career_copilot.api.payments")
 router = APIRouter()
@@ -79,32 +90,156 @@ def _ensure_profile(user: dict) -> None:
     ).execute()
 
 
-def _deactivate_other_active(user_id: str, except_id: str | None = None) -> None:
-    """Mark any other active subscription for this user as 'cancelled'.
+def _period_for(plan: dict[str, Any] | None) -> timedelta:
+    return timedelta(days=365) if (plan or {}).get("interval") == "annual" else timedelta(days=30)
 
-    A partial unique index `user_subscriptions_user_active_idx` prevents two
-    rows with status IN ('active','past_due') for the same user, so before we
-    flip a fresh sub to 'active' we must retire the previous one. Safe to
-    call even if no active row exists.
+
+# A subscription row may be activated only from these states. Anything else
+# (active, expired, refunded, cancelled) has already been settled, which is
+# what makes a repeated verify or webhook for the same payment a no-op.
+_ACTIVATABLE = ("created", "failed")
+
+
+def _activate_subscription(sb, sub: dict[str, Any], plan: dict[str, Any] | None, payment_id: str | None) -> bool:
+    """Make the paid order's row the user's one active subscription.
+
+    The new period starts at ``max(now, current_period_end of the active row
+    it replaces)``, so paying early never loses days; the replaced row is
+    marked ``expired`` (the partial unique index allows one active row per
+    user). Returns False, changing nothing, when the row was already settled.
     """
-    sb = get_supabase_admin()
-    q = (
+    if sub.get("status") not in _ACTIVATABLE:
+        return False
+    now = datetime.now(timezone.utc)
+    user_id = sub["user_id"]
+    previous = (
+        sb.table("user_subscriptions")
+        .select("id,current_period_end")
+        .eq("user_id", user_id)
+        .in_("status", ["active", "past_due"])
+        .neq("id", sub["id"])
+        .execute()
+        .data
+        or []
+    )
+    start = now
+    for row in previous:
+        end = entitlement.parse_ts(row.get("current_period_end"))
+        if end and end > start:
+            start = end
+    if previous:
+        sb.table("user_subscriptions").update({"status": "expired"}).eq("user_id", user_id).in_(
+            "status", ["active", "past_due"]
+        ).neq("id", sub["id"]).execute()
+    updated = (
         sb.table("user_subscriptions")
         .update(
             {
-                "status": "cancelled",
-                "cancelled_at": datetime.now(timezone.utc).isoformat(),
+                "status": "active",
+                "razorpay_payment_id": payment_id,
+                "current_period_start": start.isoformat(),
+                "current_period_end": (start + _period_for(plan)).isoformat(),
             }
         )
-        .eq("user_id", user_id)
-        .in_("status", ["active", "past_due"])
+        .eq("id", sub["id"])
+        .in_("status", list(_ACTIVATABLE))
+        .execute()
+        .data
+        or []
     )
-    if except_id:
-        q = q.neq("id", except_id)
+    entitlement.invalidate(user_id)
+    return bool(updated)
+
+
+def _refund_subscription(sb, sub: dict[str, Any]) -> bool:
+    """End what a refunded payment bought. Idempotent.
+
+    The row becomes ``refunded`` with ``current_period_end = now``, so Pro
+    ends at once. Only the days this payment added are removed:
+
+    * it is the active row and it replaced an earlier row whose own period is
+      still running → that earlier row is active again until its own end;
+    * it was itself replaced by a later payment → the later row moves back by
+      this row's length.
+    """
+    if sub.get("status") == "refunded":
+        return False
+    now = datetime.now(timezone.utc)
+    user_id = sub["user_id"]
+    start = entitlement.parse_ts(sub.get("current_period_start"))
+    end = entitlement.parse_ts(sub.get("current_period_end"))
+    was = sub.get("status")
+
+    sb.table("user_subscriptions").update(
+        {"status": "refunded", "current_period_end": now.isoformat(), "cancelled_at": now.isoformat()}
+    ).eq("id", sub["id"]).execute()
+
+    if was == "active" and start:
+        for row in (
+            sb.table("user_subscriptions").select("id,current_period_end")
+            .eq("user_id", user_id).eq("status", "expired").execute().data or []
+        ):
+            prev_end = entitlement.parse_ts(row.get("current_period_end"))
+            if prev_end and prev_end == start and prev_end > now:
+                sb.table("user_subscriptions").update({"status": "active"}).eq("id", row["id"]).execute()
+                break
+    elif was == "expired" and start and end and end > start:
+        added = end - start
+        for row in (
+            sb.table("user_subscriptions").select("id,current_period_start,current_period_end")
+            .eq("user_id", user_id).eq("status", "active").execute().data or []
+        ):
+            later_start = entitlement.parse_ts(row.get("current_period_start"))
+            later_end = entitlement.parse_ts(row.get("current_period_end"))
+            if not later_start or not later_end or later_start < end:
+                continue
+            sb.table("user_subscriptions").update(
+                {
+                    "current_period_start": (later_start - added).isoformat(),
+                    "current_period_end": max(now, later_end - added).isoformat(),
+                }
+            ).eq("id", row["id"]).execute()
+    entitlement.invalidate(user_id)
+    return True
+
+
+def _ensure_receipt(sb, payment_id: str | None) -> str | None:
+    """Give the captured payment its receipt number, once.
+
+    ``CCP-RCPT-<YYYY>-<6-digit sequence>`` from the database sequence. A
+    payment that already has a receipt keeps it; a unique index on
+    ``razorpay_payment_id`` (where ``receipt_no`` is set) backs that up.
+    """
+    if not payment_id:
+        return None
+    rows = (
+        sb.table("payment_history")
+        .select("id,receipt_no,created_at")
+        .eq("razorpay_payment_id", payment_id)
+        .eq("status", "captured")
+        .order("created_at")
+        .execute()
+        .data
+        or []
+    )
+    if not rows:
+        return None
+    existing = next((r["receipt_no"] for r in rows if r.get("receipt_no")), None)
+    if existing:
+        return existing
     try:
-        q.execute()
-    except Exception as exc:  # noqa: BLE001
-        logger.warning("deactivate_other_active failed for %s: %s", user_id, exc)
+        receipt_no = sb.rpc("next_receipt_no", {}).execute().data
+        if isinstance(receipt_no, list):
+            receipt_no = receipt_no[0] if receipt_no else None
+        if isinstance(receipt_no, dict):
+            receipt_no = receipt_no.get("next_receipt_no")
+        if not receipt_no:
+            return None
+        sb.table("payment_history").update({"receipt_no": receipt_no}).eq("id", rows[0]["id"]).execute()
+        return receipt_no
+    except Exception as exc:  # noqa: BLE001 — a receipt must not fail a captured payment
+        logger.error("receipt assignment failed for payment %s: %s", payment_id, exc)
+        return None
 
 
 # ─── Schemas ──────────────────────────────────────────────────────────────────
@@ -314,6 +449,7 @@ def admin_disable_plan(plan_id: str, _: dict = Depends(require_permission("payme
 
 @router.get("/subscriptions/me")
 def my_subscription(user: dict = Depends(get_current_user)):
+    """The caller's entitlement, plus quota usage while subscriptions are on."""
     sb = get_supabase_admin()
     rows = (
         sb.table("user_subscriptions")
@@ -326,8 +462,19 @@ def my_subscription(user: dict = Depends(get_current_user)):
         or []
     )
     rows = [_normalise_subscription_row(r) for r in rows]
-    active = next((r for r in rows if r.get("status") == "active"), None)
-    return {"active": active, "history": rows}
+    ent = entitlement.get_entitlement(user["id"])
+    active = next((r for r in rows if r.get("status") == "active"), None) if ent["tier"] == "pro" else None
+    enabled = subscriptions_enabled()
+    return {
+        "tier": ent["tier"],
+        "plan_code": ent["plan_code"],
+        "period_end": ent["period_end"],
+        "enabled": enabled,
+        "usage": plan_limits.usage_summary(user) if enabled else None,
+        "tracked_exams_limit": plan_limits.TRACKED_EXAMS_CAP[ent["tier"]] if enabled else None,
+        "active": active,
+        "history": rows,
+    }
 
 
 @router.get("/payments/me")
@@ -349,7 +496,7 @@ def my_payments(user: dict = Depends(get_current_user)):
 # ─── User — order + verify ────────────────────────────────────────────────────
 
 
-@router.post("/payments/order", dependencies=[Depends(require_payments_enabled)])
+@router.post("/payments/order", dependencies=[Depends(require_subscriptions_enabled)])
 def create_order(body: OrderIn, user: dict = Depends(get_current_user_required_permanent)):
     _ensure_profile(user)
     sb = get_supabase_admin()
@@ -418,7 +565,7 @@ def create_order(body: OrderIn, user: dict = Depends(get_current_user_required_p
     }
 
 
-@router.post("/payments/verify", dependencies=[Depends(require_payments_enabled)])
+@router.post("/payments/verify", dependencies=[Depends(require_subscriptions_enabled)])
 def verify_payment(body: VerifyIn, user: dict = Depends(get_current_user_required_permanent)):
     if not _verify_checkout_signature(
         body.razorpay_order_id, body.razorpay_payment_id, body.razorpay_signature
@@ -442,48 +589,35 @@ def verify_payment(body: VerifyIn, user: dict = Depends(get_current_user_require
 
     plan = _find_plan(sb, sub["plan_id"]) or {}
     external_plan_id = _external_plan_id(plan) or sub["plan_id"]
-    interval = plan.get("interval") or "monthly"
-    now = datetime.now(timezone.utc)
-    period = (
-        timedelta(days=30) if interval == "monthly"
-        else timedelta(days=365) if interval == "annual"
-        else timedelta(days=30)
-    )
 
-    _deactivate_other_active(user["id"], except_id=sub["id"])
-    sb.table("user_subscriptions").update(
-        {
-            "status": "active",
-            "razorpay_payment_id": body.razorpay_payment_id,
-            "current_period_start": now.isoformat(),
-            "current_period_end": (now + period).isoformat(),
-        }
-    ).eq("id", sub["id"]).execute()
+    # Idempotent: a row the webhook (or an earlier verify) already settled is
+    # left alone, so the same payment never buys a second period.
+    if _activate_subscription(sb, sub, plan, body.razorpay_payment_id):
+        sb.table("payment_history").insert(
+            {
+                "user_id": user["id"],
+                "subscription_id": sub["id"],
+                "plan_id": external_plan_id,
+                "razorpay_order_id": body.razorpay_order_id,
+                "razorpay_payment_id": body.razorpay_payment_id,
+                "amount_inr": sub.get("amount_paid_inr") or 0,
+                "currency": sub.get("currency") or "INR",
+                "status": "captured",
+                "source": "checkout",
+                "event": "checkout.captured",
+            }
+        ).execute()
+    receipt_no = _ensure_receipt(sb, body.razorpay_payment_id)
+    entitlement.invalidate(user["id"])
+    ent = entitlement.get_entitlement(user["id"])
 
-    sb.table("payment_history").insert(
-        {
-            "user_id": user["id"],
-            "subscription_id": sub["id"],
-            "plan_id": external_plan_id,
-            "razorpay_order_id": body.razorpay_order_id,
-            "razorpay_payment_id": body.razorpay_payment_id,
-            "amount_inr": sub.get("amount_paid_inr") or 0,
-            "currency": sub.get("currency") or "INR",
-            "status": "captured",
-            "source": "checkout",
-            "event": "checkout.captured",
-        }
-    ).execute()
-
-    # Mirror plan onto the user's auth metadata so the frontend shell sees it.
-    try:
-        get_supabase_admin().auth.admin.update_user_by_id(
-            user["id"], {"user_metadata": {**(user.get("claims", {}).get("user_metadata") or {}), "plan": external_plan_id}}
-        )
-    except Exception as exc:  # noqa: BLE001
-        logger.warning("auth.admin.update_user_by_id failed: %s", exc)
-
-    return {"status": "active", "plan_id": external_plan_id, "subscription_id": sub["id"]}
+    return {
+        "status": "active" if ent["tier"] == "pro" else sub.get("status"),
+        "plan_id": external_plan_id,
+        "subscription_id": sub["id"],
+        "period_end": ent["period_end"],
+        "receipt_no": receipt_no,
+    }
 
 
 # ─── Webhook ──────────────────────────────────────────────────────────────────
@@ -551,27 +685,130 @@ async def razorpay_webhook(request: Request):
     if not sub:
         logger.warning("Webhook %s referenced unknown order_id=%s — skipping insert", event, order_id)
 
-    if sub and event == "payment.captured" and sub.get("status") != "active":
-        interval = (plan or {}).get("interval") or "monthly"
-        now = datetime.now(timezone.utc)
-        period = timedelta(days=365) if interval == "annual" else timedelta(days=30)
-        _deactivate_other_active(sub["user_id"], except_id=sub["id"])
-        sb.table("user_subscriptions").update(
-            {
-                "status": "active",
-                "razorpay_payment_id": payment_id,
-                "current_period_start": now.isoformat(),
-                "current_period_end": (now + period).isoformat(),
-            }
-        ).eq("id", sub["id"]).execute()
+    if sub and event == "payment.captured":
+        _activate_subscription(sb, sub, plan, payment_id)
+        _ensure_receipt(sb, payment_id)
     elif sub and event == "payment.failed":
-        sb.table("user_subscriptions").update({"status": "failed"}).eq("id", sub["id"]).execute()
-    elif sub and event in ("refund.created", "refund.processed"):
-        sb.table("user_subscriptions").update(
-            {"status": "cancelled", "cancelled_at": datetime.now(timezone.utc).isoformat()}
-        ).eq("id", sub["id"]).execute()
+        if sub.get("status") in _ACTIVATABLE:
+            sb.table("user_subscriptions").update({"status": "failed"}).eq("id", sub["id"]).execute()
+    elif sub and event == "refund.processed":
+        # Refunds are issued by hand from the Razorpay dashboard; the webhook
+        # is what ends Pro. ``refund.created`` is recorded above but changes
+        # nothing until the refund is processed.
+        _refund_subscription(sb, sub)
+    if sub:
+        entitlement.invalidate(sub["user_id"])
 
     return {"ok": True, "event": event}
+
+
+# ─── Receipt ──────────────────────────────────────────────────────────────────
+
+_IST = plan_limits.IST
+
+
+def _ist_date(value: Any) -> str:
+    dt = entitlement.parse_ts(value)
+    return dt.astimezone(_IST).strftime("%d %b %Y") if dt else "—"
+
+
+def _rupees(paise: Any) -> str:
+    amount = int(paise or 0)
+    whole, frac = divmod(amount, 100)
+    return f"₹{whole:,}" + (f".{frac:02d}" if frac else "")
+
+
+def render_receipt_html(*, payment: dict, sub: dict | None, plan: dict | None, buyer: dict, seller: dict) -> str:
+    """A printable receipt. The seller is not registered under GST, so this is
+    a payment receipt: it carries no tax line and is not called an invoice."""
+    e = html.escape
+    period = "—"
+    if sub and sub.get("current_period_start") and sub.get("current_period_end"):
+        period = f"{_ist_date(sub['current_period_start'])} to {_ist_date(sub['current_period_end'])}"
+    plan_name = (plan or {}).get("name") or payment.get("plan_id") or "Pro"
+    rows = [
+        ("Receipt no.", payment.get("receipt_no") or "—"),
+        ("Date (IST)", _ist_date(payment.get("created_at"))),
+        ("Plan", plan_name),
+        ("Period", period),
+        ("Amount paid", _rupees(payment.get("amount_inr"))),
+        ("Razorpay payment id", payment.get("razorpay_payment_id") or "—"),
+    ]
+    body_rows = "".join(f"<tr><th>{e(str(k))}</th><td>{e(str(v))}</td></tr>" for k, v in rows)
+    buyer_contact = buyer.get("phone") or buyer.get("email") or ""
+    seller_lines = "<br>".join(e(str(v)) for v in (seller.get("name"), seller.get("email"), seller.get("city")) if v)
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment Receipt {e(str(payment.get("receipt_no") or ""))}</title>
+<style>
+body{{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b1b1b;max-width:640px;margin:32px auto;padding:0 20px;line-height:1.5}}
+h1{{font-size:22px;margin:0 0 20px}}
+.parties{{display:flex;gap:32px;flex-wrap:wrap;margin-bottom:20px}}
+.parties div{{flex:1;min-width:200px}}
+.label{{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#666}}
+table{{width:100%;border-collapse:collapse;margin:8px 0 20px}}
+th,td{{text-align:left;padding:9px 0;border-bottom:1px solid #ddd;font-size:15px}}
+th{{font-weight:500;color:#555;width:45%}}
+.note{{font-size:13px;color:#555}}
+button{{font:inherit;padding:8px 16px;border:1px solid #888;border-radius:6px;background:#fff;cursor:pointer}}
+@media print{{button{{display:none}}body{{margin:0}}}}
+</style></head><body>
+<h1>Payment Receipt</h1>
+<div class="parties">
+<div><div class="label">Received by</div>{seller_lines}</div>
+<div><div class="label">Received from</div>{e(str(buyer.get("name") or "Learner"))}<br>{e(str(buyer_contact))}</div>
+</div>
+<table>{body_rows}</table>
+<p class="note">Supplier not registered under GST; no GST charged.</p>
+<p><button type="button" onclick="window.print()">Print</button></p>
+</body></html>"""
+
+
+@router.get("/payments/{payment_id}/receipt", response_class=HTMLResponse)
+def payment_receipt(payment_id: str, user: dict = Depends(get_current_user)):
+    """Printable receipt for one of the caller's own captured payments.
+    Anything else — another user's payment, an unknown id, a payment with no
+    receipt — is a 404."""
+    if not _is_uuid_like(payment_id):
+        raise HTTPException(status_code=404, detail="Receipt not found")
+    sb = get_supabase_admin()
+    rows = (
+        sb.table("payment_history")
+        .select("*")
+        .eq("id", payment_id)
+        .eq("user_id", user["id"])
+        .limit(1)
+        .execute()
+        .data
+        or []
+    )
+    payment = rows[0] if rows else None
+    if not payment or not payment.get("receipt_no"):
+        raise HTTPException(status_code=404, detail="Receipt not found")
+    sub = None
+    if payment.get("subscription_id"):
+        sub_rows = (
+            sb.table("user_subscriptions").select("*")
+            .eq("id", payment["subscription_id"]).eq("user_id", user["id"]).limit(1).execute().data
+            or []
+        )
+        sub = sub_rows[0] if sub_rows else None
+    plan = _find_plan(sb, payment.get("plan_id")) if payment.get("plan_id") else None
+    name = user.get("name")
+    if not name:
+        prof = sb.table("profiles").select("full_name").eq("id", user["id"]).limit(1).execute().data or []
+        name = (prof[0].get("full_name") if prof else None)
+    settings = get_settings()
+    return HTMLResponse(
+        render_receipt_html(
+            payment=payment,
+            sub=sub,
+            plan=plan,
+            buyer={"name": name, "phone": user.get("phone"), "email": user.get("email")},
+            seller={"name": settings.LEGAL_NAME, "email": settings.LEGAL_EMAIL, "city": settings.LEGAL_CITY},
+        )
+    )
 
 
 # ─── Admin — read-only views ──────────────────────────────────────────────────

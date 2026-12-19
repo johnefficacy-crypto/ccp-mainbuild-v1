@@ -1,9 +1,9 @@
 """Personal Notes API.
 
-User-owned notes attached to exam/subject/topic metadata. Free tier capped
-at NOTES_FREE_LIMIT in application logic (RLS already enforces ownership).
-MONEY-1: the cap is enforced only while payments are on — with no plan to
-buy, a cap that says "Upgrade to Pro" is a dead end.
+User-owned notes attached to exam/subject/topic metadata (RLS enforces
+ownership). PLAN-GATE-1: notes are free and unlimited on every plan. The list
+response keeps ``free_limit`` and ``cap_enforced: false`` so older clients
+still parse it; ``plan`` / ``is_pro`` come from the trusted entitlement.
 """
 from __future__ import annotations
 
@@ -15,22 +15,12 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
-from app.payments.gate import payments_enabled
+from app.payments.entitlement import get_entitlement
 
 
 router = APIRouter(prefix="/notes", tags=["notes"])
 
 NOTES_FREE_LIMIT = 25
-
-
-def _is_pro(user: dict) -> bool:
-    plan = (user.get("plan") or "free").lower()
-    return plan in {"pro", "elite", "premium"}
-
-
-def _cap_enforced(user: dict) -> bool:
-    """True when NOTES_FREE_LIMIT applies to this user."""
-    return payments_enabled() and not _is_pro(user)
 
 
 def _is_uuid(v: Any) -> bool:
@@ -109,13 +99,14 @@ def list_notes(
         .data
         or []
     )
+    tier = get_entitlement(user["id"])["tier"]
     return {
         "notes": [_shape(r) for r in rows],
         "count": len(rows),
-        "plan": user.get("plan") or "free",
+        "plan": tier,
         "free_limit": NOTES_FREE_LIMIT,
-        "is_pro": _is_pro(user),
-        "cap_enforced": _cap_enforced(user),
+        "is_pro": tier == "pro",
+        "cap_enforced": False,
     }
 
 
@@ -141,24 +132,6 @@ def get_note(note_id: str, user: dict = Depends(get_current_user)) -> dict:
 @router.post("")
 def create_note(body: NoteUpsert, user: dict = Depends(get_current_user)) -> dict:
     sb = get_supabase_admin()
-    if _cap_enforced(user):
-        existing = (
-            sb.table("personal_notes")
-            .select("id", count="exact")
-            .eq("user_id", user["id"])
-            .eq("is_archived", False)
-            .execute()
-        )
-        count = getattr(existing, "count", None) or len(existing.data or [])
-        if count >= NOTES_FREE_LIMIT:
-            raise HTTPException(
-                status_code=402,
-                detail={
-                    "code": "free_limit_reached",
-                    "message": f"Free plan is limited to {NOTES_FREE_LIMIT} notes. Upgrade to Pro for unlimited.",
-                    "limit": NOTES_FREE_LIMIT,
-                },
-            )
     payload = body.model_dump()
     payload["user_id"] = user["id"]
     if payload.get("subject_id") and not _is_uuid(payload["subject_id"]):

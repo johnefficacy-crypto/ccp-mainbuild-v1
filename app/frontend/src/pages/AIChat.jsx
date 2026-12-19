@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Bot, Send, Sparkles } from "lucide-react";
 import { api } from "../lib/api";
+import useSubscription, { quotaHint } from "../shared/billing/useSubscription";
 
 export default function AIChat() {
   const [guidance, setGuidance] = useState(null);
@@ -9,6 +10,8 @@ export default function AIChat() {
   const [sending, setSending] = useState(false);
   const normalize = (m) => ({ message: typeof m?.message === "string" ? m.message : (typeof m?.content === "string" ? m.content : ""), reply: typeof m?.reply === "string" ? m.reply : (m?.role === "assistant" ? (m?.content || "") : (typeof m?.assistant === "string" ? m.assistant : null)) });
   const endRef = useRef(null);
+  const { data: subscription, refresh: refreshQuota } = useSubscription();
+  const aiHint = quotaHint(subscription?.usage, "ai_msg", "messages", "today");
 
   useEffect(() => {
     api.get("/api/ai/guidance").then(setGuidance).catch(() => {});
@@ -32,8 +35,18 @@ export default function AIChat() {
         next[next.length - 1] = { message: body, reply: r.reply };
         return next;
       });
+    } catch (e) {
+      // PLAN-GATE-1: a refused message was not sent — take it back out of the
+      // thread instead of leaving it "thinking…". The upgrade prompt explains.
+      if (e?.status === 402) {
+        setMessages((m) => m.slice(0, -1));
+        setText(body);
+        return;
+      }
+      throw e;
     } finally {
       setSending(false);
+      refreshQuota();
     }
   }
 
@@ -105,9 +118,12 @@ export default function AIChat() {
             e.preventDefault();
             send();
           }}
-          className="p-4 border-t border-border flex gap-2"
+          className={aiHint ? "p-4 border-t border-border flex flex-wrap gap-2" : "p-4 border-t border-border flex gap-2"}
           data-testid="ai-form"
         >
+          {aiHint ? (
+            <div className="w-full text-xs text-muted-foreground" data-testid="ai-quota-hint">{aiHint}</div>
+          ) : null}
           <input
             value={text}
             onChange={(e) => setText(e.target.value)}
