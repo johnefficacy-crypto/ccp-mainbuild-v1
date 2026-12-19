@@ -9,7 +9,7 @@ Calibrated (pattern / difficulty only) against the reasoning reference books.
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random  # noqa: E402
-from qrref_common import GirBatch, questions_clean  # noqa: E402
+from qrref_common import GirBatch, questions_clean, board_for_set  # noqa: E402
 from gira_geo import Line, RowMix, Circle  # noqa: E402
 from gira_arr import make_puzzle, questions_for, anchor_hint  # noqa: E402
 from gira_misc import ru_generate, ru_questions, NMAX  # noqa: E402
@@ -101,14 +101,16 @@ SPECS = {
 def emit_set(M, band, level, geo, w, clues, qs, gid):
     stim = geo.intro() + "\n\n" + "\n".join(f"- {c.text}" for c in clues)
     hint = anchor_hint(geo, clues)
+    qids = []
     for q in qs:
         steps = [f"Exhaustive enumeration over {geo.space_note()} leaves exactly one arrangement that satisfies all "
                  f"{len(clues)} conditions."]
         if hint:
             steps.append(hint)
         steps += [f"Solved arrangement — {geo.describe(w)}.", q["how"]]
-        X.mcq(M, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"], steps,
-              "Unique arrangement by case elimination", q["trap"], group=gid)
+        qids.append(X.mcq(M, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"], steps,
+                          "Unique arrangement by case elimination", q["trap"], group=gid))
+    board_for_set(X, qids, gid, "board_seating", geo, w, clues)  # CNT-IPL-2 (CI2-a/d)
 
 
 def set_echoes(M, geo, clues, qs):
@@ -166,13 +168,16 @@ def ru_sets():
                 f"the number of people in the row is not stated.\n\n" + "\n".join(f"- {c.text}" for c in clues))
         placement = ", ".join(f"{names[i]} – seat {pos[i] + 1}" for i in sorted(range(k), key=lambda i: pos[i]))
         gid = f"QRGARR-RUN-{si + 1:02d}"
+        qids = []
         for q in qs:
-            X.mcq(RUN, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"],
+            qids.append(X.mcq(RUN, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"],
                   [f"Enumerating every row length from {k} to {NMAX} and every placement of the named people leaves exactly one "
                    f"combination that satisfies all {len(clues)} statements: {n} people.",
                    f"Seats from the left: {placement}.", q["how"]],
                   "Fix the row length by linking a left-end anchor and a right-end anchor through the relative clues",
-                  q["trap"], group=gid)
+                  q["trap"], group=gid))
+        X.ix.add(qids, "board_seating", None, f"row of unknown length ({k}–{NMAX} seats searched; {n} in the solution): "
+                 "no fixed board", gid)  # CNT-IPL-2: board limit 12 seats, length is part of the answer
 
 
 arrangement_sets()

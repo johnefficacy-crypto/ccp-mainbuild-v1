@@ -42,7 +42,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "lilies"
+            },
+            {
+              "q": "no",
+              "a": "lilies",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "lilies",
+              "b": "walls"
+            },
+            {
+              "q": "some_not",
+              "a": "walls",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -106,7 +137,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "rivers",
+              "b": "books"
+            },
+            {
+              "q": "no",
+              "a": "books",
+              "b": "rings"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "rings",
+              "b": "books"
+            },
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "books"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -170,7 +232,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "coins",
+              "b": "kites"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "kites"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "stars"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "coins"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -234,7 +327,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "lilies",
+              "b": "stones"
+            },
+            {
+              "q": "all",
+              "a": "lilies",
+              "b": "roses"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "stones"
+            },
+            {
+              "q": "some",
+              "a": "lilies",
+              "b": "roses"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -299,7 +423,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "tables"
+            },
+            {
+              "q": "some",
+              "a": "lilies",
+              "b": "coins"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "lilies",
+              "b": "coins"
+            },
+            {
+              "q": "some_not",
+              "a": "lilies",
+              "b": "coins"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -363,7 +518,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "phones",
+              "b": "clouds"
+            },
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "phones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "clouds",
+              "b": "phones"
+            },
+            {
+              "q": "all",
+              "a": "clouds",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -428,7 +614,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "plates",
+              "b": "teachers"
+            },
+            {
+              "q": "no",
+              "a": "teachers",
+              "b": "buses"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "buses",
+              "b": "plates"
+            },
+            {
+              "q": "some_not",
+              "a": "buses",
+              "b": "plates"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -492,7 +709,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-1"
+        "variant_family": "SYL-reas-two-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "bottles",
+              "b": "books"
+            },
+            {
+              "q": "all",
+              "a": "buses",
+              "b": "bottles"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "buses",
+              "b": "bottles"
+            },
+            {
+              "q": "some_not",
+              "a": "books",
+              "b": "buses"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -556,7 +804,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "doctors"
+            },
+            {
+              "q": "no",
+              "a": "folders",
+              "b": "stars"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "stars",
+              "b": "folders"
+            },
+            {
+              "q": "some_not",
+              "a": "stars",
+              "b": "folders"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -620,7 +899,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "chairs",
+              "b": "engineers"
+            },
+            {
+              "q": "some",
+              "a": "chairs",
+              "b": "doctors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "doctors",
+              "b": "chairs"
+            },
+            {
+              "q": "some",
+              "a": "chairs",
+              "b": "engineers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -684,7 +994,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "doors"
+            },
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "kites"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "doors",
+              "b": "roses"
+            },
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "doors"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -748,7 +1089,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "plates"
+            },
+            {
+              "q": "all",
+              "a": "roses",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "plates",
+              "b": "stars"
+            },
+            {
+              "q": "some_not",
+              "a": "stars",
+              "b": "plates"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -812,7 +1184,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "clouds"
+            },
+            {
+              "q": "some",
+              "a": "cups",
+              "b": "clouds"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "cups",
+              "b": "stones"
+            },
+            {
+              "q": "all",
+              "a": "clouds",
+              "b": "cups"
+            },
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "cups"
+            },
+            {
+              "q": "some",
+              "a": "clouds",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -876,7 +1291,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "lakes",
+              "b": "stones"
+            },
+            {
+              "q": "no",
+              "a": "dancers",
+              "b": "lakes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "stones",
+              "b": "lakes"
+            },
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "lakes"
+            },
+            {
+              "q": "some",
+              "a": "dancers",
+              "b": "stones"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "lakes"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -940,7 +1398,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "lilies",
+              "b": "singers"
+            },
+            {
+              "q": "no",
+              "a": "mangoes",
+              "b": "singers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "lilies",
+              "b": "singers"
+            },
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "mangoes"
+            },
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "lilies"
+            },
+            {
+              "q": "some_not",
+              "a": "lilies",
+              "b": "singers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows",
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -1004,7 +1505,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "rivers"
+            },
+            {
+              "q": "some",
+              "a": "shirts",
+              "b": "rivers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "rivers"
+            },
+            {
+              "q": "all",
+              "a": "rivers",
+              "b": "stones"
+            },
+            {
+              "q": "some",
+              "a": "rivers",
+              "b": "stones"
+            },
+            {
+              "q": "some_not",
+              "a": "shirts",
+              "b": "rivers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible",
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -1069,7 +1613,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "plates",
+              "b": "lilies"
+            },
+            {
+              "q": "no",
+              "a": "plates",
+              "b": "files"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "plates",
+              "b": "files"
+            },
+            {
+              "q": "all",
+              "a": "plates",
+              "b": "files"
+            },
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "files"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1134,7 +1715,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "doors"
+            },
+            {
+              "q": "some",
+              "a": "books",
+              "b": "rings"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "doors"
+            },
+            {
+              "q": "some_not",
+              "a": "books",
+              "b": "doors"
+            },
+            {
+              "q": "some_not",
+              "a": "rings",
+              "b": "doors"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1199,7 +1817,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "stars",
+              "b": "kites"
+            },
+            {
+              "q": "some",
+              "a": "stars",
+              "b": "lions"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "lions"
+            },
+            {
+              "q": "no",
+              "a": "stars",
+              "b": "kites"
+            },
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "stars"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -1264,7 +1919,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "lakes",
+              "b": "stones"
+            },
+            {
+              "q": "no",
+              "a": "lakes",
+              "b": "chairs"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "chairs"
+            },
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "lakes"
+            },
+            {
+              "q": "no",
+              "a": "chairs",
+              "b": "lakes"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1328,7 +2020,38 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "chairs",
+              "b": "teachers"
+            },
+            {
+              "q": "some",
+              "a": "trains",
+              "b": "teachers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "teachers",
+              "b": "chairs"
+            },
+            {
+              "q": "no",
+              "a": "teachers",
+              "b": "chairs"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1392,7 +2115,38 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "apples",
+              "b": "laptops"
+            },
+            {
+              "q": "some",
+              "a": "apples",
+              "b": "files"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "laptops"
+            },
+            {
+              "q": "some",
+              "a": "laptops",
+              "b": "apples"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1456,7 +2210,38 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "plates"
+            },
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "stones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "plates"
+            },
+            {
+              "q": "no",
+              "a": "roses",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -1520,7 +2305,38 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-2"
+        "variant_family": "SYL-reas-two-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "walls"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "folders"
+            },
+            {
+              "q": "all",
+              "a": "walls",
+              "b": "folders"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -1836,7 +2652,50 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "roses",
+              "b": "laptops"
+            },
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "laptops"
+            },
+            {
+              "q": "all",
+              "a": "laptops",
+              "b": "roses"
+            },
+            {
+              "q": "all",
+              "a": "plates",
+              "b": "roses"
+            },
+            {
+              "q": "no",
+              "a": "laptops",
+              "b": "plates"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1900,7 +2759,50 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "folders"
+            },
+            {
+              "q": "all",
+              "a": "jars",
+              "b": "rings"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "jars"
+            },
+            {
+              "q": "some",
+              "a": "folders",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "rings",
+              "b": "folders"
+            },
+            {
+              "q": "no",
+              "a": "folders",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1964,7 +2866,50 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "lakes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "dancers",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "lakes",
+              "b": "dancers"
+            },
+            {
+              "q": "some",
+              "a": "tigers",
+              "b": "dancers"
+            },
+            {
+              "q": "some_not",
+              "a": "lakes",
+              "b": "tigers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2028,7 +2973,50 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-two-statement-syllogism-3"
+        "variant_family": "SYL-reas-two-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "cups"
+            },
+            {
+              "q": "no",
+              "a": "stones",
+              "b": "pens"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "cups",
+              "b": "pens"
+            },
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "pens"
+            },
+            {
+              "q": "some_not",
+              "a": "cups",
+              "b": "pens"
+            },
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "pens"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2095,7 +3083,44 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "pens",
+              "b": "trains"
+            },
+            {
+              "q": "some",
+              "a": "files",
+              "b": "pens"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "trains",
+              "b": "files"
+            },
+            {
+              "q": "some_not",
+              "a": "pens",
+              "b": "files"
+            },
+            {
+              "q": "all",
+              "a": "pens",
+              "b": "files"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2162,7 +3187,44 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "rings"
+            },
+            {
+              "q": "no",
+              "a": "stones",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "rings"
+            },
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "stones"
+            },
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2229,7 +3291,44 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "dancers",
+              "b": "phones"
+            },
+            {
+              "q": "no",
+              "a": "phones",
+              "b": "shirts"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "phones",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "dancers"
+            },
+            {
+              "q": "some",
+              "a": "shirts",
+              "b": "dancers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2296,7 +3395,44 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "SYL-reas-two-statement-syllogism-4"
+        "variant_family": "SYL-reas-two-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "trains"
+            },
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "trains"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "walls",
+              "b": "plates"
+            },
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "plates"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2616,7 +3752,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "buses"
+            },
+            {
+              "q": "all",
+              "a": "lions",
+              "b": "pilots"
+            },
+            {
+              "q": "no",
+              "a": "kites",
+              "b": "pilots"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "kites",
+              "b": "lions"
+            },
+            {
+              "q": "some_not",
+              "a": "buses",
+              "b": "kites"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2680,7 +3852,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "mangoes",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "bricks",
+              "b": "doors"
+            },
+            {
+              "q": "all",
+              "a": "walls",
+              "b": "bricks"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "bricks",
+              "b": "walls"
+            },
+            {
+              "q": "all",
+              "a": "mangoes",
+              "b": "bricks"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2744,7 +3952,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "rings",
+              "b": "doctors"
+            },
+            {
+              "q": "all",
+              "a": "books",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "doctors",
+              "b": "birds"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "birds",
+              "b": "doctors"
+            },
+            {
+              "q": "all",
+              "a": "books",
+              "b": "doctors"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2808,7 +4052,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "phones",
+              "b": "pilots"
+            },
+            {
+              "q": "some",
+              "a": "laptops",
+              "b": "pilots"
+            },
+            {
+              "q": "all",
+              "a": "laptops",
+              "b": "doctors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "phones",
+              "b": "doctors"
+            },
+            {
+              "q": "some_not",
+              "a": "pilots",
+              "b": "phones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2873,7 +4153,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "dancers",
+              "b": "apples"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "rivers"
+            },
+            {
+              "q": "no",
+              "a": "bottles",
+              "b": "apples"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "bottles",
+              "b": "rivers"
+            },
+            {
+              "q": "no",
+              "a": "bottles",
+              "b": "rivers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -2937,7 +4253,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "pens"
+            },
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "walls"
+            },
+            {
+              "q": "no",
+              "a": "dancers",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "dancers",
+              "b": "walls"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "pens"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3001,7 +4353,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "cups",
+              "b": "doctors"
+            },
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "cups"
+            },
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "doctors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "doctors",
+              "b": "singers"
+            },
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "cups"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3066,7 +4454,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "buses",
+              "b": "singers"
+            },
+            {
+              "q": "all",
+              "a": "walls",
+              "b": "buses"
+            },
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "walls"
+            },
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "walls"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3130,7 +4554,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "doctors",
+              "b": "teachers"
+            },
+            {
+              "q": "all",
+              "a": "books",
+              "b": "folders"
+            },
+            {
+              "q": "no",
+              "a": "books",
+              "b": "teachers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "teachers",
+              "b": "books"
+            },
+            {
+              "q": "some_not",
+              "a": "folders",
+              "b": "teachers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3194,7 +4654,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "lions",
+              "b": "files"
+            },
+            {
+              "q": "no",
+              "a": "lions",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "files",
+              "b": "dancers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "walls",
+              "b": "lions"
+            },
+            {
+              "q": "some",
+              "a": "lions",
+              "b": "files"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3258,7 +4754,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "jars",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "trains"
+            },
+            {
+              "q": "no",
+              "a": "pilots",
+              "b": "trains"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "pilots",
+              "b": "jars"
+            },
+            {
+              "q": "no",
+              "a": "jars",
+              "b": "trains"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3322,7 +4854,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "doors",
+              "b": "tables"
+            },
+            {
+              "q": "some_not",
+              "a": "tables",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "doors",
+              "b": "lions"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "tables",
+              "b": "lions"
+            },
+            {
+              "q": "some",
+              "a": "doors",
+              "b": "lions"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3386,7 +4954,55 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "stones",
+              "b": "phones"
+            },
+            {
+              "q": "all",
+              "a": "pens",
+              "b": "stones"
+            },
+            {
+              "q": "some",
+              "a": "singers",
+              "b": "phones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "stones"
+            },
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "singers"
+            },
+            {
+              "q": "some",
+              "a": "phones",
+              "b": "stones"
+            },
+            {
+              "q": "no",
+              "a": "phones",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3450,7 +5066,55 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "chairs",
+              "b": "pilots"
+            },
+            {
+              "q": "some",
+              "a": "chairs",
+              "b": "coins"
+            },
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "coins"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "chairs",
+              "b": "rings"
+            },
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "coins"
+            },
+            {
+              "q": "some",
+              "a": "pilots",
+              "b": "chairs"
+            },
+            {
+              "q": "some_not",
+              "a": "pilots",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow",
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3514,7 +5178,55 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "books",
+              "b": "singers"
+            },
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "doors"
+            },
+            {
+              "q": "no",
+              "a": "doors",
+              "b": "lions"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "lions",
+              "b": "doors"
+            },
+            {
+              "q": "some_not",
+              "a": "lions",
+              "b": "singers"
+            },
+            {
+              "q": "some",
+              "a": "books",
+              "b": "lions"
+            },
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "lions"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3578,7 +5290,55 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "lilies",
+              "b": "jars"
+            },
+            {
+              "q": "no",
+              "a": "kites",
+              "b": "phones"
+            },
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "lilies"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "jars"
+            },
+            {
+              "q": "some_not",
+              "a": "kites",
+              "b": "jars"
+            },
+            {
+              "q": "no",
+              "a": "lilies",
+              "b": "phones"
+            },
+            {
+              "q": "some",
+              "a": "phones",
+              "b": "jars"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3643,7 +5403,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "clouds",
+              "b": "trains"
+            },
+            {
+              "q": "all",
+              "a": "pilots",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "pilots",
+              "b": "clouds"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "trains",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "clouds",
+              "b": "pilots"
+            },
+            {
+              "q": "some_not",
+              "a": "pilots",
+              "b": "clouds"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3708,7 +5510,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "files",
+              "b": "tables"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "bottles"
+            },
+            {
+              "q": "some_not",
+              "a": "bottles",
+              "b": "tables"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "folders",
+              "b": "files"
+            },
+            {
+              "q": "some_not",
+              "a": "folders",
+              "b": "tables"
+            },
+            {
+              "q": "some",
+              "a": "bottles",
+              "b": "folders"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3773,7 +5617,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "books",
+              "b": "stones"
+            },
+            {
+              "q": "some",
+              "a": "coins",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "stones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "coins"
+            },
+            {
+              "q": "some",
+              "a": "stones",
+              "b": "books"
+            },
+            {
+              "q": "some",
+              "a": "books",
+              "b": "coins"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -3838,7 +5724,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4"
+        "variant_family": "SYL-reas-three-or-more-statement-syllogism-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "phones",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "stones",
+              "b": "books"
+            },
+            {
+              "q": "some",
+              "a": "phones",
+              "b": "books"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "phones",
+              "b": "tigers"
+            },
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "books"
+            },
+            {
+              "q": "all",
+              "a": "books",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -7779,7 +9707,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "stars",
+              "b": "rings"
+            },
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "rings"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "apples",
+              "b": "stars"
+            },
+            {
+              "q": "some",
+              "a": "apples",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -7843,7 +9802,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "lakes"
+            },
+            {
+              "q": "some",
+              "a": "lakes",
+              "b": "lions"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "lions"
+            },
+            {
+              "q": "no",
+              "a": "lions",
+              "b": "stars"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -7907,7 +9897,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "laptops",
+              "b": "mangoes"
+            },
+            {
+              "q": "no",
+              "a": "laptops",
+              "b": "teachers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "laptops",
+              "b": "mangoes"
+            },
+            {
+              "q": "no",
+              "a": "teachers",
+              "b": "mangoes"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -7971,7 +9992,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "roses",
+              "b": "tables"
+            },
+            {
+              "q": "all",
+              "a": "tables",
+              "b": "lakes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "tables",
+              "b": "roses"
+            },
+            {
+              "q": "all",
+              "a": "lakes",
+              "b": "tables"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8035,7 +10087,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "doctors",
+              "b": "rings"
+            },
+            {
+              "q": "some",
+              "a": "tigers",
+              "b": "doctors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "rings"
+            },
+            {
+              "q": "some_not",
+              "a": "rings",
+              "b": "doctors"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8099,7 +10182,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "buses",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "cups",
+              "b": "buses"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "buses",
+              "b": "tigers"
+            },
+            {
+              "q": "some",
+              "a": "buses",
+              "b": "cups"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8163,7 +10277,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "clouds",
+              "b": "trains"
+            },
+            {
+              "q": "some",
+              "a": "trains",
+              "b": "lions"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "trains",
+              "b": "lions"
+            },
+            {
+              "q": "no",
+              "a": "trains",
+              "b": "lions"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8227,7 +10372,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-1"
+        "variant_family": "SYL-reas-possibility-conclusions-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "bottles",
+              "b": "doctors"
+            },
+            {
+              "q": "some_not",
+              "a": "doctors",
+              "b": "apples"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "apples",
+              "b": "bottles"
+            },
+            {
+              "q": "no",
+              "a": "doctors",
+              "b": "apples"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8291,7 +10467,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-2"
+        "variant_family": "SYL-reas-possibility-conclusions-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "dancers",
+              "b": "apples"
+            },
+            {
+              "q": "some",
+              "a": "shirts",
+              "b": "apples"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "shirts"
+            },
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "apples"
+            },
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "shirts"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow",
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8355,7 +10574,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-2"
+        "variant_family": "SYL-reas-possibility-conclusions-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "rings",
+              "b": "trains"
+            },
+            {
+              "q": "no",
+              "a": "books",
+              "b": "rings"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "books",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "trains",
+              "b": "books"
+            },
+            {
+              "q": "all",
+              "a": "trains",
+              "b": "rings"
+            },
+            {
+              "q": "some",
+              "a": "books",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8419,7 +10681,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-2"
+        "variant_family": "SYL-reas-possibility-conclusions-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "bottles",
+              "b": "lilies"
+            },
+            {
+              "q": "some_not",
+              "a": "bottles",
+              "b": "shirts"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "lilies",
+              "b": "bottles"
+            },
+            {
+              "q": "all",
+              "a": "bottles",
+              "b": "lilies"
+            },
+            {
+              "q": "some_not",
+              "a": "shirts",
+              "b": "bottles"
+            },
+            {
+              "q": "some",
+              "a": "lilies",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8483,7 +10788,50 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-2"
+        "variant_family": "SYL-reas-possibility-conclusions-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "folders",
+              "b": "kites"
+            },
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "shirts"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "shirts",
+              "b": "kites"
+            },
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "folders"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "shirts"
+            },
+            {
+              "q": "some_not",
+              "a": "folders",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8547,7 +10895,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-3"
+        "variant_family": "SYL-reas-possibility-conclusions-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "pilots",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "clouds",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "clouds",
+              "b": "pilots"
+            },
+            {
+              "q": "some_not",
+              "a": "clouds",
+              "b": "walls"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8611,7 +10990,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-3"
+        "variant_family": "SYL-reas-possibility-conclusions-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "kites",
+              "b": "coins"
+            },
+            {
+              "q": "some",
+              "a": "coins",
+              "b": "apples"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "kites"
+            },
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "coins"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8675,7 +11085,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-3"
+        "variant_family": "SYL-reas-possibility-conclusions-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "pilots",
+              "b": "walls"
+            },
+            {
+              "q": "some",
+              "a": "tables",
+              "b": "walls"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "walls",
+              "b": "tables"
+            },
+            {
+              "q": "all",
+              "a": "tables",
+              "b": "pilots"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -8739,7 +11180,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-possibility-conclusions-3"
+        "variant_family": "SYL-reas-possibility-conclusions-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "coins",
+              "b": "stars"
+            },
+            {
+              "q": "no",
+              "a": "stars",
+              "b": "stones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "stones"
+            },
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8995,7 +11467,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-4"
+        "variant_family": "SYL-reas-possibility-conclusions-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "kites",
+              "b": "doctors"
+            },
+            {
+              "q": "no",
+              "a": "stars",
+              "b": "rivers"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "kites"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "rivers",
+              "b": "kites"
+            },
+            {
+              "q": "no",
+              "a": "doctors",
+              "b": "kites"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -9125,7 +11633,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-5"
+        "variant_family": "SYL-reas-possibility-conclusions-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "rings",
+              "b": "plates"
+            },
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "plates"
+            },
+            {
+              "q": "all",
+              "a": "rings",
+              "b": "tigers"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -9190,7 +11740,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-5"
+        "variant_family": "SYL-reas-possibility-conclusions-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "doors",
+              "b": "stars"
+            },
+            {
+              "q": "no",
+              "a": "jars",
+              "b": "bottles"
+            },
+            {
+              "q": "no",
+              "a": "jars",
+              "b": "doors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "bottles",
+              "b": "doors"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "doors"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "bottles"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -9319,7 +11911,55 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-6"
+        "variant_family": "SYL-reas-possibility-conclusions-6",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "lions",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "lions",
+              "b": "plates"
+            },
+            {
+              "q": "all",
+              "a": "cups",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "cups",
+              "b": "lions"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "cups"
+            },
+            {
+              "q": "some_not",
+              "a": "cups",
+              "b": "plates"
+            },
+            {
+              "q": "no",
+              "a": "plates",
+              "b": "cups"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "possible",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9383,7 +12023,55 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-6"
+        "variant_family": "SYL-reas-possibility-conclusions-6",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "coins",
+              "b": "roses"
+            },
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "chairs"
+            },
+            {
+              "q": "all",
+              "a": "rivers",
+              "b": "chairs"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "roses",
+              "b": "coins"
+            },
+            {
+              "q": "all",
+              "a": "roses",
+              "b": "coins"
+            },
+            {
+              "q": "some_not",
+              "a": "coins",
+              "b": "chairs"
+            },
+            {
+              "q": "some_not",
+              "a": "rivers",
+              "b": "chairs"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9447,7 +12135,55 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-6"
+        "variant_family": "SYL-reas-possibility-conclusions-6",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "tables",
+              "b": "kites"
+            },
+            {
+              "q": "some",
+              "a": "tigers",
+              "b": "chairs"
+            },
+            {
+              "q": "all",
+              "a": "chairs",
+              "b": "tables"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "chairs",
+              "b": "kites"
+            },
+            {
+              "q": "all",
+              "a": "chairs",
+              "b": "tigers"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "tables"
+            },
+            {
+              "q": "no",
+              "a": "chairs",
+              "b": "tigers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9511,7 +12247,55 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-6"
+        "variant_family": "SYL-reas-possibility-conclusions-6",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "pilots"
+            },
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "singers"
+            },
+            {
+              "q": "some",
+              "a": "singers",
+              "b": "pilots"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "pilots",
+              "b": "stones"
+            },
+            {
+              "q": "some_not",
+              "a": "pilots",
+              "b": "kites"
+            },
+            {
+              "q": "some",
+              "a": "pilots",
+              "b": "stones"
+            },
+            {
+              "q": "some_not",
+              "a": "kites",
+              "b": "singers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9575,7 +12359,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-4"
+        "variant_family": "SYL-reas-possibility-conclusions-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "lakes"
+            },
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "jackets"
+            },
+            {
+              "q": "some_not",
+              "a": "bricks",
+              "b": "jackets"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "bricks",
+              "b": "singers"
+            },
+            {
+              "q": "no",
+              "a": "jackets",
+              "b": "bricks"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -9767,7 +12587,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-possibility-conclusions-4"
+        "variant_family": "SYL-reas-possibility-conclusions-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "birds",
+              "b": "shirts"
+            },
+            {
+              "q": "no",
+              "a": "walls",
+              "b": "trains"
+            },
+            {
+              "q": "no",
+              "a": "trains",
+              "b": "birds"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "trains",
+              "b": "walls"
+            },
+            {
+              "q": "all",
+              "a": "birds",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10356,7 +13212,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "mangoes",
+              "b": "stones"
+            },
+            {
+              "q": "some_not",
+              "a": "apples",
+              "b": "mangoes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "stones",
+              "b": "mangoes"
+            },
+            {
+              "q": "some_not",
+              "a": "stones",
+              "b": "mangoes"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10421,7 +13308,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "bricks",
+              "b": "rings"
+            },
+            {
+              "q": "some_not",
+              "a": "bricks",
+              "b": "doors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "doors",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "doors",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10485,7 +13403,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "lions"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "jackets"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "jackets",
+              "b": "folders"
+            },
+            {
+              "q": "no",
+              "a": "folders",
+              "b": "jackets"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -10550,7 +13499,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "tigers",
+              "b": "kites"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "cups"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "cups",
+              "b": "kites"
+            },
+            {
+              "q": "no",
+              "a": "cups",
+              "b": "kites"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10615,7 +13595,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "coins",
+              "b": "teachers"
+            },
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "books"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "coins",
+              "b": "teachers"
+            },
+            {
+              "q": "some_not",
+              "a": "coins",
+              "b": "teachers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10679,7 +13690,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "books",
+              "b": "files"
+            },
+            {
+              "q": "some",
+              "a": "books",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "books",
+              "b": "plates"
+            },
+            {
+              "q": "no",
+              "a": "files",
+              "b": "books"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -10744,7 +13786,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "buses",
+              "b": "rings"
+            },
+            {
+              "q": "no",
+              "a": "rings",
+              "b": "stones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "buses",
+              "b": "stones"
+            },
+            {
+              "q": "no",
+              "a": "buses",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10808,7 +13881,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-1",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "pens",
+              "b": "apples"
+            },
+            {
+              "q": "some_not",
+              "a": "pens",
+              "b": "lilies"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "lilies"
+            },
+            {
+              "q": "some_not",
+              "a": "apples",
+              "b": "lilies"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10872,7 +13976,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "mangoes",
+              "b": "files"
+            },
+            {
+              "q": "no",
+              "a": "mangoes",
+              "b": "pilots"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "files",
+              "b": "mangoes"
+            },
+            {
+              "q": "no",
+              "a": "pilots",
+              "b": "files"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -10937,7 +14072,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "mangoes",
+              "b": "shirts"
+            },
+            {
+              "q": "all",
+              "a": "lilies",
+              "b": "mangoes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "mangoes",
+              "b": "lilies"
+            },
+            {
+              "q": "all",
+              "a": "mangoes",
+              "b": "lilies"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11002,7 +14168,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "clouds",
+              "b": "shirts"
+            },
+            {
+              "q": "all",
+              "a": "shirts",
+              "b": "roses"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "shirts",
+              "b": "clouds"
+            },
+            {
+              "q": "no",
+              "a": "shirts",
+              "b": "clouds"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11066,7 +14263,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "kites",
+              "b": "books"
+            },
+            {
+              "q": "all",
+              "a": "jackets",
+              "b": "books"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "kites",
+              "b": "books"
+            },
+            {
+              "q": "some",
+              "a": "kites",
+              "b": "books"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -11131,7 +14359,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "engineers"
+            },
+            {
+              "q": "some_not",
+              "a": "tigers",
+              "b": "engineers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "engineers",
+              "b": "tigers"
+            },
+            {
+              "q": "some",
+              "a": "engineers",
+              "b": "tigers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11195,7 +14454,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "stars",
+              "b": "trains"
+            },
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "cups"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "trains",
+              "b": "stars"
+            },
+            {
+              "q": "some",
+              "a": "cups",
+              "b": "trains"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -11260,7 +14550,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "jackets",
+              "b": "tigers"
+            },
+            {
+              "q": "some_not",
+              "a": "tigers",
+              "b": "doctors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "doctors",
+              "b": "jackets"
+            },
+            {
+              "q": "some",
+              "a": "doctors",
+              "b": "jackets"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11324,7 +14645,38 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-2",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "bricks",
+              "b": "rings"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "bricks"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "folders",
+              "b": "bricks"
+            },
+            {
+              "q": "all",
+              "a": "folders",
+              "b": "rings"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -11390,7 +14742,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "stars",
+              "b": "dancers"
+            },
+            {
+              "q": "some_not",
+              "a": "stars",
+              "b": "cups"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "cups",
+              "b": "stars"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "cups"
+            },
+            {
+              "q": "all",
+              "a": "cups",
+              "b": "stars"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "does_not_follow",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11456,7 +14845,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "birds",
+              "b": "chairs"
+            },
+            {
+              "q": "some_not",
+              "a": "phones",
+              "b": "chairs"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "phones",
+              "b": "birds"
+            },
+            {
+              "q": "all",
+              "a": "phones",
+              "b": "birds"
+            },
+            {
+              "q": "all",
+              "a": "chairs",
+              "b": "birds"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11522,7 +14948,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "doors",
+              "b": "lions"
+            },
+            {
+              "q": "all",
+              "a": "bricks",
+              "b": "doors"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "doors",
+              "b": "lions"
+            },
+            {
+              "q": "all",
+              "a": "lions",
+              "b": "doors"
+            },
+            {
+              "q": "some_not",
+              "a": "doors",
+              "b": "lions"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11588,7 +15051,44 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-3",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "stones",
+              "b": "bricks"
+            },
+            {
+              "q": "some_not",
+              "a": "cups",
+              "b": "stones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "all",
+              "a": "bricks",
+              "b": "cups"
+            },
+            {
+              "q": "some",
+              "a": "cups",
+              "b": "stones"
+            },
+            {
+              "q": "no",
+              "a": "cups",
+              "b": "stones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11654,7 +15154,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "mangoes"
+            },
+            {
+              "q": "some_not",
+              "a": "singers",
+              "b": "apples"
+            },
+            {
+              "q": "all",
+              "a": "doctors",
+              "b": "mangoes"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "apples"
+            },
+            {
+              "q": "some",
+              "a": "singers",
+              "b": "apples"
+            },
+            {
+              "q": "no",
+              "a": "apples",
+              "b": "doctors"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11720,7 +15262,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "dancers",
+              "b": "trains"
+            },
+            {
+              "q": "some_not",
+              "a": "dancers",
+              "b": "tigers"
+            },
+            {
+              "q": "some_not",
+              "a": "tigers",
+              "b": "plates"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "tigers",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "tigers",
+              "b": "dancers"
+            },
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "tigers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11786,7 +15370,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "birds",
+              "b": "files"
+            },
+            {
+              "q": "all",
+              "a": "files",
+              "b": "pens"
+            },
+            {
+              "q": "no",
+              "a": "birds",
+              "b": "shirts"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "files",
+              "b": "birds"
+            },
+            {
+              "q": "all",
+              "a": "files",
+              "b": "birds"
+            },
+            {
+              "q": "all",
+              "a": "shirts",
+              "b": "birds"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -11852,7 +15478,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "all",
+              "a": "plates",
+              "b": "shirts"
+            },
+            {
+              "q": "no",
+              "a": "teachers",
+              "b": "plates"
+            },
+            {
+              "q": "some_not",
+              "a": "teachers",
+              "b": "phones"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some_not",
+              "a": "shirts",
+              "b": "phones"
+            },
+            {
+              "q": "some_not",
+              "a": "plates",
+              "b": "phones"
+            },
+            {
+              "q": "all",
+              "a": "plates",
+              "b": "phones"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11916,7 +15584,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "cups",
+              "b": "tables"
+            },
+            {
+              "q": "all",
+              "a": "cups",
+              "b": "roses"
+            },
+            {
+              "q": "all",
+              "a": "dancers",
+              "b": "roses"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "dancers",
+              "b": "tables"
+            },
+            {
+              "q": "some_not",
+              "a": "tables",
+              "b": "dancers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -11981,7 +15685,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "engineers",
+              "b": "shirts"
+            },
+            {
+              "q": "some_not",
+              "a": "jackets",
+              "b": "folders"
+            },
+            {
+              "q": "some",
+              "a": "shirts",
+              "b": "jackets"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "folders",
+              "b": "engineers"
+            },
+            {
+              "q": "some",
+              "a": "folders",
+              "b": "engineers"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -12045,7 +15785,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "no",
+              "a": "walls",
+              "b": "engineers"
+            },
+            {
+              "q": "no",
+              "a": "pens",
+              "b": "engineers"
+            },
+            {
+              "q": "some_not",
+              "a": "pens",
+              "b": "kites"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "engineers",
+              "b": "pens"
+            },
+            {
+              "q": "some_not",
+              "a": "pens",
+              "b": "engineers"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -12110,7 +15886,43 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-5",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some",
+              "a": "laptops",
+              "b": "dancers"
+            },
+            {
+              "q": "some",
+              "a": "laptops",
+              "b": "books"
+            },
+            {
+              "q": "some_not",
+              "a": "buses",
+              "b": "dancers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "no",
+              "a": "laptops",
+              "b": "buses"
+            },
+            {
+              "q": "some",
+              "a": "laptops",
+              "b": "buses"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {
@@ -12502,7 +16314,49 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4"
+        "variant_family": "SYL-reas-either-or-and-complementary-pairs-4",
+        "interaction": {
+          "kind": "syllogism",
+          "statements": [
+            {
+              "q": "some_not",
+              "a": "lakes",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "singers",
+              "b": "shirts"
+            },
+            {
+              "q": "all",
+              "a": "singers",
+              "b": "dancers"
+            }
+          ],
+          "conclusions": [
+            {
+              "q": "some",
+              "a": "lakes",
+              "b": "shirts"
+            },
+            {
+              "q": "no",
+              "a": "lakes",
+              "b": "dancers"
+            },
+            {
+              "q": "no",
+              "a": "lakes",
+              "b": "shirts"
+            }
+          ],
+          "verdicts": [
+            "possible",
+            "possible",
+            "possible"
+          ]
+        }
       },
       "options": [
         {

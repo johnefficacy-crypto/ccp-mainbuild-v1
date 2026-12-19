@@ -9,7 +9,7 @@ solved region by region. Calibrated (pattern / difficulty only) against the reas
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import GirBatch, syllogism_record  # noqa: E402
 import gira_logic as GL  # noqa: E402
 from gira_logic import syl_two, syl_three, syl_which, syl_needed, MS_TWO, MS_THREE, MS_ONLY, MS_POSS, MS_EO  # noqa: E402
 
@@ -278,4 +278,5 @@ def venn_count():
 
 venn_rel()
 venn_count()
+X.ix.per_question("syllogism", syllogism_record)  # CNT-IPL-2: statements-and-conclusions items
 X.finish()

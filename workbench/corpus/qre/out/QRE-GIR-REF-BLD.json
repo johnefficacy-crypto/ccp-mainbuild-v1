@@ -41,7 +41,45 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-1"
+        "variant_family": "BLD-reas-coded-blood-relation-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F"
+          ],
+          "statements": [
+            "P $ Q stands for 'P is Q's brother'",
+            "P # Q stands for 'P is Q's mother'",
+            "P % Q stands for 'P is Q's father'",
+            "P @ Q stands for 'P is Q's husband'",
+            "P * Q stands for 'P is Q's sister'",
+            "P + Q stands for 'P is Q's wife'",
+            "D % E $ F"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "D",
+                "child": "F"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "D": "M",
+              "E": "M"
+            }
+          },
+          "asks": {
+            "a": "D",
+            "b": "F"
+          }
+        }
       },
       "options": [
         {
@@ -103,7 +141,51 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-2"
+        "variant_family": "BLD-reas-coded-blood-relation-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M"
+          ],
+          "statements": [
+            "P # Q stands for 'P is Q's son'",
+            "P * Q stands for 'P is Q's brother'",
+            "P % Q stands for 'P is Q's father'",
+            "P @ Q stands for 'P is Q's daughter'",
+            "P $ Q stands for 'P is Q's sister'",
+            "P ÷ Q stands for 'P is Q's mother'",
+            "K ÷ L # M"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "K",
+                "child": "L"
+              },
+              {
+                "parent": "M",
+                "child": "L"
+              }
+            ],
+            "spouses": [
+              [
+                "K",
+                "M"
+              ]
+            ],
+            "genders": {
+              "K": "F",
+              "L": "M",
+              "M": "M"
+            }
+          },
+          "asks": {
+            "a": "M",
+            "b": "K"
+          }
+        }
       },
       "options": [
         {
@@ -165,7 +247,51 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-1"
+        "variant_family": "BLD-reas-coded-blood-relation-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T"
+          ],
+          "statements": [
+            "P $ Q stands for 'P is Q's son'",
+            "P # Q stands for 'P is Q's mother'",
+            "P @ Q stands for 'P is Q's daughter'",
+            "P % Q stands for 'P is Q's wife'",
+            "P * Q stands for 'P is Q's husband'",
+            "P ÷ Q stands for 'P is Q's brother'",
+            "R @ S % T"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "R"
+              },
+              {
+                "parent": "T",
+                "child": "R"
+              }
+            ],
+            "spouses": [
+              [
+                "S",
+                "T"
+              ]
+            ],
+            "genders": {
+              "R": "F",
+              "S": "F",
+              "T": "M"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "T"
+          }
+        }
       },
       "options": [
         {
@@ -227,7 +353,51 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-2"
+        "variant_family": "BLD-reas-coded-blood-relation-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D"
+          ],
+          "statements": [
+            "P $ Q stands for 'P is Q's father'",
+            "P * Q stands for 'P is Q's brother'",
+            "P # Q stands for 'P is Q's son'",
+            "P ÷ Q stands for 'P is Q's wife'",
+            "P + Q stands for 'P is Q's sister'",
+            "P & Q stands for 'P is Q's husband'",
+            "B # C & D"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              }
+            ],
+            "spouses": [
+              [
+                "C",
+                "D"
+              ]
+            ],
+            "genders": {
+              "B": "M",
+              "C": "M",
+              "D": "F"
+            }
+          },
+          "asks": {
+            "a": "D",
+            "b": "B"
+          }
+        }
       },
       "options": [
         {
@@ -351,7 +521,51 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-3"
+        "variant_family": "BLD-reas-coded-blood-relation-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "P % Q stands for 'P is Q's son'",
+            "P & Q stands for 'P is Q's brother'",
+            "P $ Q stands for 'P is Q's father'",
+            "P @ Q stands for 'P is Q's husband'",
+            "P # Q stands for 'P is Q's sister'",
+            "P * Q stands for 'P is Q's daughter'",
+            "K & L % M % N"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "M",
+                "child": "K"
+              },
+              {
+                "parent": "M",
+                "child": "L"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "K": "M",
+              "L": "M",
+              "M": "M"
+            }
+          },
+          "asks": {
+            "a": "K",
+            "b": "N"
+          }
+        }
       },
       "options": [
         {
@@ -475,7 +689,51 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-3"
+        "variant_family": "BLD-reas-coded-blood-relation-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "statements": [
+            "P ÷ Q stands for 'P is Q's brother'",
+            "P # Q stands for 'P is Q's son'",
+            "P + Q stands for 'P is Q's wife'",
+            "P @ Q stands for 'P is Q's daughter'",
+            "P $ Q stands for 'P is Q's mother'",
+            "P & Q stands for 'P is Q's husband'",
+            "B # C $ D ÷ E"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "C",
+                "child": "D"
+              },
+              {
+                "parent": "C",
+                "child": "E"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "B": "M",
+              "C": "F",
+              "D": "M"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "E"
+          }
+        }
       },
       "options": [
         {
@@ -599,7 +857,61 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-4"
+        "variant_family": "BLD-reas-coded-blood-relation-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "P % Q stands for 'P is Q's son'",
+            "P # Q stands for 'P is Q's mother'",
+            "P @ Q stands for 'P is Q's sister'",
+            "P + Q stands for 'P is Q's brother'",
+            "P ÷ Q stands for 'P is Q's father'",
+            "P $ Q stands for 'P is Q's husband'",
+            "K @ L % M $ N"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "M",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "K"
+              },
+              {
+                "parent": "M",
+                "child": "L"
+              },
+              {
+                "parent": "N",
+                "child": "L"
+              }
+            ],
+            "spouses": [
+              [
+                "M",
+                "N"
+              ]
+            ],
+            "genders": {
+              "K": "F",
+              "L": "M",
+              "M": "M",
+              "N": "F"
+            }
+          },
+          "asks": {
+            "a": "N",
+            "b": "K"
+          }
+        }
       },
       "options": [
         {
@@ -661,7 +973,61 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-4"
+        "variant_family": "BLD-reas-coded-blood-relation-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U"
+          ],
+          "statements": [
+            "P # Q stands for 'P is Q's wife'",
+            "P $ Q stands for 'P is Q's daughter'",
+            "P & Q stands for 'P is Q's son'",
+            "P @ Q stands for 'P is Q's husband'",
+            "P + Q stands for 'P is Q's brother'",
+            "P * Q stands for 'P is Q's father'",
+            "R $ S * T & U"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "R"
+              },
+              {
+                "parent": "U",
+                "child": "R"
+              },
+              {
+                "parent": "S",
+                "child": "T"
+              },
+              {
+                "parent": "U",
+                "child": "T"
+              }
+            ],
+            "spouses": [
+              [
+                "S",
+                "U"
+              ]
+            ],
+            "genders": {
+              "R": "F",
+              "S": "M",
+              "T": "M",
+              "U": "F"
+            }
+          },
+          "asks": {
+            "a": "U",
+            "b": "R"
+          }
+        }
       },
       "options": [
         {
@@ -785,7 +1151,57 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-3"
+        "variant_family": "BLD-reas-coded-blood-relation-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G"
+          ],
+          "statements": [
+            "P & Q stands for 'P is Q's brother'",
+            "P @ Q stands for 'P is Q's son'",
+            "P # Q stands for 'P is Q's wife'",
+            "P $ Q stands for 'P is Q's sister'",
+            "P * Q stands for 'P is Q's daughter'",
+            "P % Q stands for 'P is Q's mother'",
+            "D * E @ F # G"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "D"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              },
+              {
+                "parent": "G",
+                "child": "E"
+              }
+            ],
+            "spouses": [
+              [
+                "F",
+                "G"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "M",
+              "F": "F",
+              "G": "M"
+            }
+          },
+          "asks": {
+            "a": "D",
+            "b": "G"
+          }
+        }
       },
       "options": [
         {
@@ -847,7 +1263,56 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-coded-blood-relation-3"
+        "variant_family": "BLD-reas-coded-blood-relation-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "P & Q stands for 'P is Q's sister'",
+            "P $ Q stands for 'P is Q's wife'",
+            "P + Q stands for 'P is Q's son'",
+            "P # Q stands for 'P is Q's father'",
+            "P @ Q stands for 'P is Q's mother'",
+            "P % Q stands for 'P is Q's daughter'",
+            "K % L $ M + N"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "L",
+                "child": "K"
+              },
+              {
+                "parent": "M",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              }
+            ],
+            "spouses": [
+              [
+                "L",
+                "M"
+              ]
+            ],
+            "genders": {
+              "K": "F",
+              "L": "F",
+              "M": "M"
+            }
+          },
+          "asks": {
+            "a": "K",
+            "b": "N"
+          }
+        }
       },
       "options": [
         {
@@ -1095,7 +1560,51 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-coded-blood-relation-5"
+        "variant_family": "BLD-reas-coded-blood-relation-5",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "P & Q stands for 'P is Q's wife'",
+            "P * Q stands for 'P is Q's son'",
+            "P % Q stands for 'P is Q's brother'",
+            "P # Q stands for 'P is Q's husband'",
+            "P + Q stands for 'P is Q's daughter'",
+            "P $ Q stands for 'P is Q's mother'",
+            "K % L * M + N"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "M",
+                "child": "K"
+              },
+              {
+                "parent": "M",
+                "child": "L"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "K": "M",
+              "L": "M",
+              "M": "F"
+            }
+          },
+          "asks": {
+            "a": "K",
+            "b": "N"
+          }
+        }
       },
       "options": [
         {
@@ -1405,7 +1914,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-coded-blood-relation-6"
+        "variant_family": "BLD-reas-coded-blood-relation-6",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U",
+            "V"
+          ],
+          "statements": [
+            "P % Q stands for 'P is Q's father'",
+            "P * Q stands for 'P is Q's daughter'",
+            "P $ Q stands for 'P is Q's husband'",
+            "P ÷ Q stands for 'P is Q's sister'",
+            "P # Q stands for 'P is Q's wife'",
+            "P @ Q stands for 'P is Q's mother'",
+            "R $ S ÷ T ÷ U * V"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "V",
+                "child": "S"
+              },
+              {
+                "parent": "V",
+                "child": "T"
+              },
+              {
+                "parent": "V",
+                "child": "U"
+              }
+            ],
+            "spouses": [
+              [
+                "R",
+                "S"
+              ]
+            ],
+            "genders": {
+              "R": "M",
+              "S": "F",
+              "T": "F",
+              "U": "F"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "V"
+          }
+        }
       },
       "options": [
         {
@@ -1781,7 +2341,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-coded-blood-relation-8"
+        "variant_family": "BLD-reas-coded-blood-relation-8",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "statements": [
+            "P % Q stands for 'P is Q's son'",
+            "P @ Q stands for 'P is Q's sister'",
+            "P & Q stands for 'P is Q's mother'",
+            "P ÷ Q stands for 'P is Q's brother'",
+            "P * Q stands for 'P is Q's wife'",
+            "P # Q stands for 'P is Q's husband'",
+            "D % E & F ÷ G * H"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "D"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "G"
+              }
+            ],
+            "spouses": [
+              [
+                "G",
+                "H"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "M",
+              "G": "F",
+              "H": "M"
+            }
+          },
+          "asks": {
+            "a": "H",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -1843,7 +2455,67 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-coded-blood-relation-8"
+        "variant_family": "BLD-reas-coded-blood-relation-8",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "statements": [
+            "P * Q stands for 'P is Q's mother'",
+            "P % Q stands for 'P is Q's husband'",
+            "P $ Q stands for 'P is Q's brother'",
+            "P + Q stands for 'P is Q's daughter'",
+            "P # Q stands for 'P is Q's wife'",
+            "P ÷ Q stands for 'P is Q's father'",
+            "K ÷ L + M + N % O"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "K",
+                "child": "L"
+              },
+              {
+                "parent": "M",
+                "child": "L"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              },
+              {
+                "parent": "O",
+                "child": "M"
+              }
+            ],
+            "spouses": [
+              [
+                "K",
+                "M"
+              ],
+              [
+                "N",
+                "O"
+              ]
+            ],
+            "genders": {
+              "K": "M",
+              "L": "F",
+              "M": "F",
+              "N": "M",
+              "O": "F"
+            }
+          },
+          "asks": {
+            "a": "O",
+            "b": "K"
+          }
+        }
       },
       "options": [
         {
@@ -1967,7 +2639,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-coded-blood-relation-8"
+        "variant_family": "BLD-reas-coded-blood-relation-8",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "G"
+          ],
+          "statements": [
+            "P $ Q stands for 'P is Q's brother'",
+            "P * Q stands for 'P is Q's wife'",
+            "P @ Q stands for 'P is Q's mother'",
+            "P % Q stands for 'P is Q's sister'",
+            "P & Q stands for 'P is Q's father'",
+            "P ÷ Q stands for 'P is Q's husband'",
+            "B & C $ D $ E ÷ G"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "B",
+                "child": "C"
+              },
+              {
+                "parent": "B",
+                "child": "D"
+              },
+              {
+                "parent": "B",
+                "child": "E"
+              }
+            ],
+            "spouses": [
+              [
+                "E",
+                "G"
+              ]
+            ],
+            "genders": {
+              "B": "M",
+              "C": "M",
+              "D": "M",
+              "E": "M",
+              "G": "F"
+            }
+          },
+          "asks": {
+            "a": "G",
+            "b": "B"
+          }
+        }
       },
       "options": [
         {
@@ -2156,7 +2880,68 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "BLD-reas-coded-blood-relation-9"
+        "variant_family": "BLD-reas-coded-blood-relation-9",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W"
+          ],
+          "statements": [
+            "P ÷ Q stands for 'P is Q's mother'",
+            "P @ Q stands for 'P is Q's son'",
+            "P + Q stands for 'P is Q's brother'",
+            "P % Q stands for 'P is Q's wife'",
+            "P # Q stands for 'P is Q's father'",
+            "P & Q stands for 'P is Q's daughter'",
+            "R @ S % T @ U ÷ V # W"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "R"
+              },
+              {
+                "parent": "T",
+                "child": "R"
+              },
+              {
+                "parent": "U",
+                "child": "T"
+              },
+              {
+                "parent": "U",
+                "child": "V"
+              },
+              {
+                "parent": "V",
+                "child": "W"
+              }
+            ],
+            "spouses": [
+              [
+                "S",
+                "T"
+              ]
+            ],
+            "genders": {
+              "R": "M",
+              "S": "F",
+              "T": "M",
+              "U": "F",
+              "V": "M"
+            }
+          },
+          "asks": {
+            "a": "W",
+            "b": "R"
+          }
+        }
       },
       "options": [
         {
@@ -2219,7 +3004,77 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "BLD-reas-coded-blood-relation-10"
+        "variant_family": "BLD-reas-coded-blood-relation-10",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "G",
+            "H"
+          ],
+          "statements": [
+            "P % Q stands for 'P is Q's husband'",
+            "P + Q stands for 'P is Q's daughter'",
+            "P & Q stands for 'P is Q's brother'",
+            "P # Q stands for 'P is Q's wife'",
+            "P $ Q stands for 'P is Q's mother'",
+            "P * Q stands for 'P is Q's son'",
+            "B % C $ D $ E & G * H"
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "B",
+                "child": "D"
+              },
+              {
+                "parent": "C",
+                "child": "D"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "H",
+                "child": "E"
+              },
+              {
+                "parent": "D",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              }
+            ],
+            "spouses": [
+              [
+                "B",
+                "C"
+              ],
+              [
+                "D",
+                "H"
+              ]
+            ],
+            "genders": {
+              "B": "M",
+              "C": "F",
+              "D": "F",
+              "E": "M",
+              "G": "M",
+              "H": "M"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "H"
+          }
+        }
       },
       "options": [
         {
@@ -2538,7 +3393,40 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-1"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C"
+          ],
+          "statements": [
+            "A is the daughter of B.",
+            "B is the mother of C."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "B",
+                "child": "A"
+              },
+              {
+                "parent": "B",
+                "child": "C"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "A": "F",
+              "B": "F"
+            }
+          },
+          "asks": {
+            "a": "A",
+            "b": "C"
+          }
+        }
       },
       "options": [
         {
@@ -2601,7 +3489,46 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-2"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R"
+          ],
+          "statements": [
+            "P is the father of Q.",
+            "Q is the son of R."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "P",
+                "child": "Q"
+              },
+              {
+                "parent": "R",
+                "child": "Q"
+              }
+            ],
+            "spouses": [
+              [
+                "P",
+                "R"
+              ]
+            ],
+            "genders": {
+              "P": "M",
+              "Q": "M",
+              "R": "F"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "P"
+          }
+        }
       },
       "options": [
         {
@@ -2664,7 +3591,46 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-1"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L"
+          ],
+          "statements": [
+            "J is the mother of K.",
+            "K is the daughter of L."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "J",
+                "child": "K"
+              },
+              {
+                "parent": "L",
+                "child": "K"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "L"
+              ]
+            ],
+            "genders": {
+              "J": "F",
+              "K": "F",
+              "L": "M"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "L"
+          }
+        }
       },
       "options": [
         {
@@ -2727,7 +3693,46 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-2"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F"
+          ],
+          "statements": [
+            "D is the father of E.",
+            "E is the daughter of F."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "F"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "F"
+            }
+          },
+          "asks": {
+            "a": "F",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -3047,7 +4052,57 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-4"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "statements": [
+            "A is the mother of B.",
+            "B is the sister of C.",
+            "C is the daughter of D."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "A",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "C"
+              },
+              {
+                "parent": "D",
+                "child": "C"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "D"
+              ]
+            ],
+            "genders": {
+              "A": "F",
+              "B": "F",
+              "C": "F",
+              "D": "M"
+            }
+          },
+          "asks": {
+            "a": "D",
+            "b": "A"
+          }
+        }
       },
       "options": [
         {
@@ -3691,7 +4746,49 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-5"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-5",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M"
+          ],
+          "statements": [
+            "J is the mother of K.",
+            "K is the sister of L.",
+            "L is the wife of M."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "J",
+                "child": "K"
+              },
+              {
+                "parent": "J",
+                "child": "L"
+              }
+            ],
+            "spouses": [
+              [
+                "L",
+                "M"
+              ]
+            ],
+            "genders": {
+              "J": "F",
+              "K": "F",
+              "L": "F",
+              "M": "M"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "M"
+          }
+        }
       },
       "options": [
         {
@@ -3885,7 +4982,56 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-7"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-7",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T"
+          ],
+          "statements": [
+            "P is the son of Q.",
+            "Q is the mother of R.",
+            "R is the brother of S.",
+            "S is the wife of T."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "Q",
+                "child": "P"
+              },
+              {
+                "parent": "Q",
+                "child": "R"
+              },
+              {
+                "parent": "Q",
+                "child": "S"
+              }
+            ],
+            "spouses": [
+              [
+                "S",
+                "T"
+              ]
+            ],
+            "genders": {
+              "P": "M",
+              "Q": "F",
+              "R": "M",
+              "S": "F",
+              "T": "M"
+            }
+          },
+          "asks": {
+            "a": "P",
+            "b": "T"
+          }
+        }
       },
       "options": [
         {
@@ -3950,7 +5096,56 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-7"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-7",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "J is the son of K.",
+            "K is the mother of L.",
+            "L is the brother of M.",
+            "M is the husband of N."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "K",
+                "child": "J"
+              },
+              {
+                "parent": "K",
+                "child": "L"
+              },
+              {
+                "parent": "K",
+                "child": "M"
+              }
+            ],
+            "spouses": [
+              [
+                "M",
+                "N"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "F",
+              "L": "M",
+              "M": "M",
+              "N": "F"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "N"
+          }
+        }
       },
       "options": [
         {
@@ -4535,7 +5730,60 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-8"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-8",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "statements": [
+            "D is the mother of E.",
+            "E is the brother of F.",
+            "F is the mother of G.",
+            "G is the son of H."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "D",
+                "child": "F"
+              },
+              {
+                "parent": "F",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              }
+            ],
+            "spouses": [
+              [
+                "F",
+                "H"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "M",
+              "F": "F",
+              "G": "M",
+              "H": "M"
+            }
+          },
+          "asks": {
+            "a": "H",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -4602,7 +5850,70 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-9"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-9",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "statements": [
+            "A is the sister of B.",
+            "B is the daughter of C.",
+            "C is the daughter of D.",
+            "D is the wife of E.",
+            "E is the father of F."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "A"
+              },
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "C"
+              },
+              {
+                "parent": "E",
+                "child": "C"
+              },
+              {
+                "parent": "D",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "E"
+              ]
+            ],
+            "genders": {
+              "A": "F",
+              "B": "F",
+              "C": "F",
+              "D": "F",
+              "E": "M"
+            }
+          },
+          "asks": {
+            "a": "A",
+            "b": "F"
+          }
+        }
       },
       "options": [
         {
@@ -4803,7 +6114,75 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "BLD-reas-direct-relation-from-a-description-10"
+        "variant_family": "BLD-reas-direct-relation-from-a-description-10",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "D is the father of E.",
+            "E is the daughter of F.",
+            "F is the daughter of G.",
+            "G is the father of H.",
+            "H is the son of I."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              },
+              {
+                "parent": "G",
+                "child": "F"
+              },
+              {
+                "parent": "I",
+                "child": "F"
+              },
+              {
+                "parent": "G",
+                "child": "H"
+              },
+              {
+                "parent": "I",
+                "child": "H"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "F"
+              ],
+              [
+                "G",
+                "I"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "F",
+              "G": "M",
+              "H": "M",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "I",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -5134,7 +6513,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "statements": [
+            "B is male.",
+            "C is the son of F.",
+            "D is the husband of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "B"
+              },
+              {
+                "parent": "B",
+                "child": "C"
+              },
+              {
+                "parent": "F",
+                "child": "C"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "A",
+                "child": "E"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "D"
+              ],
+              [
+                "B",
+                "F"
+              ]
+            ],
+            "genders": {
+              "A": "F",
+              "B": "M",
+              "C": "M",
+              "D": "M",
+              "E": "F",
+              "F": "F"
+            }
+          },
+          "asks": {
+            "a": "F",
+            "b": "B"
+          }
+        }
       },
       "options": [
         {
@@ -5197,7 +6642,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "U"
+          ],
+          "statements": [
+            "U is the daughter-in-law of S.",
+            "R is the brother of Q.",
+            "P is the mother of R."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "Q"
+              },
+              {
+                "parent": "P",
+                "child": "Q"
+              },
+              {
+                "parent": "S",
+                "child": "R"
+              },
+              {
+                "parent": "P",
+                "child": "R"
+              },
+              {
+                "parent": "R",
+                "child": "T"
+              },
+              {
+                "parent": "U",
+                "child": "T"
+              }
+            ],
+            "spouses": [
+              [
+                "P",
+                "S"
+              ],
+              [
+                "R",
+                "U"
+              ]
+            ],
+            "genders": {
+              "P": "F",
+              "Q": "F",
+              "R": "M",
+              "S": "M",
+              "T": "M",
+              "U": "F"
+            }
+          },
+          "asks": {
+            "a": "U",
+            "b": "P"
+          }
+        }
       },
       "options": [
         {
@@ -5260,7 +6771,74 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O"
+          ],
+          "statements": [
+            "K is the aunt of O.",
+            "M is the husband of L.",
+            "J is male.",
+            "K is the sister of M."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "J",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "K"
+              },
+              {
+                "parent": "J",
+                "child": "M"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              },
+              {
+                "parent": "M",
+                "child": "O"
+              },
+              {
+                "parent": "L",
+                "child": "O"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "N"
+              ],
+              [
+                "L",
+                "M"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "F",
+              "L": "F",
+              "M": "M",
+              "N": "F",
+              "O": "M"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "L"
+          }
+        }
       },
       "options": [
         {
@@ -5323,7 +6901,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "G is the brother of H.",
+            "E is male.",
+            "I is the grandson of F."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "G"
+              },
+              {
+                "parent": "F",
+                "child": "G"
+              },
+              {
+                "parent": "E",
+                "child": "H"
+              },
+              {
+                "parent": "F",
+                "child": "H"
+              },
+              {
+                "parent": "G",
+                "child": "I"
+              },
+              {
+                "parent": "D",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "G"
+              ],
+              [
+                "E",
+                "F"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "M",
+              "F": "F",
+              "G": "M",
+              "H": "F",
+              "I": "M"
+            }
+          },
+          "asks": {
+            "a": "G",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -5386,7 +7030,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W"
+          ],
+          "statements": [
+            "T is the son of R.",
+            "S is the father-in-law of V.",
+            "R is the grandmother of U."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "T"
+              },
+              {
+                "parent": "R",
+                "child": "T"
+              },
+              {
+                "parent": "T",
+                "child": "U"
+              },
+              {
+                "parent": "V",
+                "child": "U"
+              },
+              {
+                "parent": "S",
+                "child": "W"
+              },
+              {
+                "parent": "R",
+                "child": "W"
+              }
+            ],
+            "spouses": [
+              [
+                "R",
+                "S"
+              ],
+              [
+                "T",
+                "V"
+              ]
+            ],
+            "genders": {
+              "R": "F",
+              "S": "M",
+              "T": "M",
+              "U": "M",
+              "V": "F",
+              "W": "F"
+            }
+          },
+          "asks": {
+            "a": "V",
+            "b": "W"
+          }
+        }
       },
       "options": [
         {
@@ -5512,7 +7222,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "H is the grandson of I.",
+            "G is the mother-in-law of E.",
+            "F is the sister-in-law of E."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "I",
+                "child": "D"
+              },
+              {
+                "parent": "G",
+                "child": "D"
+              },
+              {
+                "parent": "I",
+                "child": "F"
+              },
+              {
+                "parent": "G",
+                "child": "F"
+              },
+              {
+                "parent": "D",
+                "child": "H"
+              },
+              {
+                "parent": "E",
+                "child": "H"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "E"
+              ],
+              [
+                "G",
+                "I"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "F",
+              "G": "F",
+              "H": "M",
+              "I": "M"
+            }
+          },
+          "asks": {
+            "a": "H",
+            "b": "F"
+          }
+        }
       },
       "options": [
         {
@@ -5575,7 +7351,73 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-1",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "F is the nephew of G.",
+            "I is the father of H.",
+            "H is the husband of E."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "H",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "I",
+                "child": "G"
+              },
+              {
+                "parent": "D",
+                "child": "G"
+              },
+              {
+                "parent": "I",
+                "child": "H"
+              },
+              {
+                "parent": "D",
+                "child": "H"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "I"
+              ],
+              [
+                "E",
+                "H"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "F",
+              "H": "M",
+              "I": "M"
+            }
+          },
+          "asks": {
+            "a": "E",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -5701,7 +7543,84 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "statements": [
+            "I is the sister of F.",
+            "F is the father of H.",
+            "H is the daughter of G.",
+            "E is the wife of J."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "J",
+                "child": "D"
+              },
+              {
+                "parent": "E",
+                "child": "D"
+              },
+              {
+                "parent": "J",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "F",
+                "child": "H"
+              },
+              {
+                "parent": "G",
+                "child": "H"
+              },
+              {
+                "parent": "J",
+                "child": "I"
+              },
+              {
+                "parent": "E",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "E",
+                "J"
+              ],
+              [
+                "F",
+                "G"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "M",
+              "G": "F",
+              "H": "F",
+              "I": "F",
+              "J": "M"
+            }
+          },
+          "asks": {
+            "a": "G",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -5764,7 +7683,83 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q"
+          ],
+          "statements": [
+            "O is the brother-in-law of M.",
+            "P is the son of K.",
+            "N is the father of L."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "N",
+                "child": "L"
+              },
+              {
+                "parent": "K",
+                "child": "L"
+              },
+              {
+                "parent": "N",
+                "child": "O"
+              },
+              {
+                "parent": "K",
+                "child": "O"
+              },
+              {
+                "parent": "N",
+                "child": "P"
+              },
+              {
+                "parent": "K",
+                "child": "P"
+              },
+              {
+                "parent": "P",
+                "child": "Q"
+              },
+              {
+                "parent": "M",
+                "child": "Q"
+              }
+            ],
+            "spouses": [
+              [
+                "K",
+                "N"
+              ],
+              [
+                "M",
+                "P"
+              ]
+            ],
+            "genders": {
+              "K": "F",
+              "L": "F",
+              "M": "F",
+              "N": "M",
+              "O": "M",
+              "P": "M",
+              "Q": "F"
+            }
+          },
+          "asks": {
+            "a": "L",
+            "b": "O"
+          }
+        }
       },
       "options": [
         {
@@ -5827,7 +7822,84 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "statements": [
+            "G is the daughter of I.",
+            "F is the brother of E.",
+            "H is the father of E.",
+            "J is the wife of I."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "H",
+                "child": "E"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "H",
+                "child": "F"
+              },
+              {
+                "parent": "D",
+                "child": "F"
+              },
+              {
+                "parent": "I",
+                "child": "G"
+              },
+              {
+                "parent": "J",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "I"
+              },
+              {
+                "parent": "D",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "H"
+              ],
+              [
+                "I",
+                "J"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "F",
+              "H": "M",
+              "I": "M",
+              "J": "F"
+            }
+          },
+          "asks": {
+            "a": "D",
+            "b": "H"
+          }
+        }
       },
       "options": [
         {
@@ -5890,7 +7962,84 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "U",
+            "V"
+          ],
+          "statements": [
+            "S is the son of R.",
+            "Q is the grandfather of P.",
+            "T is the brother of V.",
+            "P is the niece of T."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "P"
+              },
+              {
+                "parent": "U",
+                "child": "P"
+              },
+              {
+                "parent": "Q",
+                "child": "S"
+              },
+              {
+                "parent": "R",
+                "child": "S"
+              },
+              {
+                "parent": "Q",
+                "child": "T"
+              },
+              {
+                "parent": "R",
+                "child": "T"
+              },
+              {
+                "parent": "Q",
+                "child": "V"
+              },
+              {
+                "parent": "R",
+                "child": "V"
+              }
+            ],
+            "spouses": [
+              [
+                "Q",
+                "R"
+              ],
+              [
+                "S",
+                "U"
+              ]
+            ],
+            "genders": {
+              "P": "F",
+              "Q": "M",
+              "R": "F",
+              "S": "M",
+              "T": "M",
+              "U": "F",
+              "V": "F"
+            }
+          },
+          "asks": {
+            "a": "U",
+            "b": "R"
+          }
+        }
       },
       "options": [
         {
@@ -6079,7 +8228,84 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "statements": [
+            "L is the daughter of O.",
+            "P is the brother of M.",
+            "O is the wife of J.",
+            "N is the daughter of P."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "J",
+                "child": "L"
+              },
+              {
+                "parent": "O",
+                "child": "L"
+              },
+              {
+                "parent": "J",
+                "child": "M"
+              },
+              {
+                "parent": "O",
+                "child": "M"
+              },
+              {
+                "parent": "P",
+                "child": "N"
+              },
+              {
+                "parent": "K",
+                "child": "N"
+              },
+              {
+                "parent": "J",
+                "child": "P"
+              },
+              {
+                "parent": "O",
+                "child": "P"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "O"
+              ],
+              [
+                "K",
+                "P"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "F",
+              "L": "F",
+              "M": "M",
+              "N": "F",
+              "O": "F",
+              "P": "M"
+            }
+          },
+          "asks": {
+            "a": "L",
+            "b": "K"
+          }
+        }
       },
       "options": [
         {
@@ -6142,7 +8368,83 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-3"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "statements": [
+            "H is the son of E.",
+            "J is the brother-in-law of G.",
+            "I is the grandmother of F."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "D"
+              },
+              {
+                "parent": "I",
+                "child": "D"
+              },
+              {
+                "parent": "H",
+                "child": "F"
+              },
+              {
+                "parent": "G",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "H"
+              },
+              {
+                "parent": "I",
+                "child": "H"
+              },
+              {
+                "parent": "E",
+                "child": "J"
+              },
+              {
+                "parent": "I",
+                "child": "J"
+              }
+            ],
+            "spouses": [
+              [
+                "E",
+                "I"
+              ],
+              [
+                "G",
+                "H"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "M",
+              "F": "F",
+              "G": "F",
+              "H": "M",
+              "I": "F",
+              "J": "M"
+            }
+          },
+          "asks": {
+            "a": "G",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -6205,7 +8507,84 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-3"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-3",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J"
+          ],
+          "statements": [
+            "I is female.",
+            "J is the uncle of F.",
+            "E is the daughter of I.",
+            "H is the son of G."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "G",
+                "child": "E"
+              },
+              {
+                "parent": "I",
+                "child": "E"
+              },
+              {
+                "parent": "H",
+                "child": "F"
+              },
+              {
+                "parent": "D",
+                "child": "F"
+              },
+              {
+                "parent": "G",
+                "child": "H"
+              },
+              {
+                "parent": "I",
+                "child": "H"
+              },
+              {
+                "parent": "G",
+                "child": "J"
+              },
+              {
+                "parent": "I",
+                "child": "J"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "H"
+              ],
+              [
+                "G",
+                "I"
+              ]
+            ],
+            "genders": {
+              "D": "F",
+              "E": "F",
+              "F": "F",
+              "G": "M",
+              "H": "M",
+              "I": "F",
+              "J": "M"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -6394,7 +8773,101 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W",
+            "X"
+          ],
+          "statements": [
+            "X is the niece of P.",
+            "R is the aunt of V.",
+            "T is the son-in-law of Q.",
+            "S is the brother-in-law of T.",
+            "U is the father-in-law of T."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "U",
+                "child": "P"
+              },
+              {
+                "parent": "Q",
+                "child": "P"
+              },
+              {
+                "parent": "U",
+                "child": "S"
+              },
+              {
+                "parent": "Q",
+                "child": "S"
+              },
+              {
+                "parent": "P",
+                "child": "V"
+              },
+              {
+                "parent": "T",
+                "child": "V"
+              },
+              {
+                "parent": "S",
+                "child": "W"
+              },
+              {
+                "parent": "R",
+                "child": "W"
+              },
+              {
+                "parent": "S",
+                "child": "X"
+              },
+              {
+                "parent": "R",
+                "child": "X"
+              }
+            ],
+            "spouses": [
+              [
+                "P",
+                "T"
+              ],
+              [
+                "Q",
+                "U"
+              ],
+              [
+                "R",
+                "S"
+              ]
+            ],
+            "genders": {
+              "P": "F",
+              "Q": "F",
+              "R": "F",
+              "S": "M",
+              "T": "M",
+              "U": "M",
+              "V": "M",
+              "W": "M",
+              "X": "F"
+            }
+          },
+          "asks": {
+            "a": "Q",
+            "b": "R"
+          }
+        }
       },
       "options": [
         {
@@ -6520,7 +8993,102 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "statements": [
+            "F is the mother-in-law of H.",
+            "F is the wife of G.",
+            "J is the father of L.",
+            "F is the grandmother of D.",
+            "K is the son of J.",
+            "I is the mother of K."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "D"
+              },
+              {
+                "parent": "H",
+                "child": "D"
+              },
+              {
+                "parent": "G",
+                "child": "E"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              },
+              {
+                "parent": "G",
+                "child": "J"
+              },
+              {
+                "parent": "F",
+                "child": "J"
+              },
+              {
+                "parent": "J",
+                "child": "K"
+              },
+              {
+                "parent": "I",
+                "child": "K"
+              },
+              {
+                "parent": "J",
+                "child": "L"
+              },
+              {
+                "parent": "I",
+                "child": "L"
+              }
+            ],
+            "spouses": [
+              [
+                "E",
+                "H"
+              ],
+              [
+                "F",
+                "G"
+              ],
+              [
+                "I",
+                "J"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "F",
+              "G": "M",
+              "H": "M",
+              "I": "F",
+              "J": "M",
+              "K": "M",
+              "L": "F"
+            }
+          },
+          "asks": {
+            "a": "H",
+            "b": "J"
+          }
+        }
       },
       "options": [
         {
@@ -6583,7 +9151,102 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "statements": [
+            "I is the wife of D.",
+            "E is the niece of L.",
+            "J is the grandson of H.",
+            "K is the grandfather of E.",
+            "D is the brother-in-law of G.",
+            "J is the nephew of L."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "K",
+                "child": "D"
+              },
+              {
+                "parent": "H",
+                "child": "D"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "I",
+                "child": "E"
+              },
+              {
+                "parent": "L",
+                "child": "F"
+              },
+              {
+                "parent": "G",
+                "child": "F"
+              },
+              {
+                "parent": "D",
+                "child": "J"
+              },
+              {
+                "parent": "I",
+                "child": "J"
+              },
+              {
+                "parent": "K",
+                "child": "L"
+              },
+              {
+                "parent": "H",
+                "child": "L"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "I"
+              ],
+              [
+                "G",
+                "L"
+              ],
+              [
+                "H",
+                "K"
+              ]
+            ],
+            "genders": {
+              "D": "M",
+              "E": "F",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F",
+              "J": "M",
+              "K": "M",
+              "L": "F"
+            }
+          },
+          "asks": {
+            "a": "L",
+            "b": "G"
+          }
+        }
       },
       "options": [
         {
@@ -6709,7 +9372,101 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "C is the uncle of I.",
+            "H is the mother-in-law of F.",
+            "G is the father of C.",
+            "E is the daughter of D.",
+            "A is the sister-in-law of D."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "B"
+              },
+              {
+                "parent": "G",
+                "child": "C"
+              },
+              {
+                "parent": "H",
+                "child": "C"
+              },
+              {
+                "parent": "G",
+                "child": "D"
+              },
+              {
+                "parent": "H",
+                "child": "D"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              },
+              {
+                "parent": "D",
+                "child": "I"
+              },
+              {
+                "parent": "F",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "C"
+              ],
+              [
+                "D",
+                "F"
+              ],
+              [
+                "G",
+                "H"
+              ]
+            ],
+            "genders": {
+              "A": "F",
+              "B": "F",
+              "C": "M",
+              "D": "M",
+              "E": "F",
+              "F": "F",
+              "G": "M",
+              "H": "F",
+              "I": "M"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "I"
+          }
+        }
       },
       "options": [
         {
@@ -6772,7 +9529,103 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "statements": [
+            "R is the son of T.",
+            "S is the niece of U.",
+            "Y is the aunt of V.",
+            "Z is female.",
+            "Y is the sister-in-law of W.",
+            "S is the granddaughter of Z.",
+            "V is male."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "T",
+                "child": "R"
+              },
+              {
+                "parent": "Z",
+                "child": "R"
+              },
+              {
+                "parent": "R",
+                "child": "S"
+              },
+              {
+                "parent": "Y",
+                "child": "S"
+              },
+              {
+                "parent": "W",
+                "child": "V"
+              },
+              {
+                "parent": "U",
+                "child": "V"
+              },
+              {
+                "parent": "T",
+                "child": "W"
+              },
+              {
+                "parent": "Z",
+                "child": "W"
+              },
+              {
+                "parent": "W",
+                "child": "X"
+              },
+              {
+                "parent": "U",
+                "child": "X"
+              }
+            ],
+            "spouses": [
+              [
+                "R",
+                "Y"
+              ],
+              [
+                "T",
+                "Z"
+              ],
+              [
+                "U",
+                "W"
+              ]
+            ],
+            "genders": {
+              "R": "M",
+              "S": "F",
+              "T": "M",
+              "U": "F",
+              "V": "M",
+              "W": "M",
+              "X": "F",
+              "Y": "F",
+              "Z": "F"
+            }
+          },
+          "asks": {
+            "a": "Y",
+            "b": "T"
+          }
+        }
       },
       "options": [
         {
@@ -6835,7 +9688,101 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-5",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "C is the wife of G.",
+            "G is the brother-in-law of B.",
+            "D is the wife of E.",
+            "H is the daughter of A.",
+            "F is the son of G."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "E",
+                "child": "A"
+              },
+              {
+                "parent": "D",
+                "child": "A"
+              },
+              {
+                "parent": "G",
+                "child": "F"
+              },
+              {
+                "parent": "C",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "G"
+              },
+              {
+                "parent": "D",
+                "child": "G"
+              },
+              {
+                "parent": "A",
+                "child": "H"
+              },
+              {
+                "parent": "B",
+                "child": "H"
+              },
+              {
+                "parent": "G",
+                "child": "I"
+              },
+              {
+                "parent": "C",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "B"
+              ],
+              [
+                "C",
+                "G"
+              ],
+              [
+                "D",
+                "E"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "F",
+              "D": "F",
+              "E": "M",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "C",
+            "b": "E"
+          }
+        }
       },
       "options": [
         {
@@ -6898,7 +9845,102 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "P",
+            "Q",
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W",
+            "X"
+          ],
+          "statements": [
+            "S is the cousin of U.",
+            "P is the grandfather of S.",
+            "Q is the husband of W.",
+            "Q is the father of U.",
+            "Q is the brother-in-law of X.",
+            "R is the son of V."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "X",
+                "child": "R"
+              },
+              {
+                "parent": "V",
+                "child": "R"
+              },
+              {
+                "parent": "X",
+                "child": "S"
+              },
+              {
+                "parent": "V",
+                "child": "S"
+              },
+              {
+                "parent": "W",
+                "child": "U"
+              },
+              {
+                "parent": "Q",
+                "child": "U"
+              },
+              {
+                "parent": "P",
+                "child": "W"
+              },
+              {
+                "parent": "T",
+                "child": "W"
+              },
+              {
+                "parent": "P",
+                "child": "X"
+              },
+              {
+                "parent": "T",
+                "child": "X"
+              }
+            ],
+            "spouses": [
+              [
+                "P",
+                "T"
+              ],
+              [
+                "Q",
+                "W"
+              ],
+              [
+                "V",
+                "X"
+              ]
+            ],
+            "genders": {
+              "P": "M",
+              "Q": "M",
+              "R": "M",
+              "S": "F",
+              "T": "F",
+              "U": "M",
+              "V": "F",
+              "W": "F",
+              "X": "M"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "Q"
+          }
+        }
       },
       "options": [
         {
@@ -6961,7 +10003,102 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "E is the daughter of F.",
+            "B is the mother of H.",
+            "C is the mother-in-law of F.",
+            "B is the daughter of G.",
+            "H is the nephew of D.",
+            "C is the grandmother of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "D",
+                "child": "A"
+              },
+              {
+                "parent": "F",
+                "child": "A"
+              },
+              {
+                "parent": "G",
+                "child": "B"
+              },
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "G",
+                "child": "D"
+              },
+              {
+                "parent": "C",
+                "child": "D"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              },
+              {
+                "parent": "F",
+                "child": "E"
+              },
+              {
+                "parent": "B",
+                "child": "H"
+              },
+              {
+                "parent": "I",
+                "child": "H"
+              }
+            ],
+            "spouses": [
+              [
+                "B",
+                "I"
+              ],
+              [
+                "C",
+                "G"
+              ],
+              [
+                "D",
+                "F"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "F",
+              "D": "M",
+              "E": "F",
+              "F": "F",
+              "G": "M",
+              "H": "M",
+              "I": "M"
+            }
+          },
+          "asks": {
+            "a": "G",
+            "b": "I"
+          }
+        }
       },
       "options": [
         {
@@ -7024,7 +10161,100 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R"
+          ],
+          "statements": [
+            "O is the mother-in-law of M.",
+            "R is the husband of Q.",
+            "P is the brother of K.",
+            "J is the daughter of L."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "L",
+                "child": "J"
+              },
+              {
+                "parent": "O",
+                "child": "J"
+              },
+              {
+                "parent": "R",
+                "child": "K"
+              },
+              {
+                "parent": "Q",
+                "child": "K"
+              },
+              {
+                "parent": "J",
+                "child": "N"
+              },
+              {
+                "parent": "M",
+                "child": "N"
+              },
+              {
+                "parent": "R",
+                "child": "P"
+              },
+              {
+                "parent": "Q",
+                "child": "P"
+              },
+              {
+                "parent": "L",
+                "child": "R"
+              },
+              {
+                "parent": "O",
+                "child": "R"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "M"
+              ],
+              [
+                "L",
+                "O"
+              ],
+              [
+                "Q",
+                "R"
+              ]
+            ],
+            "genders": {
+              "J": "F",
+              "K": "F",
+              "L": "M",
+              "M": "M",
+              "N": "M",
+              "O": "F",
+              "P": "M",
+              "Q": "F",
+              "R": "M"
+            }
+          },
+          "asks": {
+            "a": "M",
+            "b": "R"
+          }
+        }
       },
       "options": [
         {
@@ -7087,7 +10317,101 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4"
+        "variant_family": "BLD-reas-family-tree-puzzle-with-generations-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U",
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "statements": [
+            "R is the nephew of S.",
+            "U is the wife of T.",
+            "U is the mother of Z.",
+            "X is the husband of W.",
+            "S is the uncle of Y."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "X",
+                "child": "R"
+              },
+              {
+                "parent": "W",
+                "child": "R"
+              },
+              {
+                "parent": "Z",
+                "child": "V"
+              },
+              {
+                "parent": "S",
+                "child": "V"
+              },
+              {
+                "parent": "T",
+                "child": "X"
+              },
+              {
+                "parent": "U",
+                "child": "X"
+              },
+              {
+                "parent": "X",
+                "child": "Y"
+              },
+              {
+                "parent": "W",
+                "child": "Y"
+              },
+              {
+                "parent": "T",
+                "child": "Z"
+              },
+              {
+                "parent": "U",
+                "child": "Z"
+              }
+            ],
+            "spouses": [
+              [
+                "S",
+                "Z"
+              ],
+              [
+                "T",
+                "U"
+              ],
+              [
+                "W",
+                "X"
+              ]
+            ],
+            "genders": {
+              "R": "M",
+              "S": "M",
+              "T": "M",
+              "U": "F",
+              "V": "M",
+              "W": "F",
+              "X": "M",
+              "Y": "F",
+              "Z": "F"
+            }
+          },
+          "asks": {
+            "a": "V",
+            "b": "W"
+          }
+        }
       },
       "options": [
         {
@@ -7151,7 +10475,101 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-01"
+        "variant_family": "QRGBLD-TREE-01",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R"
+          ],
+          "statements": [
+            "Q is the grandmother of R.",
+            "J is the son-in-law of P.",
+            "O is the cousin of M.",
+            "O is the niece of N.",
+            "K is male."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "P",
+                "child": "K"
+              },
+              {
+                "parent": "Q",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              },
+              {
+                "parent": "J",
+                "child": "M"
+              },
+              {
+                "parent": "P",
+                "child": "N"
+              },
+              {
+                "parent": "Q",
+                "child": "N"
+              },
+              {
+                "parent": "K",
+                "child": "O"
+              },
+              {
+                "parent": "L",
+                "child": "O"
+              },
+              {
+                "parent": "K",
+                "child": "R"
+              },
+              {
+                "parent": "L",
+                "child": "R"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "N"
+              ],
+              [
+                "K",
+                "L"
+              ],
+              [
+                "P",
+                "Q"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "M",
+              "L": "F",
+              "M": "M",
+              "N": "F",
+              "O": "F",
+              "P": "M",
+              "Q": "F",
+              "R": "M"
+            }
+          },
+          "asks": {
+            "a": "J",
+            "b": "Q"
+          }
+        }
       },
       "options": [
         {
@@ -7215,7 +10633,101 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-01"
+        "variant_family": "QRGBLD-TREE-01",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R"
+          ],
+          "statements": [
+            "Q is the grandmother of R.",
+            "J is the son-in-law of P.",
+            "O is the cousin of M.",
+            "O is the niece of N.",
+            "K is male."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "P",
+                "child": "K"
+              },
+              {
+                "parent": "Q",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              },
+              {
+                "parent": "J",
+                "child": "M"
+              },
+              {
+                "parent": "P",
+                "child": "N"
+              },
+              {
+                "parent": "Q",
+                "child": "N"
+              },
+              {
+                "parent": "K",
+                "child": "O"
+              },
+              {
+                "parent": "L",
+                "child": "O"
+              },
+              {
+                "parent": "K",
+                "child": "R"
+              },
+              {
+                "parent": "L",
+                "child": "R"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "N"
+              ],
+              [
+                "K",
+                "L"
+              ],
+              [
+                "P",
+                "Q"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "M",
+              "L": "F",
+              "M": "M",
+              "N": "F",
+              "O": "F",
+              "P": "M",
+              "Q": "F",
+              "R": "M"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "J"
+          }
+        }
       },
       "options": [
         {
@@ -7279,7 +10791,101 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-01"
+        "variant_family": "QRGBLD-TREE-01",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "J",
+            "K",
+            "L",
+            "M",
+            "N",
+            "O",
+            "P",
+            "Q",
+            "R"
+          ],
+          "statements": [
+            "Q is the grandmother of R.",
+            "J is the son-in-law of P.",
+            "O is the cousin of M.",
+            "O is the niece of N.",
+            "K is male."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "P",
+                "child": "K"
+              },
+              {
+                "parent": "Q",
+                "child": "K"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              },
+              {
+                "parent": "J",
+                "child": "M"
+              },
+              {
+                "parent": "P",
+                "child": "N"
+              },
+              {
+                "parent": "Q",
+                "child": "N"
+              },
+              {
+                "parent": "K",
+                "child": "O"
+              },
+              {
+                "parent": "L",
+                "child": "O"
+              },
+              {
+                "parent": "K",
+                "child": "R"
+              },
+              {
+                "parent": "L",
+                "child": "R"
+              }
+            ],
+            "spouses": [
+              [
+                "J",
+                "N"
+              ],
+              [
+                "K",
+                "L"
+              ],
+              [
+                "P",
+                "Q"
+              ]
+            ],
+            "genders": {
+              "J": "M",
+              "K": "M",
+              "L": "F",
+              "M": "M",
+              "N": "F",
+              "O": "F",
+              "P": "M",
+              "Q": "F",
+              "R": "M"
+            }
+          },
+          "asks": {
+            "a": "K",
+            "b": "N"
+          }
+        }
       },
       "options": [
         {
@@ -7407,7 +11013,102 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-02"
+        "variant_family": "QRGBLD-TREE-02",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "D is the sister-in-law of C.",
+            "C is the father of F.",
+            "A is the grandfather of I.",
+            "I is the daughter of E.",
+            "I is the granddaughter of H.",
+            "G is the son of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "G",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "C"
+              },
+              {
+                "parent": "H",
+                "child": "C"
+              },
+              {
+                "parent": "C",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "A",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              },
+              {
+                "parent": "C",
+                "child": "I"
+              },
+              {
+                "parent": "E",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "H"
+              ],
+              [
+                "C",
+                "E"
+              ],
+              [
+                "D",
+                "G"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "M",
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "F",
+            "b": "G"
+          }
+        }
       },
       "options": [
         {
@@ -7471,7 +11172,102 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-02"
+        "variant_family": "QRGBLD-TREE-02",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "D is the sister-in-law of C.",
+            "C is the father of F.",
+            "A is the grandfather of I.",
+            "I is the daughter of E.",
+            "I is the granddaughter of H.",
+            "G is the son of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "G",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "C"
+              },
+              {
+                "parent": "H",
+                "child": "C"
+              },
+              {
+                "parent": "C",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "A",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              },
+              {
+                "parent": "C",
+                "child": "I"
+              },
+              {
+                "parent": "E",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "H"
+              ],
+              [
+                "C",
+                "E"
+              ],
+              [
+                "D",
+                "G"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "M",
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "A",
+            "b": "D"
+          }
+        }
       },
       "options": [
         {
@@ -7535,7 +11331,102 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-02"
+        "variant_family": "QRGBLD-TREE-02",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "D is the sister-in-law of C.",
+            "C is the father of F.",
+            "A is the grandfather of I.",
+            "I is the daughter of E.",
+            "I is the granddaughter of H.",
+            "G is the son of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "G",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "C"
+              },
+              {
+                "parent": "H",
+                "child": "C"
+              },
+              {
+                "parent": "C",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "A",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              },
+              {
+                "parent": "C",
+                "child": "I"
+              },
+              {
+                "parent": "E",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "H"
+              ],
+              [
+                "C",
+                "E"
+              ],
+              [
+                "D",
+                "G"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "M",
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "F"
+          }
+        }
       },
       "options": [
         {
@@ -7599,7 +11490,102 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGBLD-TREE-02"
+        "variant_family": "QRGBLD-TREE-02",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I"
+          ],
+          "statements": [
+            "D is the sister-in-law of C.",
+            "C is the father of F.",
+            "A is the grandfather of I.",
+            "I is the daughter of E.",
+            "I is the granddaughter of H.",
+            "G is the son of A."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "G",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "B"
+              },
+              {
+                "parent": "A",
+                "child": "C"
+              },
+              {
+                "parent": "H",
+                "child": "C"
+              },
+              {
+                "parent": "C",
+                "child": "F"
+              },
+              {
+                "parent": "E",
+                "child": "F"
+              },
+              {
+                "parent": "A",
+                "child": "G"
+              },
+              {
+                "parent": "H",
+                "child": "G"
+              },
+              {
+                "parent": "C",
+                "child": "I"
+              },
+              {
+                "parent": "E",
+                "child": "I"
+              }
+            ],
+            "spouses": [
+              [
+                "A",
+                "H"
+              ],
+              [
+                "C",
+                "E"
+              ],
+              [
+                "D",
+                "G"
+              ]
+            ],
+            "genders": {
+              "A": "M",
+              "B": "F",
+              "C": "M",
+              "D": "F",
+              "E": "F",
+              "F": "M",
+              "G": "M",
+              "H": "F",
+              "I": "F"
+            }
+          },
+          "asks": {
+            "a": "H",
+            "b": "E"
+          }
+        }
       },
       "options": [
         {
@@ -8047,7 +12033,45 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-2"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-2",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "L",
+            "M",
+            "N"
+          ],
+          "statements": [
+            "L is the mother of M.",
+            "M is the child of N."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "L",
+                "child": "M"
+              },
+              {
+                "parent": "N",
+                "child": "M"
+              }
+            ],
+            "spouses": [
+              [
+                "L",
+                "N"
+              ]
+            ],
+            "genders": {
+              "L": "F",
+              "N": "M"
+            }
+          },
+          "asks": {
+            "a": "N",
+            "b": "L"
+          }
+        }
       },
       "options": [
         {
@@ -8436,7 +12460,47 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "R",
+            "S",
+            "T",
+            "U"
+          ],
+          "statements": [
+            "R is the son of S.",
+            "S is the son of T.",
+            "T is the mother of U."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "S",
+                "child": "R"
+              },
+              {
+                "parent": "T",
+                "child": "S"
+              },
+              {
+                "parent": "T",
+                "child": "U"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "R": "M",
+              "S": "M",
+              "T": "F"
+            }
+          },
+          "asks": {
+            "a": "R",
+            "b": "U"
+          }
+        }
       },
       "options": [
         {
@@ -8501,7 +12565,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "statements": [
+            "B is the child of C.",
+            "C is the mother of D.",
+            "D is the husband of E."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "C",
+                "child": "D"
+              }
+            ],
+            "spouses": [
+              [
+                "D",
+                "E"
+              ]
+            ],
+            "genders": {
+              "C": "F",
+              "D": "M",
+              "E": "F"
+            }
+          },
+          "asks": {
+            "a": "E",
+            "b": "B"
+          }
+        }
       },
       "options": [
         {
@@ -8761,7 +12866,46 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-4",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "statements": [
+            "B is the son of C.",
+            "C is the child of D.",
+            "D is the mother of E."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "C"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "B": "M",
+              "D": "F"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "E"
+          }
+        }
       },
       "options": [
         {
@@ -9287,7 +13431,66 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-6"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-6",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "G"
+          ],
+          "statements": [
+            "B is the mother of C.",
+            "C is the sibling of D.",
+            "D is the sister of E.",
+            "E is the child of G."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "B",
+                "child": "C"
+              },
+              {
+                "parent": "G",
+                "child": "C"
+              },
+              {
+                "parent": "B",
+                "child": "D"
+              },
+              {
+                "parent": "G",
+                "child": "D"
+              },
+              {
+                "parent": "B",
+                "child": "E"
+              },
+              {
+                "parent": "G",
+                "child": "E"
+              }
+            ],
+            "spouses": [
+              [
+                "B",
+                "G"
+              ]
+            ],
+            "genders": {
+              "B": "F",
+              "D": "F",
+              "G": "M"
+            }
+          },
+          "asks": {
+            "a": "B",
+            "b": "G"
+          }
+        }
       },
       "options": [
         {
@@ -9419,7 +13622,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "BLD-reas-relation-with-gender-ambiguity-6"
+        "variant_family": "BLD-reas-relation-with-gender-ambiguity-6",
+        "interaction": {
+          "kind": "family_tree",
+          "persons": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "statements": [
+            "A is the sister of B.",
+            "B is the daughter of C.",
+            "C is the daughter of D.",
+            "D is the parent of E."
+          ],
+          "tree": {
+            "parents": [
+              {
+                "parent": "C",
+                "child": "A"
+              },
+              {
+                "parent": "C",
+                "child": "B"
+              },
+              {
+                "parent": "D",
+                "child": "C"
+              },
+              {
+                "parent": "D",
+                "child": "E"
+              }
+            ],
+            "spouses": [],
+            "genders": {
+              "A": "F",
+              "B": "F",
+              "C": "F"
+            }
+          },
+          "asks": {
+            "a": "A",
+            "b": "E"
+          }
+        }
       },
       "options": [
         {

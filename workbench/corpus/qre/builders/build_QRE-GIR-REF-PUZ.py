@@ -9,7 +9,7 @@ Calibrated (pattern / difficulty only) against the reasoning reference books.
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random  # noqa: E402
-from qrref_common import GirBatch, questions_clean  # noqa: E402
+from qrref_common import GirBatch, questions_clean, board_for_set  # noqa: E402
 from gira_engine import P, A, solve, length_cue  # noqa: E402
 from gira_geo import Line, Circle, Grid  # noqa: E402
 from gira_arr import make_puzzle, questions_for, anchor_hint, letters, pnames, Match  # noqa: E402
@@ -156,17 +156,27 @@ SPECS = {
 }
 
 
+def board_kind(geo):
+    """CI2-a: a person row / table is a seating board; floors, boxes, schedules, dates, years and
+    category matching are grids."""
+    if isinstance(geo, Circle) or (isinstance(geo, Line) and geo.kind == "row"):
+        return "board_seating"
+    return "board_grid"
+
+
 def emit_set(M, band, level, geo, w, clues, qs, gid, topic):
     stim = geo.intro() + "\n\n" + "\n".join(f"- {c.text}" for c in clues)
     hint = anchor_hint(geo, clues)
+    qids = []
     for q in qs:
         steps = [f"Exhaustive enumeration over {geo.space_note()} leaves exactly one arrangement that satisfies all "
                  f"{len(clues)} conditions."]
         if hint:
             steps.append(hint)
         steps += [f"Solved arrangement — {geo.describe(w)}.", q["how"]]
-        X.mcq(M, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"], steps,
-              "Unique arrangement by case elimination", q["trap"], group=gid)
+        qids.append(X.mcq(M, band, level, stim + "\n\n" + q["q"], q["correct"], q["wrongs"], steps,
+                          "Unique arrangement by case elimination", q["trap"], group=gid))
+    board_for_set(X, qids, gid, board_kind(geo), geo, w, clues)  # CNT-IPL-2 (CI2-a/d)
 
 
 def set_echoes(M, geo, clues, qs):
@@ -256,6 +266,8 @@ def ds_sets():
         info = geo.intro() + ((" " + " ".join(c.text for c in base)) if base else "")
         stim = f"{DS_HEAD}\n\nCommon information: {info}"
         gid = f"QRGPUZ-DSN-{si + 1:02d}"
+        X.ix.add([gid], board_kind(geo), None, "data-sufficiency set: the common information admits several "
+                 "arrangements by design, so there is no single board solution", gid)  # CNT-IPL-2
         for want, (qt, S1, S2, (s1, s2, s12), (b, c1, c2, c12)) in zip(wants, found):
             others = [k for k in DS_OPTS if k != want]
             for _ in range(60):
