@@ -24,9 +24,13 @@ from __future__ import annotations
 
 import logging
 import math
+import threading
 import uuid as _uuid
-from typing import Any
+from concurrent.futures import Future, ThreadPoolExecutor
+from typing import Any, Callable
 from datetime import datetime, timedelta, timezone
+
+from cachetools import TTLCache
 
 from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
@@ -134,6 +138,35 @@ def _read_paged(build, *, op: str) -> list[dict] | None:
     return walk.rows if walk.complete else None
 
 
+#: PERF-SUBJ-1 (PS-d): the most chunk reads the readiness probe runs at once.
+_PROBE_WORKERS = 8
+
+
+def _run_reads(reads: list[Callable[[], Any]], executor: ThreadPoolExecutor | None) -> list[Any]:
+    """Run ``reads`` (each builds its own query) and return their results in
+    ``reads`` order, so a merge over them is deterministic whatever order they
+    finish in. Sequential without an ``executor``. Any exception propagates."""
+    if executor is None or len(reads) < 2:
+        return [read() for read in reads]
+    return _gather([executor.submit(read) for read in reads])
+
+
+def _gather(futures: list[Future]) -> list[Any]:
+    """Results of ``futures`` in order; the first failure raises once every
+    future has finished, so no read is left running behind a failed probe."""
+    results: list[Any] = []
+    error: BaseException | None = None
+    for fut in futures:
+        try:
+            results.append(fut.result())
+        except BaseException as exc:  # noqa: BLE001 — re-raised below, after the rest settle
+            error = error or exc
+            results.append(None)
+    if error is not None:
+        raise error
+    return results
+
+
 def _active_projection_ids(sb, candidate_ids: list[str]) -> frozenset[str]:
     """The subset of ``candidate_ids`` whose PYQ projection is currently active.
 
@@ -151,22 +184,27 @@ def _active_projection_ids(sb, candidate_ids: list[str]) -> frozenset[str]:
         return frozenset()
     found: set[str] = set()
     for chunk in _chunks(list(candidate_ids), _ID_BATCH):
-        rows = safe_required(
-            lambda c=chunk: sb.table("pyq_mock_question_projections")
-            .select("mock_question_id")
-            .eq("sync_status", "active")
-            .in_("mock_question_id", c)
-            .execute(),
-            op="pyq_practice.active_projections",
-            log=logger,
-            allow_empty=True,
-        )
-        if rows is None:
-            # Fail the WHOLE probe on any chunk failure. A partial union would
-            # silently under-report availability instead of surfacing the fault.
-            raise RuntimeError("pyq_practice: could not read active PYQ projections")
-        found.update(r["mock_question_id"] for r in rows)
+        found.update(_active_projection_chunk(sb, chunk))
     return frozenset(found)
+
+
+def _active_projection_chunk(sb, chunk: list[str]) -> set[str]:
+    """One ``_ID_BATCH`` chunk of :func:`_active_projection_ids`. Raises on failure."""
+    rows = safe_required(
+        lambda: sb.table("pyq_mock_question_projections")
+        .select("mock_question_id")
+        .eq("sync_status", "active")
+        .in_("mock_question_id", chunk)
+        .execute(),
+        op="pyq_practice.active_projections",
+        log=logger,
+        allow_empty=True,
+    )
+    if rows is None:
+        # Fail the WHOLE probe on any chunk failure. A partial union would
+        # silently under-report availability instead of surfacing the fault.
+        raise RuntimeError("pyq_practice: could not read active PYQ projections")
+    return {r["mock_question_id"] for r in rows}
 
 
 def _printed_order_meta(sb, pyq_question_ids: list[str]) -> dict[str, dict]:
@@ -286,10 +324,50 @@ _AUTHORED_COUNT_SELECT = (
 )
 
 
-def _authored_bank_query(sb, now_iso: str, select: str = _AUTHORED_SELECT):
+# PERF-SUBJ-1: the readiness probe's authored read. Everything topic-mode
+# selection and the freeze predicate read off an authored row, and nothing else:
+# the authored predicate and level (as above), the readiness facts
+# (question_type, numeric_answer, correct_option_id) and the three metadata keys
+# selection orders and caps by (exam_tier, stimulus_group, variant_family), as
+# JSON paths rather than the whole metadata blob. Reshaped back into
+# ``metadata`` by :func:`_metadata_from_aliases`.
+_METADATA_ALIASES = ("exam_tier", "stimulus_group", "variant_family")
+_PRACTICEABLE_AUTHORED_SELECT = (
+    "id,pyq_question_id,topic_id,microtopic_id,exam_id,reviewer_status,"
+    "valid_until,pyq_year,source_kind,question_type,numeric_answer,correct_option_id,"
+    + ",".join(f"{k}:metadata->{k}" for k in _METADATA_ALIASES)
+)
+
+
+#: Topics per probe authored read: small enough that a chunk is usually one
+#: page (~40 authored rows a topic), so the chunks run side by side instead of
+#: paging one after another. Paging still covers a larger chunk.
+_AUTHORED_PROBE_TOPIC_BATCH = 20
+
+
+def _pgrst_in_list(values: list[str]) -> str:
+    """``("a","b")``: a PostgREST ``in`` list for a filter string, every value
+    double-quoted with ``\\`` and ``"`` escaped, so no value can end the list."""
+    return "(" + ",".join(
+        '"' + str(v).replace("\\", "\\\\").replace('"', '\\"') + '"' for v in values
+    ) + ")"
+
+
+def _metadata_from_aliases(row: dict) -> dict:
+    """A copy of ``row`` with the aliased metadata keys folded back into
+    ``metadata``. A row that already carries a ``metadata`` object (a client
+    that returns whole rows) keeps it; JSON null and an absent key read the
+    same to every consumer (``meta.get(k)``), so absent keys are left out."""
+    out = {k: v for k, v in row.items() if k not in _METADATA_ALIASES}
+    if not isinstance(row.get("metadata"), dict):
+        out["metadata"] = {k: row[k] for k in _METADATA_ALIASES if row.get(k) is not None}
+    return out
+
+
+def _authored_bank_query(sb, now_iso: str, select: str = _AUTHORED_SELECT, count: str | None = None):
     q = (
         sb.table("mock_question_bank")
-        .select(select)
+        .select(select, count=count)
         .in_("reviewer_status", list(_SELECTABLE))
         .in_("question_type", list(_AUTHORED_QUESTION_TYPES))
     )
@@ -333,6 +411,8 @@ def _drop_unservable(rows: list[dict], *, exam_id: str | None) -> list[dict]:
 def _authored_rows_for_targets(
     sb, *, exam_id: str | None, target_ids: list[str], now_iso: str,
     same_tier_only: bool = True, count_only: bool = False,
+    select: str = _AUTHORED_SELECT, executor: ThreadPoolExecutor | None = None,
+    on_fetched: Callable[[list[dict]], None] | None = None, strict: bool = False,
 ) -> list[dict]:
     """Authored rows eligible for ``exam_id`` whose practised level is one of
     ``target_ids``. Empty (and no bank read) for an exam with no topic-exam key
@@ -343,7 +423,16 @@ def _authored_rows_for_targets(
     :data:`_AUTHORED_COUNT_SELECT` projection and range-pages every chunk read
     to exhaustion, so a chunk past PostgREST ``max_rows`` is never truncated.
     The rows it returns carry no question payload: count them, never serve them.
-    The launch read (``count_only=False``) is unchanged."""
+    The launch read (``count_only=False``) is unchanged.
+
+    ``select`` / ``executor`` (PERF-SUBJ-1, readiness probe only): a narrower
+    projection (:data:`_PRACTICEABLE_AUTHORED_SELECT`, reshaped back into
+    ``metadata``), a pool the chunk reads run on concurrently, and
+    ``on_fetched``, called with the raw bank rows before the eligibility
+    filter so follow-up reads can start early. ``strict`` raises on a failed
+    scope/eligibility read instead of reading it as "no authored rows", so the
+    probe can tell a failure from an empty pool (the rows are the same either
+    way). Launch passes none of them and reads exactly as before."""
     ids = [str(t) for t in dict.fromkeys(target_ids) if t]
     if not ids:
         return []
@@ -371,17 +460,42 @@ def _authored_rows_for_targets(
             for r in rows
         ]
 
+    def _read_for_probe(chunk: list[str]) -> list[dict] | None:
+        # The probe reads a whole exam's topics at once, so each chunk is
+        # range-paged to the server's exact total (one unpaged read would stop
+        # at `db-max-rows` and judge a truncated pool), and both level columns
+        # come in one read: an OR of two IN lists, values quoted so no id can
+        # break the filter string. Same rows as the per-column union below.
+        listed = _pgrst_in_list(chunk)
+        rows = _read_paged_exact(
+            lambda f, t: _authored_bank_query(sb, now_iso, select, count="exact")
+            .or_(f"topic_id.in.{listed},microtopic_id.in.{listed}")
+            .order("id")
+            .range(f, t),
+            op="pyq_practice.authored_rows",
+        )
+        return None if rows is None else [_metadata_from_aliases(r) for r in rows]
+
     def _fetch() -> list[dict]:
         found: dict[str, dict] = {}
         # A target sits in `topic_id` or `microtopic_id` (see
         # _topic_target_or_filter); read each column per chunk and union by id.
-        for chunk in _chunks(ids, _ID_BATCH):
-            for col in ("topic_id", "microtopic_id"):
-                rows = _read(chunk, col)
-                if rows is None:
-                    raise RuntimeError("pyq_practice: could not read authored rows")
-                found.update({r["id"]: r for r in rows if r.get("id")})
-        return list(found.values())
+        if select == _AUTHORED_SELECT:
+            reads = [
+                (lambda c=chunk, k=col: _read(c, k))
+                for chunk in _chunks(ids, _ID_BATCH)
+                for col in ("topic_id", "microtopic_id")
+            ]
+        else:
+            reads = [(lambda c=chunk: _read_for_probe(c)) for chunk in _chunks(ids, _AUTHORED_PROBE_TOPIC_BATCH)]
+        for rows in _run_reads(reads, executor):
+            if rows is None:
+                raise RuntimeError("pyq_practice: could not read authored rows")
+            found.update({r["id"]: r for r in rows if r.get("id")})
+        fetched = list(found.values())
+        if on_fetched is not None:
+            on_fetched(fetched)
+        return fetched
 
     wanted = set(ids)
     rows = [
@@ -391,7 +505,7 @@ def _authored_rows_for_targets(
                 sb, exam_id, _fetch, same_tier_only=same_tier_only,
                 # REG-CORPUS-05: topic practice also serves the exam's configured
                 # shared subjects (authored_scope.EXAM_AGNOSTIC_SUBJECTS).
-                include_configured_subjects=True,
+                include_configured_subjects=True, strict=strict,
             ),
             now_iso
         )
@@ -451,23 +565,31 @@ def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
     return _anchors_from_first_stimuli(_pyq_first_stimuli(sb, pyq_ids), rows)
 
 
-def _pyq_first_stimuli(sb, pyq_ids: list[str]) -> dict[str, str]:
+def _pyq_first_stimuli(sb, pyq_ids: list[str], *, executor: ThreadPoolExecutor | None = None) -> dict[str, str]:
     """``bank row id -> pyq_stimulus_id`` of its first lineage stimulus in
     display order. Raises on a read failure."""
-    stimuli: list[dict] = []
-    for chunk in _chunks(pyq_ids, _ID_BATCH):
-        page = safe_required(
-            lambda c=chunk: sb.table("mock_question_stimuli")
-            .select("id,mock_question_id,pyq_stimulus_id,display_order")
-            .in_("mock_question_id", c)
-            .execute(),
-            op="pyq_practice.set_anchors",
-            log=logger,
-            allow_empty=True,
-        )
-        if page is None:
-            raise RuntimeError("pyq_practice: could not read PYQ stimuli to order stimulus sets")
-        stimuli.extend(page)
+    reads = [(lambda c=c: _pyq_stimuli_chunk(sb, c)) for c in _chunks(pyq_ids, _ID_BATCH)]
+    return _first_stimuli([st for part in _run_reads(reads, executor) for st in part])
+
+
+def _pyq_stimuli_chunk(sb, chunk: list[str]) -> list[dict]:
+    """One ``_ID_BATCH`` chunk of :func:`_pyq_first_stimuli`'s read. Raises on failure."""
+    page = safe_required(
+        lambda: sb.table("mock_question_stimuli")
+        .select("id,mock_question_id,pyq_stimulus_id,display_order")
+        .in_("mock_question_id", chunk)
+        .execute(),
+        op="pyq_practice.set_anchors",
+        log=logger,
+        allow_empty=True,
+    )
+    if page is None:
+        raise RuntimeError("pyq_practice: could not read PYQ stimuli to order stimulus sets")
+    return page
+
+
+def _first_stimuli(stimuli: list[dict]) -> dict[str, str]:
+    """``bank row id -> pyq_stimulus_id`` of its first lineage stimulus."""
     first: dict[str, tuple] = {}
     for st in stimuli:
         if not st.get("pyq_stimulus_id"):
@@ -782,6 +904,150 @@ def _snapshot_ready(q: dict | None) -> bool:
     return _snap_servable(snap)
 
 
+# ── PERF-SUBJ-1: the narrow readiness probe ─────────────────────────────────
+#
+# ``_snap_servable(_question_snapshot(q))`` reads five things off a loaded row:
+# ``question_type``, ``pyq_question_id``, ``numeric_answer`` (integer rows),
+# ``correct_option_id`` and whether ``options`` is non-empty. Stimuli, the
+# PYQ metadata records (sequence / interaction) and the paper source type are
+# frozen into the snapshot but never decide servability. The probe therefore
+# reads those bank columns and the option ids, and nothing else.
+
+#: The bank columns :func:`_snap_servable` depends on.
+_PROBE_FACTS = ("id", "pyq_question_id", "question_type", "correct_option_id", "numeric_answer")
+_PROBE_SELECT = ",".join(_PROBE_FACTS)
+
+
+def _probe_verdict(row: dict | None, option_count: int) -> bool:
+    """:func:`_snapshot_ready` from the probe's facts: the same predicate over
+    the same snapshot fields ``_question_snapshot`` would freeze."""
+    if row is None:
+        return False
+    qtype = row["question_type"]
+    return _snap_servable({
+        "question_type": qtype,
+        "pyq_question_id": row.get("pyq_question_id"),
+        "numeric_answer": _numeric_answer_spec(row) if qtype == "integer" else None,
+        "options": [True] * option_count,
+        "correct_option_id": row.get("correct_option_id"),
+    })
+
+
+def _probe_bank_chunk(sb, chunk: list[str]) -> list[dict]:
+    rows = safe_required(
+        lambda: sb.table("mock_question_bank").select(_PROBE_SELECT).in_("id", chunk).execute(),
+        op="pyq_practice.readiness_probe.bank",
+        log=logger,
+        allow_empty=True,
+    )
+    if rows is None:
+        raise RuntimeError("pyq_practice: readiness probe could not read bank rows")
+    return rows
+
+
+def _read_paged_exact(build, *, op: str) -> list[dict] | None:
+    """:func:`_read_paged` for a query selected with ``count="exact"``: the walk
+    stops once it holds the server's own total (no trailing empty page), and
+    rows short of that total read as a failure. ``None`` on any failure."""
+    def fetch(f: int, t: int) -> Any:
+        try:
+            res = build(f, t).execute()
+        except Exception as exc:  # noqa: BLE001 — reported as a failed read
+            logger.warning("db_op_failed op=%s err=%r", op, exc)
+            return None
+        return res if getattr(res, "data", None) is not None else None
+
+    walk = paginate(fetch, page_size=_PAGE, operation=op)
+    return None if walk.truncated else walk.rows
+
+
+def _probe_option_chunk(sb, chunk: list[str]) -> dict[str, int]:
+    """``question_id -> option count`` for one chunk. Range-paged with an exact
+    count; anything short of the server's own total raises (fail closed)."""
+    rows = _read_paged_exact(
+        lambda f, t: sb.table("mock_question_options")
+        .select("id,question_id", count="exact")
+        .in_("question_id", chunk)
+        .order("question_id")
+        .order("id")
+        .range(f, t),
+        op="pyq_practice.readiness_probe.options",
+    )
+    if rows is None:
+        raise RuntimeError("pyq_practice: readiness probe could not read options")
+    counts: dict[str, int] = {}
+    for o in rows:
+        counts[o["question_id"]] = counts.get(o["question_id"], 0) + 1
+    return counts
+
+
+def _submit_option_reads(sb, ids: list[str], executor: ThreadPoolExecutor | None) -> list:
+    """Start the option reads for ``ids`` (futures, or finished results without
+    an executor) so they can overlap other reads; collect with
+    :func:`_collect_option_counts`."""
+    chunks = _chunks(ids, _ID_BATCH)
+    if executor is None:
+        return [_probe_option_chunk(sb, c) for c in chunks]
+    return [executor.submit(_probe_option_chunk, sb, c) for c in chunks]
+
+
+def _collect_option_counts(started: list) -> dict[str, int]:
+    futures = [f for f in started if isinstance(f, Future)]
+    done = _gather(futures) if futures else [f for f in started if not isinstance(f, Future)]
+    counts: dict[str, int] = {}
+    for part in done:
+        counts.update(part)
+    return counts
+
+
+def _readiness_probe(
+    sb, ids: list[str], *, rows: dict[str, dict] | None = None,
+    option_counts: dict[str, int] | None = None,
+    executor: ThreadPoolExecutor | None = None,
+) -> dict[str, bool]:
+    """``{id: snapshot-ready}`` for every id in ``ids``, equal to
+    ``_snapshot_ready(_load_questions(sb, ids).get(id))`` without the full load:
+    narrow bank columns (:data:`_PROBE_FACTS`) and option ids only, in
+    ``_ID_BATCH`` chunks, never ``select=*``.
+
+    ``rows`` are bank rows the caller already read; one is used only when it
+    carries every probe column, any other id is read here. ``option_counts``
+    are option counts the caller already read for EVERY id in ``ids`` (absent
+    = none); without them the options are read here. Chunk reads run on
+    ``executor`` when given. Any failed read raises: the caller fails closed."""
+    want = [str(i) for i in dict.fromkeys(ids) if i]
+    if not want:
+        return {}
+    facts: dict[str, dict] = {}
+    for qid in want:
+        row = (rows or {}).get(qid)
+        if row is not None and all(k in row for k in _PROBE_FACTS):
+            facts[qid] = row
+    missing = [qid for qid in want if qid not in facts]
+    started = [] if option_counts is not None else _submit_option_reads(sb, want, executor)
+    bank_reads = [(lambda c=c: _probe_bank_chunk(sb, c)) for c in _chunks(missing, _ID_BATCH)]
+    try:
+        for part in _run_reads(bank_reads, executor):
+            facts.update({str(r["id"]): r for r in part if r.get("id")})
+    except Exception:
+        _settle(*started)
+        raise
+    counts = option_counts if option_counts is not None else _collect_option_counts(started)
+    return {qid: _probe_verdict(facts.get(qid), counts.get(qid, 0)) for qid in want}
+
+
+# ── PERF-SUBJ-1: practiceable_topic_ids cache ────────────────────────────────
+_PRACTICEABLE_TTL_SECONDS = 300
+_PRACTICEABLE_CACHE: TTLCache = TTLCache(maxsize=512, ttl=_PRACTICEABLE_TTL_SECONDS)
+_PRACTICEABLE_LOCK = threading.Lock()
+
+
+def clear_practiceable_cache() -> None:
+    """Drop every cached :func:`practiceable_topic_ids` result (tests)."""
+    with _PRACTICEABLE_LOCK:
+        _PRACTICEABLE_CACHE.clear()
+
+
 def practice_ready_counts_by_paper(
     sb, exam_id: str, *, paper_ids: "list[str] | frozenset[str] | None" = None
 ) -> dict[str, int]:
@@ -878,16 +1144,58 @@ def practiceable_topic_ids(
     aborts (500) if any selected row lacks options/``correct_option_id``, a topic
     with a malformed row must not advertise a ``topic_pyq`` mode (it would fail the
     click instead of showing the calm "no verified practice set yet" state).
-    Fail-closed: any read/load error yields no availability, never a false positive."""
+    Fail-closed: any read/load error yields no availability, never a false positive.
+
+    PERF-SUBJ-1: readiness comes from the narrow :func:`_readiness_probe`, the
+    chunk reads run concurrently (at most :data:`_PROBE_WORKERS`), and a
+    successful result is cached per process for 300 s on
+    ``(exam_id, topic ids, limit)``. A result reached through any failed read is
+    never cached."""
     ids = [str(t) for t in dict.fromkeys(topic_ids) if t]
     if not ids or not exam_id:
         return set()
+    limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
+    key = (str(exam_id), frozenset(ids), limit)
+    with _PRACTICEABLE_LOCK:
+        cached = _PRACTICEABLE_CACHE.get(key)
+    if cached is not None:
+        return set(cached)
+    with ThreadPoolExecutor(max_workers=_PROBE_WORKERS, thread_name_prefix="practiceable") as ex:
+        result, complete = _practiceable_uncached(sb, exam_id=str(exam_id), ids=ids, limit=limit, executor=ex)
+    if complete:
+        with _PRACTICEABLE_LOCK:
+            _PRACTICEABLE_CACHE[key] = frozenset(result)
+    return result
+
+
+def _practiceable_uncached(
+    sb, *, exam_id: str, ids: list[str], limit: int, executor: ThreadPoolExecutor,
+) -> tuple[set[str], bool]:
+    """:func:`practiceable_topic_ids` without the cache: ``(topics, complete)``,
+    where ``complete`` is False when any read failed (the result is then the
+    fail-closed one and must not be cached).
+
+    Reads, in dependency order, each chunked and run on ``executor``:
+      1. the exam's PYQ pool and the authored pool, together;
+      2. as soon as the PYQ pool is in: active projections, PYQ stimuli (set
+         anchors) and PYQ option counts for the PYQ rows at a wanted level;
+         as soon as the authored pool is in: its option counts;
+      3. selection (unchanged), then the verdict over the selected rows.
+    Readiness is a pure function of a row, so probing every candidate row
+    before selection judges each selected row exactly as probing after it."""
     now_iso = _now_iso()
+    wanted = set(ids)
     # Range-paginated for the same reason as `practice_ready_counts_by_paper`:
-    # `.limit(50000)` does not defeat the server-side `db-max-rows` cap.
-    res = _read_paged(
+    # `.limit(50000)` does not defeat the server-side `db-max-rows` cap. The
+    # probe facts ride on this read (narrow columns, never select=*).
+    pyq_read = executor.submit(
+        _read_paged_exact,
         lambda f, t: sb.table("mock_question_bank")
-        .select("id,topic_id,microtopic_id,valid_until,pyq_year")
+        .select(
+            "id,topic_id,microtopic_id,valid_until,pyq_year,"
+            "pyq_question_id,question_type,correct_option_id,numeric_answer",
+            count="exact",
+        )
         .in_("reviewer_status", list(_SELECTABLE))
         .eq("exam_id", exam_id)
         .not_.is_("pyq_question_id", "null")
@@ -896,62 +1204,88 @@ def practiceable_topic_ids(
         .range(f, t),
         op="pyq_practice.practiceable_topics",
     )
+    # REG-CORPUS-02: the same authored rows topic-mode launch would add
+    # (select_practice_rows), so readiness never advertises what launch lacks.
+    # Option counts for the authored rows start the moment the bank read
+    # returns, overlapping the eligibility read; a row the filter then drops
+    # is simply never consulted.
+    authored_option_reads: list = []
+    authored_read = executor.submit(
+        _authored_rows_for_targets, sb, exam_id=exam_id, target_ids=ids, now_iso=now_iso,
+        select=_PRACTICEABLE_AUTHORED_SELECT, executor=executor, strict=True,
+        on_fetched=lambda rows: authored_option_reads.extend(
+            _submit_option_reads(sb, [str(r["id"]) for r in rows if r.get("id")], executor)
+        ),
+    )
+    res = pyq_read.result()
     if res is None:
-        return set()
-    candidates = [r for r in res if (not r.get("valid_until") or str(r["valid_until"]) > now_iso)]
-    active: frozenset[str] = frozenset()
-    if candidates:
-        try:
-            active = _active_projection_ids(sb, [r["id"] for r in candidates])
-        except Exception:  # noqa: BLE001 — fail-closed: unresolved projection guard => no availability
-            logger.warning("practiceable_topic_ids: active-projection probe failed", exc_info=True)
-            return set()
-    wanted = set(ids)
+        _settle(authored_read)
+        _settle(*authored_option_reads)
+        return set(), False
     # Narrow to the requested locks HERE rather than in the query. A locked target
     # can sit in `topic_id` or in `microtopic_id` depending on whether its row has
     # been re-synced under migration 270, so a server-side predicate would need
     # both columns listed — and this probe is called with EVERY locked coverage id
     # for the exam (hundreds on UPSC), which would put two id lists of that size
     # into one request URL. The read is already exam-scoped, so the bounded
-    # whole-exam read + this filter is the cheaper and more robust shape (the same
-    # posture `practice_ready_counts_by_paper` already uses).
+    # whole-exam read + this filter is the cheaper and more robust shape.
     #
     # Level is preserved, not widened: post-270 a child microtopic's row carries
     # its PARENT in topic_id, and a locked parent must not inherit it (see
     # `_row_matches_topic_target`).
-    pool = [
-        r
-        for r in candidates
-        if r["id"] in active and (_row_level_id(r) or "") in wanted
+    candidates = [
+        r for r in res
+        if (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+        and (_row_level_id(r) or "") in wanted
     ]
-    # REG-CORPUS-02: the same authored rows topic-mode launch would add
-    # (select_practice_rows), so readiness never advertises what launch lacks.
+    cand_ids = [str(r["id"]) for r in candidates]
+    projection_reads = [executor.submit(_active_projection_chunk, sb, c) for c in _chunks(cand_ids, _ID_BATCH)]
+    stimulus_read = (
+        executor.submit(_pyq_first_stimuli, sb, cand_ids, executor=executor)
+        if len(cand_ids) >= 2 else None
+    )
+    option_reads = _submit_option_reads(sb, cand_ids, executor)
+
+    complete = True
     try:
-        pool += _authored_rows_for_targets(sb, exam_id=exam_id, target_ids=ids, now_iso=now_iso)
+        authored = authored_read.result()
     except Exception:  # noqa: BLE001 — fail-closed: an unreadable authored pool adds nothing
         logger.warning("practiceable_topic_ids: authored pool read failed", exc_info=True)
-    if not pool:
-        return set()
+        authored, complete = [], False
+    option_reads += authored_option_reads
 
-    # Group by topic, then pick the SAME rows the launch would freeze: newest PYQ
-    # year first, then id, capped at `limit` (topic-mode ordering in
-    # select_practice_rows). Readiness is judged over exactly that selected slice.
-    limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
+    try:
+        active: set[str] = set()
+        for part in _gather(projection_reads):
+            active.update(str(x) for x in part)
+    except Exception:  # noqa: BLE001 — fail-closed: unresolved projection guard => no availability
+        logger.warning("practiceable_topic_ids: active-projection probe failed", exc_info=True)
+        _settle(stimulus_read, *option_reads)
+        return set(), False
+    pool = [r for r in candidates if str(r["id"]) in active] + authored
+    if not pool:
+        _settle(stimulus_read, *option_reads)
+        return set(), complete
+
     by_topic: dict[str, list[dict]] = {}
     for r in pool:
         by_topic.setdefault(str(_row_level_id(r)), []).append(r)
-    selected_by_topic: dict[str, list[str]] = {}
-    selected_ids: list[str] = []
     # IPL-5: order and cap with the same PYQ set anchors launch uses, so a set
     # straddling the cap is judged exactly as launch would serve it. One
     # stimulus read for every topic; each topic's anchors come from its own
     # rows, as launch computes them from its own pool.
     pyq_ids = [str(r["id"]) for r in pool if r.get("pyq_question_id")]
+    first_stimuli: dict[str, str] = {}
     try:
-        first_stimuli = _pyq_first_stimuli(sb, pyq_ids) if len(pyq_ids) >= 2 else {}
+        first_stimuli = stimulus_read.result() if stimulus_read is not None else {}
     except Exception:  # noqa: BLE001 — fail-closed, like launch's ordering read
-        logger.warning("practiceable_topic_ids: stimulus read failed", exc_info=True)
-        return set()
+        if len(pyq_ids) >= 2:
+            logger.warning("practiceable_topic_ids: stimulus read failed", exc_info=True)
+            _settle(*option_reads)
+            return set(), False
+        complete = False  # unused by this pool, but the read did fail
+    selected_by_topic: dict[str, list[str]] = {}
+    selected_ids: list[str] = []
     for tid, rows in by_topic.items():
         anchors = _anchors_from_first_stimuli(first_stimuli, rows)
         rounds = _authored_rounds(rows)
@@ -960,17 +1294,33 @@ def practiceable_topic_ids(
         selected_by_topic[tid] = chosen
         selected_ids.extend(chosen)
 
+    # Option counts were read for every candidate row, so the probe judges
+    # exactly the selected slice from them (a row lacking a probe column is
+    # re-read by the probe rather than judged on a missing fact).
     try:
-        questions_by_id = _load_questions(sb, selected_ids)
-    except Exception:  # noqa: BLE001 — fail-closed: a load/passage failure => no availability
-        logger.warning("practiceable_topic_ids: question load failed", exc_info=True)
-        return set()
-    ready_ids = {qid for qid in selected_ids if _snapshot_ready(questions_by_id.get(qid))}
+        counts = _collect_option_counts(option_reads)
+        ready = _readiness_probe(
+            sb, selected_ids, rows={str(r["id"]): r for r in pool}, option_counts=counts, executor=executor,
+        )
+    except Exception:  # noqa: BLE001 — fail-closed: any probe read failure => no availability
+        logger.warning("practiceable_topic_ids: readiness probe failed", exc_info=True)
+        return set(), False
     return {
         tid
         for tid, chosen in selected_by_topic.items()
-        if chosen and all(qid in ready_ids for qid in chosen)
-    }
+        if chosen and all(ready.get(qid) for qid in chosen)
+    }, complete
+
+
+def _settle(*started: Any) -> None:
+    """Wait out reads a fail-closed return abandons, swallowing their errors,
+    so none outlives the probe's executor."""
+    for f in started:
+        if isinstance(f, Future):
+            try:
+                f.result()
+            except Exception:  # noqa: BLE001
+                pass
 
 
 def rollup_target_sets(sb, parent_ids: list[str]) -> dict[str, list[str]]:
