@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import { Route, Routes } from "react-router-dom";
+import ConsentGate from "./features/legal/ConsentGate";
 import NotFound from "./pages/NotFound";
 import { adminRouteElements } from "./routes/adminRoutes";
 import { appRouteElements } from "./routes/appRoutes";
@@ -15,6 +16,7 @@ export default function App() {
         {adminRouteElements}
         <Route path="*" element={<NotFound />} />
       </Routes>
+      <ConsentGate />
     </Suspense>
   );
 }

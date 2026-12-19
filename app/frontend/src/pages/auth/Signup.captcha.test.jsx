@@ -16,6 +16,12 @@ jest.mock("../../lib/authContext", () => ({
   }),
 }));
 
+// LEGAL-1: consent recording is covered in features/legal/legal1.consent.test.jsx.
+jest.mock("../../features/legal/consent", () => ({
+  stashPendingConsent: jest.fn(),
+  recordPendingConsent: jest.fn(() => Promise.resolve(false)),
+}));
+
 jest.mock("react-router-dom", () => {
   const actual = jest.requireActual("react-router-dom");
   return { ...actual, useNavigate: () => mockNavigate };
@@ -76,6 +82,7 @@ function renderSignup(path = "/signup") {
 }
 
 async function fillAndSend({ email = "a@x.com" } = {}) {
+  fireEvent.click(screen.getByTestId("signup-consent"));
   fireEvent.change(screen.getByTestId("signup-name"), { target: { value: "Alice" } });
   fireEvent.change(screen.getByTestId("signup-phone"), { target: { value: "+919999900001" } });
   if (email !== null) {
@@ -144,6 +151,7 @@ test("renders ?error= banner from URL on mount", () => {
 test("Google button uses path-only redirectTo", async () => {
   mockLoginWithGoogle.mockResolvedValue({ ok: true });
   renderSignup("/signup?next=%2Fapp%2Fstudy%2Fplan");
+  fireEvent.click(screen.getByTestId("signup-consent"));
   await act(async () => {
     fireEvent.click(screen.getByTestId("signup-google"));
   });

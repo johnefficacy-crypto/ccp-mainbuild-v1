@@ -7,6 +7,7 @@ import { resolvePostAuthRedirect } from "../../lib/resolvePostAuthRedirect";
 import { useTurnstileChallenge } from "../../lib/useTurnstileChallenge";
 import { stashMergeClaim } from "../../features/onboarding-chat/mergeClaim";
 import { normalizePhoneE164 } from "../../lib/phone";
+import { LEGAL_PATHS } from "../../features/legal/version";
 
 function humanizeAuthError(err) {
   const raw = (err && (err.message || err.error_description)) || "Unable to sign in";
@@ -265,6 +266,12 @@ export default function Login() {
           </form>
         )}
 
+        <p className="text-[11px] text-muted-foreground text-center" data-testid="login-legal-notice">
+          By continuing you agree to the{" "}
+          <a href={LEGAL_PATHS.terms} target="_blank" rel="noopener noreferrer" className="link-under">Terms</a>
+          {" "}and{" "}
+          <a href={LEGAL_PATHS.privacy} target="_blank" rel="noopener noreferrer" className="link-under">Privacy Policy</a>.
+        </p>
         <div className="text-[11px] text-muted-foreground text-center">
           Auth powered by Supabase. New here?{" "}
           <Link to="/signup" className="link-under">Create an account</Link>.
