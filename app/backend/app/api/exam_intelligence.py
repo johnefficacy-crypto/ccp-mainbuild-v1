@@ -18,6 +18,7 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments import plan_limits
 from app.exam_intelligence.lookup import filter_exams_by_query, list_active_exams
 from app.exam_intelligence import pyq_learner
 from app.study_os.pyq_practice import (
@@ -984,6 +985,9 @@ def start_trap_drill(
     user_id = (user or {}).get("id")
     if not user_id:
         raise HTTPException(status_code=401, detail="Not authenticated")
+    # PLAN-GATE-1: the drill is interactive practice — it needs practice quota
+    # left to start, and each answer counts when it is checked.
+    plan_limits.require_remaining(user, plan_limits.PRACTICE_Q)
     sb = get_supabase_admin()
     exam_id = _trap_drill_exam_id(sb, slug)
     if not exam_id:

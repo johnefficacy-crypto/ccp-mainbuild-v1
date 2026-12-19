@@ -25,6 +25,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments import plan_limits
 from app.study_os.pyq_practice import (
     RollupTargetError,
     diagnose_empty_pool,
@@ -152,6 +153,17 @@ async def start_practice(
     section / topic). Reuses the generated-attempt blueprint path; the resulting
     attempt is served by the existing /attempts/{id} answer/submit/result/review
     routes. 409 when no eligible projected PYQ matches (zero writes)."""
+    # PLAN-GATE-1 (free tier): a whole PYQ paper is a full mock and counts
+    # against the monthly quota when the attempt is created. Section / topic
+    # practice needs practice quota left to start; its questions are counted
+    # when they are checked or submitted.
+    if body.mode != "paper":
+        plan_limits.require_remaining(user, plan_limits.PRACTICE_Q)
+    with plan_limits.reserved(user, plan_limits.MOCK_FULL if body.mode == "paper" else None):
+        return _start_practice(body, user)
+
+
+def _start_practice(body: StartPracticeBody, user: dict) -> dict[str, Any]:
     user_id = user["id"]
     try:
         result = start_pyq_practice(
@@ -191,14 +203,20 @@ async def start(
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
     user_id = user["id"]
+    # PLAN-GATE-1: a template mock is a full mock (monthly quota, free tier).
+    with plan_limits.reserved(user, plan_limits.MOCK_FULL):
+        return _start_template_attempt(user_id, body.template_slug)
+
+
+def _start_template_attempt(user_id: str, template_slug: str) -> dict[str, Any]:
     try:
-        return start_attempt(get_supabase_admin(), user_id, body.template_slug)
+        return start_attempt(get_supabase_admin(), user_id, template_slug)
     except ConflictError as exc:
         raise HTTPException(status_code=409, detail=str(exc))
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
     except RuntimeError:
-        logger.exception("start_attempt failed for user=%s slug=%s", user_id, body.template_slug)
+        logger.exception("start_attempt failed for user=%s slug=%s", user_id, template_slug)
         raise HTTPException(status_code=500, detail="Could not create attempt.")
 
 
@@ -287,6 +305,70 @@ async def check(
     practise). Locks the answer and returns this question's verdict and review
     fields only. 404 not the owner / no such question; 409 not_in_progress;
     403 check_not_available; 422 no_answer."""
+    # PLAN-GATE-1: a practice question counts once, on its first check. A
+    # repeat check is free, and a check that fails below is not counted.
+    first = _is_first_check(user, attempt_id, question_id)
+    with plan_limits.reserved(user, plan_limits.PRACTICE_Q if first else None):
+        return _check(user, attempt_id, question_id)
+
+
+def _is_first_check(user: dict, attempt_id: str, question_id: str) -> bool:
+    if not plan_limits.enforced_for(user):
+        return False
+    try:
+        rows = (
+            get_supabase_admin().table("mock_attempt_responses")
+            .select("checked_at")
+            .eq("attempt_id", attempt_id)
+            .eq("question_id", question_id)
+            .limit(1)
+            .execute()
+            .data
+            or []
+        )
+    except Exception:  # noqa: BLE001 — the check itself reports a bad id
+        return False
+    return bool(rows) and not rows[0].get("checked_at")
+
+
+def _unchecked_practice_answers(user: dict, attempt_id: str) -> int:
+    """Answered-but-unchecked questions of the caller's in-progress practice
+    attempt: what a submit is about to grade for the first time. 0 for mocks,
+    for anything already submitted, and whenever nothing is enforced."""
+    if not plan_limits.enforced_for(user):
+        return 0
+    try:
+        sb = get_supabase_admin()
+        attempts = (
+            sb.table("mock_attempts").select("id,status,template_snapshot")
+            .eq("id", attempt_id).eq("user_id", user["id"]).limit(1).execute().data
+            or []
+        )
+        if not attempts or attempts[0].get("status") != "in_progress":
+            return 0
+        if not plan_limits.is_practice_attempt(attempts[0].get("template_snapshot")):
+            return 0
+        rows = (
+            sb.table("mock_attempt_responses")
+            .select("selected_option_id,numeric_answer,text_answer,checked_at")
+            .eq("attempt_id", attempt_id).execute().data
+            or []
+        )
+    except Exception:  # noqa: BLE001 — counting must never block a submit
+        logger.exception("practice usage pre-read failed attempt=%s", attempt_id)
+        return 0
+    return sum(
+        1 for r in rows
+        if not r.get("checked_at")
+        and (
+            r.get("selected_option_id") is not None
+            or r.get("numeric_answer") is not None
+            or bool(r.get("text_answer"))
+        )
+    )
+
+
+def _check(user: dict, attempt_id: str, question_id: str) -> dict[str, Any]:
     try:
         return check_answer(get_supabase_admin(), user["id"], attempt_id, question_id)
     except LookupError as exc:
@@ -373,6 +455,17 @@ async def submit(
     body: SubmitBody = SubmitBody(),
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
+    # PLAN-GATE-1: answers a practice attempt grades for the first time at
+    # submit count against today's practice quota, as far as it stretches. A
+    # submit is never refused — the work is already done.
+    to_count = _unchecked_practice_answers(user, attempt_id)
+    out = await _submit(attempt_id, body, user)
+    if to_count:
+        plan_limits.consume_capped(user, plan_limits.PRACTICE_Q, to_count)
+    return out
+
+
+async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, Any]:
     user_id = user["id"]
     try:
         sb = get_supabase_admin()
@@ -536,8 +629,13 @@ async def analytics(
 ) -> dict[str, Any]:
     user_id = user["id"]
     try:
-        return get_analytics(get_supabase_admin(), user_id, attempt_id)
+        out = get_analytics(get_supabase_admin(), user_id, attempt_id)
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
+    # PLAN-GATE-1: mistake categories are deep analysis — free tier gets them
+    # on its most recent submitted mock only. The topic breakdown stays.
+    if not plan_limits.deep_analysis_allowed(get_supabase_admin(), user, attempt_id):
+        out = {**out, "response_classification": [], "analysis_locked": True}
+    return out

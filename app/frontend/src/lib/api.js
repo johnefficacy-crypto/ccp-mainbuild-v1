@@ -3,6 +3,7 @@
 
 import { API_TIMEOUT_MS, BACKEND_URL } from "../shared/config/env";
 import { supabase } from "./supabase";
+import { emitPlanLimit, planLimitMessage } from "./planLimit";
 
 if (!BACKEND_URL) {
   // eslint-disable-next-line no-console
@@ -26,6 +27,7 @@ async function getAccessToken() {
 function formatApiErrorDetail(detail) {
   if (detail == null) return "Something went wrong. Please try again.";
   if (typeof detail === "string") return detail;
+  if (detail && detail.code === "plan_limit") return planLimitMessage(detail);
   if (Array.isArray(detail))
     return detail
       .map((e) => (e && typeof e.msg === "string" ? e.msg : JSON.stringify(e)))
@@ -157,8 +159,9 @@ async function _apiFetchOnce(path, options = {}) {
 
   let res;
   try {
+    const { skipUpgradePrompt: _skipUpgradePrompt, ...fetchOptions } = options;
     res = await fetch(`${BACKEND_URL}${path}`, {
-      ...options,
+      ...fetchOptions,
       signal,
       headers,
     });
@@ -177,6 +180,12 @@ async function _apiFetchOnce(path, options = {}) {
   if (!res.ok) {
     const detail = typeof data === "object" ? data?.detail || data?.message : data;
     const message = getApiErrorMessage({ data, detail }) || `API ${res.status}`;
+    // PLAN-GATE-1: every 402 plan_limit is announced here, once, so no screen
+    // has to know about limits. A refused read (GET) is marked passive: the
+    // page shows it inline rather than have a dialog open on load.
+    if (res.status === 402 && detail && typeof detail === "object" && detail.code === "plan_limit" && !options.skipUpgradePrompt) {
+      emitPlanLimit({ ...detail, passive: (options.method || "GET").toUpperCase() === "GET" });
+    }
     throw buildApiError({ status: res.status, data, detail, message });
   }
 

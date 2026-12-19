@@ -19,6 +19,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
+from app.payments import plan_limits
 from app.study_os import pyq_practice
 from app.study_os.pyq_practice import start_pyq_practice
 from app.study_os.pyq_practice_launch import resolve_practice_payload
@@ -69,6 +70,8 @@ def launch_pyq_practice(study_task_id: UUID, user: dict = Depends(get_current_us
     payload = resolve_practice_payload(task)
     if payload is None:
         raise HTTPException(status_code=409, detail="task has no topic/exam to practice")
+    # PLAN-GATE-1: practice needs quota left to start; questions count at submit.
+    plan_limits.require_remaining(user, plan_limits.PRACTICE_Q)
 
     try:
         result = start_pyq_practice(

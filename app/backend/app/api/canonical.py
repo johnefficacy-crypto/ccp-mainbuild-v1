@@ -37,6 +37,7 @@ from app.api.community_seed import (
 from app.core.auth import get_current_user, get_optional_user
 from app.core.errors import DatabaseError
 from app.db.supabase_client import get_supabase_admin
+from app.payments.entitlement import get_entitlement
 from app.db.utils import execute_or_raise
 from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
@@ -906,7 +907,7 @@ async def get_profile(user: dict = Depends(get_current_user)):
         "name": profile.get("full_name") or user.get("name"),
         "role": user.get("role"),
         "onboarded": bool(profile.get("onboarding_completed")),
-        "plan": profile.get("plan_id") or "free",
+        "plan": get_entitlement(user["id"])["tier"],
         "avatar": profile.get("avatar_url"),
         "profile": assembled,
     }

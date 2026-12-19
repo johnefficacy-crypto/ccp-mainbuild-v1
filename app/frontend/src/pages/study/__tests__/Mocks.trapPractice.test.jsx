@@ -5,6 +5,8 @@ import { MemoryRouter } from "react-router-dom";
 import { api } from "../../../lib/api";
 import Mocks from "../Mocks";
 
+// PLAN-GATE-1: the launcher reads the subscription flag; off here, as on main.
+jest.mock("../../../shared/config/env", () => ({ __esModule: true, SUBSCRIPTIONS_ENABLED: false }));
 jest.mock("../../../lib/api", () => {
   const get = jest.fn();
   const post = jest.fn(() => Promise.resolve({}));

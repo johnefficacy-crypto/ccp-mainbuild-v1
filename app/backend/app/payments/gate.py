@@ -30,3 +30,25 @@ def require_payments_enabled() -> None:
     """
     if not payments_enabled():
         raise HTTPException(status_code=503, detail=dict(PAYMENTS_DISABLED_DETAIL))
+
+
+# ─── PLAN-GATE-1: the Pro subscription switch ────────────────────────────────
+
+SUBSCRIPTIONS_DISABLED_DETAIL = {
+    "code": "subscriptions_disabled",
+    "message": "Subscriptions are not available yet.",
+}
+
+
+def subscriptions_enabled() -> bool:
+    return bool(get_settings().SUBSCRIPTIONS_ENABLED)
+
+
+def require_subscriptions_enabled() -> None:
+    """Raise 503 ``subscriptions_disabled`` while the Pro subscription is off.
+
+    Guards plan order and verify only. Marketplace and mentor payments keep
+    ``require_payments_enabled``.
+    """
+    if not subscriptions_enabled():
+        raise HTTPException(status_code=503, detail=dict(SUBSCRIPTIONS_DISABLED_DETAIL))

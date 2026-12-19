@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments import plan_limits
 
 
 router = APIRouter(prefix="/ai", tags=["ai"])
@@ -208,6 +209,13 @@ class ChatBody(BaseModel):
 
 @router.post("/chat")
 def chat(body: ChatBody, user: dict = Depends(get_current_user)) -> dict:
+    # PLAN-GATE-1: each message sent counts against the daily AI quota (free 5,
+    # Pro 50). A request that fails below is not counted.
+    with plan_limits.reserved(user, plan_limits.AI_MSG):
+        return _chat(body, user)
+
+
+def _chat(body: ChatBody, user: dict) -> dict:
     sb = get_supabase_admin()
 
     # Locate or create the conversation.
