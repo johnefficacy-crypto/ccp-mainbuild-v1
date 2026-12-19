@@ -21,6 +21,11 @@ class Settings:
     NEXT_PUBLIC_RAZORPAY_KEY_ID: str = os.getenv("NEXT_PUBLIC_RAZORPAY_KEY_ID", "")
     RAZORPAY_WEBHOOK_SECRET: str = os.getenv("RAZORPAY_WEBHOOK_SECRET", "")
 
+    # MONEY-1 (D-MONEY = hide, 2026-12-19): every learner payment entry point
+    # is refused unless this is exactly "true" (case-insensitive). Unset = off.
+    # The Razorpay webhook, refund requests and admin plan routes ignore it.
+    PAYMENTS_ENABLED: bool = os.getenv("PAYMENTS_ENABLED", "").lower() == "true"
+
     # Admin Study OS operations layer is off by default. When enabled,
     # /api/admin/study-os/* routes serve and the AdminShell nav exposes
     # the Study OS section. See docs/engineering/admin-study-os-operations.md.

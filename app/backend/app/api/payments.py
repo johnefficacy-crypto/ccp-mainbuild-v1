@@ -45,6 +45,7 @@ from app.core.auth import (
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
+from app.payments.gate import require_payments_enabled
 
 logger = logging.getLogger("career_copilot.api.payments")
 router = APIRouter()
@@ -348,7 +349,7 @@ def my_payments(user: dict = Depends(get_current_user)):
 # ─── User — order + verify ────────────────────────────────────────────────────
 
 
-@router.post("/payments/order")
+@router.post("/payments/order", dependencies=[Depends(require_payments_enabled)])
 def create_order(body: OrderIn, user: dict = Depends(get_current_user_required_permanent)):
     _ensure_profile(user)
     sb = get_supabase_admin()
@@ -417,7 +418,7 @@ def create_order(body: OrderIn, user: dict = Depends(get_current_user_required_p
     }
 
 
-@router.post("/payments/verify")
+@router.post("/payments/verify", dependencies=[Depends(require_payments_enabled)])
 def verify_payment(body: VerifyIn, user: dict = Depends(get_current_user_required_permanent)):
     if not _verify_checkout_signature(
         body.razorpay_order_id, body.razorpay_payment_id, body.razorpay_signature

@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "./lib/authContext";
+import { PAYMENTS_ENABLED } from "./shared/config/env";
 import {
   LogoMark,
   FloatCalendar, FloatBook, FloatClock,
@@ -141,7 +142,7 @@ function Nav() {
         <div className="nav-links">
           <a href="#how">How it helps</a>
           <a href="#exams">Exams</a>
-          <a href="#pricing">Pricing</a>
+          {PAYMENTS_ENABLED && <a href="#pricing">Pricing</a>}
           <a href="#faq">FAQ</a>
         </div>
         <div className="nav-spacer" />
@@ -539,7 +540,10 @@ function FAQ() {
     { q: "Can I use it for SSC, Banking, UPSC, or State PSC?",
       a: "Yes for SSC, Banking, UPSC, Railways, and Defence — fully supported. State PSC has limited support today and is expanding." },
     { q: "Is it free?",
-      a: "Eligibility checks, deadline tracking, community, and free resources are free forever. Daily study plans and mentor support are paid." },
+      // MONEY-1: while payments are off, nothing on the app can be bought.
+      a: PAYMENTS_ENABLED
+        ? "Eligibility checks, deadline tracking, community, and free resources are free forever. Daily study plans and mentor support are paid."
+        : "Yes. Eligibility checks, deadline tracking, daily study plans, community, and free resources are all free to use." },
     { q: "Do I need a mentor?",
       a: "No. Most aspirants do well with the daily plan and community. A mentor helps if you are stuck, switching exams, or in your final 60 days." },
   ];
@@ -599,7 +603,7 @@ export default function Landing() {
       <Support />
       <Trust />
       <Exams />
-      <Pricing />
+      {PAYMENTS_ENABLED && <Pricing />}
       <FAQ />
       <Footer />
     </div>

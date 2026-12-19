@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from "react";
 import CommunityModuleHeader from "./CommunityModuleHeader";
 import { api } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
-import { ENABLE_DEMO_DATA } from "../../shared/config/env";
+import { ENABLE_DEMO_DATA, PAYMENTS_ENABLED } from "../../shared/config/env";
 import { MENTORS, MENTOR_EARNINGS, MENTOR_SESSIONS } from "./data";
 import {
   FieldAvatar,
@@ -122,7 +122,11 @@ export default function MentorsScreen() {
       <FieldHeader
         eyebrow="Mentors · 1:n sessions"
         title="Learn from reviewed mentors, with bookings recorded to your account."
-        sub="Sessions are scheduled calls. Prices come from listed offerings; payment and refund handling begin only after a slot is confirmed."
+        sub={
+          PAYMENTS_ENABLED
+            ? "Sessions are scheduled calls. Prices come from listed offerings; payment and refund handling begin only after a slot is confirmed."
+            : "Sessions are scheduled calls. Prices come from listed offerings."
+        }
         right={
           <FieldSegmented
             value={view}
@@ -229,15 +233,34 @@ function FeaturedSessions({ sessions, mentors, onBooked }) {
                         {s.booked || 0} / {s.capacity || 0} booked
                       </div>
                     </div>
-                    <FieldButton
-                      variant={s.youBooked ? "accentSoft" : "primary"}
-                      size="xs"
-                      onClick={() => book(s.id, s.booked)}
-                      disabled={s.youBooked}
-                      data-testid={`book-${s.id}`}
-                    >
-                      {s.youBooked ? "Booked" : `Book · ₹${s.price}`}
-                    </FieldButton>
+                    {!PAYMENTS_ENABLED && !s.youBooked && Number(s.price || 0) > 0 ? (
+                      // MONEY-1: a paid session cannot be paid for while payments are off.
+                      <div className="flex items-center gap-2">
+                        <span className="font-mono text-[11px] text-field-accent-ink font-semibold" data-testid={`price-${s.id}`}>
+                          ₹{s.price}
+                        </span>
+                        <FieldButton
+                          variant="primary"
+                          size="xs"
+                          disabled
+                          aria-disabled="true"
+                          title="Paid sessions open soon."
+                          data-testid={`book-${s.id}`}
+                        >
+                          Coming soon
+                        </FieldButton>
+                      </div>
+                    ) : (
+                      <FieldButton
+                        variant={s.youBooked ? "accentSoft" : "primary"}
+                        size="xs"
+                        onClick={() => book(s.id, s.booked)}
+                        disabled={s.youBooked}
+                        data-testid={`book-${s.id}`}
+                      >
+                        {s.youBooked ? "Booked" : `Book · ₹${s.price}`}
+                      </FieldButton>
+                    )}
                   </div>
                 </div>
               </div>
@@ -307,8 +330,12 @@ function BookingFlow() {
     <FieldCard>
       <FieldSection
         label="How booking works"
-        title="Session requests are confirmed before payment."
-        sub="Bookings are recorded against your account. Paid checkout and refund handling are completed only after the mentor confirms the slot."
+        title={PAYMENTS_ENABLED ? "Session requests are confirmed before payment." : "Session requests are confirmed by the mentor."}
+        sub={
+          PAYMENTS_ENABLED
+            ? "Bookings are recorded against your account. Paid checkout and refund handling are completed only after the mentor confirms the slot."
+            : "Bookings are recorded against your account."
+        }
       />
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {steps.map((s) => (

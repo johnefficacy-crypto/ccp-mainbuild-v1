@@ -18,6 +18,7 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user, get_current_user_required_permanent
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
+from app.payments.gate import require_payments_enabled
 
 
 router = APIRouter(prefix="/accountability", tags=["accountability"])
@@ -98,7 +99,7 @@ class MentorBook(BaseModel):
     razorpay_signature: str
 
 
-@router.post("/mentors/order")
+@router.post("/mentors/order", dependencies=[Depends(require_payments_enabled)])
 def create_mentor_order(
     body: MentorOrderCreate, user: dict = Depends(get_current_user_required_permanent)
 ) -> dict:
@@ -135,7 +136,7 @@ def create_mentor_order(
     }
 
 
-@router.post("/mentors/book")
+@router.post("/mentors/book", dependencies=[Depends(require_payments_enabled)])
 def book_mentor(
     body: MentorBook, user: dict = Depends(get_current_user_required_permanent)
 ) -> dict:
