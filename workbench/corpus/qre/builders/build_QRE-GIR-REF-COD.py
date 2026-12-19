@@ -13,7 +13,7 @@ import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random, string  # noqa: E402
 from collections import Counter  # noqa: E402
-from qrref_common import nth, GirBatch  # noqa: E402
+from qrref_common import nth, GirBatch, code_record  # noqa: E402
 
 X = GirBatch("COD")
 CND = "reas-conditional-coding-with-rules-0b7eaac9"
@@ -900,4 +900,5 @@ sym_items()
 num_items()
 wfm_items()
 msg_items()
+X.ix.per_question("code_map", code_record)  # CNT-IPL-2: letter / word coding microtopics only
 X.finish()

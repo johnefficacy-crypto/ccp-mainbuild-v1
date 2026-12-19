@@ -932,3 +932,110 @@ def direction_record(q):
     if not ok:
         return None, f"plot ({x}, {y}) does not match the key {key!r}"
     return rec, None
+
+
+# ---------- code_map records (letter shift, letter→symbol, word message) ----------
+COD_SCOPE = ("reas-letter-shifting-and-alphabet-position", "reas-letter-to-symbol-coding", "reas-word-substitution-message-coding")
+_SHF = re.compile(r"^A code turns ([A-Z]+) into ([A-Z]+)\. Under the same rule, (?:what does ([A-Z]+) turn into|which word has been coded as ([A-Z]+))\?$")
+_SYM = re.compile(r"^In a code language, (.+?)\. (?:How is ([A-Z]+) written in that language|Which word is written as (\S+))\?$")
+_SYM_PAIR = re.compile(r"([A-Z]+) is written as (\S+)")
+_MSG_PAIR = re.compile(r"^- '([a-z ]+)' is written as '([a-z ]+)'$", re.M)
+
+
+def _letter_map(pairs):
+    m = {}
+    for plain, code in pairs:
+        if len(plain) != len(code):
+            return None
+        for a, b in zip(plain, code):
+            if m.setdefault(a, b) != b:
+                return None
+    return m
+
+
+def _msg_map(pairs):
+    """Word → code fixed by the sentences (a word's code is in every sentence that has the word and in no
+    other), with elimination; None unless every word is fixed."""
+    sents = [(set(p.split()), set(c.split())) for p, c in pairs]
+    words = set().union(*(w for w, _ in sents))
+    codes = set().union(*(c for _, c in sents))
+    cand = {}
+    for w in words:
+        s = set(codes)
+        for ws, cs in sents:
+            s &= cs if w in ws else (codes - cs)
+        cand[w] = s
+    fixed, changed = {}, True
+    while changed:
+        changed = False
+        for w, s in cand.items():
+            s -= {c for x, c in fixed.items() if x != w}
+            if len(s) == 1 and w not in fixed:
+                fixed[w] = next(iter(s))
+                changed = True
+    return fixed if len(fixed) == len(words) else None
+
+
+def code_record(q):
+    slug = q["microtopic_slug"]
+    if not slug.startswith(COD_SCOPE):
+        return None  # number / conditional / word-formation coding: out of scope (CI2-a)
+    stem, opts = q["stem"].strip(), q.get("options") or []
+    key = next((o["text"] for o in opts if o["is_correct"]), None)
+    m = _SHF.match(stem)
+    if m:
+        plain, code, ask, dec = m.groups()
+        shifts = {(ord(b) - ord(a)) % 26 for a, b in zip(plain, code)}
+        atbash = all(ord(a) + ord(b) == 155 for a, b in zip(plain, code))  # reverse alphabet: A↔Z, B↔Y, …
+        if len(plain) != len(code) or (len(shifts) != 1 and not atbash):
+            return None, "rule depends on the letter's place: not a fixed letter-for-letter code"
+        word = ask or key
+        letters = sorted(set(plain) | set(word))
+        if len(shifts) == 1:
+            d = shifts.pop()
+            cmap = {a: chr((ord(a) - 65 + d) % 26 + 65) for a in letters}
+        else:
+            cmap = {a: chr(155 - ord(a)) for a in letters}
+        rec = {"kind": "code_map", "unit": "letter", "pairs": [{"plain": plain, "code": code}], "map": cmap}
+        enc = "".join(cmap[a] for a in word)
+        if ask:
+            rec["asks"] = {"plain": ask}
+            ok = enc == key
+        else:
+            ok = enc == dec
+        return (rec, None) if ok else (None, f"the shift rule does not give the key {key!r}")
+    m = _SYM.match(stem)
+    if m:
+        pairs = _SYM_PAIR.findall(m.group(1))
+        cmap = _letter_map(pairs)
+        if not pairs or cmap is None:
+            return None, "codes are not written letter for letter in place (e.g. reversed)"
+        ask, dec = m.group(2), m.group(3)
+        rec = {"kind": "code_map", "unit": "letter", "pairs": [{"plain": p, "code": c} for p, c in pairs], "map": cmap}
+        word = ask or key
+        if any(a not in cmap for a in word):
+            return None, "the asked word uses a letter no pair codes"
+        enc = "".join(cmap[a] for a in word)
+        if ask:
+            rec["asks"] = {"plain": ask}
+            ok = enc == key
+        else:
+            ok = enc == dec
+        if len(cmap) > 40:
+            return None, "more than 40 coded letters"
+        return (rec, None) if ok else (None, f"the pairs' letter map does not give the key {key!r}")
+    pairs = _MSG_PAIR.findall(stem)
+    if pairs:
+        cmap = _msg_map(pairs)
+        if cmap is None:
+            return None, "the sentences leave some word's code open, and the board needs every word coded"
+        rec = {"kind": "code_map", "unit": "word", "pairs": [{"plain": p, "code": c} for p, c in pairs], "map": cmap}
+        am = re.search(r"What is the code for '([a-z]+)'\?$", stem)
+        if am:
+            rec["asks"] = {"plain": am.group(1)}
+            if cmap.get(am.group(1)) != key:
+                return None, f"the word map does not give the key {key!r}"
+        return rec, None
+    if "jumbled order" in stem:
+        return None, "symbols are jumbled within each word: no positional letter map"
+    return None, "alphabet-position item: no code pairs"

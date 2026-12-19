@@ -2610,7 +2610,31 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "FERN",
+              "code": "GFSO"
+            }
+          ],
+          "map": {
+            "A": "B",
+            "C": "D",
+            "E": "F",
+            "F": "G",
+            "H": "I",
+            "N": "O",
+            "R": "S",
+            "T": "U",
+            "Y": "Z"
+          },
+          "asks": {
+            "plain": "YACHT"
+          }
+        }
       },
       "options": [
         {
@@ -2673,7 +2697,32 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "WHEAT",
+              "code": "YJGCV"
+            }
+          ],
+          "map": {
+            "A": "C",
+            "B": "D",
+            "C": "E",
+            "E": "G",
+            "H": "J",
+            "I": "K",
+            "K": "M",
+            "R": "T",
+            "T": "V",
+            "W": "Y"
+          },
+          "asks": {
+            "plain": "BRICK"
+          }
+        }
       },
       "options": [
         {
@@ -2736,7 +2785,29 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "NEST",
+              "code": "MDRS"
+            }
+          ],
+          "map": {
+            "E": "D",
+            "I": "H",
+            "N": "M",
+            "O": "N",
+            "R": "Q",
+            "S": "R",
+            "T": "S"
+          },
+          "asks": {
+            "plain": "IRON"
+          }
+        }
       },
       "options": [
         {
@@ -2799,7 +2870,29 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "LADDER",
+              "code": "ODGGHU"
+            }
+          ],
+          "map": {
+            "A": "D",
+            "D": "G",
+            "E": "H",
+            "L": "O",
+            "O": "R",
+            "P": "S",
+            "R": "U"
+          },
+          "asks": {
+            "plain": "ROPE"
+          }
+        }
       },
       "options": [
         {
@@ -2862,7 +2955,29 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "JOLT",
+              "code": "QLOG"
+            }
+          ],
+          "map": {
+            "E": "V",
+            "J": "Q",
+            "L": "O",
+            "M": "N",
+            "N": "M",
+            "O": "L",
+            "T": "G"
+          },
+          "asks": {
+            "plain": "LEMON"
+          }
+        }
       },
       "options": [
         {
@@ -2925,7 +3040,30 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "KETTLE",
+              "code": "PVGGOV"
+            }
+          ],
+          "map": {
+            "A": "Z",
+            "E": "V",
+            "H": "S",
+            "K": "P",
+            "L": "O",
+            "M": "N",
+            "R": "I",
+            "T": "G"
+          },
+          "asks": {
+            "plain": "HAMMER"
+          }
+        }
       },
       "options": [
         {
@@ -2988,7 +3126,31 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "VELVET",
+              "code": "EVOEVG"
+            }
+          ],
+          "map": {
+            "A": "Z",
+            "D": "W",
+            "E": "V",
+            "G": "T",
+            "L": "O",
+            "N": "M",
+            "R": "I",
+            "T": "G",
+            "V": "E"
+          },
+          "asks": {
+            "plain": "GARDEN"
+          }
+        }
       },
       "options": [
         {
@@ -3051,7 +3213,31 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "HAMMER",
+              "code": "SZNNVI"
+            }
+          ],
+          "map": {
+            "A": "Z",
+            "E": "V",
+            "H": "S",
+            "L": "O",
+            "M": "N",
+            "O": "L",
+            "R": "I",
+            "T": "G",
+            "W": "D"
+          },
+          "asks": {
+            "plain": "TOWEL"
+          }
+        }
       },
       "options": [
         {
@@ -3870,7 +4056,27 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "TEMPLE",
+              "code": "VGORNG"
+            }
+          ],
+          "map": {
+            "E": "G",
+            "G": "I",
+            "I": "K",
+            "L": "N",
+            "M": "O",
+            "P": "R",
+            "R": "T",
+            "T": "V"
+          }
+        }
       },
       "options": [
         {
@@ -3933,7 +4139,28 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "WHEAT",
+              "code": "UFCYR"
+            }
+          ],
+          "map": {
+            "A": "Y",
+            "E": "C",
+            "F": "D",
+            "G": "E",
+            "H": "F",
+            "O": "M",
+            "R": "P",
+            "T": "R",
+            "W": "U"
+          }
+        }
       },
       "options": [
         {
@@ -3996,7 +4223,28 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "VELVET",
+              "code": "WFMWFU"
+            }
+          ],
+          "map": {
+            "A": "B",
+            "E": "F",
+            "I": "J",
+            "K": "L",
+            "L": "M",
+            "N": "O",
+            "P": "Q",
+            "T": "U",
+            "V": "W"
+          }
+        }
       },
       "options": [
         {
@@ -4059,7 +4307,26 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6"
+        "variant_family": "COD-reas-letter-shifting-and-alphabet-position-6",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "HUSK",
+              "code": "ERPH"
+            }
+          ],
+          "map": {
+            "A": "X",
+            "H": "E",
+            "K": "H",
+            "P": "M",
+            "R": "O",
+            "S": "P",
+            "U": "R"
+          }
+        }
       },
       "options": [
         {
@@ -5138,7 +5405,35 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-1"
+        "variant_family": "COD-reas-letter-to-symbol-coding-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "VEIL",
+              "code": "@^~8"
+            },
+            {
+              "plain": "BASKET",
+              "code": "5%=6^3"
+            }
+          ],
+          "map": {
+            "V": "@",
+            "E": "^",
+            "I": "~",
+            "L": "8",
+            "B": "5",
+            "A": "%",
+            "S": "=",
+            "K": "6",
+            "T": "3"
+          },
+          "asks": {
+            "plain": "SALT"
+          }
+        }
       },
       "options": [
         {
@@ -5201,7 +5496,34 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-1"
+        "variant_family": "COD-reas-letter-to-symbol-coding-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "SPIDER",
+              "code": "7#4^%9"
+            },
+            {
+              "plain": "SILK",
+              "code": "74*="
+            }
+          ],
+          "map": {
+            "S": "7",
+            "P": "#",
+            "I": "4",
+            "D": "^",
+            "E": "%",
+            "R": "9",
+            "L": "*",
+            "K": "="
+          },
+          "asks": {
+            "plain": "PRIDE"
+          }
+        }
       },
       "options": [
         {
@@ -5264,7 +5586,34 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-1"
+        "variant_family": "COD-reas-letter-to-symbol-coding-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "CAMEL",
+              "code": "*?5~<"
+            },
+            {
+              "plain": "NEST",
+              "code": "=~62"
+            }
+          ],
+          "map": {
+            "C": "*",
+            "A": "?",
+            "M": "5",
+            "E": "~",
+            "L": "<",
+            "N": "=",
+            "S": "6",
+            "T": "2"
+          },
+          "asks": {
+            "plain": "LATE"
+          }
+        }
       },
       "options": [
         {
@@ -5327,7 +5676,33 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-1"
+        "variant_family": "COD-reas-letter-to-symbol-coding-1",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "MINT",
+              "code": "+96>"
+            },
+            {
+              "plain": "WISP",
+              "code": "^95="
+            }
+          ],
+          "map": {
+            "M": "+",
+            "I": "9",
+            "N": "6",
+            "T": ">",
+            "W": "^",
+            "S": "5",
+            "P": "="
+          },
+          "asks": {
+            "plain": "MIST"
+          }
+        }
       },
       "options": [
         {
@@ -5390,7 +5765,33 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-2"
+        "variant_family": "COD-reas-letter-to-symbol-coding-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "ORCHID",
+              "code": "2^6<*3"
+            },
+            {
+              "plain": "CANDLE",
+              "code": "6793&#"
+            }
+          ],
+          "map": {
+            "O": "2",
+            "R": "^",
+            "C": "6",
+            "H": "<",
+            "I": "*",
+            "D": "3",
+            "A": "7",
+            "N": "9",
+            "L": "&",
+            "E": "#"
+          }
+        }
       },
       "options": [
         {
@@ -5453,7 +5854,30 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-2"
+        "variant_family": "COD-reas-letter-to-symbol-coding-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "TUSK",
+              "code": "#>$6"
+            },
+            {
+              "plain": "JOLT",
+              "code": "?+=#"
+            }
+          ],
+          "map": {
+            "T": "#",
+            "U": ">",
+            "S": "$",
+            "K": "6",
+            "J": "?",
+            "O": "+",
+            "L": "="
+          }
+        }
       },
       "options": [
         {
@@ -5516,7 +5940,31 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-2"
+        "variant_family": "COD-reas-letter-to-symbol-coding-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "TIGER",
+              "code": ">%^@8"
+            },
+            {
+              "plain": "GLOW",
+              "code": "^!7+"
+            }
+          ],
+          "map": {
+            "T": ">",
+            "I": "%",
+            "G": "^",
+            "E": "@",
+            "R": "8",
+            "L": "!",
+            "O": "7",
+            "W": "+"
+          }
+        }
       },
       "options": [
         {
@@ -5579,7 +6027,30 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-letter-to-symbol-coding-2"
+        "variant_family": "COD-reas-letter-to-symbol-coding-2",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "letter",
+          "pairs": [
+            {
+              "plain": "HOIST",
+              "code": "~@7>3"
+            },
+            {
+              "plain": "STONE",
+              "code": ">3@*$"
+            }
+          ],
+          "map": {
+            "H": "~",
+            "O": "@",
+            "I": "7",
+            "S": ">",
+            "T": "3",
+            "N": "*",
+            "E": "$"
+          }
+        }
       },
       "options": [
         {
@@ -13563,7 +14034,33 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "COD-reas-word-substitution-message-coding-4"
+        "variant_family": "COD-reas-word-substitution-message-coding-4",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "word",
+          "pairs": [
+            {
+              "plain": "early hot sky slowly",
+              "code": "ti ga bo pa"
+            },
+            {
+              "plain": "slowly lake hot",
+              "code": "bo be ga"
+            },
+            {
+              "plain": "slowly early old",
+              "code": "pa ga bi"
+            }
+          ],
+          "map": {
+            "slowly": "ga",
+            "hot": "bo",
+            "early": "pa",
+            "lake": "be",
+            "old": "bi",
+            "sky": "ti"
+          }
+        }
       },
       "options": [
         {
@@ -14264,7 +14761,39 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-word-substitution-message-coding-7"
+        "variant_family": "COD-reas-word-substitution-message-coding-7",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "word",
+          "pairs": [
+            {
+              "plain": "sky quiet stars",
+              "code": "fe ba no"
+            },
+            {
+              "plain": "grow stars quiet",
+              "code": "ba bu no"
+            },
+            {
+              "plain": "quiet grow lake",
+              "code": "bi bu no"
+            },
+            {
+              "plain": "grow quiet stars",
+              "code": "no bu ba"
+            }
+          ],
+          "map": {
+            "quiet": "no",
+            "stars": "ba",
+            "lake": "bi",
+            "grow": "bu",
+            "sky": "fe"
+          },
+          "asks": {
+            "plain": "grow"
+          }
+        }
       },
       "options": [
         {
@@ -14390,7 +14919,37 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-word-substitution-message-coding-8"
+        "variant_family": "COD-reas-word-substitution-message-coding-8",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "word",
+          "pairs": [
+            {
+              "plain": "morning milk quiet lake",
+              "code": "tu to ra ve"
+            },
+            {
+              "plain": "fresh morning lake quiet",
+              "code": "du tu ve ra"
+            },
+            {
+              "plain": "morning lake fresh sweet",
+              "code": "ra la ve du"
+            },
+            {
+              "plain": "sweet milk quiet morning",
+              "code": "la to tu ra"
+            }
+          ],
+          "map": {
+            "quiet": "tu",
+            "sweet": "la",
+            "fresh": "du",
+            "milk": "to",
+            "lake": "ve",
+            "morning": "ra"
+          }
+        }
       },
       "options": [
         {
@@ -14453,7 +15012,36 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "COD-reas-word-substitution-message-coding-8"
+        "variant_family": "COD-reas-word-substitution-message-coding-8",
+        "interaction": {
+          "kind": "code_map",
+          "unit": "word",
+          "pairs": [
+            {
+              "plain": "small bright calm",
+              "code": "ru fe ma"
+            },
+            {
+              "plain": "green small calm",
+              "code": "fe so ma"
+            },
+            {
+              "plain": "green morning bright",
+              "code": "so ru bo"
+            },
+            {
+              "plain": "morning bright small",
+              "code": "fe ru bo"
+            }
+          ],
+          "map": {
+            "bright": "ru",
+            "green": "so",
+            "small": "fe",
+            "calm": "ma",
+            "morning": "bo"
+          }
+        }
       },
       "options": [
         {
