@@ -19,6 +19,7 @@ jest.mock("../../lib/authContext", () => ({ useAuth: () => mockAuth }));
 jest.mock("../../lib/api", () => ({
   api: { get: jest.fn(), post: jest.fn() },
   getApiErrorMessage: (e) => (e && e.message) || "error",
+  getApiErrorDetail: (e) => e?.detail ?? e?.data?.detail ?? e?.message,
 }));
 jest.mock("../../components/TurnstileWidget", () => () => null);
 
@@ -161,6 +162,17 @@ describe("ConsentGate", () => {
     expect(needsConsent(u(NULL_CONSENT), false)).toBe(false);
   });
 
+  test("needsConsent compares against the server's current_version, else the frontend constant", () => {
+    const u = (consent) => ({ id: "u", is_anonymous: false, consent: { available: true, ...consent } });
+    // Server moved on to a newer version: the learner is asked again.
+    expect(needsConsent(u({ version: LEGAL_VERSION, current_version: "2099-01-01" }), true)).toBe(true);
+    // Server still on an older version than this bundle: its version is current.
+    expect(needsConsent(u({ version: "2026-01-01", current_version: "2026-01-01" }), true)).toBe(false);
+    // No current_version from the API: fall back to the frontend LEGAL_VERSION.
+    expect(needsConsent(u({ version: "2026-01-01" }), true)).toBe(true);
+    expect(needsConsent(u({ version: LEGAL_VERSION }), true)).toBe(false);
+  });
+
   test("never on an attempt in progress, legal pages or auth screens", () => {
     [
       "/app/study/mocks/attempts/a1",
@@ -235,6 +247,17 @@ describe("ConsentGate", () => {
     await act(async () => fireEvent.click(screen.getByTestId("consent-sheet-accept")));
     expect(screen.getByTestId("consent-sheet")).toBeTruthy();
     expect(screen.getByTestId("consent-sheet-error")).toBeTruthy();
+  });
+
+  test("a version mismatch from the server asks for a reload", async () => {
+    mockAuth.user = { id: "u1", is_anonymous: false, consent: { ...NULL_CONSENT, current_version: "2099-01-01" } };
+    mockAuth.hasBackendSession = true;
+    api.post.mockRejectedValue({ detail: { code: "consent_version_mismatch", current: "2099-01-01" } });
+    renderGate("/app/today");
+    fireEvent.click(await screen.findByTestId("consent-sheet-check"));
+    await act(async () => fireEvent.click(screen.getByTestId("consent-sheet-accept")));
+    expect(api.post).toHaveBeenCalledWith("/api/profile/consent", { version: LEGAL_VERSION });
+    expect(screen.getByTestId("consent-sheet-error").textContent).toMatch(/reload the page/);
   });
 
   test("never appears inside an active mock attempt; shows on the next navigation", async () => {

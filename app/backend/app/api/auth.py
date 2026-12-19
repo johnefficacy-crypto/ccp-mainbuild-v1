@@ -12,7 +12,7 @@ from fastapi import APIRouter, Depends
 
 from app.core.auth import AUTH_ROLES, get_current_user
 from app.db.supabase_client import get_supabase_admin
-from app.profile.consent import read_consent
+from app.profile.consent import read_consent, unavailable_consent
 
 logger = logging.getLogger("career_copilot.api.auth")
 router = APIRouter(prefix="/auth", tags=["auth"])
@@ -108,7 +108,7 @@ async def me(current_user: dict = Depends(get_current_user)):
     capabilities = {"mentor": False}
     # LEGAL-1: which Terms/Privacy version this account accepted. Anonymous
     # (guest) sessions are never asked, so they carry no consent state.
-    consent = {"available": False, "version": None, "consented_at": None}
+    consent = unavailable_consent()
     if user_id:
         sb = None
         try:

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useLocation } from "react-router-dom";
+import { getApiErrorDetail } from "../../lib/api";
 import { useAuth } from "../../lib/authContext";
 import ConsentCheckbox from "./ConsentCheckbox";
 import { peekPendingConsent, recordConsent, recordPendingConsent } from "./consent";
@@ -27,12 +28,13 @@ export function isConsentSheetBlockedOn(pathname = "") {
 }
 
 // A signed-in, permanent user whose recorded consent is missing or older than
-// LEGAL_VERSION. `available === false` means the backend cannot store consent
-// yet (migration 349 not applied) — never nag in that case.
+// version the server requires (consent.current_version from /api/auth/me,
+// falling back to the frontend LEGAL_VERSION). `available === false` means the
+// backend cannot store consent yet (migration 349 not applied) — never nag then.
 export function needsConsent(user, hasBackendSession) {
   if (!hasBackendSession || !user || user.is_anonymous) return false;
   if (!user.consent || user.consent.available !== true) return false;
-  return !isConsentCurrent(user.consent.version);
+  return !isConsentCurrent(user.consent.version, user.consent.current_version);
 }
 
 export default function ConsentGate() {
@@ -69,8 +71,14 @@ export default function ConsentGate() {
     try {
       await recordConsent();
       await refreshUser();
-    } catch {
-      setError("We couldn’t save that. Please check your connection and try again.");
+    } catch (err) {
+      // The server only accepts its own LEGAL_VERSION. A mismatch means this
+      // page shows older terms than the server's — a reload fetches the new ones.
+      setError(
+        getApiErrorDetail(err)?.code === "consent_version_mismatch"
+          ? "Our terms were just updated. Please reload the page to read the latest version."
+          : "We couldn’t save that. Please check your connection and try again.",
+      );
     } finally {
       setBusy(false);
     }

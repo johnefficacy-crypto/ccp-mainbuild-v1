@@ -914,15 +914,17 @@ async def get_profile(user: dict = Depends(get_current_user)):
 
 
 class ConsentIn(BaseModel):
-    version: str = Field(min_length=10, max_length=10)
+    # Any string up to 32 chars reaches record_consent, which accepts only the
+    # server's LEGAL_VERSION (422 consent_version_mismatch otherwise).
+    version: str = Field(max_length=32)
 
 
 @router_profile.post("/consent")
 async def record_profile_consent(body: ConsentIn, user: dict = Depends(get_current_user_required_permanent)):
     """LEGAL-1: record Terms + Privacy consent for a permanent account.
 
-    The client sends only the LEGAL_VERSION it showed; ``consented_at`` is the
-    server's clock. Anonymous (guest) sessions are refused with 403: consent is
+    The client sends the LEGAL_VERSION it showed; the server accepts only its
+    own current LEGAL_VERSION and stamps ``consented_at`` with its clock. Anonymous (guest) sessions are refused with 403: consent is
     taken when the account becomes permanent.
     """
     supabase = get_supabase_admin()
