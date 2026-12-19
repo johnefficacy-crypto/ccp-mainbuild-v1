@@ -55,6 +55,9 @@ function mergeUser(supabaseUser, backendUser) {
     goal_exams: safeGoalExams(backendUser?.goal_exams || meta.goal_exams),
     is_anonymous: isAnonymous,
     created_at: backendUser?.created_at || supabaseUser?.created_at || null,
+    // LEGAL-1: {available, version, consented_at} from /api/auth/me; null
+    // until the backend has answered.
+    consent: backendUser?.consent || null,
   };
 }
 

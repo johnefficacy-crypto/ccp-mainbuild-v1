@@ -6,6 +6,8 @@ import { useAuth } from "../../lib/authContext";
 import { resolvePostAuthRedirect } from "../../lib/resolvePostAuthRedirect";
 import { useTurnstileChallenge } from "../../lib/useTurnstileChallenge";
 import { normalizePhoneE164 } from "../../lib/phone";
+import ConsentCheckbox from "../../features/legal/ConsentCheckbox";
+import { recordPendingConsent, stashPendingConsent } from "../../features/legal/consent";
 
 const SIGNUP_DEFAULT = "/app/onboarding/chat?mode=discovery";
 
@@ -28,6 +30,8 @@ export default function Signup() {
   const [sentTo, setSentTo] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  // LEGAL-1: required before any action that creates the account.
+  const [agreed, setAgreed] = useState(false);
   const auth = useAuth();
   const nav = useNavigate();
   const location = useLocation();
@@ -44,6 +48,8 @@ export default function Signup() {
   const [bannerError, setBannerError] = useState(urlError);
 
   async function handleGoogleSignup() {
+    if (!agreed) return;
+    stashPendingConsent();
     setLoading(true);
     setError(null);
     setBannerError(null);
@@ -69,6 +75,7 @@ export default function Signup() {
 
   async function handleSendCode(e) {
     e.preventDefault();
+    if (!agreed) return;
     setLoading(true);
     setError(null);
     setBannerError(null);
@@ -80,6 +87,7 @@ export default function Signup() {
     }
     try {
       const captchaToken = await getCaptcha();
+      stashPendingConsent();
       await auth.requestPhoneOtp(e164, {
         captchaToken,
         data: { name: name.trim(), ...(email.trim() ? { email: email.trim() } : {}) },
@@ -102,6 +110,9 @@ export default function Signup() {
     setError(null);
     try {
       await auth.verifyPhoneOtp(sentTo, code.trim());
+      // The account exists now: record the tick from the details step. Never
+      // blocks sign-up — if it fails, ConsentGate retries or asks again.
+      if (await recordPendingConsent()) await auth.refreshUser?.();
       nav(redirectTo, { replace: true });
     } catch (err) {
       setError(humanizeAuthError(err));
@@ -130,10 +141,11 @@ export default function Signup() {
             {bannerError}
           </div>
         )}
+        <ConsentCheckbox checked={agreed} onChange={setAgreed} id="signup-consent" testId="signup-consent" />
         <button
           type="button"
           onClick={handleGoogleSignup}
-          disabled={loading}
+          disabled={loading || !agreed}
           data-testid="signup-google"
           className="btn btn-ghost w-full disabled:opacity-60"
         >
@@ -190,7 +202,7 @@ export default function Signup() {
             <Turnstile />
             <button
               type="submit"
-              disabled={loading}
+              disabled={loading || !agreed}
               data-testid="signup-send-code"
               className="btn btn-primary w-full disabled:opacity-60"
             >

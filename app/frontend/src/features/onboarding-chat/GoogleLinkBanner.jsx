@@ -3,6 +3,8 @@ import { useNavigate } from "react-router-dom";
 import { Sparkles, Loader2 } from "lucide-react";
 import { useAuth } from "../../lib/authContext";
 import { api } from "../../lib/api";
+import ConsentCheckbox from "../legal/ConsentCheckbox";
+import { stashPendingConsent } from "../legal/consent";
 
 // Sticky-ish top banner shown only while the user is anonymous. Calls
 // supabase.auth.linkIdentity({provider:'google'}) which keeps the
@@ -17,6 +19,8 @@ export default function GoogleLinkBanner() {
   const navigate = useNavigate();
   const [pending, setPending] = useState(false);
   const [error, setError] = useState(null);
+  // LEGAL-1: making the guest account permanent needs the consent tick.
+  const [agreed, setAgreed] = useState(false);
 
   if (!user?.is_anonymous) return null;
 
@@ -43,6 +47,10 @@ export default function GoogleLinkBanner() {
   };
 
   const handleLink = async () => {
+    if (!agreed) return;
+    // Recorded by ConsentGate once the OAuth redirect lands on a permanent
+    // session (same tab, so sessionStorage survives the round-trip).
+    stashPendingConsent();
     setPending(true);
     setError(null);
     try {
@@ -66,22 +74,25 @@ export default function GoogleLinkBanner() {
   return (
     <div
       data-testid="google-link-banner"
-      className="soft-card rounded-2xl p-3 flex items-center gap-2 border border-clay-200"
+      className="soft-card rounded-2xl p-3 space-y-2 border border-clay-200"
     >
-      <Sparkles className="h-4 w-4 text-clay-500 shrink-0" aria-hidden="true" />
-      <div className="flex-1 text-xs text-clay-800">
-        Sign in with Google to save your progress permanently.
+      <div className="flex items-center gap-2">
+        <Sparkles className="h-4 w-4 text-clay-500 shrink-0" aria-hidden="true" />
+        <div className="flex-1 text-xs text-clay-800">
+          Sign in with Google to save your progress permanently.
+        </div>
+        <button
+          type="button"
+          onClick={handleLink}
+          disabled={pending || !agreed}
+          className="btn btn-primary text-xs disabled:opacity-60"
+          data-testid="google-link-button"
+        >
+          {pending ? <Loader2 className="h-3 w-3 animate-spin" /> : "Sign in with Google"}
+        </button>
       </div>
-      <button
-        type="button"
-        onClick={handleLink}
-        disabled={pending}
-        className="btn btn-primary text-xs"
-        data-testid="google-link-button"
-      >
-        {pending ? <Loader2 className="h-3 w-3 animate-spin" /> : "Sign in with Google"}
-      </button>
-      {error && <p className="text-xs text-amber-700 ml-2">{error}</p>}
+      <ConsentCheckbox checked={agreed} onChange={setAgreed} id="google-link-consent" testId="google-link-consent" compact />
+      {error && <p className="text-xs text-amber-700">{error}</p>}
     </div>
   );
 }

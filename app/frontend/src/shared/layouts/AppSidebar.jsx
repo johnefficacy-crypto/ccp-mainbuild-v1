@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import NavSection from "./NavSection";
+import LegalLinkRow from "../../features/legal/LegalLinkRow";
 
 export default function AppSidebar({ brandTitle, brandSubtitle, sections, footer, user, onClose, tone = "app", collapsed = false }) {
   return (
@@ -43,6 +44,9 @@ export default function AppSidebar({ brandTitle, brandSubtitle, sections, footer
         )}
       </nav>
       {!collapsed && footer?.bottom && <div className="p-4 border-t border-border">{footer.bottom}</div>}
+      {/* LEGAL-1: Privacy / Terms / Refund / Contact on every learner surface
+          (desktop sidebar and the mobile drawer, which share this component). */}
+      {!collapsed && tone === "app" && <LegalLinkRow onNavigate={onClose} testId="sidebar-legal-row" />}
     </aside>
   );
 }
