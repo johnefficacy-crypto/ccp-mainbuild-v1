@@ -308,10 +308,14 @@ export default function StudyPlan() {
     }
   }
 
-  async function chooseExam(examId, confirm = false) {
-    const suffix = confirm ? "?confirm_archive=true" : "";
+  async function chooseExam(examId, confirm = false, replace = false) {
+    const params = [confirm ? "confirm_archive=true" : "", replace ? "replace=true" : ""].filter(Boolean);
+    const suffix = params.length ? `?${params.join("&")}` : "";
     try {
-      const resp = await api.put(`/api/study/target-exam${suffix}`, { exam_id: examId });
+      // skipUpgradePrompt: a free plan covers one exam, and switching to a
+      // different one is allowed — so this 402 is answered here with a
+      // "switch instead" question, not with the generic upgrade dialog.
+      const resp = await api.put(`/api/study/target-exam${suffix}`, { exam_id: examId }, { skipUpgradePrompt: true });
       setSelectedExamId(examId);
       // Switching archives the previous plan, so a failure to build the new one
       // leaves the page with nothing to show. Say why rather than look empty.
@@ -324,7 +328,17 @@ export default function StudyPlan() {
     } catch (e) {
       if (e?.status === 409 && !confirm) {
         const ok = window.confirm("Replace current plan for the selected exam?");
-        if (ok) return chooseExam(examId, true);
+        if (ok) return chooseExam(examId, true, replace);
+      }
+      if (e?.status === 402 && e?.detail?.feature === "tracked_exams" && !replace) {
+        const limit = Number(e.detail.limit || 1);
+        const ok = window.confirm(
+          limit > 1
+            ? `Pro plans for up to ${limit} exams. Switch to this exam and drop your oldest one?`
+            : "The free plan covers one exam. Switch your plan to this exam instead? Pro plans for up to 3 exams.",
+        );
+        if (ok) return chooseExam(examId, confirm, true);
+        return undefined;
       }
       throw e;
     }

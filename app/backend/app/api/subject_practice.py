@@ -28,6 +28,7 @@ from app.core.auth import get_current_user
 from app.current_affairs.attempts import start_weekly_current_affairs_attempt
 from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.lookup import InactiveExamError
+from app.payments import plan_limits
 from app.study_os.calc_gym import create_session as create_calc_gym_session
 from app.study_os.planner import _resolve_target_exam
 from app.study_os.pyq_practice import (
@@ -136,6 +137,11 @@ def start_subject_practice(
             status_code=422,
             detail=f"practice mode {body.mode!r} is not available for this subject",
         )
+    # PLAN-GATE-1: the objective practice modes need practice quota left to
+    # start (questions count when checked or submitted). Writing, current
+    # affairs and the calculation gym are not counted.
+    if handler in (_handle_topic_pyq, _handle_timed_practice, _handle_interactive_practice):
+        plan_limits.require_remaining(user, plan_limits.PRACTICE_Q)
     extra = {"include_other_tier": body.include_other_tier} if handler in _TOPIC_HANDLERS else {}
     if handler is _handle_interactive_practice:
         extra["presentation_mode"] = body.presentation_mode or DEFAULT_PRESENTATION_MODE

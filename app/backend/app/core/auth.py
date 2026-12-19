@@ -193,7 +193,9 @@ def _serialize_user(user: Any, claims: dict | None = None) -> dict:
         "avatar": metadata.get("avatar_url"),
         "role": role,
         "onboarded": bool(metadata.get("onboarded", False)),
-        "plan": metadata.get("plan", "free"),
+        # PLAN-GATE-1: no "plan" key. user_metadata is client-writable, so it
+        # can never say what a user has paid for. Read
+        # app.payments.entitlement.get_entitlement(user["id"]) instead.
         "goal_exams": metadata.get("goal_exams", []),
         "permissions": permissions,
         "is_anonymous": is_anonymous,

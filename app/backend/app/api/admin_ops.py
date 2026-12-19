@@ -21,6 +21,7 @@ from pydantic import BaseModel
 
 from app.core.auth import AUTH_ROLES, require_admin, require_super_admin
 from app.db.supabase_client import get_supabase_admin
+from app.payments.entitlement import pro_user_ids
 
 
 logger = logging.getLogger("career_copilot.api.admin_ops")
@@ -188,7 +189,7 @@ def _user_role(user_obj: Any) -> str:
     return role if role in AUTH_ROLES else "user"
 
 
-def _serialize_auth_user(user_obj: Any) -> dict:
+def _serialize_auth_user(user_obj: Any, pro_ids: set[str] | None = None) -> dict:
     um = getattr(user_obj, "user_metadata", None) or getattr(user_obj, "raw_user_meta_data", None) or {}
     um = um if isinstance(um, dict) else {}
     return {
@@ -196,7 +197,8 @@ def _serialize_auth_user(user_obj: Any) -> dict:
         "email": getattr(user_obj, "email", None),
         "name": um.get("name") or um.get("full_name"),
         "role": _user_role(user_obj),
-        "plan": um.get("plan", "free"),
+        # PLAN-GATE-1: the trusted entitlement, never user_metadata.plan.
+        "plan": "pro" if str(getattr(user_obj, "id", "")) in (pro_ids or set()) else "free",
         "created_at": getattr(user_obj, "created_at", None),
         "last_login_at": getattr(user_obj, "last_sign_in_at", None),
     }
@@ -311,7 +313,8 @@ def list_users(user: dict = Depends(require_admin)) -> dict:
     """List auth users with their canonical role for the RBAC console."""
     sb = get_supabase_admin()
     try:
-        rows = [_serialize_auth_user(u) for u in _list_all_auth_users(sb)]
+        pro_ids = pro_user_ids()
+        rows = [_serialize_auth_user(u, pro_ids) for u in _list_all_auth_users(sb)]
     except Exception as exc:  # noqa: BLE001
         logger.exception("list_users failed")
         raise HTTPException(status_code=502, detail="Could not list users") from exc

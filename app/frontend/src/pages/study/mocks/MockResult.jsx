@@ -8,6 +8,7 @@ import SectionBreakdownBars from "../components/reports/SectionBreakdownBars";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { errorTypeLabel } from "./errorTypeLabels";
 import useAttemptCorrections, { correctionWhy } from "./useAttemptCorrections";
+import UpgradePrompt from "../../../shared/billing/UpgradePrompt";
 import WhyTheseTopics from "./WhyTheseTopics";
 const AccuracyHeatmap = lazy(() => import("../components/reports/AccuracyHeatmap"));
 const TimeDistributionChart = lazy(() => import("../components/reports/TimeDistributionChart"));
@@ -244,7 +245,11 @@ export default function MockResult() {
           </div>
         ))}
 
-      {tab === "error" && (
+      {tab === "error" && analytics?.analysis_locked ? (
+        // PLAN-GATE-1: mistake categories for an older mock are part of Pro.
+        <UpgradePrompt inline detail={{ feature: "analysis_history" }} />
+      ) : null}
+      {tab === "error" && !analytics?.analysis_locked && (
         <Suspense fallback={<div data-testid="chart-loading">Loading chart…</div>}>
           <div data-testid="result-chart-error">
             <ErrorTypeDonut data={donut} />

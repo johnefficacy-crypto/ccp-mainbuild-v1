@@ -86,7 +86,15 @@ def test_flag_true_only_for_exact_true(raw, expected):
 # ─── subscriptions: /api/payments/order + /verify ────────────────────────────
 
 
-@pytest.mark.usefixtures("payments_off", "no_razorpay")
+# PLAN-GATE-1 moved plan order/verify from PAYMENTS_ENABLED to
+# SUBSCRIPTIONS_ENABLED: with that flag off they answer 503
+# ``subscriptions_disabled`` whatever PAYMENTS_ENABLED says.
+SUBSCRIPTIONS_DISABLED = {
+    "detail": {"code": "subscriptions_disabled", "message": "Subscriptions are not available yet."}
+}
+
+
+@pytest.mark.usefixtures("payments_off", "subscriptions_off", "no_razorpay")
 @pytest.mark.parametrize(
     "path,body",
     [
@@ -101,7 +109,7 @@ def test_subscription_endpoints_refused(monkeypatch, path, body):
     monkeypatch.setattr(payments, "_rzp_client", _Boom("_rzp_client"))
     res = _app(payments.router).post(path, json=body)
     assert res.status_code == 503
-    assert res.json() == DISABLED
+    assert res.json() == SUBSCRIPTIONS_DISABLED
 
 
 def _signed(secret: str, payload: dict) -> tuple[bytes, str]:
@@ -264,14 +272,14 @@ def test_notes_cap_not_enforced_with_flag_off(monkeypatch):
     assert res.status_code == 200
 
 
-@pytest.mark.usefixtures("payments_on")
-def test_notes_cap_enforced_with_flag_on(monkeypatch):
+@pytest.mark.usefixtures("payments_on", "subscriptions_on")
+def test_notes_are_unlimited_with_flags_on(monkeypatch):
+    # PLAN-GATE-1: notes are free and unlimited on every plan; the cap is gone.
     from app.api.notes import NOTES_FREE_LIMIT
 
     sb = SBStub()
     _seed_notes(sb, NOTES_FREE_LIMIT)
     c = _notes(sb, monkeypatch)
-    assert c.get("/api/notes").json()["cap_enforced"] is True
+    assert c.get("/api/notes").json()["cap_enforced"] is False
     res = c.post("/api/notes", json={"title": "26th"})
-    assert res.status_code == 402
-    assert res.json()["detail"]["code"] == "free_limit_reached"
+    assert res.status_code == 200
