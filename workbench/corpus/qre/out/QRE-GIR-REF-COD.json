@@ -14053,12 +14053,12 @@
             }
           ],
           "map": {
-            "slowly": "ga",
-            "hot": "bo",
             "early": "pa",
+            "hot": "bo",
+            "sky": "ti",
+            "slowly": "ga",
             "lake": "be",
-            "old": "bi",
-            "sky": "ti"
+            "old": "bi"
           }
         }
       },
@@ -14784,11 +14784,11 @@
             }
           ],
           "map": {
+            "sky": "fe",
             "quiet": "no",
             "stars": "ba",
-            "lake": "bi",
             "grow": "bu",
-            "sky": "fe"
+            "lake": "bi"
           },
           "asks": {
             "plain": "grow"
@@ -14942,12 +14942,12 @@
             }
           ],
           "map": {
-            "quiet": "tu",
-            "sweet": "la",
-            "fresh": "du",
+            "morning": "ra",
             "milk": "to",
+            "quiet": "tu",
             "lake": "ve",
-            "morning": "ra"
+            "fresh": "du",
+            "sweet": "la"
           }
         }
       },
@@ -15035,10 +15035,10 @@
             }
           ],
           "map": {
-            "bright": "ru",
-            "green": "so",
             "small": "fe",
+            "bright": "ru",
             "calm": "ma",
+            "green": "so",
             "morning": "bo"
           }
         }

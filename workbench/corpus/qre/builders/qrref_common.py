@@ -973,7 +973,10 @@ def _msg_map(pairs):
             if len(s) == 1 and w not in fixed:
                 fixed[w] = next(iter(s))
                 changed = True
-    return fixed if len(fixed) == len(words) else None
+    if len(fixed) != len(words):
+        return None
+    order = list(dict.fromkeys(w for p, _ in pairs for w in p.split()))  # first appearance: stable across runs
+    return {w: fixed[w] for w in order}
 
 
 def code_record(q):
