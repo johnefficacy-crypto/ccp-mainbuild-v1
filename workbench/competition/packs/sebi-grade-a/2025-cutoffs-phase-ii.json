@@ -1,0 +1,464 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "5e7a59db108dfdf85eae80e1be5cce2fc89cc99de118bcb79ebd5003c4b52dd6",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2025 – Phase II cut-offs (TWS out of 100), stream-wise and category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2025-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2025-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering (Electrical) Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering (Civil) Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 60.83,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 60.67,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 64.17,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 61.83,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 66.5,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 61.5,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 60.83,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 60.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 64.17,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 61.83,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 66.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 61.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 GENERAL 60.83 60.67 64.17 61.83 66.50 61.50 - - 50.33*"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 67.83,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 68.17,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 71.84,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 70.67,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 72.5,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 59.16,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 67.83,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 68.17,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 71.84,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 70.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 72.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 59.16,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 LEGAL 67.83 68.17 71.84 70.67 72.50 - 59.16* - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 74.16,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 71.67,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 75.5,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 73.17,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 77.0,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 54.0,
+          "max_marks": 100
+        },
+        "pwbd_3": {
+          "marks": 66.33,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 74.16,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 71.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 75.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 73.17,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 77.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 54.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 66.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "TECHNOLOGY 74.16 71.67 75.50 73.17 77.00 54.00* @ 66.33 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 50.67,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 52.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 55.66,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 51.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 50.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4 RESEARCH 50.67* - 52.00 - 55.66 - 51.00* # -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 52.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4 RESEARCH 50.67* - 52.00 - 55.66 - 51.00* # -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 55.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4 RESEARCH 50.67* - 52.00 - 55.66 - 51.00* # -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 51.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4 RESEARCH 50.67* - 52.00 - 55.66 - 51.00* # -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 62.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 62.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 62.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "5 OFFICIAL LANGUAGE - 62.00$ - - 62.00 - @ - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 62.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "5 OFFICIAL LANGUAGE - 62.00$ - - 62.00 - @ - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 52.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 64.67,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 52.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(ELECTRICAL) - 52.00* - - 64.67 - @ - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 64.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(ELECTRICAL) - 52.00* - - 64.67 - @ - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2025",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 56.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 60.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 56.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "7 ENGINEERING (CIVIL) - - 56.00 - 60.00 - @ - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 60.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "7 ENGINEERING (CIVIL) - - 56.00 - 60.00 - @ - -"
+        }
+      ]
+    }
+  ]
+}

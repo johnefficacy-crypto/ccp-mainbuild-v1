@@ -1,0 +1,311 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2020
+  },
+  "source": {
+    "pdf_sha256": "69f72d3b0706207eff9528fb15fe263b7371a91f0a830154bf6904e42892249e",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Grade A recruitment exercise 2020 – minimum marks secured by the last selected candidate, stream-wise and category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2020-cutoff-notice-final.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2020-cutoff-notice-final.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering Stream - Civil"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering Stream – Electrical"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 69.24
+        },
+        "obc": {
+          "marks": 62.26
+        },
+        "ews": {
+          "marks": 59.58
+        },
+        "sc": {
+          "marks": 59.58
+        },
+        "st": {
+          "marks": 54.88
+        },
+        "pwbd_4": {
+          "marks": 52.65
+        },
+        "pwbd_1": {
+          "marks": 61.13
+        },
+        "pwbd_2": {
+          "marks": 52.05
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.24,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 62.26,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 59.58,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 59.58,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 54.88,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_4",
+          "claim_value": 52.65,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 61.13,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 52.05,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.24 62.26 59.58 59.58 54.88 52.65 61.13 52.05"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 84.67
+        },
+        "obc": {
+          "marks": 65.2
+        },
+        "ews": {
+          "marks": 80.0
+        },
+        "sc": {
+          "marks": 66.06
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 84.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "84.67 65.20 80.00 66.06 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 65.2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "84.67 65.20 80.00 66.06 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 80.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "84.67 65.20 80.00 66.06 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 66.06,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "84.67 65.20 80.00 66.06 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 66.28
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 66.28,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "No vacancy 66.28 No vacancy"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 69.82
+        },
+        "obc": {
+          "marks": 62.52
+        },
+        "sc": {
+          "marks": 57.42
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.82,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "69.82 62.52 No vacancy 57.42 No vacancy"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 62.52,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "69.82 62.52 No vacancy 57.42 No vacancy"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 57.42,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "69.82 62.52 No vacancy 57.42 No vacancy"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 69.67
+        },
+        "st": {
+          "marks": 52.76
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "69.67 No candidate qualified No vacancy 52.76"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 52.76,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "69.67 No candidate qualified No vacancy 52.76"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2020",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 66.57
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 66.57,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "66.57 No vacancy No candidate qualified"
+        }
+      ]
+    }
+  ]
+}

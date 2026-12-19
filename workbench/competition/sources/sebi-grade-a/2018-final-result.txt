@@ -1,0 +1,35 @@
+            Number of Candidates selected Stream wise
+
+                 General Stream
+
+Unreserved  OBC  SC                          ST        PwBD
+      49                                                  -
+            23   11                          1
+
+                 Legal Stream
+
+Unreserved  OBC  SC                          ST        PwBD
+                                                          -
+2           -    -                           -
+
+            Information Technology Stream
+
+Unreserved  OBC  SC                          ST        PwBD
+       4                                                  -
+            -    -                           -
+
+                Engineering (Civil) Stream
+
+Unreserved  OBC  SC                          ST        PwBD
+       3                                                  -
+            1    -                           -
+
+            Engineering (Electrical) Stream
+
+Unreserved  OBC  SC                          ST        PwBD
+       1                                                  -
+            -    -                           -
+
+Note: Candidates have been selected in order of their merit in their respective
+category in various streams.
+

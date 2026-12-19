@@ -1,0 +1,264 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "87b535b14ed9261d37b45ec8eb3341eec057d887a5751d79806bf5257870ebe1",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2018 – Phase I: minimum aggregate marks of candidates shortlisted for Phase II",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2018-cutoff-notice-phase1.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2018-cutoff-notice-phase1.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering Stream - Civil"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering Stream - Electrical"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2018",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 90.0
+        },
+        "st": {
+          "marks": 103.5
+        },
+        "obc": {
+          "marks": 110.0
+        },
+        "general": {
+          "marks": 119.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 90.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 90 103.5 110 119.25 - 102.25 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 103.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 90 103.5 110 119.25 - 102.25 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 110.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 90 103.5 110 119.25 - 102.25 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 119.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 90 103.5 110 119.25 - 102.25 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2018",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 102.25
+        },
+        "obc": {
+          "marks": 107.5
+        },
+        "general": {
+          "marks": 101.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 102.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 102.25 - 107.5 101.25 - - #"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 107.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 102.25 - 107.5 101.25 - - #"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 101.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 102.25 - 107.5 101.25 - - #"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2018",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 97.5
+        },
+        "st": {
+          "marks": 123.25
+        },
+        "obc": {
+          "marks": 96.0
+        },
+        "general": {
+          "marks": 95.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 97.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 97.5 123.25 96 95.75 # - #"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 123.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 97.5 123.25 96 95.75 # - #"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 96.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 97.5 123.25 96 95.75 # - #"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 95.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 97.5 123.25 96 95.75 # - #"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2018",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 102.25
+        },
+        "obc": {
+          "marks": 105.75
+        },
+        "general": {
+          "marks": 105.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 102.25,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 102.25 - 105.75 105 # - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 105.75,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 102.25 - 105.75 105 # - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 105.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 102.25 - 105.75 105 # - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2018",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 96.5
+        },
+        "general": {
+          "marks": 99.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 96.5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 96.5 - - 99.25 # - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 99.25,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 96.5 - - 99.25 # - -"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "67d11b08ab9da1c15b45dc60d4e5920274c7253cfc291d40f447f1f59128a04d",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Grade A 2018 – minimum marks secured by the last selected candidate, stream-wise and category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2018-cutoff-notice-final.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2018-cutoff-notice-final.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering Stream - Civil"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering Stream - Electrical"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2018",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 69.37
+        },
+        "obc": {
+          "marks": 64.53
+        },
+        "sc": {
+          "marks": 61.02
+        },
+        "st": {
+          "marks": 62.23
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.37,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.37 64.53 61.02 62.23 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 64.53,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.37 64.53 61.02 62.23 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 61.02,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.37 64.53 61.02 62.23 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 62.23,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.37 64.53 61.02 62.23 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2018",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 57.18
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 57.18,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "57.18 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2018",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 46.77
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 46.77,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "46.77 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2018",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 61.87
+        },
+        "obc": {
+          "marks": 55.62
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 61.87,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "61.87 55.62 No candidate qualified"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 55.62,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "61.87 55.62 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2018",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 59.32
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 59.32,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "59.32 No vacancy"
+        }
+      ]
+    }
+  ]
+}
