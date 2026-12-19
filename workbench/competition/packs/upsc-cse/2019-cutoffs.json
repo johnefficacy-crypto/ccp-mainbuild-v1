@@ -1,0 +1,341 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2019
+  },
+  "source": {
+    "pdf_sha256": "f7d1f5f069d258f3b38b8a56bb267755949cb883905fe1fd06d3465bb8312346",
+    "document_kind": "marks_notice",
+    "title": "Civil Services Examination, 2019 – minimum qualifying marks",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2019-marks-notice.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2019-marks-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "prelims",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 98.0
+        },
+        "ews": {
+          "marks": 90.0
+        },
+        "obc": {
+          "marks": 95.34
+        },
+        "sc": {
+          "marks": 82.0
+        },
+        "st": {
+          "marks": 77.34
+        },
+        "pwbd_1": {
+          "marks": 53.34
+        },
+        "pwbd_2": {
+          "marks": 44.66
+        },
+        "pwbd_3": {
+          "marks": 40.66
+        },
+        "pwbd_5": {
+          "marks": 61.34
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 98.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 90.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 95.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 82.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 77.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 53.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 44.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 40.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 61.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)** 98.00 90.00 95.34 82.00 77.34 53.34 44.66 40.66 61.34"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "mains",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 751.0
+        },
+        "ews": {
+          "marks": 696.0
+        },
+        "obc": {
+          "marks": 718.0
+        },
+        "sc": {
+          "marks": 706.0
+        },
+        "st": {
+          "marks": 699.0
+        },
+        "pwbd_1": {
+          "marks": 663.0
+        },
+        "pwbd_2": {
+          "marks": 698.0
+        },
+        "pwbd_3": {
+          "marks": 374.0
+        },
+        "pwbd_5": {
+          "marks": 561.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 751.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 696.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 718.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 706.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 699.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 663.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 698.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 374.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 561.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 751 696 718 706 699 663 698 374 561"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "personality-test",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 961.0
+        },
+        "ews": {
+          "marks": 909.0
+        },
+        "obc": {
+          "marks": 925.0
+        },
+        "sc": {
+          "marks": 898.0
+        },
+        "st": {
+          "marks": 893.0
+        },
+        "pwbd_1": {
+          "marks": 861.0
+        },
+        "pwbd_2": {
+          "marks": 890.0
+        },
+        "pwbd_3": {
+          "marks": 653.0
+        },
+        "pwbd_5": {
+          "marks": 708.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 961.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 909.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 925.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 898.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 893.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 861.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 890.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 653.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 708.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 961 909 925 898 893 861 890 653 708"
+        }
+      ]
+    }
+  ]
+}
