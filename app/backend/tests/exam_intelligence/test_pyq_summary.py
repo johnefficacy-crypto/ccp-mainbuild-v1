@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 from app.api import exam_intelligence as ei_api
 from app.core.auth import get_current_user
 from app.exam_intelligence import pyq_papers
+from app.study_os.pyq_practice import clear_practiceable_cache
 from tests.exam_intelligence._capping_stub import CappingSB
 from tests.persona_questions._stub import SBStub
 
@@ -156,7 +157,10 @@ def test_by_topic_practice_enabled_follows_the_active_projection():
     assert row["practice_enabled"] is True
 
     # No active projection at all -> nothing to launch -> no Practice button.
+    # PERF-SUBJ-1: readiness is cached 300 s per (exam, topics, limit); this
+    # changes the data under the same key, so drop the cached answer first.
     seed["pyq_mock_question_projections"] = []
+    clear_practiceable_cache()
     (row,) = _summary(SBStub(seed))["by_topic"]
     assert row["practice_enabled"] is False
 
