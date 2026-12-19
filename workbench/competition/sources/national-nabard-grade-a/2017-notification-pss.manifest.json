@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-nabard-grade-a",
+  "cycle_year": 2017,
+  "official_url": null,
+  "pdf_filename": "national-nabard-grade-a_2017_notification_pss.pdf",
+  "pdf_sha256": "aadb5dfab73cd53862ba58de2380e7a00bc0da857b42712a1f8763da45981338",
+  "page_count": 8,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-nabard-grade-a/2017-notification-pss.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-nabard-grade-a",
+  "cycle_year": 2023,
+  "official_url": null,
+  "pdf_filename": "national-nabard-grade-a_2023_notification.pdf",
+  "pdf_sha256": "5fd2961ed2fa816f8710e477255168231ba1dbf608dec8adecd56d4730c6e4d9",
+  "page_count": 31,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-nabard-grade-a/2023-notification.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
