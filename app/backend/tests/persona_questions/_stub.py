@@ -1,6 +1,7 @@
 """Tiny in-memory Supabase stub shared across persona_questions tests."""
 from __future__ import annotations
 
+import functools
 import uuid
 from typing import Any
 
@@ -176,9 +177,61 @@ class _Query:
         # PostgREST — `col.neq.x` excludes NULL, `col.is.null` includes it — so
         # `.or_("col.is.null,col.neq.x")` keeps NULL rows and drops col==x.
         if args and isinstance(args[0], str):
-            conds = [tuple(part.split(".", 2)) for part in args[0].split(",")]
+            conds = [tuple(part.split(".", 2)) for part in self._split_or(args[0])]
             self.filters.append(("__or__", "or", conds))
         return self
+
+    @staticmethod
+    def _split_or(group: str) -> list[str]:
+        """Split an or-group on its top-level commas: a ``col.in.(a,b)``
+        condition keeps its list (commas inside parentheses or quotes)."""
+        parts, buf, depth, quoted, escaped = [], [], 0, False, False
+        for ch in group:
+            if escaped:
+                buf.append(ch)
+                escaped = False
+                continue
+            if ch == "\\" and quoted:
+                buf.append(ch)
+                escaped = True
+                continue
+            if ch == '"':
+                quoted = not quoted
+            elif not quoted and ch == "(":
+                depth += 1
+            elif not quoted and ch == ")":
+                depth -= 1
+            elif not quoted and depth == 0 and ch == ",":
+                parts.append("".join(buf))
+                buf = []
+                continue
+            buf.append(ch)
+        parts.append("".join(buf))
+        return parts
+
+    @staticmethod
+    @functools.lru_cache(maxsize=256)
+    def _in_values(raw: str) -> frozenset[str]:
+        """The values of a PostgREST ``in.(...)`` list, double quotes undone."""
+        inner = raw.strip()
+        if inner.startswith("(") and inner.endswith(")"):
+            inner = inner[1:-1]
+        values, buf, quoted, escaped = [], [], False, False
+        for ch in inner:
+            if escaped:
+                buf.append(ch)
+                escaped = False
+            elif ch == "\\" and quoted:
+                escaped = True
+            elif ch == '"':
+                quoted = not quoted
+            elif ch == "," and not quoted:
+                values.append("".join(buf))
+                buf = []
+            else:
+                buf.append(ch)
+        values.append("".join(buf))
+        return frozenset(v for v in values if v != "")
 
     def range(self, from_n, to_n, **kwargs):
         # Recorded, but only APPLIED for a read that also asked for
@@ -242,6 +295,8 @@ class _Query:
                 return False
             a, b = str(cell), str(raw)
             return {"gt": a > b, "gte": a >= b, "lt": a < b, "lte": a <= b}[op]
+        if op == "in":
+            return cell is not None and str(cell) in self._in_values(raw)
         if op in ("ilike", "like"):
             if cell is None:
                 return False

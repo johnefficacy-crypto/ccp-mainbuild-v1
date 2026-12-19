@@ -207,8 +207,8 @@ def test_readiness_caps_a_straddling_pyq_set_exactly_as_launch(monkeypatch):
     assert launched == ["p-new", "p-old"]
 
     judged: list[list[str]] = []
-    real = svc._load_questions
-    monkeypatch.setattr(svc, "_load_questions", lambda sb, ids: (judged.append(list(ids)), real(sb, ids))[1])
+    real = svc._readiness_probe  # PERF-SUBJ-1: readiness is judged by the narrow probe
+    monkeypatch.setattr(svc, "_readiness_probe", lambda sb, ids, **kw: (judged.append(list(ids)), real(sb, ids, **kw))[1])
     ready = svc.practiceable_topic_ids(_db(bank, stimuli=stimuli), exam_id=SEBI, topic_ids=[T_COST], limit=3)
     assert ready == {T_COST}
     assert judged == [launched]
