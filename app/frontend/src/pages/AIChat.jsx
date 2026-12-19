@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Bot, Send, Sparkles } from "lucide-react";
 import { api } from "../lib/api";
-import useSubscription, { quotaHint } from "../shared/billing/useSubscription";
+import useSubscription from "../shared/billing/useSubscription";
+import UsageHint, { usageText } from "../shared/billing/UsageHint";
 
 export default function AIChat() {
   const [guidance, setGuidance] = useState(null);
@@ -10,8 +11,9 @@ export default function AIChat() {
   const [sending, setSending] = useState(false);
   const normalize = (m) => ({ message: typeof m?.message === "string" ? m.message : (typeof m?.content === "string" ? m.content : ""), reply: typeof m?.reply === "string" ? m.reply : (m?.role === "assistant" ? (m?.content || "") : (typeof m?.assistant === "string" ? m.assistant : null)) });
   const endRef = useRef(null);
-  const { data: subscription, refresh: refreshQuota } = useSubscription();
-  const aiHint = quotaHint(subscription?.usage, "ai_msg", "messages", "today");
+  const { data: subscription, refresh: refreshQuota, isPro } = useSubscription();
+  // CTA-1: "3 of 5 free AI messages used today · Get Pro for more messages".
+  const aiHint = usageText(subscription?.usage, "ai_msg", "AI messages", "today", isPro);
 
   useEffect(() => {
     api.get("/api/ai/guidance").then(setGuidance).catch(() => {});
@@ -122,7 +124,9 @@ export default function AIChat() {
           data-testid="ai-form"
         >
           {aiHint ? (
-            <div className="w-full text-xs text-muted-foreground" data-testid="ai-quota-hint">{aiHint}</div>
+            <div className="w-full text-xs text-muted-foreground" data-testid="ai-quota-hint">
+              <UsageHint text={aiHint} cta="Get Pro for more messages" />
+            </div>
           ) : null}
           <input
             value={text}

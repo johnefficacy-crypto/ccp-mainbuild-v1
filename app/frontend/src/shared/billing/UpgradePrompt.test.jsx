@@ -39,7 +39,7 @@ function host() {
   return render(<MemoryRouter><UpgradePromptHost /></MemoryRouter>);
 }
 
-test("a 402 from any action shows the prompt with what ran out, the reset time and See Pro", async () => {
+test("a 402 from any action shows the prompt with what ran out, the reset time and the way to Pro", async () => {
   respond(402, limit());
   host();
   expect(screen.queryByTestId("upgrade-prompt")).toBeNull();
@@ -54,7 +54,9 @@ test("a 402 from any action shows the prompt with what ran out, the reset time a
   expect(dialog.textContent).toContain("20 practice questions a day");
   expect(screen.getByTestId("upgrade-prompt-resets").textContent).toBe("Resets at midnight (IST).");
   expect(screen.getByTestId("upgrade-prompt-cta").getAttribute("href")).toBe("/app/pricing");
-  expect(screen.getByTestId("upgrade-prompt-cta").textContent).toBe("See Pro");
+  // CTA-1: no prices could be read here (every request answers 402), so the
+  // button names the plans page rather than a price.
+  expect(screen.getByTestId("upgrade-prompt-cta").textContent).toBe("See Pro plans");
   fireEvent.click(screen.getByTestId("upgrade-prompt-close"));
   expect(screen.queryByTestId("upgrade-prompt")).toBeNull();
 });

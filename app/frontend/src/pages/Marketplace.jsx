@@ -119,6 +119,14 @@ export default function Marketplace() {
             </div>
           ) : null}
         </div>
+        {/* CTA-1: listing is admin-curated, so this shows whatever the payment flags are. */}
+        <div className="hairline mx-7" />
+        <div className="px-7 py-4 flex flex-wrap items-center justify-between gap-3 text-[13px] text-clay-800" data-testid="mkt-sell-banner">
+          <span>Have notes or a course? List it here.</span>
+          <Link to="/sell" className="cta cta-link link-under font-semibold" data-testid="mkt-sell-link">
+            List your notes or course
+          </Link>
+        </div>
       </Card>
 
       <Card>

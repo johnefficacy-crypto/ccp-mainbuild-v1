@@ -1,5 +1,6 @@
 // Career Copilot — landing page main app
-// Sections: Hero, How it helps, Eligibility demo, Daily plan, Support, Trust, Exams, Pricing, FAQ, Footer
+// Sections: Hero, How it helps, Eligibility demo, Daily plan, Support, Trust, Exams, Pricing, FAQ,
+// Teach or sell, Final call to action, Footer (+ the phone-only "Start free" bar)
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "./lib/authContext";
@@ -7,6 +8,9 @@ import { SUBSCRIPTIONS_ENABLED } from "./shared/config/env";
 import { FREE_FEATURES, PRO_FEATURES } from "./shared/billing/planCatalog";
 import useProPlans from "./shared/billing/useProPlans";
 import { yearlySavingsFromPlans } from "./shared/billing/yearlySavings";
+import { TRIAL_CTA } from "./shared/billing/useTrial";
+import Cta from "./shared/cta/Cta";
+import { ctaTarget } from "./shared/cta/returnPath";
 import {
   LogoMark,
   FloatCalendar, FloatBook, FloatClock,
@@ -152,7 +156,7 @@ function Nav() {
         <div className="nav-cta">
           <Link className="btn btn-ghost btn-sm" to="/login" onMouseDown={rippleHandler}>Log in</Link>
           <button className="btn btn-primary btn-sm" onMouseDown={rippleHandler} onClick={() => navigate(startTarget)}>
-            Start free
+            {auth.isAuthed ? "Open my dashboard" : "Start free"}
           </button>
         </div>
       </div>
@@ -221,6 +225,13 @@ function Hero() {
               Start my study plan
             </button>
           </div>
+          {SUBSCRIPTIONS_ENABLED ? (
+            <div className="hero-trial">
+              <Cta surface="landing" variant="link" to={ctaTarget("/app/pricing", auth.isAuthed)} testId="hero-trial-link">
+                Try Pro free for 1 month — no payment needed
+              </Cta>
+            </div>
+          ) : null}
           <div className="hero-meta">
             <span className="check">✓</span> Free to start. No credit card needed.
           </div>
@@ -500,7 +511,8 @@ function Pricing() {
     { name: "Pro", prices: proPlans.map((p) => ({ amt: p.price, per: "for " + p.term,
         savings: p.code === "pro_annual" ? savings : null })), bullets: PRO_FEATURES,
       note: "1-month free trial",
-      cta: "See Pro", featured: true, to: guestSafe("/app/pricing", auth.isAuthed) },
+      cta: TRIAL_CTA, featured: true, to: ctaTarget("/app/pricing", auth.isAuthed),
+      more: { label: "See Pro plans", to: ctaTarget("/app/pricing", auth.isAuthed) } },
   ];
   return (
     <section className="section" id="pricing" ref={ref}>
@@ -533,7 +545,13 @@ function Pricing() {
               <ul>{p.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               <div className="pcta">
                 <button className={"btn " + (p.featured ? "btn-primary" : "btn-secondary")} style={{ width: "100%" }}
-                  onMouseDown={rippleHandler} onClick={() => navigate(p.to)}>{p.cta}</button>
+                  onMouseDown={rippleHandler} onClick={() => navigate(p.to)}
+                  data-testid={"landing-plan-" + p.name.toLowerCase() + "-cta"}>{p.cta}</button>
+                {p.more ? (
+                  <div className="pmore">
+                    <Cta surface="landing" variant="link" to={p.more.to} testId="landing-plan-pro-more">{p.more.label}</Cta>
+                  </div>
+                ) : null}
               </div>
             </div>
           ))}
@@ -583,6 +601,89 @@ function FAQ() {
   );
 }
 
+// ---- Teach or sell (CTA-1) ----
+// LIST-1 listings are admin-curated and money goes straight to the seller,
+// so this shows whatever the payments and subscriptions flags are.
+function TeachOrSell() {
+  return (
+    <section className="section" id="teach" data-testid="landing-sell">
+      <div className="container">
+        <div className="band">
+          <div>
+            <span className="kicker">For mentors, note-makers and coaching institutes</span>
+            <h2 className="h">Teach or sell on Career Copilot</h2>
+            <p className="h-sub">
+              List your notes, mentor lectures or courses. We review every listing, buyers pay you directly,
+              and there is no listing fee for now.
+            </p>
+          </div>
+          <div className="band-cta">
+            <Cta surface="landing" to="/sell?type=mentor_lecture" testId="landing-sell-mentor">Become a mentor</Cta>
+            <Cta surface="landing" variant="secondary" to="/sell?type=notes" testId="landing-sell-notes">
+              List your notes or course
+            </Cta>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ---- Final call to action (CTA-1) ----
+function FinalCta() {
+  const auth = useAuth();
+  return (
+    <section className="section" data-testid="landing-final-cta">
+      <div className="container">
+        <div className="band band-final">
+          <div>
+            <h2 className="h">See which exams you can apply for today.</h2>
+            <p className="h-sub">Free to start. No credit card needed.</p>
+          </div>
+          <div className="band-cta">
+            <Cta surface="landing" to={guestSafe("/app/eligibility", auth.isAuthed)} testId="landing-final-eligibility">
+              Check my eligibility <span className="arrow">→</span>
+            </Cta>
+            <Cta surface="landing" variant="secondary" to={auth.isAuthed ? "/app" : "/signup"} testId="landing-final-start">
+              {auth.isAuthed ? "Open my dashboard" : "Start free"}
+            </Cta>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ---- Mobile "Start free" bar (CTA-1) ----
+// Phones only (landing.css). Appears once the hero has scrolled out of view,
+// steps aside while the footer is on screen, and never shows to a signed-in
+// visitor. Without IntersectionObserver it stays hidden.
+function MobileStartBar() {
+  const auth = useAuth();
+  const [heroOut, setHeroOut] = useState(false);
+  const [footerIn, setFooterIn] = useState(false);
+  useEffect(() => {
+    if (auth.isAuthed || typeof IntersectionObserver === "undefined") return undefined;
+    const hero = document.getElementById("top");
+    const footer = document.querySelector(".cc-landing footer");
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.target === hero) setHeroOut(!e.isIntersecting);
+        if (e.target === footer) setFooterIn(e.isIntersecting);
+      });
+    });
+    if (hero) io.observe(hero);
+    if (footer) io.observe(footer);
+    return () => io.disconnect();
+  }, [auth.isAuthed]);
+  if (auth.isAuthed || !heroOut || footerIn) return null;
+  return (
+    <div className="sticky-start" data-testid="landing-sticky-start">
+      <Cta surface="landing" to="/signup" testId="landing-sticky-start-cta">Start free</Cta>
+    </div>
+  );
+}
+
 // ---- Footer ----
 function Footer() {
   return (
@@ -594,11 +695,11 @@ function Footer() {
         </div>
         <div className="nav-spacer" />
         <div className="foot-links">
-          <button type="button">About</button>
           <Link to="/privacy" data-testid="footer-privacy">Privacy</Link>
           <Link to="/terms" data-testid="footer-terms">Terms</Link>
           <Link to="/refund-policy" data-testid="footer-refund">Refund Policy</Link>
           <Link to="/contact" data-testid="footer-contact">Contact</Link>
+          <Link to="/sell" data-testid="footer-sell">Sell on Career Copilot</Link>
         </div>
         <div style={{ width: "100%", textAlign: "center", paddingTop: 14, color: "var(--ink-4)", fontSize: 13 }}>
           © 2026 Career Copilot. Made for aspirants in India.
@@ -622,7 +723,10 @@ export default function Landing() {
       <Exams />
       {SUBSCRIPTIONS_ENABLED && <Pricing />}
       <FAQ />
+      <TeachOrSell />
+      <FinalCta />
       <Footer />
+      <MobileStartBar />
     </div>
   );
 }
