@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field, HttpUrl
 
 from app.core.auth import get_current_user, get_optional_user, require_admin
 from app.db.supabase_client import get_supabase_admin
+from app.payments.gate import require_payments_enabled
 
 
 router = APIRouter(tags=["community-runtime"])
@@ -855,6 +856,10 @@ async def book_mentor_session(session_id: str, payload: MentorBooking, user: dic
     course = _first(sb.table("courses").select("id, instructor_id, title, price_inr").eq("id", session_id).eq("status", "published"))
     if not course:
         raise HTTPException(status_code=404, detail="Session not found")
+    # MONEY-1: a paid session cannot be booked while payments are off, so no
+    # pending_payment row is ever created. Free sessions book as before.
+    if (course.get("price_inr") or 0) > 0:
+        require_payments_enabled()
     booking = _rows(
         sb.table("mentor_bookings").insert(
             {

@@ -80,3 +80,25 @@ def _reset_planner_cache():
     invalidate_planner_cache()
     yield
     invalidate_planner_cache()
+
+
+@pytest.fixture
+def payments_on(monkeypatch):
+    """MONEY-1: switch PAYMENTS_ENABLED on for tests of the paid flows.
+
+    The flag defaults off, so suites that exercise Razorpay order/verify/book
+    opt in with ``pytestmark = pytest.mark.usefixtures("payments_on")``.
+    """
+    from app.core.config import get_settings
+
+    monkeypatch.setattr(get_settings(), "PAYMENTS_ENABLED", True)
+    yield
+
+
+@pytest.fixture
+def payments_off(monkeypatch):
+    """MONEY-1: pin PAYMENTS_ENABLED off regardless of the environment."""
+    from app.core.config import get_settings
+
+    monkeypatch.setattr(get_settings(), "PAYMENTS_ENABLED", False)
+    yield

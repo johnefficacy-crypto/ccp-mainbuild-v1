@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Star, CalendarClock } from "lucide-react";
 import { api } from "../lib/api";
+import { PAYMENTS_ENABLED } from "../shared/config/env";
 
 export default function MentorDetail() {
   const { id } = useParams();
@@ -87,13 +88,27 @@ export default function MentorDetail() {
             <div className="text-[11px] uppercase tracking-widest text-muted-foreground mb-1">Agenda (optional)</div>
             <textarea rows={3} value={agenda} onChange={(e) => setAgenda(e.target.value)} className="w-full px-3 py-2 rounded-lg border border-border bg-white/80 text-sm" data-testid="mentor-agenda" />
           </label>
-          <button disabled aria-disabled="true" className="btn btn-primary w-full disabled:opacity-50 cursor-not-allowed" data-testid="mentor-book">
-            <CalendarClock className="h-4 w-4" /> Booking temporarily unavailable
-          </button>
-          <div className="text-xs text-muted-foreground" data-testid="mentor-book-unavailable">
-            Online mentor booking is being upgraded to a secure checkout and is
-            temporarily unavailable. Please check back soon.
-          </div>
+          {PAYMENTS_ENABLED ? (
+            <>
+              <button disabled aria-disabled="true" className="btn btn-primary w-full disabled:opacity-50 cursor-not-allowed" data-testid="mentor-book">
+                <CalendarClock className="h-4 w-4" /> Booking temporarily unavailable
+              </button>
+              <div className="text-xs text-muted-foreground" data-testid="mentor-book-unavailable">
+                Online mentor booking is being upgraded to a secure checkout and is
+                temporarily unavailable. Please check back soon.
+              </div>
+            </>
+          ) : (
+            // MONEY-1: paid mentor sessions cannot be paid for while payments are off.
+            <>
+              <button disabled aria-disabled="true" aria-describedby="mentor-book-unavailable" className="btn btn-primary w-full disabled:opacity-50 cursor-not-allowed" data-testid="mentor-book">
+                <CalendarClock className="h-4 w-4" /> Coming soon
+              </button>
+              <div id="mentor-book-unavailable" className="text-xs text-muted-foreground" data-testid="mentor-book-unavailable">
+                Paid sessions open soon.
+              </div>
+            </>
+          )}
         </aside>
       </div>
     </div>

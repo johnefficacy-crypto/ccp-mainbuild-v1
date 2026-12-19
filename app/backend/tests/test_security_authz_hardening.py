@@ -36,6 +36,9 @@ from fastapi.testclient import TestClient
 from app.core.auth import get_current_user, get_current_user_required_permanent
 from tests.persona_questions._stub import SBStub
 
+# MONEY-1: these exercise the paid flows, which run only with PAYMENTS_ENABLED on.
+pytestmark = pytest.mark.usefixtures("payments_on")
+
 
 # ─── Helpers ────────────────────────────────────────────────────────────────
 

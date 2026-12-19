@@ -5,6 +5,9 @@ import pytest
 
 from tests.marketplace._helpers import MktSBStub, client, patch_razorpay, seed_course
 
+# MONEY-1: these exercise the paid flows, which run only with PAYMENTS_ENABLED on.
+pytestmark = pytest.mark.usefixtures("payments_on")
+
 
 USER = {"id": "user-1", "email": "u@example.com", "name": "U"}
 

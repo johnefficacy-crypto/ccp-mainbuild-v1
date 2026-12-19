@@ -2,6 +2,8 @@
 
 User-owned notes attached to exam/subject/topic metadata. Free tier capped
 at NOTES_FREE_LIMIT in application logic (RLS already enforces ownership).
+MONEY-1: the cap is enforced only while payments are on — with no plan to
+buy, a cap that says "Upgrade to Pro" is a dead end.
 """
 from __future__ import annotations
 
@@ -13,6 +15,7 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments.gate import payments_enabled
 
 
 router = APIRouter(prefix="/notes", tags=["notes"])
@@ -23,6 +26,11 @@ NOTES_FREE_LIMIT = 25
 def _is_pro(user: dict) -> bool:
     plan = (user.get("plan") or "free").lower()
     return plan in {"pro", "elite", "premium"}
+
+
+def _cap_enforced(user: dict) -> bool:
+    """True when NOTES_FREE_LIMIT applies to this user."""
+    return payments_enabled() and not _is_pro(user)
 
 
 def _is_uuid(v: Any) -> bool:
@@ -107,6 +115,7 @@ def list_notes(
         "plan": user.get("plan") or "free",
         "free_limit": NOTES_FREE_LIMIT,
         "is_pro": _is_pro(user),
+        "cap_enforced": _cap_enforced(user),
     }
 
 
@@ -132,7 +141,7 @@ def get_note(note_id: str, user: dict = Depends(get_current_user)) -> dict:
 @router.post("")
 def create_note(body: NoteUpsert, user: dict = Depends(get_current_user)) -> dict:
     sb = get_supabase_admin()
-    if not _is_pro(user):
+    if _cap_enforced(user):
         existing = (
             sb.table("personal_notes")
             .select("id", count="exact")
