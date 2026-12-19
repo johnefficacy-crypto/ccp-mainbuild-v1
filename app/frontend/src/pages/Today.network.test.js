@@ -40,6 +40,24 @@ jest.mock("../features/profile/hooks/useProfileCompletion", () => ({
   default: () => ({ pct: 90, status: "green", loading: false, error: null }),
 }));
 
+// CTA-1: Today now reads SUBSCRIPTIONS_ENABLED for the Pro-ending banner,
+// which pulls in env.js; CI runs this suite without REACT_APP_BACKEND_URL,
+// so stub the config. Flag off keeps the banner (and its plan GETs) out of
+// the fan-out this test asserts.
+jest.mock("../shared/config/env", () => ({
+  __esModule: true,
+  BACKEND_URL: "http://backend.test",
+  API_TIMEOUT_MS: 15000,
+  ENABLE_DEMO_DATA: false,
+  TURNSTILE_SITE_KEY: "",
+  CAPTCHA_REQUIRED_FOR_ANON: false,
+  PAYMENTS_ENABLED: false,
+  SUBSCRIPTIONS_ENABLED: false,
+  LEGAL_NAME: "",
+  LEGAL_EMAIL: "",
+  LEGAL_CITY: "",
+}));
+
 import Today from "./Today";
 
 beforeEach(() => {
