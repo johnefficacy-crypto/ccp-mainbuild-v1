@@ -12,6 +12,10 @@ Same contract as QA-REF-1 (``qaref_common``, imported, never edited):
   ``syl-two-32``; reasoning stems differ in names/letters, so the numeric template key of
   QA-REF would leave every item a singleton); no family exceeds ``FAMILY_CAP`` members (larger
   groups are split in build order);
+* CNT-IPL-2: ``metadata.interaction`` board records (``Interactions``, ``validate_interactions``),
+  gated after ``Batch.write()``: every record passes the real backend validator, seating / grid
+  clue sets have exactly one solution, and every item is otherwise byte-identical to the
+  committed ``out/`` JSON (else the old file is restored and the build fails);
 * gates before ``Batch.write()``: quota/levels, length-cue 0, novelty (QR-f rules i–ii plus
   rule iii, option-set echo, i.e. ``novelty_check --options``) against the reasoning reference
   index (outside the repo); after it, key positions (no label above 30 %), family cap and
@@ -58,6 +62,7 @@ class GirBatch:
         self.text_remap = dict(STOCK_STEMS)  # stock engine stem lines re-worded (mcq() and shim())
         self._ref = None
         self.clean_default = False  # True: every mcq() picks a distractor set that clears rule (iii)
+        self.ix = Interactions()  # CNT-IPL-2 board records
 
     # ---------- adding ----------
     def _tier(self, band, level, group):
@@ -176,7 +181,10 @@ class GirBatch:
             print(f"novelty: {len(hits)} hit(s) — rewrite the items; nothing written")
             raise SystemExit(1)
         print("novelty: 0 hits (rules i–iii)")
+        out_path = _os.path.join(_REG, "out", f"{self.B.batch}.json")
+        old = open(out_path, encoding="utf-8").read() if _os.path.isfile(out_path) else None
         self.B.write()
+        self._write_interactions(out_path, old)
         kp = Counter(q["correct_label"] for q in Q if "correct_label" in q)
         mcq = sum(kp.values())
         assert max(kp.values()) <= 0.30 * mcq, f"key positions unbalanced: {dict(kp)}"
@@ -185,6 +193,44 @@ class GirBatch:
         print(f"bands×levels {dict(sorted(lv.items()))} · MCQ {mcq} · TITA {len(Q) - mcq} · keys {dict(sorted(kp.items()))}")
         print(f"sets {sets} · variant families {len(fams)} · sizes {dict(sorted(Counter(fams.values()).items()))}")
         return Q
+
+
+def _ix_write_interactions(self, out_path, old):
+    """CNT-IPL-2 gates, in order: every record validates (CI2-c; a refused one is dropped and listed),
+    then the items are byte-identical to the committed out/ JSON apart from metadata.interaction (CI2-b)."""
+    Q = self.B.Q
+    ok, bad = validate_interactions(Q, self.ix.records)
+    self.ix.plain += bad
+    for q in Q:
+        if q["id"] in ok:
+            q["metadata"][IX_KEY] = ok[q["id"]]
+    if ok:
+        lv = Counter(q["rubric_level"] for q in Q)
+        _json.dump({"batch": self.B.batch, "subject": self.B.subject, "count": len(Q), "levels": lv, "questions": Q},
+                   open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    if old is not None:
+        was = strip_interaction(_json.loads(old)["questions"])
+        now = strip_interaction(_json.loads(open(out_path, encoding="utf-8").read())["questions"])
+        if was != now:
+            open(out_path, "w", encoding="utf-8", newline="").write(old)
+            diff = next(i for i, (a, b) in enumerate(zip(was + [None], now + [None])) if a != b)
+            print(f"CI2-b: item {diff} differs from the committed out/ JSON beyond metadata.interaction — old file restored")
+            raise SystemExit(1)
+        print("CI2-b: items byte-identical to the committed out/ JSON apart from metadata.interaction")
+    IM = load_interaction_meta()
+    emitted = {q["id"]: q for q in _json.loads(open(out_path, encoding="utf-8").read())["questions"]
+               if IX_KEY in q["metadata"]}
+    assert all(IM.cross_check_error(q["metadata"][IX_KEY], bank_question(q)) is None for q in emitted.values())
+    kinds = Counter(q["metadata"][IX_KEY]["kind"] for q in emitted.values())
+    plain = Counter(k for _u, k, _r in self.ix.plain)
+    print(f"interaction records: {len(emitted)} items {dict(kinds)} · units in scope {dict(self.ix.scope)} · "
+          f"left plain {dict(plain)} · non-unique puzzles {len(self.ix.defects)}")
+    for unit, kind, why in self.ix.plain:
+        print(f"PLAIN\t{unit}\t{kind}\t{why}")
+    return emitted
+
+
+GirBatch._write_interactions = _ix_write_interactions
 
 
 def _remap_text(s, rm):
@@ -262,3 +308,209 @@ def questions_clean(X, micro, geo, w, clues, rng, prefs, k):
             break
     assert len(out) == k, f"only {len(out)} questions"
     return out
+
+
+# ═══════════════════ CNT-IPL-2: reasoning-board records (metadata.interaction) ═══════════════════
+# A builder hands each eligible item (or every item of a set) a record of one of the IPL-8 kinds;
+# finish() keeps only records that pass the REAL validator (app/backend/app/study_os/interaction_meta.py,
+# loaded by path) against the question as the converter will import it, and refuses to write if any
+# item differs from the committed out/ JSON in anything but ``metadata.interaction`` (CI2-b / CI2-c).
+# Seating and grid boards are kept only when the clue set has exactly one solution (CI2-d).
+import importlib.util as _ilu  # noqa: E402
+import json as _json  # noqa: E402
+import types as _types  # noqa: E402
+
+_REPO = _os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))))
+_STUDY_OS = _os.path.join(_REPO, "app", "backend", "app", "study_os")
+IX_KEY = "interaction"
+
+
+def load_interaction_meta():
+    """``app.study_os.interaction_meta`` loaded by path (stdlib only). A process that already
+    imported the backend package (the tests) gets the real module; a builder gets the same
+    files under stub parent packages, so nothing else of the backend is imported."""
+    import sys as _sys
+    if "app.study_os.interaction_meta" in _sys.modules:
+        return _sys.modules["app.study_os.interaction_meta"]
+    for name, path in (("app", _os.path.join(_REPO, "app", "backend", "app")), ("app.study_os", _STUDY_OS)):
+        if name not in _sys.modules:
+            pkg = _types.ModuleType(name)
+            pkg.__path__ = [path]
+            _sys.modules[name] = pkg
+    for mod in ("interaction_boards", "interaction_meta"):
+        full = f"app.study_os.{mod}"
+        if full not in _sys.modules:
+            spec = _ilu.spec_from_file_location(full, _os.path.join(_STUDY_OS, f"{mod}.py"))
+            m = _ilu.module_from_spec(spec)
+            _sys.modules[full] = m
+            spec.loader.exec_module(m)
+            setattr(_sys.modules["app.study_os"], mod, m)
+    return _sys.modules["app.study_os.interaction_meta"]
+
+
+def bank_question(q):
+    """The question as ``scripts/reg_corpus_to_import.py`` imports it and ``authored.check_interaction``
+    cross-checks it: options in corpus order, ids ``option:<index>``, the keyed one as
+    ``correct_option_id``."""
+    opts = q.get("options") or []
+    key = next((i for i, o in enumerate(opts) if o.get("is_correct")), None)
+    return {"options": [{"id": f"option:{i}", "option_index": i, "option_text": o["text"]} for i, o in enumerate(opts)],
+            "correct_option_id": f"option:{key}" if key is not None else None, "stimuli": []}
+
+
+def strip_interaction(questions):
+    """Questions with ``metadata.interaction`` removed (CI2-b comparison form)."""
+    out = []
+    for q in questions:
+        q = dict(q)
+        if IX_KEY in (q.get("metadata") or {}):
+            q["metadata"] = {k: v for k, v in q["metadata"].items() if k != IX_KEY}
+        out.append(q)
+    return out
+
+
+def validate_interactions(questions, records):
+    """CI2-c gate. ``records``: {qid: record}. Returns ({qid: record} that pass the real validator
+    and cross-check against the question, [(qid, kind, reason)] that do not)."""
+    IM = load_interaction_meta()
+    by_id = {q["id"]: q for q in questions}
+    ok, bad = {}, []
+    for qid, rec in records.items():
+        bq = bank_question(by_id[qid])
+        err = IM.cross_check_error(rec, bq)
+        if err is None and IM.validate(rec, bq):
+            ok[qid] = rec
+        else:
+            bad.append((qid, rec.get("kind"), f"validator refused: {err or 'invalid'}"))
+    return ok, bad
+
+
+class Interactions:
+    """Per-batch record book: records, items left plain (with the reason), defects, scope counts."""
+
+    def __init__(self):
+        self.records = {}          # qid -> record
+        self.plain = []            # (unit, kind, reason)  unit = set id or item id
+        self.defects = []          # (set id, solution count)
+        self.scope = Counter()     # kind -> units considered
+
+    def add(self, qids, kind, record=None, reason=None, unit=None):
+        unit = unit or (qids[0] if len(qids) == 1 else None)
+        self.scope[kind] += 1
+        if record is None:
+            self.plain.append((unit, kind, reason))
+            return False
+        for qid in qids:
+            self.records[qid] = record
+        return True
+
+    def defect(self, qids, kind, unit, count):
+        self.scope[kind] += 1
+        self.defects.append((unit, count))
+        self.plain.append((unit, kind, f"Defect: non-unique puzzle ({count} solutions)"))
+
+
+# ---------- seating / grid boards from the GIR-A engines (geo, hidden world, clue list) ----------
+ATTR_NAMES = {"dept": "Department", "boxcol": "Colour", "car": "Car", "city": "City", "fruit": "Fruit", "sport": "Sport",
+              "subject": "Subject", "item": "Item"}
+LINE_ATTR = {"box": "Box", "floor": "Floor", "time": "Time", "day": "Day", "month": "Date", "year": "Year"}
+
+
+def solution_count(geo, clues, world, limit=20_000_000):
+    """CI2-d: every world the clue set admits (exhaustive staged enumeration, gira_engine.solve).
+    Returns the number of solutions, or None when the space is too large to enumerate."""
+    from gira_engine import solve
+    r = solve(geo.domains(), clues, limit)
+    if r is None:
+        return None
+    return -1 if len(r) == 1 and r[0] != world else len(r)
+
+
+def _clue_list(clues):
+    return [{"text": c.text} for c in clues]
+
+
+def seating_record(geo, w, clues):
+    """board_seating for a Line(row) / RowMix / Circle world, or (None, reason)."""
+    from gira_engine import P, F
+    from gira_geo import Line, RowMix, Circle
+    names = list(geo.names)
+    seats = {names[e]: w[P][e] + 1 for e in range(geo.n)}
+    facing = None
+    if isinstance(geo, RowMix):
+        layout, facing = "linear_one_side", {names[e]: ("north" if w[F][e] == 0 else "south") for e in range(geo.n)}
+    elif isinstance(geo, Line):
+        if geo.kind != "row":
+            return None, f"a {geo.kind} order is a grid, not a seating board"
+        layout = "linear_one_side"
+    elif isinstance(geo, Circle):
+        if geo.shape == "rect":
+            return None, "rectangular table (two long sides, two ends): no board geometry"
+        layout = "circle" if geo.shape == "circle" else "square"
+        if geo.facing in ("mixed", "sq"):
+            facing = {names[e]: ("in" if geo.fin(w, e) else "out") for e in range(geo.n)}
+    else:
+        return None, f"{type(geo).__name__} is not a seating geometry"
+    if geo.n > 12:
+        return None, f"{geo.n} seats (board limit 12)"
+    if len(clues) > 20:
+        return None, f"{len(clues)} clues (board limit 20)"
+    rec = {"kind": "board_seating", "layout": layout, "seat_count": geo.n, "entities": names,
+           "clues": _clue_list(clues), "facing": facing is not None,
+           "solution": {"seats": seats, **({"facing": facing} if facing else {})}}
+    return rec, None
+
+
+def grid_record(geo, w, clues):
+    """board_grid for a Line (floor / box / day / time / date / year), Match or floor×flat Grid world."""
+    from gira_engine import P
+    from gira_geo import Line, Grid, STG
+    from gira_arr import Match
+    names = list(geo.names)
+    if geo.n > 6:
+        return None, f"{geo.n} persons (grid limit 6 rows)"
+    attrs, cells = [], {nm: {} for nm in names}
+    if isinstance(geo, Line):
+        if geo.kind not in LINE_ATTR:
+            return None, f"a {geo.kind} order has no grid attribute"
+        an = LINE_ATTR[geo.kind]
+        attrs.append({"name": an, "values": [geo.label(i) for i in range(geo.n)], "one_to_one": True})
+        for e in range(geo.n):
+            cells[names[e]][an] = geo.label(w[P][e])
+    elif isinstance(geo, Grid):
+        floors = [f"Floor {f + 1}" for f in range(geo.nf)]
+        attrs += [{"name": "Floor", "values": floors}, {"name": "Flat", "values": ["Flat A", "Flat B"]}]
+        for e in range(geo.n):
+            c = w[P][e]
+            cells[names[e]]["Floor"] = floors[geo.fl(c)]
+            cells[names[e]]["Flat"] = "Flat " + "AB"[geo.ft(c)]
+    elif not isinstance(geo, Match):
+        return None, f"{type(geo).__name__} is not a grid geometry"
+    for i, at in enumerate(geo.attrs):
+        an = ATTR_NAMES.get(at.key, at.key.title())
+        attrs.append({"name": an, "values": list(at.vals), "one_to_one": True})
+        for e in range(geo.n):
+            cells[names[e]][an] = at.vals[w[STG[i]][e]]
+    if not attrs or len(attrs) > 3:
+        return None, f"{len(attrs)} attributes (grid takes 1–3)"
+    if any(len(a["values"]) > 6 for a in attrs):
+        return None, "an attribute has more than 6 values"
+    if len(clues) > 20:
+        return None, f"{len(clues)} clues (board limit 20)"
+    return {"kind": "board_grid", "rows": names, "attributes": attrs, "clues": _clue_list(clues), "solution": cells}, None
+
+
+def board_for_set(X, qids, unit, kind, geo, w, clues):
+    """Build, uniqueness-check (CI2-d) and book a set's board. ``kind``: board_seating | board_grid."""
+    rec, why = (seating_record if kind == "board_seating" else grid_record)(geo, w, clues)
+    if rec is None:
+        return X.ix.add(qids, kind, None, why, unit)
+    n = solution_count(geo, clues, w)
+    if n is None:
+        return X.ix.add(qids, kind, None, "clue space too large to prove a unique solution", unit)
+    if n == -1:
+        return X.ix.add(qids, kind, None, "the unique solution differs from the builder's world", unit)
+    if n != 1:
+        X.ix.defect(qids, kind, unit, n)
+        return False
+    return X.ix.add(qids, kind, rec, None, unit)
