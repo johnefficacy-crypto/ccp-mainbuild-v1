@@ -20,10 +20,10 @@ ALLOW = ["upsc.gov.in", "rbi.org.in", "nabard.org"]
 
 
 class Resp:
-    def __init__(self, status=200, body=b"", ctype="application/pdf", location=None):
+    def __init__(self, status=200, body=b"", ctype="application/pdf", location=None, headers=None):
         self.status_code = status
         self.content = body
-        self.headers = {"Content-Type": ctype}
+        self.headers = {"Content-Type": ctype, **(headers or {})}
         if location:
             self.headers["Location"] = location
 
@@ -97,12 +97,44 @@ def test_rejects_non_pdf(tmp_path, resp):
     assert not (tmp_path / "upsc-cse").exists()
 
 
-def test_existing_same_bytes_is_kept(tmp_path):
+def test_existing_file_is_not_requested(tmp_path):
+    """EI-DATA-3: the exists-check runs before any request."""
+    target = tmp_path / "upsc-cse" / "results" / "n.pdf"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(b"%PDF-1.0 local")
+    s = Session({})
+    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW)
+    assert res["status"] == "exists" and not s.calls
+    assert res["sha256"] == hashlib.sha256(b"%PDF-1.0 local").hexdigest()
+    assert res["bytes"] == str(len(b"%PDF-1.0 local")) and res["fetched_url"] == ""
+    assert "not requested" in res["detail"]
+
+
+def test_existing_file_row_is_still_checked(tmp_path):
+    target = tmp_path / "upsc-cse" / "results" / "n.pdf"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(PDF)
+    s = Session({})
+    res = fs.fetch_row(s, _row("https://mirror.example.com/a.pdf"), tmp_path, ALLOW)
+    assert res["status"] == "refused_host" and not s.calls
+
+
+def test_existing_archive_row_is_not_requested(tmp_path):
+    target = tmp_path / "upsc-cse" / "results" / "n.pdf"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(PDF)
+    s = Session({})
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW)
+    assert res["status"] == "exists" and not s.calls and res["original_url"] == OFFICIAL
+
+
+def test_refetch_same_bytes_is_kept(tmp_path):
     target = tmp_path / "upsc-cse" / "results" / "n.pdf"
     target.parent.mkdir(parents=True)
     target.write_bytes(PDF)
     s = Session({"https://upsc.gov.in/a.pdf": Resp(body=PDF)})
-    assert fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW)["status"] == "exists"
+    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, refetch=True)
+    assert res["status"] == "exists" and len(s.calls) == 1
 
 
 def test_never_overwrites_different_bytes(tmp_path):
@@ -110,7 +142,7 @@ def test_never_overwrites_different_bytes(tmp_path):
     target.parent.mkdir(parents=True)
     target.write_bytes(b"%PDF-1.0 original")
     s = Session({"https://upsc.gov.in/a.pdf": Resp(body=PDF)})
-    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW)
+    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, refetch=True)
     assert res["status"] == "conflict"
     assert target.read_bytes() == b"%PDF-1.0 original"
     assert (target.parent / "n.pdf.conflict").read_bytes() == PDF
@@ -128,6 +160,50 @@ def test_gives_up_after_three_attempts(tmp_path):
     sleeps = []
     res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, sleep=sleeps.append)
     assert res["status"] == "http_error" and len(s.calls) == 3
+
+
+def test_retry_after_seconds_is_honoured_when_longer(tmp_path):
+    s = Session({"https://upsc.gov.in/a.pdf": [Resp(429, headers={"Retry-After": "7"}), Resp(body=PDF)]})
+    sleeps = []
+    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, sleep=sleeps.append)
+    assert res["status"] == "downloaded" and sleeps == [7.0]
+
+
+def test_short_retry_after_keeps_backoff(tmp_path):
+    s = Session({"https://upsc.gov.in/a.pdf": [Resp(503, headers={"Retry-After": "1"}), Resp(body=PDF)]})
+    sleeps = []
+    fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, sleep=sleeps.append)
+    assert sleeps == [2.0]
+
+
+def test_retry_after_is_capped(tmp_path):
+    s = Session({"https://upsc.gov.in/a.pdf": [Resp(429, headers={"Retry-After": "86400"}), Resp(body=PDF)]})
+    sleeps = []
+    fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, sleep=sleeps.append)
+    assert sleeps == [fs.MAX_RETRY_AFTER_SECONDS]
+
+
+def test_retry_after_is_reported_when_attempts_run_out(tmp_path):
+    s = Session({"https://upsc.gov.in/a.pdf": [Resp(429, headers={"Retry-After": "3"})] * 3})
+    res = fs.fetch_row(s, _row("https://upsc.gov.in/a.pdf"), tmp_path, ALLOW, sleep=lambda _: None)
+    assert res["status"] == "http_error" and "Retry-After 3 s" in res["detail"]
+
+
+@pytest.mark.parametrize("value, expected", [
+    ("120", 120.0), (" 0 ", 0.0), ("", None), (None, None), ("soon", None), ("-5", None),
+    ("Wed, 21 Oct 2015 07:28:30 GMT", 30.0),     # 30 s after the fake now
+    ("Wed, 21 Oct 2015 07:27:00 GMT", 0.0),      # in the past
+])
+def test_parse_retry_after(value, expected):
+    now = lambda: 1445412480.0  # Wed, 21 Oct 2015 07:28:00 GMT
+    assert fs.parse_retry_after(value, now=now) == expected
+
+
+def test_archive_retries_back_off_longer(tmp_path):
+    s = Session({WB_ID: [Resp(503), Resp(502), Resp(body=PDF)]})
+    sleeps = []
+    res = fs.fetch_row(s, _row(WB, original_url=OFFICIAL), tmp_path, ALLOW, sleep=sleeps.append)
+    assert res["status"] == "downloaded" and sleeps == [15.0, 30.0]
 
 
 def test_404_is_not_retried(tmp_path):
@@ -182,14 +258,14 @@ def test_never_overwrites_an_earlier_conflict_download(tmp_path):
     first, second = b"%PDF-1.7 first", b"%PDF-1.7 second"
     url = "https://upsc.gov.in/a.pdf"
     s = Session({url: [Resp(body=first), Resp(body=second), Resp(body=first), Resp(body=second)]})
-    res1 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
-    res2 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    res1 = fs.fetch_row(s, _row(url), tmp_path, ALLOW, refetch=True)
+    res2 = fs.fetch_row(s, _row(url), tmp_path, ALLOW, refetch=True)
     assert res1["status"] == res2["status"] == "conflict"
     assert (target.parent / "n.pdf.conflict").read_bytes() == first
     assert (target.parent / "n.pdf.conflict.2").read_bytes() == second
     # Bytes already kept are reused, not written again.
-    res3 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
-    res4 = fs.fetch_row(s, _row(url), tmp_path, ALLOW)
+    res3 = fs.fetch_row(s, _row(url), tmp_path, ALLOW, refetch=True)
+    res4 = fs.fetch_row(s, _row(url), tmp_path, ALLOW, refetch=True)
     assert res3["detail"].endswith("n.pdf.conflict")
     assert res4["detail"].endswith("n.pdf.conflict.2")
     assert sorted(p.name for p in target.parent.iterdir()) == ["n.pdf", "n.pdf.conflict", "n.pdf.conflict.2"]
@@ -328,3 +404,73 @@ def test_result_csv_records_archive_and_original_url(tmp_path):
     assert fs.run(csv_path, tmp_path / "root", fs.DEFAULT_ALLOWLIST, session=s, out=lambda *_: None) == 0
     row = next(csv.DictReader((tmp_path / "list.csv.result.csv").open(encoding="utf-8")))
     assert (row["url"], row["original_url"], row["fetched_url"]) == (WB, OFFICIAL, WB_ID)
+
+
+# ── Archive pacing (EI-DATA-3) ───────────────────────────────────────────────
+
+class Clock:
+    def __init__(self):
+        self.t = 1000.0
+        self.sleeps = []
+
+    def __call__(self):
+        return self.t
+
+    def sleep(self, secs):
+        self.sleeps.append(secs)
+        self.t += secs
+
+
+def test_archive_pacer_spaces_archive_requests_only():
+    clock = Clock()
+    pacer = fs.ArchivePacer(sleep=clock.sleep, clock=clock)
+    pacer.before(WB_ID)                      # first archive request: no wait
+    pacer.before(OFFICIAL)                   # direct host: never paced
+    clock.t += 2.0
+    pacer.before(WB_ID)                      # 2 s after the last: waits 3 s
+    clock.t += 9.0
+    pacer.before(WB_ID)                      # 9 s after: no wait
+    assert clock.sleeps == [3.0]
+
+
+def test_run_paces_consecutive_archive_rows(tmp_path):
+    other = "https://web.archive.org/web/20230115000000id_/https://upsc.gov.in/b.pdf"
+    csv_path = tmp_path / "list.csv"
+    with csv_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fs.COLUMNS)
+        w.writeheader()
+        w.writerow(_row(WB, name="a.pdf", original_url=OFFICIAL))
+        w.writerow(_row("https://upsc.gov.in/c.pdf", name="c.pdf"))
+        w.writerow(_row(other, name="b.pdf", original_url="https://upsc.gov.in/b.pdf"))
+    s = Session({WB_ID: Resp(body=PDF), other: Resp(body=PDF), "https://upsc.gov.in/c.pdf": Resp(body=PDF)})
+    clock = Clock()
+    code = fs.run(csv_path, tmp_path / "root", fs.DEFAULT_ALLOWLIST, session=s, out=lambda *_: None,
+                  sleep=clock.sleep, clock=clock)
+    assert code == 0 and clock.sleeps == [fs.ARCHIVE_DELAY_SECONDS]
+    assert [c[0] for c in s.calls] == [WB_ID, "https://upsc.gov.in/c.pdf", other]
+
+
+def test_run_skips_existing_files_and_refetch_requests_them(tmp_path):
+    csv_path = tmp_path / "list.csv"
+    with csv_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=fs.COLUMNS)
+        w.writeheader()
+        w.writerow(_row("https://upsc.gov.in/a.pdf", name="a.pdf"))
+    target = tmp_path / "root" / "upsc-cse" / "results" / "a.pdf"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(PDF)
+    s = Session({"https://upsc.gov.in/a.pdf": Resp(body=PDF)})
+    assert fs.run(csv_path, tmp_path / "root", fs.DEFAULT_ALLOWLIST, session=s, out=lambda *_: None) == 0
+    assert not s.calls
+    assert fs.run(csv_path, tmp_path / "root", fs.DEFAULT_ALLOWLIST, session=s, out=lambda *_: None,
+                  refetch=True) == 0
+    assert len(s.calls) == 1
+
+
+def test_main_passes_refetch(tmp_path, monkeypatch):
+    seen = {}
+    monkeypatch.setattr(fs, "run", lambda *a, **k: seen.update(k) or 0)
+    csv_path = tmp_path / "list.csv"
+    csv_path.write_text("x\n", encoding="utf-8")
+    assert fs.main([str(csv_path), "--root", str(tmp_path), "--refetch"]) == 0
+    assert seen == {"refetch": True}
